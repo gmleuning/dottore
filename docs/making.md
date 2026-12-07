@@ -58,7 +58,9 @@ all in canonical form.
 
 An entry may end with its Hegel side entry (the panel the page opens beside it): `Def`, one paragraph (a copy of
 `HGloss` until a fuller definition is written); `Texts`, each work's title with its locations indented under it; and
-`Citations`, each quotation with its source on a deeper line starting `— `. The page shows them in that order.
+`Citations`, each quotation with its source on a deeper line starting `— `, then (optionally) its German original on a
+line starting `DE: ` with the German's own `— ` source line after it. The page shows them in that order; the German
+opens beneath its quotation when the English is clicked.
 
 ```text
 # ---- Hegel ----
@@ -81,6 +83,26 @@ python work/tools/apply_hegel.py    # write them into entries/ (side entries wit
 ```
 
 Once an entry has citations or its own definition, edit it in `entries/`; its sheet line no longer applies.
+
+```text
+Citations:
+  Becoming is a ceaseless unrest that collapses into a quiescent result.
+    — The Science of Logic, Becoming › Sublation of becoming (tr. di Giovanni)
+    DE: Das Werden ist eine haltungslose Unruhe, die in ein ruhiges Resultat zusammensinkt.
+    — Wissenschaft der Logik I, Werke 5, S. 113
+```
+
+The German comes from the Suhrkamp *Werke* in twenty volumes (`data/txt/Hegel, GWF. Werke NN ….md`, one printed page per
+line, ending in its page number), cited by volume and page (and § where the work has them). The *Werke* texts of the
+lectures (Aesthetics, Religion, History of Philosophy, World History) are the students' editions of the 1830s–40s, which
+merge several lecture series; where a citation is from a modern edition of a single series (Brown/Hodgson), its German
+is the corresponding *Werke* passage, which can differ in wording. A quotation whose English is marked `(tr. placeholder)`
+was translated from the German for the book, or revised from a nineteenth-century translation (Haldane, Sibree), and
+waits to be checked against a current edition: `grep -l "tr. placeholder" entries/*` lists them.
+
+The tools that matched quotations to the German and found further passages are in `work/cite/` (local only): they
+embed every sentence of the *Werke* and of the English translations in `data/txt` with a multilingual sentence model
+(LaBSE) and align them.
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 

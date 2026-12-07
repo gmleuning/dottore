@@ -174,6 +174,11 @@ body.wk #wk, body.set #set, body.hg #hg{display:flex}
 #hg .qt.long{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
 #hg .qm{font:12px var(--ui);color:var(--link);background:none;border:0;padding:2px 0 0;cursor:pointer}
 #hg cite{display:block;font:12.5px/1.5 var(--ui);font-style:normal;color:var(--muted);margin-top:4px}
+#hg .qt.hd{cursor:pointer}
+#hg .qt.hd:hover{color:var(--ink)}
+#hg .qdb{font:12px var(--ui);color:var(--link);background:none;border:0;padding:0 0 0 6px;cursor:pointer}
+#hg .qd{margin:8px 0 0;padding:0 0 0 10px;border-left:1px solid var(--rule);color:var(--soft);font-size:15px;font-style:italic;hyphens:auto}
+#hg .qd cite{font-style:normal}
 #hg .tx{margin:0 0 12px;font:14px/1.55 var(--ui)}
 #hg .tx b{display:block;color:var(--ink)}
 #hg .tx div{color:var(--soft)}
@@ -666,13 +671,19 @@ function hegel(id){
   let h=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`;
   if(H.d) h+=`<p class="hgd">${esc(H.d)}</p>`;
   if(H.t.length) h+='<h3>Texts</h3>'+H.t.map(([w,ls])=>`<div class="tx"><b>${esc(w)}</b>${ls.map(l=>`<div>${esc(l)}</div>`).join('')}</div>`).join('');
-  h+='<h3>Citations</h3>'+H.q.map(([q,c])=>`<blockquote><div class="qt${q.length>600?' long':''}">${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}${c?`<cite>${esc(c)}</cite>`:''}</blockquote>`).join('');
+  // a quotation with its German: click the English (or "Deutsch") to open the original beneath it
+  h+='<h3>Citations</h3>'+H.q.map(([q,c,d,dc])=>`<blockquote><div class="qt${q.length>600?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?'<button class="qdb" type="button" aria-expanded="false">Deutsch ▾</button>':''}</cite>${d?`<div class="qd" lang="de" hidden>${esc(d)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`).join('');
   $('#hgb').innerHTML=h; $('#hgb').scrollTop=0;
 }
 $('#hgx').addEventListener('click',closeSides);
 $('#hgb').addEventListener('click',ev=>{
-  const m=ev.target.closest('.qm,.qt.long'); if(!m) return;
-  const bq=m.closest('blockquote'); bq.querySelector('.qt').classList.remove('long'); bq.querySelector('.qm')?.remove();
+  const m=ev.target.closest('.qm,.qt,.qdb'); if(!m) return;
+  const bq=m.closest('blockquote'), qt=bq.querySelector('.qt');
+  if(qt.classList.contains('long')&&!m.matches('.qdb')){ qt.classList.remove('long'); bq.querySelector('.qm')?.remove(); return; }
+  const qd=bq.querySelector('.qd'); if(!qd||m.matches('.qm')) return;
+  if(window.getSelection&&String(window.getSelection()).length&&!m.matches('.qdb')) return;   // selecting text is not a click
+  qd.hidden=!qd.hidden; const b=bq.querySelector('.qdb');
+  if(b){ b.textContent=qd.hidden?'Deutsch ▾':'Deutsch ▴'; b.setAttribute('aria-expanded',String(!qd.hidden)); }
 });
 $('#gear').addEventListener('click',()=>{
   if(document.body.classList.contains('set')){ closeSides(); return; }
