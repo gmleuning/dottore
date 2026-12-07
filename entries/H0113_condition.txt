@@ -49,6 +49,7 @@ Def: Condition is the immediate to which ground refers as to its essential presu
 Texts:
   The Science of Logic
     The Doctrine of Essence › Ground › Condition
+  Lectures on the Philosophy of Religion
 Citations:
   The immediate to which ground refers as to its essential presupposition is condition; real ground is accordingly essentially conditioned.
     — The Science of Logic, Ground › Condition (tr. di Giovanni)
@@ -58,3 +59,7 @@ Citations:
     — The Science of Logic, Ground › Condition (tr. di Giovanni)
     DE: Etwas ist nicht durch seine Bedingung; seine Bedingung ist nicht sein Grund.
     — Wissenschaft der Logik II, Werke 6, S. 115
+  One thing conditions the other, and absolute necessity thus appears as presupposed, i.e., as conditioned by contingent things.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: … so liegt darin, als ob die zufälligen Dinge die absolute Notwendigkeit bedingten; eins bedingt das andere, und so erscheint die Notwendigkeit als vorausgesetzt …
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 29

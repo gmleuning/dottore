@@ -44,6 +44,8 @@ Def: Division is the step after definition, moving toward the particular. It wou
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The idea of cognition › The idea of the true › Synthetic cognition › Division
+  The Encyclopaedia Logic
+    §230
 Citations:
   Because of the lack of a principle of self-determination, the only possible laws for this business of division consist in formal, empty rules that lead nowhere.
     — The Science of Logic, Synthetic cognition › Division (tr. di Giovanni)
@@ -53,3 +55,7 @@ Citations:
     — The Science of Logic, Synthetic cognition › Division (tr. di Giovanni)
     DE: Es ist aber eigentlich die Bestimmtheit desselben gemeint, welche erschöpft werden soll; allein bei der empirischen, in sich bestimmungslosen Mannigfaltigkeit der Arten trägt es zur Erschöpfung des Begriffs nichts bei, ob deren mehr oder weniger vorgefunden werden …
     — Wissenschaft der Logik II, Werke 6, S. 524
+  The requirement is that divisions should be complete; and for this there must be a principle or ground of division, which is so constituted that the division based on it embraces the entire content of the domain that is designated in general terms by the definition.
+    — Encyclopedia §230, Addition (tr. Geraets, Suchting and Harris)
+    DE: Von der Einteilung wird gefordert, daß dieselbe vollständig sei, und dazu gehört ein Prinzip oder Einteilungsgrund, welcher so beschaffen ist, daß die darauf begründete Einteilung den ganzen Umfang des durch die Definition im allgemeinen bezeichneten Gebiets umfaßt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §230, Werke 8, S. 382

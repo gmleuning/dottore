@@ -91,6 +91,8 @@ Def: Contingency belongs to formal actuality, actuality that is only immediate a
 Texts:
   The Science of Logic
     The Doctrine of Essence › Actuality › Actuality › Contingency
+  The Encyclopaedia Logic
+    §146
 Citations:
   Actuality is formal inasmuch as, as a first actuality, it is only immediate, unreflected actuality, and hence is only in this form determination but not as the totality of form. And so it is nothing more than a being, or concrete existence in general. But because by essence it is not mere concrete existence but is the form-unity of the in-itselfness or inwardness and externality, it immediately contains in-itselfness or possibility. What is actual is possible.
     — The Science of Logic, Actuality › Contingency (tr. di Giovanni)
@@ -100,3 +102,7 @@ Citations:
     — The Science of Logic, Actuality › Contingency (tr. di Giovanni)
     DE: Im Sinne dieser formellen Möglichkeit ist alles möglich, was sich nicht widerspricht; das Reich der Möglichkeit ist daher die grenzenlose Mannigfaltigkeit.
     — Wissenschaft der Logik II, Werke 6, S. 204
+  More precisely, this externality of actuality implies that contingency (as immediate actuality) is essentially what is identical with itself only as positedness; but this positedness is equally sublated, it is an externality that is there.
+    — Encyclopedia §146 (tr. Geraets, Suchting and Harris)
+    DE: Jene Äußerlichkeit der Wirklichkeit enthält näher dies, daß die Zufälligkeit als unmittelbare Wirklichkeit das mit sich Identische wesentlich ist nur als Gesetztsein, das aber ebenso aufgehoben, eine daseiende Äußerlichkeit ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §146, Werke 8, S. 287

@@ -48,6 +48,8 @@ Def: Logic is the science of pure thought, the system of pure reason, truth as i
 Texts:
   The Science of Logic
     Introduction
+  The Encyclopaedia Logic
+    §19
 Citations:
   Logic, on the contrary, cannot presuppose any of these forms of reflection, these rules and laws of thinking, for they are part of its content and they first have to be established within it.
     — The Science of Logic, Introduction (tr. di Giovanni)
@@ -57,3 +59,7 @@ Citations:
     — The Science of Logic, Introduction (tr. di Giovanni)
     DE: Die Logik ist sonach als das System der reinen Vernunft, als das Reich des reinen Gedankens zu fassen. Dieses Reich ist die Wahrheit, wie sie ohne Hülle an und für sich selbst ist.
     — Wissenschaft der Logik I, Werke 5, S. 45
+  It can, of course, be said that logic is the science of thinking, of its determinations and laws, but thinking as such constitutes only the universal determinacy or the element in which the Idea is [simply] logical.
+    — Encyclopedia §19 (tr. Geraets, Suchting and Harris)
+    DE: Man kann wohl sagen, daß die Logik die Wissenschaft des Denkens, seiner Bestimmungen und Gesetze sei, aber das Denken als solches macht nur die allgemeine Bestimmtheit oder das Element aus, in der die Idee als logische ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 67

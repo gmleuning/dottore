@@ -37,6 +37,8 @@ Def: Analytic cognition is the first premise of the syllogism of cognition, the 
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The idea of cognition › The idea of the true › Analytic cognition
+  The Encyclopaedia Logic
+    §227
 Citations:
   The specific difference of analytic cognition is already established by the fact that, since it is the first premise of the whole syllogism, mediation does not as yet belong to it; analytic cognition is rather the immediate communication of the concept, a communication that does not as yet contain otherness and in which activity divests itself of its negativity.
     — The Science of Logic, The idea of the true › Analytic cognition (tr. di Giovanni)
@@ -46,3 +48,7 @@ Citations:
     — The Science of Logic, The idea of the true › Analytic cognition (tr. di Giovanni)
     DE: Das analytische Erkennen hat daher überhaupt diese Identität zu seinem Prinzip, und der Übergang in Anderes, die Verknüpfung Verschiedener ist aus ihm selbst, aus seiner Tätigkeit ausgeschlossen.
     — Wissenschaft der Logik II, Werke 6, S. 502
+  At first, cognition is analytic; the object assumes for it the shape of something isolated, and the activity of analytical cognition is directed toward tracing the singular that lies before it back to a univer-
+    — Encyclopedia §227, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Erkennen ist zunächst analytisch; das Objekt hat für dasselbe die Gestalt der Vereinzelung, und die Tätigkeit des analytischen Erkennens ist darauf gerichtet, das demselben vorliegende Einzelne auf ein Allgemeines zurückzuführen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §227, Werke 8, S. 380

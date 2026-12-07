@@ -42,6 +42,8 @@ Def: The hypothetical judgement says that if A is, then B is, so that the being 
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment › The judgment of necessity › The hypothetical judgment
+  The Encyclopaedia Logic
+    §177
 Citations:
   What is posited in this judgment is the necessary connectedness of immediate determinacies, a connectedness which in the categorical judgment is not yet posited.
     — The Science of Logic, The judgment of necessity › The hypothetical judgment (tr. di Giovanni)
@@ -51,3 +53,7 @@ Citations:
     — The Science of Logic, The judgment of necessity › The hypothetical judgment (tr. di Giovanni)
     DE: … jenes Sein ist daher ebensosehr als bloße Möglichkeit; das hypothetische Urteil enthält nicht, daß A ist oder daß B ist, sondern nur, wenn eines ist, so ist das andere; nur der Zusammenhang der Extreme ist gesetzt als seiend, nicht sie selbst.
     — Wissenschaft der Logik II, Werke 6, S. 337
+  In the hypothetical judgment th determinacy of the content shows itself to be mediated, to be dependent upon another, and this, then, is precisely the relationship of cause and effect.
+    — Encyclopedia §177, Addition (tr. Geraets, Suchting and Harris)
+    DE: Im hypothetischen Urteil erscheint die Bestimmtheit des Inhalts als vermittelt, als von anderem abhängig, und dies ist dann eben das Verhältnis von Ursache und Wirkung.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §177, Werke 8, S. 329

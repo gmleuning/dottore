@@ -55,6 +55,8 @@ Def: Perception takes what exists for it as a universal, and its object is the t
 Texts:
   The Phenomenology of Spirit
     ¶¶111–131
+  The Encyclopaedia Logic
+    §38
 Citations:
   On the other hand, perception takes what, to perception, is the existent as universal.
     — The Phenomenology of Spirit ¶111 (tr. Pinkard)
@@ -68,3 +70,7 @@ Citations:
     — The Phenomenology of Spirit ¶118 (tr. Pinkard)
     DE: Es hat nämlich die Erfahrung über das Wahrnehmen gemacht, daß das Resultat und das Wahre desselben seine Auflösung oder die Reflexion in sich selbst aus dem Wahren ist.
     — Phänomenologie des Geistes, Werke 3, S. 98
+  But on the other side, this or that single perception is distinct from experience, and Empiricism elevates the content that belongs to perception, feeling, and intuition into the form of universal notions, principles, and laws, etc. This only happens, however, in the sense that these universal determinations (for instance, "force") are not supposed to have any more significance and validity on their own account than that which is taken from perception, and no justification save the connection that can be demonstrated in experience.
+    — Encyclopedia §38 (tr. Geraets, Suchting and Harris)
+    DE: Andernteils ist die einzelne Wahrnehmung von der Erfahrung unterschieden, und der Empirismus erhebt den der Wahrnehmung, dem Gefühl und der Anschauung angchörigen Inhalt in die Form allgemeiner Vorstellungen, Sätze und Gesetze usf. Dies geschieht jedoch nur in dem Sinne, daß diese allgemeinen Bestimmungen (z. B. Kraft) keine weitere Bedeutung und Gültigkeit für sich haben sollen als die aus der Wahrnehmung genommene, und kein als in der Erscheinung nachzuweisender Zusammenhang Berechtigung haben soll.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38, Werke 8, S. 107

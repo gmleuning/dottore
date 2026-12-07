@@ -34,6 +34,8 @@ Def: Objectivity is the concept that has sublated the mediation in its self-dete
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Objectivity
+  The Encyclopaedia Logic
+    §206
 Citations:
   At the present standpoint of our treatise, objectivity has the meaning first of all of the being in and for itself of the concept that has sublated the mediation posited in its self-determination, raising it to immediate self-reference.
     — The Science of Logic, Objectivity (tr. di Giovanni)
@@ -43,3 +45,7 @@ Citations:
     — The Science of Logic, Objectivity (tr. di Giovanni)
     DE: … diese wesentliche Einheit der Objekte ist eben damit als unterschieden von ihrer Selbständigkeit gesetzt, sie ist der subjektive Begriff, aber gesetzt als an und für sich selbst bezogen auf die Objektivität, als Zweck, - die Teleologie.
     — Wissenschaft der Logik II, Werke 6, S. 409
+  For it determines that the subjectivity of the Concept, presupposed as confronting the objectivity, is something-deficient, in comparison with the totality that is con-eluded within itself; and it thereby turns itself outwards at once.
+    — Encyclopedia §206, Addition (tr. Geraets, Suchting and Harris)
+    DE: … - und an ihr selbst zugleich die Rückkehr in sich ist, indem sie die gegen die Objektivität vorausgesetzte Subjektivität des Begriffes in Vergleichung mit der in sich zusammengeschlossenen Totalität als ein Mangelhaftes bestimmt und sich damit zugleich nach außen kehrt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §206, Werke 8, S. 363

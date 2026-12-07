@@ -46,6 +46,9 @@ Def: Quality is determinateness taken by itself as existing immediately: totally
 Texts:
   The Science of Logic
     The Doctrine of Being › Existence › Existence as such › Quality
+  The Encyclopaedia Logic
+    §90
+  Aesthetics
 Citations:
   Determinateness thus isolated by itself, as existent determinateness, is quality – something totally simple, immediate.
     — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
@@ -55,3 +58,11 @@ Citations:
     — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
     DE: Die Qualität, so daß sie unterschieden als seiende gelte, ist die Realität; sie als mit einer Verneinung behaftet, Negation überhaupt, [ist] gleichfalls eine Qualität, aber die für einen Mangel gilt, sich weiterhin als Grenze, Schranke bestimmt. Beide sind ein Dasein; aber in der Realität als Qualität mit dem Akzente, eine seiende zu sein, ist es versteckt, daß sie die Bestimmtheit, also auch die Negation enthält; die Realität gilt daher nur als etwas Positives, aus welchem Verneinung, Beschränktheit, Mangel ausgeschlossen sei. Die Negation als bloßer Mangel genommen wäre, was Nichts ist; aber sie ist ein Dasein, eine Qualität, nur mit einem Nichtsein bestimmt.
     — Wissenschaft der Logik I, Werke 5, S. 118
+  Of course, quantity is likewise [a] determinacy of being, though it is a determinacy that is not immediately identical with being, but rather one that is indifferent with respect to being and external to it.-Something is what it is by virtue of its quality, and if it loses its quality it ceases to be what it is.
+    — Encyclopedia §90, Addition (tr. Geraets, Suchting and Harris)
+    DE: … im Unterschied von der demnächst zu betrachtenden Quantität, welche zwar gleichfalls Bestimmtheit des Seins, jedoch nicht mehr mit demselben unmittelbar identische, sondern gegen das Sein gleichgültige, demselben äußerliche Bestimmtheit ist. - Etwas ist durch seine Qualität das, was es ist, und indem es seine Qualität verliert, so hört es damit auf, das zu sein, was es ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §90, Werke 8, S. 195
+  For the characteristic which is posited externally and is not purely immanent, is a quantitative one, whereas quality makes a specific thing what it is, so that with the alteration of its qualitative character it becomes a totally different thing.
+    — Aesthetics (tr. Knox)
+    DE: Denn die als äußerlich gesetzte, nicht schlechthin immanente Bestimmtheit ist überhaupt die quantitative, wogegen die Qualität eine bestimmte Sache zu dem macht, was sie ist, so daß sie mit der Änderung ihrer qualitativen Bestimmtheit eine ganz andere Sache wird.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 177

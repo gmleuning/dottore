@@ -46,6 +46,8 @@ Def: The syllogism is the restoration of the concept within judgement, and so th
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism
+  The Encyclopaedia Logic
+    §180
 Citations:
   The syllogism is the result of the restoration of the concept in the judgment, and consequently the unity and the truth of the two.
     — The Science of Logic, The syllogism (tr. di Giovanni)
@@ -55,3 +57,7 @@ Citations:
     — The Science of Logic, The syllogism (tr. di Giovanni)
     DE: Der Sdiluß ist daher nicht nur vernünftig, sondern alles Vernünftige ist ein Schluß.
     — Wissenschaft der Logik II, Werke 6, S. 351
+  Like the Concept and the judgment, the syllogism also is usually considered only as a form of our subjective thinking, and it is said therefore that the syllogism is the grounding of the judgment.
+    — Encyclopedia §180, Addition (tr. Geraets, Suchting and Harris)
+    DE: Wie der Begriff und das Urteil, so pflegt auch der Schluß bloß als eine Form unseres subjektiven Denkens betrachtet zu werden, und es heißt demgemäß, der Schluß sei die Begründung des Urteils.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §180, Werke 8, S. 332

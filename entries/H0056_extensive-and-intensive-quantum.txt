@@ -32,6 +32,8 @@ Def: Extensive and intensive quantum are the two determinations of the quantitat
 Texts:
   The Science of Logic
     The Doctrine of Being › Quantum › Extensive and intensive quantum
+  The Philosophy of Nature
+    §293
 Citations:
   Extensive and intensive magnitudes are determinacies of the quantitative limit itself, whereas quantum is identical with its limit
     — The Science of Logic, Quantum › Extensive and intensive quantum (tr. di Giovanni)
@@ -41,3 +43,7 @@ Citations:
     — The Science of Logic, Quantum › Extensive and intensive quantum (tr. di Giovanni)
     DE: Extensive und intensive Größe sind also eine und dieselbe Bestimmtheit des Quantums; sie sind nur dadurch unterschieden, daß die eine die Anzahl als innerhalb ihrer, die andere dasselbe, die Anzahl als außer ihr hat.
     — Wissenschaft der Logik I, Werke 5, S. 254
+  The determination of an intensive quantum would, at least, be just as correct as that of an extensive quantum, to which latter category the usual theory of density above-mentioned is restricted.
+    — Encyclopedia §293 (tr. Miller)
+    DE: - Wenigstens hätte die Bestimmung des intensiven Quantums so viel Recht als die des extensiven, auf welche letztere Kategorie sich jene gewöhnliche Vorstellung der Dichtigkeit beschränkt.
+    — Enzyklopädie II: Die Naturphilosophie, §293, Werke 9, S. 160

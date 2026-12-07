@@ -64,6 +64,8 @@ Def: The means is the object determined by the purpose in the first, external ne
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Teleology › The means
+  The Encyclopaedia Logic
+    §58
 Citations:
   Through a means the purpose unites with objectivity and in objectivity unites with itself. This means is the middle term of the syllogism.
     — The Science of Logic, Teleology › The means (tr. di Giovanni)
@@ -73,3 +75,7 @@ Citations:
     — The Science of Logic, Teleology › The means (tr. di Giovanni)
     DE: Begriff und Objektivität sind daher im Mittel nur äußerlich verbunden; es ist insofern ein bloß mechanisches Objekt.
     — Wissenschaft der Logik II, Werke 6, S. 449
+  The relationship between end sb and means, between subjectivity and objectivity, as determined by the understanding, is sublated in an idea of this kind; but all the same (and in contradiction to this) the purpose is again explained as a cause that exists and is active only as representation, i. e., as something-subjective; and hence the purposive determination, too, is declared to be a principle of judging that belongs only to our understanding. 73
+    — Encyclopedia §58 (tr. Geraets, Suchting and Harris)
+    DE: Wenn nun gleich in solcher Idee das Verstandesverhältnis von Zweck und Mittel, von Subjektivität und Objektivität aufgehoben ist, so wird nun doch wieder im Widerspruch hiermit der Zweck für eine Ursache erklärt, welche nur als Vorstellung, d. h. als ein Subjektives existiere und tätig sei, - hiermit denn auch die Zweckbestimmung nur für ein unserem Verstände angehöriges Prinzip der Beurteilung erklärt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §58, Werke 8, S. 141
