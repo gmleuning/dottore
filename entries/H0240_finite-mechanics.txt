@@ -46,6 +46,7 @@ Def: Finite mechanics treats matter and motion as external to each other. Matter
 Texts:
   The Philosophy of Nature
     §§262–268
+    §264
 Citations:
   Matter is inseparably both and is the negative unity of these two moments, singularity.
     — Encyclopedia §262 (tr. Miller)
@@ -53,3 +54,7 @@ Citations:
     — Enzyklopädie II: Die Naturphilosophie, §262, Werke 9, S. 60
   Besides, only heavy matter is that totality and real existence in which attraction and repulsion can occur
     — Encyclopedia §262, Remark (tr. Miller)
+  In finite mechanics, both kinds of rest and motion are placed on the same level.
+    — Encyclopedia §264, Addition (tr. Miller)
+    DE: In der endlichen Mechanik werden beide Arten von Ruhe und Bewegung auf gleiche Stufe gestellt.
+    — Enzyklopädie II: Die Naturphilosophie, §264 Zusatz, Werke 9, S. 73

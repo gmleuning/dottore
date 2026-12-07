@@ -38,12 +38,14 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › Chemism
   The Encyclopaedia Logic
+    §193
     §200
     §202
     §203
   Nuremberg and Heidelberg Writings
   The Philosophy of Nature
     §322
+  The Philosophical Propaedeutic
 Citations:
   In objectivity as a whole chemism constitutes the moment of judgment, of the difference that has become objective, and of process.
     — The Science of Logic, Chemism (tr. di Giovanni)
@@ -59,3 +61,9 @@ Citations:
     — Enzyklopädie I: Die Wissenschaft der Logik, §200, Werke 8, S. 357
   Im Chemismus sind die sich zueinander verhaltenden Materien zwar durch ihren Begriff aufeinander bezogen (chemische Verwandtschaft) und enthalten somit an sich ihr Produkt, welches nicht schon durch das vorher Vorhandene, ihm Gleiche sich erzeugt.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 32
+  In chemism, by contrast, the object proves to be essentially differentiated, so that the objects are what they are only through their relation to one another, and their difference constitutes their quality.
+    — Encyclopedia §193, Addition (tr. Geraets, Suchting and Harris)
+    DE: Dasselbe enthält zwar den Unterschied, allein die Verschiedenen verhalten sich als gleichgültig gegeneinander, und ihre Verbindung ist ihnen nur äußerlich. Im Chemismus erweist sich das Objekt dagegen als wesentlich different, dergestalt, daß die Objekte das, was sie sind, nur durch ihre Beziehung aufeinander sind und die Differenz ihre Qualität ausmacht.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §193 Zusatz, Werke 8, S. 352
+  In Chemism two related materials are indeed oppositionally expressed [aufeinander bezogen] through their Concept (chemical affinity) and therefore contain in princip I e [an sich ] their Product which is not already produced by what is previously to hand and equivalent to' it.
+    — The Philosophical Propaedeutic (tr. Miller)

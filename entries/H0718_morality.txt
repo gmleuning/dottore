@@ -30,12 +30,15 @@ Def: Morality is the standpoint of the will that is infinite not only in itself 
 Texts:
   The Philosophy of Right
     §§105–141
+    §106
     §273
   The Phenomenology of Spirit
+    ¶622
     ¶626
     ¶627
     ¶630
   Lectures on the History of Philosophy
+  The Philosophical Propaedeutic
 Citations:
   The standpoint of morality is the standpoint of the will which is infinite not merely in itself but for itself
     — The Philosophy of Right §105 (tr. Knox, rev. Houlgate)
@@ -51,3 +54,13 @@ Citations:
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: … Absicht; die subjektive Seite, meine Meinung von dem Guten ist hier das Überwiegende. Moral heißt, daß das Subjekt aus sich in seiner Freiheit die Bestimmungen des Guten, Sittlichen, Rechtlichen setzt und, indem es diese Bestimmungen aus sich setzt, diese Bestimmung des Aussichsetzens auch aufhebt, so daß sie ewig, an und für sich seiend sind. Die Sittlichkeit als solche besteht mehr in dem, daß das an und für sich Gute gewußt und getan wurde.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 444–445
+  Morality is the in-itself; for morality to come about, the final end of the world cannot be realized, but rather, moral consciousness must be for itself, and it must find that it confronts a nature which is opposed to it.
+    — The Phenomenology of Spirit ¶622 (tr. Pinkard)
+    DE: Die Moralität ist das Ansich; daß sie statthabe, kann der Endzweck der Welt nicht ausgeführt sein, sondern das moralische Bewußtsein muß für sich sein und eine ihm entgegengesetzte Natur vorfinden. Aber es an ihm selbst muß vollendet sein.
+    — Phänomenologie des Geistes, Werke 3, S. 456–457
+  In morality, it is the distinctive interest of the human being which comes into question, and the high value of this interest consists precisely in the fact that the human being knows himself as absolute and determines himself.
+    — The Philosophy of Right §106, Addition (tr. Nisbet)
+    DE: In der Moralität ist es das eigentümliche Interesse des Menschen, das in Frage kommt, und dies ist eben der hohe Wert desselben, daß dieser sich selbst als absolut weiß und sich bestimmt.
+    — Grundlinien der Philosophie des Rechts, §106 Zusatz, Werke 7, S. 206
+  Morality has, also, the particular existence or well-being of man for its object and demands not only that man be left in his abstract freedom but that his happiness be promoted.
+    — The Philosophical Propaedeutic (tr. Miller)
