@@ -35,5 +35,9 @@ Texts:
 Citations:
   Taken in its full import, the categorical syllogism is the first syllogism of necessity, one in which a subject is conjoined with a predicate through its substance.
     — The Science of Logic, The syllogism of necessity › The categorical syllogism (tr. di Giovanni)
+    DE: Der kategorische Schluß ist nach seiner gehaltvollen Bedeutung der erste Schluß der Notwendigkeit, worin ein Subjekt mit einem Prädikat durch seine Substanz zusammengeschlossen ist.
+    — Wissenschaft der Logik II, Werke 6, S. 392
   But since the middle term is the essential nature of the singular and not just one or other of its determinacies or properties, and likewise the extreme of universality is not any abstract universal, nor just any singular quality either, but is rather the universal determinateness of the genus, its specific difference, we no longer have the contingency of a subject being conjoined with just any quality through just any middle term.
     — The Science of Logic, The syllogism of necessity › The categorical syllogism (tr. di Giovanni)
+    DE: Da aber die Mitte die wesentliche Natur des Einzelnen, nicht irgendeine der Bestimmtheiten oder Eigenschaften desselben ist und ebenso das Extrem der Allgemeinheit nicht irgendein abstraktes Allgemeines, auch wieder nur eine einzelne Qualität, sondern die allgemeine Bestimmtheit, das Spezifische des Unterschiedes der Gattung ist, so fällt die Zufälligkeit weg, daß das Subjekt nur durch irgendeinen Medius Terminus mit irgendeiner Qualität zusammengeschlossen wäre. - Indem somit auch die Beziehungen der Extreme auf die Mitte nicht diejenige äußerliche Unmittelbarkeit haben wie im Schlüsse des Daseins, so tritt die Forderung des Beweises nicht in dem Sinne ein, der dort stattfand und zum unendlichen Progresse führte.
+    — Wissenschaft der Logik II, Werke 6, S. 393
