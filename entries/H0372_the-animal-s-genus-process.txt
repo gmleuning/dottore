@@ -44,6 +44,7 @@ Def: The genus is at first implicitly one with the individual, but it divides it
 Texts:
   The Philosophy of Nature
     §§367–376
+  The Science of Logic
 Citations:
   In this process of the genus, the merely natural being only perishes, for, as such, it does not transcend the natural.
     — Encyclopedia §367 (tr. Miller)
@@ -53,3 +54,7 @@ Citations:
     — Encyclopedia §367, Addition (tr. Miller)
     DE: Der Gattungsprozeß hat so wiederum drei Formen. Das Erste ist das Geschlechtsverhältnis: das Hervorbringen des Geschlechts ist das Erzeugen von Individuen durch den Tod anderer Individuen desselben Geschlechts; nachdem das Individuum sich als ein anderes reproduziert hat, stirbt es ab. Zweitens besondert sich die Gattung, teilt sich in ihre Arten ein, und diese Arten sind, als Individuen gegen andere Individuen sich verhaltend, zugleich gegenseitig die unorganische Natur als Gattung gegen die Individualität, - der gewaltsame Tod. Das Dritte ist das Verhältnis des Individuums zu sich selbst als Gattung innerhalb einer Subjektivität, teils als transitorisches Mißverhältnis in der Krankheit, teils endend damit, daß die Gattung als solche sich erhält, indem das Individuum in die Existenz als Allgemeines übergeht, was der natürliche Tod ist. a.
     — Enzyklopädie II: Die Naturphilosophie, §367 Zusatz, Werke 9, S. 499
+  Third, consequently life is the genus-process, the process of sublating its singularization and relating itself to its objective existence as to itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Leben ist daher drittens der Prozeß der Gattung, seine Vereinzelung aufzuheben und sich zu seinem objektiven Dasein als zu sich selbst zu verhalten.
+    — Wissenschaft der Logik II, Werke 6, S. 473

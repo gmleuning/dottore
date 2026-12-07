@@ -46,7 +46,10 @@ Phr:
 Def: Impact is the contact of an inert body set in motion with another, with which it momentarily forms one body, motion being communicated, while each resists the other as an immediate unit. This being-for-self against the other, fixed by mass, is relative weight, which with velocity makes up a single quantity of motion in which each can stand for the other.
 Texts:
   The Philosophy of Nature
+    §264
     §§265–266
+  The Encyclopaedia Logic
+    §193
 Citations:
   The inert body externally set in motion—hence a finite motion—and so connected with another body, momentarily constitutes with this other, one body, for they are only quantitatively distinguished masses. In this way, there is a single motion of both bodies (communication of motion).
     — Encyclopedia §265 (tr. Miller)
@@ -56,3 +59,7 @@ Citations:
     — Encyclopedia §265 (tr. Miller)
     DE: … welches als die reale Bestimmtheit mit der ideellen, der quantitativen Bestimmtheit der Bewegung, der Geschwindigkeit, eine Bestimmtheit (quantitas motus) ausmacht, innerhalb deren jene beiden gegenseitig die Stellen voneinander vertreten können (vgl. § 261 Anm.).
     — Enzyklopädie II: Die Naturphilosophie, §265, Werke 9, S. 66
+  Just as pressure and impact are mechanical relationships, so we have mechanical knowledge, too: we know things by rote, inasmuch as the words remain without meaning for us and are external to sense, representation, and thought; the words are in like manner external to themselves: they form a meaningless sequence.
+    — Encyclopedia §193, Addition (tr. Geraets, Suchting and Harris)
+    DE: Wie Druck und Stoß mechanische Verhältnisse sind, so wissen wir auch mechanisch, auswendig, insofern die Worte ohne Sinn: für uns sind und dem Sinne, Vorstellen, Denken äußerlich bleiben; sie sind sich selbst ebenso äußerlich, eine sinnlose Aufeinanderfolge.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §193 Zusatz, Werke 8, S. 352

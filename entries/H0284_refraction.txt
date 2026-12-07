@@ -41,6 +41,8 @@ Def: Refraction concerns the first determinateness of the transparent medium, sp
 Texts:
   The Philosophy of Nature
     §§318–319
+    §318
+    §319
 Citations:
   The volume of water with the image in it is thus seen in the transparent air as if the same volume of air in which the volume of water is placed had the greater specific gravity, that of water, i.e. as if the volume of air were contracted into a correspondingly smaller space—so-called refraction.
     — Encyclopedia §318 (tr. Miller)
@@ -50,3 +52,11 @@ Citations:
     — Encyclopedia §318, Remark (tr. Miller)
     DE: Der Ausdruck Brechung des Lichts ist zunächst ein sinnlicher und insofern richtiger Ausdruck, als man ζ. B. einen ins Wasser gehaltenen Stab bekanntlich gebrochen sieht …
     — Enzyklopädie II: Die Naturphilosophie, §318 Anmerkung, Werke 9, S. 230
+  But in general, the action of the p rism consists (a:) in the displacement of the whole image, a displacement determined by the nature of the medium; but (β) the shape of the prism is also a determining factor: and in this fact we must see the reason for the size of the image, for the prismatic shape is just this, that the image fixed by re fraction suffers a further displacement within itself; and it is this 'within-self' which is the real point of interest here.
+    — Encyclopedia §319, Addition (tr. Miller)
+    DE: Aber ßß) auch die Gestalt des Prismas ist ein Bestimmendes, und darin ist wohl die Größe des Bildes zu sehen, indem die prismatische Gestalt eben dieses ist, daß das Bild, durch Brechung fixiert, weiter in sich selbst verrückt wird; und auf dieses Insich kommt es hierbei eigentlicher an.
+    — Enzyklopädie II: Die Naturphilosophie, §319 Zusatz, Werke 9, S. 258
+  Refractive power depends on the specific gravity of media, which varies from case to case; on the whole, media with greater specific gravity have greater refractive power.
+    — Encyclopedia §318, Addition (tr. Miller)
+    DE: Die Stärke der Refraktion hängt ab von der spezifischen Schwere der Medien, die verschieden ist; es ist im ganzen der Fall, daß die Medien von größerer spezifischer Schwere auch eine größere Brechung hervorbringen.
+    — Enzyklopädie II: Die Naturphilosophie, §318 Zusatz, Werke 9, S. 238

@@ -50,6 +50,7 @@ Def: The genus, universal in itself, particularizes itself into species. One ani
 Texts:
   The Philosophy of Nature
     §370
+  The Science of Logic
 Citations:
   The genus, in its implicit universality, particularizes itself at first simply into species.
     — Encyclopedia §370 (tr. Miller)
@@ -59,3 +60,7 @@ Citations:
     — Encyclopedia §370, Addition (tr. Miller)
     DE: Es gibt nur einen Typus des Tiers (§ 352 Zus.
     — Enzyklopädie II: Die Naturphilosophie, §370 Zusatz, Werke 9, S. 503
+  Hence the genus is the proximate genus of a species, for the latter possesses its specific difference in the essential determinateness of the genus, and the species have as such the determination differentiating them in the nature of the genus.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Gattung ist daher insofern die nächste einer Art, als diese ihre spezifische Unterscheidung an der wesentlichen Bestimmtheit jener und die Arten überhaupt ihre unterschiedene Bestimmung als Prinzip in der Natur der Gattung haben.
+    — Wissenschaft der Logik II, Werke 6, S. 341

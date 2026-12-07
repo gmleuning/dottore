@@ -43,6 +43,8 @@ Def: Something and other are first both existents, and each is equally an other:
 Texts:
   The Science of Logic
     The Doctrine of Being › Existence › Finitude › Something and an other
+  The Encyclopaedia Logic
+    §92
 Citations:
   Something and other are, first, both existents or something. Second, each is equally an other. It is indifferent which is named first, and just for this reason it is named something
     — The Science of Logic, Finitude › Something and an other (tr. di Giovanni)
@@ -56,3 +58,7 @@ Citations:
     — The Science of Logic, Finitude › Something and an other (tr. di Giovanni)
     DE: Sein-für-Anderes und Ansichsein machen die zwei Momente des Etwas aus.
     — Wissenschaft der Logik I, Werke 5, S. 128
+  The other, as opposed to the something, is itself a something and accordingly we call it "something else".
+    — Encyclopedia §92, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Andere, dem Etwas gegenüber, ist selbst ein Etwas, und wir sagen demgemäß: etwas Anderes …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §92 Zusatz, Werke 8, S. 198

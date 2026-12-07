@@ -33,6 +33,10 @@ Texts:
   The Philosophy of Mind
     §423
   The Science of Logic
+  The Phenomenology of Spirit
+    ¶55
+  The Philosophy of Nature
+    §354
 Citations:
   But in this way the inner distinction is what it is in truth, the distinction within itself, or the distinction which is no distinction.
     — Encyclopedia §423 (tr. Wallace and Miller, rev. Inwood)
@@ -46,3 +50,15 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Indem Kant jene Äußerlichkeit zwar insofern aufhebt, als er die Attraktion, die Beziehung der Materien aufeinander, insofern diese als voneinander getrennt angenommen werden, oder der Materie überhaupt in ihrem Außersichsein zu einer Kraß der Materie selbst macht, so bleiben jedoch auf der andern Seite seine beiden Grundkräfte, innerhalb der Materie, äußerliche und für sich selbständige gegeneinander.
     — Wissenschaft der Logik I, Werke 5, S. 204
+  However, that it has its otherness in itself and that it is self-moving are contained in that simplicity of thinking itself, for this is the self-moving and self-distinguishing thought, the thought which is its own inwardness, which is the pure concept.
+    — The Phenomenology of Spirit ¶55 (tr. Pinkard)
+    DE: Die Bestimmtheit scheint zuerst es nur dadurch zu sein, daß sie sich auf Anderes bezieht, und ihre Bewegung [scheint] ihr durch eine fremde Gewalt angetan zu werden; aber daß sie ihr Anderssein selbst an ihr hat und Selbstbewegung ist, dies ist eben in jener Einfachheit des Denkens selbst enthalten; denn diese ist der sich selbst bewegende und unterscheidende Gedanke und die eigene Innerlichkeit, der reine Begriff.
+    — Phänomenologie des Geistes, Werke 3, S. 54
+  There is nothing incomprehensible or unknowable about this self-movement unless we mean by 'comprehension' that something else, the cause, is assigned by which the movement is effected.
+    — Encyclopedia §354, Addition (tr. Miller)
+    DE: Diese Selbstbewegung ist nichts Unbegreifliches, Unbekanntes, außer wenn Begreifen in dem Sinne genommen wird, daß etwas anderes, die Ursache aufgezeigt werde, von der es bewirkt wird.
+    — Enzyklopädie II: Die Naturphilosophie, §354 Zusatz, Werke 9, S. 450
+  The movement, as forward movement, turns immediately around into itself and so is only self-movement – a movement which comes from itself in so far as positing reflection is presupposing reflection, yet, as presupposing reflection, is simply positing reflection.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Bewegung wendet sich als Fortgehen unmittelbar in ihr selbst um und ist nur so Selbstbewegung - Bewegung, die aus sich kommt, insofern die setzende Reflexion voraussetzende, aber als voraussetzende Reflexion schlechthin setzende ist.
+    — Wissenschaft der Logik II, Werke 6, S. 29

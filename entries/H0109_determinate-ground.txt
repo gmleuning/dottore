@@ -31,6 +31,7 @@ Def: Determinate ground is ground that has a content. A content, indifferent to 
 Texts:
   The Science of Logic
     The Doctrine of Essence › Ground › Determinate ground
+  Nürnberger und Heidelberger Schriften
 Citations:
   The ground has a determinate content. For the form, as we have seen, the determinateness of content is the substrate, the simple immediate as against the mediation of form.
     — The Science of Logic, Ground › Determinate ground (tr. di Giovanni)
@@ -40,3 +41,5 @@ Citations:
     — The Science of Logic, Ground › Determinate ground (tr. di Giovanni)
     DE: Das Negative als an jener gleichgültigen Grundlage Ist die unmittelbare Bestimmtheit derselben, wodurch der Grund einen bestimmten Inhalt hat.
     — Wissenschaft der Logik II, Werke 6, S. 97
+  Ein Dasein, insofern es zugleich an sich ein anderes enthält, ist der Grund dieses anderen Daseins; da nun jedes Dasein etwas Bestimmtes ist, so ist es auf ein anderes bezogen und an sich in diesem anderen enthalten; es folgt daher das Gesetz: Was ist, da es ein wesentlich Bestimmtes und Entgegengesetztes ist, hat seinen zureichenden Grund.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 131

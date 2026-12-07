@@ -37,7 +37,11 @@ Phr:
 Def: Fish are the least perfect of the true classes of vertebrates. Water is their natural element, as their whole structure shows, restricting their articulation and forcing it inward; their blood is hardly warmer than their element. Breathing through gills, without trachea or larynx, they abandon their young and attain no feeling of unity with them.
 Texts:
   The Philosophy of Nature
+    §341
+    §351
     §370
+  The Phenomenology of Spirit
+    ¶255
 Citations:
   The natural element of fishes is water, as their whole structure shows; articulation is restricted by the element and accordingly is forced inwards.
     — Encyclopedia §370, Addition (tr. Miller)
@@ -47,3 +51,7 @@ Citations:
     — Encyclopedia §370, Addition (tr. Miller)
     DE: Fische und andere Tiere stoßen ihre Jungen geradezu ab, ihre Erzeugnisse gehen sie sogleich ganz und gar nichts mehr an …
     — Enzyklopädie II: Die Naturphilosophie, §370 Zusatz, Werke 9, S. 512
+  Yet such laws, such as those that state that animals which belong to the air have the constitution of birds, that those which belong to water have the constitution of fish, and that animals in northerly latitudes have thick coats of fur, and so forth, all directly point to a poverty which does not correspond to the diversity of the organic.
+    — The Phenomenology of Spirit ¶255 (tr. Pinkard)
+    DE: Allein solche Gesetze, daß die Tiere, welche der Luft angehören, von der Beschaffenheit der Vögel, welche dem Wasser, von der Beschaffenheit der Fische sind, nordische Tiere ein dickbehaartes Fell haben usf., zeigen sogleich eine Armut, welche der organischen Mannigfaltigkeit nicht entspricht.
+    — Phänomenologie des Geistes, Werke 3, S. 197

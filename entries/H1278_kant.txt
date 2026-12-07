@@ -32,6 +32,11 @@ Def: Kant holds that cause and effect and the other categories are intrinsically
 Texts:
   Lectures on the History of Philosophy
     Modern Philosophy › Immanuel Kant
+  The Encyclopaedia Logic
+    §40
+    §45
+    §95
+  The Science of Logic
 Citations:
   Kant poses the philosophical question therefore in this way: How are synthetic judgments a priori possible?
     — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Immanuel Kant (tr. Brown)
@@ -41,3 +46,11 @@ Citations:
     — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Immanuel Kant (tr. Brown)
     DE: Einerseits sind Gefühlsbestimmungen, die mit unseren Organen zusammenhängen, andererseits Denkbestimmungen, die in meinem Ich liegen; so sind es nur Erscheinungen, die wir erkennen und bestimmen.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 351 (Parallelstelle)
+  Thus Kant's assertion is that the thought-determinations have their source in the Ego, and that the Ego therefore furnishes the determinations of universality and necessity.-If we consider what we have before us to begin with, we find that, in general terms, it is a manifold; the categories, then, are simple terms with respect to which this manifold is related.
+    — Encyclopedia §40, Addition (tr. Geraets, Suchting and Harris)
+    DE: Zusatz i. Kants Behauptung also ist, daß die Denkbestimmungen ihre Quelle im Ich haben und daß demnach Ich die Bestimmungen der Allgemeinheit und Notwendigkeit gibt. — Betrachten wir, was wir zunächst vor uns haben, so ist es überhaupt ein Mannigfaltiges; die Kategorien sind dann Einfachheiten, auf welche dieses Mannigfaltige sich bezieht.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §40, Werke 8, S. 117
+  We cited earlier from Kant’s deduction of the categories to the effect that, according to it, the object in which the manifold of intuition is unified is this unity only by virtue of the unity of self-consciousness. The objectivity of thought is here, therefore, specifically defined: it is an identity of concept and thing which is the truth.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Es ist vorhin aus der Kantischen Deduktion der Kategorien angeführt worden, daß nach derselben das Objekt, als in welchem das Mannigfaltige der Anschauung vereinigt ist, nur diese Einheit ist durch die Einheit des Selbstbewußtseins. Die Objektivität des Denkens ist also hier bestimmt ausgesprochen, eine Identität des Begriffs und des Dinges, welche die Wahrheit ist.
+    — Wissenschaft der Logik II, Werke 6, S. 262

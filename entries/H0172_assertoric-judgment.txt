@@ -42,6 +42,8 @@ Def: The assertoric judgement is the judgement of the concept in its immediacy: 
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment › The judgment of the concept › The assertoric judgment
+  The Encyclopaedia Logic
+    §180
 Citations:
   The subject is a concrete singular in general, and the predicate expresses this same singular as the connection of its actuality, its determinateness or constitution, to its concept.
     — The Science of Logic, The judgment of the concept › The assertoric judgment (tr. di Giovanni)
@@ -51,3 +53,7 @@ Citations:
     — The Science of Logic, The judgment of the concept › The assertoric judgment (tr. di Giovanni)
     DE: Das Urteil ist darum nur erst assertorisch', seine Bewährung ist eine subjektive Versicherung. Daß etwas gut oder schlecht, richtig, passend oder nicht usf. ist, hat seinen Zusammenhang in einem äußeren Dritten.
     — Wissenschaft der Logik II, Werke 6, S. 346
+  In its initially immediate subject the assertoric judgment does not contain the relation of the particular and the universal that is expressed in the predicate.
+    — Encyclopedia §180 (tr. Geraets, Suchting and Harris)
+    DE: Das assertorische Urteil enthält an seinem zunächst unmittelbaren Subjekte nicht die Beziehung des Besonderen und Allgemeinen, welche im Prädikat ausgedrückt ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §178, Werke 8, S. 330

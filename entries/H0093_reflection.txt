@@ -48,6 +48,13 @@ Def: Reflection is shine taken back from its immediacy: the movement of becoming
 Texts:
   The Science of Logic
     The Doctrine of Essence › Shine › Reflection
+  The Difference Between Fichte's and Schelling's System of Philosophy
+  The Encyclopaedia Logic
+    §112
+    §126
+  The Philosophical Propaedeutic
+  The Phenomenology of Spirit
+    ¶510
 Citations:
   In essence, therefore, the becoming, the reflective movement of essence, is the movement from nothing to nothing and thereby back to itself.
     — The Science of Logic, Shine › Reflection (tr. di Giovanni)
@@ -57,3 +64,15 @@ Citations:
     — The Science of Logic, Shine › Reflection (tr. di Giovanni)
     DE: Sie.ist erstlich setzende Reflexion; sie macht zweitens den Anfang von dem vorausgesetzten Unmittelbaren und ist so äußerliche Reflexion.
     — Wissenschaft der Logik II, Werke 6, S. 26
+  On the other hand, if reflection asserts that it itself and one of its opposites is the Absolute and if it holds fast to the relation of causality, then the transcendental viewpoint and Reason have succumbed to mere reflection and to the intellect; the intellect has succeeded in fixing the rational as an absolute opposite in the form of an Idea.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Wenn sie aber sich und eins ihrer Entgegengesetzten als das Absolute behauptet und am Kausalitätsverhältnisse festhält, so ist der transzendentale Gesichtspunkt und die Vernunft dem Standpunkt der bloßen Reflexion und dem Verstand unterlegen, dem es gelungen ist, das Vernünftige in der Form einer Idee als ein absolut Entgegengesetztes zu fixieren.
+    — Jenaer Schriften, Werke 2, S. 81
+  The term "reflection" is primarily used of light, when, propagated rectilinearly, it strikes a mirrored surface and is thrown back by it.
+    — Encyclopedia §112, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Ausdruck Reflexion wird zunächst vom Lichte gebraucht, insofern dasselbe in seinem geradlinigen Fortgange auf eine spiegelnde Fläche trifft und von dieser zurückgeworfen wird.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §112 Zusatz, Werke 8, S. 232
+  Reflection (in respect of light) consists in this, that the rays [of light] which, in-themselves, beam forth in straight lines are bent back from this direction.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die Reflexion des Lichts besteht darin, daß seine Strahlen, die für sich in gerader Linie sich fortpflanzen würden, von dieser Richtung abgelenkt werden. - Der Geist hat Reflexion.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 220

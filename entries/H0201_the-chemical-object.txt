@@ -33,6 +33,7 @@ Def: The chemical object differs from the mechanical in that its determinateness
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Chemism › The chemical object
+  Wissenschaft der Logik II
 Citations:
   Accordingly, a chemical object is not comprehensible from itself, and the being of one object is the being of another.
     — The Science of Logic, Chemism › The chemical object (tr. di Giovanni)
@@ -42,3 +43,5 @@ Citations:
     — The Science of Logic, Chemism › The chemical object (tr. di Giovanni)
     DE: Indem es auf diese Weise an sich der ganze Begriff ist, so hat es an ihm selbst die Notwendigkeit und den Trieb, sein entgegengesetztes, einseitiges Bestehen aufzuheben und sich zu dem realen Ganzen im Dasein zu machen, welches es seinem Begriffe nach ist.
     — Wissenschaft der Logik II, Werke 6, S. 429
+  Da er mit der Bestimmtheit und dem Gesetztsein schon beginnt und das chemische Objekt zugleich objektive Totalität ist, ist sein nächster Verlauf einfach und durch seine Voraussetzung vollkommen bestimmt.
+    — Wissenschaft der Logik II, Werke 6, S. 428

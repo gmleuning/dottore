@@ -43,6 +43,12 @@ Def: Determinateness, or quality, is the first section of the doctrine of being.
 Texts:
   The Science of Logic
     The Doctrine of Being › Determinateness (Quality)
+  Vorlesungen über die Philosophie der Religion I
+  The Encyclopaedia Logic
+    §83
+    §90
+  The Philosophy of Nature
+    §315
 Citations:
   Being is the indeterminate immediate; it is free of determinateness with respect to essence, just as it is still free of any determinateness that it can receive within itself.
     — The Science of Logic, Determinateness (Quality) (tr. di Giovanni)
@@ -52,3 +58,13 @@ Citations:
     — The Science of Logic, Determinateness (Quality) (tr. di Giovanni)
     DE: Dem Sein überhaupt tritt aber das bestimmte Sein als solches gegenüber; damit aber macht seine Unbestimmtheit selbst seine Qualität aus.
     — Wissenschaft der Logik I, Werke 5, S. 82
+  Endlich ist eine qualitative Bestimmung, eine Qualität überhaupt; das Endliche ist so, daß Qualität nur schlechthin Bestimmtheit ist, die unmittelbar identisch ist mit dem Sein, so daß, wenn die Qualität vergeht, auch das Etwas vergeht.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 308
+  Quality is, to begin with, the determinacy that is identical with being, in such a way that something ceases to be what it is if it loses its quality.
+    — Encyclopedia §83, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Qualität ist zunächst die mit dem Sein identische Bestimmtheit, dergestalt, daß etwas aufhört, das zu sein, was es ist, wenn es seine Qualität verliert.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §83 Zusatz, Werke 8, S. 182
+  Since the being which sustains quality is unequal to the negation, quality is consequently unequal within itself, and hence a transient moment which disappears in the other.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Weil das Sein, das die Qualität trägt, das der Negation ungleiche ist, so ist die Qualität in sich selbst ungleich, daher übergehendes, im Anderen verschwindendes Moment.
+    — Wissenschaft der Logik II, Werke 6, S. 34

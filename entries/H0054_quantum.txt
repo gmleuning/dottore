@@ -50,6 +50,11 @@ Def: Quantum is quantity with a determinateness or limit, whether as continuous 
 Texts:
   The Science of Logic
     The Doctrine of Being › Quantum
+  The Encyclopaedia Logic
+    §98
+    §102
+    §108
+  Nürnberger und Heidelberger Schriften
 Citations:
   Quantum, which in the first instance is quantity with a determinateness or limit in general, in its complete determinateness is number.
     — The Science of Logic, Quantum (tr. di Giovanni)
@@ -59,3 +64,13 @@ Citations:
     — The Science of Logic, Quantum (tr. di Giovanni)
     DE: Dies Eins ist also das Prinzip des Quantums, aber das Eins als der Quantität.
     — Wissenschaft der Logik I, Werke 5, S. 231
+  The limit is identical with the whole of the quantum itself; as multiple within itself it is extensive magnitude, but as determinacy that is simple within itself, it is intensive magnitude or degree.
+    — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Grenze ist mit dem Ganzen des Quantums selbst identisch; als in sieb vielfach ist sie die extensive\ aber als in sich einfache Bestimmtheit die intensive Größe oder der Grad.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 216
+  For although quantum itself is being indifferent to limit, the positive in itself and the negative in itself do also occur in it.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Sondern obzwar das Quantum selbst das gleichgültige begrenzte Sein ist, so kommt doch an ihm auch das an sich Positive und das an sich Negative vor.
+    — Wissenschaft der Logik II, Werke 6, S. 63
+  Über jedes Quantum kann hinausgegangen und eine andere Grenze gesetzt werden, welche ebensosehr keine immanente Grenze ist.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 17

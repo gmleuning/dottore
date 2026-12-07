@@ -31,6 +31,7 @@ Def: Logical and psychological laws are what observation finds when it turns fro
 Texts:
   The Phenomenology of Spirit
     ¶¶298–308
+  The Science of Logic
 Citations:
   While observation now turns back around into itself, and it directs itself to the actual concept as the free concept, it finds first of all the laws of thought.
     — The Phenomenology of Spirit ¶299 (tr. Pinkard)
@@ -44,3 +45,7 @@ Citations:
     — The Phenomenology of Spirit ¶298 (tr. Pinkard)
     DE: Die Beobachtung rindet diesen freien Begriff, dessen Allgemeinheit die entwickelte Einzelheit ebenso absolut in ihr selbst hat, nur in dem als Begriff existierenden Begriffe selbst oder in dem Selbstbewußtsein.
     — Phänomenologie des Geistes, Werke 3, S. 227
+  The laws of logic by themselves (extraneous elements aside, such as applied logic and the rest of the psychological and anthropological …
+    — The Science of Logic (tr. di Giovanni)
+    DE: … die angewandte Logik und [das] übrige psychologische und anthropologische Material weggerechnet) werden gewöhnlich außer dem Satze des Widerspruchs auf einige dürftige Sätze …
+    — Wissenschaft der Logik II, Werke 6, S. 267

@@ -41,6 +41,8 @@ Def: The limitation of quantity arises in discrete magnitude, which has the one 
 Texts:
   The Science of Logic
     The Doctrine of Being › Quantity › The limiting of quantity
+  The Encyclopaedia Logic
+    §102
 Citations:
   This limit, besides referring to the unity and being the moment of negation in it, is also, as one, self-referred; thus it is enclosing, encompassing limit.
     — The Science of Logic, Quantity › The limiting of quantity (tr. di Giovanni)
@@ -50,3 +52,7 @@ Citations:
     — The Science of Logic, Quantity › The limiting of quantity (tr. di Giovanni)
     DE: Die reale diskrete Quantität ist so eine Quantität oder Quantum, - die Quantität als ein Dasein und Etwas.
     — Wissenschaft der Logik I, Werke 5, S. 230
+  Hence, the distinction between continuous and discrete magnitude and extensive and intensive magnitude consists in this: that the former concerns quantity in general, whereas the latter concerns the limit or determinacy of quantity as such. Like continuous and discrete magnitude, extensive and intensive magnitude are not two species (each of which would contain a determinacy that would be lacking in the other); whatever has extensive magnitude has intensive magnitude as well, and vice versa.
+    — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Unterschied der kontinuierlichen und diskreten Größen von den extensiven und intensiven besteht darin, daß die ersteren auf die Quantität überhaupt gehen, diese aber auf die Grenze oder Bestimmtheit derselben als solcher. - Gleichfalls sind die extensive und intensive Größe auch nicht zwei Arten, deren jede eine Bestimmtheit enthielte, welche die andere nicht hätte; was extensive Größe ist, ist ebensosehr als intensive, und umgekehrt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 216

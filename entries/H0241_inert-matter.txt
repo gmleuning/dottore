@@ -38,6 +38,7 @@ Def: Inert matter is matter as simply universal and immediate, differing at firs
 Texts:
   The Philosophy of Nature
     §§263–264
+  The Science of Logic
 Citations:
   Matter fills space; this simply means that it is a real limit in space
     — Encyclopedia §263, Addition (tr. Miller)
@@ -47,3 +48,7 @@ Citations:
     — Encyclopedia §264, Remark (tr. Miller)
     DE: In dieser Bestimmung wird der Körper in der physikalischen Mechanik überhaupt genommen, so daß es Axiom derselben ist, daß der Körper schlechthin nur durch eine äußerliche Ursache in Bewegung als in einen Zustand und ebenso in Ruhe versetzt werde.
     — Enzyklopädie II: Die Naturphilosophie, §264 Anmerkung, Werke 9, S. 64
+  These are ways of representation, as Kant says, that would not make room for any other motive force except pressure and thrust, that is, except through influence from outside. This externality of cognition presupposes motion as always already externally present in matter; it does not occur to thought to grasp it as something internal, to conceive it as itself in matter, which for precisely that reason is assumed to be motionless and inert.
+    — The Science of Logic (tr. di Giovanni)
+    DE: … aufeinander zu etwas Äußerlichem macht, - die Vorstellungsweise, welche, wie Kant sagt, sonst keine bewegenden Kräfte als nur durch Druck und Stoß, also nur durch Einwirkung von außen einräumen will. Diese Äußerlichkeit des Erkennens setzt die Bewegung immer schon als [an] der Materie äußerlich vorhanden voraus und denkt nicht daran, sie als etwas Innerliches zu fassen und sie selbst in der Materie zu begreifen, welche eben damit für sich als bewegungslos und als träge angenommen wird.
+    — Wissenschaft der Logik I, Werke 5, S. 203–204

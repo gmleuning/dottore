@@ -32,6 +32,11 @@ Def: Leibniz stands in glaring contradiction to Spinoza's substantial unity, in 
 Texts:
   Lectures on the History of Philosophy
     Modern Philosophy › Gottfried Wilhelm Leibniz
+  The Science of Logic
+  The Encyclopaedia Logic
+    §193
+  The Philosophy of Mind
+    §389
 Citations:
   Over against this principle of absolute unity Leibniz made the absolute multiplicity of individual substances his principle—although this multiplicity is unified in God, the monad of monads.
     — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Gottfried Wilhelm Leibniz (tr. Brown)
@@ -41,3 +46,11 @@ Citations:
     — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Gottfried Wilhelm Leibniz (tr. Brown)
     DE: Diese Idealität in der Monade ist in ihr selbst ein Ganzes …
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 242 (Parallelstelle)
+  Leibniz ascribes to the monads a certain completeness in themselves, a kind of self-subsistence; they are created beings. – When their limitation is more closely examined, the result of Leibniz’s account is that the self manifestation which belongs to them is the totality of form.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Leibniz schreibt den Monaden eine gewisse Vollendung in sich zu, eine Art von Selbständigkeit; sie sind geschaffene Wesen. ~ Näher ihre Schranke betrachtet, so ergibt sich aus dieser Darstellung, daß die Manifestation ihrer selbst, die ihnen zukommt, die Totalität der Form ist.
+    — Wissenschaft der Logik II, Werke 6, S. 200
+  The definition: "The Absolu te is the object," is contained in its most determinate form in the Monad of Leibniz, which is supposed to be an object, but one which in-itself represents-and which is indeed-the totality of the representation of the world; in the simple unity of this Monad all distinction is [present] only as something-ideal, or as dependent.
+    — Encyclopedia §193 (tr. Geraets, Suchting and Harris)
+    DE: Die Definition »das Absolute ist das Objekt« ist am bestimmtesten in der Leibnizischen Monade enthalten, welche ein Objekt, aber an sich vorstellend, und zwar die Totalität der Weltvorstellung sein soll; in ihrer einfachen Einheit ist aller Unterschied nur als ein ideeller, unselbständiger.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §193, Werke 8, S. 350

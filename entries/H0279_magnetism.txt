@@ -42,7 +42,11 @@ Phr:
 Def: Magnetism is the principle of formation in its developed but still abstract determinateness: the point becomes a line whose form posits itself as opposed extremes, which exist only in the relation that is their middle term and point of indifference. The poles have an ideal, not mechanical, reality and are inseparable, so that the magnet naively exhibits the concept as syllogism.
 Texts:
   The Philosophy of Nature
+    §294
     §§312–314
+    §315
+    §322
+  The Science of Logic
 Citations:
   The point first becomes the line where the form posits itself as opposed extremes which, as moments, lack an existence of their own, but are held only in their relation which appears as their middle term and as the point of indifference in their opposition.
     — Encyclopedia §312 (tr. Miller)
@@ -52,3 +56,7 @@ Citations:
     — Encyclopedia §312, Remark (tr. Miller)
     DE: Die Pole sind die sinnlich existierenden Enden einer realen Linie (eines Stabes, oder auch in einem nach allen Dimensionen weiter ausgedehnten Körper); als Pole haben sie aber nicht die sinnliche, mechanische Realität, sondern eine ideelle; sie sind schlechthin untrennbar.
     — Enzyklopädie II: Die Naturphilosophie, §312 Anmerkung, Werke 9, S. 202
+  Just as in Leibniz’s above-mentioned fiction – that of a magnetic needle which, if it had consciousness, would see its northerly direction as a determination of its freedom – consciousness is thought only as a one-sided form indifferent to its determination and content, so is the ideality in the monads a form that remains external to their plurality.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Wie in dem oben angeführten Einfalle Leibnizens von der Magnetnadel, die, wenn sie ein Bewußtsein hätte, ihre Richtung nach Norden für eine Bestimmung ihrer Freiheit ansehen würde, das Bewußtsein nur als einseitige Form, welche gegen ihre Bestimmung und Inhalt gleichgültig sei, gedacht wird, so ist die Idealität in den Monaden eine der Vielheit äußerlich bleibende Form.
+    — Wissenschaft der Logik I, Werke 5, S. 181

@@ -6,6 +6,7 @@ R = [json.loads(l) for l in open('new.jsonl', encoding='utf-8')]
 PART = {'Zusatz': 'Zusatz', 'Anmerkung': 'Anmerkung'}
 moved = 0
 for r in R:
+    if not r.get('de'): continue
     v = emb.embed([r['en']])[0]; a0 = r['a']; vol = S[a0]['v']
     spans = [(a, a + n) for a in range(a0 - 8, a0 + 9) for n in range(3)
              if 0 <= a and a + n < len(S) and S[a]['v'] == vol and S[a + n]['v'] == vol]

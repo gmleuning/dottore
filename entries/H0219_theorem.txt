@@ -43,6 +43,8 @@ Def: The theorem is the properly synthetic element of synthetic cognition, prese
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The idea of cognition › The idea of the true › Synthetic cognition › The theorem
+  The Encyclopaedia Logic
+    §150
 Citations:
   Now according to the definition just given, the theorem is the properly synthetic element of a subject matter, because the relations of its determinacies are necessary, that is, are grounded in the inner identity of the concept.
     — The Science of Logic, Synthetic cognition › The theorem (tr. di Giovanni)
@@ -52,3 +54,7 @@ Citations:
     — The Science of Logic, Synthetic cognition › The theorem (tr. di Giovanni)
     DE: Die Synthesis, die im Lehrsatze enthalten ist, hat somit nicht mehr die Form des Begriffs zu ihrer Rechtfertigung; sie ist eine Verknüpfung als von Verschiedenen; die noch nicht damit gesetzte Einheit ist daher erst aufzuzeigen, das Beweisen wird also hier diesem Erkennen selbst notwendig.
     — Wissenschaft der Logik II, Werke 6, S. 527
+  The further treatment of the content then takes place according to the so-called mathematical method, which involves the initial setting-up of definitions and axioms, from which a series of theorems follow in sequence, the proof of which consists simply in deriving them in the manner of the understanding, from those unproven presuppositions.
+    — Encyclopedia §150, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die weitere Abhandlung des Inhalts erfolgt dann in der sogenannten mathematischen Methode, und es werden demgemäß zunächst Definitionen und Axiome aufgestellt, an welche sich Lehrsätze reihen, deren Beweis bloß in der verstandesmäßigen Zurückführung auf jene unbewiesenen Voraussetzungen besteht.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §150, Werke 8, S. 296

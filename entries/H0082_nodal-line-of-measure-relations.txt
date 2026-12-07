@@ -46,6 +46,8 @@ Def: A nodal line of measures is the series formed when one and the same substra
 Texts:
   The Science of Logic
     The Doctrine of Being › Measure › Real measure › Nodal lines of measure-relations
+  The Encyclopaedia Logic
+    §109
 Citations:
   But there comes a point in the quantitative alteration at which this quality alters and the quantum shows itself to be specifying, so that the altered quantitative relation is suddenly turned into a measure and thereby into a new quality, a new something.
     — The Science of Logic, Real measure › Nodal lines of measure-relations (tr. di Giovanni)
@@ -59,3 +61,7 @@ Citations:
     — The Science of Logic, Real measure › Nodal lines of measure-relations (tr. di Giovanni)
     DE: Man sucht sich gern durch die Allmählichkeit des Übergangs eine Veränderung hegreiflich zu machen; aber vielmehr ist die Allmählichkeit gerade die bloß gleichgültige Änderung, das Gegenteil der qualitativen, fn der Allmählichkeit ist vielmehr der Zusammenhang der beiden Realitäten - …
     — Wissenschaft der Logik I, Werke 5, S. 438
+  This process of measure, which proves to be alternately a mere alteration of quantity and an overturning of quantity into quality, can be visualised in the image of a knotted line. We find these knotted lines first in nature, in a variety of forms.
+    — Encyclopedia §109, Addition (tr. Geraets, Suchting and Harris)
+    DE: Man kann diesen Prozeß des Maßes, welcher sich abwechselnd als bloße Veränderung der Quantität und dann auch als ein Umschlagen der Quantität in Qualität erweist, unter dem Bilde einer Knotenlinie zur Anschauung bringen. Dergleichen Knotenlinien finden wir zunächst in der Natur unter mancherlei Formen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §109 Zusatz, Werke 8, S. 228

@@ -34,6 +34,9 @@ Def: The syllogism of existence is the syllogism in its immediate form, whose te
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism › The syllogism of existence
+  Lectures on the Philosophy of Religion
+  The Encyclopaedia Logic
+    §182
 Citations:
   The syllogism in its immediate form has for its moments the determinations of the concept as immediate.
     — The Science of Logic, The syllogism › The syllogism of existence (tr. di Giovanni)
@@ -43,3 +46,9 @@ Citations:
     — The Science of Logic, The syllogism › The syllogism of existence (tr. di Giovanni)
     DE: Die dialektische Bewegung des Schlusses des Daseins besteht nun darin, daß die Vermittlung, die den Schluß allein ausmacht, an seinen Momenten gesetzt werde. a.
     — Wissenschaft der Logik II, Werke 6, S. 355
+  We have here a syllogism: from one thing something else is inferred; from the way the world is constituted, we infer an activity, something that binds together the mutually extraneous existences, an activity that is their inner [side], their implicit potential, and which does not already reside immediately within them.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  The syllogism of there ness is merely a syllogism of the understanding, because singularity, particularity, and universality confront one another quite abstractly in it.
+    — Encyclopedia §182, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Schluß des Daseins ist bloßer Verstandesschluß, und zwar insofern, als hier die Einzelheit, die Besonderheit und die Allgemeinheit einander ganz abstrakt gegenüberstehen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §182 Zusatz, Werke 8, S. 335

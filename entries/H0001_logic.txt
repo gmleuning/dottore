@@ -50,6 +50,10 @@ Texts:
     Introduction
   The Encyclopaedia Logic
     §19
+  Nürnberger und Heidelberger Schriften
+  The Philosophy of Mind
+    §383
+    §467
 Citations:
   Logic, on the contrary, cannot presuppose any of these forms of reflection, these rules and laws of thinking, for they are part of its content and they first have to be established within it.
     — The Science of Logic, Introduction (tr. di Giovanni)
@@ -63,3 +67,9 @@ Citations:
     — Encyclopedia §19 (tr. Geraets, Suchting and Harris)
     DE: Man kann wohl sagen, daß die Logik die Wissenschaft des Denkens, seiner Bestimmungen und Gesetze sei, aber das Denken als solches macht nur die allgemeine Bestimmtheit oder das Element aus, in der die Idee als logische ist.
     — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 67
+  Die Logik ist daher an sich selbst spekulative Philosophie, denn die spekulative Betrachtungsart der Dinge ist nichts anderes als die Betrachtung des Wesens der Dinge, welches ebensosehr reiner, der Vernunft eigentümlicher Begriff als die Natur und das Gesetz der Dinge ist.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 13
+  Since logic is the science of the absolute form, this formal discipline, in order to be true, must have a content in it which is adequate to its form; all the more so, because logical form is pure form and logical truth, accordingly, the pure truth itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Indem die Logik Wissenschaft der absoluten Form ist, so muß dies Formelle, damit es ein Wahres sei, an ihm selbst einen Inhalt haben, welcher seiner Form gemäß sei, und um so mehr, da das logische Formelle die reine Form, also das logische Wahre die reine Wahrheit selbst sein muß.
+    — Wissenschaft der Logik II, Werke 6, S. 267

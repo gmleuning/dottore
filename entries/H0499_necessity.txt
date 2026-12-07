@@ -39,6 +39,12 @@ Texts:
     §422
   The Philosophy of Right
     §113
+  The Science of Logic
+  The Encyclopaedia Logic
+    §148
+    §158
+  The Phenomenology of Spirit
+    ¶363
 Citations:
   This simple difference is the realm of the laws of appearance
     — Encyclopedia §422 (tr. Wallace and Miller, rev. Inwood)
@@ -52,3 +58,7 @@ Citations:
     — The Philosophy of Right §113, Addition (tr. Nisbet)
     DE: … enthält die Unbestimmtheit dadurch, daß die innere Notwendigkeit am Endlichen als äußere Notwendigkeit, als ein Verhältnis von einzelnen Dingen zueinander ins Dasein tritt, die als selbständige gleichgültig gegeneinander und äußerlich zusammenkommen. Der Grundsatz: bei den Handlungen die Konsequenzen verachten, und der andere …
     — Grundlinien der Philosophie des Rechts, §113 Zusatz, Werke 7, S. 218
+  It likewise finds propositions and laws, and proves their necessity; but it proves the latter not as a necessity inherent in a fact in and for itself, that is to say, it does not demonstrate it from the concept; it proves it rather as the necessity inherent to a cognition that delves into given determinations, into phenomenal differences, and cognizes for itself the proposition as a unity and relation, or cognizes the ground of appearance from the appearance itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Ebenso findet es Sätze und Gesetze und beweist deren Notwendigkeit, aber nicht als eine Notwendigkeit der Sache an und für sich selbst, d. i. aus dem Begriffe, sondern des Erkennens, das an den gegebenen Bestimmungen, den Unterschieden der Erscheinung fortgeht und für sich den Satz als Einheit und Verhältnis oder aus der Erscheinung deren Grund erkennt.
+    — Wissenschaft der Logik II, Werke 6, S. 512

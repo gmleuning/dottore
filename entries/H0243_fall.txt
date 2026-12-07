@@ -58,6 +58,13 @@ Def: Fall is relatively free motion: free because it is the manifestation of the
 Texts:
   The Philosophy of Nature
     §§267–268
+  The Science of Logic
+  The Phenomenology of Spirit
+    ¶152
+  The Philosophy of Mind
+    §406
+  The Encyclopaedia Logic
+    §23
 Citations:
   But at the same time, as only the first negation of externality, it is conditioned; consequently the separation of the body from its connection with the centre is still a contingent determination, externally posited.
     — Encyclopedia §267 (tr. Miller)
@@ -67,3 +74,7 @@ Citations:
     — Encyclopedia §267, Remark (tr. Miller)
     DE: Die Gesetze der Bewegung betreffen die Größe, und zwar wesentlich der verflossenen Zeit und des in derselben durchlaufenen Raums; es sind unsterbliche Entdeckungen, die der Analyse des Verstandes die höchste Ehre machen.
     — Enzyklopädie II: Die Naturphilosophie, §267 Anmerkung, Werke 9, S. 75
+  And one must look elsewhere than in gravity for the cause that removed the stone from the ground on which it then falls; similarly the time and space of the fall and their correlation, the motion of falling, are of another content than gravity and can be conceived of without it (as is commonly said), and therefore are not essentially posited by it. – Gravity is equally the ground that makes the upward trajectory of a projectile the opposite counterpart of the falling trajectory.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Schwere ist so sehr als Grund, daß ein Haus steht, auch Grund, daß ein Stein fällt; der Stein hat diesen Grund, die Schwere, in sich; aber daß er eine weitere Inhaltsbestimmung hat, wodurch er nicht bloß ein Schweres, sondern Stein ist, ist der Schwere äußerlich; es ist ferner durch ein Anderes gesetzt, daß er von dem Körper vorher entfernt worden sei, auf welchen er fällt, wie auch die Zeit und der Raum und deren Beziehung, die Bewegung, ein anderer Inhalt als die Schwere sind und ohne sie (wie man zu sprechen pflegt) vorgestellt werden können …
+    — Wissenschaft der Logik II, Werke 6, S. 106

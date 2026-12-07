@@ -26,13 +26,17 @@ def fix_en(t):
     t = re.sub(r'(?<=[a-z,;.])(\d{1,3})(?=\s|$)', '', t)          # footnote numbers glued to words
     t = re.sub(r'\s+([;,.:])', r'\1', t); t = re.sub(r'\s{2,}', ' ', t)
     return t.strip()
-rows = []
-for i in keep:
-    x = dict(S[i]); x['en'] = fix_en(EN.get(i, x['en']))
-    v = emb.embed([x['en']])[0]
-    de, sc = trim2.trim(x['en'], x['de'], v)
-    x['de'], ch = spell.fix(de); x['score_trim'] = round(sc, 3); x['sel'] = i
-    rows.append(x)
-with open('new.jsonl', 'w', encoding='utf-8') as o:
-    for x in rows: o.write(json.dumps(x, ensure_ascii=False) + '\n')
-print(len(rows), 'new; trimmed-score quantiles', sorted(r['score_trim'] for r in rows)[::20])
+def main():
+    rows = []
+    for i in keep:
+        x = dict(S[i]); x['en'] = fix_en(EN.get(i, x['en']))
+        v = emb.embed([x['en']])[0]
+        de, sc = trim2.trim(x['en'], x['de'], v)
+        x['de'], ch = spell.fix(de); x['score_trim'] = round(sc, 3); x['sel'] = i
+        rows.append(x)
+    with open('new.jsonl', 'w', encoding='utf-8') as o:
+        for x in rows: o.write(json.dumps(x, ensure_ascii=False) + '\n')
+    print(len(rows), 'new; trimmed-score quantiles', sorted(r['score_trim'] for r in rows)[::20])
+
+if __name__ == '__main__':
+    main()

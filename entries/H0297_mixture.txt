@@ -43,6 +43,7 @@ Def: Mixture is the merely formal process, to be set aside first: a combination 
 Texts:
   The Philosophy of Nature
     §327
+  The Science of Logic
 Citations:
   First of all, we must set aside the formal process which is a combination of merely different, unopposed bodies
     — Encyclopedia §327 (tr. Miller)
@@ -50,3 +51,7 @@ Citations:
     — Encyclopedia §327 (tr. Miller)
     DE: … das Gemeinschaftliche oder ihre Gattung macht schon die Bestimmtheit ihrer Existenz zueinander aus; ihre Verbindung oder Scheidung hat die Weise der Unmittelbarkeit, und Eigenschaften ihrer Existenz erhalten sich.
     — Enzyklopädie II: Die Naturphilosophie, §327, Werke 9, S. 292
+  Nodes and leaps of this kind occur in chemical combinations as the proportions in the mixtures are progressively altered; at certain points on the scale of mixtures, two materials yield products that exhibit particular qualities.
+    — The Science of Logic (tr. di Giovanni)
+    DE: In chemischen Verbindungen kommen bei der progressiven Änderung der Mischungsverhältnisse solche qualitative Knoten und Sprünge vor, daß zwei Stoffe auf besonderen Punkten der Mischungsskala Produkte bilden, welche besondere Qualitäten zeigen.
+    — Wissenschaft der Logik I, Werke 5, S. 439

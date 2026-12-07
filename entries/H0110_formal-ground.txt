@@ -45,6 +45,8 @@ Def: Formal ground is the ground-connection in which ground and grounded have on
 Texts:
   The Science of Logic
     The Doctrine of Essence › Ground › Determinate ground › Formal ground
+  The Encyclopaedia Logic
+    §120
 Citations:
   Accordingly, the result is that in the determinate ground we have the following. First, a determinate content is considered from two sides, once in so far as it is ground, then again in so far as it is grounded. The content itself is indifferent to these forms; it is in each simply and solely one determination.
     — The Science of Logic, Determinate ground › Formal ground (tr. di Giovanni)
@@ -54,3 +56,7 @@ Citations:
     — The Science of Logic, Determinate ground › Formal ground (tr. di Giovanni)
     DE: Es ist gleichgültig, welche von beiden Bestimmungen zum Ersten gemacht wird, von dem als dem Gesetzten zum Anderen als zum Grunde oder von dem als dem Grunde zum Anderen als zum Gesetzten übergegangen wird.
     — Wissenschaft der Logik II, Werke 6, S. 98
+  Ground is ground only insofar as it grounds; but what has come forth from the ground is the ground itself, and herein lies the formalism of ground.
+    — Encyclopedia §120, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Grund ist nur Grund, insofern er begründet; das aus dem Grunde Hervorgegangene aber ist er selbst, und hierin liegt der Formalismus des Grundes.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §120, Werke 8, S. 248

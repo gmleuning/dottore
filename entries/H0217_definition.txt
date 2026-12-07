@@ -43,6 +43,14 @@ Def: Definition reduces the subject matter to its concept, abstracting from the 
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The idea of cognition › The idea of the true › Synthetic cognition › Definition
+  Vorlesungen über die Philosophie der Religion II
+  Enzyklopädie I: Die Wissenschaft der Logik
+    §229 Zusatz
+  Wissenschaft der Logik I
+  The Encyclopaedia Logic
+    §77
+    §193
+    §229
 Citations:
   Description is for representation; it collects this extra content that belongs to reality. But definition reduces this wealth of manifold determinations of the intuited existence to its simplest moments
     — The Science of Logic, Synthetic cognition › Definition (tr. di Giovanni)
@@ -52,3 +60,9 @@ Citations:
     — The Science of Logic, Synthetic cognition › Definition (tr. di Giovanni)
     DE: … kein Prinzip vorhanden, welche Seiten des Gegenstandes als zu seiner Begriffsbestimmung und welche nur zu der äußerlichen Realität gehörig angesehen werden sollen.
     — Wissenschaft der Logik II, Werke 6, S. 513
+  Spinoza, dessen System das entwickeltste ist, fängt in seiner Darstellung von Definitionen an, d. h. von vorhandenen Bestimmungen des Denkens und der Vorstellung überhaupt; es sind die Ausgangspunkte des Bewußtseins vorausgesetzt.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 500
+  Die Definition enthält selbst die drei Momente des Begriffs: das Allgemeine, als die nächste Gattung (genus proximum), das Besondere, als die Bestimmtheit der Gattung (qualitas specifica), und das Einzelne, als den definierten Gegenstand selbst. - Bei der Definition entsteht zunächst die Frage, wo dieselbe herkommt, und diese Frage ist überhaupt dahin zu beantworten, daß die Definitionen auf analytischem Wege entstehen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §229 Zusatz, Werke 8, S. 381
+  Eine Definition, mit der irgendeine Wissenschaft den absoluten Anfang macht, kann nichts anderes enthalten als den bestimmten, regelrechten Ausdruck von demjenigen, was man sich zugegebener- und bekanntermaßen unter dem Gegenstande und Zweck der Wissenschaft vorstellt.
+    — Wissenschaft der Logik I, Werke 5, S. 43

@@ -186,7 +186,14 @@ Def: Language is the system in which the sign finds its most adequate form: a re
 Texts:
   The Philosophy of Mind
     §459
+    §464
   Aesthetics
+  The Phenomenology of Spirit
+    ¶313
+    ¶511
+  The Science of Logic
+  The Encyclopaedia Logic
+    §145
 Citations:
   Sound articulating itself further for determinate representations, speech, and its system, language, give to sensations, intuitions, representations a second, higher reality than their immediate one, in general an existence that carries weight in the realm of representation.
     — Encyclopedia §459 (tr. Wallace and Miller, rev. Inwood)
@@ -198,3 +205,9 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Erstens nämlich scheint zwar der poetische Ausdruck durchaus nur in den Worten zu liegen und sich deshalb rein auf das Sprachliche zu beziehen; insofern aber die Worte selbst nur die Zeichen für Vorstellungen sind, so liegt der eigentliche Ursprung der poetischen Sprache weder in der Wahl der einzelnen Wörter und in der Art ihrer Zusammenstellung zu Sätzen und ausgebildeten Perioden noch in dem Wohlklang, Rhythmus, Reim usf., sondern in der Art und Weise der Vorstellung.
     — Vorlesungen über die Ästhetik III, Werke 15, S. 275
+  It thereby would have become the sign of the inner – an external contingent expression, whose actual aspect is for itself meaningless, a language whose sounds and sound-combinations are not the real thing itself but are intertwined with it through free arbitrary choice and for that language are contingent.
+    — The Phenomenology of Spirit ¶313 (tr. Pinkard)
+    DE: … welches das Innere als ein Fremdes in sein passives Dasein ruhig empfinge und hierdurch das Zeichen desselben würde: - ein äußerer, zufälliger Ausdruck, dessen wirkliche Seite für sich bedeutungslos, - eine Sprache, deren Töne und Tonverbindungen nicht die Sache selbst, sondern durch die freie "Willkür mit ihr verknüpft und zufällig für sie sind.
+    — Phänomenologie des Geistes, Werke 3, S. 236
+  On the other hand, he who has mastered a language and is also acquainted with other languages with which to compare it, to such is given the capacity to feel in the grammar of the language the spirit and culture of a people; the same rules and forms now have an enriched, living value.
+    — The Science of Logic (tr. di Giovanni)

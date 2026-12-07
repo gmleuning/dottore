@@ -32,6 +32,8 @@ Def: The Science of Logic is Hegel's exposition of pure thought, whose introduct
 Texts:
   The Science of Logic
     Introduction
+  The Encyclopaedia Logic
+    §19
 Citations:
   In no science is the need to begin with the fact [Sache] itself, without preliminary reflections, felt more strongly than in the science of logic.
     — The Science of Logic, Introduction (tr. di Giovanni)
@@ -41,3 +43,7 @@ Citations:
     — The Science of Logic, Introduction (tr. di Giovanni)
     DE: Das Studium dieser Wissenschaft, der Aufenthalt und die Arbeit in diesem Schattenreich ist die absolute Bildung und Zucht des Bewußtseins.
     — Wissenschaft der Logik I, Werke 5, S. 56
+  The need to understand logic in a deeper sense than that of the science of merely formal thinking is sparked by the interests of religion, of the State, of law, and of ethical life.
+    — Encyclopedia §19, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Bedürfnis, die Logik in einem tieferen Sinne als dem der Wissenschaft des bloß formellen Denkens zu erfassen, ist veranlaßt durch das Interesse der Religion, des Staats, des Rechts und der Sittlichkeit.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 71

@@ -47,6 +47,9 @@ Def: The quantitative infinite progress expresses the contradiction in quantum w
 Texts:
   The Science of Logic
     The Doctrine of Being › Quantum › Quantitative infinity › The quantitative infinite process
+  The Encyclopaedia Logic
+    §104
+    §105
 Citations:
   The infinite progress is now the expression of this contradiction, not the resolution of it; however, because of the continuity of one determinateness in the other, the progress gives rise to the semblance of a resolution in a union of the two.
     — The Science of Logic, Quantitative infinity › The quantitative infinite process (tr. di Giovanni)
@@ -56,3 +59,11 @@ Citations:
     — The Science of Logic, Quantitative infinity › The quantitative infinite process (tr. di Giovanni)
     DE: Wie er zunächst gesetzt ist, ist er die Aufgabe dts Unendlichen, nicht die Erreichung desselben: das perennierende Erzeugen desselben, ohne über das Quantum selbst hinauszukommen und ohne daß das Unendliche ein Positives und Gegenwärtiges würde.
     — Wissenschaft der Logik I, Werke 5, S. 262
+  The quantitative infinite progress appears at first as a perpetual projection of numbers beyond themselves. However, when we look more closely, it turns out that in this progression quantity returns to itself, for the thought that is contained in it is in any event the determination of number by number, and this gives us quantitative ratio.
+    — Encyclopedia §105, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der quantitative unendliche Progreß erscheint zunächst als ein fortwährendes Hinausschicken der Zahl über sich selbst. Näher betrachtet erweist sich jedoch die Quantität als in diesem Progreß zu sich selbst zurückkehrend, denn was dem Gedanken nach darin enthalten ist, das ist überhaupt das Bestimmtsein der Zahl durch die Zahl, und dies gibt das quantitative Verhältnis.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §105, Werke 8, S. 222
+  The quantitative infinite process The process to infinity is in general the expression of contradiction, here, of the contradiction contained in the quantitative finite or in quantum in general.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Diese ihre Beziehung stellt zunächst der quantitativunendliche Progreß dar. b. Der quantitative unendliche Progreß Der Progreß ins Unendliche ist überhaupt der Ausdruck des Widerspruchs, hier desjenigen, den das quantitativ Endliche oder das Quantum überhaupt enthält.
+    — Wissenschaft der Logik I, Werke 5, S. 261
