@@ -27,10 +27,16 @@ def starts_in(text, a, b, n=12):
 FUNC = r'(?:Der|Die|Das|Den|Dem|Des|Ein|Eine|Einer|Es|Er|Sie|Dies|Diese|Dieser|Dieses|In|Im|Wenn|Indem|So|Aber|Denn|Was|Wie|Man|Wir|Ich|Hier|Daß|Dass|Als|Mit|Auf|Nach|Bei|Durch)'
 def boundaries(text):
     """capitalized function words after an unpunctuated word: a heading (or § number) ends there"""
-    return [m.start(2) for m in re.finditer(r'(\S+)\s+(' + FUNC + r')\b', text) if not re.search(r'[.!?:;,»«"“”)\]]$', m.group(1))]
+    out = [m.start(2) for m in re.finditer(r'(\S+)\s+(' + FUNC + r')\b', text) if not re.search(r'[.!?:;,»«"“”)\]]$', m.group(1))]
+    # a heading whose last word opens the sentence: "B. Nichts Nichts, das reine ..." / "Das Dasein Dasein ist ..."
+    out += [m.start(2) for m in re.finditer(r'\b([A-ZÄÖÜ][a-zäöüß]+)\s+(\1)\b', text)]
+    # "Anmerkung 1 Nichts pflegt ..." / "Zusatz. Die ..." : the remark's text starts after the label
+    out += [m.end() for m in re.finditer(r'\b(?:Anmerkung|Zusatz)(?:\s+(?:\d+|[il]))?[.:]?\s+(?=[A-ZÄÖÜ„»])', text)]
+    return sorted(set(out))
 
 def clean(w):
     w = re.sub(r'^§\s?\d+\S*\s+', '', w).strip()
+    w = re.sub(r'^(?:[A-Ea-e]|[IVX]+)[.)]\s+', '', w)
     return w.rstrip(',;:–— ')
 
 def trim(en, de, en_vec):
@@ -38,7 +44,7 @@ def trim(en, de, en_vec):
     L = len(en); us = units(de)
     bd = boundaries(de)
     starts = [(x, True) for x in bd]
-    for a, b in us: starts.append((a, False)); starts += [(x, True) for x in starts_in(de, a, b)]
+    for a, b in us: starts.append((a, False))   # (capitalized-word starts dropped: German nouns are capitalized)
     ends = [b for a, b in us]
     wins = []
     for s, heading in starts:

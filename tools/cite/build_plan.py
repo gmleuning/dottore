@@ -1,15 +1,24 @@
-"""align3.jsonl (+ review_existing.tsv decisions) and new.jsonl (+ review_new.tsv) -> plan.json for apply_plan.py.
+"""align5.jsonl (+ review_existing.tsv decisions) and new.jsonl (+ review_new.tsv) -> plan.json for apply_plan.py.
 review_existing.tsv: row index <TAB> ok | parallel | none | de=<German text>  (rows not listed follow the automatic rule)
 review_new.tsv:      row index <TAB> drop | en=<revised English> | de=<German text>"""
 import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
 from common import DE_TITLE
+import spell
+
+def tidy(de):
+    """OCR spelling; cut at a trailing subsection marker ("aa) ...", "b) ..."); mark a mid-sentence start."""
+    de = spell.fix(de)[0].strip()
+    m = re.search(r'(?<=[.!?»«*])\s+(?:[a-z]{1,2}|[αβγδ]{1,2}|ß{2}|y)\)\s', de)
+    if m and m.start() > 30: de = de[:m.start()].rstrip(' ,;:-–—') + ' …'
+    if de and de[0].islower(): de = '… ' + de
+    return de
 
 PART_DE = {'Addition': 'Zusatz', 'Remark': 'Anmerkung'}
 
 def auto_ok(r):
-    sc = max(r['score'], r.get('score_trim', 0))
+    sc = max(r['score'], r.get('score_trim', 0), r.get('score2', 0))
     loc = r.get('loc', {})
     return sc >= 0.80 or (r['how'] == 'doc' and sc >= 0.70 and loc.get('cos', 0) >= 0.85)
 
@@ -30,29 +39,34 @@ def read_tsv(name):
 
 def main():
     S = [json.loads(l) for l in open(os.path.join(DATA, 'de_sents.jsonl'), encoding='utf-8')]
-    R = [json.loads(l) for l in open(os.path.join(DATA, 'align3.jsonl'), encoding='utf-8')]
+    R = [json.loads(l) for l in open(os.path.join(DATA, 'align5.jsonl'), encoding='utf-8')]
     rev = read_tsv('review_existing.tsv')
+    global FAR; FAR = {k for k, g, j in json.load(open(os.path.join(DATA, 'far.json')))}
     plan = collections.OrderedDict(); stats = collections.Counter()
     for j, r in enumerate(R):
         nid = r['file'][:5]; plan.setdefault(nid, {'cites': [], 'texts_add': []})
         r['page_end'] = S[r['b']]['p']
-        d = rev.get(j, 'ok' if auto_ok(r) else 'none')
+        sc = max(r['score'], r.get('score2', 0)); lect = r.get('loc', {}).get('key', '')[:2] in ('hb', 're') or 'History of Philosophy 1825' in r['src'] or 'Philosophy of Religion' in r['src']
+        agree = j not in FAR or r['how'] == 'respan'
+        auto = 'ok' if auto_ok(r) and not (lect and not agree) else 'parallel' if lect and sc >= 0.68 else 'ok' if (not lect and agree and sc >= 0.74) else 'none'
+        if lect and auto == 'ok' and sc < 0.80: auto = 'parallel'
+        d = rev.get(j, auto)
         if d.startswith('de='): de, ds = d[3:], de_source(r)
-        elif d == 'ok': de, ds = r['de'], de_source(r)
-        elif d == 'parallel': de, ds = r['de'], de_source(r, True)
+        elif d == 'ok': de, ds = tidy(r['de']), de_source(r)
+        elif d == 'parallel': de, ds = tidy(r['de']), de_source(r, True)
         else: de, ds = '', ''
         stats[d.split('=')[0]] += 1
         plan[nid]['cites'].append([r['en'], r['src'], de, ds])
     newp = os.path.join(DATA, 'new.jsonl')
-    if os.path.exists(newp):
+    if os.path.exists(newp) and not os.environ.get('NO_NEW'):
         revn = read_tsv('review_new.tsv')
         for j, x in enumerate(json.loads(l) for l in open(newp, encoding='utf-8')):
             d = revn.get(j, 'ok')
             if d == 'drop': stats['new_drop'] += 1; continue
             en = d[3:] if d.startswith('en=') else x['en']
-            de = d[3:] if d.startswith('de=') else x['de']
+            de = d[3:] if d.startswith('de=') else tidy(x['de'])
             p = plan.setdefault(x['nid'], {'cites': [], 'texts_add': []})
-            p['cites'].append([en, x['src'], de, x['de_src']]); p['texts_add'].append(x['texts']); stats['new'] += 1
+            p['cites'].append([en, x['src'], de, x['de_src']]); w, loc = x['texts']; p['texts_add'].append([w, '' if loc.startswith('Werke') else loc]); stats['new'] += 1
     json.dump(plan, open(os.path.join(DATA, 'plan.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print(dict(stats), len(plan), 'entries')
 
