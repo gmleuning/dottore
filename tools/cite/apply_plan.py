@@ -1,0 +1,48 @@
+"""Write a citation plan into entries/.
+plan.json: {nid: {"cites": [[en, src, de, de_src], ...], "texts_add": [[work, location], ...]}}
+"cites" replaces the entry's Citations (in that order); de/de_src may be "". texts_add is merged into Texts."""
+import json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..', '..')
+DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import entries
+from entries import CITE, DE, SUB
+
+def cites_field(cites):
+    out = []
+    for en, src, de, dsrc in cites:
+        out.append(en.strip())
+        if src: out.append(CITE + src.strip())
+        if de:
+            out.append(DE + de.strip())
+            if dsrc: out.append(CITE + dsrc.strip())
+    return '\n'.join(out)
+
+def merge_texts(texts, add):
+    works = []                      # [[title, [locs]]]
+    for l in (texts or '').split('\n'):
+        if not l.strip(): continue
+        if l.startswith(SUB) and works: works[-1][1].append(l[len(SUB):])
+        else: works.append([l.strip(), []])
+    for w, loc in add:
+        for ww in works:
+            if ww[0] == w:
+                if loc and loc not in ww[1]: ww[1].append(loc)
+                break
+        else: works.append([w, [loc] if loc else []])
+    return '\n'.join(x for w, ls in works for x in [w] + [SUB + l for l in ls])
+
+def main(path):
+    plan = json.load(open(path, encoding='utf-8'))
+    E = entries.load(); changed = []
+    for nid, p in plan.items():
+        e = E[nid]
+        if 'cites' in p: e['Citations'] = cites_field(p['cites'])
+        if p.get('texts_add'): e['Texts'] = merge_texts(e.get('Texts', ''), p['texts_add'])
+        changed.append(nid)
+    bad = entries.check({n: E[n] for n in changed})
+    if bad: sys.exit(f'would not round-trip: {bad[:10]}')
+    print(entries.save(E, only=changed), 'files changed')
+
+if __name__ == '__main__':
+    main(sys.argv[1])
