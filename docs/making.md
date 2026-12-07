@@ -100,9 +100,12 @@ is the corresponding *Werke* passage, which can differ in wording. A quotation w
 was translated from the German for the book, or revised from a nineteenth-century translation (Haldane, Sibree), and
 waits to be checked against a current edition: `grep -l "tr. placeholder" entries/*` lists them.
 
-The tools that matched quotations to the German and found further passages are in `work/cite/` (local only): they
-embed every sentence of the *Werke* and of the English translations in `data/txt` with a multilingual sentence model
-(LaBSE) and align them.
+The tools that matched quotations to the German and found further passages are in `tools/cite/`: they embed every
+sentence of the *Werke* and of the English translations in `data/txt` with a multilingual sentence model (LaBSE) and
+align them. Their data (the model, sentence files, embeddings and alignments, about 500 MB) is not committed: it lives
+in `work/cite/`, or wherever `DOTTORE_CITE_DATA` points, and is rebuilt in this order: `prep_de`, `prep_en`,
+`embed_de`, `embed_en`, `docalign`, `locate_q`, `finalize` (existing citations); `retrieve`, `assemble` (new ones);
+then `build_plan` and `apply_plan`. `spell.py` repairs OCR misreadings in the German.
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 
