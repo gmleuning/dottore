@@ -1,6 +1,7 @@
 """align5.jsonl (+ review_existing.tsv decisions) and new.jsonl (+ review_new.tsv) -> plan.json for apply_plan.py.
 review_existing.tsv: row index <TAB> ok | parallel | none | de=<German text>  (rows not listed follow the automatic rule)
 review_new.tsv:      row index <TAB> drop | en=<revised English> | de=<German text>"""
+from common import DE_TITLE, EN_WORK
 import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
@@ -71,6 +72,7 @@ def main():
             if not de and x['key'] in ('enl', 'nat', 'mind', 'right', 'prop'):   # § came from the German match: unreliable
                 src = re.sub(r' §\d+(?:, (?:Addition|Remark))?', '', src); loc = ''
             p['cites'].append([en, src, de, x['de_src'] if de else ''])
+            w = {t: EN_WORK[v] for v, t in DE_TITLE.items()}.get(w, w)       # Texts name works in English
             p['texts_add'].append([w, '' if loc.startswith('Werke') else loc]); stats[nn] += 1
     locp = os.path.join(DATA, 'locs.jsonl')        # further § / ¶ locations (locgen.py)
     if os.path.exists(locp):
