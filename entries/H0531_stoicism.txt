@@ -52,6 +52,7 @@ Def: Stoicism is the freedom of self-consciousness as it first appeared in the h
 Texts:
   The Phenomenology of Spirit
     ¶¶197–201
+    ¶478
   Lectures on the History of Philosophy
 Citations:
   Its principle is this: Consciousness is the thinking essence and something only has essentiality for consciousness, or is true and good for it, insofar as consciousness conducts itself therein as a thinking being.
@@ -70,3 +71,7 @@ Citations:
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Bei den Stoikern haben wir besonders diese Rückkehr des Selbstbewußtseins in sich gesehen, daß der Geist durch das Denken und durch die Reinheit des Denkens frei, selbständig, unabhängig in sich ist.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 410
+  Stoicism is nothing but Cynicism more clearly elaborated by thought, and Epicureanism in like fashion has in common with Cyrenaic [philosophy] the principle of sensation-but in such a way that this principle is more freely established on its own account.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Stoicism is nothing but the consciousness that brings the state of legality, the self-sufficiency devoid of spirit, to its abstract form.
+    — The Phenomenology of Spirit ¶478 (tr. Pinkard)

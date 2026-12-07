@@ -58,7 +58,7 @@ def main():
         else: de, ds = '', ''
         stats[d.split('=')[0]] += 1
         plan[nid]['cites'].append([r['en'], r['src'], de, ds])
-    for nn in ('new.jsonl', 'new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl'):
+    for nn in ('new.jsonl', 'new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl', 'new7.jsonl'):
         newp = os.path.join(DATA, nn)
         if not os.path.exists(newp) or os.environ.get('NO_NEW'): continue
         revn = read_tsv('review_' + nn.replace('.jsonl', '.tsv'))

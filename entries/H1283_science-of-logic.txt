@@ -34,6 +34,7 @@ Texts:
     Introduction
   The Encyclopaedia Logic
     §19
+  The Philosophical Propaedeutic
 Citations:
   In no science is the need to begin with the fact [Sache] itself, without preliminary reflections, felt more strongly than in the science of logic.
     — The Science of Logic, Introduction (tr. di Giovanni)
@@ -47,3 +48,5 @@ Citations:
     — Encyclopedia §19, Addition (tr. Geraets, Suchting and Harris)
     DE: Das Bedürfnis, die Logik in einem tieferen Sinne als dem der Wissenschaft des bloß formellen Denkens zu erfassen, ist veranlaßt durch das Interesse der Religion, des Staats, des Rechts und der Sittlichkeit.
     — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 71
+  The Science of Logic has for its object the Thinking Activity and the entire compass of its determinations. ' Natural Logic' is a name given to the natural understanding which man possesses by nature and the immediate use which he makes of it.
+    — The Philosophical Propaedeutic (tr. Miller)

@@ -57,6 +57,7 @@ Def: The rule, or standard, is measure as it first specifies: a magnitude determ
 Texts:
   The Science of Logic
     The Doctrine of Being › Measure › Specific quantity › Specifying measure › The rule
+  The Encyclopaedia Logic
 Citations:
   The rule, or the standard which we have just mentioned, is in the first instance as a magnitude which is determinate in itself and is a unit with respect to a quantum of a particular concrete existence: this is a quantum with a concrete existence which is other than the something of the rule – is measured by the latter, that is, is determined as the amount of the said unit.
     — The Science of Logic, Specifying measure › The rule (tr. di Giovanni)
@@ -70,3 +71,5 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Ist das Allgemeine (die Regel, das Prinzip, das Gesetz) gegeben, so ist die Urteilskraft, welche das Besondere darunter subsumiert, bestimmend.
     — Wissenschaft der Logik II, Werke 6, S. 31
+  The rule is nothing but a universal, and the child must make the particular conform to this universal.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
