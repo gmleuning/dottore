@@ -107,6 +107,8 @@ Def: Number is quantum completely posited, in its full determinateness: the limi
 Texts:
   The Science of Logic
     The Doctrine of Being › Quantum › Number
+  The Encyclopaedia Logic
+    §102
 Citations:
   Amount and unit constitute the moments of number.
     — The Science of Logic, Quantum › Number (tr. di Giovanni)
@@ -120,3 +122,7 @@ Citations:
     — The Science of Logic, Quantum › Number (tr. di Giovanni)
     DE: Dieser Widerspruch der Zahl oder des Quantums überhaupt in sich ist die Qualität des Quantums, in deren weiteren Bestimmungen sich dieser Widerspruch entwickelt.
     — Wissenschaft der Logik I, Werke 5, S. 233
+  The next determination is that the numbers [to be calculated] are equal throughout, so that they form One unit, and there is an annumeration of them; the counting of these numbers is multiplication—in this case it does not matter how the determinations of annumeration and unit are distributed between the two numbers that are the factors (which of them is taken as the annumerator and which as the unit).
+    — Encyclopedia §102 (tr. Geraets, Suchting and Harris)
+    DE: Die nächste Bestimmung ist, daß die Zahlen gleich überhaupt sind, damit machen sie eine Einheit aus, und es ist eine Anzahl solcher vorhanden; solche Zahlen zu zählen ist das Multiplizieren, — wobei es gleichgültig ist, wie die Bestimmungen von Anzahl und Einheit an die beiden Zahlen, die Faktoren, verteilt werden, welche für die Anzahl und welche dagegen für die Einheit genommen wird.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 215

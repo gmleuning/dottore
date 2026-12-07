@@ -40,6 +40,8 @@ Def: Synthetic cognition aims to comprehend what is, grasping the manifold deter
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The idea of cognition › The idea of the true › Synthetic cognition
+  The Encyclopaedia Logic
+    §231
 Citations:
   Synthetic cognition aims at the comprehension of what is, that is, at grasping the manifoldness of determinations in their unity.
     — The Science of Logic, The idea of the true › Synthetic cognition (tr. di Giovanni)
@@ -49,3 +51,7 @@ Citations:
     — The Science of Logic, The idea of the true › Synthetic cognition (tr. di Giovanni)
     DE: Dies Erkennen verwandelt die objektive Welt daher zwar in Begriffe, aber gibt ihr nur die Form nach den Begriffsbestimmungen und muß das Objekt nach seiner Einzelheit, der bestimmten Bestimmtheit …
     — Wissenschaft der Logik II, Werke 6, S. 511
+  Since geometry is concerned after all with the sensible (though abstract) intuition of space, it has no difficulty in fixing simple determinations of the understanding in this space; that is why geometry alone employs the synthetic method of finite cognition in its perfection.
+    — Encyclopedia §231 (tr. Geraets, Suchting and Harris)
+    DE: Weil es übrigens die Geometrie mit der sinnlichen, aber abstrakten Anschauung des Raums zu tun hat, so kann sie ungehindert einfache Verstandesbestimmungen in ihm fixieren; sie hat deswegen allein die synthetische Methode des endlichen Erkennens in ihrer Vollkommenheit.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §231, Werke 8, S. 384

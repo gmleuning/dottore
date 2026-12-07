@@ -39,6 +39,8 @@ Def: Mechanism is objectivity in its immediacy: the differentiated moments are c
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Mechanism
+  The Encyclopaedia Logic
+    §200
 Citations:
   This is what constitutes the character of mechanism, namely, that whatever the connection that obtains between the things combined, the connection remains one that is alien to them, that does not affect their nature, and even when a reflective semblance of unity is associated with it, the connection remains nothing more than composition, mixture, aggregate, etc.
     — The Science of Logic, Mechanism (tr. di Giovanni)
@@ -48,3 +50,7 @@ Citations:
     — The Science of Logic, Mechanism (tr. di Giovanni)
     DE: Eine mechanische Vorstellungsweise, ein mechanisches Gedächtnis, die Gewohnheit, eine mechanische Handlungsweise bedeuten, daß die eigentümliche Durchdringung und Gegenwart des Geistes bei demjenigen fehlt, was er auffaßt oder tut.
     — Wissenschaft der Logik II, Werke 6, S. 410
+  But mechanism and chemism are also very definitely distinct from one another; specifically, this is because in the mode of mechanism the object is, initially, only indifferent relation to itself, whereas the chemical object proves to be strictly a. an der Gesellschaft
+    — Encyclopedia §200, Addition (tr. Geraets, Suchting and Harris)
+    DE: Weiter sind nun aber auch der Mechanismus und der Chemismus sehr bestimmt voneinander unterschieden, und zwar in der Art, daß das Objekt, in der Form des Mechanismus, zunächst nur gleichgültige Beziehung auf sich ist, wohingegen das chemische Objekt sich als schlechthin auf anderes bezogen erweist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §200, Werke 8, S. 357

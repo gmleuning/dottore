@@ -43,6 +43,8 @@ Def: Magnitude is determinateness that has become indifferent to being, a limit 
 Texts:
   The Science of Logic
     The Doctrine of Being › Magnitude (Quantity)
+  The Encyclopaedia Logic
+    §102
 Citations:
   Quality is the first, immediate determinateness. Quantity is the determinateness that has become indifferent to being; a limit which is just as much no limit; being-for-itself which is absolutely identical with being-for-another: the repulsion of the many ones which is immediate non-repulsion, their continuity.
     — The Science of Logic, Magnitude (Quantity) (tr. di Giovanni)
@@ -56,3 +58,7 @@ Citations:
     — The Science of Logic, Magnitude (Quantity), Remark (tr. di Giovanni)
     DE: Unter dem Ausdruck Größe wird das Quantum, wie an den gegebenen Beispielen, verstanden, nicht die Quantität …
     — Wissenschaft der Logik I, Werke 5, S. 210
+  Hence, the distinction between continuous and discrete magnitude and extensive and intensive magnitude consists in this: that the former concerns quantity in general, whereas the latter concerns the limit or determinacy of quantity as such.-Like continuous and discrete magnitude, extensive and intensive magnitude are not two species (each of which would contain a determinacy that would be lacking in the other); whatever has extensive magnitude has intensive magnitude as well, and vice versa.
+    — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Unterschied der kontinuierlichen und diskreten Größen von den extensiven und intensiven besteht darin, daß die ersteren auf die Quantität überhaupt gehen, diese aber auf die Grenze oder Bestimmtheit derselben als solcher. - Gleichfalls sind die extensive und intensive Größe auch nicht zwei Arten, deren jede eine Bestimmtheit enthielte, welche die andere nicht hätte; was extensive Größe ist, ist ebensosehr als intensive, und umgekehrt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 216

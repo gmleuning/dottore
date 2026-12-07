@@ -29,6 +29,8 @@ Def: Restriction and the ought are the two moments of the finite. Something's ow
 Texts:
   The Science of Logic
     The Doctrine of Being › Existence › Finitude › Finitude › Restriction and the ought
+  The Encyclopaedia Logic
+    §95
 Citations:
   Something’s own limit, thus posited by it as a negative which is at the same time essential, is not only limit as such, but restriction.
     — The Science of Logic, Finitude › Restriction and the ought (tr. di Giovanni)
@@ -38,3 +40,7 @@ Citations:
     — The Science of Logic, Finitude › Restriction and the ought (tr. di Giovanni)
     DE: Als Sollen ist somit Etwas über seine Schranke erhaben, umgekehrt aber hat es nur als Sollen seine Schranke. Beides ist untrennbar. Etwas hat insofern eine Schranke, als es in seiner Bestimmung die Negation hat, und die Bestimmung ist auch das Aufgehobensein der Schranke.
     — Wissenschaft der Logik I, Werke 5, S. 144
+  Such an infinite, which is just one particular, beside the finite, so that it has precisely its restriction, its limit, in the latter, is not what it ought to be.
+    — Encyclopedia §95 (tr. Geraets, Suchting and Harris)
+    DE: Ein solches Unendliches, welches nur ein Besonderes ist, neben dem Endlichen ist, an diesem eben damit seine Schranke, Grenze hat, ist nicht das, was es sein soll …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §95, Werke 8, S. 201

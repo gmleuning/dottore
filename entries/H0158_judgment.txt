@@ -41,6 +41,10 @@ Def: Judgement is the determinateness of the concept posited in the concept itse
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment
+  The Encyclopaedia Logic
+    §180
+  The Phenomenology of Spirit
+    ¶61
 Citations:
   Judgment is the determinateness of the concept posited in the concept itself.
     — The Science of Logic, Judgment (tr. di Giovanni)
@@ -50,3 +54,11 @@ Citations:
     — The Science of Logic, Judgment (tr. di Giovanni)
     DE: Das Urteilen ist insofern eine andere Funktion als das Begreifen oder vielmehr die andere Funktion des Begriffes, als es das Bestimmen des Begriffes durch sich selbst ist …
     — Wissenschaft der Logik II, Werke 6, S. 301
+  The syllogism is the unity of the Concept and the judgment; it is the Concept as the simple identity into which the form-distinctions of the judgment have returned, and it is judgment, insofar as it is posited at the same time in reality, i. e., in the distinction of its determinations.
+    — Encyclopedia §180 (tr. Geraets, Suchting and Harris)
+    DE: Der Schluß ist die Einheit des Begriffes und des Urteils; - er ist der Begriff als die einfache Identität, in welche die Formunterschiede des Urteils zurückgegangen sind, und Urteil, insofern er zugleich in Realität, nämlich in dem Unterschiede seiner Bestimmungen gesetzt ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §180, Werke 8, S. 331
+  The nature of judgment, or of the proposition per se, which includes the difference between subject and predicate within itself, is destroyed by the speculative judgment, and the identical proposition, which the former comes to be, contains the counter-stroke to those relations. – This conflict between the form of a proposition per se and the unity of the concept which destroys that form is similar to what occurs in the rhythm between meter and accent.
+    — The Phenomenology of Spirit ¶61 (tr. Pinkard)
+    DE: Formell kann das Gesagte so ausgedrückt werden, daß die Natur des Urteils oder Satzes überhaupt, die den Unterschied des Subjekts und Prädikats in sich schließt, durch den spekulativen Satz zerstört wird und der identische Satz, zu dem der erstere wird, den Gegenstoß zu jenem Verhältnisse enthält. - Dieser Konflikt der Form eines Satzes überhaupt und der sie zerstörenden Einheit des Begriffs ist dem ähnlich, der im Rhythmus zwischen dem Metrum und dem Akzente stattfindet.
+    — Phänomenologie des Geistes, Werke 3, S. 59

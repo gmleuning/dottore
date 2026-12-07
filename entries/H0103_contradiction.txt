@@ -54,6 +54,8 @@ Def: Contradiction arises because each side of opposition is self-subsisting onl
 Texts:
   The Science of Logic
     The Doctrine of Essence › The determinations of reflection › Contradiction
+  The Encyclopaedia Logic
+    §118
 Citations:
   Since the self-subsisting determination of reflection excludes the other in the same respect as it contains it and is self-subsisting for precisely this reason, in its self-subsistence the determination excludes its own self-subsistence from itself.
     — The Science of Logic, The determinations of reflection › Contradiction (tr. di Giovanni)
@@ -67,3 +69,7 @@ Citations:
     — The Science of Logic, The determinations of reflection › Contradiction (tr. di Giovanni)
     DE: Der Widerspruch enthält aber nicht bloß das Negative, sondern auch das Positive; oder die sich selbst ausschließende Reflexion ist zugleich setzende Reflexion; das Resultat des Widerspruchs ist nicht nur Null.
     — Wissenschaft der Logik II, Werke 6, S. 68
+  What is correct in this assertion is just that contradiction is not all there is to it, and that contradiction sublates itself by its own doing.
+    — Encyclopedia §118, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Richtige in dieser Behauptung ist nur dies, daß es beim Widerspruch nicht sein Bewenden haben kann und daß derselbe sich durch sich selbst aufhebt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §118, Werke 8, S. 247

@@ -33,6 +33,7 @@ Def: Specific quantity is the first form of measure, qualitative quantity. It is
 Texts:
   The Science of Logic
     The Doctrine of Being › Measure › Specific quantity
+  Aesthetics
 Citations:
   Qualitative quantity is, first, an immediate, specific quantum; and this quantum, second, in relating itself to another, becomes a quantitative specifying, a sublating of the indifferent quantum.
     — The Science of Logic, Measure › Specific quantity (tr. di Giovanni)
@@ -42,3 +43,7 @@ Citations:
     — The Science of Logic, Measure › Specific quantity (tr. di Giovanni)
     DE: In diesem Unterschiede werden aber diese beiden Seiten zu Qualitäten und die Regel zu einem Verhältnisse derselben …
     — Wissenschaft der Logik I, Werke 5, S. 394
+  Measure, that is to say, is quantity in so far as it determines itself again qualitatively, so that the specific quality is bound up with a quantitative determination.
+    — Aesthetics (tr. Knox)
+    DE: Das Maß nämlich ist die Quantität, insofern sie selbst wieder qualitativ bestimmend wird, so daß die bestimmte Qualität an eine quantitative Bestimmtheit gebunden ist.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 177
