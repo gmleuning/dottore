@@ -24,7 +24,8 @@ ignored, so groups can be spaced out freely.
 
 The Hegel slide comes last: Def (Hegel's definition of the concept, one paragraph), Texts (where Hegel treats it: a
 work's title, then its locations indented deeper, one per line), Citations (quotations, one per line, each followed by a
-deeper-indented line '— source'). The Citations header is written even when there are none yet:
+deeper-indented line '— source'; a quotation may then have its German original on a line 'DE: ...', followed by the
+German's own '— source' line). The Citations header is written even when there are none yet:
 
     Def: The feeling soul is ...
     Texts:
@@ -33,6 +34,8 @@ deeper-indented line '— source'). The Citations header is written even when th
     Citations:
       The soul is ...
         — Encyclopedia §403
+        DE: Die Seele ist ...
+        — Enzyklopädie §403, Werke 10, S. 122
 
 Inside the tools an entry is a dict of field strings in the old one-line form ({'N': 'a, b. c, d.', 'F': 'German: x;
 Latin: y.', ...}), so the merge code (raid_merge, apply_review) works on it unchanged.
@@ -49,7 +52,8 @@ DIR = os.path.join(ROOT, 'entries')
 FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'F', 'Phr', 'Def', 'Texts', 'Citations']
 SINGLE = {'G', 'Gloss', 'HGloss', 'Def'}
 LINES = {'Texts', 'Citations'}   # kept line by line (joined with newlines inside the tools)
-CITE = '— '    # in Citations, a line starting with this is the source of the quote above it
+CITE = '— '    # in Citations, a line starting with this is the source of the quote (or of the German) above it
+DE = 'DE: '    # in Citations, the German original of the quote above
 SUB = '· '     # inside the tools, marks a location in Texts (in the file: a line indented deeper than its work's title)
 GROUPED = {'N', 'V', 'Adj', 'Adv'}
 END = ('.', '!', '?')
@@ -153,7 +157,7 @@ def render(nid, entry, N):
             out += ['    ' + l[len(SUB):] if l.startswith(SUB) else '  ' + l for l in to_lines('Texts', entry['Texts'])]
         out.append('Citations:')
         if entry.get('Citations'):
-            out += [('    ' if l.startswith(CITE) else '  ') + l for l in to_lines('Citations', entry['Citations'])]
+            out += [('    ' if l.startswith((CITE, DE)) else '  ') + l for l in to_lines('Citations', entry['Citations'])]
     return '\n'.join(out) + '\n'
 
 

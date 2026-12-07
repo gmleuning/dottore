@@ -16,7 +16,7 @@ import csv, json, os, re, runpy, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # run from the project root
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from convert import split_paragraphs
-from entries import split_depth0, CITE, SUB
+from entries import split_depth0, CITE, SUB, DE
 import native_script
 from sitepath import PAGES
 
@@ -140,10 +140,12 @@ def main():
         for line in ht.split('\n') if ht else []:
             if line.startswith(SUB) and texts: texts[-1][1].append(line[len(SUB):].strip())
             else: texts.append([line.strip(), []])
-        quotes = []                                       # [quotation, source]
+        quotes = []                                       # [quotation, source, German, German source]
         for line in hc.split('\n') if hc else []:
-            if line.startswith(CITE) and quotes: quotes[-1][1] = line[len(CITE):].strip()
-            else: quotes.append([line.strip(), ''])
+            if line.startswith(DE) and quotes: quotes[-1][2] = line[len(DE):].strip()
+            elif line.startswith(CITE) and quotes: quotes[-1][3 if quotes[-1][2] else 1] = line[len(CITE):].strip()
+            else: quotes.append([line.strip(), '', '', ''])
+        quotes = [q if q[2] else q[:2] for q in quotes]   # the German only where there is one
         if hd or texts or quotes:
             e['H'] = {'d': hd, 't': texts, 'q': quotes}   # the Hegel slide
         entries.append(e)
@@ -156,7 +158,9 @@ def main():
         if 'H' in e:
             md += ['**Hegel.** ' + e['H']['d'], ''] if e['H']['d'] else []
             for w, ls in e['H']['t']: md += [f'**{w}** ' + '; '.join(ls), '']
-            for q, c in e['H']['q']: md += [f'> {q}' + (f' — {c}' if c else ''), '']
+            for q, c, *dq in e['H']['q']:
+                md += [f'> {q}' + (f' — {c}' if c else ''), '']
+                if dq: md += [f'> *{dq[0]}*' + (f' — {dq[1]}' if dq[1] else ''), '']
 
     html = open(TEMPLATE, encoding='utf-8').read()
     data = json.dumps(entries, ensure_ascii=False, separators=(',', ':'))
