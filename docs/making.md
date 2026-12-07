@@ -98,7 +98,11 @@ lectures (Aesthetics, Religion, History of Philosophy, World History) are the st
 merge several lecture series; where a citation is from a modern edition of a single series (Brown/Hodgson), its German
 is the corresponding *Werke* passage, which can differ in wording. A quotation whose English is marked `(tr. placeholder)`
 was translated from the German for the book, or revised from a nineteenth-century translation (Haldane, Sibree), and
-waits to be checked against a current edition: `grep -l "tr. placeholder" entries/*` lists them.
+waits to be checked against a current edition: `grep -l "tr. placeholder" entries/*` lists them. A citation from a
+passage that no current translation covers (above all the *Philosophy of History*, whose only English in `data/txt` is Sibree's) stands
+in German alone: the German is the quotation line, with its *Werke* source and no `DE:` line. The Zusätze (Additions) of
+the *Encyclopaedia* and the *Philosophy of Right* count as Hegel's own text here, like the paragraphs and Remarks; their
+label is kept in the source only as a location (`§396, Addition`; `§406 Zusatz`).
 
 The tools that matched quotations to the German and found further passages are in `tools/cite/`: they embed every
 sentence of the *Werke* and of the English translations in `data/txt` with a multilingual sentence model (LaBSE) and
