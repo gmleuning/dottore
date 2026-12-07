@@ -47,6 +47,9 @@ Def: Teleology treats purpose, the concept in free concrete existence, set again
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Teleology
+  The Encyclopaedia Logic
+    §206
+  Aesthetics
 Citations:
   But purposive connection has proved to be the truth of mechanism.
     — The Science of Logic, Teleology (tr. di Giovanni)
@@ -56,3 +59,11 @@ Citations:
     — The Science of Logic, Teleology (tr. di Giovanni)
     DE: Eines der großen Verdienste Kants um die Philosophie besteht in der Unterscheidung, die er zwischen relativer oder äußerer und innerer Zweckmäßigkeit aufgestellt hat; in letzterer hat er den Begriff des Lehens …
     — Wissenschaft der Logik II, Werke 6, S. 440
+  The teleological relation is the syllogism in which the subjective purpose con-eludes itself with the objectivity external to it, through a middle term which is the unity of these two.
+    — Encyclopedia §206 (tr. Geraets, Suchting and Harris)
+    DE: Die teleologische Beziehung ist der Schluß, in welchem sich der subjektive Zweck mit der ihm äußerlichen Objektivität durch eine Mitte zusammenschließt, welche die Einheit beider …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §206, Werke 8, S. 363
+  In the concept of freedom in the Critique of Practical Reason, the accomplishment of the end does not get beyond a mere ought, but, in the teleological judgement of living things, Kant comes to the point of so regarding the living organism that in it the concept, the universal, contains the particular too, and, as an end, it determines the particular and external, the disposition of the limbs, not from without but from within, and in such a way that the particular corresponds to the end of its own accord.
+    — Aesthetics (tr. Knox)
+    DE: Beim Freiheitsbegriif der praktischen Vernunft bleibt die Erfüllung des Zwecks im bloßen Sollen stehen; im teleologischen Urteil nun aber über das Lebendige kommt Kant darauf, den lebendigen Organismus so zu betrachten, daß der Begriff, das Allgemeine, hier noch das Besondere enthalte und als Zweck das Besondere und Äußere, die Beschaffenheit der Glieder, nicht von außen her, sondern von innen heraus und in der Weise bestimme, daß das Besondere von selbst dem Zweck entspreche.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 82

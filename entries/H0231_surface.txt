@@ -64,6 +64,10 @@ Def: The surface or plane is the negation of the negation into which the line pa
 Texts:
   The Philosophy of Nature
     §256
+    §261
+    §296
+    §315
+  Nürnberger und Heidelberger Schriften
 Citations:
   The line consequently passes over into the plane, which, on the one hand, is a determinateness opposed to line and point, and so surface, simply as such
     — Encyclopedia §256 (tr. Miller)
@@ -73,3 +77,5 @@ Citations:
     — Encyclopedia §256 (tr. Miller)
     DE: … somit Wiederherstellung der räumlichen Totalität, welche nunmehr das negative Moment an ihr hat; - umschließende Oberfläche, die einen einzelnen ganzen Raum absondert.
     — Enzyklopädie II: Die Naturphilosophie, §256, Werke 9, S. 44
+  Der Punkt, die absolute Negation im Räume, in positives Verhältnis mit ihm tretend, bewegt sich zur Linie, diese zur Fläche, die zugleich als dritte Dimension umschließende Fläche ist und den Raum als Totalität, aber mit einer Begrenzung herstellt, als ein begrenzter Raum.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 294

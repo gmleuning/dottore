@@ -50,6 +50,10 @@ Def: Ground is essence determining itself, the last of the determinations of ref
 Texts:
   The Science of Logic
     The Doctrine of Essence › Ground
+  The Encyclopaedia Logic
+    §120
+    §122
+    §168
 Citations:
   Consequently, ground is itself one of the reflected determinations of essence, but it is the last, or rather, it is determination determined as sublated determination.
     — The Science of Logic, Ground (tr. di Giovanni)
@@ -63,3 +67,7 @@ Citations:
     — The Science of Logic, Ground (tr. di Giovanni)
     DE: Die Reflexion ist die reine Vermittlung überhaupt, der Grund ist die reale Vermittlung des Wesens mit sich.
     — Wissenschaft der Logik II, Werke 6, S. 82
+  Ground is the essence that is within itself, the latter is essentially ground, and it is ground only insofar as it is the ground of something, of an other.
+    — Encyclopedia §120 (tr. Geraets, Suchting and Harris)
+    DE: Der Grund ist das in sich seiende Wesen, und dieses ist wesentlich Grund, und Grund ist es nur, insofern es Grund von Etwas, von einem Anderen ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §120, Werke 8, S. 248

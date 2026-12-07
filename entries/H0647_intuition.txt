@@ -38,8 +38,13 @@ Phr:
 Def: Intuition is the first stage of intelligence, in which mind finds its material immediately within itself, attends to it and puts it outside itself in space and time. It runs from feeling through attention to intuition proper. Unlike sensory consciousness, which clings to the immediate single object broken into many aspects, intuition is a consciousness filled with the certainty of reason, whose object is a totality, a coherent fullness of determinations.
 Texts:
   The Philosophy of Mind
+    §439
     §§446–450
   The Difference Between Fichte's and Schelling's System of Philosophy
+  The Science of Logic
+  The Encyclopaedia Logic
+    §40
+    §128
 Citations:
   [I]ntuition is a consciousness filled by the certainty of reason, whose object has the determination of being something rational, consequently not an individual torn asunder into various aspects but a totality, a cohesive fullness of determinations.
     — Encyclopedia §449, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -53,3 +58,7 @@ Citations:
     — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
     DE: In der empirischen Anschauung sind sich Subjekt und Objekt entgegengesetzt; der Philosoph faßt die Tätigkeit des Anschauens auf, er schaut das Anschauen an und begreift es hierdurch als eine Identität.
     — Jenaer Schriften, Werke 2, S. 57
+  The concrete of intuition is a totality, but a sensuous totality, a real material that subsists in space and time, part outside part, each indifferent to the other; surely this lack of unity in a manifold that makes it the content of intuition ought not to be credited as privileging it over the universal of the understanding.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Konkrete der Anschauung ist Totalität, aber die sinnliche, - ein realer Stoff, der in Raum und Zeit gleichgültig außereinander besteht; diese Einheitdosigkeit des Mannigfaltigen, in der es der Inhalt der Anschauung ist, sollte ihm doch wohl nicht als Verdienst und Vorzug vor dem Verständigen angerechnet werden.
+    — Wissenschaft der Logik II, Werke 6, S. 286

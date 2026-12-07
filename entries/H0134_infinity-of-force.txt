@@ -34,6 +34,8 @@ Def: The infinity of force overcomes the finitude it has so long as its presuppo
 Texts:
   The Science of Logic
     The Doctrine of Essence › The essential relation › The relation of force and its expression › The infinity of force
+  The Encyclopaedia Logic
+    §136
 Citations:
   What force truly expresses, therefore, is that its reference to an other is its reference to itself; that its passivity consists in its activity.
     — The Science of Logic, The relation of force and its expression › The infinity of force (tr. di Giovanni)
@@ -43,3 +45,11 @@ Citations:
     — The Science of Logic, The relation of force and its expression › The infinity of force (tr. di Giovanni)
     DE: … oder die Kraft äußert dies, daß ihre Äußerlichkeit identisch ist mit ihrer Innerlichkeit.
     — Wissenschaft der Logik II, Werke 6, S. 180
+  In spite of this infinity, force is also finite; for the content, the one and the same of force and its utterance, is still only in-itself this identity; the two sides are not yet, each of them on its own account, the concrete identity of the relationship, i. e., the totality.
+    — Encyclopedia §136 (tr. Geraets, Suchting and Harris)
+    DE: Eine und Dasselbe der Kraft und der Äußerung, ist nur erst an sich diese Identität; die beiden Seiten des Verhältnisses sind noch nicht selbst jede für sich die konkrete Identität desselben, noch nicht die Totalität.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §136, Werke 8, S. 269
+  This infinity in which the sides approximate their beyond is the bad infinity of the infinite progression; it is an infinity which is itself finite, that finds its restriction in its opposite, in the finitude of each side and of the exponent itself, and for this reason is only approximation.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Diese Unendlichkeit, als in der sie sich ihm nähern, ist die schlechte des unendlichen Progresses; sie ist selbst endlich, hat in ihrem Gegenteil, in der Endlichkeit jeder Seite und des Exponenten selbst, ihre Schranke und ist daher nur Näherung.
+    — Wissenschaft der Logik I, Werke 5, S. 379

@@ -50,6 +50,9 @@ Def: Physiognomy is bodily expression as it concerns character and is therefore 
 Texts:
   The Philosophy of Mind
     §411
+  Aesthetics
+  The Phenomenology of Spirit
+    ¶320
 Citations:
   The difference between these two determinations is that the pathognomic expression relates more to transient passions, whereas the physiognomic expression concerns the character, hence something permanent.
     — Encyclopedia §411, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -63,3 +66,11 @@ Citations:
     — Encyclopedia §411, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Der Mensch wird viel weniger aus seiner äußeren Erscheinung als vielmehr aus seinen Handlungen erkannt.
     — Enzyklopädie III: Die Philosophie des Geistes, §411 Zusatz, Werke 10, S. 196
+  Physiognomy alone can be of any importance to us because pathognomy is concerned only with the way that specific feelings and passions come alive in certain organs.
+    — Aesthetics (tr. Knox)
+    DE: Für uns kann die Physiognomik allein von Wichtigkeit werden, indem sich die Pathognomik nur mit der Art und Weise beschäftigt, wie bestimmte Gefühle und Leidenschaften sich in gewissen Organen leiblich machen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 369
+  The immediate act of meaning to say something about the present moment of spirit is natural physiognomy, a hasty judgment made at first glance about the inner nature and the character of its shape.
+    — The Phenomenology of Spirit ¶320 (tr. Pinkard)
+    DE: Das unmittelbare Meinen über die gemeinte Gegenwart des Geistes ist die natürliche Physiognomik, das vorschnelle Urteil über die innere Natur und den Charakter ihrer Gestalt bei ihrem ersten Anblicke.
+    — Phänomenologie des Geistes, Werke 3, S. 241

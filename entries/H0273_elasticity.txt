@@ -39,7 +39,10 @@ Phr:
 Def: Elasticity is cohesion displaying itself in motion, the totality of cohesion. A body gives way to another's violence while keeping its own character: its parts, mutually external, do violence and give way to one another, and being no less self-subsistent they sublate the negation suffered and reinstate themselves. Yielding and self-preservation outwardly are bound up with this inner activity.
 Texts:
   The Philosophy of Nature
+    §296
     §§297–299
+    §354
+  The Science of Logic
 Citations:
   But as cohesive, body is in its own self a materiality of mutually external parts; and when the whole suffers violence, the parts do violence to, and give way to, each other. However, as they are no less self-subsistent, they sublate the negation they have suffered and reinstate themselves.
     — Encyclopedia §297 (tr. Miller)
@@ -49,3 +52,7 @@ Citations:
     — Encyclopedia §297, Addition (tr. Miller)
     DE: Die Elastizität ist die Kohäsion, die sich in der Bewegung darstellt, das Ganze der Kohäsion.
     — Enzyklopädie II: Die Naturphilosophie, §297 Zusatz, Werke 9, S. 167
+  But, third, reaction is a wholly negative action in so far as each object, because of the elasticity of its self-subsistence, repels within it the positedness of an other and retains its self reference.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber drittens ist die Reaktion insofern ganz negative Aktion, als jedes durch die Elastizität seiner Selbständigkeit das Gesetztsein eines Anderen in ihm ausstößt und seine Beziehung auf sich erhält.
+    — Wissenschaft der Logik II, Werke 6, S. 417

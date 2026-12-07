@@ -45,6 +45,8 @@ Def: The syllogism of analogy has as its middle a singular taken in its universa
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism › The syllogism of reflection › The syllogism of analogy
+  The Encyclopaedia Logic
+    §189
 Citations:
   But its middle term is no longer some single quality or other but a universality which is the immanent reflection of a concreted term and is therefore its nature
     — The Science of Logic, The syllogism of reflection › The syllogism of analogy (tr. di Giovanni)
@@ -54,3 +56,11 @@ Citations:
     — The Science of Logic, The syllogism of reflection › The syllogism of analogy (tr. di Giovanni)
     DE: … Also hat der Mond Bewohner. 2. Die Analogie ist um so oberflächlicher, je mehr das Allgemeine, in welchem die beiden Einzelnen eins sind und nach welchem das eine Prädikat des anderen wird, eine bloße Qualität oder, wie die Qualität subjektiv genommen wird, ein oder anderes Merkmal ist, wenn die Identität beider hierin als eine bloße Ähnlichkeit genommen wird.
     — Wissenschaft der Logik II, Werke 6, S. 387
+  In the syllogism of analogy it is concluded that because things of a certain kind have a certain property, therefore other things of the same kind have the same property, too.
+    — Encyclopedia §189, Addition (tr. Geraets, Suchting and Harris)
+    DE: Im Schluß der Analogie wird daraus, daß Dingen einer gewissen Gattung eine gewisse Eigenschaft zukommt, geschlossen, daß auch anderen Dingen derselben Gattung dieselbe Eigenschaft zukommt. So ist es z.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §189 Zusatz, Werke 8, S. 342–343
+  Since the syllogism of analogy is therefore the demand that it be mediated as against the immediacy with which its mediation is burdened, what it demands is the sublation of the moment of singularity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Indem also der Schluß der Analogie die Forderung seiner Vermittlung gegen die Unmittelbarkeit ist, mit welcher seine Vermittlung behaftet ist, so ist es das Moment der Einzelheit, dessen Aufhebung er fordert.
+    — Wissenschaft der Logik II, Werke 6, S. 390

@@ -34,6 +34,8 @@ Def: The third figure, singular, universal, particular, has no immediate premise
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism › The syllogism of existence › The third figure
+  The Encyclopaedia Logic
+    §191
 Citations:
   This third syllogism no longer has any single immediate premise; the connection S-U has been mediated by the first syllogism; the connection P-U by the second.
     — The Science of Logic, The syllogism of existence › The third figure (tr. di Giovanni)
@@ -43,3 +45,7 @@ Citations:
     — The Science of Logic, The syllogism of existence › The third figure (tr. di Giovanni)
     DE: Der Schluß E-A-B, an ihm selbst betrachtet, ist die Wahrheit des formalen Schlusses; er drückt dies aus, daß dessen Vermittlung die abstrakt allgemeine ist und die Extreme nach ihrer wesentlichen Bestimmtheit nicht in der Mitte, sondern nur nach ihrer Allgemeinheit enthalten [sind], vielmehr also das gerade nicht darin zusammengeschlossen ist …
     — Wissenschaft der Logik II, Werke 6, S. 369
+  According to its merely abstract determinations, this syllogism has the universal as its middle term-just as the syllogism of reflection has singularity [as its middle]; the latter according to the second figure, the former according to the third.
+    — Encyclopedia §191 (tr. Geraets, Suchting and Harris)
+    DE: Dieser Schluß hat, nach den bloß abstrakten Bestimmungen genommen, das Allgemeine, wie der Reflexionsschluß die Einzelheit - dieser nach der zweiten, jener nach der dritten Figur (§ 187) -, zur Mitte; das Allgemeine gesetzt als in sich wesentlich bestimmt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §191, Werke 8, S. 343

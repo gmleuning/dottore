@@ -30,6 +30,8 @@ Def: The judgement of existence, or qualitative judgement, is judgement in its i
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment › The judgment of existence
+  The Encyclopaedia Logic
+    §174
 Citations:
   The judgment is thus truth, for it is the agreement of the concept and reality. But it is not at first constituted in this way
     — The Science of Logic, Judgment › The judgment of existence (tr. di Giovanni)
@@ -39,3 +41,11 @@ Citations:
     — The Science of Logic, Judgment › The judgment of existence (tr. di Giovanni)
     DE: … weil die Unmittelbarkeit seine Bestimmung, im Unterschiede des Subjekts und Prädikats aber jenes das Unmittelbare, hierdurch das Erste und Wesentliche in diesem Urteile ist, so hat das Prädikat die Form eines Unselbständigen, das am Subjekte seine Grundlage hat. a. Das positive Urteil i. Das Subjekt und Prädikat sind, wie erinnert worden, zunächst Namen, deren wirkliche Bestimmung erst durch den Verlauf des Urteils erhalten wird.
     — Wissenschaft der Logik II, Werke 6, S. 311
+  Posited in the judgment, the singular as singular (inwardly reflected) has a predicate, against which the subject, as relating itself to itself, remains at the same time an other.-In existence the subject is no longer immediately qualitative, but in relationship and connectedness with an o ther (with an external world).
+    — Encyclopedia §174 (tr. Geraets, Suchting and Harris)
+    DE: § 174 Das Einzelne, als Einzelnes (reflektiert in sich) ins Urteil gesetzt, hat ein Prädikat, gegen welches das Subjekt als sich auf sich beziehendes zugleich ein Anderes bleibt. - In der Existenz ist das Subjekt nicht mehr unmittelbar qualitativ, sondern im Verhältnis und Zusammenhang mit einem Anderen, mit einer äußeren Welt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §174, Werke 8, S. 325
+  First, as immediate, judgment is the judgment of existence; its subject is immediately an abstract, existent singular, and the predicate is an immediate determinateness or property of it, an abstract universal.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil, wie es unmittelbar ist, ist es zunächst das Urteil des Daseins; unmittelbar ist sein Subjekt ein abstraktes, seiendes Einzelnes; das Prädikat eine unmittelbare Bestimmtheit oder Eigenschaft desselben, ein abstrakt Allgemeines.
+    — Wissenschaft der Logik II, Werke 6, S. 310

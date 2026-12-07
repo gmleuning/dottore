@@ -35,6 +35,8 @@ Def: The judgement of reflection is that in which the subject is a singular as s
 Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment › The judgment of reflection
+  The Encyclopaedia Logic
+    §174
 Citations:
   [T]he universal is no longer an abstract universality, or a singular property, but is posited as a universal that has collected itself together into a unity through the connection of different terms
     — The Science of Logic, Judgment › The judgment of reflection (tr. di Giovanni)
@@ -44,3 +46,7 @@ Citations:
     — The Science of Logic, Judgment › The judgment of reflection (tr. di Giovanni)
     DE: Sie drücken eine Wesentlichkeit aus, welche aber eine Bestimmung im Verhältnisse oder eine zusammenfassende Allgemeinheit ist.
     — Wissenschaft der Logik II, Werke 6, S. 326
+  The predicates of these judgments are all of them determinations of reflection, by which the immediate singularity of the subject is, of course, transcended, but where the concept of the subject is still not specified.This is the manner of judgment that we predominantly practice in our ordinary argumentation.
+    — Encyclopedia §174 (tr. Geraets, Suchting and Harris)
+    DE: Je konkreter der Gegenstand ist, um den es sich handelt, um so mehr Gesichtspunkte bietet derselbe der Reflexion dar, durch welche indes die eigentümliche Natur, d. h. der Begriff derselben nicht erschöpft wird.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §174, Werke 8, S. 326

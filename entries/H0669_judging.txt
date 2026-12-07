@@ -78,6 +78,9 @@ Def: Judging is the second moment of pure thinking, in which thinking, as infini
 Texts:
   The Philosophy of Mind
     §467
+  The Science of Logic
+  The Phenomenology of Spirit
+    ¶664
 Citations:
   As infinite negativity within itself, thinking is (2) essentially diremption,-judgement, which, however, no longer breaks up the concept into the previous opposition of universality and being, but differentiates in accordance with the specific interconnections of the concept
     — Encyclopedia §467 (tr. Wallace and Miller, rev. Inwood)
@@ -87,3 +90,11 @@ Citations:
     — Encyclopedia §467, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Der Begriff zeigt sich daher hier noch nicht in seiner eigenen Gestalt, sondern in der Form der begrifflosen Notwendigkeit.
     — Enzyklopädie III: Die Philosophie des Geistes, §467 Zusatz, Werke 10, S. 286
+  When by “subsumption” an external connection of subject and predicate is thought, and the subject is represented as something self-subsistent, then subsumption refers to the subjective act of judging mentioned above, namely the judging that starts off from the self-subsistence of both subject and predicate. Subsumption is then only the application of the universal to a particular or singular posited under it in accordance with an indeterminate representation, one of lesser quantity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Wenn beim Subsumieren an eine äußerliche Beziehung des Subjekts und Prädikats gedacht und das Subjekt als ein Selbständiges vorgestellt wird, so bezieht sich das Subsumieren auf das oben erwähnte subjektive Urteilen, worin von der Selbständigkeit beider ausgegangen wird. Die Subsumtion ist hiernach nur die Anwendung des Allgemeinen auf ein Besonderes oder Einzelnes, das unter dasselbe nach einer unbestimmten Vorstellung als von minderer Quantität gesetzt wird.
+    — Wissenschaft der Logik II, Werke 6, S. 308
+  Kant’s concept of synthetic a priori judgments – the concept of terms that are distinct and yet equally inseparable; of an identity which is within it …
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Begriff, den Kant in den synthetischen Urteilen a priori aufgestellt hat - der Begriff von Unterschiedenem, das ebenso untrennbar ist, einem Identischen, das an ihm selbst ungetrennt Unterschied ist -, gehört zu dem Großen und Unsterblichen seiner Philosophie.
+    — Wissenschaft der Logik I, Werke 5, S. 240

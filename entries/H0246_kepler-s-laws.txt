@@ -33,6 +33,7 @@ Phr:
 Def: Kepler's laws are the laws of absolutely free motion, discovered by Kepler with immortal fame and proved in the sense that Kepler gave the data their general expression. Hegel denies that Newton first proved them: the Newtonian formulae can be deduced from them, the idea of the planets' immanent connection with the sun was already Kepler's, and Newton did not prove the ellipse.
 Texts:
   The Philosophy of Nature
+    §269
     §270
 Citations:
   The laws of absolutely free motion were discovered, as is well known, by Kepler—a discovery of immortal fame.
@@ -43,3 +44,11 @@ Citations:
     — Encyclopedia §270, Addition (tr. Miller)
     DE: Newton hatte nicht zuerst den Gedanken, daß die Planeten in immanenter Beziehung zur Sonne stehen, sondern Kepler hatte ihn auch schon.
     — Enzyklopädie II: Die Naturphilosophie, §270 Zusatz, Werke 9, S. 98
+  It is admitted by mathematicians themselves that the Newtonian formulae may be deduced from Kepler's laws.
+    — Encyclopedia §269 (tr. Miller)
+    DE: Ich bemerke hierüber folgendes: 1. daß von den Mathematikern zugestanden wird, daß die Newtonschen Formeln sich aus den Keplerschen Gesetzen ableiten lassen.
+    — Enzyklopädie II: Die Naturphilosophie, §269, Werke 9, S. 86
+  Everything turns on the proof that the path is an ellipse, but Newton did not prove this, although it is the nerve of Kepler's law.
+    — Encyclopedia §269, Addition (tr. Miller)
+    DE: Alles kommt auf den Beweis an, daß die Bahn elliptisch sei; dieses hat aber Newton nicht bewiesen, und doch ist es der Nerv des Keplerschen Gesetzes.
+    — Enzyklopädie II: Die Naturphilosophie, §269 Zusatz, Werke 9, S. 98

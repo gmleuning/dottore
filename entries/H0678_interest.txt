@@ -45,9 +45,13 @@ Phr:
 Def: Interest is the moment of subjective individuality and its activity contained in what has been brought about, when the content of the urge is distinguished as what matters. Nothing comes about without it, even the most unselfish act, in which the individual must find satisfaction. It must not be confused with selfishness, which prefers its particular content to the objective one.
 Texts:
   The Philosophy of Mind
+    §404
     §475
   The Philosophy of Right
     §246
+  The Philosophical Propaedeutic
+  The Phenomenology of Spirit
+    ¶416
 Citations:
   In so far as the content of the urge is distinguished as the important thing from this activity of the subject, the thing which has come about contains the moment of subjective individuality and its activity: this is interest. Nothing comes about therefore without interest.
     — Encyclopedia §475 (tr. Wallace and Miller, rev. Inwood)
@@ -61,3 +65,7 @@ Citations:
     — The Philosophy of Right §246, Addition (tr. Nisbet)
     DE: Indem nach der Idee die Besonderheit selbst dieses Allgemeine, das in ihren immanenten Interessen ist, zum Zweck und Gegenstand ihres Willens und ihrer Tätigkeit macht, so kehrt das Sittliche als ein Immanentes in die bürgerliche Gesellschaft zurück; dies macht die Bestimmung der Korporation aus. b. Die Korporation
     — Grundlinien der Philosophie des Rechts, §246, Werke 7, S. 393
+  In as much as private gain does not constitute the direct result of moral conduct but depends rather upon the particular and, on the whole, accidental goodwill of others, there is to be found the sphere of mere inclination or favour, but Prudence consists in this: that one does not interfere with the inclinations of others but acts in their interest.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: … daß in Beziehung auf moralisches Betragen der eigene Nutzen zwar Folge sein kann, aber nicht als Zweck anzusehen ist. §/9 Insofern der eigene Nutzen nicht unmittelbar im moralischen Betragen liegt und von dem besonderen, im Ganzen zufälligen Wohlwollen anderer abhängt, so befindet man sich hier in der Sphäre der bloßen Zuneigungen zueinander, und die Klugheit besteht darin …
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 272

@@ -78,7 +78,11 @@ Phr:
 Def: Colour is the manifestation in which the bright element and the dark element, each separately existent, are at once united through transparency in a concrete, individualized unity: brittleness begins darkening, which becomes compact metallic solidity. With Goethe, Hegel rejects Newton's theory that white light is composed of five or seven colours as a barbarism applying composition to light.
 Texts:
   The Philosophy of Nature
+    §317
+    §319
     §320
+    §361
+  The Science of Logic
 Citations:
   Thus the dark element and the bright element, each separately existent, are at the same time posited through the intermediation of transparency in a concrete and individualized unity—the manifestation of colour.
     — Encyclopedia §320 (tr. Miller)
@@ -88,3 +92,7 @@ Citations:
     — Encyclopedia §320, Remark (tr. Miller)
     DE: … denn genau weiß dies die Theorie selbst nicht. - Über die Barbarei fürs erste der Vorstellung, daß auch beim Lichte nach der schlechtesten Reflexionsform, der Zusammensetzung …
     — Enzyklopädie II: Die Naturphilosophie, §320 Anmerkung, Werke 9, S. 246
+  If color is conceived as the concrete unity of light and darkness, then this genus has within it the determinateness that constitutes the principle of its particularization into species.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Wenn die Farbe als die konkrete Einheit von Hell und Dunkel begriffen worden, so hat diese Gattung die Bestimmtheit an ihr, welche das Prinzip ihrer Besonderung in Arten ausmacht.
+    — Wissenschaft der Logik II, Werke 6, S. 343

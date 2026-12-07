@@ -39,7 +39,12 @@ Phr:
 Def: The point is the first negation of space, since space is immediate self-externality without difference. Yet this negation is spatial negation, so that the point, essentially a relation that sublates itself, passes into the line. It is the being-for-self that negates space within space; line does not consist of points, being rather the point existing outside itself.
 Texts:
   The Philosophy of Nature
+    §253
+    §255
     §256
+  The Science of Logic
+  The Philosophy of Mind
+    §420
 Citations:
   As such, it is (a), first, the negation of space itself, because this is immediate differenceless self-externality, the point.
     — Encyclopedia §256 (tr. Miller)
@@ -47,3 +52,7 @@ Citations:
     — Enzyklopädie II: Die Naturphilosophie, §256, Werke 9, S. 44
   [T]he line is rather the point existing outside of itself, i.e. relating itself to space and sublating itself
     — Encyclopedia §256, Remark (tr. Miller)
+  To be sure, in the point spatial magnitude possesses the determinateness that corresponds to the one; but this point, in being externalized, becomes an other, becomes a line; because it is essentially a one which is only spatial, in connection it becomes a continuity in which puncticity, self-determinateness, the one, is sublated.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Raumgröße hat zwar an dem Punkte die dem Eins entsprechende Bestimmtheit; der Punkt aber wird, insofern er außer sich kommt, ein Anderes, er wird zur Linie; weil er wesentlich nur als Eins des Raumes ist, wird er in der Beziehung zu einer Kontinuität, in der die Punktualität, das Für-sich- Bestimmtsein, das Eins, aufgehoben ist.
+    — Wissenschaft der Logik I, Werke 5, S. 234

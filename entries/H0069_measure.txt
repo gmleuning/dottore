@@ -52,6 +52,10 @@ Def: Measure is the unity of quality and quantity. Being as such is determinaten
 Texts:
   The Science of Logic
     The Doctrine of Being › Measure
+  The Encyclopaedia Logic
+    §106
+    §108
+    §109
 Citations:
   Abstractly expressed, quality and quantity are in measure united.
     — The Science of Logic, Measure (tr. di Giovanni)
@@ -61,3 +65,7 @@ Citations:
     — The Science of Logic, Measure (tr. di Giovanni)
     DE: Das Dritte ist nun die sich auf sich selbst beziehende Äußerlichkeit; als Beziehung auf sich ist es zugleich aufgehobene Äußerlichkeit und hat an ihr selbst den Unterschied von sich, der als Äußerlichkeit das quantitative, als in sich zurückgenommene das qualitative Moment ist.
     — Wissenschaft der Logik I, Werke 5, S. 387
+  But since the new quantitative ratio, which is measure less with regard to the first, is just as qualitative, the measure less is also a measure; both of these transitions, from quality to quantity and vice versa, can once more be represented as infinite progress-as the self-sublation and restoration of measure in the measure less.
+    — Encyclopedia §109 (tr. Geraets, Suchting and Harris)
+    DE: Da aber das andere quantitative Verhältnis, das Maßlose des ersten, ebensosehr qualitativ ist, so ist das Maßlose gleichfalls ein Maß; welche beiden Übergänge von Qualität in Quantum und von diesem in jene wieder als unendlicher Progreß vorgestellt werden können - als das sich im Maßlosen Aufheben und Wiederherstellen des Maßes.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §109, Werke 8, S. 227

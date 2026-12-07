@@ -36,7 +36,9 @@ Phr:
 Def: The public authority (police) is the universal power that secures welfare in the sphere of contingency. Since the particular will still governs the choice of ends, this authority is restricted to contingencies and is an external organization; its aim is to actualize and maintain the universal contained within the particularity of civil society.
 Texts:
   The Philosophy of Right
+    §225
     §§231–249
+  The Difference Between Fichte's and Schelling's System of Philosophy
 Citations:
   Inasmuch as the particular will is still the principle governing the choice of this or that end, the universal authority by which security is ensured remains in the first instance, (a) restricted to the sphere of contingencies, and (b) an external organization.
     — The Philosophy of Right §231 (tr. Knox, rev. Houlgate)
@@ -46,3 +48,7 @@ Citations:
     — The Philosophy of Right §249 (tr. Knox, rev. Houlgate)
     DE: Die polizeiliche Vorsorge verwirklicht und erhält zunächst das Allgemeine, welches in der Besonderheit der bürgerlichen Gesellschaft enthalten ist …
     — Grundlinien der Philosophie des Rechts, §249, Werke 7, S. 393
+  The whole variety of crimes possible in imperfect States is prevented by making the police more perfect.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Durch die Vervollkommnung der Polizei ist der ganzen Menge von Verbrechen, die in unvollkommenen Staaten möglich sind, vorgebeugt, ζ. B. der Verfälschung von Wechseln und Geld.
+    — Jenaer Schriften, Werke 2, S. 89

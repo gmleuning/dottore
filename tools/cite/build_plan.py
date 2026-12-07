@@ -57,16 +57,26 @@ def main():
         else: de, ds = '', ''
         stats[d.split('=')[0]] += 1
         plan[nid]['cites'].append([r['en'], r['src'], de, ds])
-    newp = os.path.join(DATA, 'new.jsonl')
-    if os.path.exists(newp) and not os.environ.get('NO_NEW'):
-        revn = read_tsv('review_new.tsv')
+    for nn in ('new.jsonl', 'new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl'):
+        newp = os.path.join(DATA, nn)
+        if not os.path.exists(newp) or os.environ.get('NO_NEW'): continue
+        revn = read_tsv('review_' + nn.replace('.jsonl', '.tsv'))
         for j, x in enumerate(json.loads(l) for l in open(newp, encoding='utf-8')):
             d = revn.get(j, 'ok')
             if d == 'drop': stats['new_drop'] += 1; continue
             en = d[3:] if d.startswith('en=') else x['en']
-            de = d[3:] if d.startswith('de=') else tidy(x['de'])
+            de = d[3:] if d.startswith('de=') else tidy(x['de']) if x['de'] else ''
             p = plan.setdefault(x['nid'], {'cites': [], 'texts_add': []})
-            p['cites'].append([en, x['src'], de, x['de_src']]); w, loc = x['texts']; p['texts_add'].append([w, '' if loc.startswith('Werke') else loc]); stats['new'] += 1
+            src = x['src']; w, loc = x['texts']
+            if not de and x['key'] in ('enl', 'nat', 'mind', 'right', 'prop'):   # § came from the German match: unreliable
+                src = re.sub(r' §\d+(?:, (?:Addition|Remark))?', '', src); loc = ''
+            p['cites'].append([en, src, de, x['de_src'] if de else ''])
+            p['texts_add'].append([w, '' if loc.startswith('Werke') else loc]); stats[nn] += 1
+    locp = os.path.join(DATA, 'locs.jsonl')        # further § / ¶ locations (locgen.py)
+    if os.path.exists(locp):
+        for x in (json.loads(l) for l in open(locp, encoding='utf-8')):
+            if x['score'] < float(os.environ.get('MINLOC', 0.65)): continue
+            plan.setdefault(x['nid'], {'cites': None, 'texts_add': []})['texts_add'].append([x['work'], x['loc']]); stats['locs'] += 1
     json.dump(plan, open(os.path.join(DATA, 'plan.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print(dict(stats), len(plan), 'entries')
 

@@ -35,6 +35,8 @@ Def: Induction is the syllogism of reflection whose middle term is singularity c
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism › The syllogism of reflection › The syllogism of induction
+  The Encyclopaedia Logic
+    §189
 Citations:
   Induction, therefore, is not the syllogism of mere perception or of contingent existence, like the second figure corresponding to it, but the syllogism of experience – of the subjective gathering together of singulars in the genus, and of the conjoining of the genus with a universal determinateness on the ground that the latter is found in all singulars.
     — The Science of Logic, The syllogism of reflection › The syllogism of induction (tr. di Giovanni)
@@ -44,3 +46,11 @@ Citations:
     — The Science of Logic, The syllogism of reflection › The syllogism of induction (tr. di Giovanni)
     DE: Die Induktion ist vielmehr noch wesentlich ein subjektiver Schluß.
     — Wissenschaft der Logik II, Werke 6, S. 385
+  The syllogism of Allness refers us to the syllogism of induction, in which the single instances form the concluding middle.
+    — Encyclopedia §189, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Schluß der Allheit verweist auf den Schluß der Induktion, in welcher die Einzelnen die zusammenschließende Mitte bilden.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §189, Werke 8, S. 342
+  In induction this deficiency is eliminated; here the middle term is “all singulars”; the proposition, U-S, which contains as the subject the objective universal or the genus set apart as an extreme, has a predicate which is of at least equal extension as the subject and is consequently identical with it for external reflection.
+    — The Science of Logic (tr. di Giovanni)
+    DE: In der Induktion ist dieser Mangel gehoben; die Mitte ist hier: Alle Einzelnen; der Satz A-E, welcher das objektive Allgemeine oder [die] Gattung als zum Extrem ausgeschieden, als Subjekt enthält, hat ein Prädikat, das mit ihm wenigstens von gleichem Umfange, hiermit für die äußere Reflexion identisch ist.
+    — Wissenschaft der Logik II, Werke 6, S. 384

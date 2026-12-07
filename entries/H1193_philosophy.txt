@@ -46,8 +46,13 @@ Phr:
 Def: Philosophy is the unity of art and religion: the intuition of art and the representing totality of religion are held together, gathered into simple spiritual intuition and raised to self-conscious thinking. It is the concept of art and religion thinkingly known, in which the diversity of the content is cognized as necessary and this necessity as free. It shares its content with religion and differs from it in the form of thought.
 Texts:
   The Philosophy of Mind
+    §389
+    §562
     §§572–577
   Aesthetics
+  Lectures on the History of Philosophy
+  The Encyclopaedia Logic
+    §61
 Citations:
   This knowledge is thus the thinkingly cognized concept of art and religion, in which the diversity in the content is cognized as necessary, and this necessity is cognized as free.
     — Encyclopedia §572 (tr. Wallace and Miller, rev. Inwood)
@@ -61,3 +66,7 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: In solcher Weise sind in der Philosophie die beiden Seiten der Kunst und Religion vereinigt: die Objektivität der Kunst, welche hier zwar die äußere Sinnlichkeit verloren, aber deshalb mit der höchsten Form des Objektiven, mit der Form des Gedankens vertauscht hat, und die Subjektivität der Religion, welche zur Subjektivität des Denkens gereinigt ist.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 139
+  Thinking separates itself from theology, j ust as in Greek culture too it separated itself from the mythology of the folk religion and only at the end, in the Alexandrian philosophy, did it again seek out this form for thinking and reconcile the mythological representations with it. 2 Here too, therefore, we leave behind the unity of theology with philosophy.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Das Denken ist damit freier, und so verlassen wir jetzt seine Einheit mit der Theologie; es trennt sich von derselben, wie es auch bei den Griechen sich separiert hat von der Mythologie, der Volksreligion und erst am Ende, zur Zeit der Alexandriner, diese Formen wieder aufgesucht und die mythologischen Vorstellungen erfüllt hat mit der Form des Gedankens.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 64

@@ -31,6 +31,8 @@ Def: Real ground is ground in which ground and grounded have different contents,
 Texts:
   The Science of Logic
     The Doctrine of Essence › Ground › Determinate ground › Real ground
+  The Encyclopaedia Logic
+    §193
 Citations:
   Now the moment ground and grounded have a diverse content, the ground-connection has ceased to be a formal one; the turning back to the ground and the procession forward from ground to posited is no longer a tautology; the ground is realized.
     — The Science of Logic, Determinate ground › Real ground (tr. di Giovanni)
@@ -40,3 +42,7 @@ Citations:
     — The Science of Logic, Determinate ground › Real ground (tr. di Giovanni)
     DE: Außer diesem Inhalte des Grundes hat aber das Begründete nunmehr auch seinen eigentümlichen und ist somit die Einheit von einem zweifachen Inhalt.
     — Wissenschaft der Logik II, Werke 6, S. 104
+  The ground is just the unity of the Concept at the level of essence; the relationship is just the relation of real sides that are supposed to be only inwardly reflected-the Concept is the unity of the two, and the object is a unity which is not just one appropriate to essence, but one that is inwardly universal: it does not merely contain real distinctions, but contains them as totalities within itself.
+    — Encyclopedia §193 (tr. Geraets, Suchting and Harris)
+    DE: … aus dem die Existenz hervorgeht, das Kefiexionsverhältnis, das sich zur Wirklichkeit aufhebt, sind nichts anderes als der noch unvollkommen gesetzte Begriff, oder es sind nur abstrakte Seiten desselben, — der Grund ist dessen nur wesenhafte Einheit, das Verhältnis nur die Beziehung von reellen, nur in sich reflektiert sein sollenden Seiten; - der Begriff ist die Einheit von beiden und das Objekt nicht nur wesenhafte, sondern in sich allgemeine Einheit …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §193, Werke 8, S. 346

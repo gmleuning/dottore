@@ -142,6 +142,13 @@ Def: Motion is the vanishing and self-renewal of space in time and of time in sp
 Texts:
   The Philosophy of Nature
     §261
+    §269
+  The Phenomenology of Spirit
+    ¶152
+    ¶153
+  Aesthetics
+  The Encyclopaedia Logic
+    §200
 Citations:
   [A] process in which time posits itself spatially as place, but in which place, too, as indifferent spatiality, is immediately posited as temporal
     — Encyclopedia §261 (tr. Miller)
@@ -151,3 +158,11 @@ Citations:
     — Encyclopedia §261 (tr. Miller)
     DE: Dies Werden ist aber selbst ebensosehr das in sich Zusammenfallen seines Widerspruchs …
     — Enzyklopädie II: Die Naturphilosophie, §261, Werke 9, S. 56
+  In the movement of falling, force is the simple, or gravity, for which the law is that the magnitudes of the distinct moments of the motion, or the time elapsed and the space traversed, relate themselves to each other as root and square.
+    — The Phenomenology of Spirit ¶152 (tr. Pinkard)
+    DE: Bei der Bewegung des Falles ist die Kraft das Einfache, die Schwere, welche das Gesetz hat, daß die Größen der unterschiedenen Momente der Bewegung, der verflossenen Zeit und des durchlaufenen Raumes, sich wie Wurzel und Quadrat zueinander verhalten.
+    — Phänomenologie des Geistes, Werke 3, S. 123
+  This, regarded just as movement, is nothing other than the purely abstract freedom of changing place from time to time, in which the animal proves itself to be wholly capricious and its movement haphazard.
+    — Aesthetics (tr. Knox)
+    DE: Diese als Bewegung überhaupt angesehen ist nichts als die ganz abstrakte Freiheit der zeitlichen Ortsveränderung, in welcher sich das Tier als durchaus willkürlich und seine Bewegung als zufällig erweist.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 163

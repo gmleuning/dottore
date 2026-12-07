@@ -32,6 +32,7 @@ Def: The categorical syllogism has one or both premises categorical and takes ob
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism › The syllogism of necessity › The categorical syllogism
+  Nürnberger und Heidelberger Schriften
 Citations:
   Taken in its full import, the categorical syllogism is the first syllogism of necessity, one in which a subject is conjoined with a predicate through its substance.
     — The Science of Logic, The syllogism of necessity › The categorical syllogism (tr. di Giovanni)
@@ -41,3 +42,5 @@ Citations:
     — The Science of Logic, The syllogism of necessity › The categorical syllogism (tr. di Giovanni)
     DE: Da aber die Mitte die wesentliche Natur des Einzelnen, nicht irgendeine der Bestimmtheiten oder Eigenschaften desselben ist und ebenso das Extrem der Allgemeinheit nicht irgendein abstraktes Allgemeines, auch wieder nur eine einzelne Qualität, sondern die allgemeine Bestimmtheit, das Spezifische des Unterschiedes der Gattung ist, so fällt die Zufälligkeit weg, daß das Subjekt nur durch irgendeinen Medius Terminus mit irgendeiner Qualität zusammengeschlossen wäre.
     — Wissenschaft der Logik II, Werke 6, S. 393
+  Der kategorische Schluß hat zur Mitte die an und für sich seiende Allgemeinheit oder die Natur des einzelnen Subjektes, von der als solcher eine wesentliche Eigenschaft ausgesagt und mit diesem Subjekt zusammengeschlossen wird.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 154

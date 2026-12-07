@@ -29,6 +29,12 @@ Def: Externality is the character of the sensory object in so far as it is somet
 Texts:
   The Philosophy of Mind
     §418
+  The Science of Logic
+  The Philosophy of Nature
+    §249
+    §361
+  The Encyclopaedia Logic
+    §146
 Citations:
   [I]n general a unit that is, both in its existence and in its constitution, a given for me, something, therefore, of which I know neither why it is nor why it has this determinate nature, nor whether it is something true.
     — Encyclopedia §418, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -38,3 +44,7 @@ Citations:
     — Encyclopedia §418, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Die dem Sinnlichen eigentümliche Form aber, das Sich-selber-äußerlich- Sein, das Außereinandertreten in Raum und Zeit, ist die (wie wir § 448 sehen werden) von der Anschauung erfaßte Bestimmung des Objekts, - dergestalt …
     — Enzyklopädie III: Die Philosophie des Geistes, §418 Zusatz, Werke 10, S. 207
+  Thus the externality is its inwardness; their connection is one of absolute identity; and the transition of the actual into the possible, of being into nothing, is a self-re joining; contingency is absolute necessity; it is itself the presupposing of that first absolute actuality.
+    — The Science of Logic (tr. di Giovanni)
+    DE: So ist die Äußerlichkeit ihre Innerlichkeit, ihre Beziehung ist absolute Identität, und das Übergehen des Wirklichen in Mögliches, des Seins in Nichts [ist] ein Zusammengehen mit sich selbst-, die Zufälligkeit ist absolute Notwendigkeit; sie selbst ist das Voraussetzen jener ersten absoluten Wirklichkeiten.
+    — Wissenschaft der Logik II, Werke 6, S. 218

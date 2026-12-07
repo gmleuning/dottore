@@ -1,7 +1,7 @@
 """Write a citation plan into entries/.
 plan.json: {nid: {"cites": [[en, src, de, de_src], ...], "texts_add": [[work, location], ...]}}
 "cites" replaces the entry's Citations (in that order); de/de_src may be "". texts_add is merged into Texts."""
-import json, os, sys
+import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..', '..')
 DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -30,6 +30,9 @@ def merge_texts(texts, add):
                 if loc and loc not in ww[1]: ww[1].append(loc)
                 break
         else: works.append([w, [loc] if loc else []])
+    for ww in works:                # a list of bare § or ¶ numbers is kept in order
+        if ww[1] and all(re.match(r'^[§¶]+\s?\d+', l) for l in ww[1]):
+            ww[1].sort(key=lambda l: int(re.search(r'\d+', l).group()))
     return '\n'.join(x for w, ls in works for x in [w] + [SUB + l for l in ls])
 
 def main(path):
@@ -37,7 +40,7 @@ def main(path):
     E = entries.load(); changed = []
     for nid, p in plan.items():
         e = E[nid]
-        if 'cites' in p: e['Citations'] = cites_field(p['cites'])
+        if p.get('cites') is not None: e['Citations'] = cites_field(p['cites'])
         if p.get('texts_add'): e['Texts'] = merge_texts(e.get('Texts', ''), p['texts_add'])
         changed.append(nid)
     bad = entries.check({n: E[n] for n in changed})

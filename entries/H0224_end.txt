@@ -47,6 +47,9 @@ Def: The end is the result in which the method returns to its beginning, restori
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The absolute idea
+  Aesthetics
+  The Phenomenology of Spirit
+    ¶43
 Citations:
   By virtue of the nature of the method just indicated, the science presents itself as a circle that winds around itself, where the mediation winds the end back to the beginning which is the simple ground; the circle is thus a circle of circles
     — The Science of Logic, The absolute idea (tr. di Giovanni)
@@ -56,3 +59,7 @@ Citations:
     — The Science of Logic, The absolute idea (tr. di Giovanni)
     DE: So ist denn auch die Logik in der absoluten Idee zu dieser einfachen Einheit zurückgegangen, welche Ihr Anfang ist; die reine Unmittelbarkeit des Seins, in dem zuerst alle Bestimmung als ausgelöscht oder durch die Abstraktion weggelassen erscheint, ist die durch die Vermittlung, nämlich die Aufhebung der Vermittlung zu ihrer entsprechenden Gleichheit mit sich gekommene Idee.
     — Wissenschaft der Logik II, Werke 6, S. 571
+  In finite purposiveness, end and means remain external to one another, since the end stands in no inner essential relation to the material of its realization.z In this case the idea of the end is explicitly distinguished from the object in which the end appears as realized.
+    — Aesthetics (tr. Knox)
+    DE: In der endlichen Zweckmäßigkeit bleiben Zweck und Mittel einander äußerlich, indem der Zweck zum Material seiner Ausführung in keiner wesentlichen inneren Beziehung steht. In diesem Falle unterscheidet sich die Vorstellung des Zwecks für sich von dem Gegenstande, in welchem der Zweck als realisiert erscheint.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 84

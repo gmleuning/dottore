@@ -41,6 +41,8 @@ Def: Singularity is the concept reflected out of its determinateness into itself
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The concept › The singular
+  The Encyclopaedia Logic
+    §166
 Citations:
   At first, therefore, singularity appears as the reflection of the concept out of its determinateness into itself.
     — The Science of Logic, The concept › The singular (tr. di Giovanni)
@@ -50,3 +52,7 @@ Citations:
     — The Science of Logic, The concept › The singular (tr. di Giovanni)
     DE: Ihr höheres und höchstes Allgemeines, zu dem sie sich erhebt, ist nur die immer inhaltsloser werdende Oberfläche; die von ihr verschmähte Einzelheit ist die Tiefe, in der der Begriff sich selbst erfaßt und als Begriff gesetzt ist.
     — Wissenschaft der Logik II, Werke 6, S. 296
+  The copula "is" flows from the nature of the Concept: to be identical with itself in its uttering;- as moments of the Concept, the singular and the universal are the sort of determinacies that cannot be isolated.
+    — Encyclopedia §166 (tr. Geraets, Suchting and Harris)
+    DE: Die Kopula »ist« kommt von der Natur des Begriffs, in seiner Entäußerung identisch mit sich zu sein; das Einzelne und das Allgemeine sind als seine Momente solche Bestimmtheiten, die nicht isoliert werden können.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §166, Werke 8, S. 317

@@ -57,7 +57,9 @@ Phr:
 Def: Imagination is the second stage of representation, where intelligence works freely on the images it possesses and the opposition arises between the represented and the intuited content. It first reproduces images from its inwardness, then associates them and raises them to universal representations, and finally, as phantasy, gives its universals a pictorial reality in symbol and sign, so forming the transition to memory.
 Texts:
   The Philosophy of Mind
+    §450
     §§455–460
+  Aesthetics
 Citations:
   But, secondly, imagination does not merely summon up again the images present in it but relates them to each other and in this way raises them to universal representations.
     — Encyclopedia §455, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -67,3 +69,7 @@ Citations:
     — Encyclopedia §455, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Die dritte Stufe in dieser Sphäre ist diejenige, auf welcher die Intelligenz ihre allgemeinen Vorstellungen mit dem Besonderen des Bildes identisch setzt, somit ihnen ein bildliches Dasein gibt.
     — Enzyklopädie III: Die Philosophie des Geistes, §455 Zusatz, Werke 10, S. 264
+  Instead of a peaceful picture, imagination seizes on external phenomena and juxtaposes them fragmentarily and in disorder, and since in its inner life it does not achieve any firm articulation of its particular ideas, it avails itself in its external expression of only an arbitrary and irregular rhythm.
+    — Aesthetics (tr. Knox)
+    DE: In dieser Unbestimmtheit kann sich das subjektive Innere seinen unerreichbaren Gegenstand nicht in beruhigter Schönheit vorstellen und seines Ausdrucks im Kunstwerke genießen; statt eines ruhigen Bildes stellt die Phantasie die äußerlichen Erscheinungen, die sie ergreift, ungeregelter, abgerissen zusammen, und da sie im Inneren zu keiner festen Gliederung der besonderen Vorstellungen gelangt …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 453

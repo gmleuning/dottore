@@ -65,7 +65,11 @@ Phr:
 Def: Heat is matter's self-restoration to formlessness and fluidity, the triumph of its abstract homogeneity over specific determinatenesses, an existing activity of dissolution which appears formally as expansion. Unlike passive breaking, it belongs to qualitative cohesion: while repelling force the body inwardly yields, and this inner melting is the birthplace of heat, in which sound perishes.
 Texts:
   The Philosophy of Nature
+    §284
+    §302
     §§303–307
+    §354
+  The Science of Logic
 Citations:
   Heat is the self-restoration of matter to its formlessness, its fluidity, the triumph of its abstract homogeneity over specific determinatenesses; its abstract, merely implicit continuity, as negation of the negation, is here posited as an activity, as an existent dissolution.
     — Encyclopedia §303 (tr. Miller)
@@ -75,3 +79,7 @@ Citations:
     — Encyclopedia §303, Addition (tr. Miller)
     DE: Dieses in sich Flüssigwerden des Körpers ist die Geburtsstätte der Wärme, worin der Ton sich tötet …
     — Enzyklopädie II: Die Naturphilosophie, §303 Zusatz, Werke 9, S. 185
+  The ratio of the temperature, represented as external, to the temperature of a particular body which is at the same time dependent on that temperature, does not have a fixed ratio exponent; the increase or decrease of this heat does not proceed uniformly with the increase or decrease of the external heat. – A temperature is being assumed here which is absolutely external, of which the alteration would be merely external or purely quantitative.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Verhältnis der Temperatur, die als äußerliche vorgestellt wird, zur Temperatur eines bestimmten Körpers, die zugleich von jener abhängig ist, hat nicht einen festen Verhältnisexponenten; die Vermehrung oder Verminderung dieser Wärme geht nicht gleichförmig mit der Zu- und Abnahme der äußerlichen fort. - Es wird hierbei eine Temperatur als äußerlich überhaupt angenommen, deren Veränderung bloß äußerlich oder rein quantitativ sei.
+    — Wissenschaft der Logik I, Werke 5, S. 401

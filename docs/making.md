@@ -109,7 +109,13 @@ sentence of the *Werke* and of the English translations in `data/txt` with a mul
 align them. Their data (the model, sentence files, embeddings and alignments, about 500 MB) is not committed: it lives
 in `work/cite/`, or wherever `DOTTORE_CITE_DATA` points, and is rebuilt in this order: `prep_de`, `prep_en`,
 `embed_de`, `embed_en`, `docalign`, `locate_q`, `finalize` (existing citations); `retrieve`, `assemble` (new ones);
-then `build_plan` and `apply_plan`. `spell.py` repairs OCR misreadings in the German.
+then `build_plan` and `apply_plan`, and `keep_prior` (given a copy of `entries/` from before the apply, it keeps the earlier
+text of every citation that was already there, so corrections made by hand in `entries/` survive a rebuild). The later
+rounds of new quotations were hand-reviewed from candidate lists: `select_new`/`make_new` (round 1), `select2`/`make_new2`,
+`make_new3` (German alone), `select4`/`make_new4`, and `tgen`/`make_new6`, which takes *Werke* sentences in which the
+entry's German head is the subject of a statement ("Das Dasein ist …"); `egen` does the same over the English
+translations. `locgen` adds further § and ¶ locations to `Texts` where the head is the subject of a statement close in
+meaning to the entry (only those scoring 0.65 or more are applied). `spell.py` repairs OCR misreadings in the German.
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 
