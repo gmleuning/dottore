@@ -26,7 +26,7 @@ Phr:
 # ---- Hegel ----
 Def: Berkeley, who held that to be is to be perceived.
 Texts:
-  Vorlesungen über die Geschichte der Philosophie III
+  Lectures on the History of Philosophy
     Idealismus und Skeptizismus › Berkeley
 Citations:
   Berkeley macht diesen Unterschied nicht, ob in seinen Empfindungen notwendiger Zusammenhang ist oder nicht.
