@@ -37,5 +37,9 @@ Texts:
 Citations:
   This third syllogism no longer has any single immediate premise; the connection S-U has been mediated by the first syllogism; the connection P-U by the second.
     — The Science of Logic, The syllogism of existence › The third figure (tr. di Giovanni)
+    DE: Indem die Mitte in dieser Bestimmung, welche ihre Wahrheit ist, gesetzt wird, ist dies aber eine andere Form des Schlusses. c. Die dritte Figur: E-A-B i. Dieser dritte Schluß hat keine einzige unmittelbare Prämisse mehr; die Beziehung E-A ist durch den ersten, die Beziehung B-A durch den zweiten Schluß vermittelt worden.
+    — Wissenschaft der Logik II, Werke 6, S. 369
   Considered in itself, the syllogism S-U-P is the truth of the formal syllogism; it expresses the fact that its mediating middle is the abstract universal and that the extremes are not contained in it according to their essential determinateness but only according to their universality
     — The Science of Logic, The syllogism of existence › The third figure (tr. di Giovanni)
+    DE: Der Schluß E-A-B, an ihm selbst betrachtet, ist die Wahrheit des formalen Schlusses; er drückt dies aus, daß dessen Vermittlung die abstrakt allgemeine ist und die Extreme nach ihrer wesentlichen Bestimmtheit nicht in der Mitte, sondern nur nach ihrer Allgemeinheit enthalten [sind], vielmehr also das gerade nicht darin zusammengeschlossen ist, was vermittelt sein sollte.
+    — Wissenschaft der Logik II, Werke 6, S. 369
