@@ -12,9 +12,8 @@ N:
   rote learning, learning by heart, parroting, mechanical repetition
   data, website, internet, computer, software, laptop, iPad
   malware, metadata, spreadsheet, ethernet, lynx, workstation, mainframe, cyberspace, bbs, autocorrect, keypad, supercomputer, spyware, ransomware, assembler, parser, Argus
-  computer network, memory board, computer memory, software system, software program, computer software, computer storage, electronic computer, software package, information processing system, computing machine, computing device, data processor, peripheral device, computer peripheral, internet site, local area network, home computer, computer program, wide area network, digital computer, bus network, read-only memory, local memory, operating system, web site, real storage, read-only storage, fixed storage, computer programme, raw data, output device, input device, data input device, virtual storage, virtual memory, database management system, accounting data, alpha software, beta software, quantum computer, tablet computer, compatible software, software documentation, computer-aided design, shrink-wrapped software, analog computer, volatile storage, non-volatile storage, supervisory software, analogue computer, authoring language, job control, system program, service program, source program, systems program, personal information manager, personal computer, executive program
   trojan
-  app, apps, application, browser, database, hardware, desktop, tablet, smartphone, keyboard, touchscreen, interface, processor, chip, pixel, backup, patch, setup, template, tutorial, beta, demo, cloud, server, wifi, broadband, bandwidth, algorithm, artificial intelligence, AI, chatbot, bot, coding, programming, programmer, coder, developer, hacker, geek, techie [Coll.], cybersecurity, password, login, username, spam, virus, firewall, bug, cursor, icon, folder, file, screenshot, emoji, collop, logometer†, suan- pan†, abacist†
+  logometer†, suan- pan†, abacist†
   mnemonics
 
 V:
@@ -63,6 +62,7 @@ Texts:
   The Philosophy of Mind
     §§463–464
   The Science of Logic
+    Werke 6, S. 410
 Citations:
   We obviously do not really know a composition by heart, until we attach no sense to the words
     — Encyclopedia §463, Remark (tr. Wallace and Miller, rev. Inwood)
