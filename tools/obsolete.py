@@ -77,15 +77,12 @@ def main():
         inpos = [d for d in ds if d['pos'] in POS.get(sec, ())] or ds
         own = [s for d in inpos for s in d['senses'] if not s['formof'] and s['g']]
         form_cur = any(s['formof'] and not (tags(s) & OLD) for d in inpos for s in d['senses'])
-        old = [s for s in own if 'obsolete' in tags(s)]
+        old = [s for s in own if tags(s) & OLD]
         cur = [s for s in own if not (tags(s) & OLD)]
-        arch = [s for s in own if 'archaic' in tags(s) and 'obsolete' not in tags(s)]
         if not cur and not form_cur:
-            if not own:
-                forms = [s for d in inpos for s in d['senses'] if s['formof']]
-                return ('old' if any('obsolete' in tags(s) for s in forms) else 'unused' if unused(c) else 'current'), forms
-            if not arch: return 'old', own
-            return ('unused' if unused(c) else 'current'), own          # archaic: obsolete only if no longer in use at all
+            if own: return 'old', own
+            forms = [s for d in inpos for s in d['senses'] if s['formof']]
+            return ('old' if any(tags(s) & OLD for s in forms) else 'unused' if unused(c) else 'current'), forms
         if old and cur: return 'mixed', own
         return 'current', own
     st = {}
@@ -107,7 +104,7 @@ def main():
         w = occ[k][4]; best_old = best_cur = -1; g_old = g_cur = ''
         for s in st[(w, occ[k][6])][1]:
             c = float(E[f"{w}: {s['g']}"] @ C[n])
-            if 'obsolete' in tags(s):
+            if tags(s) & OLD:
                 if c > best_old: best_old, g_old = c, s['g']
             elif c > best_cur: best_cur, g_cur = c, s['g']
         decide[k] = (best_old >= 0.55 and best_old - best_cur >= 0.15, round(best_old, 3), round(best_cur, 3), g_old, g_cur)
@@ -115,10 +112,10 @@ def main():
     for k, (f, i, j, it, c, _, sec) in enumerate(occ):
         had = '†' in it or '[Obs.]' in it; s, ss = st[(c, sec)]
         if s == 'old':                            # the extract's tags can leak between nested senses: add a mark only
-            if had or zipfq(c) < 1.5: mark, why = True, 'obsolete in every sense: ' + '; '.join(x['g'] for x in ss)[:160]
-            else: mark, why = False, 'labelled obsolete, but in use today (frequency %.1f)' % zipfq(c)
+            if had or zipfq(c) < 4: mark, why = True, 'obsolete or archaic in every sense: ' + '; '.join(x['g'] for x in ss)[:160]
+            else: mark, why = False, 'labelled obsolete or archaic, but common today (frequency %.1f)' % zipfq(c)
         elif s == 'unused':                       # no label, no frequency: no modern evidence either way
-            mark, why = had, 'no modern evidence (' + ('archaic' if ss else 'not in Wiktionary') + ', no frequency): left as it was'
+            mark, why = had, 'no modern evidence (not in Wiktionary, no frequency): left as it was'
         elif s == 'hegel': mark, why = False, "in Hegel's vocabulary (modern translations)"
         elif s == 'current':
             if ' ' not in c and zipfq(c) == 0: mark, why = had, 'listed without label but no frequency: left as it was'
@@ -128,7 +125,7 @@ def main():
             if m and not had: m = False                         # sense matching is too unreliable to add a mark on
             mark, why = m, f"sense here {'old' if m else 'current'} ({bo} vs {bc}): {go if m else gc}"[:200]
         else:
-            old = [t for t in tok_old(c) if zipfq(t) < 1.5]
+            old = [t for t in tok_old(c) if zipfq(t) < 4]
             mark, why = (True, 'contains ' + ', '.join(old)) if old else (had, 'not in Wiktionary; no obsolete word in it: left as it was')
         newmark[(f, i, j)] = mark
         if mark != had: rows.append(('add' if mark else 'remove', s, c, os.path.basename(f)[:5], why))
