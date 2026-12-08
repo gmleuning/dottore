@@ -1,13 +1,20 @@
-"""Re-judge the obsolete mark (†) on English words against today's usage, by Wiktionary's sense labels
-(the kaikki.org extract; filter it to Dottore's words with work/obs/filt.py first -> work/obs/wikt_en.jsonl).
+"""Re-judge the obsolete mark (†) on English words against today's usage.
 
-The dagger in the source text (Roget 1911, Gutenberg #10681) merges three different marks: Roget's own 1911 dagger,
-MICRA's 1991 '|!' and its spell-checker flag '[obs3]' (which is how Allah, Brahma or titbit came to be 'obsolete').
-None is kept as such. Here a word is obsolete when it is so today:
-  - every sense Wiktionary gives it is labelled obsolete or archaic ('dated' still counts as current);
-  - or it is current in some senses but the sense meant here (matched against the other words of its line) is one
-    labelled obsolete or archaic;
-  - a phrase Wiktionary lacks is obsolete when one of its words is.
+The dagger in the source text (Roget 1911, Gutenberg #10681) merges three different marks: Roget's own dagger for
+words obsolete in 1911, MICRA's 1991 '|!' and its spell-checker flag '[obs3]' (which is how Allah, Brahma or titbit
+came to be 'obsolete' while Jahweh was not). The tag [Obs.] has the same origin. None is kept as such; today is the bar.
+
+A word is marked obsolete (†) when
+  - Wiktionary (the kaikki.org extract) labels every sense it has in this part of speech 'obsolete'; or
+  - it is current in some senses, but the sense meant here, matched against the other words of its line, is clearly
+    one labelled 'obsolete'; or
+  - Wiktionary gives it no such label, but it has no measurable frequency in modern English (wordfreq): it is not in use.
+'Archaic' and 'dated' words still in use (verily, asunder) are not obsolete. Inflected forms of current words are
+current. Hegel's own vocabulary (any word used three times or more in the modern translations, e.g. chemism,
+diremption) is never marked. A phrase Wiktionary lacks is obsolete when one of its words is.
+
+Inputs, in work/obs/: wikt_en.jsonl (the kaikki extract filtered to Dottore's words by filt.py) and
+hegel_en_tokens.json (word counts of the modern translations). Needs `pip install wordfreq`.
 Usage: python tools/obsolete.py [--apply]   (writes work/obs/review.tsv either way)"""
 import glob, json, os, re, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -50,57 +57,70 @@ def main():
                 items = l.strip().split(', ')
                 for j, it in enumerate(items):
                     c = core(it)
-                    if c: occ.append((f, i, j, it, c, [core(x) for x in items]))
-    # whole-word status
-    def word_status(c):
-        ss = senses(W, c)
-        if ss is None: return 'absent', None
-        old = [s for s in ss if tags(s) & OLD]
-        if len(old) == len(ss): return 'old', ss
-        return ('mixed' if old else 'current'), ss
+                    if c: occ.append((f, i, j, it, c, [core(x) for x in items], sec))
+    from wordfreq import zipf_frequency
+    HEG = {w for w, n in json.load(open(os.path.join(OBS, 'hegel_en_tokens.json'))).items() if n >= 3}
+    POS = {'N': {'noun', 'name', 'phrase', 'prep_phrase', 'proverb'}, 'V': {'verb', 'phrase'},
+           'Adj': {'adj', 'phrase', 'prep_phrase'}, 'Adv': {'adv', 'phrase', 'prep_phrase'}}
+    def lookup(c):
+        return W.get(c) or (W.get(c.lower()) if c != c.lower() else None) or (W.get(c[:1].upper() + c[1:]) if c[:1].islower() else None)
+    def unused(c): return ' ' not in c and zipf_frequency(c, 'en') == 0
+    def word_status(c, sec):
+        if c.lower() in HEG: return 'hegel', None
+        ds = lookup(c)
+        if not ds: return ('unused' if unused(c) else 'absent'), None
+        inpos = [d for d in ds if d['pos'] in POS.get(sec, ())] or ds
+        own = [s for d in inpos for s in d['senses'] if not s['formof'] and s['g']]
+        form_cur = any(s['formof'] and 'obsolete' not in tags(s) for d in inpos for s in d['senses'])
+        old = [s for s in own if 'obsolete' in tags(s)]
+        cur = [s for s in own if 'obsolete' not in tags(s)]
+        if not cur and not form_cur:
+            if old: return 'old', own
+            forms = [s for d in inpos for s in d['senses'] if s['formof']]
+            return ('old' if forms else 'unused' if unused(c) else 'current'), forms
+        if old and cur: return 'mixed', own
+        return ('unused' if unused(c) else 'current'), own
     st = {}
     for o in occ:
-        if o[4] not in st: st[o[4]] = word_status(o[4])
-    def tok_status(c):
+        sec = o[6]
+        if (o[4], sec) not in st: st[(o[4], sec)] = word_status(o[4], sec)
+    def tok_old(c):
         toks = [t for t in re.findall(r"[A-Za-z][A-Za-z'-]*", c) if t.lower() not in STOP and len(t) > 2]
-        old = []
-        for t in toks:
-            s, ss = st.get(t) or word_status(t)
-            if s == 'old': old.append(t)
-        return old
-    # sense matching for words current in some senses and obsolete in others
+        if len(toks) <= 1 and ' ' not in c: return []
+        return [t for t in toks if word_status(t, None)[0] in ('old', 'unused')]
     import emb, numpy as np
-    mixed = [k for k, o in enumerate(occ) if st[o[4]][0] == 'mixed']
+    mixed = [k for k, o in enumerate(occ) if st[(o[4], o[6])][0] == 'mixed']
     ctx = [f"{occ[k][4]}: {', '.join(x for x in occ[k][5] if x != occ[k][4])[:300]}" for k in mixed]
-    sense_txt = sorted({f"{occ[k][4]}: {s['g']}" for k in mixed for s in st[occ[k][4]][1]})
+    sense_txt = sorted({f"{occ[k][4]}: {s['g']}" for k in mixed for s in st[(occ[k][4], occ[k][6])][1]})
     E = dict(zip(sense_txt, emb.embed(sense_txt))) if sense_txt else {}
     C = emb.embed(ctx) if ctx else []
     decide = {}
     for n, k in enumerate(mixed):
         w = occ[k][4]; best_old = best_cur = -1; g_old = g_cur = ''
-        for s in st[w][1]:
+        for s in st[(w, occ[k][6])][1]:
             c = float(E[f"{w}: {s['g']}"] @ C[n])
-            if tags(s) & OLD:
+            if 'obsolete' in tags(s):
                 if c > best_old: best_old, g_old = c, s['g']
             elif c > best_cur: best_cur, g_cur = c, s['g']
-        decide[k] = (best_old - best_cur >= 0.04, round(best_old, 3), round(best_cur, 3), g_old, g_cur)
+        decide[k] = (best_old >= 0.55 and best_old - best_cur >= 0.10, round(best_old, 3), round(best_cur, 3), g_old, g_cur)
     rows = []; newmark = {}
-    for k, (f, i, j, it, c, _) in enumerate(occ):
-        had = '†' in it; s = st[c][0]
-        if s == 'old': mark, why = True, 'every sense obsolete/archaic: ' + '; '.join(x['g'] for x in st[c][1])[:160]
-        elif s == 'current': mark, why = False, 'current'
+    for k, (f, i, j, it, c, _, sec) in enumerate(occ):
+        had = '†' in it or '[Obs.]' in it; s, ss = st[(c, sec)]
+        if s == 'old': mark, why = True, 'obsolete in every sense: ' + '; '.join(x['g'] for x in ss)[:160]
+        elif s == 'unused': mark, why = True, 'no obsolete label, but no frequency in modern English'
+        elif s in ('current', 'hegel'): mark, why = False, s
         elif s == 'mixed':
             m, bo, bc, go, gc = decide[k]
             mark, why = m, f"sense here {'old' if m else 'current'} ({bo} vs {bc}): {go if m else gc}"[:200]
         else:
-            old = tok_status(c); mark, why = bool(old), ('contains ' + ', '.join(old)) if old else 'not in Wiktionary; no obsolete word in it'
+            old = tok_old(c); mark, why = bool(old), ('contains ' + ', '.join(old)) if old else 'not in Wiktionary; no obsolete word in it'
         newmark[(f, i, j)] = mark
         if mark != had: rows.append(('add' if mark else 'remove', s, c, os.path.basename(f)[:5], why))
     with open(os.path.join(OBS, 'review.tsv'), 'w', encoding='utf-8') as o:
         o.write('change\tstatus\tword\tentry\twhy\n')
         for r in sorted(rows, key=lambda r: (r[0], r[1], r[2].lower())): o.write('\t'.join(r) + '\n')
     cnt = collections.Counter((r[0], r[1]) for r in rows)
-    print(len(occ), 'occurrences;', sum(newmark.values()), 'obsolete after review (was', sum('†' in o[3] for o in occ), ')'); print(dict(cnt))
+    print(len(occ), 'occurrences;', sum(newmark.values()), 'obsolete after review (was', sum('†' in o[3] or '[Obs.]' in o[3] for o in occ), ')'); print(dict(cnt))
     if '--apply' in sys.argv:
         by = collections.defaultdict(dict)
         for (f, i, j), m in newmark.items(): by[f].setdefault(i, {})[j] = m
@@ -109,7 +129,7 @@ def main():
             for i, js in lines.items():
                 ind = L[i][:len(L[i]) - len(L[i].lstrip())]; items = L[i].strip().split(', ')
                 for j, m in js.items():
-                    it = items[j].replace('†', ''); c = core(it)
+                    it = items[j].replace('†', '').replace(' [Obs.]', ''); c = core(it)
                     items[j] = it.replace(c, c + '†', 1) if m else it
                 L[i] = ind + ', '.join(items)
             open(f, 'w', encoding='utf-8').write('\n'.join(L))
