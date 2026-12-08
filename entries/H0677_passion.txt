@@ -11,12 +11,12 @@ N:
   flame, fervor, rapture, infatuation
   excitability, impetuosity, boisterousness, turbulence, impatience, intolerance, nonendurance†, irritability &c H0404, itching &c H0676, wincing, disquiet, disquietude, restlessness, fidgets, fidgetiness, agitation &c H0238, carphology†, floccillation†, tilmus†, stereognosis†
   single-mindedness
-  crush, a thing for, fandom, fanboy, fangirl, superfan, nerd, geek, buff, nut, freak, junkie [Slang]
+  crush, a thing for, fandom, superfan, nerd, geek, buff, nut, freak
 
 V:
   be passionate, burn, be consumed, throw oneself into, devote oneself
   explode, flare up, flame up, fire up, take fire
-  stan [Slang], be into, be obsessed with, geek out, nerd out, go all in, be mad about, have a thing for
+  be into, be obsessed with, go all in, be mad about, have a thing for
 
 Adj:
   passionate, ardent, fervent, zealous, vehement, intense, impassioned, fiery, consuming
@@ -28,11 +28,16 @@ Adj:
   eager, avid, keen, burning, agog, all agog, impatient, bent on, intent on, set on, bent upon, intent upon, set upon, mad after, enrage, dying for, devoured by desire
   fierce, wild, rageful, furious, mad with rage, infuriate†, savage, relentless &c H0716, troublous†, tumultuary†
   single-minded
-  obsessed, mad about, crazy about, nuts about, into, gung-ho, stoked [Slang], amped [Slang], psyched [Slang], fired up, pumped [Slang]
+  obsessed, mad about, crazy about, nuts about, into, gung-ho, fired up
 
 Adv:
   passionately, ardently, fervently
   with passion
+
+Slang:
+  fanboy, fangirl, junkie
+  stan, geek out, nerd out
+  stoked, amped, psyched, pumped
 
 F:
   Latin: passio, affectus, emotio, morbus, perturbatio

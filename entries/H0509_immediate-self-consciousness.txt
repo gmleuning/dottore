@@ -13,14 +13,14 @@ N:
   carnality, tragalism†, sapphism†
   greediness, rapacity, Alsatia
   appetitive self-consciousness, the desiring self, immediate self-certainty
-  the munchies [Slang], jones [U.S. Slang], itch, yen, FOMO [Slang], the hots [Slang]
+  itch, yen
   conation
 
 V:
   desire, want, crave, covet, hunger for, thirst for, lust after, long for, yearn for, hanker after
   be hungry, have a good appetite, play a good knife and fork, hunger after, thirst after, crave after, itch after, run mad after, raven for, die for, burn to
   consume, negate, appropriate
-  jones for [U.S. Slang], have the hots for [Slang], be dying for, would kill for, be gagging for [Brit. Slang], have a yen for
+  be dying for, would kill for, have a yen for
 
 Adj:
   desirous, desiring, appetitive, craving, avid, covetous, greedy, hungry, lustful, concupiscent
@@ -28,11 +28,16 @@ Adj:
   wishful
   eager, keen, dying for, devoured by desire
   immediate
-  horny [Slang], peckish [Brit.], gagging [Brit. Slang], itching
+  peckish, itching
 
 Adv:
   desirously, avidly, hungrily
   immediately, appetitively
+
+Slang:
+  the munchies, jones, FOMO, the hots
+  jones for, have the hots for, be gagging for
+  horny, gagging
 
 F:
   German: Begierde

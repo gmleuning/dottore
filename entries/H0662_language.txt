@@ -32,7 +32,7 @@ N:
   typography, stereotype, electrotype, aprotype†, black letter, font, fount, pi, pie, brevier†, bourgeois, pica boldface, caps, catchword, composing-frame, composing room, composing rule, composing stand, composing stick, italics, justification, linotype, live matter, logotype, lower case, upper case, make-up, matrix, matter, monotype, 4-1/2 point, 5 point, 5-1/2 point, 6 point, 7 point, 8 point, press room, press work, reglet†, roman, running head, running title, scale, serif, shank, sheet work, shoulder, signature, slug, underlay, sublineation†
   folio, copy, impression, pull, proof, revise, author's proof, galley proof, press proof, press revise
   printer, compositor, reader, printer's devil copyholder
-  correspondence, epistle, note, billet, post card, missive, circular, favor, billet-doux, chit, chitty, letter card, picture post card, postal [U.S.], card, despatch, dispatch, bulletin, these presents, rescript, rescription†, pigmy†, pigwidgeon†, countercheck†, countermark†, dib, tessera
+  correspondence, epistle, note, billet, post card, missive, circular, favor, billet-doux, chit, chitty, letter card, picture post card, postal, card, despatch, dispatch, bulletin, these presents, rescript, rescription†, pigmy†, pigwidgeon†, countercheck†, countermark†, dib, tessera
   booklet, work, volume, tome, opuscule†, tract, tractate, livret†, brochure, libretto, handbook, codex, manual, pamphlet, enchiridion†, publication, chap book, Baedeker, tractation†
   part, issue, portfolio, periodical, serial, magazine, ephemeris, annual, journal
   paper, bill, sheet, broadsheet, leaf, leaflet, fly leaf, quire, ream
@@ -42,7 +42,7 @@ N:
   library, bibliotheca
   press
   definitive work, treatise, comprehensive treatise
-  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger, publicist, reporter, penny a liner, editor, subeditor, playwright &c H1137, poet &c H1067, intelligencer
+  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1137, poet &c H1067, intelligencer
   bookseller, publisher, bibliopole†, bibliopolist†, librarian, bookstore, bookshop, bookseller's shop
   knowledge of books, bibliography, book learning
   compend, compendium, precis, epitome, analysis, pandect†, digest, sum and substance, brief, abridgment, summary, apercu, draft, minute, excerpt, synopsis, textbook, conspectus, outlines, syllabus, contents, heads, prospectus
@@ -50,7 +50,7 @@ N:
   recapitulation, resume, review
   abbreviation, abbreviature, contraction, shortening &c H0230, compression &c H0228
   phone, code, radio, television, blog, drama, novel, literature, papers, license, document, heading, legend, fiction, iPhone, treaty, invite, certificate, editing, poem, warrant, copyright, essay, charter, permit, scenario, patent, invitation, diary, myth, smartphone, supplement, headline, insert, adaptation, spelling, manga, manuscript, thriller, header, saga, typing, statute, critique, decree, diploma, deed, storyline, credentials, authorization, pact, covenant, transcript, indictment, dissertation, manifest, cellphone, fiat, doquet†, orthograph†, phonography, anagrammatism†, metagrammatism†, hukm†
-  handwriting, transcription, screenplay, inscription, appendix, cheque, autograph, rewrite, notation, flashback, questionnaire, postcard, preface, affidavit, subpoena, voicemail, ode, writ, invoice, prologue, plagiarism, lettering, clipping, revising, telecommunication, shorthand, probate, monograph, rewriting, foreword, capitalization, parable, novella, haiku, paraphrase, handset, allegory, calligraphy, stave, authorisation, stanza, sexting, sonnet, erasure, sutra, recitation, cursive, telephony, addendum, preamble, epitaph, historiography, punchline, credential, coda, scribble, excision, lithography, elegy, scrip, metaphrase†, rasure†, cacography†, griffonage†, barbouillage†, chronography†, decretal, placit†, hatti- sherif†, latitat, surrebutter†, surrejoinder†
+  handwriting, transcription, screenplay, inscription, appendix, cheque, autograph, rewrite, notation, flashback, questionnaire, postcard, preface, affidavit, subpoena, voicemail, ode, writ, invoice, prologue, plagiarism, lettering, clipping, revising, telecommunication, shorthand, probate, monograph, rewriting, foreword, capitalization, parable, novella, haiku, paraphrase, handset, allegory, calligraphy, stave, authorisation, stanza, sexting [Slang], sonnet, erasure, sutra, recitation, cursive, telephony, addendum, preamble, epitaph, historiography, punchline, credential, coda, scribble, excision, lithography, elegy, scrip, metaphrase†, rasure†, cacography†, griffonage†, barbouillage†, chronography†, decretal, placit†, hatti- sherif†, latitat, surrebutter†, surrejoinder†
   written language, written communication, electronic communication, telephone set, pay-phone, written text, pay-station, written material, reading material, digital communication, data communication, electronic mail, extension phone, desk phone, telephone extension, wireless telephone, dial telephone, dial phone, electronic messaging, phone call, legal code, writing system, secret writing, religious writing, religious text, mobile phone, voice mail, small print, fine print, written document, telephone call, dramatic work, dramatic composition, literary work, literary criticism, literary composition, printing process, sacred writing, sacred text, junk e-mail, cellular telephone, cellular phone, coding system, phonetic transcription, call-back, service book, local call, end matter, back matter, front matter, phonorganon†, brachygraphy†, tachygraphy†, pasigraphy†, Polygraphy, logography
   above, aside, chat, posting, logo, menu, poster, lineup, tab, coding, folder, arranging, empowerment, headphone, carte, limerick, giro, annotation, earphone, guillemets†
   email, e-mail, text message, texting, messaging, notification, link, thread, retweet, hashtag, meme, emoji, emoticon, GIF, selfie, blogger, vlogger, podcast, podcaster, newsletter, subscriber, inbox, spam, video call, facetime, group chat
@@ -60,7 +60,7 @@ N:
 V:
   speak, talk, utter, express, articulate, pronounce, write, inscribe, spell
   breathe, give utterance, give tongue, cry &c H0274, ejaculate, rap out, vocalize, prolate†, enunciate, accentuate, aspirate, mouth, whisper in the ear, jaculate†
-  break silence, open one's lips, open one's mouth, lift one's voice, raise one's voice, give the tongue, wag the tongue, outspeak†, put in a word or two, hold forth, make a speech, deliver a speech, speechify, harangue, declaim, stump, flourish, recite, lecture, sermonize, be on one's legs, have one's say, say one's say, spout, rant, rave, vent one's fury, vent one's rage, expatiate, speak one's mind, go on the stump, take the stump [U.S.]
+  break silence, open one's lips, open one's mouth, lift one's voice, raise one's voice, give the tongue, wag the tongue, outspeak†, put in a word or two, hold forth, make a speech, deliver a speech, speechify, harangue, declaim, stump, flourish, recite, lecture, sermonize, be on one's legs, have one's say, say one's say, spout, rant, rave, vent one's fury, vent one's rage, expatiate, speak one's mind, go on the stump, take the stump
   speak of, say, deliver, give utterance to, utter forth, pour forth, let fall, come out with, blurt out have on one's lips, have at the end of one's tongue, have at the tip of one's tongue
   phrase, word it, give words to, give expression to, voice, arrange in words, clothe in words, put into words, express by words, couch in terms, find words to express, speak by the card, call, denominate, designate, dub
   parse, punctuate, syllabicate†
@@ -74,7 +74,7 @@ V:
   recapitulate, skim, run over, sum up
   abbreviate &c H0230, condense &c H0228, compile &c H0043
   emphasize
-  message, DM [Slang], tweet, repost, share, like, comment, reply, tag, subscribe, unsubscribe, follow, unfollow, unfriend, block, mute, troll, livestream, stream, vlog, ring [Brit. Coll.], buzz [Coll.]
+  message, DM [Slang], tweet, repost, share, like, comment, reply, tag, subscribe, unsubscribe, follow, unfollow, unfriend, block, mute, troll, livestream, stream, vlog, ring, buzz
   doomscroll [Slang], scroll, swipe
   dissert upon a subject†
 

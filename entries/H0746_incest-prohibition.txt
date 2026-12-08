@@ -8,7 +8,6 @@ N:
   incest prohibition; incest taboo, exogamy, prohibited degrees, consanguinity, affinity, impediment, kinship bar
   prohibition of incest, the forbidden degrees, the bar of kinship
   incest, inbreeding, consanguineous marriage, cousin marriage, endogamy [Opposed], the Oedipus complex, the Electra complex, Oedipus, Jocasta, Lot and his daughters, kissing cousins, the Habsburg jaw
-  motherfucker [Vulg.], mother-fucker [Vulg.], mofo [Slang], muthafucka [Vulg.], sisterfucker [Vulg.]
   banning
 
 V:
@@ -19,12 +18,16 @@ V:
 Adj:
   incestuous, exogamous, consanguineous, forbidden, taboo
   prohibited
-  inbred, Oedipal, endogamous, motherfucking [Vulg.]
+  inbred, Oedipal, endogamous
   banned
 
 Adv:
   within the forbidden degrees
   outside the family
+
+Slang:
+  motherfucker, mother-fucker, mofo, muthafucka, sisterfucker
+  motherfucking
 
 F:
   Latin: incestus [unchaste]

@@ -10,7 +10,7 @@ N:
   boredom
   indifference, contentment, dulled desire
   ennui, apathy
-  couch potato [Coll.], slacker, shirker, layabout
+  couch potato, slacker, shirker, layabout
   anaphrodisiac†, antaphrodisiac†, passion-queller†
 
 V:
@@ -20,7 +20,7 @@ V:
   obtund†
   temper, dull, take off the edge
   cease to crave
-  shrug off, not give a damn, not give a toss [Brit. Slang], not give a shit [Vulg.], not give a fuck [Vulg.], couldn't care less
+  shrug off, not give a damn, couldn't care less
 
 Adj:
   indifferent, sated, satiated, jaded, blasé, temperate, moderate, unexcited
@@ -29,13 +29,17 @@ Adj:
   cold, frigid, cool, cool as a cucumber, unconcerned, insouciant, phlegmatic, pococurante†, easygoing, devil-may- care, listless, lackadaisical, half-hearted, unambitious, unaspiring, undesirous†, unsolicitous†, unattracted, unpretending†, unboastful†
   lukewarm, careless, mindless, regardless, inattentive &c H0649, neglectful &c H0649, disregarding
   sober
-  meh [Slang], whatever, unbothered, can't be arsed [Brit. Vulg.], not arsed [Brit. Vulg.], bored stiff, bored to tears
-  lazy, idle, slack, workshy [Brit.], bone idle [Brit. Coll.]
+  whatever, unbothered, bored stiff, bored to tears
+  lazy, idle, slack, workshy, bone idle
 
 Adv:
   indifferently, without zest
   without craving
   irrespective
+
+Slang:
+  not give a toss, not give a shit, not give a fuck
+  meh, can't be arsed, not arsed
 
 F:
   Italian: menefreghismo [not-caring]

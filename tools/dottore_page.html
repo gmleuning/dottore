@@ -225,7 +225,7 @@ const BYID=new Map(D.map((e,i)=>[e.id,i]));
 const DEF={theme:'auto',acc:'#a8261b',size:17,leading:1.55,width:980,font:'palatino',
   char:{light:'dottore',dark:'dialectica'},
   partial:false,full:false,hideobs:false,gloss:false,path:true,jump:'line',
-  rows:{N:true,V:true,Adj:true,Adv:true,F:true,Phr:true},   // N. V. Adj. Adv. F. Phr.
+  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,F:true,Phr:true},   // N. V. Adj. Adv. Sl. F. Phr.
   scripts:{},
   wk:{on:true,langs:'all',open:'en-de',examples:2,ety:'timeline',ipa:true,audio:true}};
 const FONTS={palatino:'"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif',
@@ -280,7 +280,7 @@ function decorate(html){
     .replace(/&amp;c (\([^)]*\) )?((?:\d+(?:\.\d+)?[a-z]?)(?:, ?\d+(?:\.\d+)?[a-z]?)*)/g,(m,label,nums)=>
       '&amp;c '+(label||'')+nums.replace(/\d+(?:\.\d+)?[a-z]?/g,n=>{
         const id=n.replace(/\.\d+/,''); return BYID.has(id)?`<a class="x" href="#e=${id}">${n}</a>`:n;}))
-    .replace(/\[([A-Z][A-Za-z]{0,10}\.(?:[A-Z][A-Za-z]{0,6}\.)*)\]/g,'<span class="tag">[$1]</span>')
+    .replace(/\[([A-Z][A-Za-z]{0,10}\.(?:[A-Z][A-Za-z]{0,6}\.)*|Slang)\]/g,'<span class="tag">[$1]</span>')   // register tags, in the small type
     .replace(/\[([^\]<]{1,80})\]/g,'<span class="note">[$1]</span>')
     .replace(/†/g,'<span class="dag">†</span>')
     .replace(//g,'<span class="nat">').replace(//g,'</span><span class="rom">').replace(//g,'</span>');

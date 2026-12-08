@@ -8,7 +8,7 @@ N:
   comic art-religion; comedy, Old Comedy, Aristophanes, the comic actor, the mask removed, laughter, mockery, satire, parody, the dissolution of the gods, the self as fate, festivity, carnival
   derision, banter, irony, persiflage, raillery
   the comic consciousness, the mask dropped, the unmasking of the gods, the self as absolute being, the levity of self-certainty
-  gag, joke, bit, schtick, stand-up, standup, comedian, bants [Brit. Slang], lulz [Slang], piss-take [Brit. Vulg.], wind-up [Brit.], trolling, shitposting [Vulg.], send-up, takedown
+  gag, joke, bit, schtick, stand-up, standup, comedian, wind-up, trolling, send-up, takedown
   kill, cleanup
   haha, LOL, prank, practical joke, meme, sketch, sitcom, pun, punchline, macaronic, paranomasia†, paragram†
 
@@ -19,19 +19,25 @@ V:
   mimic, ape, lampoon
   smile, grin, laugh outright
   see through, drop the mask, undeceive†, unbeguile†
-  take the piss [Brit. Vulg.], rip on [U.S. Slang], roast, troll, spoof, send up, crack up, crack wise, riff, rib, josh, kid
+  roast, troll, spoof, send up, crack wise, riff, rib, josh, kid
 
 Adj:
   comic, comical, satirical, parodic, farcical, Aristophanic, irreverent
   ridiculous, ludicrous, droll, funny, laughable, grotesque
   theatrical
   unmasked, self-certain
-  hilarious, hysterical, killing, side-splitting, a riot, a scream, a hoot, cringe [Slang], cringey [Slang]
+  hilarious, hysterical, killing, side-splitting, a riot, a scream, a hoot
   jokey
 
 Adv:
   comically, in jest, irreverently
   without a mask, laughingly
+
+Slang:
+  bants, lulz, piss-take, shitposting
+  take the piss, rip on
+  cringe, cringey
+  crack up
 
 F:
   Greek: kōmōidia

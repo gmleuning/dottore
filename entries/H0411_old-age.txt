@@ -12,7 +12,7 @@ N:
   eldership, elders, firstling, doyen, father, primogeniture
   preadamite†, Methuselah, old Parr, forefathers &c H0740
   declension, decadence, caducity†, decadency†
-  oldie, oldster, old-timer, golden ager, senior citizen, pensioner, OAP [Brit.], retiree, geezer [Slang], codger, old fogey, fossil [Slang], crumbly [Brit. Slang], boomer [Slang], grandpa, granddad, granny, gran, nana, hag, biddy, old bat [Slang], old trout [Brit. Slang], senior moment [Coll.], lamia
+  oldie, oldster, old-timer, golden ager, senior citizen, pensioner, OAP, retiree, codger, old fogey, grandpa, granddad, granny, gran, nana, hag, biddy, senior moment, lamia
   menopause
   senectitude
   nostology†
@@ -27,12 +27,16 @@ Adj:
   ancient, antique, of long standing, time-honored
   older, eldest, firstborn
   gray, silvered, grizzly
-  over the hill, long in the tooth, past it [Coll.], getting on, no spring chicken, doddery, gaga [Slang], wrinkly
+  over the hill, long in the tooth, past it, getting on, no spring chicken, doddery, wrinkly
   outdated
 
 Adv:
   in one's old age, in one's declining years, in the evening of life
   in old age, late in life
+
+Slang:
+  geezer, fossil, crumbly, boomer, old bat, old trout
+  gaga
 
 F:
   Latin: senectus

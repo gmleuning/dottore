@@ -14,7 +14,7 @@ N:
   repulse, rebuff, defeat, rout, overthrow, discomfiture, beating, drubbing, quietus, nonsuit, subjugation, checkmate, stalemate, fool's mate
   fall, downfall, ruin, perdition, wreck &c H0124, deathblow, bankruptcy &c H0702, deperdition†
   losing game, affaire flambée
-  victim, bankrupt, flunker†, flunky [U.S.]
+  victim, bankrupt, flunky
   proceeds, bribe
 
 V:
@@ -24,7 +24,7 @@ V:
   despatch, dispatch, knock off, finish off, polish off, make short work of, dispose of, set at rest, discharge, fulfill, put in practice, put in force, carry into execution, make good, be as good as one's word
   make, go through, get through, work out, bring about, bring to bear, bring to pass, bring through, bring to a head
   carry through, carry into effect, put into effect
-  fail, be unsuccessful, not succeed, make vain efforts, do in vain, labor in vain, toil in vain, flunk [U.S.], lose one's labor, take nothing by one's motion, bring to naught, make nothing of, wash a blackamoor white &c H0142, roll the stones of Sisyphus &c H0206, do by halves, lose ground &c H0238, fall short of &c H0026
+  fail, be unsuccessful, not succeed, make vain efforts, do in vain, labor in vain, toil in vain, flunk, lose one's labor, take nothing by one's motion, bring to naught, make nothing of, wash a blackamoor white &c H0142, roll the stones of Sisyphus &c H0206, do by halves, lose ground &c H0238, fall short of &c H0026
   miss, miss one's aim, miss the mark, miss one's footing, miss stays, make a slip
   blunder &c H0214, make a mess of, make a botch of, bitch it†, miscarry, abort, go up like a rocket and come down like the stick, come down in flames, get shot down, reckon without one's host, get the wrong pig by the tail, get the wrong sow by the ear, )mismanage) 699
   limp, halt, hobble, titubate, tumble, lose one's balance, fall between two stools, flounder, falter, stick in the mud, run aground, split upon a rock, beat one's head against a stone wall, run one's head against a stone wall, knock one's head against a stone wall, dash one's head against a stone wall, break one's back, break down, sink, drown, founder, have the ground cut from under one, get into trouble, get into a mess, get into a scrape, come to grief &c H0725, go to the wall, go to the dogs, go to pot, lick the dust, bite the dust, be defeated, have the worst of it, lose the day, come off second best, lose, fall a prey to, succumb &c H0790, not have a leg to stand on
@@ -45,12 +45,16 @@ Adj:
   stultified, befooled†, dished, hoist on one's own petard, victimized, sacrificed
   wide of the mark &c H0214, out of one's reckoning† &c H0646, left in the lurch, thrown away &c H0759, unattained, uncompleted
   useless, sunk, idle, undefeated, thwarted
-  fucked [Vulg.], screwed [Slang], busted [Coll.], bust [Coll.], kaput, shot [Coll.], toast [Slang], stuffed [Brit. Slang], knackered [Brit. Slang]
+  busted, kaput, shot
 
 Adv:
   at last, in the end, finally, in fulfilment of, mission accomplished
   unsuccessfully, to little or no purpose, in vain
   in fulfilment
+
+Slang:
+  flunker†
+  fucked, screwed, bust, toast, stuffed, knackered
 
 F:
   Latin: opus, ne plus ultra, brutum fulmen &c H0131, re infecta

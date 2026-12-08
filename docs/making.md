@@ -162,6 +162,8 @@ entry's quotations from it, the English source's own location where it has one, 
 but has no debris, is not caught by any of these: the sentence model scores a neighbouring sentence almost as high as
 the right one, so such cases are fixed by hand when found.
 
+**Register tags.** `tools/slang.py` drops [Coll.] and the places on slang tags ([Brit. Slang], [U.S. Slang] become [Slang]; a bare [U.S.] or [Brit.] goes, since many marked plain regional words such as *pram*). It marks unmarked words [Slang] or [Vulg.] where Wiktionary labels every sense it has in that part of speech slang or vulgar (132 words, after reading the candidates and keeping out those meant in another sense: *crickets*, *trillion*), and a hand-read list of 120 words that also have an ordinary sense but are used here in their slang one (*smashed* under intoxication, *slammer* under punishment). An entry with more than five slang or vulgar words gets a Slang row after Adv.: they move there without tags (39 entries, 783 words). Slang phrases stay in Phr. Slang that Wiktionary does not list, or lists only with an ordinary sense, stays unmarked unless read by hand.
+
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 
 ## Build

@@ -11,10 +11,10 @@ N:
   pain, pains and penalties, weregild†, wergild, the devil to pay
   condemnation, conviction, judgment, proscription, damnation, death warrant
   reproof, rebuke, increpation†, jobation†
-  prison, prison house, jail, gaol, cage, coop, den, cell, stronghold, fortress, keep, donjon, dungeon, Bastille, oubliette, bridewell, house of correction, hulks, tollbooth, panopticon, penitentiary, guardroom, lockup, hold, round house, watch house, station house, sponging house, station, house of detention, black hole, pen, fold, pound, inclosure &c H0228, isolation &c H0537, penal settlement, penal colony, bilboes, stocks, limbo, calaboose, chauki†, choky, thana, workhouse [U.S.], hencoop†, cauf†
+  prison, prison house, jail, gaol, cage, coop, den, cell, stronghold, fortress, keep, donjon, dungeon, Bastille, oubliette, bridewell, house of correction, hulks, tollbooth, panopticon, penitentiary, guardroom, lockup, hold, round house, watch house, station house, sponging house, station, house of detention, black hole, fold, pound, inclosure &c H0228, isolation &c H0537, penal settlement, penal colony, bilboes, stocks, limbo, calaboose, chauki†, choky, thana, workhouse, hencoop†, cauf†
   prisoner, prisoner of war, POW, captive, inmate, detainee, hostage, abductee, close prisoner
   jail bird, ticket of leave man
-  scourge, rod, cane, stick, ratan, rattan, birch, birch rod, azote, blacksnake, bullwhack [U.S.], chicote†, kurbash†, quirt, rawhide, sjambok, rod in pickle†, switch, ferule, cudgel, truncheon
+  scourge, rod, cane, stick, ratan, rattan, birch, birch rod, azote, blacksnake, bullwhack, chicote†, kurbash†, quirt, rawhide, sjambok, rod in pickle†, switch, ferule, cudgel, truncheon
   whip, bullwhip, lash, strap, thong, knout, cat, cat o'nine tails, rope's end
   pillory, whipping post, cucking stool, ducking stool, brank, trebuchet, trebuket†
   triangle, wooden horse, iron maiden, thumbscrew, boot, rack, wheel, iron heel, chinese water torture
@@ -22,29 +22,38 @@ N:
   scaffold, block, ax, guillotine, stake, cross, gallows, gibbet, tree, drop, noose, rope, halter, bowstring, death chair, electric chair, gas chamber, lethal injection, firing squad, mecate†, inkle, cestus, legadero†, oxreim†, lassoo†, cavesson†, scarpines†, decollation†, noyade†
   goaler, jailer, executioner, electrocutioner†, lyncher, hangman, headsman, Jack Ketch
   retribution by law, the criminal's own right, just deserts
-  time, bird [Brit. Slang], porridge [Brit. Slang], stretch, hard time, life, life sentence, the chair, the needle, solitary, the hole, slammer, clink, nick [Brit. Slang], jug, can [U.S. Slang], the big house, joint, stir, inside, the pokey, hoosegow, juvie [U.S. Slang], community service, a slap on the wrist
+  time, hard time, life, life sentence, the chair, the needle, solitary, the hole, the big house, joint, inside, the pokey, community service, a slap on the wrist
   switching, locking
   imprisonment, incarceration, convict, death penalty, capital punishment, execution, fine, ban, suspension, detention, curfew, mancipation
 
 V:
   punish, penalize, sentence, sanction, chastise, discipline, correct, castigate
-  chasten, inflict punishment, administer correction, deal retributive justice, cowhide, lambaste [Slang]
+  chasten, inflict punishment, administer correction, deal retributive justice, cowhide
   reprimand
   stand committed, be imprisoned &c H0712
   take prisoner, take hostage &c H0685
-  do time, serve time, do bird [Brit. Slang], go down [Brit.], send down, put away, lock up, bang up [Brit. Slang], throw the book at, ground [Coll.]
+  do time, serve time, go down, put away, lock up, throw the book at, ground
   incarcerate
 
 Adj:
   punitive, penal, disciplinary, retributive, corrective
   punishing, punitory†, inflictive, castigatory
   imprisoned &c H0712, in prison, in durance vile, in limbo, in custody, doing time, in charge, in chains, under lock and key, under hatches, on parole, cohibitive†
-  banged up [Brit. Slang], behind bars, up the river, grounded
+  behind bars, up the river, grounded
   correctional
 
 Adv:
   punitively, as punishment
   by way of punishment, as retribution
+
+Slang:
+  bird, porridge, nick, can, hoosegow, juvie
+  lambaste
+  do bird, bang up
+  banged up
+  pen
+  stretch, slammer, clink, jug, stir
+  send down
 
 F:
   Latin: poena, quod, lex talionis, in quod

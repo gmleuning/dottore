@@ -18,7 +18,7 @@ N:
   embrasure, battlement, machicolation†, saw, tooth, crenelle†, scallop, scollop†, vandyke, depression, escalop†
   fold, plicature†, plait, pleat, ply, tuck, gather, flexion, flexure, joint, elbow, doubling, duplicature†, crumple, ruck, dog's ear, corrugation, flounce, lapel, crow's feet, plication
   furrow, groove, rut, sulcus [Anat.], scratch, streak, striae, crack, score, incision, slit, chamfer, fluting, corduroy road, cradle hole
-  channel, gutter, trench, ditch, dike, dyke, moat, fosse, trough, kennel, ravine &c H0228, tajo [U.S.], thank-ye-ma'am [U.S.]
+  channel, gutter, trench, ditch, dike, dyke, moat, fosse, trough, kennel, ravine &c H0228, tajo, thank-ye-ma'am
   two-dimensional extension
   finishing, upside, slicing, saucer
   facies
@@ -26,7 +26,7 @@ N:
 V:
   surface, face, coat, cover, veneer, plane, flatten, level
   slice, shave, pare, peel, delaminate, disfurnish†, uncoif†
-  superpose, superimpose, overlay, overspread, wrap &c H0759, encase, incase, case, pave, paper, tip, cap, bind, bulkhead, bulkhead in, clapboard [U.S.], inclasp†, embay, embosom†
+  superpose, superimpose, overlay, overspread, wrap &c H0759, encase, incase, case, pave, paper, tip, cap, bind, bulkhead, bulkhead in, clapboard, inclasp†, embay, embosom†
   render horizontal, lay down, lay out, prostrate, knock down, floor, fell
   smoothen, file, mow, roll, macadamize, polish, burnish, calender, glaze, iron, hot-press, mangle, lubricate &c H0240, discind†, scamble†
   line, stuff, incrust, wad, pad, fill

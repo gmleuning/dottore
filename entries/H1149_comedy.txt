@@ -21,10 +21,10 @@ N:
   satirist, parodist, lampooner, caricaturist, mimic, impersonator, impressionist, persifleur†, grimacier†, dawplucker†, Thersites
   buffoon &c H0942, merry-andrew, jack-pudding, mountebank, charlatan, tumbler, acrobat, posturemaster†, mime, pantomimist &c H1137, zany†, madcap, scaramouch
   fool &c H0455, jester, court jester, king's fool, licensed fool, natural fool, wise fool, motley fool, wearer of the cap and bells, wearer of the motley
-  trickster, rogue, picaro, scapegrace, wiseacre, wise guy, smartass [Coll.], rashling†, dynamitard†
-  stock comic figure, stock character, miles gloriosus, braggart soldier, senex iratus, clever slave, parasite, flatterer, misanthrope, hypocrite, pedant, nutty professor, fop, dandy, coxcomb, jack a dandy, prude, virago, shrew, yokel, bumpkin, brabbler†
-  schlemiel, schlimazel, nebbish, original, oddity, queer fish, odd fish, quiz, square toes, old fogey, old monkey, fogey monkey, fogy monkey, nonsuch
-  clown, bozo, circus clown, whiteface, Auguste, hobo clown, tramp clown, rodeo clown
+  trickster, rogue, picaro, scapegrace, wiseacre, wise guy, smartass [Vulg.], rashling†, dynamitard†
+  stock comic figure, stock character, miles gloriosus, braggart soldier, senex iratus, clever slave, parasite, flatterer, misanthrope, hypocrite, pedant, nutty professor, fop, dandy, coxcomb, jack a dandy, prude, virago, shrew, yokel [Slang], bumpkin, brabbler†
+  schlemiel [Slang], schlimazel, nebbish, original, oddity, queer fish, odd fish, quiz, square toes, old fogey, old monkey, fogey monkey, fogy monkey, nonsuch
+  clown, bozo [Slang], circus clown, whiteface, Auguste, hobo clown, tramp clown, rodeo clown
   harlequin, columbine, Pierrot, pantaloon, Scaramouche, Scapin, the Doctor, the Captain, Punch, Punchinello, pickle-herring†, jack in the green, pulcinello†, figurante†
   sacred clown, ritual clown, ceremonial clown, contrary, Plains contrarian, Blackfoot Contrary, Heyoka, Koshare, Kuruna, Koyemshi, Newekwe, Paiakyamu, Tsuku, Chiffoneti, Pueblo clowns, kachina clowns
   figure of fun, butt, butt of the joke, laughingstock, jestingstock†, gazingstock†, game, fair game, April fool &c H0710
@@ -38,7 +38,7 @@ N:
 
 V:
   amuse, entertain, divert, make merry, be of good cheer, rise above, laugh off, laugh at oneself, come to nothing, end happily
-  laugh, laugh outright, dissolve in laughter, crack up, split one's sides, guffaw, roar, howl, chortle, cackle, chuckle, giggle, titter, snigger, smile, grin
+  laugh, laugh outright, dissolve in laughter, crack up [Slang], split one's sides, guffaw, roar, howl, chortle, cackle, chuckle, giggle, titter, snigger, smile, grin
   joke, jest, quip, wisecrack, banter, josh, kid, play the fool, clown, clown around, ham it up, prank
   take off, mimic, ape, simulate, impersonate, personate, act &c H1137, represent &c H0834, parody, send up, spoof
   mock, deride, laugh at, ridicule, turn into ridicule, make sport of, poke fun, lampoon, roast, jibe, satirize, expose, unmask
