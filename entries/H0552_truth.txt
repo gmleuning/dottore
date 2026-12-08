@@ -59,9 +59,13 @@ Texts:
   Aesthetics
   The Encyclopaedia Logic
     §158
+    §172
   The Philosophy of Mind
     §387
     §577
+  The Philosophy of Nature
+    §247
+  Nuremberg and Heidelberg Writings
 Citations:
   In self-consciousness we saw the beginning of freedom, but spirit is concretely free
     — The Berlin Phenomenology §439 (tr. Petry)
@@ -81,3 +85,17 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Durch sie erweist sich, daß weder die Freiheit für sich als subjektive, abgesondert von der Notwendigkeit, absolut ein "wahres sei, noch ebenso der Notwendigkeit, für sich isoliert, Wahrhaftigkeit dürfe zugeschrieben werden.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 134
+  In ordinary life correctness and truth are very often considered to be synonymous, and hence we often speak of the truth of a content when it is a matter of mere correctness.
+    — Encyclopedia §172, Addition (tr. Geraets, Suchting and Harris)
+    DE: Richtigkeit und Wahrheit werden im gemeinen Leben sehr häufig als gleichbedeutend betrachtet, und demgemäß wird oft von der Wahrheit eines Inhalts gesprochen, wo es sich um die bloße Richtigkeit handelt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §172 Zusatz, Werke 8, S. 323
+  Truth in its subjective meaning is the agreement of thought with the object: in its objective meaning, truth is the agreement of the object with its own self, the correspondence of its reality with its Notion.
+    — Encyclopedia §247, Addition (tr. Miller)
+    DE: Wenn die Wahrheit im subjektiven Sinn die Übereinstimmung der Vorstellung mit dem Gegenstande ist, so heißt das Wahre im objektiven Sinne die Übereinstimmung des Objekts, der Sache mit sich selbst, daß ihre Realität ihrem Begriffe angemessen ist.
+    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 23
+  This truth of necessity is thereby freedom, and the truth of substance is the Concept, i. e., the independence, that is the repulsion of itself from itself into distinct independent [terms], [but] which, as this repulsion, is identical with itself, and which is this movement of exchange with itself alone that remains at home with itself.
+    — Encyclopedia §158 (tr. Geraets, Suchting and Harris)
+    DE: Diese Wahrheit der Notwendigkeit ist somit die Freiheit, und die Wahrheit der Substanz ist der Begriff, - die Selbständigkeit, welche das sich von sich Abstoßen in unterschiedene Selbständige, als dies Abstoßen identisch mit sich, und diese bei sich selbst bleibende Wechselbewegung nur mit sich ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §158, Werke 8, S. 303
+  Was also in Wahrheit vorhanden, ist nicht die abstrakte sinnliche Bestimmtheit, sondern das Allgemeine.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 115

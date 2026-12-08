@@ -58,3 +58,7 @@ Citations:
     — Encyclopedia §150, Addition (tr. Geraets, Suchting and Harris)
     DE: Die weitere Abhandlung des Inhalts erfolgt dann in der sogenannten mathematischen Methode, und es werden demgemäß zunächst Definitionen und Axiome aufgestellt, an welche sich Lehrsätze reihen, deren Beweis bloß in der verstandesmäßigen Zurückführung auf jene unbewiesenen Voraussetzungen besteht.
     — Enzyklopädie I: Die Wissenschaft der Logik, §150, Werke 8, S. 296
+  The analytical theorem contains the problem as already resolved on its own terms; the wholly external distinction that attaches to the two sides which it equates is so unessential that, as theorem, it would appear to be a trivial identity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der analytische Lehrsatz enthält die Aufgabe schon für sich selbst als gelöst, und der ganz äußerliche Unterschied, der den beiden Seiten, die er gleichsetzt, zukommt, ist so unwesentlich, daß ein solcher Lehrsatz als eine triviale Identität erscheinen würde.
+    — Wissenschaft der Logik II, Werke 6, S. 506

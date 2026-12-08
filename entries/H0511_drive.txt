@@ -37,9 +37,11 @@ Texts:
     §17
   Nuremberg and Heidelberg Writings
   The Encyclopaedia Logic
+    §204
     §233
   The Philosophy of Nature
     §252
+  Lectures on the History of Philosophy
 Citations:
   Where something identical with itself bears within itself a contradiction and is filled with the feeling of its implicit identity with itself as well as with the opposite feeling of its inner contradiction, then there necessarily emerges the urge to sublate this contradiction.
     — Encyclopedia §426, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -59,3 +61,15 @@ Citations:
     — Grundlinien der Philosophie des Rechts, §17, Werke 7, S. 68
   Der Trieb des Selbstbewußtseins besteht darin, seinen Begriff zu realisieren und in allem sich das Bewußtsein seiner zu geben.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 118
+  Der Trieb ist blind, ein fixes Sein, das nicht über sich hinaus kann wie das denkende Selbstbewußtsein.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 282
+  Drive is, so to speak, the certainty that the subjective is only one-sided and that it has no more truth than the objective.
+    — Encyclopedia §204 (tr. Geraets, Suchting and Harris)
+    DE: Der Trieb ist sozusagen die Gewißheit, daß das Subjektive nur einseitig ist und keine Wahrheit hat, ebensowenig als das Objektive.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §204, Werke 8, S. 361
+  Drive, moreover, is the carrying out of the certainty that belongs to it; it accomplishes the sublation of this antithesis ([between the subjective that is and remains only something-subjective, and the objective that is and remains only something-objective) and of this finitude that belongs to each of them.
+    — Encyclopedia §204 (tr. Geraets, Suchting and Harris)
+    DE: Der Trieb ist ferner die Ausführung von dieser seiner Gewißheit; er bringt es zustande, diesen Gegensatz, das Subjektive, das nur ein Subjektives sei und bleibe, wie das Objektive, das ebenso nur ein Objektives sei und bleibe, und diese ihre Endlichkeit aufzuheben. Bei der Tätigkeit des Zweckes kann noch darauf aufmerksam gemacht werden, daß in dem Schlüsse, der sie ist, den Zweck mit sich durch das Mittel der Realisierung zusammenzuschließen, wesentlich die Negation der terminorum vorkommt; - die soeben erwähnte Negation der im Zwecke als solchem vorkommenden unmittelbaren Subjektivität wie der unmittelbaren Objektivität (des Mittels und der vorausgesetzten Objekte).
+    — Enzyklopädie I: Die Wissenschaft der Logik, §204, Werke 8, S. 361
+  Drives, sensations, and inclinations are the impetus or the particular element with regard to the practical domain; or, more precisely, they are the subject's motive power [das Gehende] toward realization.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)

@@ -185,14 +185,18 @@ Phr:
 Def: Language is the system in which the sign finds its most adequate form: a reality in time that vanishes as it is, sound articulated into speech, which gives sensations, intuitions and representations a second, higher existence. Spoken language is original and writing a further development of it; alphabetic writing, signs of signs that keep genuine names, Hegel judges the more intelligent form, above hieroglyphic script.
 Texts:
   The Philosophy of Mind
+    §396
     §459
     §464
   Aesthetics
   The Phenomenology of Spirit
+    ¶312
     ¶313
     ¶511
+    ¶652
   The Science of Logic
   The Encyclopaedia Logic
+    §23
     §145
 Citations:
   Sound articulating itself further for determinate representations, speech, and its system, language, give to sensations, intuitions, representations a second, higher reality than their immediate one, in general an existence that carries weight in the realm of representation.
@@ -211,3 +215,21 @@ Citations:
     — Phänomenologie des Geistes, Werke 3, S. 236
   On the other hand, he who has mastered a language and is also acquainted with other languages with which to compare it, to such is given the capacity to feel in the grammar of the language the spirit and culture of a people; the same rules and forms now have an enriched, living value.
     — The Science of Logic (tr. di Giovanni)
+  It is in language that these thought-determinations are primarily deposited. Hence, the instruction in grammar that is imparted to children has the useful role of making them unconsCiously attentive to distinctions that occur in thinking.
+    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    DE: In der Sprache vornehmlich sind solche Denkbestimmungen niedergelegt, und s© hat der Unterricht in der Grammatik, welcher den Kindern erteilt wird, das Nützliche, daß man sie unbewußt auf Unterschiede des Denkens aufmerksam macht.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §23 Zusatz, Werke 8, S. 85
+  Language in general is this airy element, this sensory-un sensory, by increasing knowledge of which the child's mind rises more and more above the sensory, the individual, to the universal, to thinking.
+    — Encyclopedia §396, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Sprache überhaupt ist dies luftige Element, dies Sinnlich-Unsinnliche, durch dessen sich erweiternde Kenntnis der Geist des Kindes immer mehr über das Sinnliche, Einzelne zum Allgemeinen, zum Denken erhoben wird.
+    — Enzyklopädie III: Die Philosophie des Geistes, §396 Zusatz, Werke 10, S. 82
+  Language is the self severing itself from itself, the self which, as the I = I, becomes objective to itself, in this objectivity likewise sustaining itself as this self, coalescing with others, and which is their self-consciousness.
+    — The Phenomenology of Spirit ¶652 (tr. Pinkard)
+    DE: Sie ist das sich von sich selbst abtrennende Selbst, das als reines Ich = Ich sich gegenständlich wird, in dieser Gegenständlichkeit sich ebenso als dieses Selbst erhält, wie es unmittelbar mit den anderen zusammenfließt und ihr Selbstbewußtsein ist; es vernimmt ebenso sich, als es von den anderen vernommen wird, und das Vernehmen ist eben das zum Selbst gewordene Dasein.
+    — Phänomenologie des Geistes, Werke 3, S. 478
+  Language and labor are expressions in which the individual on his own no longer retains and possesses himself; rather, he lets the inner move wholly outside of him and he thus abandons it to the other.
+    — The Phenomenology of Spirit ¶312 (tr. Pinkard)
+    DE: Sprache und Arbeit sind Äußerungen, worin das Individuum nicht mehr an ihm selbst sich behält und besitzt, sondern das Innere ganz außer sich kommen läßt und dasselbe Anderem preisgibt.
+    — Phänomenologie des Geistes, Werke 3, S. 235
+  Das Formelle der Sprache aber ist das Werk des Verstandes, der seine Kategorien in sie einbildet; dieser logische Instinkt bringt das Grammatische derselben hervor.
+    — Enzyklopädie III: Die Philosophie des Geistes, §459, Werke 10, S. 272

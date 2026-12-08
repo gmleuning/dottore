@@ -50,10 +50,12 @@ Texts:
     The Doctrine of Essence › Shine › Reflection
   The Difference Between Fichte's and Schelling's System of Philosophy
   The Encyclopaedia Logic
+    §81
     §112
     §126
   The Philosophical Propaedeutic
   The Phenomenology of Spirit
+    ¶21
     ¶510
 Citations:
   In essence, therefore, the becoming, the reflective movement of essence, is the movement from nothing to nothing and thereby back to itself.
@@ -76,3 +78,9 @@ Citations:
     — The Philosophical Propaedeutic (tr. Miller)
     DE: Die Reflexion des Lichts besteht darin, daß seine Strahlen, die für sich in gerader Linie sich fortpflanzen würden, von dieser Richtung abgelenkt werden. - Der Geist hat Reflexion.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 220
+  Reflection is initially the transcending of the isolated determinacy and a relating of it, whereby it is posited in relationship but is nevertheless maintained in its isolated validity.
+    — Encyclopedia §81 (tr. Geraets, Suchting and Harris)
+    DE: Die Reflexion ist zunächst das Hinausgehen über die isolierte Bestimmtheit und ein Beziehen derselben, wodurch diese in Verhältnis gesetzt, übrigens in ihrem isolierten Gelten erhalten wird. Die Dialektik dagegen ist dies immanente Hinausgehen, worin die Einseitigkeit und Beschränktheit der Verstandesbestimmungen sich als das, was sie ist, nämlich als ihre Negation darstellt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 172
+  Reflection is what makes truth into the result, but it is likewise what sublates the opposition between the result and its coming-to-be.
+    — The Phenomenology of Spirit ¶21 (tr. Pinkard)

@@ -54,8 +54,12 @@ Texts:
   The Science of Logic
   Lectures on the Philosophy of Religion
   The Phenomenology of Spirit
+    ¶32
     ¶58
     ¶767
+  The Philosophical Propaedeutic
+  The Encyclopaedia Logic
+  The Philosophy of Right
 Citations:
   Representation is the recollected intuition and, as such, is the mean between intelligence's immediate finding-itself-determined and intelligence in its freedom, thinking.
     — Encyclopedia §451 (tr. Wallace and Miller, rev. Inwood)
@@ -71,3 +75,15 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 255
   Die Vorstellung ist dagegen das Bild, wie es in die Torrn der Allgemeinheit, des Gedankens erhoben ist, so daß die eine Gmndhestimmung, welche das Wesen des Gegenstandes ausmacht, festgehalten wird und dem vorstellenden Geiste vorschwebt.
     — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 139
+  To break up a representation into its original elements is to return to its moments, which at least do not have the form of a representation which one has simply stumbled across, but which instead constitute the immediate possession of the self.
+    — The Phenomenology of Spirit ¶32 (tr. Pinkard)
+    DE: Eine Vorstellung in ihre ursprünglichen Elemente auseinanderlegen, ist das Zurückgehen zu ihren Momenten, die wenigstens nicht die Form der vorgefundenen Vorstellung haben, sondern das unmittelbare Eigentum des Selbsts ausmachen.
+    — Phänomenologie des Geistes, Werke 3, S. 35
+  If, however, I conceive of only one of these determinations, this is called an Abstract Representation [or Abstract Idea].
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Nehme ich aber in der Vorstellung nur eine einzelne solche Bestimmung heraus, so ist auch dies eine abstrakte Vorstellung.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 209
+  The representations that are given through feeling and intuition are a manifold with regard to their content.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+  Wenn jedoch die Vorstellung nicht auch ihrem Inhalte nach falsch ist, kann wohl der Begriff" als in ihr enthalten und, seinem Wesen nach, in ihr vorhanden aufgezeigt, d. h. die Vorstellung zur Form des Begriffs erhoben werden.
+    — Grundlinien der Philosophie des Rechts, Werke 7, S. 32

@@ -51,6 +51,7 @@ Texts:
     The Doctrine of the Concept › The idea
   The Encyclopaedia Logic
     §214
+    §215
     §233
   Aesthetics
   The Difference Between Fichte's and Schelling's System of Philosophy
@@ -58,6 +59,8 @@ Texts:
     §252
   The Philosophy of Right
     §269
+  Lectures on the History of Philosophy
+  The Philosophical Propaedeutic
 Citations:
   The idea is the adequate concept, the objectively true, or the true as such. If anything has truth, it has it by virtue of its idea, or something has truth only in so far as it is idea.
     — The Science of Logic, The idea (tr. di Giovanni)
@@ -79,3 +82,17 @@ Citations:
     — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
     DE: … das Absolute: er soll als Tätigkeit, nämlich als ein Streben, die höchste Synthese sein und die Idee der Unendlichkeit eine Idee in dem Kantischen Sinne bleiben, in welchem sie der Anschauung absolut entgegengesetzt ist.
     — Jenaer Schriften, Werke 2, S. 74
+  Die Idee ist die Wahrheit, und alles Wahre ist Idee; das muß bewiesen werden, und die Systematisierung der Idee zur Welt als notwendige Enthüllung, Offenbarung muß gezeigt werden.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 454
+  The Idea is the course in which the Concept (as the universality that is singularity) determines itself both to objectivity and to the antithesis against it, and in which this externality, which the Concept has with regard to its substance, leads itself back again, through its immanent dialectic, into subjectivity.
+    — Encyclopedia §215 (tr. Geraets, Suchting and Harris)
+    DE: Sie ist der Verlauf, daß der Begriff als die Allgemeinheit, welche Einzelheit ist, sich zur Objektivität und zum Gegensatz gegen dieselbe bestimmt und diese Äußerlichkeit, die den Begriff zu ihrer Substanz hat, durch ihre immanente Dialektik sich in die Subjektivität zurückführt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §215, Werke 8, S. 372
+  But this idea has arisen through the concept’s own necessity; the idea, that which is true in and for itself, is essentially the subject matter of the logic; since it is first to be considered in its immediacy, so that this treatment be not an empty affair devoid of determination, it is to be apprehended and cognized in this determinateness in which it is life.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Diese Idee hat sich aber durch die eigene Notwendigkeit des Begriffes herbeigeführt; die Idee, das an und für sich Wahre, ist wesentlich Gegenstand der Logik; da sie zuerst in ihrer Unmittelbarkeit zu betrachten ist, so ist sie in dieser Bestimmtheit, in welcher sie Leben ist, aufzufassen und zu erkennen, damit ihre Betrachtung nicht etwas Leeres und Bestimmungsloses sei.
+    — Wissenschaft der Logik II, Werke 6, S. 470
+  The Idea exists freely for-itself, inasmuch as it has universality as the element of its existence, or inasmuch as objectivity itself is as the Concept; [i. e., ] inasmuch as the Idea has itself as its ob-ject.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+  The Idea is not an actuality which corresponds to some external notion or other but one which corresponds to its own Concept; which, therefore, is in such a form as it ought to be in-and-for-itself and contains this its Concept.
+    — The Philosophical Propaedeutic (tr. Miller)

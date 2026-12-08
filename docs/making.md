@@ -114,7 +114,10 @@ text of every citation that was already there, so corrections made by hand in `e
 rounds of new quotations were hand-reviewed from candidate lists: `select_new`/`make_new` (round 1), `select2`/`make_new2`,
 `make_new3` (German alone), `select4`/`make_new4`, and `tgen`/`make_new6`, which takes *Werke* sentences in which the
 entry's German head is the subject of a statement ("Das Dasein ist …"); `egen` does the same over the English
-translations. `locgen` adds further § and ¶ locations to `Texts` where the head is the subject of a statement close in
+translations (`make_new7`). Round 8 (`make_new8`, slips fixed by `fix_new8`) runs both with per-entry targets:
+`targets.py` counts, for each entry, the passages in which its head is the subject of a statement, and gives an entry a
+target of 2 to 10 quotations by that count (a concept Hegel treats at length gets many, a passing term few); the
+generators then look only for what each entry still lacks. `locgen` adds further § and ¶ locations to `Texts` where the head is the subject of a statement close in
 meaning to the entry (only those scoring 0.65 or more are applied). `spell.py` repairs OCR misreadings in the German.
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.

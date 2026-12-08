@@ -50,6 +50,7 @@ Texts:
   The Encyclopaedia Logic
     §95
     §98
+    §109
   The Philosophy of Nature
     §255
 Citations:
@@ -73,3 +74,21 @@ Citations:
     — Encyclopedia §255, Addition (tr. Miller)
     DE: Diese reine Quantität, als für sich daseiender Unterschied, ist das an sich selbst Negative, die Zeit; sie ist die Negation der Negation, die sich auf sich beziehende Negation.
     — Enzyklopädie II: Die Naturphilosophie, §255 Zusatz, Werke 9, S. 48
+  Quantity is being that has returned to itself in such a way that it is a simple self-equality indifferent to determinateness.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Quantität ist das so in sich zurückgekehrte Sein, daß es einfache Gleichheit mit sich als Gleichgültigkeit gegen die Bestimmtheit ist.
+    — Wissenschaft der Logik I, Werke 5, S. 386
+  As we have seen, quantity is not merely capable of alteration, i.e., of increase and decrease; rather, it is, generally and as such, the process of going beyond itself.
+    — Encyclopedia §109, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Quantität ist, wie wir gesehen haben, nicht nur der Veränderung, d. h. der Vermehrung und Verminderung jähig., sondern sie ist überhaupt als solche das Hinausschreiten über sich selbst.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §109 Zusatz, Werke 8, S. 227
+  Quantity is the determinateness that has become indifferent to being; a limit which is just as much no limit; being-for-itself which is absolutely identical with being-for-another: the repulsion of the many ones which is immediate non-repulsion, their continuity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Qualität ist die erste, unmittelbare Bestimmtheit, die Quantität die Bestimmtheit, die dem Sein gleichgültig geworden, eine Grenze, die ebensosehr keine ist; das Fürsichsein, das schlechthin identisch mit dem Sein-für- Anderes, — die Repulsion der vielen Eins, die unmittelbar Nicht-Repulsion, Kontinuität derselben ist.
+    — Wissenschaft der Logik I, Werke 5, S. 208
+  Quantity, on the contrary, is the determinacy that is external to being, indifferent for it.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+  Quantity contains the two moments of continuity and discreteness.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Quantität enthält die beiden Momente der Kontinuität und der Diskretion.
+    — Wissenschaft der Logik I, Werke 5, S. 227
