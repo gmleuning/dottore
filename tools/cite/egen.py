@@ -36,7 +36,7 @@ def main():
         c = e.get('Citations', '')
         qs = [l for l in c.split('\n') if l.strip() and not l.startswith(('— ', 'DE: '))]
         have[nid] = len(qs); seen.update(norm(q) for q in qs)
-    for f in ('new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl', 'new7.jsonl', 'tcand.jsonl', 'ecand.jsonl', 'tcand8.jsonl'):
+    for f in ('new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl', 'new7.jsonl', 'tcand.jsonl', 'ecand.jsonl', 'tcand8.jsonl', 'ecand8.jsonl', 'new8.jsonl', 'tcand9.jsonl', 'ecand9.jsonl'):
         p = os.path.join(DATA, f)
         if os.path.exists(p): seen.update(norm(json.loads(l)['en']) for l in open(p, encoding='utf-8'))
     TG = os.environ.get('TARGETS')                      # per-entry targets; earlier rounds are in the entries already

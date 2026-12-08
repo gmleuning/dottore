@@ -41,6 +41,7 @@ Texts:
   The Phenomenology of Spirit
     ¶¶231–437
     ¶252
+    ¶350
   The Philosophy of Right
     §30
   The Philosophy of Mind
@@ -51,6 +52,7 @@ Texts:
   The Encyclopaedia Logic
     §35
   Lectures on the History of Philosophy
+  The Science of Logic
 Citations:
   Since self-consciousness is reason, what had so far been its negative relation to otherness is now converted into a positive relation.
     — The Phenomenology of Spirit ¶232 (tr. Pinkard)
@@ -82,3 +84,9 @@ Citations:
     — The Phenomenology of Spirit ¶252 (tr. Pinkard)
     DE: Die Vernunft, welche noch Instinkt [ist], macht diesen richtigen Unterschied ohne das Bewußtsein, daß sie, indem sie das Gesetz an allem sinnlichen Sein versucht, eben darin sein nur sinnliches Sein aufhebt, und [daß], indem sie seine Momente als Materien auffaßt, ihre Wesenheit ihm zum Allgemeinen geworden und in diesem Ausdrucke als ein unsinnliches Sinnliches, als ein körperloses und doch gegenständliches Sein ausgesprochen ist. Es ist nun zu sehen, welche Wendung für ihn sein Resultat nimmt und welche neue Gestalt seines Beobachtens damit auftritt.
     — Phänomenologie des Geistes, Werke 3, S. 195
+  Reason is negative and dialectical, since it dissolves the determinations of the understanding into nothing; it is positive, since it generates the universal, and comprehends the particular therein.
+    — The Science of Logic (tr. di Giovanni)
+  Reason is present as the fluid universal substance, as the unchangeable simple thinghood which shatters into many completely self-sufficient beings in the way that light likewise shatters into stars as innumerable luminous points, each shining by its own light, which in their absolute being-for-itself have not only in themselves been dissolved in the simple self-sufficient substance but have also been dissolved for-themselves in it.
+    — The Phenomenology of Spirit ¶350 (tr. Pinkard)
+    DE: Die Vernunft ist als die flüssige allgemeine Substanz, als die unwandelbare einfache Dingbeit vorhanden, welche ebenso in viele vollkommen selbständige Wesen wie das Licht in Sterne als unzählige für sich leuchtende Punkte zerspringt, die in ihrem absoluten Fürsichsein nicht nur an sich in der einfachen selbständigen Substanz aufgelöst sind, sondern für sich seihst; sie sind sich bewußt, diese einzelnen selbständigen Wesen dadurch zu sein, daß sie ihre Einzelheit aufopfern und diese allgemeine Substanz ihre Seele und Wesen ist; so wie dies Allgemeine wieder das Tun ihrer als Einzelner oder das von ihnen hervorgebrachte Werk ist.
+    — Phänomenologie des Geistes, Werke 3, S. 265

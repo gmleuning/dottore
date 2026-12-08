@@ -83,6 +83,7 @@ Texts:
     §320
     §361
   The Science of Logic
+  Aesthetics
 Citations:
   Thus the dark element and the bright element, each separately existent, are at the same time posited through the intermediation of transparency in a concrete and individualized unity—the manifestation of colour.
     — Encyclopedia §320 (tr. Miller)
@@ -108,3 +109,11 @@ Citations:
     — Encyclopedia §319, Addition (tr. Miller)
     DE: Die Farbe ist das Aufheben dieser Gleichgültigkeit und Identität, zu der sich die Form gebracht hat; das Verdunkeln der Form ist hiermit Setzen einer einzelnen Formbestimmung, als Aufheben der Totalität der Unterschiede.
     — Enzyklopädie II: Die Naturphilosophie, §319 Zusatz, Werke 9, S. 265
+  When one colour is seen, the eye demands the other: yellow demands violet, orange blue, purple green, and vice versa.
+    — Encyclopedia §319, Addition (tr. Miller)
+    DE: Sieht man eine Farbe, so wird die andere vom Auge gefordert: Gelb fordert das Violett, Orange das Blau, Purpur das Grün, und umgekehrt.
+    — Enzyklopädie II: Die Naturphilosophie, §319 Zusatz, Werke 9, S. 261
+  Colour, which in contrast to light is something relatively dark, entails something different from light, a murkiness with which the principle of light is united, and it is therefore a bad and false idea to suppose that light is compounded out of different colours, i.e. out of different darkenings.
+    — Aesthetics (tr. Knox)
+    DE: Das Licht als solches bleibt farblos, die reine Unbestimmtheit der Identität mit sich; zur Farbe, die gegen das Licht schon etwas relativ Dunkles ist, gehört das vom Licht Unterschiedene, eine Trübung, mit der sich das Prinzip des Lichts in eins setzt, und es ist deshalb eine schlechte und falsche Vorstellung, sich das Licht als aus den verschiedenen Farben, d. h. aus verschiedenen Verdunklungen zusammengesetzt zu denken.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 31
