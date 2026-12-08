@@ -17,7 +17,7 @@ N:
   mask, visor, vizor†, disguise, masquerade dress, domino, steganography, disguisement†
   pitfall &c H0142, trap &c H0710
   opponent, antagonist, adversary, adverse party, opposition, enemy &c H0537, the other side
-  oppositionist, obstructive, brawler, wrangler, brangler†, disputant, filibuster [U.S.], obstructionist
+  oppositionist, obstructive, brawler, wrangler, brangler†, disputant, filibuster, obstructionist
   malcontent, Jacobin, Fenian, demagogue, reactionist†
   competitor, corrival†, prizer†
   attack, assault, assault and battery, onset, onslaught, charge
@@ -29,9 +29,9 @@ N:
   assailant, aggressor, invader
   base of operations, point of attack, echelon
   armed strife, belligerency, the ethical moment of war, the state of war
-  grunt [Slang], squaddie [Brit.], GI [U.S.], doughboy, Tommy, dogface, jarhead, leatherneck, boots on the ground, firefight, SNAFU [Slang], FUBAR [Slang], clusterfuck [Vulg.], collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
+  GI, doughboy, Tommy, dogface, leatherneck, boots on the ground, firefight, collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
   bombing, gilbert, attacker, barrage, shelling, bloodbath
-  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet [Coll.], strategics, castrametation†, legist†
+  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet, strategics, castrametation†, legist†
   embedded journalist, embedded reporter, embed
   belligerence, bellicosity
   tank, bomber, destroyer, corvette, warship, battleship, panzer, interceptor, dreadnought, military vehicle, military plane, army tank, combat ship, war vessel, weapons carrier, personnel carrier, troop transport, troop carrier, armored combat vehicle, landing craft, half track, scout car
@@ -45,18 +45,18 @@ V:
   lie in ambush &c H0662, lie in wait for, lurk, set a trap for &c H0710
   invade, set upon, fall upon, enter the lists
   assume the offensive, take the offensive, be the aggressor, become the aggressor, strike the first blow, draw first blood, throw the first stone at, lift a hand against, draw the sword against, advance against, march against, march upon, harry, come on, show fight
-  strike at, poke at, thrust at, aim a blow at, deal a blow at, give one a blow, fetch one a blow, fetch one a kick, give one a kick, have a cut at, have a shot at, take a cut at, take a shot at, have a fling at, have a shy at, be down upon, pounce upon, fall foul of, pitch into, launch out against, bait, slap on the face, make a thrust at, make a pass at, make a set at, make a dead set at, bear down upon, clapperclaw†
+  strike at, poke at, thrust at, aim a blow at, deal a blow at, give one a blow, fetch one a blow, fetch one a kick, give one a kick, have a cut at, have a shot at, take a cut at, take a shot at, have a fling at, have a shy at, be down upon, pounce upon, fall foul of, launch out against, bait, slap on the face, make a thrust at, make a pass at, make a set at, make a dead set at, bear down upon, clapperclaw†
   close with, bring to bay
   ride full tilt against, attack tooth and nail, go at hammer and tongs
   let fly at, dash at, run a tilt at, rush at, tilt at, run at, fly at, hawk at, have at, let out at, make a dash, make a rush at, strike home, drive one hard, press one hard, be hard upon, run down, strike at the root of
   lay about one, run amuck, tund†, fustigate†
-  aim at, draw a bead on [U.S.]
+  aim at, draw a bead on
   fire upon, fire at, fire a shot at, shoot at, pop at, level at, let off a gun at, open fire, pepper, bombard, shell, pour a broadside into, fire a volley, fire red-hot shot, spring a mine
-  throw a stone, throw stones at, stone, lapidate†, pelt, hurl at, hurl against, hurl at the head of, rock beset [U.S.], besiege, beleaguer, lay siege to, invest, open the trenches, plant a battery, sap, mine, board, scale the walls
+  throw a stone, throw stones at, stone, lapidate†, pelt, hurl at, hurl against, hurl at the head of, rock beset, besiege, beleaguer, lay siege to, invest, open the trenches, plant a battery, sap, mine, board, scale the walls
   cut and thrust, bayonet, butt, kick, strike &c H0242, whip &c H0717
   assail, impugn, malign &c H0604
   bomb, rocket, blast
-  nuke, carpet-bomb, take out, waste [Slang], frag [Slang], blow away
+  nuke, carpet-bomb, take out, blow away
 
 Adj:
   warlike, martial, bellicose, belligerent, military, hostile
@@ -72,6 +72,11 @@ Adv:
   aux aguets†
   on the offensive
   Int, up and at them
+
+Slang:
+  grunt, squaddie, jarhead, SNAFU, FUBAR, clusterfuck
+  pitch into
+  waste, frag
 
 F:
   German: sittliche Gesundheit der Völker, kriegspiel, Kriegsspiel

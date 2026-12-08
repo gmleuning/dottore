@@ -10,22 +10,27 @@ N:
   fragrance, redolence, perfume, bouquet, essence, sweet smell, aromatic perfume
   sense of smell, act of smelling, olfactories†
   odor, odorament†, effluvium, emanation, exhalation, fume, trail, nidor†
-  conk [Slang], hooter [Brit. Slang], schnozz [Slang], schnozzle, snoot, snout, beak [Slang], neb [Scot.], nostrils, nares, sinuses
-  stench, whiff, niff [Brit. Slang], funk, BO, fug
+  snoot, snout, neb, nostrils, nares, sinuses
+  stench, whiff, funk, BO, fug
 
 V:
   smell, sniff
   snuff, snuff up, nose, inhale
   have an odor, smell of, smell strong of, exhale, give out a smell, reek, reek of
   stink
-  pong [Brit.], hum [Brit. Slang], stink to high heaven
+  stink to high heaven
 
 Adj:
-  olfactory, odorous, smelly, stinky, whiffy [Brit.], niffy, pongy, funky, rank, skanky
+  olfactory, odorous, smelly, stinky, whiffy, niffy, pongy, funky, rank, skanky
   odoriferous, smelling, reeking, strong- scented, redolent, graveolent†, nidorous†, pungent
 
 Adv:
   by smell
+
+Slang:
+  conk, hooter, schnozz, schnozzle, beak
+  niff
+  pong, hum
 
 Phr:
   to smell a rat

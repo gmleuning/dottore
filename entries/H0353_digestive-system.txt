@@ -8,9 +8,9 @@ N:
   digestive system; digestive tract, alimentary canal, gut, guts, bowels, entrails, viscera, intestines, stomach, belly, maw, gullet, oesophagus, glands, chitterings†
   abdomen
   paunch, venter, ventricle, crop, craw, gizzard
-  mouth, oral cavity, gob [Brit. Slang], cakehole [Brit. Slang], trap [Slang], piehole [U.S. Slang], kisser [Slang], chops, jaws, lips, tongue, palate, gums, salivary glands, uvula, tonsils, throat, gorge, esophagus, pharynx, weasand†, mazard†
-  tummy [Coll.], tum [Coll.], pot, potbelly, beer belly, beer gut, breadbasket [Slang], spare tyre [Coll.], corporation [Brit. Slang], midriff, pylorus, rumen, reticulum, omasum, abomasum
-  small intestine, large intestine, bowel, colon, caecum, appendix, vermiform appendix, rectum, anus, sphincter, back passage, fundament, cloaca, vent, arsehole [Brit. Vulg.], asshole [U.S. Vulg.], bunghole [Vulg.], ring [Brit. Vulg.], poop chute [Slang], ringpiece [Brit. Vulg.], keddah†, imperforation†
+  mouth, oral cavity, jaws, lips, tongue, palate, gums, salivary glands, uvula, tonsils, throat, gorge, esophagus, pharynx, weasand†, mazard†
+  tummy, tum, pot, potbelly, beer belly, beer gut, spare tyre, midriff, pylorus, rumen, reticulum, omasum, abomasum
+  small intestine, large intestine, bowel, colon, caecum, appendix, vermiform appendix, rectum, anus, sphincter, back passage, fundament, cloaca, vent, keddah†, imperforation†
   kidneys, ureter, bladder, urethra, prostate, innards, insides, tripe, tripes, chitterlings, chitlins, giblets, vitals, inwards, bowels of compassion†
 
 V:
@@ -25,6 +25,12 @@ Adj:
 Adv:
   in the gut
   internally
+
+Slang:
+  gob, cakehole, trap, piehole, kisser
+  breadbasket, corporation
+  arsehole, asshole, bunghole, ring, poop chute, ringpiece
+  chops
 
 F:
   German: Bauch, Magen, Darm, Gedärm

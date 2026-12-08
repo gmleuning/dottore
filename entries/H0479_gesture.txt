@@ -8,16 +8,16 @@ N:
   gesture; gesticulation, motion, movement, sign, signal, nod, beck, beckon, wave, shrug, wink, nudge, mudra, body language, pantomime, mime, dumb show
   glance, leer, touch, dactylology†, dactylonomy†, freemasonry, telegraphy, chirology [Med.], byplay, cue, hint &c H0662, clue, clew, key, scent, steganography, redition†, subaudition†
   symbol, token
-  the finger, the bird [U.S. Slang], the middle finger, the V-sign [Brit.], two fingers [Brit.], the forks [Brit. Slang], thumbs-up, thumbs-down, high five, fist bump, air quotes, eye roll, the OK sign, peace sign, jazz hands, devil horns, finger guns, the wanker gesture [Brit. Vulg.], the up-yours [Brit. Vulg.]
+  the finger, the middle finger, the V-sign, two fingers, thumbs-up, thumbs-down, high five, fist bump, air quotes, eye roll, the OK sign, peace sign, jazz hands, devil horns, finger guns
   blinking
   kinesics
 
 V:
   gesture, gesticulate, sign, signal, motion, beckon, wave, nod, shrug, wink, point
   make a sign
-  signalize, underscore, give a signal, hang out a signal, tip the wink, raise the finger, hold up the finger, raise the hand, hold up the hand, saw the air, suit the action to the word [Hamlet]
+  signalize, underscore, give a signal, hang out a signal, raise the finger, hold up the finger, raise the hand, hold up the hand, saw the air, suit the action to the word [Hamlet]
   wag, waggle, bob, courtesy, curtsy, librate, wamble†, wabble
-  flip off [U.S. Slang], flip the bird, give the finger, give the V-sign, high-five, fist-bump, facepalm, roll one's eyes, air-quote
+  flip the bird, give the finger, give the V-sign, high-five, fist-bump, facepalm, roll one's eyes, air-quote
 
 Adj:
   gestural, gesticulatory, mimetic, pantomimic, expressive, demonstrative
@@ -26,6 +26,11 @@ Adj:
 Adv:
   by gesture, by signs
   with a gesture
+
+Slang:
+  the bird, the forks, the wanker gesture, the up-yours
+  tip the wink
+  flip off
 
 F:
   Latin: gestus

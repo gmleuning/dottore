@@ -10,10 +10,10 @@ N:
   physique
   exertion, effort, tug, pull
   sinew, muscle fibre
-  biceps, triceps, deltoids, delts [Coll.], pectorals, pecs [Coll.], abdominals, abs [Coll.], six-pack, washboard abs, obliques, lats, latissimus dorsi, trapezius, traps [Coll.], glutes, gluteus maximus, quadriceps, quads, hamstrings, calves, gastrocnemius, soleus, sartorius, diaphragm, masseter, rotator cuff, the core, flexor, extensor, adductor, abductor
+  biceps, triceps, deltoids, pectorals, pecs, abdominals, abs, six-pack, washboard abs, obliques, lats, latissimus dorsi, trapezius, traps, glutes, gluteus maximus, quadriceps, quads, hamstrings, calves, gastrocnemius, soleus, sartorius, diaphragm, masseter, rotator cuff, the core, flexor, extensor, adductor, abductor
   tendon, Achilles tendon, hamstring tendon, ligament, fascia, striated muscle, voluntary muscle, myology
-  guns [Slang], pythons [Slang], beef [Slang], bulk, gains [Slang], meat, lacertus†, beefcake [Slang], hunk, muscleman, strongman, bodybuilder, gym rat [Slang], muscle-head [Slang]
-  cramp, charley horse [U.S.], stitch, pulled muscle, sprain, tear, spasm, crick, myalgia, the sweats
+  bulk, meat, lacertus†, hunk, muscleman, strongman, bodybuilder
+  cramp, charley horse, stitch, pulled muscle, sprain, tear, spasm, crick, myalgia, the sweats
   muscle
   abdominal, lat, pectoral, sphincter
   eye muscle, smooth muscle, skeletal muscle, involuntary muscle, antagonistic muscle, ocular muscle, sphincter muscle, anatomical sphincter, facial muscle, temporal muscle, abdominal muscle, axial muscle, pectoral muscle, cowl muscle, sphincter ani, physiological sphincter, bladder sphincter, anal sphincter, cheek muscle, mid-calf, external oblique muscle, smaller pectoral muscle, greater pectoral muscle, femoral biceps, cardiac sphincter
@@ -28,11 +28,16 @@ V:
 Adj:
   muscular, brawny, sinewy, beefy, burly, strapping, wiry, contractile, Atlantean
   athletic, well-knit
-  buff [Slang], ripped [Slang], jacked [Slang], swole [Slang], shredded [Slang], cut [Slang], yoked [Slang], built [Coll.], hench [Brit. Slang], hunky, toned, muscle-bound, herculean, thewy†, lacertous†, musculous†, stalwart, robust, flabby, flaccid, scrawny, weedy, puny, adynamic†, asthenic
+  built, hunky, toned, muscle-bound, herculean, thewy†, lacertous†, musculous†, stalwart, robust, flabby, flaccid, scrawny, weedy, puny, adynamic†, asthenic
   chopped, sliced, hefty, thoracic
 
 Adv:
   muscularly, with might and main
+
+Slang:
+  delts
+  guns, pythons, beef, gains, beefcake, gym rat, muscle-head
+  buff, ripped, jacked, swole, shredded, cut, yoked, hench
 
 F:
   German: Muskel, Sehne [sinew]

@@ -10,14 +10,14 @@ N:
   form, shape, conformation, configuration
   habitude
   the whole shape, the total figure, the bodily whole, the organism as unity, the animal form
-  pate, crown, brow, forehead, temple, nape, scruff, throat, shoulders, torso, chest, breast, thorax, back, small of the back, waist, waistline, midriff, belly, abdomen, navel, belly button, tummy button, flank, side, hip, hips, haunch, loins, groin, crotch, nob, noddle, laterality, jole†, foreland
-  breasts, bosom, bust, boobs [Slang], tits [Vulg.], titties [Vulg.], knockers [Slang], jugs [Slang], hooters [U.S. Slang], melons [Slang], rack [Slang], norks [Austral. Slang], baps [Brit. Slang], bristols [Brit. Slang], paps, dugs, udder, teats, nipple, nipples, areola, cleavage, moobs [Slang], man boobs [Slang], mammilla†
-  buttocks, bottom, behind, backside, rear, rear end, posterior, derrière, seat, rump, hindquarters, croup, fundament, nates, breech, bum [Brit.], butt [U.S.], arse [Brit. Vulg.], ass [U.S. Vulg.], booty [Slang], tush [U.S. Slang], tushie, tuchus [Yiddish], keister [U.S. Slang], fanny [U.S. Slang], heinie [U.S. Slang], caboose [Slang], can [U.S. Slang], buns [Slang], cheeks, glutes, sit-upon [Coll.], jacksie [Brit. Slang], badonkadonk [Slang]
-  arm, upper arm, forearm, elbow, armpit, oxter [Scot.], wrist, hand, paw [Coll.], duke [Slang], meathook [Slang], palm, forefinger, digit, knuckle, fingertip
-  leg, thigh, knee, shin, calf, ankle, foot, feet, sole, heel, arch, instep, big toe, little toe, tootsies [Coll.], trotters [Slang], dogs [U.S. Slang], plates of meat [Cockney], hooves [Slang], pins [Slang], gams [Slang], stems [Slang], pegs [Slang], shanks, hams, kimbo†
-  bod [Slang], build, curves, hourglass figure, pear shape, apple shape, dad bod [Slang], beach body, love handles, thigh gap, stature, height, girth, bulk, procerity†, conoid
+  pate, crown, brow, forehead, temple, nape, scruff, throat, shoulders, torso, chest, breast, thorax, back, small of the back, waist, waistline, midriff, belly, abdomen, navel, belly button, tummy button, flank, side, hip, hips, haunch, loins, groin, crotch, noddle, laterality, jole†, foreland
+  breasts, bosom, bust, paps, dugs, teats, nipple, nipples, areola, cleavage, mammilla†
+  buttocks, bottom, behind, backside, rear, rear end, posterior, derrière, seat, rump, hindquarters, croup, fundament, nates, breech, bum, butt, tushie, cheeks, glutes, sit-upon
+  arm, upper arm, forearm, elbow, armpit, oxter, wrist, hand, palm, forefinger, digit, knuckle, fingertip
+  leg, thigh, knee, shin, calf, ankle, foot, feet, sole, heel, arch, instep, big toe, little toe, tootsies, shanks, hams, kimbo†
+  build, curves, hourglass figure, pear shape, apple shape, beach body, love handles, thigh gap, stature, height, girth, bulk, procerity†, conoid
   face, neck, finger, lap, lip, toe, thumb, fist, limb, hooks, sprit, handspike†, gavelock†, jemmy, neaf†, neif†
-  pinky, mitt, hoof, ruff, pes, cervix, extremity, trotter, manus, pinkie, visage, appendage
+  pinky, mitt, ruff, pes, cervix, extremity, manus, pinkie, visage, appendage
   external body part, human face, human head, bull neck, pedal extremity, vertebrate foot, right hand, left hand, human foot, animal foot, ring finger, middle finger, little finger, index finger, great toe, meat hooks, pudding-face, pudding face, hind limb, dorsal fin, pelvic fin, ventral fin, pectoral fin, clenched fist, caudal fin, animal leg, bow leg, hind leg, bird's foot, shanks' pony, shanks' mare, horse's foot
   glove
 
@@ -29,13 +29,25 @@ V:
 Adj:
   bodily, corporeal, somatic, physical, whole, symmetrical, integrated
   total, unified, organic
-  curvy, curvaceous, buxom, busty, stacked [Slang], top-heavy, voluptuous, zaftig, Rubenesque, shapely, statuesque, willowy, lissom, svelte, slender, slim, skinny, petite, stocky, thickset, chunky, chubby, plump, portly, stout, tubby, podgy, pudgy, thick [Slang], thicc [Slang], lanky, gangly, gangling, leggy, long-limbed, bandy-legged, bow-legged, knock-kneed, pigeon-toed, flat-footed, broad-shouldered, barrel-chested, hunchbacked, callipygian, callipygous, steatopygous, bottom-heavy, flat-chested, bosomy
+  curvy, curvaceous, buxom, busty, top-heavy, voluptuous, zaftig, Rubenesque, shapely, statuesque, willowy, lissom, svelte, slender, slim, skinny, petite, stocky, thickset, chunky, chubby, plump, portly, stout, tubby, podgy, pudgy, lanky, gangly, gangling, leggy, long-limbed, bandy-legged, bow-legged, knock-kneed, pigeon-toed, flat-footed, broad-shouldered, barrel-chested, hunchbacked, callipygian, callipygous, steatopygous, bottom-heavy, flat-chested, bosomy
   tall
 
 Adv:
   bodily, in the flesh, in person
   as a whole, in unity
   from head to toe, from top to toe, from tip to toe, every inch
+
+Slang:
+  boobs, tits, titties, knockers, jugs, hooters, melons, rack, norks, baps, bristols, moobs, man boobs
+  arse, ass, booty, tush, tuchus [Yiddish], keister, fanny, heinie, caboose, can, buns, jacksie, badonkadonk
+  duke, meathook
+  trotters, dogs, plates of meat [Cockney], hooves, pins, gams, stems, pegs
+  bod, dad bod
+  stacked, thick, thicc
+  nob
+  udder
+  paw
+  hoof, trotter
 
 F:
   German: Kopf, Rumpf, Glieder, Busen, Hintern

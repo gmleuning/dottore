@@ -4,7 +4,7 @@ reference moves to the first. Usage: python tools/dedupe.py [--apply]   (without
 import re, sys, collections
 import entries
 
-SECTIONS = ('N', 'V', 'Adj', 'Adv')
+SECTIONS = ('N', 'V', 'Adj', 'Adv', 'Slang')
 REF = re.compile(r'\s*&c\s+H\d{4}')
 
 def tokens(line):

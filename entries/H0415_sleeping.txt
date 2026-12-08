@@ -9,15 +9,15 @@ N:
   sleep, slumber, repose &c H0760, rest, dormancy, nap, doze, siesta, Hypnos, Morpheus, Somnus, dream &c H0430, deep sleep
   sound sleep, heavy sleep, balmy sleep, coma, trance, ecstasis†, hibernation, wink of sleep, forty winks, snore, hypnology†
   the sleeping state
-  shut-eye [Coll.], kip [Brit. Slang], zizz [Brit. Slang], beauty sleep, catnap, power nap, lie-in, sleep-in, REM sleep
+  shut-eye, beauty sleep, catnap, power nap, lie-in, sleep-in, REM sleep
   yawning, apertness†, hiation†, oscitancy†, fatigation†
   somnolence, hypnagogia
 
 V:
   sleep, slumber, doze, nap, drowse, nod off, drop off, retire, rest
-  be asleep, hibernate, oversleep, sleep like a top, sleep like a log, sleep like a dormouse, sleep soundly, heavily, drowze†, snooze, take a nap, snore one's best, settle to sleep, go to sleep, go off to sleep, doze off, fall asleep, drop asleep, close the eyes, seal up the eyes, seal up eyelids, weigh down the eyelids, get sleep, nod, yawn, go to bed, turn, get some z's, stack z's [Coll.]
+  be asleep, hibernate, oversleep, sleep like a top, sleep like a log, sleep like a dormouse, sleep soundly, heavily, drowze†, snooze, take a nap, snore one's best, settle to sleep, go to sleep, go off to sleep, doze off, fall asleep, drop asleep, close the eyes, seal up the eyes, seal up eyelids, weigh down the eyelids, get sleep, nod, yawn, go to bed, turn, get some z's
   rest and be thankful, take a rest, take one's ease, take it easy
-  crash [Slang], crash out, conk out, zonk out, hit the hay [Coll.], hit the sack [Coll.], turn in, catch some z's, sleep in, lie in
+  crash out, conk out, turn in, catch some z's, sleep in, lie in
 
 Adj:
   asleep, sleeping, slumbering, dormant, drowsy &c H0404, somnolent, soporific, hypnagogic, hypnopompic
@@ -25,10 +25,17 @@ Adj:
   sleepy, sleepful†, dozy, torpescent†, lethargic, lethargical†, somnifacient†, statuvolent†, statuvolic†, heavy, heavy with sleep, napping, somnific†, soporous†, soporiferous†, hypnotic, balmy, dreamy, unawakened
   fatigued, tired, weary &c H0462, toilworn†, surbated†, unrefreshed†
   somniferous
-  zonked, out like a light, dead to the world, knackered [Brit. Slang], wiped, beat, pooped, bushed, shattered [Brit.], dog-tired, sleep-deprived
+  out like a light, dead to the world, wiped, beat, bushed, shattered, dog-tired, sleep-deprived
 
 Adv:
   asleep, fast asleep, in one's sleep
+
+Slang:
+  kip, zizz
+  stack z's
+  crash, zonk out, hit the hay, hit the sack
+  zonked, knackered
+  pooped
 
 F:
   German: Schlafen

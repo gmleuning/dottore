@@ -11,7 +11,7 @@ N:
   complexion, air, cast
   metoposcopy†
   facial expression
-  mug [Slang], phizog [Brit. Slang], physog [Brit. Slang], dial [Brit. Slang], kisser [Slang], clock [Brit. Slang], boat race [Cockney], pan [Slang], puss [Slang], map [Slang], resting face, resting bitch face [Vulg.], poker face, game face, frown, scowl, grin, smirk, pout, duck face [Slang], glower
+  boat race [Cockney], resting face, poker face, game face, frown, scowl, grin, smirk, pout, glower
   cheekbones, jawline, jowls, double chin, dimples, wrinkles, crow's feet, laugh lines, frown lines, freckles
 
 V:
@@ -22,12 +22,15 @@ Adj:
   physiognomic, physiognomical, facial, expressive &c H0662
   significant
   speaking
-  baby-faced, square-jawed, chiselled, craggy, moon-faced, po-faced [Brit.], stony-faced, poker-faced, deadpan, hatchet-faced, pasty-faced, red-faced, rosy-cheeked, freckled
+  baby-faced, square-jawed, chiselled, craggy, moon-faced, po-faced, stony-faced, poker-faced, deadpan, hatchet-faced, pasty-faced, red-faced, rosy-cheeked, freckled
   faced
 
 Adv:
   in the face, at face value
   by one's looks
+
+Slang:
+  mug, phizog, physog, dial, kisser, clock, pan, puss, map, resting bitch face, duck face
 
 F:
   Greek: physiognōmonia

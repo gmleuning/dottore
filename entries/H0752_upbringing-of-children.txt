@@ -27,7 +27,7 @@ N:
   educator, skipper, preschool, highschool, postgraduate, headmaster, polytechnic, fresher, schoolteacher, demonstrator, undergrad, headmistress, yeshiva
   educational institution, head teacher, school principal, sixth-former, eleven-plus, night school, public school, play group, private school, training school, middle school, dance school, section teacher, science teacher, school teacher, reading teacher, music teacher, art teacher, religious school, grade school, technical school, direct-grant school, dancing school, riding school, math teacher, elementary school, finishing school, grammar school, mathematics teacher, section instructor, private instructor, nursery school, alma mater
   academy, seminary, grooming, newcomer, newbie, fledgling
-  university, uni [Brit. Coll.], college, campus, high school, secondary school, primary school, kindergarten, nursery, classroom, lesson, tutorial, course, module, semester, term, exam, test, quiz, homework, assignment, essay, coursework, mark, degree, diploma, bachelor's degree, master's degree, PhD, graduation, grad [Coll.], classmate, dean, headteacher, principal, literacy, studying, revision, cramming, enrollment, enrolment, scholarship, student loan, gap year, inrollment†
+  university, uni, college, campus, high school, secondary school, primary school, kindergarten, nursery, classroom, lesson, tutorial, course, module, semester, term, exam, test, quiz, homework, assignment, essay, coursework, mark, degree, diploma, bachelor's degree, master's degree, PhD, graduation, grad, classmate, dean, headteacher, principal, literacy, studying, revision, cramming, enrollment, enrolment, scholarship, student loan, gap year, inrollment†
   rearing, pedagogy
   propaedeutics†
 
@@ -43,7 +43,7 @@ V:
   render unintelligible &c H0662, bewilder &c H0667, mystify &c H0662, unteach
   propagandist
   learn, practise
-  study, revise, graduate, enroll, enrol, lecture, homeschool, flunk [Coll.], fail, pass, inscroll†
+  study, revise, graduate, enroll, enrol, lecture, homeschool, flunk, fail, pass, inscroll†
 
 Adj:
   educational, formative, disciplinary, nurturing, parental

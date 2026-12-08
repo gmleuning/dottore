@@ -6,7 +6,7 @@ HGloss: The most indeterminate madness: a groundless disgust with life, the inab
 
 N:
   weariness with life; world-weariness; acedia, accidie, melancholy, melancholia, spleen, the blues, despair, despondency, anomie, malaise, nausea, disgust with life, death wish, suicidal ideation
-  sadness, dismals†, blues, lachrymals†, mumps, dumps, blue devils, doldrums, vapors, megrims, horrors, hypochondriasis [Med.], slough of Despond, disconsolateness, hope deferred, blank despondency, voiceless woe
+  sadness, dismals†, blues, lachrymals†, mumps, dumps, doldrums, vapors, megrims, horrors, hypochondriasis [Med.], slough of Despond, disconsolateness, hope deferred, blank despondency, voiceless woe
   hopelessness, desperation, depression &c H0404, pessimism, Job's comforter, bird of bad omen, bird of ill omen
   disgust, loathing, sickness, satiety &c H0680, taedium vitae &c H0404, boredom, ennui
   hypochondriac, seek sorrow, self-tormentor, heautontimorumenos†, croaker, pessimist, mopus†
@@ -14,7 +14,7 @@ N:
   misanthrope, misanthropist, egotist, cynic, man hater, Timon, Diogenes
   woman hater, misogynist, misogamist†
   weariness of life, life-weariness, tedium vitae
-  the blahs, the pits, a funk, burnout, existential dread, the doldrums, the black dog [Churchill], low mood
+  the blahs, a funk, burnout, existential dread, the doldrums, the black dog [Churchill], low mood
 
 V:
   weary of, tire of, despair &c H0672, languish, mope, pine
@@ -31,12 +31,18 @@ Adj:
   melancholy as a gib cat, oppressed with melancholy, a prey to melancholy, downcast, downhearted, down in the mouth, down in one's luck, heavy-hearted, in the dumps, down in the dumps, in the suds, in the sulks, in the doldrums, in doleful dumps, in bad humor, sullen, mumpish†, dumpish, mopish†, moping, moody, glum, sulky &c H0680, out of sorts, out of humor, out of heart, out of spirits, ill at ease, low spirited, in low spirits, a cup too low, discouraged, disheartened, desponding, chapfallen†, chopfallen†, jaw fallen, crest fallen, dumfoundered†
   cheerless, joyless, spiritless, dismal, gloomy, lugubrious, funereal, uncheery†, unlively†
   misanthropic, antisocial, unpatriotic, egotistical &c H0732, morose &c H0404
-  depressed, down, low, bummed [Slang], bummed out, gutted [Brit.], fed up, sick and tired, over it [Coll.], done [Slang], burnt out, meh [Slang], blue, emo [Slang]
+  depressed, down, low, fed up, sick and tired, over it, burnt out, blue
   bored, disgusted, pessimistic
 
 Adv:
   wearily, despairingly, listlessly
   in despair
+
+Slang:
+  blue devils
+  the pits
+  bummed, bummed out, done, meh, emo
+  gutted
 
 F:
   German: Weltschmerz, Lebensüberdruß, Melancholie, Schwermut, Überspanntheit
