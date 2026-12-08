@@ -18,9 +18,8 @@ V:
   be nothing, amount to nothing, come to nothing, be null and void; nullify, annul, negate, nihilate, annihilate &c; empty, void, evacuate; vanish, vanish into nothing &c (ceasing-to-be) H0009
 
 Adj:
-  null, void, null and void, nil, empty, vacant, blank, hollow, vacuous, inane; nonexistent, unreal; negative, nugatory; indeterminate &c H0005; nihilistic, nihilist
-  empty &c H0237
-  inexistent, nonexistent &c H0004, absent &c H0237, insubstantial, shadowy, spectral, visionary
+  null, void, null and void, nil, empty &c H0237, vacant, blank, hollow, vacuous, inane; nonexistent &c H0004, unreal; negative, nugatory; indeterminate &c H0005; nihilistic, nihilist
+  inexistent, absent &c H0237, insubstantial, shadowy, spectral, visionary
 
 Adv:
   in vain, for nothing, to no purpose; nowhere, never

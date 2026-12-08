@@ -5,15 +5,14 @@ Gloss: A question or statement that hides its meaning.
 HGloss: The riddle, a meaning concealed in features whose solution is outside them.
 
 N:
-  riddle; enigma, puzzle, conundrum, rebus, charade, brain-teaser, mystery
+  riddle; enigma, puzzle &c H0662, conundrum, rebus, charade, brain-teaser, mystery
   nut to crack, logogriph†, Sphinx
-  paradox, puzzle &c H0662, sealed book
+  paradox, sealed book
   poser, dark saying
 
 V:
-  riddle, puzzle, perplex, mystify, pose, solve, guess
+  riddle, puzzle &c H0667, perplex, mystify, pose, solve, guess
   confound, bewilder
-  puzzle &c H0667
   propound, unriddle
 
 Adj:

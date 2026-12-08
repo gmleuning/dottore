@@ -5,12 +5,12 @@ Gloss: The demand to be acknowledged; the assertion of one's own will over anoth
 HGloss: Each self's imperious demand to be recognized, setting its will over the other.
 
 N:
-  imperiousness; domineeringness, imperiousness, arrogance, high-handedness, overbearingness, lordliness, haughtiness, peremptoriness, assertiveness, will to dominate, will to power
+  imperiousness; domineeringness, arrogance, high-handedness, overbearingness, lordliness, haughtiness, peremptoriness, assertiveness, will to dominate, will to power
   insolence, airs, overbearance†, tyranny &c H0790
   pride, high notions, hauteur, vainglory, crest
-  arbitrary power, absolutism, despotism, dictatorship, autocracy, tyranny, oppression, assumption, usurpation, inquisition, reign of terror, martial law, iron heel, iron rule, iron hand, iron sway, tight grasp, brute force, brute strength, coercion &c H0712, strong hand, tight hand, arguementum baculinum†
-  blusterer, swaggerer, vaporer, roisterer†, brawler, fanfaron†, braggart &c H0451, terrorist, rough, bulldozer [U.S.], hoodlum, hooligan [Slang], larrikin, roarer [Slang], Mohock, Mohawk, drawcansir†, swashbuckler, Captain Bobadil, Sir Lucius O'Trigger, Thraso, Pistol, Parolles, Bombastes Furioso†, Chrononhotonthologos†, jingo, desperado, dare-devil, fire eater, fury, rowdy, slang-whanger [Slang], tough [U.S.]
-  puppy &c H0595, prig, Sir Oracle, dogmatist, doctrinaire, jack-in-office, saucebox†, malapert, jackanapes, minx, bantam-cock, opinionist†
+  arbitrary power, absolutism, despotism, dictatorship, autocracy, oppression, assumption, usurpation, inquisition, reign of terror, martial law, iron heel, iron rule, iron hand, iron sway, tight grasp, brute force, brute strength, coercion &c H0712, strong hand, tight hand, arguementum baculinum†
+  blusterer, swaggerer, vaporer, roisterer†, brawler, fanfaron†, braggart &c H0451, terrorist, rough, bulldozer [U.S.], hoodlum, hooligan [Slang], larrikin, roarer [Slang], Mohock†, Mohawk, drawcansir†, swashbuckler, Captain Bobadil, Sir Lucius O'Trigger, Thraso, Pistol, Parolles, Bombastes Furioso†, Chrononhotonthologos†, jingo, desperado, dare-devil, fire eater, fury, rowdy, slang-whanger [Slang], tough [U.S.]
+  puppy &c H0595, prig, Sir Oracle, dogmatist, doctrinaire, jack-in-office, saucebox†, malapert†, jackanapes, minx, bantam-cock, opinionist†
   masterfulness, self-assertion
 
 V:
@@ -23,7 +23,7 @@ V:
 
 Adj:
   imperious, domineering, overbearing, high-handed, peremptory, lordly, haughty, arrogant, masterful, autocratic, precisian†
-  insolent, dictatorial, arbitrary, contumelious, intolerant, high-flown
+  insolent, dictatorial, arbitrary, contumelious†, intolerant, high-flown
   severe, strict, harsh, stern, rigorous, uncompromising, exacting, exigeant†
   supercilious, disdainful, bumptious, magisterial, high and mighty, overweening, consequential, unblushing, stiff, stiff-necked, starch, perked stuck-up, in buckram, strait- laced, prim &c H0734
   authoritative, imperative, absolute

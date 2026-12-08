@@ -5,9 +5,8 @@ Gloss: That which is not limited by anything outside it; boundlessness.
 HGloss: The negation of the negation: the finite's own going-beyond itself, which first appears as the infinite set over against it.
 
 N:
-  infinity, infinitude, the infinite; boundlessness, limitlessness, endlessness, illimitability, immeasurability, immensity, vastness, unboundedness, eternity &c; the unbounded, the unlimited, the endless; absolute, perfection, plenitude
+  infinity &c H0063, infinitude, the infinite; boundlessness, limitlessness, endlessness, illimitability, immeasurability, immensity, vastness, unboundedness, eternity &c; the unbounded, the unlimited, the endless; absolute, perfection, plenitude
   infiniteness, perpetuity &c H0232
-  infinity &c H0063
   unlimitedness
 
 V:
@@ -16,8 +15,8 @@ V:
   transcend, exceed all bounds
 
 Adj:
-  infinite, boundless, limitless, endless, unbounded, unlimited, illimitable, immeasurable, measureless, incalculable, innumerable, numberless, countless, inexhaustible, interminable, unending, never-ending, everlasting, eternal, perpetual; vast, immense, unfathomable, fathomless, bottomless; absolute, unconditioned, bathycolpian†, benthal†, benthopelagic†, downreaching†
-  uncircumscribed, boundless &c H0063
+  infinite, boundless &c H0063, limitless, endless, unbounded, unlimited, illimitable, immeasurable, measureless, incalculable, innumerable, numberless, countless, inexhaustible, interminable, unending, never-ending, everlasting, eternal, perpetual; vast, immense, unfathomable, fathomless, bottomless; absolute, unconditioned, bathycolpian†, benthal†, benthopelagic†, downreaching†
+  uncircumscribed
   inconceivable, inconceptible†, searchless†
 
 Adv:

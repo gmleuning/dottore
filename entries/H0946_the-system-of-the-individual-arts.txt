@@ -5,8 +5,8 @@ Gloss: The particular arts in their system.
 HGloss: The system of the particular arts, from architecture through sculpture to painting, music and poetry.
 
 N:
-  the system of the individual arts; the arts, the fine arts, classification of the arts, architecture, sculpture, painting, music, poetry, the hierarchy of the arts, the sister arts, the Muses
-  art, fine arts, painting &c H1030, sculpture &c H0987, engraving &c H1030
+  the system of the individual arts; the arts, the fine arts, classification of the arts, architecture, sculpture &c H0987, painting &c H1030, music, poetry, the hierarchy of the arts, the sister arts, the Muses
+  art, fine arts, engraving &c H1030
   drawing
   carving, statuary, insculpture†
   the system of the arts, the individual arts, the particular arts, the division of the arts, architecture sculpture painting music and poetry

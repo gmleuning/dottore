@@ -5,9 +5,9 @@ Gloss: A group bound by blood relationship; clan.
 HGloss: The tribe or clan, the family's wider natural relations.
 
 N:
-  kinship group; clan, tribe, lineage, kin group, phratry, sept, house, stock, extended family, blood relations
+  kinship group; clan, tribe, lineage, kin group, phratry, sept &c H0740, house, stock, extended family, blood relations
   stem, stirps, line, family, extraction
-  race, sept &c H0740, strain, breed, nation
+  race, strain, breed, nation
   consanguinity, relationship, blood, parentage &c H0740, filiation, affiliation, agnation†, family connection, family tie
   pedigree, genealogy, ancestry, descent, line of ancestors
   kin, kinsfolk, the wider family
@@ -40,21 +40,11 @@ Def: The kinship group is the wider circle of clan or house from which the partn
 Texts:
   The Philosophy of Right
     §172
-  The Philosophy of Nature
-    §343
   Lectures on the Philosophy of Religion
 Citations:
   A marriage brings into being a new family which is self-subsistent and independent of the clans or ‘houses’ from which its members have been drawn. The tie between these and the new family has a natural basis—consanguinity—but the new family is based on ethical love.
     — The Philosophy of Right §172 (tr. Knox, rev. Houlgate)
     DE: Durch eine Ehe konstituiert sich eine neue Familie, welche ein für sich Selbständiges gegen die Stämme oder Häuser ist, von denen sie ausgegangen ist; die Verbindung mit solchen hat die natürliche Blutsverwandtschaft zur Grundlage, die neue Familie aber die sittliche Liebe.
     — Grundlinien der Philosophie des Rechts, §172, Werke 7, S. 324
-  The stem is a continuation of the root, has neither buds nor branches, but continues to put out fresh roots which die off and are bound together by woody fibres.
-    — Encyclopedia §343, Addition (tr. Miller)
-    DE: Der Stamm ist eine fortgesetzte Wurzel, hat keine Knospen noch Zweige, sondern immer neue Wurzeln, die absterben und durch Holzfasern sich verbinden.
-    — Enzyklopädie II: Die Naturphilosophie, §343 Zusatz, Werke 9, S. 398
-  Where branches enter the stem, it can be seen distinctly that their fibres adhere to those of the stem and form, as it were, a wedge in the stem.
-    — Encyclopedia §343, Addition (tr. Miller)
-    DE: Man sieht deutlich da, wo die Zweige in den Stamm treten, daß sich die Fasern derselben an die Fasern des Stammes anlegen und gleichsam einen Keil im Stamme bilden.
-    — Enzyklopädie II: Die Naturphilosophie, §343 Zusatz, Werke 9, S. 401
   Die Dauer ist nur Dauer des Stammes, der Familie, überhaupt der natürlichen Allgemeinheit.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 129

@@ -7,9 +7,9 @@ HGloss: Mammals whose toes end in hoofs, strong in the upper body and tamed to w
 N:
   animals with hoofs
   horse, sheep, cattle, deer, elephant, cows, livestock, charger, camel, moose, mare, mustang, rhino, swine, zebra, mammoth, sow, reindeer, giraffe, bison, takin, pinto, antelope, impala, gnu, bronco, caribou, steed, llama, merino, gazelle, racehorse, rhinoceros, wether, longhorn, roebuck, farm animal, small livestock, river horse, goat, hippo, chickaree†
-  beast, beast of burden, cattle, horse, nag, palfrey, blood horse, thoroughbred, galloway, charger, courser, racer, hunter, jument†, pony, filly, colt, foal, barb, roan, jade, hack, bidet, pad, cob, tit, punch, goer, racehorse, pack horse, draft horse, cart horse, dray horse, post horse, ketch, Shetland pony, shelty, sheltie, garran, garron, jennet, genet, bayard, mare, stallion, gelding, bronco, broncho, cayuse [U.S.], creature, critter [U.S.], cow pony, mustang, Narraganset, waler, stud, Arab, clavis
+  beast, beast of burden, nag, palfrey, blood horse, thoroughbred, galloway, courser, racer, hunter, jument†, pony, filly, colt, foal, barb, roan, jade, hack, bidet, pad, cob, tit, punch, goer, pack horse, draft horse, cart horse, dray horse, post horse, ketch, Shetland pony, shelty, sheltie, garran, garron, jennet, genet, bayard, stallion, gelding, broncho, cayuse [U.S.], creature, critter [U.S.], cow pony, Narraganset, waler, stud, Arab, clavis
   Pegasus, Bucephalus, Rocinante
-  ass, donkey, jackass, mule, hinny, sumpter horse, sumpter mule, burro, cuddy, ladino [U.S.], reindeer, camel, dromedary, llama, elephant, terceron†, quarteron†, quinteron†, griffo, zambo, cafuzo†, fustee†, fustie†, mestee†, catalo†, opinionist†, opinionatist†, opiniator†
+  ass, donkey, jackass, mule, hinny, sumpter horse, sumpter mule, burro, cuddy, ladino [U.S.], dromedary, terceron†, quarteron†, quinteron†, griffo, zambo, cafuzo†, fustee†, fustie†, mestee†, catalo†, opinionist†, opinionatist†, opiniator†
   ungulate, perissodactyl, artiodactyl
 
 Phr:
@@ -21,11 +21,8 @@ Def: Hoofed animals, such as swine, elephants, horned cattle and horses, are a c
 Texts:
   The Philosophy of Nature
     §370
-  Aesthetics
 Citations:
   [I]nto hoofed animals, like swine, elephants (which have a trunk), horned cattle, horses, etc. The strength of these animals resides in the upper part of the body, most of them can be tamed to work; and the formation of the extremities shows a special relationship to the animals' non-organic nature.
     — Encyclopedia §370, Addition (tr. Miller)
     DE: … 6. in Tiere mit flossenartigen Gliedmaßen, die Cetacea; 7. in Tiere mit Hufen, wie Schweine, Elefanten, die einen Rüssel haben, Rinder mit Hörnern, Pferde usw. Die Kraft dieser Tiere liegt nach oben, sie sind meist zahm zur Arbeit; und die Ausbildung der Extremitäten zeigt ein besonderes Verhältnis zur unorganischen Natur.
     — Enzyklopädie II: Die Naturphilosophie, §370 Zusatz, Werke 9, S. 514
-  A carnivorous animal, for example, requires different teeth, jaw-bone, etc.; if it goes hunting it must grip its prey and therefore needs claws—hoofs are insufficient.
-    — Aesthetics (tr. Knox)

@@ -5,9 +5,9 @@ Gloss: The duty of the family to bury its dead, by which the individual is honou
 HGloss: The family's duty to the dead, which raises the singular individual out of nature into the universal.
 
 N:
-  the right of the individual; burial of the dead, burial, interment, inhumation, entombment, sepulture, funeral, obsequies, exequies†, last rites, funeral rites, mourning, lamentation, threnody, dirge, keening, wake, memorial, rest, honouring the dead, ancestor reverence, the shades
+  the right of the individual; burial of the dead, burial, interment, inhumation, entombment, sepulture, funeral, obsequies, exequies†, last rites, funeral rites, mourning, lamentation, threnody, dirge &c H0479, keening, wake, memorial, rest, honouring the dead, ancestor reverence, the shades
   pyre, funeral pile, cremation
-  funeral rite, funeral solemnity, passing bell, tolling, dirge &c H0479, dead march, muffled drum, undertaker, mute, elegy, funeral oration, funeral sermon, epitaph
+  funeral rite, funeral solemnity, passing bell, tolling, dead march, muffled drum, undertaker, mute, elegy, funeral oration, funeral sermon, epitaph
   weeds, willow, cypress, crape, deep mourning, sackcloth and ashes, lachrymatory†, knell, deep death song, coronach†, nenia†, requiem, epicedium†, threne†, monody, jeremiad, jeremiade†, ullalulla†
   wail
   grave, pit, sepulcher, tomb, vault, crypt, catacomb, mausoleum, Golgotha, house of death, narrow house, cemetery, necropolis, burial place, burial ground, grave yard, church yard, God's acre, tope, cromlech, barrow, tumulus, cairn, ossuary, bone house, charnel house, dead house, morgue, lich gate, burning ghat†, crematorium, crematory, dokhma†, mastaba, potter's field, stupa, Tower of Silence
@@ -62,8 +62,6 @@ Def: The right of the individual is realized in burial, the duty of the family t
 Texts:
   The Phenomenology of Spirit
     ¶¶451–452
-  The Philosophy of Right
-    §256
 Citations:
   The duty of the family member is thus to augment this aspect so that his final being, this universal being, will also not belong solely to nature and remain something non-rational.
     — The Phenomenology of Spirit ¶451 (tr. Pinkard)
@@ -73,7 +71,3 @@ Citations:
     — The Phenomenology of Spirit ¶451 (tr. Pinkard)
     DE: … setzt das ihrige an die Stelle und vermählt den Verwandten dem Schöße der Erde, der elementarischen unvergänglichen Individualität; sie macht ihn hierdurch zum Genossen eines Gemeinwesens, welches vielmehr die Kräfte der einzelnen Stoffe und die niedrigen Lebendigkeiten …
     — Phänomenologie des Geistes, Werke 3, S. 333
-  If the state is confused with civil society and its determination is equated with the security and protection of property and personal freedom, the interest of individuals [der Einzelnen] as such becomes the ultimate end for which they are united; it also follows from this that membership of the state is an optional matter. - But the relationship of the state to the J individual [bzdividuum] is of quite a different kind.
-    — The Philosophy of Right §256 (tr. Nisbet)
-    DE: Wenn der Staat mit der bürgerlichen Gesellschaft verwechselt und seine Bestimmung in die Sicherheit und den Schutz des Eigentums und der persönlichen Freiheit gesetzt wird, so ist das Interesse der Einzelnen als solcher der letzte Zweck, zu welchem sie vereinigt sind, und es folgt hieraus ebenso, daß es etwas Beliebiges ist, Mitglied des Staates zu sein.
-    — Grundlinien der Philosophie des Rechts, §256, Werke 7, S. 399

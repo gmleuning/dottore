@@ -18,8 +18,8 @@ V:
   hold constant
 
 Adj:
-  invariant, constant, stable, steady, self-regulating, homeostatic, self-maintaining, persistent, enduring, unchanging, conserved
-  stable &c H0012, persisting, permanent, uncheckered†
+  invariant, constant, stable &c H0012, steady, self-regulating, homeostatic, self-maintaining, persistent, enduring, unchanging, conserved
+  persisting, permanent, uncheckered†
   unchangeable, immutable, invariable, durable
 
 Adv:

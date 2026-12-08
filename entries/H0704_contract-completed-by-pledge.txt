@@ -9,7 +9,7 @@ N:
   guaranty, gage, warranty, bond, tie, debenture, hypothecation, bill of sale, lien, pignoration†, real security, vadium†
   sponsor, cosponsor, sponsion†, sponsorship, mainpernor†, hostage, godchild, godfather, godmother, cojuror†
   stake, deposit, handsel
-  troth, plight, word of honor
+  troth†, plight, word of honor
   promissory note, bill, bill of exchange, I.O.U, personal security, covenant, specialty, parole &c H0690
   suretyship
   caveat
@@ -17,9 +17,9 @@ N:
 V:
   pledge, pawn, guarantee, secure, stand surety, put up collateral
   give security, give bail, give substantial bail, go bail, impawn†, spout, mortgage, hypothecate, impignorate†
-  warrant, warrantee, assure, accept, indorse, underwrite, insure, cosign, countersign
-  lend on security
-  let, sett, grant a lease, take a lease, hold a lease, hold in pledge, lend on security &c H0691
+  warrant, warrantee, assure, accept, indorse†, underwrite, insure, cosign, countersign
+  lend on security &c H0691
+  let, sett, grant a lease, take a lease, hold a lease, hold in pledge
   hold out an expectation, contract an obligation, become bound to, become sponsor for, answer for, be answerable for
   ensure
 

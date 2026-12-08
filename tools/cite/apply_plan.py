@@ -3,7 +3,6 @@ plan.json: {nid: {"cites": [[en, src, de, de_src], ...], "texts_add": [[work, lo
 "cites" replaces the entry's Citations (in that order); de/de_src may be "". texts_add is merged into Texts."""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..', '..')
-DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import entries
 from entries import CITE, DE, SUB
@@ -35,6 +34,21 @@ def merge_texts(texts, add):
             ww[1].sort(key=lambda l: int(re.search(r'\d+', l).group()))
     return '\n'.join(x for w, ls in works for x in [w] + [SUB + l for l in ls])
 
+def remove_texts(texts, rm, cites):
+    """Drop locations a removed quote had added; a work left with no location goes too, unless a kept citation names it."""
+    works = []
+    for l in (texts or '').split('\n'):
+        if not l.strip(): continue
+        if l.startswith(SUB) and works: works[-1][1].append(l[len(SUB):])
+        else: works.append([l.strip(), []])
+    cited = ' '.join(c[1] for c in cites or [])
+    for w, loc in rm:
+        for ww in works:
+            if ww[0] == w and loc and loc in ww[1] and loc not in cited: ww[1].remove(loc)
+    gone = {w for w, loc in rm}
+    works = [ww for ww in works if ww[1] or ww[0] not in gone or ww[0].split(' (')[0] in cited]
+    return '\n'.join(x for w, ls in works for x in [w] + [SUB + l for l in ls])
+
 def main(path):
     plan = json.load(open(path, encoding='utf-8'))
     E = entries.load(); changed = []
@@ -42,6 +56,7 @@ def main(path):
         e = E[nid]
         if p.get('cites') is not None: e['Citations'] = cites_field(p['cites'])
         if p.get('texts_add'): e['Texts'] = merge_texts(e.get('Texts', ''), p['texts_add'])
+        if p.get('texts_remove'): e['Texts'] = remove_texts(e.get('Texts', ''), p['texts_remove'], p.get('cites'))
         changed.append(nid)
     bad = entries.check({n: E[n] for n in changed})
     if bad: sys.exit(f'would not round-trip: {bad[:10]}')

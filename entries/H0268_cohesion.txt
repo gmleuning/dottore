@@ -8,7 +8,7 @@ N:
   cohesion; coherence, cohesiveness, adhesion, holding together, consistency, firmness, solidity, toughness, tenacity, hardness, rigidity, stiffness, strength, resilience, integrity; molecular attraction
   adherence, adhesiveness, concretion accretion, conglutination, agglutination, agglomeration, aggregation, consolidation, cementation, sticking, soldering, connection, dependence
   stickiness &c H0269, inseparability, inseparableness, bur, remora
-  grip, grasp, stickiness, sequacity†, stubbornness, glue, cement, glutinousness†, sequaciousness†, viscidity
+  grip, grasp, sequacity†, stubbornness, glue, cement, glutinousness†, sequaciousness†, viscidity
   renitence†, renitency, inflexibility, temper, callosity, durity†
   density, solidness, impenetrability, impermeability, incompressibility, imporosity†, consistence, spissitude†
   compactness
@@ -22,9 +22,9 @@ V:
 Adj:
   cohesive, coherent, compact, solid, firm, tough, tenacious, hard, rigid, stiff, strong, resilient, consistent
   dense, solidified, close, serried, thickset, substantial, massive, lumpish, impenetrable, impermeable, nonporous, imporous†, incompressible, concrete &c H0270, knotted, knotty, gnarled, crystalline, crystallizable, thick, grumous†, stuffy, knarled†, unpierced†, unpassable, invious†
-  stubborn, starch, starched, stark, unbending, unlimber, unyielding, inflexible, tense, indurate, indurated, gritty, proof
+  stubborn &c H0679, starch, starched, stark, unbending, unlimber, unyielding, inflexible, tense, indurate, indurated, gritty, proof
   adhesive, adhering, cohering, sticky &c H0269
-  resisting, sequacious, stringy, gristly cartilaginous, leathery, coriaceous, tough as whitleather†, stubborn &c H0679
+  resisting, sequacious, stringy, gristly cartilaginous, leathery, coriaceous, tough as whitleather†
 
 Adv:
   cohesively, together, in one piece

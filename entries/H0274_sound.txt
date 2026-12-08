@@ -13,14 +13,14 @@ N:
   faintness, faint sound, whisper, breath, undertone, underbreath†, murmur, susurration, still small voice, goneness†
   silence, stillness &c H0238, peace, lull, muteness &c H0662, solemn silence, awful silence, dead silence, deathlike silence
   thud, thump, dead sound, nonresonance†, muffled drums, cracked bell, damper, silencer
-  sibilance, sibilation, zip, sternutation
+  sibilance, sibilation, zip, sternutation†
   goose, serpent, snake
   insect, bug, bee, mosquito, wasp, fly
   tea kettle, pressure cooker, air valve, pressure release valve, safety valve, tires, air escaping from tires, punctured tire, escaping steam, steam, steam radiator, steam release valve
   creak, discord, stridor, roughness, sharpness, cacophony, cacoepy†, orthoepy†
   acute note, high note, soprano, treble, tenor, alto, falsetto, penny trumpet, aphony†, aphonia†, obmutescence†, dysphony†, titubancy†, traulism†, tardiloquence†
   cry, bark
-  vociferation, outcry, hullabaloo, chorus, clamor, hue and cry, plaint, lungs, stentor, vocality, ecphonesis†, vendue
+  vociferation, outcry, hullabaloo, chorus, clamor, hue and cry, plaint, lungs, stentor, vocality, ecphonesis†, vendue†
   wow, click, rolling, roaring, whispering, ting, altercation, screeching
   raucity†
 
@@ -58,7 +58,7 @@ Adj:
 Adv:
   aloud, audibly, resoundingly
   loudly
-  aloud, at the top of one's voice, at the top of one's lungs, lustily, in full cry
+  at the top of one's voice, at the top of one's lungs, lustily, in full cry
   silently
   Int, hush, soft, whist, tush, chut!†, tut, be quiet, be still, shut up! [Slang], chup!†, chup rao!†
 

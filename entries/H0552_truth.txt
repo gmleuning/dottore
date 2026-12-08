@@ -5,9 +5,9 @@ Gloss: The unity of thought and what is, in which the object answers to its conc
 HGloss: The concept that is in agreement with its reality.
 
 N:
-  truth; the true, verity, fact, reality, correctness, accuracy, rightness, validity, veracity, truthfulness, correspondence, coherence, agreement with the object
-  reality &c H0004, plain fact, plain matter of fact, nature &c H0091, gospel, gospel truth, God's honest truth, orthodoxy &c H1160, authenticity, veracity &c H0731, correctitude†
-  actuality, matter of fact, truth &c H0214
+  truth &c H0214; the true, verity, fact, reality &c H0004, correctness, accuracy, rightness, validity, veracity &c H0731, truthfulness, correspondence, coherence, agreement with the object
+  plain fact, plain matter of fact, nature &c H0091, gospel, gospel truth, God's honest truth, orthodoxy &c H1160, authenticity, correctitude†
+  actuality, matter of fact
   sincerity, honesty, love of truth
   adequation
   veridicality
@@ -18,16 +18,15 @@ V:
   be the case, have the true ring, hold good, hold water
 
 Adj:
-  true, veritable, veracious, real, actual, factual, correct, accurate, right, valid, sound, authentic, genuine
-  actual &c H0004, certain &c H0667, substantially true, categorically true, definitively true, true to the letter, true as gospel, unimpeachable, veracious &c H0731, unreconfuted†, unconfuted†, unideal, unimagined, realistic, unrefuted†
-  true &c H0214
+  true &c H0214, veritable, veracious &c H0731, real, actual &c H0004, factual, correct, accurate, right, valid, sound, authentic, genuine
+  certain &c H0667, substantially true, categorically true, definitively true, true to the letter, true as gospel, unimpeachable, unreconfuted†, unconfuted†, unideal, unimagined, realistic, unrefuted†
   legitimate
   veridical, adequate
 
 Adv:
-  truly, verily, in truth, in very truth, in fact, indeed
+  truly, verily†, in truth, in very truth, in fact, indeed
   really, with truth &c H0731, certainly &c H0667, actually &c H0004, in effect &c H0091
-  actually, in point of fact, in reality
+  in point of fact, in reality
 
 F:
   Latin: veritas, de facto, adaequatio rei et intellectus, aequalitas, concordia, convenientia

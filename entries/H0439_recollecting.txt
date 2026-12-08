@@ -10,9 +10,8 @@ N:
   anamnesis
 
 V:
-  recall, recollect, recover, remember, bring back
+  recall, recollect, recover, remember &c H0663, bring back
   bethink oneself, call up, retrace, think back, look back upon
-  remember &c H0663
   retrieve
 
 Adj:
@@ -39,7 +38,6 @@ Def: Recollecting is the first content of clairvoyant awareness: the soul become
 Texts:
   The Philosophy of Mind
     §406
-  Lectures on the Philosophy of Religion
 Citations:
   First, there are states in which the soul is aware of a content it had long since forgotten and which, in waking, it is no longer able to bring into consciousness.
     — Encyclopedia §406, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -49,5 +47,3 @@ Citations:
     — Encyclopedia §406, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Nicht weniger unzweifelhaft ist der Fall, daß Menschen in solchem Zustande den niemals von ihnen auswendig gelernten, aus ihrem wachen Bewußtsein entschwundenen Inhalt einer vor geraumer Zeit von ihnen durchgemachten Lektüre mit vollkommener Fertigkeit hersagen.
     — Enzyklopädie III: Die Philosophie des Geistes, §406 Zusatz, Werke 10, S. 144
-  Hierher gehört das Alte, was Platon sagt: der Mensch lerne nichts, er erinnere sich nur, es sei etwas, das der Mensch ursprünglich in sich trage; äußerlicher, nicht-philosophischer Weise heißt es, er erinnere sich an einen Inhalt, den er früher in einem vorhergehenden Zustande gewußt habe.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 160

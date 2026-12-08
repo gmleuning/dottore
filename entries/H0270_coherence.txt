@@ -6,8 +6,8 @@ HGloss: The body's coherence with itself against the force of another body, by w
 
 N:
   coherence; inner cohesion, internal unity, integrity, solidity, toughness, resistance, strength, consistency, structural integrity, firmness, tenacity, fixity
-  grip, grasp, stickiness, sequacity†, stubbornness, glue, cement, glutinousness†, sequaciousness†, viscidity
-  stickiness &c H0269, inseparability, inseparableness, bur, remora
+  grip, grasp, stickiness &c H0269, sequacity†, stubbornness, glue, cement, glutinousness†, sequaciousness†, viscidity
+  inseparability, inseparableness, bur, remora
   density, solidness, impenetrability, impermeability, incompressibility, imporosity†, cohesion &c H0268, consistence, spissitude†
   adherence, adhesion, adhesiveness, concretion accretion, conglutination, agglutination, agglomeration, aggregation, consolidation, set, cementation, sticking, soldering, connection, dependence
   cohesiveness, holding together
@@ -19,12 +19,12 @@ V:
   cohere
 
 Adj:
-  coherent, cohesive, tough, solid, sturdy, robust, resistant, strong, integral, firm
-  dense, solidified, cohesive &c H0268, compact, close, serried, thickset, substantial, massive, lumpish, impenetrable, impermeable, nonporous, imporous†, incompressible, concrete, knotted, knotty, gnarled, crystalline, crystallizable, thick, grumous†, stuffy, pukka
+  coherent, cohesive &c H0268, tough, solid, sturdy, robust, resistant, strong, integral, firm
+  dense, solidified, compact, close, serried, thickset, substantial, massive, lumpish, impenetrable, impermeable, nonporous, imporous†, incompressible, concrete, knotted, knotty, gnarled, crystalline, crystallizable, thick, grumous†, stuffy, pukka
   tenacious, resisting, sequacious, stringy, gristly cartilaginous, leathery, coriaceous, tough as whitleather†, stubborn &c H0679
-  mighty, vigorous, forcible, adamantine, stout, hardy, powerful, potent, puissant, valid
+  mighty, vigorous, forcible, adamantine, stout, hardy, powerful, potent, puissant†, valid
   adhesive, adhering, cohering, sticky &c H0269
-  hard, rigid, stubborn, stiff, starch, starched, stark, unbending, unlimber, unyielding, inflexible, tense, indurate, indurated, gritty, proof
+  hard, rigid, stiff, starch, starched, stark, unbending, unlimber, unyielding, inflexible, tense, indurate, indurated, gritty, proof
   staunch
 
 Adv:

@@ -5,26 +5,26 @@ Gloss: A force set into action by another force.
 HGloss: Force solicited by another force, which is itself solicited, so that each is the condition of the other's expression.
 
 N:
-  solicitation, solicitation of force; incitement, incitation, excitation, stimulation, stimulus; provocation, elicitation, evocation, calling forth, summons; activation, actuation, arousal, awakening, suscitation†, enravishment†
+  solicitation, solicitation of force; incitement, incitation, excitation, stimulation, stimulus; provocation &c H0672, elicitation, evocation, calling forth, summons; activation, actuation, arousal, awakening, suscitation†, enravishment†
   impulse, impulsion, impetus; trigger, triggering, release; catalyst, catalysis
   occasion, occasional cause
   spark, detonator, fuse, percussion cap, hair trigger; prod, goad, spur, prick, fillip, nudge, jog, ankus†
   latent force, potential energy; force &c H0131
   stimulus and response, action and reaction &c H0150; interplay of forces, play of forces; reciprocity &c H0151
-  influence, prompting, instigation, provocation &c H0672
+  influence, prompting, instigation
   incentive
   momentum, thrust, propulsion &c H0238
   excitation of feeling
   urging, activating, rousing
 
 V:
-  solicit, incite, excite, stimulate, provoke, elicit, evoke, call forth, draw out, bring out; trigger, set off, touch off, spark, spark off, kick off; actuate, activate, energize, galvanize; prompt, prod, goad, spur, prick, needle, nudge
+  solicit, incite, excite, stimulate &c H0672, provoke, elicit, evoke, call forth, draw out, bring out; trigger, set off, touch off, spark, spark off, kick off; actuate, activate, energize, galvanize; prompt, prod, goad, spur, prick, needle, nudge
   arouse, rouse, waken, awaken, stir, stir up, quicken; occasion, give rise to; set in motion, set going, start the ball rolling; release, unleash
   be solicited; respond, react, answer, rise to; spring into action
-  stimulate &c H0672, animate, act upon, work upon, operate upon
-  impel, push, drive
+  animate, act upon, work upon, operate upon
+  impel &c H0242, push, drive
   induce
-  impel &c H0242, propel &c H0238, urge
+  propel &c H0238, urge
   instigate
 
 Adj:

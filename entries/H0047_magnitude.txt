@@ -5,12 +5,11 @@ Gloss: Definiteness that makes no difference to what a thing is; amount, size or
 HGloss: Quantity: determinateness become indifferent to being, a limit that is no limit, the truth of quality.
 
 N:
-  magnitude, quantity; amount, size, extent, dimension, dimensions, bulk, mass, volume, measure, proportion, scale, sum, total, number &c H0055, degree &c H0056, quantum &c H0054; how much, how many; muchness, largeness, greatness, smallness
+  magnitude, quantity; amount, size &c H0228, extent, dimension, dimensions, bulk, mass, volume, measure, proportion, scale, sum, total, number &c H0055, degree &c H0056, quantum &c H0054; how much, how many; muchness, largeness, greatness &c H0054, smallness
   indifference to quality; quantification, mensuration, metrics, measurement, metrology; mathematics, arithmetic, geometry, fluxions, admeasurement, stereometry†, hypsometry†
-  greatness &c H0054, expanse &c H0228, proportions
-  amplitude, quantum, substance, strength, force
-  degree, grade, ratio, range, scope, caliber, gradation
-  size &c H0228
+  expanse &c H0228, proportions
+  amplitude, substance, strength, force
+  grade, ratio, range, scope, caliber, gradation
   math, measuring, maths
   quantitativeness
 
@@ -21,7 +20,7 @@ Adj:
   quantitative, quantifiable, measurable, numerical, numeric, metric, mathematical, scalar, dimensional; great, large, big, small, little; more or less; indifferent, external, extrinsic
   sizable
   larger, smaller, bigger, considerable, micro, oversized, bulky, sizeable, puffy, flabelliform†, swag bellied†, oedematous†, pursy†, bigswoln†, abdominous†, enchymatous†, rhipidate†, tumefacient†, tumefying†
-  tiny, teeny, teeny-weeny [Coll.], minute, mini, huge, giant, enormous, massive, gigantic, humongous [Coll.], ginormous [Slang], jumbo, mega [Slang], minikin†, pigmy
+  tiny, teeny, teeny-weeny [Coll.], minute, mini, huge, giant, enormous, massive, gigantic, humongous [Coll.], ginormous [Slang], jumbo, mega [Slang], minikin†, pigmy†
 
 Adv:
   quantitatively; in quantity, in bulk; more or less, roughly, approximately, about, ca.; by the numbers

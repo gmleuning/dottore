@@ -32,8 +32,8 @@ N:
   typography, stereotype, electrotype, aprotype†, black letter, font, fount, pi, pie, brevier†, bourgeois, pica boldface, caps, catchword, composing-frame, composing room, composing rule, composing stand, composing stick, italics, justification, linotype, live matter, logotype, lower case, upper case, make-up, matrix, matter, monotype, 4-1/2 point, 5 point, 5-1/2 point, 6 point, 7 point, 8 point, press room, press work, reglet†, roman, running head, running title, scale, serif, shank, sheet work, shoulder, signature, slug, underlay, sublineation†
   folio, copy, impression, pull, proof, revise, author's proof, galley proof, press proof, press revise
   printer, compositor, reader, printer's devil copyholder
-  correspondence, epistle, note, billet, post card, missive, circular, favor, billet-doux, chit, chitty, letter card, picture post card, postal [U.S.], card, despatch, dispatch, bulletin, these presents, rescript, rescription†, pigmy, pigwidgeon†, countercheck†, countermark†, dib, tessera
-  booklet, work, volume, tome, opuscule†, tract, tractate, livret†, brochure, libretto, handbook, codex, manual, pamphlet, enchiridion, publication, chap book, Baedeker, tractation†
+  correspondence, epistle, note, billet, post card, missive, circular, favor, billet-doux, chit, chitty, letter card, picture post card, postal [U.S.], card, despatch, dispatch, bulletin, these presents, rescript, rescription†, pigmy†, pigwidgeon†, countercheck†, countermark†, dib, tessera
+  booklet, work, volume, tome, opuscule†, tract, tractate, livret†, brochure, libretto, handbook, codex, manual, pamphlet, enchiridion†, publication, chap book, Baedeker, tractation†
   part, issue, portfolio, periodical, serial, magazine, ephemeris, annual, journal
   paper, bill, sheet, broadsheet, leaf, leaflet, fly leaf, quire, ream
   chapter, section, head, article, paragraph, passage, clause, endpapers, frontispiece, cover, binding
@@ -89,7 +89,7 @@ Adj:
   epistolary
   compendious, synoptic, analectic†, abridged, variorum
   alphabetical, multilingual, majuscular†, minuscular†
-  cadastral, inconcealable†, hight, admonitive†
+  cadastral, inconcealable†, hight†, admonitive†
 
 Adv:
   verbally, orally, in writing, in so many words

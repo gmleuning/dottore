@@ -129,11 +129,22 @@ own for words obsolete in 1911, MICRA's 1991 `|!`, and its spell-checker flag `[
 left *Jahweh* alone); the tag `[Obs.]` came the same way. Today is the bar, and a mark changes only on positive modern
 evidence: Wiktionary's sense labels (the kaikki.org extract, filtered to Dottore's words by `work/obs/filt.py`) and
 frequency in modern English (`wordfreq`). A mark is removed when the word has a current sense and is measurably in use,
-or is in Hegel's vocabulary (three or more uses in the modern translations); it is added only when every sense is
-labelled obsolete and the word is barely used (Zipf below 1.5). Where neither source says anything (many rare words
+or is in Hegel's vocabulary (a noun or adjective used four or more times in the modern translations); it is added when
+every sense is labelled obsolete or archaic, the two treated as one set, and the word is not common today (Zipf below 4:
+*verily* and *asunder* are marked). Where neither source says anything (many rare words
 that Wiktionary lists without a label), the mark is left as it was. Sense-by-sense matching proved too unreliable to add
 marks with (it proposed *trill* = 'to twirl' under Melody), and the extract's tags can leak between nested senses
-(*extenuate*), so additions were read by hand; `work/obs/review.tsv` lists every change and why.
+(*extenuate*, *caucus*, *scot-free*), so additions were read by hand and such slips listed as current; two archaic words
+the extract lacks or leaves unlabelled (*Jahweh*, *welkin*) are listed by hand. `work/obs/review.tsv` lists every change
+and why.
+
+A review of the automated rounds (December 2026) read every quotation they had added against its entry's gloss and dropped
+193 that used the head in another sense: *Einheit* in general under the unity of thought and being, the theatre under
+Drama Proper (*Schauspiel*), the plant's stem under Kinship Group (*Stamm*), the Logic's identity under the identity of
+extensive and intensive magnitude. Similarity scores did not separate these from good quotations, so the reading was by
+hand. The drops are listed in `work/cite/drop_quotes.tsv`, which `build_plan` honours on every rebuild, removing the
+`Texts` locations such a quotation had added; the same pass skips a quotation an entry already has. `tools/dedupe.py`
+removes a word listed twice in the same part of speech of one entry, keeping the first place and any cross-reference.
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 

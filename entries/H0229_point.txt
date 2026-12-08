@@ -7,9 +7,9 @@ HGloss: Space's first negation, the point, which is spatial yet not extended; it
 N:
   point; spot, dot, speck, pinpoint, pin prick, jot, tittle, iota, locus, position, location, coordinate, vertex, node; dimensionless point, geometrical point, mathematical point; negation of space, morceau, cantlet†, gobbet†, snick, scrag, doit
   inextension†, nonextension†
-  material point, atom, particle
+  material point, atom &c H0054, particle
   place, locality &c H0237
-  atom &c H0054, fragment &c H0130, powder &c H0268, point of a pin, minutiae &c H0091
+  fragment &c H0130, powder &c H0268, point of a pin, minutiae &c H0091
   apex
   station
   shred, whit, mite
@@ -42,7 +42,6 @@ Texts:
     §253
     §255
     §256
-    §312
   The Science of Logic
   The Philosophy of Mind
     §420
@@ -67,7 +66,3 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 138
   Thus the point is this dialectic of itself becoming line; the line, the dialectic of becoming plane; the plane, of becoming total space.
     — The Science of Logic (tr. di Giovanni)
-  In the separable point as such, the moment of difference is as yet by no means posited.
-    — Encyclopedia §312 (tr. Miller)
-    DE: Im spröden Punkte als solchem ist der Unterschied noch gar nicht gesetzt.
-    — Enzyklopädie II: Die Naturphilosophie, §312, Werke 9, S. 204

@@ -11,11 +11,11 @@ N:
 
 V:
   question, examine, refute, deliver ideas, drink the hemlock
-  interrogate, cross-examine, cross-question, catechize, elicit, draw out, define, induce, profess ignorance, dissemble ignorance, confute, convict of ignorance, sting, awaken, know oneself, obey the inner voice
+  interrogate, cross-examine, cross-question, catechize, elicit, draw out, define, induce, profess ignorance, dissemble ignorance, confute†, convict of ignorance, sting, awaken, know oneself, obey the inner voice
 
 Adj:
   Socratic, ironic, maieutic, elenctic
-  questioning, interrogative, catechetical, dialectical, self-examining, self-knowing, inductive, definitional, daemonic, dissembling, gadfly-like
+  questioning, interrogative, catechetical, dialectical, self-examining, self-knowing, inductive, definitional, daemonic†, dissembling, gadfly-like
 
 Adv:
   Socratically

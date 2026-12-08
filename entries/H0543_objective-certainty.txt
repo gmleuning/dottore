@@ -11,9 +11,9 @@ N:
   documentation
 
 V:
-  confirm, verify, corroborate, validate, bear out, prove
-  demonstrate, establish, substantiate, verify &c H0776
-  affirm, ratify, corroborate &c H0776
+  confirm, verify &c H0776, corroborate &c H0776, validate, bear out, prove
+  demonstrate, establish, substantiate
+  affirm, ratify
   uphold
 
 Adj:

@@ -7,7 +7,7 @@ HGloss: The sense of solid reality, feeling or touch, which encounters the weigh
 N:
   touch; feeling, tactility, contact, handling, palpation, the tactile sense, the sense of the solid, resistance, pressure, hardness, warmth
   tact, taction†, palpability, contrectation, manipulation, massage
-  contiguity, proximity, apposition, abuttal†, juxtaposition, abutment, osculation, meeting, appulse†, rencontre, rencounter†, syzygy [Astr.], coincidence, coexistence, adhesion &c H0268, remigration
+  contiguity, proximity, apposition, abuttal†, juxtaposition, abutment, osculation, meeting, appulse†, rencontre†, rencounter†, syzygy [Astr.], coincidence, coexistence, adhesion &c H0268, remigration
   hand, forefinger, thumb, paw, feeler, antenna, palpus
   numbness &c H0416, anaesthesia, pins and needles
   cuddle, hug, squeeze, snuggle, pat, slap, pinch, nudge, rub, backrub
@@ -48,14 +48,9 @@ Def: Feeling, also called touch where it resides chiefly in the fingers, is the 
 Texts:
   The Philosophy of Mind
     §401
-    §447
     §468
-  Nuremberg and Heidelberg Writings
   The Encyclopaedia Logic
     §23
-  Lectures on the Philosophy of Religion
-  Lectures on the History of Philosophy
-  Berlin Writings
 Citations:
   Feeling is the most concrete of all the senses.
     — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -69,19 +64,3 @@ Citations:
     — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Endlich fällt noch die Gestalt nach ihren drei Dimensionen dem Gefühl anheim; denn ihm gehört überhaupt die mechanische Bestimmtheit vollständig an.
     — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 106
-  Das Gefühl ist der ursprüngliche, noch in sich eingehüllte Stoff, den die Intelligenz dadurch zur Vorstellung erhebt, daß sie die Form der Einfachheit, die das Gefühl hat, aufhebt und dasselbe in ein Objektives und in ein sich davon abscheidendes Subjektives trennt, das Gefühl zu einem Gefühlten macht.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 44
-  Das Gefühl ist das Subjektive, was mir als diesem Einzelnen angehört und wofür ich mich auf mich berufe; auch dieser Standpunkt, insofern sich Gott diese letzte Vereinzelung des Diesen gibt, des Fühlenden, fällt in die Entwicklung des Religionsbegriffes, weil ein geistiges Verhältnis, Geistigkeit in diesem Gefühl ist.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 61
-  Gefühl und Anschauung ist das Erste, das Denken das Letzte; so scheint uns auch das Gefühl konkreter als das Denken, die Tätigkeit der Abstraktion, des Allgemeinen.
-    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 60
-  Feeling is the immediate, as it were the closest, form in which the subject relates to a given content; the subject reacts to the content first of all with its particular self-feeling, which may well be more solid and comprehensive than a one-sided intellectual viewpoint, but may just as easily be restricted and bad; in any case feeling is the form ofthe particular and subjective.
-    — Encyclopedia §447 (tr. Wallace and Miller, rev. Inwood)
-    DE: Das Gefühl ist die unmittelbare, gleichsam präsenteste Form, in der sich das Subjekt zu einem gegebenen Inhalt verhalt; es reagiert zuerst mit seinem besonderen Selbstgefühle dagegen, welches wohl gediegener und umfassender sein kann als ein einseitiger Verstandesgesichtspunkt, aber ebensosehr auch beschränkt und schlecht; auf allen Fall ist es die Form des Partikulären und Subjektiven.
-    — Enzyklopädie III: Die Philosophie des Geistes, §447, Werke 10, S. 248
-  Ist das Gefühl religiöses Gefühl, so ist die Religion seine Bestimmtheit; ist es böses, arges Gefühl, so ist das Böse, Arge seine Bestimmtheit.
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 373
-  Das Gefühl für sich ist die natürliche Subjektivität, ebensowohl fähig, gut zu sein als böse, fromm zu sein als gottlos.
-    — Berliner Schriften, Werke 11, S. 56
-  Im Gefühl als solchem dagegen ist Ich in dieser unmittelbaren einfachen Einheit, in dieser Erfüllung mit der Bestimmtheit und geht über diese Bestimmtheit noch nicht hinaus.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 125

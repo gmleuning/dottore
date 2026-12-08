@@ -10,9 +10,9 @@ N:
   specification, exemption, exception, escape clause, salvo, saving clause, discount &c H0699, restriction
 
 V:
-  condition, make conditional, stipulate, require, presuppose, qualify, limit, depend on, hinge on, turn on, rest on, be contingent on, be subject to
+  condition, make conditional, stipulate, require, presuppose, qualify, limit, depend on, hinge on, turn on, rest on, be contingent on &c H0147, be subject to
   modify, leaven, give a color to, introduce new conditions, narrow, temper
-  depend, be contingent on &c H0147
+  depend
 
 Adj:
   conditional, conditioned, provisional, provisory, contingent, dependent, subject to, qualified, limited, restricted, hypothetical, prerequisite, requisite, necessary, sufficient, enabling

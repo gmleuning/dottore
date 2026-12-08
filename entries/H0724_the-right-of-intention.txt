@@ -5,9 +5,9 @@ Gloss: The right of the agent to have a deed judged by its intention.
 HGloss: The right of intention, that the universal quality of the deed be known and willed.
 
 N:
-  the right of intention; right of the subject to be judged by intention, motive, purpose, intentionality, the universal quality of the act
+  the right of intention; right of the subject to be judged by intention, motive &c H0678, purpose, intentionality, the universal quality of the act
   intent, intention, undertaking &c H0676, predetermination &c H0719, ambition
-  decision, determination, resolve, fixed set purpose, settled purpose, ultimatum, resolution &c H0405, wish &c H0676, motive &c H0678
+  decision, determination, resolve, fixed set purpose, settled purpose, ultimatum, resolution &c H0405, wish &c H0676
   contemplation, mind, animus, view, purview, proposal, study, look out
   the universal quality of the deed, the right of the subject to know
 
@@ -26,7 +26,7 @@ Adj:
 Adv:
   intentionally, advisedly
   wittingly, knowingly, designedly, purposely, on purpose, by design, studiously, pointedly, with intent, deliberately &c H0719, with one's eyes open
-  with premeditation, deliberately, all things considered, with eyes open, in cold blood
+  with premeditation, all things considered, with eyes open, in cold blood
   for, with a view, with an eye to, in order to, in order that, to the end that, with the intent that, for the purpose of, with the view of, in contemplation of, on account of
   in pursuance of, pursuant to, to all intents and purposes
   by intent

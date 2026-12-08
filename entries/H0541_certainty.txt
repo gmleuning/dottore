@@ -5,9 +5,9 @@ Gloss: Reason as personal conviction, held inwardly before it is tested.
 HGloss: Reason in the form of subjective conviction, before it has proved itself in the object.
 
 N:
-  certainty; subjective certainty, conviction, persuasion, assurance, confidence, belief, faith, trust, intuition, gut feeling, inner sureness, firm opinion
+  certainty &c H0667; subjective certainty, conviction, persuasion, assurance, confidence, belief, faith, trust, intuition, gut feeling, inner sureness, firm opinion
   credence
-  certainty &c H0667, opinion
+  opinion
   certitude, surety, dead certainty, moral certainty, unquestionableness†
   sureness
 

@@ -5,11 +5,11 @@ Gloss: A purpose as conceived before it is carried out; aim, plan, design.
 HGloss: The concept as end in itself, with a content that it opposes to the objective world and strives to realize.
 
 N:
-  the subjective end; aim, intention, intent, purpose, plan, design, scheme, project, proposal, programme, blueprint, idea, conception, goal, ambition, aspiration, resolve, resolution, determination, will; motive, motivation, incentive; drive, urge
+  the subjective end; aim, intention &c H0724, intent, purpose, plan, design, scheme, project, proposal, programme, blueprint, idea, conception, goal, ambition, aspiration, resolve, resolution &c H0405, determination, will; motive &c H0678, motivation, incentive; drive, urge
   proposition, suggestion, motion, precaution &c H0206, deep- laid plan &c H0719, system &c H0196, organization &c H0218, germ &c H0147, preconcertation†
   intentionality, undertaking &c H0676, predetermination &c H0719
-  decision, fixed set purpose, settled purpose, ultimatum, resolution &c H0405, wish &c H0676, motive &c H0678
-  premeditation, predetermination, intention &c H0724
+  decision, fixed set purpose, settled purpose, ultimatum, wish &c H0676
+  premeditation
   final cause, object, end, the be all and the end all, drift &c H0662, tendency &c H0403, destination, mark, point, target
   program, curriculum
   telos
@@ -21,15 +21,15 @@ V:
   make up one's mind, determine
 
 Adj:
-  intended, planned, projected, proposed, prospective, designed, intentional, deliberate, premeditated, aspirational, subjective
+  intended &c H0724, planned, projected, proposed, prospective, designed, intentional, deliberate, premeditated, aspirational, subjective
   advised, express, determinate, prepense† &c H0719, bound for, intending, minded, bent upon &c H0405, at stake, on the anvil, on the tapis, in view, in the breast of, in petto, teleological
-  prepense†, predesignated, predesigned, studied, calculated, aforethought, intended &c H0724, foregone
+  predesignated, predesigned, studied, calculated, aforethought, foregone
   purposed
   protruding
 
 Adv:
-  intentionally, deliberately, by design, with intent, on purpose, in prospect, in mind
-  advisedly, wittingly, knowingly, designedly, purposely, studiously, pointedly, deliberately &c H0719, with one's eyes open, in cold blood, with withers unwrung†
+  intentionally, deliberately &c H0719, by design, with intent, on purpose, in prospect, in mind
+  advisedly, wittingly, knowingly, designedly, purposely, studiously, pointedly, with one's eyes open, in cold blood, with withers unwrung†
 
 F:
   German: Zweck, Entwurf [projection] [Heidegger]

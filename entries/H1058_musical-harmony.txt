@@ -12,7 +12,7 @@ N:
   note, musical note, notes of a scale, sharp, flat, natural, high note &c H0274, low note &c H0274, semitone, second, third, fourth, diatessaron
   harmony, harmonics, thorough-bass, fundamental-bass, faburden
   modulation, temperament, syncope, syncopation, preparation, suspension
-  cadence, the common chord, concent, chord progression, voice-leading, the tonic, the dominant
+  cadence, the common chord, concent†, chord progression, voice-leading, the tonic, the dominant
 
 V:
   harmonize, resolve, modulate, chord

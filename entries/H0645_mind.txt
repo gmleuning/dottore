@@ -6,10 +6,10 @@ HGloss: Spirit determined in and for itself, the subject which is its own object
 
 N:
   mind; psychology, philosophy of mind, the mind proper, intelligence, mentality, the mental faculties, cognitive and conative powers, intellect and will
-  intellect, understanding, reason, thinking principle, cogitative faculties, cognitive faculties, discursive faculties, reasoning faculties, intellectual faculties, faculties, consciousness, observation, percipience, intellection, intuition, association of ideas, instinct, conception, judgment, wits, parts, capacity, intellectuality, genius, brains, cognitive powers, intellectual powers, wit &c H0646, ability &c H0474, wisdom &c H0646
+  intellect &c H0646, understanding, reason, thinking principle, cogitative faculties, cognitive faculties, discursive faculties, reasoning faculties, intellectual faculties, faculties, consciousness, observation, percipience, intellection, intuition, association of ideas, instinct, conception, judgment, wits, parts, capacity, intellectuality, genius, brains, cognitive powers, intellectual powers, wit &c H0646, ability &c H0474, wisdom &c H0646
   metaphysics, psychics, ideology, mental philosophy, moral philosophy, philosophy of the mind, pneumatology, phrenology, craniology [Med.], cranioscopy [Med.]
   sanity, soundness, rationality, sobriety, lucidity, lucid interval, senses, sober senses, right mind, sound mind
-  comprehension, intellect &c H0646
+  comprehension
   intelligence and will, the psyche, mental powers
   mindset
 
@@ -56,7 +56,6 @@ Texts:
     ¶656
     ¶786
   Berlin Writings
-  Aesthetics
   The Philosophy of Right
     §18
   Lectures on the History of Philosophy
@@ -75,8 +74,6 @@ Citations:
     — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 207
   Nur erst für denkenden Geist ist die Wahrheit, die Idee als Idee; der denkende Geist aber ist nicht der empfindende und anschauende.
     — Berliner Schriften, Werke 11, S. 547
-  Denn der Geist ist die unendliche Subjektivität der Idee, die als absolute Innerlichkeit sich nicht frei für sich herauszugestalten vermag, wenn sie im Leiblichen als in ihrem gemäßen Dasein ergossen bleiben soll.
-    — Vorlesungen über die Ästhetik I, Werke 13, S. 108
   As spirit, man is a free being [We sen] who is in a position not to let himself be determined by natural drives.
     — The Philosophy of Right §18, Addition (tr. Nisbet)
     DE: Als Geist ist der Mensch ein freies Wesen, das die Stellung hat, sich nicht durch Naturimpulse bestimmen zu lassen.

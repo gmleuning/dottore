@@ -11,10 +11,10 @@ N:
   idealist, romanticist, romancer, dreamer, somnambulist, rhapsodist &c H0455, fanciful projector
 
 V:
-  fantasize, invent, create, envision, dream, devise, compose
+  fantasize, invent &c H0656, create, envision, dream, devise, compose
   originate, coin, fabricate, improvise, strike out something new
   visualize, conjure up a vision, fancy oneself, represent oneself, picture, picture-oneself, figure to oneself
-  contrive, invent &c H0656
+  contrive
   imagine, fancy, conceive, idealize, realize, dream of, dream up, give to airy nothing a local habitation and a name
 
 Adj:
@@ -46,7 +46,6 @@ Texts:
   The Philosophy of Mind
     §§456–459
   Lectures on the Philosophy of Religion
-  Lectures on the History of Philosophy
 Citations:
   Fantasy is the midpoint in which the universal and being, one's own and being-found, the inner and outer, are completely welded into one.
     — Encyclopedia §457, Remark (tr. Wallace and Miller, rev. Inwood)
@@ -60,7 +59,3 @@ Citations:
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Die göttliche Welt ist ein Reich der Einbildung, die um so mehr unendlich und mannigfaltig wird, als sie dem Lokal einer üppigen Natur angehört und dieses Prinzip begierdelosen Einbildens der auf dem theoretischen Boden gestellten Phantasie eben einen Reichtum des Gemüts und seiner Gefühle erzeugt hat - Gefühle, die in dieser ruhig brütenden Warme besonders von dem Tone wollüstiger, süßer Lieblichkeit, aber auch schwächlicher Weichheit durchdrungen sind.
     — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 335
-  The I concrete element, the cataleptic phantasy, is supposedly a representation to which thinking has given its assent.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: Das Konkrete, die kataleptische Phantasie soll sein eine Vorstellung, der das Denken seine Zustimmung gegeben hat.
-    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 344

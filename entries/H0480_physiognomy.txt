@@ -5,7 +5,7 @@ Gloss: The face as the expression of the soul.
 HGloss: The face as the expression of the soul, the spirit visible in its features.
 
 N:
-  physiognomy; face, visage, countenance, features, physiognomy, expression, look, mien, aspect, cast of countenance, lineaments; physiognomics, face-reading, Lavater
+  physiognomy; face, visage, countenance, features, expression, look, mien, aspect, cast of countenance, lineaments; physiognomics, face-reading, Lavater
   outline, contour, phiz, profile, tournure†
   brow, forehead
   complexion, air, cast
@@ -19,9 +19,8 @@ V:
   express, betray, bespeak, show
 
 Adj:
-  physiognomic, physiognomical, facial, expressive
+  physiognomic, physiognomical, facial, expressive &c H0662
   significant
-  expressive &c H0662
   speaking
   baby-faced, square-jawed, chiselled, craggy, moon-faced, po-faced [Brit.], stony-faced, poker-faced, deadpan, hatchet-faced, pasty-faced, red-faced, rosy-cheeked, freckled
   faced

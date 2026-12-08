@@ -4,7 +4,6 @@ review_new.tsv:      row index <TAB> drop | en=<revised English> | de=<German te
 from common import DE_TITLE, EN_WORK
 import json, os, re, sys, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
 from common import DE_TITLE
 import spell
 
@@ -31,19 +30,35 @@ def de_source(r, parallel=False):
     return s + (' (Parallelstelle)' if parallel else '')
 
 def read_tsv(name):
-    p = os.path.join(DATA, name); out = {}
+    p = os.path.join(HERE, name); out = {}
     if os.path.exists(p):
         for l in open(p, encoding='utf-8'):
             if l.strip() and not l.startswith('#'):
                 k, v = l.rstrip('\n').split('\t', 1); out[int(k)] = v
     return out
 
+def qkey(t): return re.sub(r'[\W\d_]+', '', t.lower())[:50]
+
+def read_drops():
+    """drop_quotes.tsv: entry id <TAB> qkey of a quote used in the wrong sense; such quotes are never written."""
+    p = os.path.join(HERE, 'drop_quotes.tsv'); out = set()
+    if os.path.exists(p):
+        for l in open(p, encoding='utf-8'):
+            if l.strip() and not l.startswith('#'): nid, k = l.split('\t')[:2]; out.add((nid, k))
+    return out
+
 def main():
-    S = [json.loads(l) for l in open(os.path.join(DATA, 'de_sents.jsonl'), encoding='utf-8')]
-    R = [json.loads(l) for l in open(os.path.join(DATA, 'align5.jsonl'), encoding='utf-8')]
+    DROP = read_drops(); seen = collections.defaultdict(set); removed = collections.defaultdict(list)
+    def skip(nid, en, de=''):
+        ks = {qkey(en)} | ({qkey(de)} if de else set())
+        if any((nid, k) in DROP for k in ks): stats['sense_drop'] += 1; return 'drop'
+        if ks & seen[nid]: stats['duplicate'] += 1; return 'dup'
+        seen[nid] |= {k for k in ks if len(k) >= 20}
+    S = [json.loads(l) for l in open(os.path.join(HERE, 'de_sents.jsonl'), encoding='utf-8')]
+    R = [json.loads(l) for l in open(os.path.join(HERE, 'align5.jsonl'), encoding='utf-8')]
     rev = read_tsv('review_existing.tsv')
-    global FAR; FAR = {k for k, g, j in json.load(open(os.path.join(DATA, 'far.json')))}
-    plan = collections.OrderedDict(); stats = collections.Counter()
+    global FAR; FAR = {k for k, g, j in json.load(open(os.path.join(HERE, 'far.json')))}
+    plan = collections.OrderedDict(); stats.clear()
     for j, r in enumerate(R):
         nid = r['file'][:5]; plan.setdefault(nid, {'cites': [], 'texts_add': []})
         r['page_end'] = S[r['b']]['p']
@@ -57,9 +72,10 @@ def main():
         elif d == 'parallel': de, ds = tidy(r['de']), de_source(r, True)
         else: de, ds = '', ''
         stats[d.split('=')[0]] += 1
+        if skip(nid, r['en']): continue
         plan[nid]['cites'].append([r['en'], r['src'], de, ds])
     for nn in ('new.jsonl', 'new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl', 'new7.jsonl', 'new8.jsonl', 'new9.jsonl', 'new10.jsonl'):
-        newp = os.path.join(DATA, nn)
+        newp = os.path.join(HERE, nn)
         if not os.path.exists(newp) or os.environ.get('NO_NEW'): continue
         revn = read_tsv('review_' + nn.replace('.jsonl', '.tsv'))
         for j, x in enumerate(json.loads(l) for l in open(newp, encoding='utf-8')):
@@ -69,18 +85,26 @@ def main():
             de = d[3:] if d.startswith('de=') else tidy(x['de']) if x['de'] else ''
             p = plan.setdefault(x['nid'], {'cites': [], 'texts_add': []})
             src = x['src']; w, loc = x['texts']
+            w = {t: EN_WORK[v] for v, t in DE_TITLE.items()}.get(w, w)
+            sk = skip(x['nid'], en, x['de'])
+            if sk == 'drop': removed[x['nid']].append([w, '' if loc.startswith('Werke') else loc])
+            if sk: continue
             if not de and x['key'] in ('enl', 'nat', 'mind', 'right', 'prop'):   # § came from the German match: unreliable
                 src = re.sub(r' §\d+(?:, (?:Addition|Remark))?', '', src); loc = ''
             p['cites'].append([en, src, de, x['de_src'] if de else ''])
-            w = {t: EN_WORK[v] for v, t in DE_TITLE.items()}.get(w, w)       # Texts name works in English
             p['texts_add'].append([w, '' if loc.startswith('Werke') else loc]); stats[nn] += 1
-    locp = os.path.join(DATA, 'locs.jsonl')        # further § / ¶ locations (locgen.py)
+    for nid, rm in removed.items():         # Texts a dropped quote added, unless a kept quote also gives them
+        keep = {tuple(t) for t in plan[nid]['texts_add']}
+        plan[nid]['texts_remove'] = [t for t in rm if tuple(t) not in keep]
+    locp = os.path.join(HERE, 'locs.jsonl')        # further § / ¶ locations (locgen.py)
     if os.path.exists(locp):
         for x in (json.loads(l) for l in open(locp, encoding='utf-8')):
             if x['score'] < float(os.environ.get('MINLOC', 0.65)): continue
             plan.setdefault(x['nid'], {'cites': None, 'texts_add': []})['texts_add'].append([x['work'], x['loc']]); stats['locs'] += 1
-    json.dump(plan, open(os.path.join(DATA, 'plan.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    json.dump(plan, open(os.path.join(HERE, 'plan.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print(dict(stats), len(plan), 'entries')
+
+stats = collections.Counter()
 
 if __name__ == '__main__':
     main()

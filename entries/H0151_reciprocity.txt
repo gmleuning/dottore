@@ -5,10 +5,10 @@ Gloss: Mutual action; the relation in which two things are each the cause and ef
 HGloss: The infinite reciprocal causality of substances, in which necessity unveils itself as freedom and passes into the concept.
 
 N:
-  reciprocity; reciprocal action, interaction, mutual causation, interdependence, mutuality, mutual determination, codetermination, give and take, exchange, interchange, back-and-forth, feedback loop, circular causality, community; symbiosis, synergy, complementarity, correlation; dependent co-arising; Indra's net
+  reciprocity; reciprocal action, interaction, mutual causation, interdependence, mutuality, mutual determination, codetermination, give and take, exchange, interchange, back-and-forth, feedback loop, circular causality, community; symbiosis, synergy &c H0788, complementarity, correlation; dependent co-arising; Indra's net
   reciprocalness†, reciprocation, interrelation, connection, link, association
   commutation, permutation, intermutation, transposition, rearrangement, alternation, castling (at chess)
-  concurrence, cooperation, coagency†, consilience, concert, synergy &c H0788
+  concurrence, cooperation, coagency†, consilience, concert
   interplay
 
 V:
@@ -20,7 +20,7 @@ V:
 
 Adj:
   reciprocal, mutual, interactive, interdependent, correlative, correlated, complementary, symbiotic, synergistic, two-way, bilateral, circular, give-and-take
-  commutual†, reciprocative, interrelated, closely related, complemental
+  commutual†, reciprocative†, interrelated, closely related, complemental
   interchanged, commutative, interchangeable, intercurrent
   bipartisan
 
@@ -49,8 +49,6 @@ Texts:
   The Science of Logic
     The Doctrine of Essence › Actuality › The absolute relation › Reciprocity of action
   Jena Writings
-  The Philosophy of Nature
-    §302
   The Encyclopaedia Logic
     §155
     §156
@@ -66,10 +64,6 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 239
   Der Begriff der Wechselwirkung mindert die völlige Entgegensetzung des bloß Ursächlichen und des bloß Bewirkten wenig; die Materie wird dadurch mannigfaltig gegenseitig modifikabel; aber selbst die Kraft zu dieser dürftigen Verbindung liegt außer ihr.
     — Jenaer Schriften, Werke 2, S. 84
-  The reciprocity of its cohesion within itself is, at the same time, a positing of the opposite of cohesion, an incipient sublating of its rigidity; and this precisely is heat.
-    — Encyclopedia §302, Addition (tr. Miller)
-    DE: Die Wechselwirkung seiner Kohäsion in sich selbst ist zugleich Anderssetzen seiner Kohäsion, beginnendes Aufheben seiner Rigidität, und das ist eben die Wärme.
-    — Enzyklopädie II: Die Naturphilosophie, §302 Zusatz, Werke 9, S. 184
   Die Wechselwirkung aber ist ein gegenseitiges in sich zurückkehrendes, unbedingtes Bestimmen.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 184
   Reciprocity of action is, therefore, only causality itself; the cause does not just have an effect but, in the effect, refers as cause back to itself.

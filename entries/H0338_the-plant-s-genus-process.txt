@@ -5,7 +5,7 @@ Gloss: The plant's reproduction of itself in flower, seed and fruit.
 HGloss: The plant's genus process, the flower and fruit, in which the plant reproduces itself and dies as an individual.
 
 N:
-  the plant's genus process; reproduction, flowering, blossoming, pollination, fertilization, seed, fruit, fruiting, seed-bearing, dissemination, germination, propagation; sexuality of plants; stamen and pistil; flower, bloom, blossom, fruit, seed, kernel, grain, pip, stone
+  the plant's genus process; reproduction, flowering, blossoming, pollination, fertilization, seed, fruit, fruiting, seed-bearing, dissemination, germination, propagation; sexuality of plants; stamen and pistil; flower, bloom, blossom, kernel, grain, pip, stone
   flowering plant, fruit tree
   seed plot, second crop, aftermath, arrish†, eddish†, rowen
   spore
@@ -21,7 +21,7 @@ N:
 V:
   flower, blossom, bloom, pollinate, fertilize, fruit, seed, bear fruit, ripen, propagate, sow, germinate
   blow
-  fructify, teem, ean†, yean
+  fructify, teem, ean†, yean†
   mellow, bring to maturity
   be unproductive, hang fire, flash in the pan, come to nothing
   sterilize, addle, disable, inactivate

@@ -5,8 +5,8 @@ Gloss: The stable pattern that remains the same through changing appearances; th
 HGloss: The quiet image of appearance: what remains identical in the flux, the realm of laws.
 
 N:
-  the law of appearance; law, natural law, law of nature, physical law, scientific law, regularity, uniformity, pattern, constancy, invariance, rule, principle, formula, equation; the stable in the unstable, the permanent in the changing; kingdom of laws, realm of laws
-  system, rule &c H0775
+  the law of appearance; law, natural law, law of nature, physical law, scientific law, regularity, uniformity, pattern, constancy, invariance, rule &c H0775, principle, formula, equation; the stable in the unstable, the permanent in the changing; kingdom of laws, realm of laws
+  system
   symmetry
   order of things
   norm
@@ -20,9 +20,8 @@ V:
   persist, remain constant
 
 Adj:
-  lawful, law-governed, lawlike, nomological, nomic, regular, uniform, invariant, constant, orderly, systematic, predictable, deterministic
-  conformable to rule, regular &c H0232, according to rule
-  regular &c H0073
+  lawful, law-governed, lawlike, nomological, nomic, regular &c H0232, uniform, invariant, constant, orderly, systematic, predictable, deterministic
+  conformable to rule, according to rule
   abiding
   nomothetic
 

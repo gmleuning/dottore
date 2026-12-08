@@ -5,10 +5,10 @@ Gloss: The mind's withdrawal from its surroundings; distraction.
 HGloss: The self's withdrawal from its present into a merely subjective self-involvement, oblivious to the objective.
 
 N:
-  absent-mindedness; abstraction, preoccupation, distraction, inattention, woolgathering, daydreaming, reverie, brown study, obliviousness, absence, distractedness, a world of one's own; the absent-minded professor
+  absent-mindedness; abstraction, preoccupation, distraction, inattention, woolgathering, daydreaming, reverie, brown study &c H0649, obliviousness, absence, distractedness, a world of one's own; the absent-minded professor
   absence of mind, absorption of mind, deep musing, fit of abstraction
   inconsideration, inconsiderateness, oversight, inadvertence, inadvertency, nonobservance, disregard
-  musing, brown study &c H0649
+  musing
   oblivion, forgetfulness
 
 V:
@@ -21,7 +21,7 @@ Adj:
   unobservant, unmindful, heedless, unthinking, unheeding, inadvertent, listless &c H0473, respectless, percursory†, unreflecting†, brainsick†, rantipole†
   disconcerted, put out
   forgetful, mindless
-  mazed
+  mazed†
 
 Adv:
   absently, absent-mindedly, abstractedly, distractedly

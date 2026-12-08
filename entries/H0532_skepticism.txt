@@ -5,10 +5,10 @@ Gloss: The freedom of thought that doubts and dissolves everything given.
 HGloss: The negativity of free thought realized, which dissolves every given, yet is itself a confused self-contradiction.
 
 N:
-  skepticism; doubt, dubiety, scepticism, suspension of judgment, zetetic inquiry, Pyrrhonism, negation of all certainty, dissolution of the given
-  doubt &c H0667, misgiving, demure, distrust, cynicism, misdoubt†, suspicion, jealousy, scruple, qualm
-  unbelief, disbelief, want of faith, want of belief, bout, agnosticism, miscreance†
-  incredulousness†, incredulity, want of faith† &c H0609
+  skepticism; doubt &c H0667, dubiety, scepticism, suspension of judgment, zetetic inquiry, Pyrrhonism, negation of all certainty, dissolution of the given
+  misgiving, demure, distrust, cynicism, misdoubt†, suspicion, jealousy, scruple, qualm
+  unbelief, disbelief, want of faith &c H0609, want of belief, bout, agnosticism, miscreance†
+  incredulousness†, incredulity
   uncertainty, incertitude, doubtfulness, dubitation, dubitancy†, dubitousness†
   interrogation, Socratic method, zetetic philosophy†
   problem, moot point
@@ -25,7 +25,7 @@ V:
 Adj:
   sceptical, skeptical, doubting, dubious, questioning, incredulous, Pyrrhonian, zetetic, unconvinced, antichristian
   unbelieving, inconvincible†, hard of belief, shy of belief, disposed to doubt, indisposed to believe, suspicious, scrupulous, distrustful, cynical
-  incredulous as to, skeptical as to, distrustful as to, shy as to, suspicious of, doubting
+  incredulous as to, skeptical as to, distrustful as to, shy as to, suspicious of
   doubtful &c H0667, disputable, unworthy of, undeserving of belief &c H0667, questionable, open to suspicion, open to doubt, staggering, hard to believe, incredible, unbelievable, not to be believed, inconceivable, impossible &c H0142
   freethinking
   negative, dissolving

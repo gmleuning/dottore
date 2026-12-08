@@ -6,13 +6,13 @@ HGloss: Zwang, the compulsion by which the victor forces the other self into sub
 
 N:
   coercion
-  compulsion, constraint, duress, force, intimidation
+  compulsion &c H0712, constraint, duress, force, intimidation
   enforcement
-  necessity, obligation, compulsion &c H0712, subjection &c H0527
+  necessity, obligation, subjection &c H0527
 
 V:
-  coerce, compel, force, constrain, intimidate
-  restrain, check, enthrall, coerce &c H0712
+  coerce &c H0712, compel, force, constrain, intimidate
+  restrain, check, enthrall
 
 Adj:
   coercive, compulsory, forced, coerced
@@ -34,7 +34,6 @@ Texts:
   The Philosophy of Right
     §91
     §93
-    §95
   Jena Writings
 Citations:
   The combat of recognition is thus a life and death struggle; each of the two self-consciousnesses puts the other's life in danger, and exposes itself to it—but only in danger, for each is equally bent on maintaining his life, since it is the embodiment of his freedom.
@@ -45,10 +44,6 @@ Citations:
     — Encyclopedia §432, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Denn obgleich der Staat auch durch Gewalt entstehen kann, so beruht er doch nicht auf ihr; die Gewalt hat in seiner Hervorbringung nur ein an und für sich Berechtigtes, die Gesetze, die Verfassung, zur Existenz gebracht.
     — Enzyklopädie III: Die Philosophie des Geistes, §432 Zusatz, Werke 10, S. 221
-  Thus, it likewise makes a difference to the objective side of crime whether the will's existence and determinacy in general is infringed throughout its entire extent, and hence in the infinity which corresponds to its concept (as in murder, slavery, religious coercion, etc.) or only in one part, and if so, in which of its qualitative determinations.
-    — The Philosophy of Right §95 (tr. Nisbet)
-    DE: … somit danach verschieden ist, so macht es ebenso einen Unterschied für die objektive Seite der Verbrechen aus, ob solches Dasein und dessen Bestimmtheit überhaupt in ihrem ganzen Umfang, hiermit in der ihrem Begriffe gleichen Unendlichkeit (wie in Mord, Sklaverei, Religionszwang usf.), oder nur nach einem Teile, sowie nach welcher qualitativen Bestimmung verletzt ist.
-    — Grundlinien der Philosophie des Rechts, §95, Werke 7, S. 183
   In dem Begriff des Zwangs selbst wird unmittelbar etwas Äußeres für die Freiheit gesetzt; aber eine Freiheit, für welche etwas wahrhaft Äußeres, Fremdes wäre, ist keine Freiheit; ihr Wesen und ihre formelle Definition ist gerade, daß nichts absolut Äußeres ist.
     — Jenaer Schriften, Werke 2, S. 476
   Only he who wills to be coerced can be coerced into anything.I The will is Idea or actually free only in so far as it has existence [Dasein], and the existence in which it has embodied itself is the being of freedom.

@@ -5,17 +5,17 @@ Gloss: The relation of a whole to the parts that make it up.
 HGloss: The immediate relation: the whole consists of parts and is nothing without them, the parts are parts only of the whole.
 
 N:
-  relation of whole and parts; whole, totality, entirety, ensemble, integrity, unity, holism, system, organism; parts, components, constituents, pieces, portions, fractions, fragments, segments, sections, members, elements, units, modules; mereology; composition and decomposition; holon
-  totalness†, collectiveness†, unity &c H0038, completeness, indivisibility, indiscerptibility†, integration, embodiment, integer
+  relation of whole and parts; whole, totality, entirety, ensemble, integrity, unity &c H0038, holism, system, organism; parts, components, constituents, pieces, portions, fractions, fragments, segments, sections, members, elements, units, modules; mereology; composition and decomposition; holon
+  totalness†, collectiveness†, completeness, indivisibility, indiscerptibility†, integration, embodiment, integer
   part, portion, item, particular, division, subdivision, section, fraction
   perfection &c H0207, solidity, solidarity, ideal, limit
   part-whole relation, composition, the sum of parts
   integrality
 
 V:
-  compose, comprise, constitute, make up, consist of, combine, integrate; divide, partition, fragment, segment, break up, break down
+  compose, comprise, constitute, make up, consist of, combine, integrate; divide, partition &c H0687, fragment, segment, break up, break down
   fill up, build up, enter into the composition of
-  break &c H0303, partition &c H0687
+  break &c H0303
   form, make
   complete &c H0207, eke out, supply deficiencies
 

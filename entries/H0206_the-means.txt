@@ -5,10 +5,10 @@ Gloss: The thing or action used to carry out a purpose; instrument.
 HGloss: The middle term of the end's syllogism, the object subdued to the end; the cunning of reason works through it.
 
 N:
-  the means; means, instrument, tool, implement, utensil, device, apparatus, gadget, appliance, contrivance, mechanism, agency, agent, medium, vehicle, channel, conduit, organ, expedient, resource, method, way, wherewithal, ways and means
+  the means; means, instrument, tool, implement, utensil, device, apparatus, gadget, appliance, contrivance, mechanism, agency &c H0147, agent, medium, vehicle, channel, conduit, organ, expedient, resource, method, way, wherewithal, ways and means
   machine, engine, lathe, gin, mill, air engine, caloric engine, heat engine, garth, soke
   resources, capital &c H0757, revenue, stock in trade &c H0763, provision &c H0759, a shot in the locker, means and appliances, conveniences, cards to play, expedients &c H0205, two strings to one's bow, sheet anchor &c H0778, killick
-  employment, exercise, exercitation†, application, adhibition†, disposal, consumption, agency &c H0147, usufruct, usefulness, benefit, recourse, resort, avail
+  employment, exercise, exercitation†, application, adhibition†, disposal, consumption, usufruct, usefulness, benefit, recourse, resort, avail
   instrumentality, aid &c H0788, subservience, subserviency, mediation, intervention, intermedium, hand
   alternative, shift &c H0019
   gear, tackle, tackling, rig, rigging, appliances, plant, materiel, trappings, fittings, accouterments, barde†, equipment, equipmentage†, appointments, furniture, upholstery, chattels, paraphernalia &c H0684, toggery†
@@ -27,8 +27,8 @@ V:
   put in action, put in operation, put in practice, set in motion, set to work
 
 Adj:
-  instrumental, useful, utile, serviceable, functional, practical, handy, expedient, effective, contributory, conducive, mediating, intermediary
-  of use, proficuous†, good for, conducive &c H0403, subsidiary &c H0788
+  instrumental, useful, utile, serviceable, functional, practical, handy, expedient, effective, contributory, conducive &c H0403, mediating, intermediary
+  of use, proficuous†, good for, subsidiary &c H0788
   ministerial, subservient, mediatorial, intermediate, intervening, intervenient†, embolismal†
   adequate, efficient, efficacious, effectual
   contributing
@@ -36,7 +36,7 @@ Adj:
 Adv:
   by means of, through, via, by way of, with the help of
   by, per, whereby, thereby, hereby, by the agency of &c H0147, by dint of, by virtue of, in virtue of, through the medium of, along with, on the shoulders of, by the aid of, with the aid of &c H0788, airwind†, abovestairs†
-  with, by what means, by all means, by any means, by some means, wherewith, herewith, therewith
+  with, by what means, by all means, by any means, by some means, wherewith†, herewith, therewith
   instrumentally
 
 F:

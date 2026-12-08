@@ -5,8 +5,8 @@ Gloss: A definite amount made of parts outside one another, a size such as a len
 HGloss: Extensive Größe, the quantum whose determinateness lies in a plurality of units outside one another, an amount.
 
 N:
-  extensive quantum; extensive magnitude, extension, extent, size, length, breadth, area, volume, bulk, spread, amplitude, expanse, compass, reach, magnitude, aggregate
-  dimension, largeness, greatness &c H0054, expanse &c H0228, mass, proportions
+  extensive quantum; extensive magnitude, extension, extent, size, length, breadth, area, volume, bulk, spread, amplitude, expanse &c H0228, compass, reach, magnitude, aggregate
+  dimension, largeness, greatness &c H0054, mass, proportions
   range
 
 V:

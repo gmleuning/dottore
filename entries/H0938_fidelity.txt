@@ -5,9 +5,9 @@ Gloss: The knight's loyalty to a lord.
 HGloss: Fidelity to a lord, personal loyalty.
 
 N:
-  fidelity; faithfulness, loyalty, fealty, allegiance, devotion, constancy, steadfastness, trustiness, troth, vassal loyalty, staunchness
+  fidelity; faithfulness, loyalty, fealty, allegiance, devotion, constancy, steadfastness, trustiness, troth†, vassal loyalty, staunchness
   homage, deference
-  incorruption, incorruptibility
+  incorruption†, incorruptibility
   self-denial, self-sacrifice
   honesty
   faith, vassalage, liege service, the vassal, the liegeman

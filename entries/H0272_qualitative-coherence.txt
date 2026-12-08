@@ -21,7 +21,7 @@ N:
   roughness, grain, ripple, asperity, rugosity†, salebrosity†, corrugation, nodosity†, arborescence† &c H0844, pilosity†, apophysis, mamelon†
   brush, hair, shag, mane, whisker, moustache, imperial, tress, lock, curl, ringlet, fimbriae, pili, cilia, villi, lovelock, beaucatcher†, curl paper, goatee, papillote, scalp lock
   plumage, plumosity†, plume, panache, feather, tuft, fringe, toupee
-  wool, velvet, plush, nap, pile, floss, fur, down, byssus, moss, fluff, furfur
+  wool, velvet, plush, nap, pile, floss, fur, down, byssus, moss, fluff, furfur†
   knot &c H0277
   sticker, mustache, rigor
 
@@ -42,11 +42,11 @@ Adj:
   tender, flexile, lithe, lithesome, lissom, limber, tractile, tractable, extensile, sequacious, inelastic, towardly†
   breakable, fragile, frail, shivery, fissile, brittle as glass, gimcrack, lacerable†
   elastic, tensile, resilient
-  sharp, keen, acute, acicular, aciform†, aculeated†, acuminated†, pointed, tapering, conical, pyramidal, mucronate, mucronated†, spindle shaped, needle shaped, spiked, spiky, ensiform†, peaked, salient, cusped, cuspidate, cuspidated†, cornute†, cornuted†, cornicultate†, prickly, spiny, spinous, spicular, thorny, bristling, muricated†, pectinated†, studded, thistly, briary†, craggy &c H0277, snaggy, digitated†, two-edged, fusiform [Micro.], dentiform†, denticulated, toothed, odontoid, starlike, stellated, stelliform†, sagittate†, sagittiform†, arrowheaded†, arrowy†, barbed, spurred, dighted†, tumous†, lentiform†, selliform†, subclavate†, torose†, ventricose, verrucose, plaguy
+  sharp, keen, acute, acicular, aciform†, aculeated†, acuminated†, pointed, tapering, conical, pyramidal, mucronate, mucronated†, spindle shaped, needle shaped, spiked, spiky, ensiform†, peaked, salient, cusped, cuspidate, cuspidated†, cornute†, cornuted†, cornicultate†, prickly &c H0277, spiny, spinous, spicular, thorny, bristling, muricated†, pectinated†, studded, thistly, briary†, craggy &c H0277, snaggy, digitated†, two-edged, fusiform [Micro.], dentiform†, denticulated, toothed, odontoid, starlike, stellated, stelliform†, sagittate†, sagittiform†, arrowheaded†, arrowy†, barbed, spurred, dighted†, tumous†, lentiform†, selliform†, subclavate†, torose†, ventricose, verrucose, plaguy
   acinaciform, apiculate†, apiculated†, aristate†, awned, awny†, bearded, calamiform†, cone-shaped, coniform†, crestate†, echinate†, gladiate†, lanceolate, lanciform, awl, awl-shaped, lance-shaped, awl- shaped, scimitar-shaped, sword-shaped, setarious†, spinuliferous†, subulate, tetrahedral, xiphoid
   cutting, sharp edged, knife edged, sharp as a razor, keen as a razor, sharp as a needle, sharp as a tack, sharpened
   blunt, obtuse, dull, bluff, edentate, toothless, insulse†
-  rough, uneven, scabrous, scaly, knotted, rugged, rugose, rugous†, knurly†, asperous†, salebrous†, gnarled, unpolished, unsmooth†, roughhewn†, craggy, cragged, crankling†, scraggy, prickly &c H0277, arborescent &c H0844, leafy, well-wooded, feathery, plumose, plumigerous†, laciniate†, laciniform†, laciniose†, pappose†, pileous†, pilose, trichogenous†, trichoid [Med.], tufted, fimbriated, hairy, ciliated, filamentous, hirsute, crinose†, crinite†, bushy, hispid, villous, pappous†, pilous†, shaggy, shagged, fringed, befringed†, setous†, setose, setaceous, like quills upon the fretful porcupine [Hamlet], rough as a nutmeg grater, rough as a bear, filamentiferous†, filaceous†, capilliform†, anguilliform†, flagelliform†, taeniate†, taeniform†, taenioid†, arboriform†, uncourtly†, unlicked†, unpolite
+  rough, uneven, scabrous, scaly, knotted, rugged, rugose, rugous†, knurly†, asperous†, salebrous†, gnarled, unpolished, unsmooth†, roughhewn†, cragged, crankling†, scraggy, arborescent &c H0844, leafy, well-wooded, feathery, plumose, plumigerous†, laciniate†, laciniform†, laciniose†, pappose†, pileous†, pilose, trichogenous†, trichoid [Med.], tufted, fimbriated, hairy, ciliated, filamentous, hirsute, crinose†, crinite†, bushy, hispid, villous, pappous†, pilous†, shaggy, shagged, fringed, befringed†, setous†, setose, setaceous, like quills upon the fretful porcupine [Hamlet], rough as a nutmeg grater, rough as a bear, filamentiferous†, filaceous†, capilliform†, anguilliform†, flagelliform†, taeniate†, taeniform†, taenioid†, arboriform†, uncourtly†, unlicked†, unpolite
   downy, velvety, flocculent, woolly, lanate†, lanated†, lanuginous†, lanuginose†, tomentose, fluffy
   decorated, haired, curly, crispy, hilly, jagged
 

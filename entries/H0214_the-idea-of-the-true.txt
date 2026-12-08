@@ -5,11 +5,11 @@ Gloss: Knowing directed at truth; theoretical inquiry.
 HGloss: The drive of cognition to make the given world its own by finding itself in it.
 
 N:
-  the idea of the true; truth-seeking, inquiry, theoretical inquiry, research, investigation, science, theory, contemplation, speculation; the pursuit of truth, love of truth
+  the idea of the true; truth-seeking, inquiry &c H0667, theoretical inquiry, research, investigation &c H0667, science, theory, contemplation, speculation; the pursuit of truth, love of truth
   request &c H0689, search, quest, pursuit &c H0676
   system of knowledge, body of knowledge, philosophy, pansophy†, acroama†, aetiology, etiology, circle of the sciences, pandect†, doctrine, body of doctrine, cyclopedia, encyclopedia, school &c H0667
-  investigation &c H0667, study &c H0667, discussion &c H0670, exposition &c H0662
-  learning, scholarship, erudition, acquired knowledge, inquiry &c H0667
+  study &c H0667, discussion &c H0670, exposition &c H0662
+  learning, scholarship, erudition, acquired knowledge
   thought, intellection, reflection, cogitation
   illusion, delusion, snare, false impression, false idea, bubble, self-decit, self-deception, mists of error
   the theoretical idea, theoretical cognition, the search for truth
@@ -58,7 +58,6 @@ Texts:
     The Doctrine of the Concept › The idea of cognition › The idea of the true
   The Encyclopaedia Logic
     §213
-  Aesthetics
 Citations:
   At first the subjective idea is impulse.
     — The Science of Logic, The idea of cognition › The idea of the true (tr. di Giovanni)
@@ -72,7 +71,3 @@ Citations:
     — Encyclopedia §213 (tr. Geraets, Suchting and Harris)
     DE: - Ebenso falsch ist die Vorstellung, als ob die Idee nur das Abstrakte sei. Sie ist es allerdings insofern, als alles Unwahre sich in ihr aufzehrt; aber an ihr selbst ist sie wesentlich konkret, weil sie der freie, sich selbst und hiermit zur Realität bestimmende Begriff ist. Nur dann wäre sie das Formell- Abstrakte, wenn der Begriff, der ihr Prinzip ist, als die abstrakte Einheit, nicht, wie er ist, als die negative Rückkehr seiner in sich und als die Subjektivität genommen wüi-de.
     — Enzyklopädie I: Die Wissenschaft der Logik, §213, Werke 8, S. 368
-  Idea is in itself the absolutely true shape, because the content of the Idea which that shape expresses is itself the true and genuine content.
-    — Aesthetics (tr. Knox)
-    DE: … daß die Gestalt der Idee in sich selbst die an und für sich wahre Gestalt ist, weil der Inhalt der Idee, welchen sie ausdrückt, selber der wahrhaftige ist.
-    — Vorlesungen über die Ästhetik I, Werke 13, S. 103

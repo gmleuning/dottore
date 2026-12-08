@@ -5,14 +5,14 @@ Gloss: An argument that joins two terms through a third, the middle term; infere
 HGloss: The unity of concept and judgment: the extremes joined through a mediating middle; everything rational is a syllogism.
 
 N:
-  syllogism; inference, deduction, reasoning, ratiocination, argument, argumentation, demonstration, derivation, conclusion, consequence, entailment, illation; premises, major premise, minor premise, middle term, extremes, conclusion; mediation; enthymeme, epicheireme, sorites, polysyllogism, prosyllogism
+  syllogism; inference &c H0669, deduction, reasoning, ratiocination, argument, argumentation, demonstration, derivation, conclusion, consequence, entailment, illation; premises, major premise, minor premise, middle term, extremes; mediation; enthymeme, epicheireme, sorites, polysyllogism, prosyllogism
   dilemma, perilepsis†, a priori reasoning, reductio ad absurdum, horns of a dilemma, comprehensive argument, empirema†, epagoge†
   result, corollary, porism†
-  case, plaidoyer†, opening, lemma, proposition, terms, postulate, data, starting point, principle, inference &c H0669
+  case, plaidoyer†, opening, lemma, proposition, terms, postulate, data, starting point, principle
 
 V:
   syllogize, infer, deduce, reason, ratiocinate, argue, conclude, derive, draw a conclusion, follow, mediate, connect
-  gather, collect, draw an inference, make a deduction, weet, ween
+  gather, collect, draw an inference, make a deduction, weet†, ween
   chop logic
   come to a conclusion
 
@@ -23,7 +23,7 @@ Adj:
 
 Adv:
   syllogistically, deductively, by inference, therefore, thus, hence, consequently, it follows that
-  whence, seeing that, since, for that reason, inasmuch as, whereas
+  whence†, seeing that, since, for that reason, inasmuch as, whereas
   thence
 
 F:

@@ -5,10 +5,10 @@ Gloss: The oneness of mind and world as reason grasps it.
 HGloss: The unity of thought and being as reason grasps it.
 
 N:
-  unity; oneness of mind and world, identity of thought and being, harmony, accord, wholeness, union, integration, communion
-  concord, agreement &c H0097
-  totality, integrity, entirety, unity &c H0038, completeness &c H0130, indivisibility
-  agreement, accordance, unison, concord &c H0535, concordance
+  unity &c H0038; oneness of mind and world, identity of thought and being, harmony, accord, wholeness, union, integration, communion
+  concord &c H0535, agreement &c H0097
+  totality, integrity, entirety, completeness &c H0130, indivisibility
+  accordance, unison, concordance
   oneness, identity, the unity of thought and being, the unity of subject and object, at-oneness
 
 V:
@@ -34,33 +34,16 @@ Def: Unity is what spirit is absolutely: the certainty of the unity of what is i
 Texts:
   The Berlin Phenomenology
     §439
-  The Philosophy of Nature
-    §350
-  Jena Writings
-  Lectures on the History of Philosophy
   The Phenomenology of Spirit
     ¶168
     ¶603
   The Encyclopaedia Logic
     §88
-    §177
   The Philosophy of Right
 Citations:
   Spirit is the absolute unity however, and the certainty of the unity of its own with itself.
     — The Berlin Phenomenology §439 (tr. Petry)
   Within consciousness it is self-unity, i.e. the unity of that which the nature and life of things constitutes with the essence of consciousness. This is reason, and spirit is the certainty of this rationality.
     — The Berlin Phenomenology §439 (tr. Petry)
-  In the animal, the fully achieved unity is for the implicit unity, and this latter is the soul (See le), the Notion, which is present in the body in so far as this is the process of idealization.
-    — Encyclopedia §350, Addition (tr. Miller)
-    DE: Die hervorgebrachte Einheit ist im Tier für die an sich seiende Einheit, und diese an sich seiende Einheit ist die Seele, der Begriff, der sich in der Körperlichkeit rindet, insofern diese der Prozeß des Idealisierens ist.
-    — Enzyklopädie II: Die Naturphilosophie, §350 Zusatz, Werke 9, S. 430
-  Allein jene Einheit ist bei Kant unwidersprechlich die absolute, ursprüngliche Identität des Selbstbewußtseins, welche apriorisch absolut aus sich das Urteil setzt oder vielmehr als Identität des Subjektiven und Objektiven im Bewußtsein als Urteil erscheint; diese ursprüngliche Einheit der Apperzeption heißt synthetisch eben wegen ihrer Doppelseitigkeit, weil in ihr das Entgegengesetzte absolut eins ist.
-    — Jenaer Schriften, Werke 2, S. 306
-  Wie die erste absolute Einheit das Sein ist, so ist diese Einheit des Gegenständlichen das Negative; sie ist ohne alle Prädikate und Eigenschaften, Figur usf. Sie ist so selbst ein Gedanke, reiner Begriff, und zwar der Begriff der reinen Unbestimmtheit; oder sie ist die allgemeine Möglichkeit ohne Energie.
-    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 457
-  This unity of the universal and the particular is the Concept, and it is the Concept that forms the content of the judgment henceforth.
-    — Encyclopedia §177, Addition (tr. Geraets, Suchting and Harris)
-    DE: Diese Einheit des Allgemeinen und des Besonderen ist der Begriff, und dieser ist es, welcher nunmehr den Inhalt des Urteils bildet. 8. Das Urteil des Begriffs
-    — Enzyklopädie I: Die Wissenschaft der Logik, §177 Zusatz, Werke 8, S. 329
   Die Einheit des Daseins und des Begriffs, des Körpers und der Seele ist die Idee.
     — Grundlinien der Philosophie des Rechts, Werke 7, S. 30

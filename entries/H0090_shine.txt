@@ -5,23 +5,22 @@ Gloss: Mere seeming; what appears but has no standing of its own apart from the 
 HGloss: Being reduced to a semblance, which has no being of its own apart from essence and is essence's own shining.
 
 N:
-  shine, illusory being, semblance, seeming, show, appearance &c H0117, look, aspect, guise, mien, façade, front, veneer, gloss, surface, outside, exterior, shell, husk; illusion, delusion, chimera, phantasm, phantom, image, shadow, reflection, shade, ghost, spectre, mirage, will-o'-the-wisp; seeming; nonentity, nullity &c H0006; tinsel, gilding, paste, sham, pretence, pretext, front, window dressing, Potemkin village, mythogenesis†
+  shine, illusory being, semblance, seeming, show, appearance &c H0117, look, aspect, guise, mien, façade, front, veneer, gloss, surface, outside, exterior, shell, husk; illusion, delusion, chimera, phantasm, phantom, image, shadow, reflection, shade, ghost, spectre, mirage, will-o'-the-wisp; nonentity, nullity &c H0006; tinsel, gilding, paste, sham, pretence, pretext, window dressing, Potemkin village, mythogenesis†
   air
   false light, virtual image, phasma†
   luster, sheen, brightness
 
 V:
-  seem, appear, look, show, look like, have the air of, pass for, masquerade as; glitter, glisten, shimmer, gleam; delude, beguile, deceive, dazzle, mislead
+  seem, appear, look, show &c H0662, look like, have the air of, pass for, masquerade as; glitter, glisten, shimmer, gleam; delude, beguile, deceive, dazzle, mislead
   glimmer
-  present the appearance of, wear the appearance of, show &c H0662
+  present the appearance of, wear the appearance of
   give a false impression
 
 Adj:
-  seeming, apparent, ostensible, outward, superficial, surface, skin-deep, specious, illusory, illusive, delusive, chimerical, phantasmal, spectral, shadowy, unreal, insubstantial, hollow, empty, sham, spurious, factitious, meretricious; nugatory, nonessential
-  visionary &c H0656, immaterial &c H0232, spectral &c H1164, dreamy, ethereal, airy, cloud built, cloud formed, gossamery
+  seeming, apparent, ostensible, outward, superficial, surface, skin-deep, specious, illusory, illusive, delusive, chimerical, phantasmal, spectral &c H1164, shadowy, unreal, insubstantial, hollow, empty, sham, spurious &c H0710, factitious, meretricious; nugatory, nonessential
+  visionary &c H0656, immaterial &c H0232, dreamy, ethereal, airy, cloud built, cloud formed, gossamery
   make-believe, counterfeit, pseudo, so-called, pretended, feigned
   deceptive, plausible
-  spurious &c H0710
 
 Adv:
   seemingly, apparently, ostensibly, outwardly, superficially, on the surface, to all appearances, at first blush, in appearance

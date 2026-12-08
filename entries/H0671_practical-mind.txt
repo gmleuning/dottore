@@ -5,18 +5,18 @@ Gloss: The mind as willing; the mind giving its purposes outward existence.
 HGloss: Intelligence that knows itself as the determiner of its content: the will, which gives its purposes existence.
 
 N:
-  practical mind; will, volition, conation, agency, practical reason, purpose, intention
+  practical mind; will, volition, conation, agency, practical reason, purpose, intention &c H0724
   velleity, will and pleasure, free will, freedom &c H0681, discretion, option &c H0679, voluntariness, spontaneity, spontaneousness, originality
   intent
-  determination
-  pleasure, wish, mind, desire, frame of mind &c H0676, intention &c H0724, predetermination &c H0719, selfcontrol, determination &c H0405, force of will
+  determination &c H0405
+  pleasure, wish, mind, desire, frame of mind &c H0676, predetermination &c H0719, selfcontrol, force of will
   practical spirit, willing, the practical intelligence
 
 V:
   will, intend, purpose, resolve, choose, act
   design, mean
-  determine, decide &c H0669
-  list, see fit, think fit, determine &c H0405, enjoin, settle &c H0679, volunteer
+  determine &c H0405, decide &c H0669
+  list, see fit, think fit, enjoin, settle &c H0679, volunteer
   carry out, realize
 
 Adj:
@@ -25,9 +25,9 @@ Adj:
   executive
 
 Adv:
-  practically, voluntarily, deliberately, of one's own volition
+  practically, voluntarily, deliberately &c H0719, of one's own volition
   at will, at pleasure, a discretion, ad libitum, as one thinks proper, as it seems good to
-  of one's own free will, by choice &c H0679, purposely &c H0724, deliberately &c H0719
+  of one's own free will, by choice &c H0679, purposely &c H0724
   by will
 
 F:
