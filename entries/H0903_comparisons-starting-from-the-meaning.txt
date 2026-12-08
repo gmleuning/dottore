@@ -5,10 +5,10 @@ Gloss: Comparison that begins from a meaning and finds an image for it.
 HGloss: Comparisons that begin from a meaning and find an image to clothe it.
 
 N:
-  comparisons starting from the meaning; riddle, allegory, metaphor, image, simile; meaning seeking an image
+  comparisons starting from the meaning; riddle, allegory &c H0906, metaphor, image &c H0834, simile; meaning seeking an image
   trope, metonymy [Gramm.], synecdoche [Sem.], figurativeness, imagery
-  similitude, allegory &c H0906
-  parallel, type &c H0906, image &c H0834
+  similitude
+  parallel, type &c H0906
   comparison from the meaning, the meaning as starting point, image-finding, illustration, figuration
 
 V:

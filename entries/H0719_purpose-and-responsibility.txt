@@ -6,8 +6,8 @@ HGloss: The deed as the will's purpose, and its responsibility, for it recognize
 
 N:
   purpose and responsibility; purpose, aim, design, intent, premeditation; responsibility, accountability, culpability, imputability, authorship of a deed
-  intention, intentionality, project &c H0205, undertaking &c H0676, ambition
-  predeliberation†, predetermination, foregone conclusion, resolve, intention &c H0724, presurmise†
+  intention &c H0724, intentionality, project &c H0205, undertaking &c H0676, ambition
+  predeliberation†, predetermination, foregone conclusion, resolve, presurmise†
   duty, what ought to be done, moral obligation, accountableness†, liability, onus, bounden duty, imperative duty, call, call of duty
   deed, act, overt act, gest transaction†
   answerability, imputation, the deed and the action
@@ -23,10 +23,9 @@ Adj:
   purposed
 
 Adv:
-  purposely, deliberately, on purpose, by design
-  intentionally, wittingly, knowingly, designedly, studiously, pointedly, with intent, with one's eyes open
-  advisedly, with premeditation, all things considered, with eyes open, in cold blood, intentionally &c H0724
-  purposely &c H0724
+  purposely &c H0724, deliberately, on purpose, by design
+  intentionally &c H0724, wittingly, knowingly, designedly, studiously, pointedly, with intent, with one's eyes open
+  advisedly, with premeditation, all things considered, with eyes open, in cold blood
 
 F:
   Latin: quo animo

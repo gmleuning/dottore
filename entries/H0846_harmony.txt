@@ -5,13 +5,12 @@ Gloss: The agreement of different parts in a whole.
 HGloss: The unity of qualitatively different elements that belong together, as of colours and tones.
 
 N:
-  harmony; concord, accord, consonance, euphony, attunement, agreement, unity in variety, balance, coherence, proportion
+  harmony &c H0535; concord &c H0535, accord &c H0802, consonance, euphony, attunement, agreement &c H0097, unity in variety, balance, coherence, proportion
   emmeleia†, unison, unisonance†, homophony, euphonism†, tonality, consent, part
-  concord &c H0535, concert, understanding, mutual understanding
+  concert, understanding, mutual understanding
   symphony, unity
   consistency, accordance, conformity &c H0073, connaturality†, connaturalness†
-  harmony &c H0535, accord &c H0802
-  concordance, agreement &c H0097
+  concordance
   congruity, concinnity, consentaneousness†
 
 V:
@@ -55,7 +54,6 @@ Texts:
   Aesthetics
     The Beauty of Nature › The External Beauty of the Abstract Form › Beauty of Abstract Form › Harmony
   The Phenomenology of Spirit
-    ¶620
     ¶622
   The Encyclopaedia Logic
     §59
@@ -71,10 +69,6 @@ Citations:
     — Aesthetics, Beauty of Abstract Form › Harmony (tr. Knox)
     DE: Die bloße Harmonie läßt überhaupt weder die subjektive Beseelung als solche noch die Geistigkeit erscheinen, obschon sie von seiten der abstrakten Form her die höchste Stufe ist und schon der freien Subjektivität zugeht.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 186
-  Seen from this aspect, the postulate of the harmony between morality and actuality – of a harmony posited by the concept of moral action which is to bring the two into agreement – is expressed in the following way: Because moral acting is the absolute purpose, then the absolute purpose is that moral acting would not at all be said to be present.
-    — The Phenomenology of Spirit ¶620 (tr. Pinkard)
-    DE: Das Postulat der Harmonie der Moralität und der Wirklichkeit - einer Harmonie, die durch den Begriff des moralischen Handelns, beide in Übereinstimmung zu bringen, gesetzt ist - drückt sich also auch von dieser Seite so aus: weil das moralische Handeln der absolute Zweck ist, so ist der absolute Zweck, daß das moralische Handeln gar nicht vorhanden sei.
-    — Phänomenologie des Geistes, Werke 3, S. 456
   Harmony is not the repetition of one tone, for distinction belongs essentially to harmony.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Das Einfache, die Wiederholung des einen Tones ist keine Harmonie. Zur Harmonie gehört der Unterschied; es muß wesentlich, schlechthin ein Unterschied sein.

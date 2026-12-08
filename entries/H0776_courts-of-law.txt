@@ -5,8 +5,8 @@ Gloss: The tribunals in which the law is applied.
 HGloss: The courts, where the law is applied to the particular case.
 
 N:
-  courts of law; court, tribunal, bench, bar, judge, jury, trial, hearing, proceedings, litigation, verdict, judgment, sentence, forum
-  verdict &c H0669, appeal, appeal motion, writ of error
+  courts of law; court, tribunal, bench, bar, judge, jury, trial, hearing, proceedings, litigation, verdict &c H0669, judgment, sentence, forum
+  appeal, appeal motion, writ of error
   board, judicatory†, court of justice, court of law, court of arbitration, administrative court, inquisition, guild
   decision, determination, finding, decree, findings of fact, findings of law
   condemnation, conviction, penalty, proscription, damnation, death warrant
@@ -29,10 +29,10 @@ N:
   trier, hearing officer, hearing examiner, chief justice, trial judge, public prosecutor, prosecuting officer, prosecuting attorney, state attorney, district attorney, state's attorney, vakil
 
 V:
-  try, hear, adjudicate, judge, sentence, acquit, convict, rule, sue
+  try, hear, adjudicate &c H0669, judge, sentence, acquit, convict, rule, sue
   settle, pass an opinion, give an opinion, decide, pronounce, pass judgment, pass sentence, find, give judgment, deliver judgment, adjudge, arbitrate, award, report, bring in a verdict, make absolute, set a question at rest, confirm &c H0667
-  hear a cause, sit in judgment, adjudicate &c H0669
-  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint, confiscate, proscribe, sequestrate, nonsuit, accroach†
+  hear a cause, sit in judgment
+  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint†, confiscate, proscribe, sequestrate, nonsuit, accroach†
   accuse, tax, impute, twit, taunt with, reproach
   brand with reproach, stigmatize, slur, cast a stone at, cast a slur on, incriminate, criminate, inculpate, implicate, call to account &c H0535, take to blame, take to task, put in the black book, betongue†
   inform against, indict, denounce, arraign, impeach, appeach†, have up, show up, pull up, challenge, cite, lodge a complaint, prosecute, bring an action against, blow upon

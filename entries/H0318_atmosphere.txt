@@ -5,8 +5,8 @@ Gloss: The envelope of air surrounding the earth.
 HGloss: The air of the earth in its living process, its atmosphere, which is the medium of meteorological life.
 
 N:
-  atmosphere; air, sky, heavens, firmament, welkin, ether, aether, troposphere, stratosphere, ionosphere, envelope of air, vault of heaven; ambience, mood, climate, aura
-  air &c H0257, common air, atmospheric air, aerosphere†
+  atmosphere; air &c H0257, sky, heavens, firmament, welkin†, ether, aether, troposphere, stratosphere, ionosphere, envelope of air, vault of heaven; ambience, mood, climate, aura
+  common air, atmospheric air, aerosphere†
   open air, blue sky, cloud &c H0262
   weather, rise and fall of the barometer, isobar
   empyrean, canopy of heaven

@@ -6,7 +6,7 @@ HGloss: The dissolution of cohesion, the body's self-restoration as the real neg
 
 N:
   heat; warmth, hotness, temperature, caloric, thermal energy, fusion, melting, liquefaction, softening, dissolution of cohesion; fever, ardour, glow, swelter
-  fervor, calidity†, incalescence†, incandescence, hectic
+  fervor, calidity†, incalescence†, incandescence, hectic†
   increase of temperature, heating, calefaction†, tepefaction†, torrefaction†, burning, ambustion†, combustion, incension†, accension†, concremation†, cremation, scorification†, cautery, cauterization, ustulation†, calcination, cracking, refining, incineration, cineration†, carbonization, cupellation [Chem]
   liquescence†, liquescency†, colliquation†, colliquefaction†, liquation†, deliquation†, deliquescence, lixiviation†, dissolution
   flame, ebullition
@@ -30,7 +30,7 @@ V:
   inflame, roast, toast, fry, grill, singe, parch, bake, torrefy†, scorch, brand, cauterize, sear, burn in, corrode, char, calcine, incinerate, scorify†, reduce to ashes, burn to a cinder, commit to the flames, consign to the flames, exsiccate†, hob and nob†
   render liquid &c H0268, run, deliquesce, solve, dissolve, resolve, liquate†, hold in solution, condense, precipitate, rain
   recalesce†, give
-  set fire to, set on fire, enkindle, light, ignite, strike a light, apply the match to, apply the torch to, rekindle, relume†, fan the flame, add fuel to the flame, poke the fire, stir the fire, blow the fire, make a bonfire of
+  set fire to, set on fire, enkindle†, light, ignite, strike a light, apply the match to, apply the torch to, rekindle, relume†, fan the flame, add fuel to the flame, poke the fire, stir the fire, blow the fire, make a bonfire of
   chafe, stive, foment, make hot, sun oneself, sunbathe, stupe
   cool, fan, refrigerate, refresh, congeal, freeze, glaciate, benumb, starve, pinch, chill, petrify, chill to the marrow, regelate†, nip, cut, pierce, bite, make one's teeth chatter, damp, slack quench, put out, stamp out, extinguish, go out, burn out, horripilate†, refocillate†
   expand

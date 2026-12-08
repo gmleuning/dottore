@@ -5,11 +5,11 @@ Gloss: The time not yet come.
 HGloss: The not-yet of the now, into which the present passes as its negation.
 
 N:
-  future; the time to come, the hereafter, futurity, tomorrow, the morrow, prospect, outlook, expectation, anticipation, foresight, prevision, prophecy, prediction, destiny, fate; posterity, descendants; the not-yet
-  destiny &c H0144, future existence, post existence, future state, next world, world to come, after life, everlasting life, everlasting death, life beyond the grave, world beyond the grave, prospect &c H0646
-  futurition, time to come, approaching time, coming time, subsequent time, after time, approaching age, coming age, subsequent age, after age, approaching days, coming days, subsequent days, after days, approaching hours, coming hours, subsequent hours, after hours, approaching ages, coming ages, subsequent ages, after ages, approaching life, coming life, subsequent life, approaching years, coming years, subsequent years, after years, morrow, millennium, doomsday, day of judgment, crack of doom, remote future
+  future; the time to come, the hereafter, futurity, tomorrow, the morrow, prospect &c H0646, outlook, expectation, anticipation, foresight &c H0646, prevision, prophecy, prediction, destiny &c H0144, fate; posterity, descendants; the not-yet
+  future existence, post existence, future state, next world, world to come, after life, everlasting life, everlasting death, life beyond the grave, world beyond the grave
+  futurition, time to come, approaching time, coming time, subsequent time, after time, approaching age, coming age, subsequent age, after age, approaching days, coming days, subsequent days, after days, approaching hours, coming hours, subsequent hours, after hours, approaching ages, coming ages, subsequent ages, after ages, approaching life, coming life, subsequent life, approaching years, coming years, subsequent years, after years, morrow†, millennium, doomsday, day of judgment, crack of doom, remote future
   prospicience†, long- sightedness, providence &c H0206
-  expectance, expectancy, reckoning, calculation, foresight &c H0646
+  expectance, expectancy, reckoning, calculation
   premonition &c H0662, prognosis, prognostication, foreboding, mantology†, auguration†, ariolation†, hariolation†, aboding†, bodement†, abodement†, omniation†, omniousness†, sooth
   the to-come
   forecasting

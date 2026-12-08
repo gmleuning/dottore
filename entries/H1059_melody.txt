@@ -5,9 +5,9 @@ Gloss: A succession of tones forming a whole; tune.
 HGloss: Melody, the free soul of music, which moves within harmony.
 
 N:
-  melody; tune, air, strain, aria, song, theme, motif, line
-  melody &c H1053, arietta
-  chant, song &c H1067, canzonet†, lay, ballad, ditty
+  melody &c H1053; tune, air, strain, aria, song &c H1067, theme, motif, line
+  arietta
+  chant, canzonet†, lay, ballad, ditty
   intonation, tone
   descant, songfulness, tunefulness, phrase, subject, leitmotif
   melisma

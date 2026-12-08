@@ -18,9 +18,9 @@ V:
   repeat
 
 Adj:
-  tautological, tautologous, circular, question-begging, redundant, pleonastic, trivial, empty, vacuous, uninformative, platitudinous
+  tautological, tautologous, circular, question-begging, redundant, pleonastic, trivial, empty &c H0237, vacuous, uninformative, platitudinous
   repeated, repetitional†, repetitionary†
-  empty &c H0237, hollow, nominal, inane
+  hollow, nominal, inane
   formal
   corny
 

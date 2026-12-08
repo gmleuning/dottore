@@ -5,7 +5,7 @@ Gloss: The transparent, all-pervading element.
 HGloss: The element of undifferentiated simplicity, a universality that is passive yet devours everything individual.
 
 N:
-  air; atmosphere, ether, aether, sky, heavens, the blue, firmament, welkin, ozone, breath, breeze, wind, draught, gust, zephyr; gas, vapour; transparency, all-pervasiveness, passivity
+  air; atmosphere, ether, aether, sky, heavens, the blue, firmament, welkin†, ozone, breath, breeze, wind, draught, gust, zephyr; gas, vapour; transparency, all-pervasiveness, passivity
   flatus, afflatus, efflation†, eluvium†, breath of air, puff, whiff, drift, aura, current, jet stream, undercurrent, formication†
   elastic fluid, vapor, steam, essence, fume, reek, effluvium, ammonia, ammoniacal gas†, volatile alkali, vacuum, partial vacuum
   open air, blue sky, cloud &c H0262
@@ -23,11 +23,11 @@ V:
   pervade
 
 Adj:
-  aerial, airy, aery, aeriform, ethereal, atmospheric, gaseous, vaporous, airborne, breezy, windy, pneumatic, rarefied
+  aerial, airy, aery, aeriform, ethereal, atmospheric, gaseous, vaporous, airborne, breezy, windy &c H0262, pneumatic, rarefied
   volatile, evaporable†
   meteorological, weatherwise
   blowing, gusty, squally, stormy, tempestuous, blustering, boisterous &c H0131, tumultuary†
-  containing air, flatulent, effervescent, windy &c H0262
+  containing air, flatulent, effervescent
   pervasive
 
 Adv:

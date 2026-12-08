@@ -18,8 +18,8 @@ V:
   slumber
 
 Adj:
-  dreaming, dreamy, dreamlike, oneiric, visionary, phantasmagoric, reverie-like, somnial, nightmarish
-  visionary &c H0656, shadowy, ethereal, illusory, insubstantial, unreal
+  dreaming, dreamy, dreamlike, oneiric, visionary &c H0656, phantasmagoric, reverie-like, somnial, nightmarish
+  shadowy, ethereal, illusory, insubstantial, unreal
 
 Adv:
   in a dream, in one's dreams, dreamily, as in a dream

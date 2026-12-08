@@ -15,7 +15,7 @@ N:
 
 V:
   hit, strike, collide, crash, bump, knock, bang, jolt, smash, slam, ram, butt, impinge, rebound, recoil, bounce, brustle†
-  tap, slap, flap, dab, pat, beat, dash, punch, hit hard, strike hard, batter, baste, patter, buffet, belabor, fetch one a blow, poke at, pink, lunge, yerk, calcitrate†, strike at &c H0800, whip &c H0717, vellicate†, swinge
+  tap, slap, flap, dab, pat, beat, dash, punch, hit hard, strike hard, batter, baste, patter, buffet, belabor, fetch one a blow, poke at, pink, lunge, yerk, calcitrate†, strike at &c H0800, whip &c H0717, vellicate†, swinge†
   give an impetus, impel, push, start, give a start to, set going, drive, urge, boom, prod, cant, elbow, shoulder, jostle, justle†, hustle, hurtle, run against, bump against, butt against, knock one's head against, run one's head against, bunt, carom, clip y, fan, fan out, jab, plug [Slang]
   react, spring back, fly back, bounce back, bound back, reverberate, repercuss†, recalcitrate†, echo
   come into a collision, enter into collision, sideswipe, foul, fall foul of, run foul of, telescope
@@ -51,8 +51,6 @@ Texts:
     §§265–266
     §269
     §294
-  The Encyclopaedia Logic
-    §193
 Citations:
   The inert body externally set in motion—hence a finite motion—and so connected with another body, momentarily constitutes with this other, one body, for they are only quantitatively distinguished masses. In this way, there is a single motion of both bodies (communication of motion).
     — Encyclopedia §265 (tr. Miller)
@@ -62,10 +60,6 @@ Citations:
     — Encyclopedia §265 (tr. Miller)
     DE: … welches als die reale Bestimmtheit mit der ideellen, der quantitativen Bestimmtheit der Bewegung, der Geschwindigkeit, eine Bestimmtheit (quantitas motus) ausmacht, innerhalb deren jene beiden gegenseitig die Stellen voneinander vertreten können (vgl. § 261 Anm.).
     — Enzyklopädie II: Die Naturphilosophie, §265, Werke 9, S. 66
-  Just as pressure and impact are mechanical relationships, so we have mechanical knowledge, too: we know things by rote, inasmuch as the words remain without meaning for us and are external to sense, representation, and thought; the words are in like manner external to themselves: they form a meaningless sequence.
-    — Encyclopedia §193, Addition (tr. Geraets, Suchting and Harris)
-    DE: Wie Druck und Stoß mechanische Verhältnisse sind, so wissen wir auch mechanisch, auswendig, insofern die Worte ohne Sinn: für uns sind und dem Sinne, Vorstellen, Denken äußerlich bleiben; sie sind sich selbst ebenso äußerlich, eine sinnlose Aufeinanderfolge.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §193 Zusatz, Werke 8, S. 352
   Im Stoß zweier Körper aufeinander sind beide als sich bewegend anzusehen, denn es ist der Kampf um einen Ort.
     — Enzyklopädie II: Die Naturphilosophie, §264 Zusatz, Werke 9, S. 67
   We saw that the purely mechanical response of bodies was pressure and thrust; bodies now react in pressure and thrust not merely as masses, as in the mechanical relationship, but independently of this quantity; they exhibit a particular way of maintaining themselves, of positing themselves in unity.

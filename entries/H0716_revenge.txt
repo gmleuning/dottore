@@ -5,10 +5,10 @@ Gloss: Retribution taken by the injured party.
 HGloss: Revenge, which is justice in content but in form an act of a particular will, a new injury.
 
 N:
-  revenge; vengeance, retaliation, reprisal, requital, vendetta, feud, blood feud, private justice, the Furies, Nemesis, an eye for an eye
+  revenge; vengeance, retaliation, reprisal, requital &c H0703, vendetta, feud, blood feud, private justice, the Furies, Nemesis, an eye for an eye
   revengement†, avengement†, avengeance†, sweet revenge, death feud, blood for blood retaliation, day of reckoning
   payback, counter- stroke, counter-blast, counterplot, counter-project, reciprocation &c H0151
-  retribution, requital &c H0703
+  retribution
   avenger, vindicator, Eumenides
   recrimination &c H0776, compensation &c H0697, reaction &c H0242
   ill blood &c H0537
@@ -17,7 +17,7 @@ V:
   avenge, revenge, retaliate, requite, pay back, settle scores, get even
   retort, turn upon, pay, pay off, pay in one's own coin, pay in the same coin, cap, reciprocate &c H0151, turn the tables upon, give a quid pro quo, give as much as one takes, give as good as one gets, give and take, exchange fisticuffs, be quits, be even with, pay off old scores
   vindicate, take one's revenge, have one's revenge, breathe revenge, breathe vengeance, wreak one's vengeance, wreak one's anger
-  reciprocate, return the compliment
+  return the compliment
 
 Adj:
   vengeful, vindictive, revengeful, retaliatory, avenging, implacable

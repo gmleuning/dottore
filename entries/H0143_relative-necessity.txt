@@ -10,8 +10,7 @@ N:
   real necessity
 
 V:
-  necessitate, require, entail, compel, constrain, oblige, dictate; follow necessarily, must follow, be bound to happen
-  compel &c H0712
+  necessitate, require, entail, compel &c H0712, constrain, oblige, dictate; follow necessarily, must follow, be bound to happen
   follow, be conditioned, result
 
 Adj:
@@ -22,8 +21,8 @@ Adj:
   relative, conditional
 
 Adv:
-  necessarily, of necessity, perforce, under the circumstances, given the conditions, as things stand
-  needs must, perforce &c H0712
+  necessarily, of necessity, perforce &c H0712, under the circumstances, given the conditions, as things stand
+  needs must
   consequently
   relatively
 

@@ -5,11 +5,11 @@ Gloss: The maker of the work of art.
 HGloss: The artist, whose productive activity gives the content its shape.
 
 N:
-  the artist; artisan, maker, creator, poet, master, virtuoso, genius, craftsman, painter, sculptor, composer
+  the artist; artisan, maker &c H0768, creator, poet, master, virtuoso, genius, craftsman, painter, sculptor, composer
   artist, limner, drawer, sketcher, designer, engraver, old master, draftsman, draughtsman, copyist, dauber, hack, enamel, enameler, enamelist, caricaturist
   historical painter, landscape painter, marine painter, flower painter, portrait painter, miniature painter, miniaturist, scene painter, sign painter, coach painter, Apelles, carver, chaser, modeler, figuriste†, statuary, Phidias, Praxiteles, Royal Academician
   workman, handicraftsman
-  originator, inventor, author, maker &c H0768
+  originator, inventor, author
   photographer, cinematographer, lensman, cameraman, camera technician, camera buff, wildlife photographer
   artificer, the creative subject
 

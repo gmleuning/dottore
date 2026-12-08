@@ -11,20 +11,19 @@ N:
   garbage, scraps
 
 V:
-  deny, negate, gainsay, contradict, refute, rebut, disavow, disclaim, repudiate, reject, say no, demur
+  deny, negate, gainsay, contradict, refute, rebut &c H0670, disavow, disclaim, repudiate &c H0679, reject, say no &c H0662, demur
   contravene, controvert, give denial to, shake the head
   disown, disaffirm, recant &c H0679, revoke &c H0797
-  dissent, disagree, say no &c H0662, refuse assent
-  confute, disprove
-  refuse
-  repudiate &c H0679, rebut &c H0670, refuse &c H0689
+  dissent, disagree, refuse assent
+  confute†, disprove
+  refuse &c H0689
 
 Adj:
   negative, negatory, denying, contradictory, apophatic, privative
   denied, recusant &c H0667, at issue upon
 
 Adv:
-  negatively, no, nay, not, not at all, by no means, nowise
+  negatively, no, nay†, not, not at all, by no means, nowise†
   non
   nah, nope, no way, not really, never
 

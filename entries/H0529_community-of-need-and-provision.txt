@@ -5,9 +5,9 @@ Gloss: The shared need and its provision that bind master and servant together.
 HGloss: The shared care for need and provision, the common interest which unites master and servant.
 
 N:
-  community of need and provision; mutual dependence, interdependence, shared need, provision, provisioning, supply, care, the household, economy, division of labour, symbiosis
+  community of need and provision; mutual dependence, interdependence, shared need, provision &c H0759, provisioning, supply, care, the household, economy, division of labour, symbiosis
   subvention &c H0788, resources &c H0206
-  means, resources, wherewithal, ways and means, provision &c H0759
+  means, wherewithal, ways and means
   nourishment, sustenance, nurture, subsistence
   common need, mutual need, foresight, shared want, the common store
   assistance, supplying, opitulation†
@@ -46,8 +46,6 @@ Def: The community of need and provision is what the relation of master and bond
 Texts:
   The Philosophy of Mind
     §434
-  The Philosophy of Right
-    §234
 Citations:
   On the one hand, this relationship is a community of need and of care for its satisfaction, since the means of mastery, the bondsman, must likewise be maintained in his life.
     — Encyclopedia §434 (tr. Wallace and Miller, rev. Inwood)
@@ -57,7 +55,3 @@ Citations:
     — Encyclopedia §434 (tr. Wallace and Miller, rev. Inwood)
     DE: … An die Stelle der rohen Zerstörung des unmittelbaren Objekts tritt die Erwerbung, Erhaltung und Formierung desselben als des Vermittelnden, worin die beiden Extreme der Selbständigkeit und Unselbständigkeit sich zusammenschließen; - die Form der Allgemeinheit in Befriedigung des Bedürfnisses ist ein dauerndes Mittel und eine die Zukunft berücksichtigende und sichernde Vorsorge.
     — Enzyklopädie III: Die Philosophie des Geistes, §434, Werke 10, S. 224
-  But however troublesome this may be, no objective boundary line can be drawn here. In the indeterminate multiplication and interdependence of daily needs, the procurement and exchange of means to satisfy these (a process on whose unimpeded continuance everyone relies) and the need to make the requisite inquiries and negotiations as short as possible give rise to aspects of common interest in which the business of one is at the same time carried out on behalf of all; they also give rise to means and arrangements which may be of use to the community.
-    — The Philosophy of Right §234, Addition (tr. Nisbet)
-    DE: In der unbestimmten Vervielfältigung und Verschränkung der täglichen Bedürfnisse ergeben sich in Rücksicht auf die Herbeischaffung und den Umtausch der Mittel ihrer Befriedigung, auf deren ungehinderte Möglichkeit sich jeder verläßt, sowie in Rücksicht der darüber sosehr als möglich abzukürzenden Untersuchungen und Verhandlungen Seiten, die ein gemeinsames Interesse sind und zugleich für alle das Geschäft von einem, - und Mittel und Veranstaltungen, welche für gemeinschaftlichen Gebrauch sein können.
-    — Grundlinien der Philosophie des Rechts, §234, Werke 7, S. 384

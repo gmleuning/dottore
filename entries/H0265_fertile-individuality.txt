@@ -11,15 +11,14 @@ N:
   loam
 
 V:
-  bear, bring forth, produce, yield, generate, fructify, germinate, sprout, teem
-  procreate, fertilize, impregnate, fecundate, multiply, produce &c H0147
+  bear, bring forth, produce &c H0147, yield, generate, fructify, germinate, sprout, teem
+  procreate, fertilize, impregnate, fecundate, multiply
   bear fruit
 
 Adj:
-  fertile, fecund, fruitful, productive, prolific, rich, lush, luxuriant, generative, teeming, life-bearing
+  fertile, fecund, fruitful, productive, prolific &c H0304, rich, lush, luxuriant &c H0304, generative, teeming, life-bearing
   teemful†, frugiferous†, fruit-bearing, uberous†
-  productive of, prolific &c H0304, creative, formative, genetic, pregnant, puerperous†
-  luxuriant &c H0304
+  productive of, creative, formative, genetic, pregnant, puerperous†
 
 Adv:
   fruitfully, abundantly, in plenty

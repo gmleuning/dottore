@@ -5,19 +5,19 @@ Gloss: The way the underlying nature of things shows itself in what exists; phen
 HGloss: Essence that appears, reflected into existence: what exists as appearance has its ground in an other.
 
 N:
-  appearance, phenomenon, apparition, manifestation, appearing, showing, display, presentation, exhibition, epiphany; phenomenality, phenomenalism, phenomenology; the phenomenal world, world of appearance, the sensible world; outward show, surface, face, aspect, look, guise
+  appearance, phenomenon &c H0418, apparition, manifestation &c H0662, appearing, showing, display, presentation, exhibition, epiphany; phenomenality, phenomenalism, phenomenology; the phenomenal world, world of appearance, the sensible world; outward show, surface, face, aspect, look, guise
   expression, exposition, demonstration
   sight, spectacle, premonstration†, scene, species, view, lookout, outlook, prospect, vista, perspective, bird's-eye view, scenery, landscape, picture, tableau, exposure, rising of the curtain, prospection
   phase
-  extrinsicality†, objectiveness, non ego, extraneousness &c H0091, accident, phenomenon &c H0418, alienage
-  visibility, perceptibility, manifestation &c H0662, conspicuity, bassetting†, periscopism†
+  extrinsicality†, objectiveness, non ego, extraneousness &c H0091, accident, alienage
+  visibility, perceptibility, conspicuity, bassetting†, periscopism†
   obviousness, evidentness
 
 V:
-  appear, emerge, manifest, show, present, display, exhibit, disclose, reveal, come into view, come to light, surface, show up, turn up
+  appear, emerge, manifest, show &c H0662, present, display, exhibit, disclose, reveal, come into view, come to light, surface, show up, turn up
   open to the view, meet the eye, catch the eye, produce itself, discover itself, reveal itself, expose itself, betray itself, stand forth
   make manifest, render manifest, bring into view, expose
-  be visible, become visible &c H0418, seem, present the appearance of, wear the appearance of, carry the appearance of, have the appearance of, bear the appearance of, exhibit the appearance of, take the appearance of, take on the appearance of, assume the appearance, present the semblance of, wear the semblance of, carry the semblance of, have the semblance of, bear the semblance of, exhibit the semblance of, take the semblance of, take on the semblance of, assume the semblance of, look like, cut a figure, figure, present to the view, show &c H0662
+  be visible, become visible &c H0418, seem, present the appearance of, wear the appearance of, carry the appearance of, have the appearance of, bear the appearance of, exhibit the appearance of, take the appearance of, take on the appearance of, assume the appearance, present the semblance of, wear the semblance of, carry the semblance of, have the semblance of, bear the semblance of, exhibit the semblance of, take the semblance of, take on the semblance of, assume the semblance of, look like, cut a figure, figure, present to the view
   come into existence, come forth, come to pass, present itself
   show itself
 

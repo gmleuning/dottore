@@ -5,10 +5,10 @@ Gloss: The fulfilment of desire, in which the want is stilled for a time.
 HGloss: Befriedigung, the satisfaction in which the drive is fulfilled and the object's independence negated.
 
 N:
-  satisfaction
+  satisfaction &c H0680
   gratification, fulfilment, contentment, satiety, appeasement, sating
   contentedness, complacency, peace of mind
-  enjoyment, fruition, satisfaction &c H0680
+  enjoyment, fruition
   repletion, satiation
   kick, buzz, hit, high, fix, rush, dopamine hit, instant gratification, treat
   calming
@@ -42,7 +42,6 @@ Texts:
     §189
   The Philosophy of Mind
     §426
-  The Philosophy of History
 Citations:
   However, in this satisfaction it learns from experience about the self-sufficiency of its object.
     — The Phenomenology of Spirit ¶175 (tr. Pinkard)
@@ -62,7 +61,3 @@ Citations:
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 526
   In der bloßen Befriedigung dieser Bedürfnisse ist nie eine Sättigung, sondern das Bedürfnis wächst immer fort und die Sorge ist immer neu, - das ist durch jenen Mythus angedeutet.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 107
-  The satisfaction consists in the fact that the first moment, that of immediacy, is negated; only then does God come to be at peace with himself, only then is spirituality posited.
-    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
-  Die Befriedigung des Menschen sind zunächst endliche Befriedigungen in der Familie und im Besitze des Landes Kanaan.
-    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 390

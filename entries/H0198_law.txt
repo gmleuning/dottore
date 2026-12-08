@@ -7,8 +7,8 @@ HGloss: The objective universal become the immanent principle of the system: law
 N:
   law; law of the system, governing principle, organizing principle, regulative principle, rule, order, regulation, norm, constitution, code; immanent law, internal order; regularity &c H0126
   principle, order of things, normal state, natural state
-  canon, formula
-  statute, canon &c H0775, ordinance
+  canon &c H0775, formula
+  statute, ordinance
   ordering principle, free necessity
   lawfulness
   thirdness [Peirce]
@@ -19,8 +19,8 @@ V:
   guide
 
 Adj:
-  lawful, regular, orderly, governing, regulative, constitutive, normative, immanent
-  conformable to rule, regular &c H0232, well regulated
+  lawful, regular &c H0232, orderly, governing, regulative, constitutive, normative, immanent
+  conformable to rule, well regulated
   uniform
   methodical, systematic
   lawlike, ordering
@@ -50,7 +50,6 @@ Texts:
     ¶250
     ¶375
     ¶377
-  Early Writings
 Citations:
   This real ideality is the soul of the hitherto developed objective totality
     — The Science of Logic, Absolute mechanism › The law (tr. di Giovanni)
@@ -64,5 +63,3 @@ Citations:
     — The Phenomenology of Spirit ¶155 (tr. Pinkard)
     DE: Der Begriff mutet der Gedankenlosigkeit zu, beide Gesetze zusammenzubringen und ihrer Entgegensetzung bewußt zu werden. - Gesetz ist das zweite freilich auch oder ein inneres sichselbstgleiches Sein, aber eine Sichselbstgleichheit vielmehr der Ungleichheit, eine Beständigkeit der Unbeständigkeit. - An dem Spiele der Kräfte ergab sich dieses Gesetz als eben dieses absolute Übergehen und als reiner Wechsel …
     — Phänomenologie des Geistes, Werke 3, S. 127
-  Erst die Tat hat ein Gesetz erschaffen, dessen Herrschaft nun eintritt; dies Gesetz ist die Vereinigung im Begriffe der Gleichheit des anscheinend fremden verletzten und des eigenen verwirkten Lebens.
-    — Frühe Schriften, Werke 1, S. 343

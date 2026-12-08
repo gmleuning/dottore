@@ -7,13 +7,13 @@ HGloss: The image called up by a present intuition, recognized as one's own.
 N:
   recollection proper; recognition, re-cognition, matching image to intuition, memory confirmed, familiarity, recall on cue
   identification, diagnosis, apperception, assimilation, classification, memory &c H0663, interpretation &c H0662, cognizance &c H0646
-  cognizance, acquaintance, apprehension
+  acquaintance, apprehension
   reminiscence, recollection, rememoration†, recurrence, flashback, retrospect, retrospection
   anamnesis, subsumption under an image
 
 V:
-  recognize, recall, match, identify, remember
-  match up, remember &c H0663, find similarity &c H0101, place in order &c H0218
+  recognize, recall, match, identify, remember &c H0663
+  match up, find similarity &c H0101, place in order &c H0218
   recollect, bethink oneself, call up, retrace, look back, trace back, trace backwards, think back, look back upon, review, call upon, recall upon, bring to mind, bring to remembrance, carry one's thoughts back, rake up the past
   realize, verify, make certain of
   mind, retain the memory of, retain the remembrance of, keep in view

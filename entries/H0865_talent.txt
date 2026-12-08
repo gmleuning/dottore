@@ -5,8 +5,8 @@ Gloss: A particular aptitude for one art or skill, as distinct from genius.
 HGloss: Talent, the specific capacity for a particular art, which reaches full life only with genius; one may have talent and not genius.
 
 N:
-  talent; aptitude, knack, bent, turn, specific gift, special ability, an ear, an eye, a feel for
-  talent, gift, talent &c H0474, ability, faculty, endowment, forte
+  talent &c H0474; aptitude, knack, bent, turn, specific gift, special ability, an ear, an eye, a feel for
+  gift, ability, faculty, endowment, forte
 
 Adj:
   talented, endowed

@@ -6,7 +6,7 @@ HGloss: The public authority's institutions of care, which take the place of the
 
 N:
   public poorhouses and hospitals; public institutions of social care, poorhouse, workhouse, almshouse, hospital, infirmary, asylum, orphanage, foundling hospital, charitable foundation, welfare office, soup kitchen, food bank, homeless shelter, social work, social worker, public health
-  public health, refuge
+  refuge
   protector, governor, nurse, nanny, babysitter, catsitter, dogsitter, ayah, propugner†, amah
   ambulance, stretcher, hospital train
 

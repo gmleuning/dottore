@@ -15,9 +15,9 @@ V:
   include, contain, encompass
 
 Adj:
-  absolute, unconditioned, unlimited, infinite, all-inclusive, all-embracing, all-encompassing, total, complete, perfect, ultimate, supreme, sovereign, divine, transcendent, immanent
-  whole, integral
-  entire, whole &c H0130, perfect &c H0207
+  absolute, unconditioned, unlimited, infinite, all-inclusive, all-embracing, all-encompassing, total, complete, perfect &c H0207, ultimate, supreme, sovereign, divine, transcendent, immanent
+  whole &c H0130, integral
+  entire
   unconditional
   immense, measureless, illimitable
   paramount, preeminent

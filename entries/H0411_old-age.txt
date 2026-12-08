@@ -7,7 +7,7 @@ HGloss: The unity with the world, gone back into habit, which wanes into the abs
 N:
   old age; age, eld, senescence, seniority, elderliness, dotage, decrepitude, senility, second childhood, twilight years, evening of life, the sere and yellow leaf, wisdom, sagacity, detachment, retirement; elder, elderly person, senior, veteran, patriarch, matriarch, greybeard, crone, sage, Nestor, asthenia, adynamy†, cachexy†
   oldness, advanced age, golden years, years, anility†, gray hairs, climacteric, grand climacteric, declining years, hoary age, superannuation, second childishness, vale of years, decline of life, sear and yellow leaf [Macbeth], threescore years and ten, green old age, ripe age, longevity, time of life
-  old man, seer, graybeard, grandfather, grandsire, grandam, gaffer, gammer, pantaloon, sexagenarian, octogenarian, nonagenarian, centenarian, old stager, dotard &c H0455, highflier
+  old man, seer, graybeard, grandfather, grandsire, grandam†, gaffer, gammer†, pantaloon, sexagenarian, octogenarian, nonagenarian, centenarian, old stager, dotard† &c H0455, highflier
   maturity, decay
   eldership, elders, firstling, doyen, father, primogeniture
   preadamite†, Methuselah, old Parr, forefathers &c H0740
@@ -22,8 +22,8 @@ V:
   be aged, get old, wane, dodder, senesce
 
 Adj:
-  old, aged, elderly, senior, venerable, hoary, grey, grizzled, senescent, senile, decrepit, superannuated, wise, sage, detached, naevose†, stipiform†, strigose†, striolate†
-  old &c H0235, geriatric, matronly, anile, in years, ripe, mellow, run to seed, declining, waning, past one's prime, gray-headed, hoar, time-worn, antiquated, passe, effete, advanced in life, advanced in years, stricken in years, wrinkled, marked withthe crow's foot, having one foot in the grave, doting &c H0455, like the last of pea time
+  old &c H0235, aged, elderly, senior, venerable, hoary, grey, grizzled, senescent, senile, decrepit, superannuated, wise, sage, detached, naevose†, stipiform†, strigose†, striolate†
+  geriatric, matronly, anile, in years, ripe, mellow, run to seed, declining, waning, past one's prime, gray-headed, hoar, time-worn, antiquated, passe, effete, advanced in life, advanced in years, stricken in years, wrinkled, marked withthe crow's foot, having one foot in the grave, doting &c H0455, like the last of pea time
   ancient, antique, of long standing, time-honored
   older, eldest, firstborn
   gray, silvered, grizzly
@@ -44,7 +44,6 @@ Phr:
   grow old along with me, the best is yet to be [Browning]
   do not go gentle into that good night [Dylan Thomas]
   senectus ipsa est morbus [Lat.] [Terence]
-  do not go gentle into that good night [Dylan Thomas]
   give me a staff of honor for my age [Titus Andronicus]
   bis pueri senes [Lat.]
   peu de gens savent elre vieux [Fr.]

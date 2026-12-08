@@ -10,8 +10,8 @@ N:
 
 V:
   contain, hold, comprise
-  include, comprehend, embrace, embody
-  include &c H0154, involve
+  include &c H0154, comprehend, embrace, embody
+  involve
 
 Adj:
   contentful, substantial, filled

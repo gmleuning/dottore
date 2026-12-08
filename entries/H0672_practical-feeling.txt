@@ -7,9 +7,9 @@ HGloss: The will in its immediate form, which finds itself determined as a feeli
 N:
   practical feeling; feeling of what ought to be, moral feeling, practical sentiment, agreeableness and disagreeableness, pleasure and displeasure, joy, contentment, regret, remorse, shame, hope, fear, the ought felt
   sensibility, sensibleness, sensitiveness, moral sensibility, impressibility, affectibility†, susceptibleness, susceptibility, susceptivity†, mobility, vivacity, vivaciousness, tenderness, softness, sentimentality, sentimentalism, persuasibility†, persuasibleness†, attractability†, tantalization†
-  penitence, contrition, compunction, repentance
+  penitence &c H0733, contrition, compunction, repentance
   timidity, diffidence, want of confidence, apprehensiveness, fearfulness, solicitude, anxiety, care, apprehension, misgiving, feeze [U.S.], mistrust &c H0532, suspicion, qualm, hesitation &c H0405
-  repining, homesickness, nostalgia, mal du pays, lamentation &c H0479, penitence &c H0733, anhedonia
+  repining, homesickness, nostalgia, mal du pays, lamentation &c H0479, anhedonia
   hopes, desire &c H0676, fervent hope, sanguine expectation, confidence, reliance, faith &c H0667, affiance, assurance, secureness, security, reassurance
   disappointment, blighted hope, balk, blow, anticlimax, slip 'twixt cup and lip, nonfulfillment of one's hopes, sad disappointment, bitter disappointment, trick of fortune, afterclap, false expectation, vain expectation, miscalculation &c H0669, fool's paradise, much cry and little wool, inexpectation†
   discontent, discontentment, dissatisfaction, dissent &c H0667
@@ -17,7 +17,7 @@ N:
   inquietude, vexation of spirit, soreness, worry, concern, malcontent, grumbler, growler, croaker, dissenter, censurer, complainer, fault-finder, murmerer†
   cave of Adullam, indignation meeting, winter of our discontent, with what I most enjoy contented least [Shakespeare]
   wonder, marvel, astonishment, amazement, wonderment, bewilderment, amazedness†, admiration, awe, stupor, stupefaction, stound, fascination, sensation, surprise &c H0646
-  note of admiration, thaumaturgy &c H1164
+  note of admiration†, thaumaturgy &c H1164
   pity, compassion, commiseration, bowels, of compassion, fellow-feeling, yearning, forbearance, humanity, clemency, leniency &c H0790, charity, ruth, long- suffering
   melting mood, quarter, grace, lachrymation†
   sympathizer, advocate, friend, partisan, patron, wellwisher
@@ -82,7 +82,7 @@ Adv:
   feelingly, with feeling
   wonderfully, fearfully, for a wonder, in the name of wonder, strange to say, to one's great surprise
   with wonder, with gaping mouth, with open eyes, with upturned eyes
-  lo, lo and behold, heyday, halloo, what, indeed, really, surely, humph, hem, good lack, good heavens, good gracious, Ye gods, good Lord, good grief, Holy cow, My word, Holy shit! [Vulg.], gad so, welladay!†, dear me, only think, lackadaisy!†, my stars, my goodness, gracious goodness, goodness gracious, mercy on us, heavens and earth, God bless me, bless us, bless my heart, odzookens!†, O gemini, adzooks!†, hoity-toity, Heaven save the mark, bless the mark, can such things be, zounds, 'sdeath! [Contr.], what on earth, what in the world, who would have thought it, you don't say so, You're kidding
+  lo, lo and behold, heyday, halloo, what, indeed, really, surely, humph, hem, good lack, good heavens, good gracious, Ye gods, good Lord, good grief, Holy cow, My word, Holy shit! [Vulg.], gad so, welladay!†, dear me, only think, lackadaisy!†, my stars, my goodness, gracious goodness, goodness gracious, mercy on us, heavens and earth, God bless me, bless us, bless my heart, odzookens!†, O gemini, adzooks!†, hoity-toity†, Heaven save the mark, bless the mark, can such things be, zounds, 'sdeath! [Contr.], what on earth, what in the world, who would have thought it, you don't say so, You're kidding
   No kidding, what do you say to that, how now, where am I. from the heart
   superbly
 

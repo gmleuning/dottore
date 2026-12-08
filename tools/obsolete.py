@@ -4,14 +4,14 @@ The dagger in the source text (Roget 1911, Gutenberg #10681) merges three differ
 words obsolete in 1911, MICRA's 1991 '|!' and its spell-checker flag '[obs3]' (which is how Allah, Brahma or titbit
 came to be 'obsolete' while Jahweh was not). The tag [Obs.] has the same origin. None is kept as such; today is the bar.
 
-A word is marked obsolete (†) when
-  - Wiktionary (the kaikki.org extract) labels every sense it has in this part of speech 'obsolete'; or
-  - it is current in some senses, but the sense meant here, matched against the other words of its line, is clearly
-    one labelled 'obsolete'; or
-  - Wiktionary gives it no such label, but it has no measurable frequency in modern English (wordfreq): it is not in use.
-'Archaic' and 'dated' words still in use (verily, asunder) are not obsolete. Inflected forms of current words are
-current. Hegel's own vocabulary (any word used three times or more in the modern translations, e.g. chemism,
-diremption) is never marked. A phrase Wiktionary lacks is obsolete when one of its words is.
+A word is marked (†, obsolete or archaic: the two are treated as one set) when
+  - Wiktionary (the kaikki.org extract) labels every sense it has in this part of speech 'obsolete' or 'archaic', and it
+    is not common today (wordfreq Zipf below 4; above that the label usually leaked from a nested sense); or
+  - it was marked before and the sense meant here, matched against the other words of its line, is one so labelled; or
+  - Wiktionary gives it no such label, it was marked before, and it has no measurable frequency in modern English.
+'Dated' words are current. Inflected forms of current words are current. Hegel's own vocabulary (a noun or adjective
+used four times or more in the modern translations, e.g. chemism, diremption) is never marked. A phrase Wiktionary lacks
+is marked when one of its words is. CURRENT and OBSOLETE below are hand-checked overrides.
 
 Inputs, in work/obs/: wikt_en.jsonl (the kaikki extract filtered to Dottore's words by filt.py) and
 hegel_en_tokens.json (word counts of the modern translations). Needs `pip install wordfreq`.
@@ -22,8 +22,12 @@ OBS = os.path.join(ROOT, 'work', 'obs')
 sys.path.insert(0, os.path.join(ROOT, 'work', 'cite'))
 OLD = {'obsolete', 'archaic'}             # tags that make a sense not current
 SECS = ('N', 'V', 'Adj', 'Adv')
-CURRENT = {'extenuate'}
-OBSOLETE = {'Jahweh'}     # checked by hand: an archaic spelling (now Yahweh) that Wiktionary lacks   # checked by hand: Wiktionary's extract labels it obsolete in every sense (tags leaking between senses)
+# checked by hand: the extract labels these obsolete or archaic in every sense, but the label belongs to a nested
+# sense (tags leak between senses); they are current
+CURRENT = {'extenuate', 'adulterate', 'alight', 'anatomize', 'betroth', 'caucus', 'lucerne', 'scot-free',
+           'venturesome', 'fiord', 'carnal knowledge', 'barmy'}
+# checked by hand: archaic, but the extract lacks the word (Jahweh, now Yahweh) or lost its label (welkin)
+OBSOLETE = {'Jahweh': 'archaic spelling of Yahweh', 'welkin': 'archaic or poetic: the sky'}
 STOP = set('a an the of to in on at by for with and or as be is it its his her their one oneself no not all out up off '
            'from into upon over under than that this so do make get have give take go come put set'.split())
 
@@ -61,7 +65,7 @@ def main():
                     c = core(it)
                     if c: occ.append((f, i, j, it, c, [core(x) for x in items], sec))
     from wordfreq import zipf_frequency
-    HEG = {w for w, n in json.load(open(os.path.join(OBS, 'hegel_en_tokens.json'))).items() if n >= 3}
+    HEG = {w for w, n in json.load(open(os.path.join(OBS, 'hegel_en_tokens.json'))).items() if n >= 4}   # Hegel's own terms (chemism, geognosy): nouns and adjectives only
     POS = {'N': {'noun', 'name', 'phrase', 'prep_phrase', 'proverb'}, 'V': {'verb', 'phrase'},
            'Adj': {'adj', 'phrase', 'prep_phrase'}, 'Adv': {'adv', 'phrase', 'prep_phrase'}}
     def lookup(c):
@@ -69,9 +73,9 @@ def main():
     def zipfq(c): return zipf_frequency(c, 'en')
     def unused(c): return ' ' not in c and zipf_frequency(c, 'en') == 0
     def word_status(c, sec):
-        if c.lower() in HEG: return 'hegel', None
+        if c.lower() in HEG and sec in ('N', 'Adj'): return 'hegel', None
         if c in CURRENT: return 'current', []
-        if c in OBSOLETE: return 'old', [{'tags': ['archaic'], 'raw': [], 'g': 'archaic spelling', 'formof': False}]
+        if c in OBSOLETE: return 'old', [{'tags': ['archaic'], 'raw': [], 'g': OBSOLETE[c], 'formof': False}]
         ds = lookup(c)
         if not ds: return ('unused' if unused(c) else 'absent'), None
         inpos = [d for d in ds if d['pos'] in POS.get(sec, ())] or ds
@@ -92,7 +96,7 @@ def main():
     def tok_old(c):
         toks = [t for t in re.findall(r"[A-Za-z][A-Za-z'-]*", c) if t.lower() not in STOP and len(t) > 2]
         if len(toks) <= 1 and ' ' not in c: return []
-        return [t for t in toks if t[:1].islower() and word_status(t, None)[0] == 'old']   # positive evidence only; not names
+        return [t for t in toks if t[:1].islower() and t.lower() not in HEG and word_status(t, None)[0] == 'old']   # positive evidence only; not names
     import emb, numpy as np
     mixed = [k for k, o in enumerate(occ) if st[(o[4], o[6])][0] == 'mixed']
     ctx = [f"{occ[k][4]}: {', '.join(x for x in occ[k][5] if x != occ[k][4])[:300]}" for k in mixed]
@@ -123,6 +127,8 @@ def main():
         elif s == 'mixed':
             m, bo, bc, go, gc = decide[k]
             if m and not had: m = False                         # sense matching is too unreliable to add a mark on
+            if not m and had and ' ' not in c and zipfq(c) == 0:  # no confident match: same rule as an unlabelled word
+                m, gc = True, 'no confident sense match and no frequency: left as it was'
             mark, why = m, f"sense here {'old' if m else 'current'} ({bo} vs {bc}): {go if m else gc}"[:200]
         else:
             old = [t for t in tok_old(c) if zipfq(t) < 4]

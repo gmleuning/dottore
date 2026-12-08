@@ -11,15 +11,14 @@ N:
   imperfection, shortcoming, inadequacy, want, insufficiency, limitation, finitude, dependence
 
 V:
-  fall short, lack, fail
-  fall short &c H0026
+  fall short &c H0026, lack, fail
   disfigure &c H0803, speckle, bespeckle†
   be wanting
 
 Adj:
-  deficient, imperfect, contingent, limited, wanting
-  incomplete, imperfect &c H0018, defective, marescent†
-  insufficient, inadequate, deficient &c H0130
+  deficient &c H0130, imperfect &c H0018, contingent, limited, wanting
+  incomplete, defective, marescent†
+  insufficient, inadequate
   faulty, crude &c H0206
   pitted, freckled, discolored, blobber-lipped, bloodshot, injured &c H0803
   foul &c H0759, dingy &c H0285, gaudy &c H0285, disfigured

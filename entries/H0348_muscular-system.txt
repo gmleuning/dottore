@@ -5,9 +5,9 @@ Gloss: The muscles; the organs of movement.
 HGloss: The muscles, the irritability as contraction and expansion, the movement of the organism.
 
 N:
-  muscular system; muscles, musculature, flesh, brawn, sinews, tendons, thews, contraction, tension, tone, strength
+  muscular system; muscles, musculature, flesh, brawn, sinews, tendons, thews, contraction, tension, tone, strength &c H0339
   power &c H0131, force, elasticity, tonicity
-  physique, strength &c H0339
+  physique
   exertion, effort, tug, pull
   sinew, muscle fibre
   biceps, triceps, deltoids, delts [Coll.], pectorals, pecs [Coll.], abdominals, abs [Coll.], six-pack, washboard abs, obliques, lats, latissimus dorsi, trapezius, traps [Coll.], glutes, gluteus maximus, quadriceps, quads, hamstrings, calves, gastrocnemius, soleus, sartorius, diaphragm, masseter, rotator cuff, the core, flexor, extensor, adductor, abductor
@@ -17,7 +17,7 @@ N:
   muscle
   abdominal, lat, pectoral, sphincter
   eye muscle, smooth muscle, skeletal muscle, involuntary muscle, antagonistic muscle, ocular muscle, sphincter muscle, anatomical sphincter, facial muscle, temporal muscle, abdominal muscle, axial muscle, pectoral muscle, cowl muscle, sphincter ani, physiological sphincter, bladder sphincter, anal sphincter, cheek muscle, mid-calf, external oblique muscle, smaller pectoral muscle, greater pectoral muscle, femoral biceps, cardiac sphincter
-  thew
+  thew†
 
 V:
   contract, flex, tense, relax, strain, stretch

@@ -5,11 +5,11 @@ Gloss: Difference in which each side is defined by the other as its opposite, as
 HGloss: Difference in which each side has its other within itself, as positive and negative.
 
 N:
-  opposition; opposite, the opposite, contrary, contrariety, converse, reverse, inverse, obverse, antipode, antipodes, counterpart, antonym, foil, complement; polarity, polarization, bipolarity, poles, pole and counterpole; positive and negative, plus and minus, north and south, light and dark, left and right; antagonism, conflict, clash, confrontation, contradiction &c H0103; dichotomy, dualism, duality, binary; diametric opposition, biplicity†, biformity†, agnomen†, cognomination†, compellation†
+  opposition; opposite, the opposite, contrary, contrariety, converse, reverse, inverse, obverse, antipode, antipodes, counterpart, antonym, foil, complement; polarity, polarization, bipolarity, poles, pole and counterpole; positive and negative, plus and minus, north and south, light and dark, left and right; antagonism &c H0520, conflict, clash, confrontation, contradiction &c H0103; dichotomy, dualism, duality, binary; diametric opposition, biplicity†, biformity†, agnomen†, cognomination†, compellation†
   contraposition, inversion &c H0228, opposite side, opposite poles
-  antithesis, oppositeness, contradiction, antagonism &c H0520, repugnance
-  counteraction, clashing, collision, resistance, reaction
-  oppugnancy†, oppugnation†, impugnation†, contravention, counteraction &c H0150, counterplot, reluctation†
+  antithesis, oppositeness, repugnance
+  counteraction &c H0150, clashing, collision, resistance, reaction
+  oppugnancy†, oppugnation†, impugnation†, contravention, counterplot, reluctation†
   the positive and the negative
   antinomy
 

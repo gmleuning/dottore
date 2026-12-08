@@ -16,8 +16,8 @@ N:
   ubiety, ubiquitariness†
 
 V:
-  place, put, set, lay, locate, situate, station, position, site, post, plant, install, lodge, stand, post up afficher†
-  localize, make a place for, quarter, house, stow, establish, fix, pin, root, graft, plant &c H0238, shelve, pitch, camp, lay down, deposit, reposit†, cradle, moor, tether, picket, pack, tuck in, embed, imbed, vest, invest in
+  place, put, set, lay, locate, situate, station, position, site, post, plant &c H0238, install, lodge, stand, post up afficher†
+  localize, make a place for, quarter, house, stow, establish, fix, pin, root, graft, shelve, pitch, camp, lay down, deposit, reposit†, cradle, moor, tether, picket, pack, tuck in, embed, imbed, vest, invest in
   displace, misplace, displant†, dislodge, disestablish, ablegate†, set aside, remove, take away, cart away, take off, draft off, lade, disendow†
   unload, empty &c H0238, transfer &c H0238, dispel, deoppilate†
   vacate, depart &c H0238
@@ -25,11 +25,11 @@ V:
 
 Adj:
   local, locative, topical, positional, situated, stationary
-  displaced, unplaced, unhoused, unharbored†, unestablished, unsettled, houseless, homeless, out of place, out of a situation, in the wrong place, lorn
+  displaced, unplaced, unhoused, unharbored†, unestablished, unsettled, houseless, homeless, out of place, out of a situation, in the wrong place, lorn†
   misplaced, out of its element, misjoined†, uncommensurable†, abnormous†
   placed
   located, aligning
-  ensconced, nestled, lodged, embedded, imbedded, set in, inlaid, embosomed†, unremoved†, begirt†, lapt
+  ensconced, nestled, lodged, embedded, imbedded, set in, inlaid, embosomed†, unremoved†, begirt†, lapt†
 
 Adv:
   here, there, in place, on the spot, on site, locally

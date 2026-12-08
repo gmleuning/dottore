@@ -5,11 +5,10 @@ Gloss: Memory that holds a series of words without regard to their meaning; lear
 HGloss: Memory that holds words in a series without their meaning, the mind making itself into a being, the passage to thought.
 
 N:
-  mechanical memory; rote memory, by-heart learning, rote, recitation, repetition, parrotry, automatism, memorization, learning by rote, mechanical recall
+  mechanical memory; rote memory, by-heart learning, rote, recitation, repetition &c H0055, parrotry, automatism, memorization, learning by rote, mechanical recall
   iteration, reiteration, harping, recurrence, battology, tautology, monotony
   echo, mocking bird, copyist
   imitation, copying
-  repetition &c H0055
   rote learning, learning by heart, parroting, mechanical repetition
   data, website, internet, computer, software, laptop, iPad
   malware, metadata, spreadsheet, ethernet, lynx, workstation, mainframe, cyberspace, bbs, autocorrect, keypad, supercomputer, spyware, ransomware, assembler, parser, Argus
@@ -19,11 +18,11 @@ N:
   mnemonics
 
 V:
-  memorize, recite, repeat, parrot, drill, rattle off
+  memorize, recite, repeat &c H0055, parrot, drill, rattle off
   get at one's fingers' ends, know one's lesson, say one's lesson, repeat by heart, repeat by rote
   iterate, reiterate, reecho, drum, harp upon, battologize†, hammer, redouble
   recapitulate, rehearse, conjugate in all its moods tenses and inflexions†
-  get into the knack of, learn &c H0752, repeat &c H0055
+  get into the knack of, learn &c H0752
   imitate, copy, reproduce
   learn by rote, con
   download, upload, delete, sync, reboot, restart, install, uninstall, update, upgrade, log in, log on, log off, click, scroll, swipe, tap, copy and paste, google [Coll.], hack, code, program, crash, freeze, glitch, back up, zoom

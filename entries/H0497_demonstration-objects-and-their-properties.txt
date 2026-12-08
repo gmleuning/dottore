@@ -34,7 +34,6 @@ Def: Demonstration, objects and their properties belong to perception, which beg
 Texts:
   The Philosophy of Mind
     §§420–421
-  The Science of Logic
 Citations:
   This demonstration is, however, still a defective, not a final demonstration. For that by which something is here supposed to be demonstrated is itself a presupposition, consequently in need of demonstration
     — Encyclopedia §420, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -44,7 +43,3 @@ Citations:
     — Encyclopedia §421 (tr. Wallace and Miller, rev. Inwood)
     DE: Diese Verknüpfung des Einzelnen und Allgemeinen ist Vermischung, weil das Einzelne zum Grunde liegendes Sein und fest gegen das Allgemeine bleibt, auf welches es zugleich bezogen ist.
     — Enzyklopädie III: Die Philosophie des Geistes, §421, Werke 10, S. 209
-  Demonstration belongs to this understanding inasmuch as it proceeds by way of concepts, that is to say, only in determinations.
-    — The Science of Logic (tr. di Giovanni)
-    DE: Die Demonstration gehört diesem Verstände an, insofern sie an Begriffen fortgehe, d. h. nur an Bestimmungen.
-    — Wissenschaft der Logik II, Werke 6, S. 284

@@ -5,7 +5,7 @@ Gloss: The rise of many units from one: in excluding others, a unit sets up othe
 HGloss: The one's self-repulsion, its exclusion of itself from itself, which posits the many ones.
 
 N:
-  plurality; many ones; multiplication, proliferation, plurality, multiplicity, many, the many, manifold; dispersion, dispersal, diaspora, scattering, fragmentation, pulverization, atomization, splintering, fission; self-division, self-differentiation, diremption; fecundity, budding, gemmation
+  plurality; many ones; multiplication, proliferation, multiplicity, many, the many, manifold; dispersion, dispersal, diaspora, scattering, fragmentation, pulverization, atomization, splintering, fission; self-division, self-differentiation, diremption; fecundity, budding, gemmation
   multitude, numerosity, legion, host
   greater number, majority
   disjunction &c H0303, divergence &c H0238, aspersion, dissemination, diffusion, dissipation, distribution, apportionment &c H0687, respersion†, circumfusion†, interspersion, spargefaction†, affusion†, interjacence†, intercurrence†, intervenience†, interlocation†, humectation†, balneation†
@@ -20,7 +20,7 @@ V:
 
 Adj:
   many, numerous, multiple, manifold, plural, multitudinous; dispersive, fissile, fissiparous; atomistic, fragmented, scattered
-  several, sundry, divers, various
+  several, sundry, divers†, various
 
 Adv:
   severally, separately, one by one, each for itself; far and wide, here and there
@@ -63,10 +63,6 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Die Vielheit ist in der Kontinuität so gesetzt, wie sie an sich ist; die Vielen sind eins was andere, jedes dem anderen gleich, und die Vielheit daher einfache, unterschiedslose Gleichheit.
     — Wissenschaft der Logik I, Werke 5, S. 212
-  The plurality of the ones is infinity as a contradiction that unconstrainedly produces itself.
-    — The Science of Logic, The one and the many › Many ones (tr. di Giovanni)
-    DE: Die Vielheit der Eins ist die Unendlichkeit, als unbefangen sich hervorbringender Widerspruch.
-    — Wissenschaft der Logik I, Werke 5, S. 189
   But in the plurality the distinguished one has a being; the being-for-one as has been determined in exclusion is therefore a being-for-other.
     — The Science of Logic (tr. di Giovanni)
     DE: Aber in der Vielheit hat das unterschiedene Eins ein Sein; das Seinfür-Eines, wie es in dem Ausschließen bestimmt ist, ist daher ein Sein-für-Anderes.

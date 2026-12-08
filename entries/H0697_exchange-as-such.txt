@@ -5,12 +5,12 @@ Gloss: The exchange of one thing for another.
 HGloss: The exchange of one thing for another.
 
 N:
-  exchange as such; exchange, trade, interchange, commerce, traffic, reciprocity
-  reciprocation, interchange &c H0151
+  exchange as such; exchange &c H0151, trade, interchange &c H0151, commerce, traffic, reciprocity
+  reciprocation
   mercature†, buying and selling, bargain and sale, business, nundination†, custom, shopping, commercial enterprise, speculation, jobbing, stockjobbing†, agiotage†, brokery†
   commutation, permutation
   scorse†, truck system
-  transfer, exchange &c H0151, barter &c H0698
+  transfer, barter &c H0698
   quid pro quo
   exchange-value, equivalent form of value, relative form of value
 

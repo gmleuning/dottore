@@ -5,9 +5,9 @@ Gloss: The unit and the empty space that separates it from others; the void as t
 HGloss: The one and its non-being outside it, the void, as the atomists set atom and void side by side.
 
 N:
-  the one and the void; atoms and the void; void, vacuum, the empty, emptiness, empty space; interval, gap, interspace, interstice, intermediate space, separation, spacing, distance; nothing between; atomism, Democritean atomism, Epicureanism
-  separation &c H0303, break, opening, hole &c H0277, chasm, hiatus, caesura, interruption, interregnum, lacuna, cleft, mesh, crevice, chink, rime, creek, cranny, crack, chap, slit, fissure, scissure†, rift, flaw, breach, rent, gash, cut, leak, dike, ha-ha
-  vacuity, vacancy, exemption, hiatus &c H0228, lipotype†
+  the one and the void; atoms and the void; void, vacuum, the empty, emptiness, empty space; interval, gap, interspace, interstice, intermediate space, separation &c H0303, spacing, distance; nothing between; atomism, Democritean atomism, Epicureanism
+  break, opening, hole &c H0277, chasm, hiatus &c H0228, caesura, interruption, interregnum, lacuna, cleft, mesh, crevice, chink, rime, creek, cranny, crack, chap, slit, fissure, scissure†, rift, flaw, breach, rent, gash, cut, leak, dike, ha-ha
+  vacuity, vacancy, exemption, lipotype†
   abyss, abysm, gulf, yawning gulf
   the atom
 
@@ -15,14 +15,14 @@ V:
   separate, space out, interspace, keep apart, hold apart; empty, evacuate, void
 
 Adj:
-  atomic, atomistic, discrete, separate, isolated, apart; empty, void, vacant, hollow, vacuous; interstitial, intervening
+  atomic, atomistic, discrete, separate, isolated, apart; empty &c H0237, void, vacant, hollow, vacuous; interstitial, intervening
   discontinuous &c H0050
-  empty &c H0237, blank, null
+  blank, null
   interjacent†
   bare, devoid of, unpossessed of†, unblest with†
 
 Adv:
-  apart, asunder, at a distance, at intervals
+  apart, asunder†, at a distance, at intervals
   separately
   in the void
 

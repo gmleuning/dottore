@@ -5,10 +5,10 @@ Gloss: A full account, in which a basis both differs from and corresponds to wha
 HGloss: Ground in its completeness, a real ground grounded in turn, which leads to the condition.
 
 N:
-  the complete ground; complete explanation, full account, sufficient reason, full justification, total cause, whole story, the full picture, all things considered, comprehensive account; closure, completeness, sufficiency
+  the complete ground; complete explanation, full account, sufficient reason, full justification, total cause, whole story, the full picture, all things considered, comprehensive account; closure, completeness &c H0130, sufficiency
   complement, supplement, bellyful, brimmer
   completion &c H0207, integration, allness
-  totality, integrity, entirety, completeness &c H0130
+  totality, integrity, entirety
   sufficient ground, full explanation, complete account
 
 V:
@@ -21,14 +21,14 @@ Adj:
   entire, whole &c H0130, perfect &c H0207, good, absolute, thorough, plenary, solid, undivided, with all its parts
   completing
   radical, sweeping, thorough-going, dead
-  whole, total, integral
+  total, integral
   adequate, satisfactory, valid
   comforting
 
 Adv:
-  fully, completely, exhaustively, comprehensively, in full
+  fully, completely &c H0130, exhaustively, comprehensively, in full
   altogether, outright, wholly, totally, in toto, quite, all out, over head and ears, effectually, for good and all, nicely, through thick and thin, head and shoulders, neck and heel, neck and crop, in all respects, in every respect, at all points, out and out, to all intents and purposes, utterly, clean, clean as a whistle, to the full, to the utmost, to the backbone, hollow, stark, heart and soul, root and branch, down to the ground
-  completely &c H0130, to crown all, out of hand
+  to crown all, out of hand
   sufficiently
   thoroughly
 

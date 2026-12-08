@@ -5,10 +5,10 @@ Gloss: The emptiness of a culture that has seen through everything and believes 
 HGloss: The vanity of a culture that sees through everything and knows nothing but its own cleverness.
 
 N:
-  the vanity of culture; vanity, vainglory, hollowness, emptiness, frivolity, superficiality, affectation, pretension, conceit, show, display, vanity of vanities, vanity fair
+  the vanity of culture; vanity &c H0206, vainglory, hollowness, emptiness, frivolity, superficiality, affectation, pretension, conceit, show, display, vanity of vanities, vanity fair
   conceitedness, self-conceit
   fashion, style, ton, bon ton, society, polite society, civilization, world
-  triviality, levity, vanity &c H0206
+  triviality, levity
   ostentation, pretense, pretensions, priggism, gaudery†
   folly, trifling
   fop, fine gentleman, swell, dandy, dandiprat, exquisite, coxcomb, beau, macaroni, blade, blood, buck, man about town, fast man, fribble, milliner, Jemmy Jessamy, carpet knight, masher, dude, atomy, sempstress†, attitudinarian†
@@ -17,13 +17,13 @@ N:
   jadedness
 
 V:
-  preen, posture, show off, affect, pretend
-  dissemble, feign, affect &c H0734, simulate
+  preen, posture, show off, affect &c H0734, pretend
+  dissemble, feign, simulate
   see through, dissolve, hollow out, mock
 
 Adj:
-  vain, vainglorious, hollow, empty, frivolous, superficial, affected, pretentious
-  magniloquent, boastful, vainglorious &c H0451
+  vain, vainglorious &c H0451, hollow, empty, frivolous, superficial, affected, pretentious
+  magniloquent, boastful
   conceited, puffed up, inflated
   full of affectation, pedantic, stilted, stagy, theatrical, big-sounding, ad captandum, canting, insincere
   shallow, half-learned, empty-headed

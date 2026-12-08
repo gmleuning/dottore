@@ -5,16 +5,15 @@ Gloss: Reflection that starts from something given from outside and thinks about
 HGloss: Reflection that finds the immediate given and goes from it to its essence, external reflection.
 
 N:
-  external reflection; external reflection, outside view, outsider's view, spectator's view, third-person standpoint, detached observation, observation; reflection upon a datum, consideration of the given; comparison, collation, juxtaposition; abstraction, generalization, subsumption under rules; reflective judgment; ratiocination; armchair reasoning, mere reflection; external standpoint, view from nowhere; outside perspective, etic perspective
+  external reflection; outside view, outsider's view, spectator's view, third-person standpoint, detached observation, observation; reflection upon a datum, consideration of the given; comparison &c H0669, collation, juxtaposition; abstraction, generalization, subsumption under rules; reflective judgment; ratiocination; armchair reasoning, mere reflection; external standpoint, view from nowhere; outside perspective, etic perspective
   contrast, identification, comparative estimate, relative estimate, relativity
-  comparison &c H0669
   outer reflection, reflection upon a given, the reflection of the understanding, presupposing reflection
   externality
 
 V:
-  reflect upon, consider, observe, survey, examine, inspect, compare, collate, juxtapose, abstract, generalize, subsume; look at from outside, take a detached view, stand back, stand apart
+  reflect upon, consider, observe, survey, examine, inspect, compare, collate, juxtapose &c H0228, abstract, generalize, subsume; look at from outside, take a detached view, stand back, stand apart
   scrutinize, review
-  compare to, compare with, confront, place side by side, juxtapose &c H0228, set against one another, pit against one another, balance
+  compare to, compare with, confront, place side by side, set against one another, pit against one another, balance
   look, view, look on
   study, analyze
   compare notes, institute a comparison

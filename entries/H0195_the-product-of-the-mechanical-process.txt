@@ -5,17 +5,17 @@ Gloss: The state of rest reached when mechanical interaction has run its course.
 HGloss: The fate of the mechanical process: rest, a product in which the object has the determination externally posited.
 
 N:
-  the product of the mechanical process; rest, repose, equilibrium, standstill, stasis, inertia, quiescence, stillness, settlement, settling; result, outcome, residue, product
+  the product of the mechanical process; rest, repose, equilibrium, standstill, stasis, inertia, quiescence &c H0238, stillness, settlement, settling; result, outcome, residue, product
   stagnation, fixity, immobility, indisturbance†
   effect, consequence, resultant, upshot, issue
-  inertness, quiescence &c H0238
+  inertness
   remainder, residuum, ditchwater†, bilgewater, offscourings†, outscourings†, draff†
   the neutral result, the aggregate
 
 V:
-  come to rest, settle, subside, stop, halt, stand still, wind down, run down
+  come to rest, settle, subside, stop &c H0009, halt, stand still, wind down, run down
   be quiescent, lie still
-  remain, stay, stop &c H0009
+  remain, stay
   cease, pause
 
 Adj:

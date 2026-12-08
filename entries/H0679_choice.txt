@@ -5,30 +5,30 @@ Gloss: The will's picking among its urges; arbitrary will, free choice.
 HGloss: The will reflecting on its drives and deciding among them, free and yet dependent on a given content.
 
 N:
-  choice; decision, resolution, determination, selection, election, option, preference, deliberate choice
+  choice; decision &c H0669, resolution, determination, selection, election, option, preference, deliberate choice
   will, resolve &c H0724
-  discretion &c H0681, preoption†, alternative, dilemma, adoption, cooptation, novation, decision &c H0669
+  discretion &c H0681, preoption†, alternative, dilemma, adoption, cooptation, novation
   prelation†, predilection &c H0676
   unwillingness, indisposition, indisposedness†, disinclination, aversation†, nolleity†, nolition†, renitence†, renitency, reluctance, indifference &c H0473, backwardness, slowness &c H0238, want of alacrity, want of readiness, indocility†, diuturnity†, displacency†
   scrupulousness, scrupulosity, qualms of conscience, twinge of conscience, delicacy, qualm, shrinking, hesitation &c H0405, fastidiousness &c H0672, titbit
-  averseness† &c H0672, dissent &c H0667, refusal
-  irresolution, infirmity of purpose, indecision, indetermination, undetermination†, unsettlement, uncertainty &c H0667, suspense, hesitating, hesitation, hesitancy, vacillation, changeableness &c H0007, fluctuation, alternation &c H0238, caprice, diaporesis†
+  averseness† &c H0672, dissent &c H0667, refusal &c H0689
+  irresolution, infirmity of purpose, indecision, indetermination, undetermination†, unsettlement, uncertainty &c H0667, suspense, hesitating, hesitancy, vacillation, changeableness &c H0007, fluctuation, alternation &c H0238, caprice, diaporesis†
   fickleness, levity, pliancy &c H0270, weakness, timidity &c H0672, cowardice &c H0801, half measures
   waverer, ass between two bundles of hay, shuttlecock, butterfly, wimp, doughface [U.S.]
-  rejection, repudiation, exclusion, refusal &c H0689, declination
+  rejection, repudiation, exclusion, declination
   arbitrariness, free choice
   anything, anything whatever, anything at all
 
 V:
-  choose, decide, resolve, determine, select, elect, opt, prefer, plump for, settle on
-  have determination, know one's own mind, be resolved, make up one's mind, form a determination, come to a determination, come to a resolution, come to a resolve, conclude, fix, seal, determine once for all, bring to a crisis, drive matters to an extremity, take a decisive step, take upon oneself &c H0676
+  choose, decide &c H0669, resolve, determine, select, elect, opt, prefer, plump for, settle on
+  have determination, know one's own mind, be resolved, make up one's mind &c H0405, form a determination, come to a determination, come to a resolution, come to a resolve, conclude, fix, seal, determine once for all, bring to a crisis, drive matters to an extremity, take a decisive step, take upon oneself &c H0676
   use option, use discretion, exercise option, exercise discretion, one's option, adopt, take up, embrace, espouse, opt for, take one's choice, make one's choice, make choice of, fix upon
   pick and choose, pick out, single out, cull, glean, winnow, sift the chaff from the wheat, separate the chaff from the wheat, winnow the chaff from the wheat, pick up, pitch upon, pick one's way, indulge one's fancy
-  settle, decide &c H0669, list &c H0681, make up one's mind &c H0405
-  be unwilling, nill, dislike &c H0672, grudge, begrudge, not be able to find it in one's heart to, not have the stomach to
+  settle, list &c H0681
+  be unwilling, nill†, dislike &c H0672, grudge, begrudge, not be able to find it in one's heart to, not have the stomach to
   demur, stick at, scruple, stickle, hang fire, run rusty, recoil, shrink, swerve, hesitate &c H0405, avoid &c H0676
   oppose &c H0520, refuse &c H0689
-  be irresolute, hang in suspense, keep in suspense, leave "ad referendum", think twice about, pause, dawdle &c H0404, remain neuter, dillydally, hesitate, boggle, hover, dacker†, hum and haw, not know one's own mind, debate, balance, dally with, coquet with, will and will not, chaser-balancer†, go halfway, compromise, make a compromise, be thrown off one's balance, stagger like a drunken man, be afraid &c H0672, let 'I dare not' wait upon 'I would' [Macbeth], falter, waver vacillate &c H0007, change &c H0007, retract, fluctuate, pendulate†, alternate &c H0238, keep off and on, play fast and loose, blow hot and coldshuffle, palter, blink, trim, balbutiate†, balbucinate†
+  be irresolute, hang in suspense, keep in suspense, leave "ad referendum", think twice about, pause, dawdle &c H0404, remain neuter, dillydally, boggle, hover, dacker†, hum and haw, not know one's own mind, debate, balance, dally with, coquet with, will and will not, chaser-balancer†, go halfway, compromise, make a compromise, be thrown off one's balance, stagger like a drunken man, be afraid &c H0672, let 'I dare not' wait upon 'I would' [Macbeth], falter, waver vacillate &c H0007, change &c H0007, retract, fluctuate, pendulate†, alternate &c H0238, keep off and on, play fast and loose, blow hot and coldshuffle, palter, blink, trim, balbutiate†, balbucinate†
   reject, set aside, lay aside, give up, decline &c H0689, exclude, except, pluck, spin, cast
   repudiate, scout, set at naught, fling to the winds, fling to the dogs, fling overboard, fling away, cast to the winds, cast to the dogs, cast overboard, cast away, throw to the winds, throw to the dogs, throw overboard, throw away, toss to the winds, toss to the dogs, toss overboard, toss away, send to the right about, disclaim &c H0662, discard &c H0238
   pick
@@ -80,7 +80,6 @@ Def: Choice, or wilfulness, is the will standing between inclinations, joining i
 Texts:
   The Philosophy of Mind
     §§476–478
-  The Difference Between Fichte's and Schelling's System of Philosophy
   Aesthetics
 Citations:
   The will is at the standpoint of choosing between inclinations, and is wilfulness.
@@ -89,10 +88,6 @@ Citations:
     — Enzyklopädie III: Die Philosophie des Geistes, §477, Werke 10, S. 299
   It is a contradiction: it actualizes itself in a particularity, which is at the same time a nullity for it, and has a satisfaction in the particularity which it has at the same time left behind.
     — Encyclopedia §478 (tr. Wallace and Miller, rev. Inwood)
-  It lifts itself out of the sphere of givenness by an act of absolutely free choice (mit absoluter Willkür) and produces consciously what, in the empirical consciousness, intelligence produces non-consciously so that it appears to be given.
-    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
-    DE: Die philosophische Reflexion ist ein Akt absoluter Freiheit, sie erhebt sich mit absoluter Willkür aus der Sphäre des Gegebenseins und produziert mit Bewußtsein, was im empirischen Bewußtsein die Intelligenz bewußtlos produziert und was daher als gegeben erscheint.
-    — Jenaer Schriften, Werke 2, S. 70
   On the presupposition that a man is only guilty if alternatives are open to him and he decides arbitrarily on what he does, the Greek plastic figures are innocent: they act out of this character of theirs, on this ‘pathos’, because this character, this ‘pathos’ is precisely what they are: their act is not preceded by either hesitation or choice.
     — Aesthetics (tr. Knox)
     DE: Gilt die Vorstellung, der Mensch sei schuldig nur in dem Falle, daß ihm eine Wahl offenstand und er sich mit Willkür zu dem entschloß, was er ausführt, so sind die alten plastischen Figuren unschuldig; sie handeln aus diesem Charakter, diesem Pathos, weil sie gerade dieser Charakter, dieses Pathos sind; da ist keine Unentschlossenheit und keine Wahl.

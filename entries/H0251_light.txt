@@ -5,12 +5,12 @@ Gloss: Pure radiance; matter as sheer self-display, which reveals other things.
 HGloss: The existent universal self of matter, pure identity with itself, manifestation that is its own showing; light makes visible.
 
 N:
-  light; radiance, brightness, brilliance, luminosity, luminance, illumination, lustre, gleam, glow, glare, glitter, shine, sheen, effulgence, refulgence, splendour, lambency, incandescence, luminescence, phosphorescence; ray, beam, shaft, sunbeam, moonbeam; daylight, sunlight, sunshine, dawn, daybreak; photon; ether, luminiferous ether
+  light; radiance, brightness, brilliance, luminosity, luminance, illumination, lustre, gleam, glow, glare, glitter, shine, sheen, effulgence, refulgence, splendour, lambency, incandescence, luminescence, phosphorescence; ray, beam, shaft, sunbeam, moonbeam; daylight, sunlight &c H0285, sunshine, dawn, daybreak; photon; ether, luminiferous ether
   luster, reflexion [Brit.], reflection, gloss, tinsel, spangle, brilliancy, splendor, fulgor†, fulgidity†, dazzlement†, resplendence, transplendency†, luminousness, lucidity, renitency†, nitency†, radiation, irradiation, clinquant†
   stream, streak, pencil
-  day, light of day, light of heaven, moonlight, starlight, sunlight &c H0285, broad daylight, noontide light, noontide, noonday, noonday sun, moonglade†
+  day, light of day, light of heaven, moonlight, starlight, broad daylight, noontide light, noontide, noonday, noonday sun, moonglade†
   glimmering, glint, play of light, flood of light, lambent flame, sciolism†
-  aurora, dusk, twilight, shades of evening, crepuscule, cockshut time, break of day
+  aurora, dusk, twilight, shades of evening, crepuscule†, cockshut time, break of day
   darkness, absence of light, blackness &c H0285, obscurity, gloom, murk, infestivity†
   Cimmerian darkness†, Stygian darkness, Egyptian darkness, night, midnight, dead of night, witching hour of night, witching time of night, blind man's holiday, darkness visible, darkness that can be felt, palpable obscure, the jaws of darkness, sablevested night [Milton]
   shade, shadow, umbra, penumbra, sciagraphy
@@ -30,8 +30,8 @@ N:
 
 V:
   shine, beam, glow, gleam, glitter, glisten, glimmer, shimmer, sparkle, twinkle, flash, radiate, irradiate, illuminate, illumine, light up, lighten, brighten, dawn
-  glister, flare, flare up, scintillate, coruscate, blaze, be bright, reflect light, daze, dazzle, bedazzle, shoot out beams, fulgurate
-  enlighten, levin, shine upon, give out a light, hang out a light, cast light upon, cast light in, throw light upon, throw light in, shed light upon, shed luster upon, illume, relume†, strike a light, kindle &c H0275, undeceive†
+  glister†, flare, flare up, scintillate, coruscate, blaze, be bright, reflect light, daze, dazzle, bedazzle, shoot out beams, fulgurate
+  enlighten, levin†, shine upon, give out a light, hang out a light, cast light upon, cast light in, throw light upon, throw light in, shed light upon, shed luster upon, illume†, relume†, strike a light, kindle &c H0275, undeceive†
   be dim, grow dim, flicker, loom, lower, fade, pale, pale its ineffectual fire [Hamlet]
   be dark
   darken, obscure, dim, tone down, overcast, overshadow, obfuscate, offuscate†, obumbrate, adumbrate, cast into the shade becloud, bedim†, bedarken†, cast a shade, throw a shade, spread a shade, cast a gloom, throw a shadow, spread a shadow, cast gloom, throw gloom, spread gloom, infuscate†, smutch†, nigrescent†
@@ -96,7 +96,6 @@ Texts:
     §319
   Aesthetics
   The Science of Logic
-  The Difference Between Fichte's and Schelling's System of Philosophy
   The Philosophy of Mind
     §401
   The Philosophy of History
@@ -118,10 +117,6 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Über diese scharfsinnige Reflexion kann in diesem Felde von empirischen Gegenständen empirisch bemerkt werden, daß die Finsternis sich im Lichte allerdings wirksam zeigt, indem sie dasselbe zur Farbe bestimmt und ihm selbst dadurch erst Sichtbarkeit erteilt, indem, wie früher gesagt, im reinen Lichte ebensowenig gesehen wird als in der reinen Finsternis.
     — Wissenschaft der Logik I, Werke 5, S. 107
-  The Absolute is the night, and the light is younger than it; and the distinction between them, like the emergence of the light out of the night, is an absolute difference—the nothing is the first out of which all being, all the manifoldness of the finite has emerged.
-    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
-    DE: Das Absolute ist die Nacht, und das Licht jünger als sie, und der Unterschied beider, sowie das Heraustreten des Lichts aus der Nacht, eine absolute Differenz, - das Nichts das Erste, woraus alles Sein, alle Mannigfaltigkeit des Endlichen hervorgegangen ist.
-    — Jenaer Schriften, Werke 2, S. 28
   Das Licht ist aber die einfache Beziehung auf sich; das in sich selbst allgemeine Licht ist zugleich als Subjekt, in der Sonne.
     — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 133
   Das Licht ist als das sich selbst gleiche Insichsein das Prinzip der Individualisierung und Besonderung der Materie.

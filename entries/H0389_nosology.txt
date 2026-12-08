@@ -5,7 +5,7 @@ Gloss: The study and classification of diseases.
 HGloss: Disease as the disproportion of the organism's being and its self, when one system sets itself up apart from the whole. Hegel sorts diseases by where they start: in the elements, in a particular system, or in the mind; fever is the stage where the whole organism takes up the struggle.
 
 N:
-  nosology; pathology, aetiology, etiology, diagnosis, diagnostics, symptomatology, semiotics of disease, classification of diseases, epidemiology, disease, illness, sickness, malady, complaint, disorder, syndrome, condition, affliction, fever, inflammation, nosology
+  nosology; pathology, aetiology, etiology, diagnosis, diagnostics, symptomatology, semiotics of disease, classification of diseases, epidemiology, disease, illness, sickness, malady, complaint, disorder, syndrome, condition, affliction, fever, inflammation
   all the ills that flesh is heir to [Hamlet], morbidity, morbosity†, infirmity, ailment, indisposition, distemper, distemperature†
   taint, pollution, sepsis, septicity†, infestation, tainture†
   temperature, calenture†
@@ -16,7 +16,7 @@ N:
   bane, curse, evil &c H0732, hurtfulness† &c H0732, painfulness &c H0672, scourge &c H0717, white elephant, peccancy
   sting, fang, thorn, tang, bramble, brier, nettle
   poison, toxin, teratogen, leaven, virus venom, arsenic, antimony, tartar emetic, strychnine, nicotine, azote, sewer gas, pest
-  Albany hemp†, arsenious oxide, arsenious acid, bichloride of mercury, carbonic acid, carbonic gas, choke damp, corrosive sublimate, fire damp, hydrocyanic acid, cyanide, Prussic acid, hydrogen cyanide, marsh gas, ratsbane†
+  Albany hemp†, arsenious oxide, arsenious acid, bichloride of mercury, carbonic acid, carbonic gas, choke damp, corrosive sublimate†, fire damp, hydrocyanic acid, cyanide, Prussic acid†, hydrogen cyanide, marsh gas, ratsbane†
   hemlock, hellebore, nightshade, belladonna, henbane, aconite, banewort†, bhang, ganja, hashish, Upas tree
   Toxline (online)
   rust, worm, helminth [Med.], moth, moth and rust, fungus, mildew, dry rot, canker, cankerworm, cancer, torpedo, viper &c H0732, demon &c H1164, rubigo†
@@ -41,7 +41,7 @@ Adj:
   ill of, taken ill, seized with, indisposed, unwell, squeamish, poorly, seedy, affected with illness, afflicted with illness, laid up, confined, bedridden, invalided, in hospital, on the sick list, out of health, out of sorts, under the weather [U.S.], valetudinary†
   infectious, catching, taking, epizootic
   morbific†, zymotic†, morbiferous†
-  tainted, vitiated, peccant, contaminated, poisoned, tabid, mangy, leprous, cankered, rotten, rotten to the core, rotten at the core, withered, luetic†, rachitic, syntectic†, syntectical†, tabetic†, marcid†
+  tainted, vitiated, peccant†, contaminated, poisoned, tabid, mangy, leprous, cankered, rotten, rotten to the core, rotten at the core, withered, luetic†, rachitic, syntectic†, syntectical†, tabetic†, marcid†
   unsound, unhealthy, sickly, morbose†, healthless†, infirm, chlorotic [Med.], unbraced
   baneful &c H0732, poisonous, scathful†
   Contingent Subservience

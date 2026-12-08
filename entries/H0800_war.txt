@@ -7,14 +7,14 @@ HGloss: War, in which the ideality of the particular is shown, and the ethical h
 N:
   war; warfare, hostilities, armed conflict, combat, battle, campaign, the ethical health of nations
   fighting, arms, the sword, Mars, Bellona, grim visaged war, bloodshed
-  conflict, skirmish, rencounter†, encounter, rencontre, collision, affair, brush, battle royal, action, engagement, joust, tournament, tilt, tilting [Mediev.], tournay, list, pitched battle, ruckus
+  conflict, skirmish, rencounter†, encounter, rencontre†, collision, affair, brush, battle royal, action, engagement, joust, tournament, tilt, tilting [Mediev.], tournay, list, pitched battle, ruckus
   battle array, crusade, expedition, operations, mobilization, state of siege, battlefield, theater of operations, warpath
   tug of war &c H0520, service, campaigning, active service, tented field, fire cross, trumpet, clarion, bugle, pibroch, slogan, war-cry, war-whoop, battle cry, beat of drum, rappel, tom-tom, calumet of war, word of command, password, watchword, angelus, sacring bell
   combatant
   camouflage, mimicry, hiding place, secret place, secret drawer, recess, hold, holes and corners, closet, crypt, adytum, abditory†, oubliette, retrocession, retrograduation†, reculade†, almshouse
   ambush, ambuscade, stalking horse, lurking hole, lurking place, secret path, back stairs, retreat &c H0778
   screen, cover, shade, blinker, veil, curtain, blind, cloak, cloud
-  mask, visor, vizor, disguise, masquerade dress, domino, steganography, disguisement†
+  mask, visor, vizor†, disguise, masquerade dress, domino, steganography, disguisement†
   pitfall &c H0142, trap &c H0710
   opponent, antagonist, adversary, adverse party, opposition, enemy &c H0537, the other side
   oppositionist, obstructive, brawler, wrangler, brangler†, disputant, filibuster [U.S.], obstructionist
@@ -31,20 +31,20 @@ N:
   armed strife, belligerency, the ethical moment of war, the state of war
   grunt [Slang], squaddie [Brit.], GI [U.S.], doughboy, Tommy, dogface, jarhead, leatherneck, boots on the ground, firefight, SNAFU [Slang], FUBAR [Slang], clusterfuck [Vulg.], collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
   bombing, gilbert, attacker, barrage, shelling, bloodbath
-  allies, enemy, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet [Coll.], strategics, castrametation†, legist†
+  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet [Coll.], strategics, castrametation†, legist†
   embedded journalist, embedded reporter, embed
   belligerence, bellicosity
   tank, bomber, destroyer, corvette, warship, battleship, panzer, interceptor, dreadnought, military vehicle, military plane, army tank, combat ship, war vessel, weapons carrier, personnel carrier, troop transport, troop carrier, armored combat vehicle, landing craft, half track, scout car
 
 V:
   war, wage war, fight, battle, combat, campaign, mobilize, take up arms, scrap, tussle
-  arm, raise troops, mobilize troops, raise up in arms, take up the cudgels &c H0520, fly to arms, appeal to arms, fly to the sword, draw the sword, unsheathe the sword, dig up the hatchet, dig up the tomahawk, go to war, let slip the dogs of war, cry havoc, kindle the torch of war, light the torch of war, raise one's banner, raise the fire cross, hoist the black flag, throw away, fling away the scabbard, enroll, enlist, take the field, take the law into one's own hands, do battle, give battle, join battle, engage in battle, go to battle, flesh one's sword, set to, fall to, engage, measure swords with, draw the trigger, cross swords, come to blows, come to close quarters, contend &c H0520, battle with, break a lance with
+  arm, raise troops, mobilize troops, raise up in arms, take up the cudgels &c H0520, fly to arms, appeal to arms, fly to the sword, draw the sword, unsheathe the sword, dig up the hatchet, dig up the tomahawk, go to war, let slip the dogs of war, cry havoc†, kindle the torch of war, light the torch of war, raise one's banner, raise the fire cross, hoist the black flag, throw away, fling away the scabbard, enroll, enlist, take the field, take the law into one's own hands, do battle, give battle, join battle, engage in battle, go to battle, flesh one's sword, set to, fall to, engage, measure swords with, draw the trigger, cross swords, come to blows, come to close quarters, contend &c H0520, battle with, break a lance with
   serve, see service, be on service, be on active service, wield the sword, shoulder a musket, smell powder, be under fire, spill blood, imbrue the hands in blood, on the warpath
   carry on war, carry on hostilities, keep the field, fight the good fight, fight it out, fight like devils, fight one's way, fight hand to hand, sell one's life dearly, pay the ferryman's fee
   blend in, blend into the background
   lie in ambush &c H0662, lie in wait for, lurk, set a trap for &c H0710
   invade, set upon, fall upon, enter the lists
-  assume the offensive, take the offensive, be the aggressor, become the aggressor, strike the first blow, draw first blood, throw the first stone at, lift a hand against, draw the sword against, take up the cudgels, advance against, march against, march upon, harry, come on, show fight
+  assume the offensive, take the offensive, be the aggressor, become the aggressor, strike the first blow, draw first blood, throw the first stone at, lift a hand against, draw the sword against, advance against, march against, march upon, harry, come on, show fight
   strike at, poke at, thrust at, aim a blow at, deal a blow at, give one a blow, fetch one a blow, fetch one a kick, give one a kick, have a cut at, have a shot at, take a cut at, take a shot at, have a fling at, have a shy at, be down upon, pounce upon, fall foul of, pitch into, launch out against, bait, slap on the face, make a thrust at, make a pass at, make a set at, make a dead set at, bear down upon, clapperclaw†
   close with, bring to bay
   ride full tilt against, attack tooth and nail, go at hammer and tongs
@@ -61,8 +61,8 @@ V:
 Adj:
   warlike, martial, bellicose, belligerent, military, hostile
   unpacific†, unpeaceful†, combative, armigerous†, militant, soldier-like, soldierly
-  competitive, rival, contentious, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†, exceptious†
-  contending, contentious &c H0520, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled, mural
+  competitive, rival, contentious &c H0520, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†, exceptious†
+  contending, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled, mural
   camouflaged, hidden, concealed, delitescent†
   attacking, aggressive, offensive, obsidional†
   scrappy
@@ -121,7 +121,6 @@ Texts:
     §324
     §338 Zusatz
   Aesthetics
-  The Philosophical Propaedeutic
   The Phenomenology of Spirit
     ¶474
   Early Writings
@@ -136,10 +135,6 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Im Kriege nämlich bleibt die Tapferkeit das Hauptinteresse, und die Tapferkeit ist ein Seelenzustand und eine Tätigkeit, die sich weder für den lyrischen Ausdruck noch für das dramatische Handeln …
     — Vorlesungen über die Ästhetik III, Werke 15, S. 350
-  In a Hereditary Monarchy conflicts and civil wars, such as are liable to happen in an elective kingdom when a change of the occupancy of the throne takes place, vanish because the ambition of powerful individuals cannot, in that case, lead them to aspire to the throne.
-    — The Philosophical Propaedeutic (tr. Miller)
-    DE: In einer Erbmonarchie fallen die Streitigkeiten und bürgerlichen Kriege weg, die in einem Wahlreich bei einer Thronveränderung stattfinden können, weil der Ehrgeiz mächtiger Individuen sich keine Hoffnung zum Thron machen kann.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 250
   Die neueren Kriege werden daher menschlich geführt, und die Person ist nicht in Haß der Person gegenüber.
     — Grundlinien der Philosophie des Rechts, §338 Zusatz, Werke 7, S. 502
   Krieg, oder was es sonst ist, hat dies gerade darum zu entscheiden, weil beide sich widersprechenden Rechte gleich wahr sind, also ein Drittes - und dies ist der Krieg - sie ungleich machen muß, damit sie vereinigt werden können, was dadurch geschieht, daß eins dem andern weicht.

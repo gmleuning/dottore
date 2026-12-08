@@ -5,18 +5,18 @@ Gloss: The relation in which an effect acts back upon its cause.
 HGloss: The effect reacting on the cause, so that each passive substance becomes active; the cause is effect of its own effect.
 
 N:
-  action and reaction; reaction, counteraction, counterforce, recoil, rebound, kickback, backlash, blowback, repercussion, reverberation, feedback, response, retaliation, retort, riposte, counterstroke, counterblow; reflux; Newton's third law; boomerang; reactance, resistance, surrejoinder†, surrebutter†
-  retroaction, revulsion, bounce, ricochet, recalcitration†, kick, springing back, elasticity &c H0273, reflection, reflexion [Brit.], reflex, reverberation &c H0274, rebuff, repulse
-  opposition, contrariety &c H0102, antagonism, polarity, clashing, collision, interference, inhibition, renitency, friction, retroaction &c H0242, counterblast, neutralization &c H0697, check &c H0026
+  action and reaction; reaction, counteraction, counterforce, recoil, rebound, kickback, backlash, blowback, repercussion, reverberation &c H0274, feedback, response, retaliation, retort, riposte, counterstroke, counterblow; reflux; Newton's third law; boomerang; reactance, resistance, surrejoinder†, surrebutter†
+  retroaction &c H0242, revulsion, bounce, ricochet, recalcitration†, kick, springing back, elasticity &c H0273, reflection, reflexion [Brit.], reflex, rebuff, repulse
+  opposition, contrariety &c H0102, antagonism, polarity, clashing, collision, interference, inhibition, renitency, friction, counterblast, neutralization &c H0697, check &c H0026
   opposites, yang and yin, yang-yin &c H0102
   compensation, measure for measure
   counter-effect
   comeback
 
 V:
-  react, counteract, respond, retaliate, recoil, rebound, kick back, backfire, boomerang, rebound upon, come back to, strike back, push back, return
+  react &c H0242, counteract, respond, retaliate, recoil, rebound, kick back, backfire, boomerang, rebound upon, come back to, strike back, push back, return
   spring back, fly back, bounce back, bound back, reverberate, repercuss†, recalcitrate†
-  run counter, clash, cross, interfere with, conflict with, contravene, jostle, go against, run against, beat against, militate against, stultify, antagonize, block, oppose &c H0520, traverse, withstand &c H0800, hinder &c H0026, repress &c H0712, react &c H0242
+  run counter, clash, cross, interfere with, conflict with, contravene, jostle, go against, run against, beat against, militate against, stultify, antagonize, block, oppose &c H0520, traverse, withstand &c H0800, hinder &c H0026, repress &c H0712
   pay back, reciprocate &c H0151, turn the tables upon
   answer, echo
   act back
@@ -47,11 +47,8 @@ Def: Action and reaction arise because causality presupposes an other on which t
 Texts:
   The Science of Logic
     The Doctrine of Essence › Actuality › The absolute relation › The relation of causality › Action and reaction
-  Aesthetics
   The Encyclopaedia Logic
     §156
-  The Phenomenology of Spirit
-    ¶270
 Citations:
   Causality is a presupposing activity. The cause is conditioned; it is a negative reference to itself as a presupposed, as an external other which in itself, but only in itself, is causality itself.
     — The Science of Logic, The relation of causality › Action and reaction (tr. di Giovanni)
@@ -61,15 +58,7 @@ Citations:
     — The Science of Logic, The relation of causality › Action and reaction (tr. di Giovanni)
     DE: Diese Ursache wirkt nun; denn sie ist die negative Macht auf sich selbst; zugleich ist sie ihr Vorausgesetztes; so wirkt sie auf sich als auf ein Anderes, auf die passive Substanz.
     — Wissenschaft der Logik II, Werke 6, S. 235
-  Now the presentation of the action, as in itself a total movement of action, reaction, and resolution of their struggle, belongs especially to poetry, for it is given to the other arts to seize only one feature in the course of the action and its occurrence.
-    — Aesthetics (tr. Knox)
-    DE: Die Darstellung nun der Handlung als einer in sich totalen Bewegung von Aktion, Reaktion und Lösung ihres Kampfs gehört vorzüglich der Poesie an, denn den übrigen Künsten ist es nur vergönnt, ein Moment im Verlaufe der Handlung und ihres Sichbegebens festzuhalten.
-    — Vorlesungen über die Ästhetik I, Werke 13, S. 284
   In the originality there is posited an effect, i. e., the originality is sublated; the action of a cause becomes reaction, and so on.
     — Encyclopedia §156 (tr. Geraets, Suchting and Harris)
     DE: In die Ursprünglichkeit wird eine Wirkung gesetzt, di h. die Ursprünglichkeit wird aufgehoben; die Aktion einer Ursache wird zur Reaktion usf.
     — Enzyklopädie I: Die Wissenschaft der Logik, §156, Werke 8, S. 301
-  Reflection within action or reaction, and action or reaction within reflection is precisely the unity that constitutes the organic, a unity which is synonymous with organic reproduction.
-    — The Phenomenology of Spirit ¶270 (tr. Pinkard)
-    DE: Die Reflexion in der Aktion oder Reaktion und die Aktion oder Reaktion in der Reflexion ist gerade dies, dessen Einheit das Organische ausmacht, eine Einheit, welche mit der organischen Reproduktion gleichbedeutend ist.
-    — Phänomenologie des Geistes, Werke 3, S. 206

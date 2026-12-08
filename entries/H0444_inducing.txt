@@ -11,7 +11,7 @@ N:
 V:
   induce, mesmerize, hypnotize, entrance, spellbind, bewitch, put under
   charm, enchant, magnetize, fascinate &c H0678
-  captivate, fascinate, enrapture
+  captivate, enrapture
   bring on, produce, put to sleep
 
 Adj:
@@ -35,7 +35,6 @@ Def: Inducing is the intentional evoking of the magnetic state, animal magnetism
 Texts:
   The Philosophy of Mind
     §406
-  Lectures on the Philosophy of Religion
 Citations:
   Now just as the spontaneously arising magnetic state ends up as dependence on an alien power, so, conversely, an external power can also form the starting-point and—by catching hold of me at the separation, present in itself within me, between my feeling life and my thinking consciousness—bring this rupture within me into existence, and so the magnetic state can be produced artificially.
     — Encyclopedia §406, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -45,5 +44,3 @@ Citations:
     — Encyclopedia §406, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Was hier notwendig stattfinden muß, das ist nur das Selbständigwerden der empfindenden Seele, die Trennung derselben von dem vermittelten, verständigen Bewußtsein.
     — Enzyklopädie III: Die Philosophie des Geistes, §406 Zusatz, Werke 10, S. 154
-  Dies Hervorbringen dessen, was an sich ist, ist das Setzen des Begriffs in die Existenz.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 261

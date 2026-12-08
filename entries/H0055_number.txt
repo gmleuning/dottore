@@ -20,7 +20,7 @@ N:
   quadrisection, quadripartition†, quartering, fourth, quart, quartern†, farthing, fourthing, quadrant, graphometer†
   five, quint, quincux†, six, half-a- dozen, half dozen, seven, eight, nine, three times three, dicker, ten, decade, eleven, twelve, dozen, thirteen, long dozen, baker's dozen, quintuplet, twenty, twenty-four, four and twenty, two dozen, twenty-five, five and twenty, quarter of a hundred, forty, two score, fifty, half a hundred, sixty, three score, seventy, three score and ten, eighty, four score, ninety, fourscore and ten, sestiad†
   hundred, centenary, hecatomb, century, hundredweight, cwt, one hundred and forty-four, gross
-  thousand, chiliad, millennium, thousand years, grand [Coll.], myriad, ten thousand, ten thousand years, lac, one hundred thousand, plum, million, thousand million, milliard, billion, trillion, Atlantis, Arabian nights†
+  thousand, chiliad, millennium, thousand years, grand [Coll.], myriad, ten thousand, ten thousand years, lac, one hundred thousand, plum, million, thousand million, milliard†, billion, trillion, Atlantis, Arabian nights†
   division by five, quinquesection, decimation
   amount and unit
   trio, trinity, figuring, threesome, Triality†, ternion†, septett†, bourdon, morceau, terzetto†
@@ -63,13 +63,13 @@ Adj:
   quinary, quintuple, fifth, senary†, sextuple, sixth, seventh, septuple, octuple, eighth, ninefold, ninth, tenfold, denary†, decuple†, eleventh, duodenary, duodenal, in one's 'teens, thirteenth
   vicesimal†, vigesimal, twentieth, twenty-fourth, vicenary†, vicennial†
   centuple†, centuplicate†, centennial, centurial†, secular, hundredth, thousandth
-  quinquefid, quinquelateral, quinquepartite, quinqevalent, pentavalent, quinquarticular†, octifid†, tenth, tithe, duodecimal, twelfth, sexagesimal, sexagenary†, centesimal, millesimal
+  quinquefid, quinquelateral, quinquepartite, quinqevalent, pentavalent, quinquarticular†, octifid†, tenth, tithe†, duodecimal, twelfth, sexagesimal, sexagenary†, centesimal, millesimal
   multilateral
 
 Adv:
   numerically, by numbers, by the numbers, in figures, one by one, by tale†
   in addition, more, plus, extra, and, also, likewise, too, furthermore, further, item, and also, and eke, else, besides, to boot, et cetera, and so on, and so forth, into the bargain, over and above, moreover
-  with, withal, including, inclusive, as well as, not to mention, let alone, together with, along with, coupled with, in conjunction with, conjointly, jointly &c H0269
+  with, withal†, including, inclusive, as well as, not to mention, let alone, together with, along with, coupled with, in conjunction with, conjointly, jointly &c H0269
   in deduction, less, short of, minus, without, except, except for, excepting, with the exception of, barring, save, exclusive of, save and except, with a reservation, not counting, if one doesn't count
   twice, once more, over again, as much again, twofold
   secondly, in the second place, again

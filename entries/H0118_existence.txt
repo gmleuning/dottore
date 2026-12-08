@@ -6,26 +6,24 @@ HGloss: The immediacy of being restored by the sublation of mediation: being tha
 
 N:
   existence; ex-istence, standing forth, emergence from ground; actual existence, concrete existence, real existence, being in the world, worldly existence, actuality &c H0136; the existent, existing things, entities, the furniture of the world
-  reality, actuality, positiveness, fact, matter of fact, sober reality, truth &c H0214
+  reality, positiveness, fact, matter of fact, sober reality, truth &c H0214
   grounded being, the emerged
   extancy†
   secondness [Peirce]
 
 V:
-  exist, be, subsist, obtain, live, stand forth, issue, emerge, come forth
+  exist, be, subsist &c H0004, obtain, live, stand forth, issue, emerge, come forth &c H0418
   have being, breathe, stand, be the case, occur &c H0116, have place, prevail, find oneself, pass the time, vegetate
   come into existence, come to pass
   persist, endure, abide
   emanate, come out of
-  subsist &c H0004
-  arise &c H0009, come forth &c H0418
+  arise &c H0009
 
 Adj:
-  existent, existing, extant, actual, real, concrete, worldly, factual, live, living
+  existent, existing, extant, actual &c H0004, real, concrete, worldly, factual, live, living
   under the sun, afloat, afoot, on foot, current, prevalent, undestroyed
   present
   positive, absolute, true &c H0214, substantial, substantive, self-existing, self-existent, essential
-  actual &c H0004
   grounded
 
 Adv:

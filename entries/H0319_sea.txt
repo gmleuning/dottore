@@ -16,7 +16,7 @@ N:
   man of war &c H0801, transport, tender, storeship†, merchant ship, merchantman, packet, liner, whaler, slaver, collier, coaster, lighter, fishing boat, pilot boat, trawler, hulk, yacht, baggala†, floating hotel, floating palace, ocean greyhound
   bark, barque, brig, snow, hermaphrodite brig, brigantine, barkantine†, schooner, topsail schooner, for and aft schooner, three masted schooner, sloop, cutter, corvette, clipper, foist, yawl, dandy, ketch, smack, lugger, barge, hoy, cat, buss, sailer, sailing vessel, windjammer, steamer, steamboat, steamship, ocean liner, cruiseship, ship of the line, mail steamer, paddle steamer, screw steamer, tug, line of steamers, deosculation†
   destroyer, cruiser, frigate, landing ship, LST, aircraft carrier, carrier, flattop [Coll.], nuclear powered carrier, submarine, submersible, atomic submarine
-  boat, pinnace, launch, life boat, long boat, jolly boat, bum boat, fly boat, cock boat, ferry boat, canal boat, swamp boat, ark, bully, battery, bateau [Can.], broadhorn†, dory, droger†, drogher, dugout, durham boat, flatboat, galiot†, shallop, gig, funny, skiff, dingy, scow, cockleshell, wherry, coble, punt, cog, kedge, lerret†, eight oar, four oar, pair oar, randan†, outrigger, float, raft, pontoon, prame†, iceboat, ice canoe, ice yacht
+  boat, pinnace, launch, life boat, long boat, jolly boat, bum boat, fly boat, cock boat, ferry boat, canal boat, swamp boat, ark, bully, battery, bateau [Can.], broadhorn†, dory, droger†, drogher, dugout, durham boat, flatboat, galiot†, shallop†, gig, funny, skiff, dingy, scow, cockleshell, wherry, coble, punt, cog, kedge, lerret†, eight oar, four oar, pair oar, randan†, outrigger, float, raft, pontoon, prame†, iceboat, ice canoe, ice yacht
   catamaran, hydroplane, hovercraft, coracle, gondola, carvel, caravel, felucca, caique, canoe, birch bark canoe, dugout canoe, galley, galleyfoist†, bilander†, dogger, hooker, howker†, argosy, carack†, galliass†, galleon, polacca, polacre†, tartane†, junk, lorcha†, praam†, proa, prahu†, saick†, sampan, xebec, dhow, dahabeah†, nuggah†, kayak, keel boat [U.S.], log canoe, pirogue, quadrireme†, trireme, stern-wheeler [U.S.], wanigan†, wangan [U.S.], wharf boat, tierce, triennium, trigon, trionym†, triplopia†, triseme†, triskele, trisula†
   ferry
   lifeboat, shipwreck, freighter, sailboat, outboard, dinghy, icebreaker, houseboat
@@ -30,7 +30,7 @@ V:
 
 Adj:
   marine, maritime, oceanic, pelagic, thalassic, nautical, naval, seagoing, abyssal, briny, salt, aerostatic, grallatory†
-  pelagian, hydrographic, bathybic†, cotidal†
+  pelagian†, hydrographic, bathybic†, cotidal†
   seafaring, navigable
   saline, brackish
 
@@ -59,8 +59,6 @@ Def: The sea is the neutral earth, whose composite movement of ebb and flow foll
 Texts:
   The Philosophy of Nature
     §341
-  The Philosophy of Right
-    §246
 Citations:
   But the neutral earth, the sea, is equally the movement of ebb and flow, a composite movement resulting from the changing positions of sun and moon and from the shape of the earth.
     — Encyclopedia §341, Addition (tr. Miller)
@@ -70,10 +68,6 @@ Citations:
     — Encyclopedia §341, Addition (tr. Miller)
     DE: Das Meer enthält insofern die Lebendigkeit immanenter in ihm selbst als das Land, als seine Flüssigkeit der Punktualisierung der Lebendigkeit zum Lebendigen nicht zugibt …
     — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 365
-  Just as the earth, the firm and solid grou7ld, is a pre condition of the principle of family life, so is the sea the natural element for industry, whose relations,vith the external world it enlivens.
-    — The Philosophy of Right §246 (tr. Nisbet)
-    DE: Wie für das Prinzip des Familienlebens die Erde, fester Grund und Boden, Bedingung ist, so ist für die Industrie das nach außen sie belebende natürliche Element das Meer.
-    — Grundlinien der Philosophie des Rechts, §246, Werke 7, S. 391
   The sea itself is this higher vitality (Lebendigkeit) than the air; it is the subject of bitterness and neutrality and dissolution-a living process which is always on the point of breaking forth into life but again perpetually falls back into water because this contains all the moments of that process: the point of the subject, neutrality, and the dissolution of this subject into neutrality.
     — Encyclopedia §341, Addition (tr. Miller)
     DE: Das Meer selbst ist diese höhere Lebendigkeit als die Luft, das Subjekt der Bitterkeit und Neutralität und Auflösung, - ein lebendiger Prozeß, der immer auf dem Sprunge steht, in Leben auszubrechen, das aber immer wieder ins Wasser zurückfällt, weil dieses alle Momente jenes Prozesses enthält: den Punkt des Subjekts, die Neutralität und die Auflösung jenes Subjekts in diese.

@@ -6,7 +6,7 @@ HGloss: The body's specific individuality as a dissolving into water, its neutra
 
 N:
   taste; savour, flavour, relish, tang, smack, zest, piquancy, sapidity, palate, sweet, sour, salt, bitter, umami, astringency; specific water, dissolution into water
-  flavor, gust, gusto, gout, sapor, aftertaste
+  flavor, gust, gusto, gout, sapor†, aftertaste
   condiment, seasoning, sauce, appetizer
   bitterness, acridness†, caustic, alkali, gall, wormwood, bitters, astringent bitters, heartburning†, mordacity†
   Angostura, aromatic bitters
@@ -33,7 +33,7 @@ V:
   savor, smatch†, twang, tickle the palate
   spice up
   render palatable
-  relish, like, smack the lips
+  like, smack the lips
   be unpalatable, sicken, disgust, nauseate, pall, turn the stomach, appal, wamble†
   be sweet
   render sweet, sweeten, edulcorate†, dulcorate†, dulcify, mull
@@ -47,7 +47,7 @@ Adj:
   saline, brackish, briny, salty as brine, salty as a herring, salty as Lot's wife
   pungent, strong, high-, full-flavored, high-tasted, high-seasoned, sharp, stinging, rough, racy, biting, mordant, spicy, seasoned, hot, hot as pepper, peppery, vellicating†, escharotic†, meracious†, acrid, acrimonious, unsavory
   bland, void of taste, tasteless, gustless, savorless, ingustible†, mawkish, milk and water, weak, stale, flat, vapid, fade, wishy-washy, mild, untasted†, finikin†, fingle-fangle†
-  bitterish, acerb, acerbic
+  bitterish, acerb†, acerbic
   unpalatable, unsweetened, unsweet, ill-flavored, bitter as gall
   offensive, repulsive, nasty, sickening, nauseous, loathsome, fulsome, unpleasant &c H0672, loathful†
   saccharine, sacchariferous†, dulcet, candied, honied†, lush, nectarious†, melliferous†, sweetened

@@ -5,7 +5,7 @@ Gloss: The virtues of shared life: love, friendship, valour, honour, fame.
 HGloss: The virtues in which universal self-consciousness appears: love, friendship, valour, honour and fame.
 
 N:
-  the virtues; love, friendship, valour, honour, fame; virtues of shared life, social virtues, civic virtues; love; friendship; valour, courage, bravery; honour; fame, glory, renown
+  the virtues; love, friendship, valour, honour, fame; virtues of shared life, social virtues, civic virtues; courage, bravery; glory, renown
   distinction, mark, name, figure, repute, reputation, good repute, high repute, note, notability, notoriety, eclat, the bubble reputation, vogue, celebrity, famousness, popularity, approbation &c H0535, credit, prestige, talk of the town, name to conjure with
   valor, resoluteness, boldness, spirit, daring, gallantry, intrepidity, contempt of danger, defiance of danger, derring-do, audacity, rashness &c H0677, dash, defiance &c H0520, confidence, self-reliance
   good nature, good feeling, good wishes, kindness, kindliness, loving-kindness, benignity, brotherly love, charity, humanity, fellow-feeling, sympathy, goodness of heart, warmth of heart, bonhomie, kind-heartedness, amiability, milk of human kindness, tenderness
@@ -27,8 +27,8 @@ N:
   champain, point champain†
 
 V:
-  love, befriend, dare, honour, glorify
-  be friendly, be friends, be acquainted with, know, have the ear of, keep company with, hold communication with, have dealings with, sympathize with, have a leaning to, bear good will &c H0728, make much of, befriend &c H0788, introduce to
+  love, befriend &c H0788, dare, honour, glorify
+  be friendly, be friends, be acquainted with, know, have the ear of, keep company with, hold communication with, have dealings with, sympathize with, have a leaning to, bear good will &c H0728, make much of, introduce to
   give honor to, do honor to, pay honor to, render honor to, accredit, pay regard to, dignify, sing praises to &c H0535, exalt, aggrandize, elevate
   excel
   dispeople†, unpeople†
@@ -39,7 +39,7 @@ Adj:
   fond of, taken with, struck with, smitten, bitten, attached to, wedded to, enamored, charmed, in love, love-sick, over head and ears in love, head over heels in love
   illustrious, splendid, brilliant, radiant, bright &c H0251, full-blown, honorific
   affectionate, tender, sweet upon, sympathetic, amorous, amatory, fond, erotic, uxorious, ardent, passionate, rapturous, devoted, motherly
-  amicable, amical, well-affected, unhostile†, neighborly, brotherly, fraternal, harmonious, hearty, cordial, warm- hearted
+  amicable, amical†, well-affected, unhostile†, neighborly, brotherly, fraternal, harmonious, hearty, cordial, warm- hearted
   excellent, worthy
   noted, struck, matured
   unmourned, unendeared†

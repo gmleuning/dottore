@@ -7,7 +7,7 @@ HGloss: The world court, the development of the consciousness of freedom, in whi
 N:
   world history; universal history, history of the world, the world-court, the progress of freedom, the cunning of reason, world-historical individuals, the march of history, the philosophy of history
   progression, progressiveness, advancement, ongoing, flood, tide, headway, march &c H0238, rise
-  improvement, amelioration, melioration, betterment, mend, amendment, emendation, mending, ascent &c H0238, promotion, preferment, elevation &c H0238, cultivation, civilization, culture, march of intellect, menticulture†, race-culture, eugenics
+  improvement, amelioration, melioration†, betterment, mend, amendment, emendation, mending, ascent &c H0238, promotion, preferment, elevation &c H0238, cultivation, civilization, culture, march of intellect, menticulture†, race-culture, eugenics
   the world's court of judgment, the march of the world-spirit, theodicy
   historiography
   perfectibility [Rousseau]
@@ -15,10 +15,10 @@ N:
   historical materialism, materialist conception of history, base and superstructure, mode of production, forces of production, relations of production
 
 V:
-  progress, unfold, advance, march, judge
+  progress, unfold, advance &c H0238, march, judge
   proceed, gain ground, forge ahead
   promote, cultivate, forward, enhance, bring forward, bring on, foster &c H0788, invigorate &c H0339
-  advance &c H0238, ascend &c H0238, increase &c H0060
+  ascend &c H0238, increase &c H0060
   emancipate
   encourage
 

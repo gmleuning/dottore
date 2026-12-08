@@ -12,9 +12,9 @@ N:
 
 V:
   separate, decompose, analyse, dissociate, resolve, extract, distil, sublimate, refine, purify, filter, precipitate, isolate
-  disjoin, disconnect, disengage, disunite, dispair, dispart, detach, cut off, rescind, segregate, set apart, keep apart, insulate, throw out of gear, cut adrift, unloose, undo, unbind, unchain, unlock &c H0269, unpack, unravel, disentangle, set free &c H0681, disembroil†, feaze†
+  disjoin, disconnect, disengage, disunite, dispair, dispart, detach, cut off, rescind, segregate, set apart, keep apart, insulate, throw out of gear, cut adrift, unloose, undo, unbind, unchain, unlock &c H0269, unpack, unravel &c H0238, disentangle, set free &c H0681, disembroil†, feaze†
   elutriate [Chem], lixiviate†, clarify, filtrate, absterge†, deterge†
-  decompound, analyze, disembody, dissolve, resolve into its elements, separate into its elements, electrolyze [Chem], dissect, decentralize, break up, disperse &c H0042, unravel &c H0238, crumble into dust
+  decompound, analyze, disembody, dissolve, resolve into its elements, separate into its elements, electrolyze [Chem], dissect, decentralize, break up, disperse &c H0042, crumble into dust
   part, part company, leave
 
 Adj:
@@ -24,8 +24,8 @@ Adj:
   analytic
 
 Adv:
-  apart, asunder, separately
-  one by one, severally, adrift, in twain, in the abstract, abstractedly
+  apart, asunder†, separately
+  one by one, severally, adrift, in twain†, in the abstract, abstractedly
   by analysis
 
 F:

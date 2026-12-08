@@ -7,7 +7,7 @@ HGloss: The point's negation of itself into otherness, the line, the first being
 N:
   line; straight line, curve, stroke, streak, stripe, strip, thread, filament, string, cord, ray, vector, axis, trajectory, path, track, trace, course, route; length, extension in one direction
   bar, spoke, radius
-  wire, packthread, cotton, sewing silk, twine, twist, whipcord, tape, ribbon, rope, yarn, hemp, oakum, jute, halser†
+  wire, packthread†, cotton, sewing silk, twine, twist, whipcord, tape, ribbon, rope, yarn, hemp, oakum, jute, halser†
   hair's breadth, finger's breadth, vein
   fiber, fibril, funicle†, hair, capillament†, cilium, cilia, pilus, pili, tendril, gossamer, hair stroke, veinlet†, venula†, venule†
   orbit
@@ -36,8 +36,8 @@ Adj:
   orthogonal, perpendicular, rectangular, uncorrelated
 
 Adv:
-  linearly, in line, in a line, lengthwise, end to end
-  at length, longitudinally, endlong†, along, tandem, in a line &c H0050, in perspective
+  linearly, in line, in a line &c H0050, lengthwise, end to end
+  at length, longitudinally, endlong†, along, tandem, in perspective
   alongside &c H0228
 
 F:

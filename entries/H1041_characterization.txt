@@ -5,13 +5,13 @@ Gloss: The rendering of particular character in a painting.
 HGloss: The rendering of individual character in its particularity.
 
 N:
-  characterization; characterization, portraiture, likeness, expression, physiognomy, individual traits
+  characterization; portraiture, likeness, expression, physiognomy, individual traits
   character-drawing, individualization, delineation, depiction, portrayal, particularity, distinctiveness, countenance, features, mien, bearing, truth to life, lifelikeness
   verisimilitude
 
 V:
-  characterize, portray, individualize
-  describe, draw a picture, picture, portray &c H0834, particularize
+  characterize, portray &c H0834, individualize
+  describe, draw a picture, picture, particularize
   delineate, depict, limn, draw, render, distinguish, mark, capture, catch a likeness, bring out
 
 Adj:

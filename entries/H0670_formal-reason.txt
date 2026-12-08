@@ -5,8 +5,8 @@ Gloss: Thinking that connects concepts through inference.
 HGloss: Thinking as inference, which knows its content as the concept's own determining.
 
 N:
-  formal reason; inference, syllogistic reasoning, deduction, logical reason, conclusion, consequence, argument, ratiocination
-  case, plaidoyer†, opening, lemma, proposition, terms, premises, postulate, data, starting point, principle, inference &c H0669
+  formal reason; inference &c H0669, syllogistic reasoning, deduction, logical reason, conclusion, consequence, argument, ratiocination
+  case, plaidoyer†, opening, lemma, proposition, terms, premises, postulate, data, starting point, principle
   result, upshot, ergotism [Med.], illation, corollary, porism†, moral
   process of reasoning, train of reasoning, chain of reasoning, abduction, synthesis, analysis
   logic of facts &c H0776, rigorous establishment, absolute establishment
@@ -18,7 +18,7 @@ N:
 V:
   infer, deduce, conclude, reason, argue, derive
   discuss, debate, dispute, wrangle, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert &c H0662, canvass, comment upon, moralize upon, spiritualize, consider &c H0667
-  gather, collect, draw an inference, make a deduction, weet, ween
+  gather, collect, draw an inference, make a deduction, weet†, ween
   make out, make out a case, prove one's point, have the best of the argument, draw a conclusion &c H0669
   contend, take one's stand upon, insist, lay stress on, follow from
   syllogize

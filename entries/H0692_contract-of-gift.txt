@@ -5,12 +5,11 @@ Gloss: An agreement in which one party gives and the other receives without retu
 HGloss: The formal contract, in which only one party gives.
 
 N:
-  contract of gift; donation, gratuitous contract, unilateral contract, liberality, benefaction
+  contract of gift; donation &c H0693, gratuitous contract, unilateral contract, liberality, benefaction
   present, cadeau†, free gift, boon, favor, offering, oblation, sacrifice, immolation
   alms, largess, bounty, offertory, gratuity
   almsgiving, charity, generosity
   bestowal, bestowment, presentation, presentment, accordance, concession, delivery, consignment, dispensation, communication, endowment, investment, investiture
-  donation &c H0693
   deed of gift, formal contract
   largesse
 
@@ -22,7 +21,7 @@ V:
 Adj:
   gratuitous, donative, unilateral, liberal
   giving, given, allowed, allowable, concessional, communicable, charitable, eleemosynary, sportulary†, tributary, gratis &c H0699
-  gratis, free, for nothing, without charge, free of cost, expenseless†, shotfree†
+  free, for nothing, without charge, free of cost, expenseless†, shotfree†
 
 Adv:
   gratuitously, free of charge

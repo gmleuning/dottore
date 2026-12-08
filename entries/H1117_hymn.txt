@@ -6,7 +6,7 @@ HGloss: The hymn, in which the self, raised to the divine, sings its praise with
 
 N:
   hymn; hymnody, song of praise, the Homeric hymns
-  hymn, paean, anthem, canticle
+  paean, anthem, canticle
 
 V:
   hymn, praise

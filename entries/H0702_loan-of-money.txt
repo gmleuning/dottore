@@ -24,14 +24,14 @@ N:
   repayment
 
 V:
-  lend, loan, advance, borrow, owe, repay, finance, extend credit
-  be in debt, incur a debt, contract a debt, run up a bill, run up a score, run up an account, go on tick, borrow &c H0691, run into debt, get into debt, outrun the constable, run up bills &c H0757
+  lend, loan, advance, borrow &c H0691, owe, repay, finance, extend credit
+  be in debt, incur a debt, contract a debt, run up a bill, run up a score, run up an account, go on tick, run into debt, get into debt, outrun the constable, run up bills &c H0757
   accommodate with, lend on security, pawn &c H0704
   disgorge, make repayment, refund, reimburse, retribute†, make compensation &c H0697
-  keep an account with, run up an account with, intrust, accredit
+  keep an account with, run up an account with, intrust†, accredit
   not pay, fail, break, stop payment, become insolvent, become bankrupt, be gazetted
   protest, dishonor, repudiate, nullify, refuse payment
-  pay under protest, button up one's pockets, draw the purse strings, apply the sponge, pay over the left shoulder, get whitewashed, swindle &c H0713, run up bills, fly kites
+  pay under protest, button up one's pockets, draw the purse strings, apply the sponge, pay over the left shoulder, get whitewashed, swindle &c H0713, fly kites
 
 Adj:
   lent, borrowed, owing, indebted, interest-bearing, usurious

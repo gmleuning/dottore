@@ -6,7 +6,7 @@ HGloss: The natural length and brevity of syllables, given by the sounds themsel
 
 N:
   natural syllables; long syllable, short syllable, natural length, vowel length, length by position, quantity by nature, quantity by position, breve, macron
-  syllable-length, longs and shorts, mora
+  syllable-length, longs and shorts†, mora
 
 V:
   lengthen, shorten
