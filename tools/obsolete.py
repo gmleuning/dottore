@@ -20,7 +20,7 @@ import glob, json, os, re, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OBS = os.path.join(ROOT, 'work', 'obs')
 sys.path.insert(0, os.path.join(ROOT, 'work', 'cite'))
-OLD = {'obsolete', 'archaic'}
+OLD = {'obsolete', 'archaic'}             # tags that make a sense not current
 SECS = ('N', 'V', 'Adj', 'Adv')
 STOP = set('a an the of to in on at by for with and or as be is it its his her their one oneself no not all out up off '
            'from into upon over under than that this so do make get have give take go come put set'.split())
@@ -54,7 +54,7 @@ def main():
         for i, l in enumerate(open(f, encoding='utf-8').read().split('\n')):
             if l and not l.startswith(' ') and ':' in l: sec = l.split(':')[0]
             if sec in SECS and l.startswith('  '):
-                items = l.strip().split(', ')
+                items = re.split(r'(?:, |; )', l.strip())
                 for j, it in enumerate(items):
                     c = core(it)
                     if c: occ.append((f, i, j, it, c, [core(x) for x in items], sec))
@@ -71,15 +71,18 @@ def main():
         if not ds: return ('unused' if unused(c) else 'absent'), None
         inpos = [d for d in ds if d['pos'] in POS.get(sec, ())] or ds
         own = [s for d in inpos for s in d['senses'] if not s['formof'] and s['g']]
-        form_cur = any(s['formof'] and 'obsolete' not in tags(s) for d in inpos for s in d['senses'])
+        form_cur = any(s['formof'] and not (tags(s) & OLD) for d in inpos for s in d['senses'])
         old = [s for s in own if 'obsolete' in tags(s)]
-        cur = [s for s in own if 'obsolete' not in tags(s)]
+        cur = [s for s in own if not (tags(s) & OLD)]
+        arch = [s for s in own if 'archaic' in tags(s) and 'obsolete' not in tags(s)]
         if not cur and not form_cur:
-            if old: return 'old', own
-            forms = [s for d in inpos for s in d['senses'] if s['formof']]
-            return ('old' if forms else 'unused' if unused(c) else 'current'), forms
+            if not own:
+                forms = [s for d in inpos for s in d['senses'] if s['formof']]
+                return ('old' if any('obsolete' in tags(s) for s in forms) else 'unused' if unused(c) else 'current'), forms
+            if not arch: return 'old', own
+            return ('unused' if unused(c) else 'current'), own          # archaic: obsolete only if no longer in use at all
         if old and cur: return 'mixed', own
-        return ('unused' if unused(c) else 'current'), own
+        return 'current', own
     st = {}
     for o in occ:
         sec = o[6]
@@ -102,12 +105,12 @@ def main():
             if 'obsolete' in tags(s):
                 if c > best_old: best_old, g_old = c, s['g']
             elif c > best_cur: best_cur, g_cur = c, s['g']
-        decide[k] = (best_old >= 0.55 and best_old - best_cur >= 0.10, round(best_old, 3), round(best_cur, 3), g_old, g_cur)
+        decide[k] = (best_old >= 0.55 and best_old - best_cur >= 0.15, round(best_old, 3), round(best_cur, 3), g_old, g_cur)
     rows = []; newmark = {}
     for k, (f, i, j, it, c, _, sec) in enumerate(occ):
         had = '†' in it or '[Obs.]' in it; s, ss = st[(c, sec)]
         if s == 'old': mark, why = True, 'obsolete in every sense: ' + '; '.join(x['g'] for x in ss)[:160]
-        elif s == 'unused': mark, why = True, 'no obsolete label, but no frequency in modern English'
+        elif s == 'unused': mark, why = True, ('archaic, and' if ss else 'not in Wiktionary, and') + ' no frequency in modern English'
         elif s in ('current', 'hegel'): mark, why = False, s
         elif s == 'mixed':
             m, bo, bc, go, gc = decide[k]
@@ -127,11 +130,12 @@ def main():
         for f, lines in by.items():
             L = open(f, encoding='utf-8').read().split('\n')
             for i, js in lines.items():
-                ind = L[i][:len(L[i]) - len(L[i].lstrip())]; items = L[i].strip().split(', ')
+                ind = L[i][:len(L[i]) - len(L[i].lstrip())]; parts = re.split(r'(, |; )', L[i].strip())
+                items, seps = parts[0::2], parts[1::2]
                 for j, m in js.items():
                     it = items[j].replace('†', '').replace(' [Obs.]', ''); c = core(it)
                     items[j] = it.replace(c, c + '†', 1) if m else it
-                L[i] = ind + ', '.join(items)
+                L[i] = ind + ''.join(x + (seps[n] if n < len(seps) else '') for n, x in enumerate(items))
             open(f, 'w', encoding='utf-8').write('\n'.join(L))
         print('applied')
 
