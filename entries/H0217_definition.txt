@@ -49,6 +49,9 @@ Texts:
     §193
     §229 Zusatz
     §229
+  The Philosophy of History
+  The Philosophy of Nature
+    §255
 Citations:
   Description is for representation; it collects this extra content that belongs to reality. But definition reduces this wealth of manifold determinations of the intuited existence to its simplest moments
     — The Science of Logic, Synthetic cognition › Definition (tr. di Giovanni)
@@ -64,3 +67,21 @@ Citations:
     — Enzyklopädie I: Die Wissenschaft der Logik, §229 Zusatz, Werke 8, S. 381
   Eine Definition, mit der irgendeine Wissenschaft den absoluten Anfang macht, kann nichts anderes enthalten als den bestimmten, regelrechten Ausdruck von demjenigen, was man sich zugegebener- und bekanntermaßen unter dem Gegenstande und Zweck der Wissenschaft vorstellt.
     — Wissenschaft der Logik I, Werke 5, S. 43
+  Definition enthält alles, was zur Wesentlichkeit des Gegenstandes gehört, worin seine Natur auf einfache Grundbestimmtheit zurückgebracht ist als Spiegel für alle Bestimmtheit, die allgemeine Seele alles Besonderen.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 70
+  But the content of the definition is as such determined and therefore itself essentially mediated; its immediacy is only a subjective one, that is to say, the subject makes an arbitrary beginning letting a subject matter count as a presupposition.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Allein der Inhalt der Definition ist ein bestimmter überhaupt und dadurch selbst wesentlich ein vermittelter; er hat nur eine subjektive Unmittelbarkeit, d. h. das Subjekt macht einen willkürlichen Anfang und läßt einen Gegenstand als Voraussetzung gelten.
+    — Wissenschaft der Logik II, Werke 6, S. 528
+  Whereas definition stops at the universal concept, in theorems the subject matter is known in its reality, in the conditions and the forms of its real existence.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Insofern die Definition beim allgemeinen Begriffe stehenbleibt, so ist dagegen in den Lehrsätzen der Gegenstand in seiner Realität, in den Bedingungen und Formen seines reellen Daseins erkannt.
+    — Wissenschaft der Logik II, Werke 6, S. 526
+  A definition, that is, the statement of a concept, requires as a general rule the statement of genus and specific difference.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Zur Definition, d. i. zur Angabe des Begriffs wird allgemein die Angabe der Gattung und der spezifischen Differenz gefordert.
+    — Wissenschaft der Logik II, Werke 6, S. 291
+  However, the definition is obviously analytic, since the straight line can be reduced to simplicity of direction; and simplicity with reference to manifoldness yields the determination of the least manifold, here of the shortest distance.
+    — Encyclopedia §255 (tr. Miller)
+    DE: Daß aber jene Definition analytisch ist, erhellt leicht, indem die gerade Linie sich auf die Einfachheit der Richtung reduziert, die Einfachheit aber, in Beziehung auf Menge genommen, die Bestimmung der geringsten Menge, hier des kürzesten Weges, gibt.
+    — Enzyklopädie II: Die Naturphilosophie, §255, Werke 9, S. 46

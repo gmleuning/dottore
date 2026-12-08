@@ -34,6 +34,7 @@ Phr:
 Def: Mechanics, the first sphere of the philosophy of nature, treats self-externality: first in complete abstraction as space and time, then as individualized and related, as matter and motion in finite mechanics, and finally matter in free motion in absolute mechanics. When the relation of matter and motion ceases to be external, there is their absolute unity, matter that moves itself.
 Texts:
   The Philosophy of Nature
+    §252
     §§253–271
     §274
   The Philosophy of Mind
@@ -47,3 +48,7 @@ Citations:
     — Encyclopedia §253, Addition (tr. Miller)
     DE: Ist diese Beziehung nicht äußerlich, so haben wir die absolute Einheit der Materie und Bewegung, die sich selbst bewegende Materie.
     — Enzyklopädie II: Die Naturphilosophie, §253 Zusatz, Werke 9, S. 41
+  In the sphere of Mechanics, being-for-self is not yet an individual stable unity having the power to subordinate plurality to itself.
+    — Encyclopedia §252, Addition (tr. Miller)
+    DE: In der Mechanik ist das Fürsichsein noch keine individuelle ruhende Einheit, die das Mächtige wäre, die Vielheit unter sich zu bringen.
+    — Enzyklopädie II: Die Naturphilosophie, §252 Zusatz, Werke 9, S. 38

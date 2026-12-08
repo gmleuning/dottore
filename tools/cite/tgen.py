@@ -13,7 +13,7 @@ import entries, emb
 from common import DE_TITLE, TRANSLATOR, MODERN
 from assemble import TITLE, TEXTS_TITLE, PART, english_span
 
-FILL = int(os.environ.get('FILL', 4))
+FILL = int(os.environ.get('FILL', 4)); MULT = int(os.environ.get('MULT', 1))
 EXTRA = int(os.environ.get('EXTRA', 3))     # offered beyond the need, so that review can choose
 S = [json.loads(l) for l in open(os.path.join(DATA, 'de_sents.jsonl'), encoding='utf-8')]
 DE = np.load(os.path.join(DATA, 'de_emb.npy')).astype(np.float32)
@@ -52,7 +52,7 @@ def main():
     ENT = entries.load()
     # German already cited, or already offered (any round): not offered again
     used = set()
-    for f in ('align5.jsonl', 'new.jsonl', 'new2.jsonl', 'new4.jsonl', 'cand_new.jsonl'):
+    for f in ('align5.jsonl', 'new.jsonl', 'new2.jsonl', 'new4.jsonl', 'cand_new.jsonl', 'new6.jsonl', 'new7.jsonl', 'tcand.jsonl'):
         p = os.path.join(DATA, f)
         if os.path.exists(p):
             for l in open(p, encoding='utf-8'):
@@ -74,11 +74,9 @@ def main():
         c = e.get('Citations', '')
         have[nid] = sum(1 for l in c.split('\n') if l.strip() and not l.startswith(('— ', 'DE: ')))
         vols[nid].update(int(v) for v in re.findall(r'Werke (\d+)', c))
-    for f in ('new2.jsonl', 'new3.jsonl', 'new4.jsonl'):          # new.jsonl is in the entries already
-        for l in open(os.path.join(DATA, f), encoding='utf-8'):
-            r = json.loads(l); have[r['nid']] = have.get(r['nid'], 0) + 1
-            vols[r['nid']].update(int(v) for v in re.findall(r'Werke (\d+)', r['src'] + r.get('de_src', '')))
-    need = {nid: FILL - n for nid, n in have.items() if n < FILL}
+    TG = os.environ.get('TARGETS')                      # per-entry targets (targets.json); all earlier rounds are in the entries
+    tgt = json.load(open(os.path.join(DATA, TG))) if TG else {n: FILL for n in have}
+    need = {nid: tgt[nid] - n for nid, n in have.items() if n < tgt.get(nid, 0)}
     print(len(need), 'entries below', FILL, '; quotations needed', sum(need.values()))
     Q = emb.embed([f"{e.get('G', '')}: {ENT[nid].get('HGloss') or e.get('Gloss', '')} {e.get('Def', '')}"[:1000]
                    for nid, e in ((n, ENT[n]) for n in need)])
@@ -101,16 +99,16 @@ def main():
                 cos = float(DE[j] @ Q[nid])
                 subj = m.start() <= 25 and bool(COPULA.search(t[m.end():m.end() + 60]))
                 sc = cos + 0.12 * subj + 0.04 * min(len(pat.findall(t)) - 1, 2) - (0.06 if kind == 'noun' else 0)
-                if (kind == 'phrase' and cos >= 0.40 and (subj or cos >= 0.52)) or (kind == 'noun' and subj and cos >= 0.62):
+                if (kind == 'phrase' and cos >= 0.40 and (subj or cos >= 0.52 and not os.environ.get('SUBJ_ONLY'))) or (kind == 'noun' and subj and cos >= 0.62 and not os.environ.get('SUBJ_ONLY')):
                     cands.append((sc, j, kind, subj, cos))
             if len(cands) >= 12: break
         cands.sort(reverse=True)
         picked, vs = [], set(vols[nid])
         for sc, j, kind, subj, cos in cands:            # new volumes first, then any
-            if len(picked) >= need[nid] + EXTRA: break
+            if len(picked) >= need[nid] * MULT + EXTRA: break
             if S[j]['v'] not in vs: picked.append((sc, j, kind, subj, cos)); vs.add(S[j]['v'])
         for c in cands:
-            if len(picked) >= need[nid] + EXTRA: break
+            if len(picked) >= need[nid] * MULT + EXTRA: break
             if c not in picked and all(abs(c[1] - p[1]) > 3 for p in picked): picked.append(c)
         for sc, j, kind, subj, cos in picked:
             used.update(range(j - 1, j + 2))
@@ -137,7 +135,7 @@ def main():
                 row.update(key=f'de{v}', en=de, src=f"{DE_TITLE[v]}{dpara}, Werke {v}, S. {page}", de='', de_src='',
                            texts=[DE_TITLE[v], dpara.lstrip(', ')])
             rows.append(row)
-    with open(os.path.join(DATA, 'tcand.jsonl'), 'w', encoding='utf-8') as o:
+    with open(os.path.join(DATA, os.environ.get('OUT', 'tcand.jsonl')), 'w', encoding='utf-8') as o:
         for r in rows: o.write(json.dumps(r, ensure_ascii=False) + '\n')
     print(len(rows), 'candidates for', len({r['nid'] for r in rows}), 'entries;', sum(bool(r['de']) for r in rows), 'with English',
           collections.Counter(r['kind'] for r in rows), 'subject', sum(r['subj'] for r in rows))

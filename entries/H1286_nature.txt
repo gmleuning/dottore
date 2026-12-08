@@ -31,14 +31,18 @@ Def: The philosophy of nature is a thinking consideration of nature, the idea in
 Texts:
   The Philosophy of Nature
     §§245–376
+    §247
+    §376
   Lectures on the History of Philosophy
   Lectures on the Philosophy of Religion
   The Phenomenology of Spirit
     ¶56
+    ¶806
   The Encyclopaedia Logic
     §193
   The Philosophy of Right
     §324
+  The Difference Between Fichte's and Schelling's System of Philosophy
 Citations:
   Not only must philosophy be in agreement with our empirical knowledge of Nature, but the origin and formation of the Philosophy of Nature presupposes and is conditioned by empirical physics.
     — Encyclopedia §246, Remark (tr. Miller)
@@ -52,3 +56,19 @@ Citations:
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 179
   Die Natur ist im Geiste gehalten, von ihm erschaffen, und des Scheines ihres unmittelbaren Seins, ihrer selbständigen Wirklichkeit unerachtet, ist sie an sich nur ein Gesetztes, Geschaffenes, im Geiste Ideelles.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 398
+  Nature is Spirit estranged from itself; in Nature, Spirit lets itself go (ausgelassen), a Bacchic god un restrained and un mindful of itself; in Nature, the unity of the Notion is concealed.
+    — Encyclopedia §247, Addition (tr. Miller)
+    DE: Die Natur ist der sich entfremdete Geist, der darin nur ausgelassen ist, ein bacchantischer Gott, der sich selbst nicht zügelt und faßt; in der Natur verbirgt sich die Einheit des Begriffs.
+    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 25
+  For nature is not a stillness of being, it is a being that becomes; or in other words, it is not split and synthesized from the outside, it sunders itself and unites itself by itself; and in all of its shapes it posits itself freely, not just as something limited, but as the whole.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Die Natur dagegen hat Freiheit, denn sie ist nicht ein ruhendes Sein, sondern zugleich ein Werden, - ein Sein, das nicht von außen entzweit und synthesiert wird, sondern sich in sich selbst trennt und vereint und in keiner ihrer Gestalten sich als ein bloß Beschränktes, sondern als das Ganze frei setzt, Ihre bewußtlose Entwicklung ist eine Reflexion der lebendigen Kraft, die sich endlos entzweit, aber in jeder beschränkten Gestalt sich selbst setzt und identisch ist; und insofern ist keine Gestalt der Natur beschränkt, sondern frei.
+    — Jenaer Schriften, Werke 2, S. 112
+  Nature, or relinquished spirit, is in its existence nothing but this eternal relinquishing of its stable existence and the movement which produces the subject.
+    — The Phenomenology of Spirit ¶806 (tr. Pinkard)
+    DE: Dieses sein letzteres Werden, die Natur, ist sein lebendiges unmittelbares Werden; sie, der entäußerte Geist, ist in ihrem Dasein nichts als diese ewige Entäußerung ihres Bestehens und die Bewegung, die das Subjekt herstellt.
+    — Phänomenologie des Geistes, Werke 3, S. 590
+  True, Nature is the immediate-but even so, as the other of spirit, its existence is a relativity: and so, as the negative, its being is only posited, derivative.
+    — Encyclopedia §376, Addition (tr. Miller)
+    DE: Die Natur ist zwar das Unmittelbare, - aber ebenso, als das dem Geiste Andere, nur ein Relatives und damit, als das Negative, nur ein Gesetztes. Es ist die Macht des freien Geistes, der diese Negativität aufhebt; er ist ebenso vor als nach der Natur, nicht bloß die metaphysische Idee derselben.
+    — Enzyklopädie II: Die Naturphilosophie, §376 Zusatz, Werke 9, S. 538

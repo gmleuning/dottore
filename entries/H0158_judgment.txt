@@ -42,12 +42,14 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment
   The Encyclopaedia Logic
+    §166
     §172
     §180
   The Phenomenology of Spirit
     ¶61
     ¶536
     ¶664
+  Lectures on the Philosophy of Religion
 Citations:
   Judgment is the determinateness of the concept posited in the concept itself.
     — The Science of Logic, Judgment (tr. di Giovanni)
@@ -69,3 +71,15 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Das Urteil ist die Diremtion des Begriffs durch sich selbst; diese Einheit ist daher der Grund, von welchem aus es nach seiner wahrhaften Objektivität betrachtet wird. Es ist insofern die ursprüngliche Teilung des ursprünglich Einen; das Wort Urteil bezieht sich hiermit auf das, was es an und für sich ist.
     — Wissenschaft der Logik II, Werke 6, S. 304
+  In jedem Urteil nämlich ist das Subjekt eine vorausgesetzte Vorstellung, welche im Prädikate bestimmt, d. h. auf eine allgemeine Weise durch den Gedanken bestimmt, d. h. von der Inhaltsbestimmungen angegeben werden sollen, wenn auch diese allgemeine Weise - wie bei sinnlichen Prädikaten, rot, hart usf. —, d. i. sozusagen der Anteil des Gedankens ganz nur die leere Form der Allgemeinheit ist.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 436
+  Im Urteile hat das Erste als Subjekt den Schein eines selbständigen Bestehens, da es vielmehr in seinem Prädikate als seinem Anderen aufgehoben ist; diese Negation ist in dem Inhalte jener Sätze wohl enthalten, aber ihre positive Form widerspricht demselben; es wird somit das nicht gesetzt, was darin enthalten ist, — was gerade die Absicht, einen Satz zu gebrauchen, wäre.
+    — Wissenschaft der Logik II, Werke 6, S. 561
+  The judgment is usually taken in a subjective sense, as an operation and a form, which occurs only in thinking that is conscious of itself.
+    — Encyclopedia §166, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Urteil wird gewöhnlich in subjektivem Sinn genommen, als eine Operation und Form, die bloß im selbstbewußten Denken vorkomme.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §166 Zusatz, Werke 8, S. 318
+  Judgment is this positing of the determinate concepts through the concept itself.
+    — The Science of Logic (tr. di Giovanni)
+  The judgment is usually considered to be a combination of concepts, and indeed of concepts of diverse sorts.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)

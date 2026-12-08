@@ -37,6 +37,7 @@ Texts:
     §247
     §248
     §§272–336
+    §273
   The Science of Logic
   The Encyclopaedia Logic
     §118
@@ -60,3 +61,15 @@ Citations:
     — Enzyklopädie I: Die Wissenschaft der Logik, §118 Zusatz, Werke 8, S. 245
   Die Gedanken in der Physik sind nur formelle Verstandesgedanken; der nähere Inhalt, Stoff kann nicht durch den Gedanken selbst bestimmt werden, sondern muß aus der Erfahrung genommen werden.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 425
+  It is the weakness of physics that it is too much dominated by the category of identity; for identity is the fundamental category of the Understanding.
+    — Encyclopedia §247, Addition (tr. Miller)
+    DE: Es ist der Mangel der Physik, daß sie zu sehr im Identischen ist; denn die Identität ist die Grundkategorie des Verstandes.
+    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 20
+  Physics and natural history are called empirical sciences par excellence, and they profess to belong entirely to the sphere of perception and experience, and in this way to be opposed to the Philosophy of Nature, i.e. to a knowledge of Nature from thought.
+    — Encyclopedia §247 (tr. Miller)
+    DE: Die Physik und Naturgeschichte heißen zunächst empirische Wissenschaften und geben sich dafür, ganz der Wahrnehmung und Erfahrung anzugehören und auf diese Weise der Naturphilosophie, der Naturerkenntnis aus dem Gedanken, entgegengesetzt zu sein.
+    — Enzyklopädie II: Die Naturphilosophie, §247, Werke 9, S. 11
+  Physics has for its content: A. the Universal Individuality, the immediate, free, physical Qualities; B. the Particular Individuality, the relation of form, as a physical determination, to gravity, and the determination of gravity by this form; C. the total, free Individuality.
+    — Encyclopedia §273 (tr. Miller)
+    DE: Die Physik hat zu ihrem Inhalte: A. Die allgemeine Individualität, die unmittelbaren freien physischen Qualitäten. B. Die besondere Individualität, Beziehung der Form als physischer Bestimmung auf die Schwere und Bestimmung der Schwere durch sie.
+    — Enzyklopädie II: Die Naturphilosophie, §273, Werke 9, S. 109

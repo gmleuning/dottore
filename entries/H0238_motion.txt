@@ -142,6 +142,7 @@ Def: Motion is the vanishing and self-renewal of space in time and of time in sp
 Texts:
   The Philosophy of Nature
     §261
+    §264
     §269
   The Phenomenology of Spirit
     ¶152
@@ -149,6 +150,7 @@ Texts:
   Aesthetics
   The Encyclopaedia Logic
     §200
+  Lectures on the History of Philosophy
 Citations:
   [A] process in which time posits itself spatially as place, but in which place, too, as indifferent spatiality, is immediately posited as temporal
     — Encyclopedia §261 (tr. Miller)
@@ -166,3 +168,13 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Diese als Bewegung überhaupt angesehen ist nichts als die ganz abstrakte Freiheit der zeitlichen Ortsveränderung, in welcher sich das Tier als durchaus willkürlich und seine Bewegung als zufällig erweist.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 163
+  Motion is the process, the transition of Time into Space and of Space into Time: Matter, on the other hand, is the relation of Space and Time as a peaceful identity.
+    — Encyclopedia §261, Addition (tr. Miller)
+    DE: Die Bewegung ist der Prozeß, das Übergehen von Zeit in Raum und umgekehrt; die Materie dagegen die Beziehung von Raum und Zeit als ruhende Identität.
+    — Enzyklopädie II: Die Naturphilosophie, §261 Zusatz, Werke 9, S. 60
+  Motion is precisely this: to be in one place, and at the same time to be in another place, and yet not to be in another place but only in this place.
+    — Encyclopedia §264, Addition (tr. Miller)
+    DE: Die Bewegung ist eben dies, an einem Orte zu sein und zugleich an einem anderen Orte, und ebenso nicht an einem anderen, sondern nur an diesem Orte zu sein.
+    — Enzyklopädie II: Die Naturphilosophie, §264 Zusatz, Werke 9, S. 67
+  Die Bewegung ist das Unendliche als Einheit dieser Entgegengesetzten der Zeit und des Raums.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 310

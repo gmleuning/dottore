@@ -64,6 +64,7 @@ Texts:
     §426
   The Philosophy of Nature
     §359
+  Jena Writings
 Citations:
   Since the self-subsisting determination of reflection excludes the other in the same respect as it contains it and is self-subsisting for precisely this reason, in its self-subsistence the determination excludes its own self-subsistence from itself.
     — The Science of Logic, The determinations of reflection › Contradiction (tr. di Giovanni)
@@ -89,3 +90,13 @@ Citations:
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Dieser Gegensatz ist ein schwieriger Punkt, denn er macht den Widerspruch aus; das Gute ist durch sich selbst nicht widersprechend, sondern erst durch das Böse kommt der Widerspruch herein, er fällt allein ins Böse.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 74
+  Den Satz des Widerspruchs für formell anerkennen heißt also, ihn zugleich für falsch erkennen. - Da jede echte Philosophie diese negative Seite hat oder den Satz des Widerspruchs ewig aufhebt, so kann, wer Lust hat, unmittelbar diese negative Seite herausheben und sich aus jeder einen Skeptizismus darstellen.
+    — Jenaer Schriften, Werke 2, S. 230
+  Contradiction is ordinarily the first to be kept away from things, away from any existent and from the true; as the saying goes, there is nothing contradictory.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Widerspruch wird gewöhnlich fürs erste von den Dingen, von dem Seienden und Wahren überhaupt, entfernt; es wird behauptet, daß es nichts Widersprechendes gehe.
+    — Wissenschaft der Logik II, Werke 6, S. 76
+  But contradiction is endured by mind, because mind contains no determination that it does not recognize as a determination posited by itself and consequently as a determination that it can also sublate again.
+    — Encyclopedia (tr. Wallace and Miller, rev. Inwood)
+  This contradiction is present in the very fact that the infinite remains over against the finite, with the result that there are two determinacies.
+    — The Science of Logic (tr. di Giovanni)

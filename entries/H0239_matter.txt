@@ -41,6 +41,7 @@ Phr:
 Def: Matter is the immediately identical, existing unity of space and time into which motion collapses, the substrate of place and motion. The transition from the ideality of space and time to this reality is incomprehensible to the understanding, which takes them as empty forms filled from outside and treats matter as externally in them, though matter is essentially spatial and temporal.
 Texts:
   The Philosophy of Nature
+    §247
     §252
     §261
     §262
@@ -48,6 +49,7 @@ Texts:
   The Science of Logic
   Nuremberg and Heidelberg Writings
   The Encyclopaedia Logic
+    §38 Zusatz
     §128
 Citations:
   [T]he immediately identical and existent unity of both, namely, Matter.
@@ -64,3 +66,19 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 94
   Die Materie ist dies Dasein des Strebens, dessen Gegensatz sich nur in den Momenten des Raums und der Zeit ausdrückt in einem bloß idealen Mittelpunkt.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 39
+  Matter is spatial separation; it offers resistance and in doing so repels itself from itself: this is repulsion, by which matter posits its reality and fills space.
+    — Encyclopedia §262, Addition (tr. Miller)
+    DE: Die Materie ist räumliche Entfernung, leistet Widerstand, stößt sich dabei von sich selbst ab; das ist die Repulsion, wodurch die Materie ihre Realität setzt und den Raum erfüllt.
+    — Enzyklopädie II: Die Naturphilosophie, §262 Zusatz, Werke 9, S. 62
+  Matter has often been made the starting-point, and Space and Time have then been regarded as forms of it.
+    — Encyclopedia §261, Addition (tr. Miller)
+    DE: Man hat oft mit der Materie angefangen und Raum und Zeit dann als Formen derselben angesehen.
+    — Enzyklopädie II: Die Naturphilosophie, §261 Zusatz, Werke 9, S. 60
+  But matter is not in fact so divided, as if it consisted of atoms; on the contrary, this infinite divisibility of matter is a possibility and only a possibility: that is, this division ad infinitum is not something positive and actual, but is only a subjective idea.
+    — Encyclopedia §247, Addition (tr. Miller)
+    DE: Aber sie ist nicht in der Tat ein Geteiltes, so daß sie aus Atomen bestände; sondern dies ist eine Möglichkeit, die nur Möglichkeit ist, d. h. dieses Teilen ins Unendliche ist nicht etwas Positives, Wirkliches, sondern nur ein subjektives Vorstellen. Ebenso ist die unendliche Zeit nur eine Vorstellung, ein Hinausgehen, das im Negativen bleibt; ein notwendiges Vorstellen, solange man in der Betrachtung des Endlichen als Endlichen bleibt.
+    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 26
+  Matter, as simply universal and immediate, has at first only a quantitative difference and is particularized into different quanta or masses which, in the superficial determination of a whole or a One, are bodies.
+    — Encyclopedia (tr. Miller)
+  Materie aber ist selbst schon ein Abstraktum, welches als solches nicht wahrzunehmen ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38 Zusatz, Werke 8, S. 111

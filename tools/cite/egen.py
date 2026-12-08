@@ -9,7 +9,7 @@ import entries, emb
 from common import DE_TITLE, TRANSLATOR, MODERN
 from assemble import TITLE, TEXTS_TITLE, PART
 from tgen import S, DE, ES, EN
-FILL = int(os.environ.get('FILL', 6)); EXTRA = int(os.environ.get('EXTRA', 2))
+FILL = int(os.environ.get('FILL', 6)); EXTRA = int(os.environ.get('EXTRA', 2)); MULT = int(os.environ.get('MULT', 1))
 COP = re.compile(r"\b(?:is|are|was|were|consists|contains|has|becomes|means|constitutes|exists|proves|appears)\b")
 ART = r"(?:(?:The|This|Thus|Hence|Now|But|And|So|For|In|Such|A|An|Its|Their|Our|True|Genuine|Real)[ ,]+(?:the |this |a |an )?)*"
 
@@ -36,11 +36,14 @@ def main():
         c = e.get('Citations', '')
         qs = [l for l in c.split('\n') if l.strip() and not l.startswith(('— ', 'DE: '))]
         have[nid] = len(qs); seen.update(norm(q) for q in qs)
-    for f in ('new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl', 'tcand.jsonl'):
-        for l in open(os.path.join(DATA, f), encoding='utf-8'):
-            r = json.loads(l); seen.add(norm(r['en']))
-            if f != 'tcand.jsonl': have[r['nid']] = have.get(r['nid'], 0) + 1
-    need = {n: FILL - have.get(n, 0) for n in ENT if have.get(n, 0) < FILL}
+    for f in ('new2.jsonl', 'new3.jsonl', 'new4.jsonl', 'new6.jsonl', 'new7.jsonl', 'tcand.jsonl', 'ecand.jsonl', 'tcand8.jsonl'):
+        p = os.path.join(DATA, f)
+        if os.path.exists(p): seen.update(norm(json.loads(l)['en']) for l in open(p, encoding='utf-8'))
+    TG = os.environ.get('TARGETS')                      # per-entry targets; earlier rounds are in the entries already
+    tgt = json.load(open(os.path.join(DATA, TG))) if TG else {n: FILL for n in ENT}
+    for f in os.environ.get('PENDING', '').split():     # quotations picked in this round but not yet applied
+        for l in open(os.path.join(DATA, f), encoding='utf-8'): r = json.loads(l); have[r['nid']] = have.get(r['nid'], 0) + 1
+    need = {n: tgt[n] - have.get(n, 0) for n in ENT if have.get(n, 0) < tgt.get(n, 0)}
     print(len(need), 'entries below', FILL, '; wanted', sum(need.values()))
     rev = {}
     for key in MODERN:
@@ -63,7 +66,7 @@ def main():
             if cos >= 0.45: cands.append((cos, i))
         cands.sort(reverse=True); picked = []
         for cos, i in cands:
-            if len(picked) >= need[nid] + EXTRA: break
+            if len(picked) >= need[nid] * MULT + EXTRA: break
             if all(abs(i - j) > 3 for _, j in picked): picked.append((cos, i))
         for cos, i in picked:
             used.add(i); x = ES[i]; key = x['k']; en = x['t']
@@ -80,7 +83,7 @@ def main():
                     dpara = f", §{para}" + (f" {part}" if part else '') if para and v in (7, 8, 9, 10) else ''
                     row.update(de=S[j]['t'], de_src=f"{DE_TITLE[v]}{dpara}, Werke {v}, S. {S[j]['p']}", direct=round(direct, 3), a=j, b=j)
             rows.append(row)
-    with open(os.path.join(DATA, 'ecand.jsonl'), 'w', encoding='utf-8') as o:
+    with open(os.path.join(DATA, os.environ.get('OUT', 'ecand.jsonl')), 'w', encoding='utf-8') as o:
         for r in rows: o.write(json.dumps(r, ensure_ascii=False) + '\n')
     print(len(rows), 'candidates for', len({r['nid'] for r in rows}), 'entries;', sum(bool(r['de']) for r in rows), 'with German')
 

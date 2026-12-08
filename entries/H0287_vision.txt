@@ -48,6 +48,7 @@ Phr:
 Def: Vision enters into colour through the eye's own subjective, physiological phenomena. Like a chemical substance, the eye is a concrete entity with many other determinations, yet it produces colour: with two candles and a red glass, one shadow looks green, the complementary colour to red, and after looking into light the closed eye sees the opposite colour.
 Texts:
   The Philosophy of Nature
+    §274 Zusatz
     §320
 Citations:
   Following an experiment of Goethe's, if a red glass is held behind a candle-light, the illumination is red; if a second candle is added, that shadow is red on which the red light falls; the other shadow looks green, since that is the complementary (geforderte) colour to red. This is a physiological fact.
@@ -58,3 +59,5 @@ Citations:
     — Encyclopedia §320, Addition (tr. Miller)
     DE: Sieht man ins Licht und macht dann die Augen zu, so sieht man in einem Kreise die entgegengesetzte Farbe von der, welche man gesehen hat.
     — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 261
+  Sehen wir im reinen Lichte, so sind wir reines Sehen; wir sehen noch nicht etwas.
+    — Enzyklopädie II: Die Naturphilosophie, §274 Zusatz, Werke 9, S. 114

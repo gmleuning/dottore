@@ -47,6 +47,7 @@ Def: Impact is the contact of an inert body set in motion with another, with whi
 Texts:
   The Philosophy of Nature
     §264
+    §264 Zusatz
     §§265–266
   The Encyclopaedia Logic
     §193
@@ -63,3 +64,5 @@ Citations:
     — Encyclopedia §193, Addition (tr. Geraets, Suchting and Harris)
     DE: Wie Druck und Stoß mechanische Verhältnisse sind, so wissen wir auch mechanisch, auswendig, insofern die Worte ohne Sinn: für uns sind und dem Sinne, Vorstellen, Denken äußerlich bleiben; sie sind sich selbst ebenso äußerlich, eine sinnlose Aufeinanderfolge.
     — Enzyklopädie I: Die Wissenschaft der Logik, §193 Zusatz, Werke 8, S. 352
+  Im Stoß zweier Körper aufeinander sind beide als sich bewegend anzusehen, denn es ist der Kampf um einen Ort.
+    — Enzyklopädie II: Die Naturphilosophie, §264 Zusatz, Werke 9, S. 67

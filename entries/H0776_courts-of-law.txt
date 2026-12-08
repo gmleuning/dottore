@@ -87,6 +87,7 @@ Phr:
 Def: The courts of law are the public authority that knows and actualizes what is right in particular cases, without the subjective feeling of particular interest. By taking the form of law, right steps into existence and must assert itself as universal against particular willing and opinion; this is the work of the court.
 Texts:
   The Philosophy of Right
+    §102
     §§219–229
   Aesthetics
 Citations:
@@ -98,3 +99,7 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Die gesetzliche Strafe macht das allgemeine festgesetzte Recht gegen das Verbrechen geltend und übt sich durch ihre Organe der öffentlichen Gewalt, durch Gericht und Richter, welche als Person das Akzidentelle sind, nach allgemeinen Normen aus.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 242
+  It is true that the members of a tribunal are also persons, but their will is the universal will of the law, and they do not seek to include in the punishment anything but what is naturally present in the matter [Sache] in hand.
+    — The Philosophy of Right §102 (tr. Nisbet)
+    DE: Die Personen des Gerichts sind zwar auch Personen, aber ihr Wille ist der allgemeine des Gesetzes, und sie wollen nichts in die Strafe hineinlegen, was nicht in der Natur der Sache sich vorfindet.
+    — Grundlinien der Philosophie des Rechts, §102, Werke 7, S. 197

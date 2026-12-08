@@ -75,3 +75,19 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Die Größe ist als eine Größe überhaupt veränderlich, denn ihre Bestimmtheit ist als eine Grenze, die zugleich keine ist; die Veränderung betrifft insofern nur ein besonderes Quantum, an dessen Stelle ein anderes gesetzt wird; die wahrhafte Veränderung aber ist die des Quantums als solchen; dies gibt die - so gefaßt - interessante Bestimmung der veränderlichen Größe in der höheren Mathematik; wobei nicht bei dem Formellen der Veränderlichkeit überhaupt stehenzubleiben noch andere als die einfache Bestimmung des Begriffs herbeizunehmen ist, nach welcher das Andere des Quantums nur das Qualitative ist.
     — Wissenschaft der Logik I, Werke 5, S. 403
+  In other words, when it is said of magnitude that its concept consists in the possibility of being increased or decreased, what is meant by that is just that magnitude (or, more correctly, quantity)-in distinction from quality-is a determination with respect to whose alteration this or that thing< is indifferent.
+    — Encyclopedia §95, Addition (tr. Geraets, Suchting and Harris)
+    DE: Wenn nämlich von der Größe gesagt wird, daß ihr Begriff darin bestehe, vermehrt oder vermindert werden zu können, so ist eben damit ausgesprochen, daß die Größe (oder richtiger die Quantität) - im Unterschied von der Qualität - eine solche Bestimmung ist, gegen deren Veränderung die bestimmte Sache sich als gleichgültig verhält.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §95 Zusatz, Werke 8, S. 210
+  Intensive magnitude or degree is conceptually diverse from extensive magnitude or quantum; we must therefore label as a mistake the frequent failure to recognise this distinction, and to identify the two forms of magnitude without further ado.
+    — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die intensive Größe oder der Grad ist dem Begriff nach von der extensiven Größe oder dem Quantum verschieden, und es muß deshalb als unzulässig bezeichnet werden, wenn man, wie dies häufig geschieht, diesen Unterschied nicht anerkennt und beide Formen der Größe ohne weiteres identifiziert.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §102 Zusatz, Werke 8, S. 216
+  In mathematics, a magnitude is defined as something which can be increased or diminished; in general, therefore, as an indifferent limit.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Eine Größe wird in der Mathematik definiert, daß sie etwas sei, das vermehrt und vermindert werden könne, - überhaupt also eine gleichgültige Grenze.
+    — Wissenschaft der Logik I, Werke 5, S. 282
+  By contrast, magnitude is as such sublated determinateness; it is posited as being unlike …
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Größe hingegen ist, als solche, aufgehobene Bestimmtheit; sie ist gesetzt, ungleich mit sich und gleichgültig gegen sich selbst, daher das Veränderliche zu sein.
+    — Wissenschaft der Logik I, Werke 5, S. 261

@@ -42,6 +42,7 @@ Texts:
   The Philosophy of Mind
     §§446–447
     §468
+    §468 Zusatz
   Aesthetics
   Lectures on the Philosophy of Religion
   Berlin Writings
@@ -49,6 +50,7 @@ Texts:
     §23
   The Philosophy of Nature
     §358
+  Lectures on the History of Philosophy
 Citations:
   The form of feeling is this: a feeling is indeed a determinate affection, but this determinacy is simple. Hence a feeling, however pure and true its content may be, has the form of contingent particularity
     — Encyclopedia §447 (tr. Wallace and Miller, rev. Inwood)
@@ -68,3 +70,13 @@ Citations:
     — Berliner Schriften, Werke 11, S. 541
   Das Gefühl wird jedoch mit der Bestimmtheit verstanden, daß es etwas Einzelnest einen einzelnen Moment Dauerndes, sowie ein Einzelnes in der Abwechslung mit anderem nach ihm oder neben ihm sei; das Herz hingegen bezeichnet die umfassende Einheit der Gefühle nach ihrer Menge wie nach der Dauer; es ist der Grund, der ihre Wesentlichkeit außerhalb der Flüchtigkeit des erscheinenden Hervortretens in sich befaßt und aufbewahrt enthält.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 372
+  When I am conscious of feeling, I know only that I feel it, that I am determined; thus I have not posited myself.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Ebenso das Gefühl ist die Weise, daß etwas bloß für mich ist, ich etwas in mir, als in diesem Subjekte, habe; die Gefühle mögen sich für noch so erhaben ausgeben, so ist wesentlich, daß für mich, als dieses Subjekt, es ist, was ich fühle, - nicht als Gegenstand, als ein Freies von mir.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 342
+  Wenn die Gefühle wahrhafter Art sind, sind sie es durch ihre Bestimmtheit, d. i. ihren Inhalt, und dieser ist wahrhaft nur, insofern er in sich allgemein ist, d. i. den denkenden Geist zu seiner Quelle hat.
+    — Enzyklopädie III: Die Philosophie des Geistes, §468 Zusatz, Werke 10, S. 291
+  Das Gefühl ist die Form, in der der Inhalt gesetzt ist als vollkommen zufällig, da er ebensosehr durch mein Belieben, meine Willkür gesetzt sein kann wie durch die Natur.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 128
+  But feeling is nothing but the form of the immediate, peculiar individuality of the subject, a form into which this content, like any other objective content to which consciousness also ascribes objectivity, can be put.
+    — Encyclopedia (tr. Wallace and Miller, rev. Inwood)

@@ -55,9 +55,11 @@ Def: Perception takes what exists for it as a universal, and its object is the t
 Texts:
   The Phenomenology of Spirit
     ¶¶111–131
+    ¶116
   The Encyclopaedia Logic
     §38
   The Philosophical Propaedeutic
+  Nuremberg and Heidelberg Writings
 Citations:
   On the other hand, perception takes what, to perception, is the existent as universal.
     — The Phenomenology of Spirit ¶111 (tr. Pinkard)
@@ -79,3 +81,9 @@ Citations:
     — The Philosophical Propaedeutic (tr. Miller)
   Perception as such is always something singular that passes away, but cognition does not stop at this stage.
     — Encyclopedia (tr. Geraets, Suchting and Harris)
+  Now, this is the way that the thing of perception is constituted, and consciousness is determined as perceiving consciousness insofar as this thing is its object.
+    — The Phenomenology of Spirit ¶116 (tr. Pinkard)
+    DE: So ist nun das Ding der Wahrnehmung beschaffen; und das Bewußtsein ist als Wahrnehmendes bestimmt, insofern dies Ding sein Gegenstand ist; es hat ihn nur zu nehmen und sich als reines Auffassen zu verhalten; was sich ihm dadurch ergibt, ist das Wahre.
+    — Phänomenologie des Geistes, Werke 3, S. 96
+  Die Wahrnehmung enthält zunächst nur einen einzigen Gegenstand, der jetzt zufällig so, ein anderes Mal anders beschaffen sein kann.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 210

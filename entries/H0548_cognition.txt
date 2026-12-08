@@ -45,6 +45,10 @@ Texts:
   Lectures on the History of Philosophy
   The Philosophy of Right
     §301
+  The Philosophy of Mind
+  The Philosophy of Nature
+    §247
+  The Encyclopaedia Logic
 Citations:
   Spirit wants to know, to think, is certain that in that it concerns itself with things, it gets to know them. It does this through the stages of intuition, presentation and thought, by concerning itself with them.
     — The Berlin Phenomenology §439 (tr. Petry)
@@ -68,3 +72,15 @@ Citations:
     — The Philosophy of Right §301 (tr. Nisbet)
     DE: Die Gewährleistung, die für das allgemeine Beste und die öffentliche Freiheit in den Ständen liegt, findet sich bei einigem Nachdenken nicht in der besonderen Einsicht derselben - denn die höchsten Staatsbeamten haben notwendig tiefere und umfassendere Einsicht in die Natur der Einrichtungen und Bedürfnisse des Staats sowie die größere Geschicklichkeit und Gewohnheit dieser Geschäfte und können ohne Stande das Beste tun …
     — Grundlinien der Philosophie des Rechts, §301, Werke 7, S. 469
+  Cognition is genuine, just in so far as the intelligence actualizes it, i.e. posits the concept of cognition for itself This formal determination has its concrete sense in the same thing as cognition does.
+    — Encyclopedia (tr. Wallace and Miller, rev. Inwood)
+  But cognition is itself the concept which is a purpose unto itself and, therefore, through its realization fulfills itself, and precisely in this fulfill ment sublates its subjectivity and the presupposed being-in-itself. – We must examine cognition, therefore, in its positive activity within it.
+    — The Science of Logic (tr. di Giovanni)
+    DE: In dem Zusammenfallen dieses Widerspruchs fällt sein Inhalt, das subjektive Erkennen und das Ding-an-sich zusammen, d. h. erweist sich als ein Unwahres. Aber das Erkennen hat durch seinen eigenen Gang seine Endlichkeit und damit seinen Widerspruch aufzulösen; jene Betrachtung, welche wir über dasselbe machen, ist eine äußerliche Reflexion; es ist aber selbst der Begriff, der sich Zweck ist, der also durch seine Realisierung sich ausführt und eben in dieser Ausführung seine Subjektivität und das vorausgesetzte Ansichsein aufhebt. - Es ist daher an ihm selbst in seiner positiven Tätigkeit zu betrachten.
+    — Wissenschaft der Logik II, Werke 6, S. 500
+  The cognition which comprehends is thus the unity of the theoretical and practical approaches: the negation of individuality is, as negation of the negative, the affirmative universality which gives permanence to its determinations; for the true individuality is at the same time within itself a universality.
+    — Encyclopedia §247, Addition (tr. Miller)
+    DE: Das begreifende Erkennen ist so die Einheit des theoretischen und praktischen Verhaltens: die Negation der Einzelheit ist als Negation des Negativen die affirmative Allgemeinheit, die den Bestimmungen Bestehen gibt; denn die wahrhafte Einzelheit ist zugleich Allgemeinheit in sich selbst.
+    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 22
+  Genuine cognition of an ob-ject, on the other hand, has to be such that the ob-ject determines itself from within itself, and does not acquire its predicates in this external way.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)

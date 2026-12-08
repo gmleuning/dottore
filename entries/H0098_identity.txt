@@ -53,6 +53,7 @@ Texts:
     §439
   The Encyclopaedia Logic
     §114
+  Lectures on the History of Philosophy
 Citations:
   Essence is simple immediacy as sublated immediacy. Its negativity is its being; it is equal to itself in its absolute negativity by virtue of which otherness and reference to other have as such simply disappeared into pure self-equality. Essence is therefore simple self-identity.
     — The Science of Logic, The determinations of reflection › Identity (tr. di Giovanni)
@@ -78,3 +79,13 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Aber diese Identität hat so sehr die Bestimmung der Negativität; sie ist die Negation oder Bestimmtheit, welche sich auf sich bezieht; so ist der Begriff Einzelnes. Jedes von ihnen ist die Totalität, jedes enthält die Bestimmung des Anderen in sich, und darum sind diese Totalitäten ebenso schlechthin nur eine, als diese Einheit die Diremtion ihrer selbst in den freien Schein dieser Zweiheit ist - einer Zweiheit, welche in dem Unterschied des Einzelnen und Allgemeinen als vollkommener Gegensatz erscheint, der aber so sehr Schein ist, daß, indem das eine begriffen und ausgesprochen wird, darin das andere unmittelbar begriffen und ausgesprochen ist.
     — Wissenschaft der Logik II, Werke 6, S. 252
+  Thus the principle of identity reads: "Everything is identical with itself, A = PI.'; and negatively: "A cannot be both A and non-A at the same time."-Instead of being a true law of thinking, this principle is nothing but the law of the abstract understanding.
+    — Encyclopedia §114 (tr. Geraets, Suchting and Harris)
+    DE: Der Satz der Identität lautet demnach: »Alles ist mit sich identisch-, A = A«; und negativ: »A kann nicht zugleich A und nicht A sein«. - Dieser Satz, statt ein wahres Denkgesetz zu sein, ist nichts als das Gesetz des abstrakten Verstandes.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §114, Werke 8, S. 237
+  Identität ist eine ganz abstrakte, daher oberflächliche und leere Bestimmung; »das wesentliche Sein aber ist die Wirksamkeit (Entelechie)«.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 201
+  Thus identity is such only as a moment of itself, as determination of simple self-equality over against absolute difference.
+    — The Science of Logic (tr. di Giovanni)
+    DE: So als ihr Moment ist sie erst die Identität als solche als Bestimmung der einfachen Gleichheit mit sich selbst, gegen den absoluten Unterschied.
+    — Wissenschaft der Logik II, Werke 6, S. 42
