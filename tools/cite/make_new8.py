@@ -1,4 +1,4 @@
-"""Round 8: per-entry targets (targets.json). Term-anchored candidates (tgen.py -> tcand8.jsonl, ids t#) and
+"""Round 8 (and later rounds: ROUND=9 reads tcand9/ecand9/keep9/need9 and writes new9): per-entry targets (targets.json). Term-anchored candidates (tgen.py -> tcand8.jsonl, ids t#) and
 English-anchored candidates (egen.py -> ecand8.jsonl, ids e#) kept in review (keep8.txt) -> new8.jsonl.
 Picks are listed in order of preference and capped per entry at what the entry still needs."""
 import json, os, re, sys
@@ -6,6 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE); sys.path.inse
 DATA = os.environ.get('DOTTORE_CITE_DATA', os.path.join(HERE, '..', '..', 'work', 'cite'))
 import spell, emb
 import numpy as np
+RD = os.environ.get('ROUND', '8')
 from tgen import S, EN
 from common import DE_TITLE
 from assemble import TITLE, PART
@@ -31,16 +32,17 @@ REP8 = [(' 9 1 ', ' '), ('self relating', 'self-relating'), ('obj ectively', 'ob
         ('sieh ganz', 'sich ganz'), ('Reflexion-in-sieh', 'Reflexion-in-sich'), ('fist]', '[ist]'), ('leb, der', 'Ich, der'),
         ('Heraküt', 'Heraklit'), ('Leibniz*', 'Leibniz’'), ('ancilla fideiy', 'ancilla fidei,'), ('welter', 'weiter')]
 NODE8 = set()
-T = [json.loads(l) for l in open(os.path.join(DATA, 'tcand8.jsonl'), encoding='utf-8')]
-E = [json.loads(l) for l in open(os.path.join(DATA, 'ecand8.jsonl'), encoding='utf-8')]
-need = json.load(open(os.path.join(DATA, 'need8.json')))      # per entry: targets.json minus its count before round 8 (as tgen.py computed it)
+T = [json.loads(l) for l in open(os.path.join(DATA, f'tcand{RD}.jsonl'), encoding='utf-8')]
+_ep = os.path.join(DATA, f'ecand{RD}.jsonl')
+E = [json.loads(l) for l in open(_ep, encoding='utf-8')] if os.path.exists(_ep) else []   # round 10 had no English-anchored pass
+need = json.load(open(os.path.join(DATA, f'need{RD}.json')))      # per entry: targets.json minus its count before round 8 (as tgen.py computed it)
 
 def rep(s, pairs):
     for a, b in pairs: s = s.replace(a, b)
     return s
 
 def trow(i):
-    r = dict(T[i]); r['tcand8'] = i
+    r = dict(T[i]); r['tcand' + RD] = i
     if r['de']:
         r['en'] = fix2(re.sub(r'\s+', ' ', rep(r['en'], REP6 + REP8))).strip()
         r['de'] = spell.fix(rep(r['de'], REP8))[0]
@@ -49,7 +51,7 @@ def trow(i):
     return r
 
 def erow(i):
-    r = dict(E[i]); r['ecand8'] = i; en = r['en']
+    r = dict(E[i]); r['ecand' + RD] = i; en = r['en']
     for c in CUT:
         if en.startswith(c): en = en[len(c):]
     r['en'] = fix2(re.sub(r'\s+', ' ', rep(en, REP7 + REP8))).strip()
@@ -79,7 +81,7 @@ def erow(i):
     return r
 
 if __name__ == '__main__':
-    ids = open(os.path.join(DATA, 'keep8.txt')).read().split()
+    ids = open(os.path.join(DATA, f'keep{RD}.txt')).read().split()
     out, seen, cnt = [], set(), {}
     for x in ids:
         r = trow(int(x[1:])) if x[0] == 't' else erow(int(x[1:]))
@@ -90,6 +92,6 @@ if __name__ == '__main__':
         if cnt.get(nid, 0) >= need.get(nid, 99): continue
         seen.add(k); kd and seen.add(kd); cnt[nid] = cnt.get(nid, 0) + 1
         r['pick'] = x; out.append(r)
-    with open(os.path.join(DATA, 'new8.jsonl'), 'w', encoding='utf-8') as o:
+    with open(os.path.join(DATA, f'new{RD}.jsonl'), 'w', encoding='utf-8') as o:
         for r in out: o.write(json.dumps(r, ensure_ascii=False) + '\n')
     print(len(out), 'rows;', sum(bool(r['de']) for r in out), 'with a second language;', len(cnt), 'entries')

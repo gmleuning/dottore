@@ -52,7 +52,7 @@ def main():
     ENT = entries.load()
     # German already cited, or already offered (any round): not offered again
     used = set()
-    for f in ('align5.jsonl', 'new.jsonl', 'new2.jsonl', 'new4.jsonl', 'cand_new.jsonl', 'new6.jsonl', 'new7.jsonl', 'tcand.jsonl'):
+    for f in ('align5.jsonl', 'new.jsonl', 'new2.jsonl', 'new4.jsonl', 'cand_new.jsonl', 'new6.jsonl', 'new7.jsonl', 'tcand.jsonl', 'tcand8.jsonl', 'ecand8.jsonl', 'new8.jsonl', 'tcand9.jsonl', 'ecand9.jsonl'):
         p = os.path.join(DATA, f)
         if os.path.exists(p):
             for l in open(p, encoding='utf-8'):

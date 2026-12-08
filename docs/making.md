@@ -117,7 +117,11 @@ entry's German head is the subject of a statement ("Das Dasein ist …"); `egen`
 translations (`make_new7`). Round 8 (`make_new8`, slips fixed by `fix_new8`) runs both with per-entry targets:
 `targets.py` counts, for each entry, the passages in which its head is the subject of a statement, and gives an entry a
 target of 2 to 10 quotations by that count (a concept Hegel treats at length gets many, a passing term few); the
-generators then look only for what each entry still lacks. `locgen` adds further § and ¶ locations to `Texts` where the head is the subject of a statement close in
+generators then look only for what each entry still lacks. Rounds 9 and 10 rerun `make_new8` with `ROUND=9` / `ROUND=10`
+(reading `tcand9`/`ecand9`/`keep9`, writing `new9`, and so on; round 10 had no English-anchored pass), with slips fixed by
+`fix_new9` and `fix_new10`. Round 10 loosened the term-anchored search (the head need not be the grammatical subject), so
+its review also dropped rows that used the head in another sense than the entry's: the Logic's *bestimmter Inhalt* under the
+artist's theme, Leibniz's harmony under the harmony of abstract form, chemistry under the sculptor's gold. `locgen` adds further § and ¶ locations to `Texts` where the head is the subject of a statement close in
 meaning to the entry (only those scoring 0.65 or more are applied). `spell.py` repairs OCR misreadings in the German.
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
