@@ -14,8 +14,8 @@ N:
   acrospire†, plumule, off-shoot, ramification
   the vegetable organism
   cole, banana, lily, ginger, garlic, violet, ivy, herb, iris, vine, mustard, squash, achar, cubeb, fitchet, fitchew†, fourmart†
-  pineapple, clocks, rosemary, rue, broccoli, spinach, sesame, medic, evergreen, cactus, hops, clover, ornamental, napa, celery, parsley, asparagus, thistle, cauliflower, tulip, climber, trumpets, pia, dill, peppermint, angelica, thyme, truffle, aloe, beet, cumin, succulent, ramona, fennel, coriander, creeper, primrose, dandelion, cilantro, wort, turmeric, lupin, licorice, candida, oregano, lucerne, buttercup, buckwheat, angelique, clary, wasabi, pansy, blinks, seedling, soya, agave, nettle, cardamom, wildflower, catnip, salvia, plantain, hoya, balsam, anise, phytoplankton, cultivar, collard, morel, chives, chamomile, woodbine, agueweed†, boneset, feverroot†, quinquina†, flow'ret gay†
-  herbaceous plant, baby blue-eyes, forget-me-not, earth-ball, touch-me-not, rock plant, money plant, gas plant, bar-room plant, air plant, wild coffee, garden plant, love apple, mad apple, cast-iron plant, red fox, silver dollar, garden egg, dead-men's-fingers, golden thread, yellow root, stone-root, stone root, pot plant, butter-flower, tall-grass, silver grass, short-grass, rush-grass, rush grass, love grass, giant star grass, finger grass, bunch grass, blue grass, beach grass, bay grass, sword grass, earth-tongue, drop-seed, morning glory, dead-man's-fingers, white rocket, wall rocket, sea-rocket, mouse ear, garden rocket, golden seal, devil grass, blue stem, blue devil, globe flower, mad-dog weed, heart-leaf, bible leaf, tobacco plant, sheep plant, ladies' tobacco, sea cole
+  pineapple, rosemary, rue, broccoli, spinach, sesame, medic, evergreen, cactus, hops, clover, ornamental, napa, celery, parsley, asparagus, thistle, cauliflower, tulip, climber, pia, dill, peppermint, angelica, thyme, truffle, aloe, beet, cumin, succulent, fennel, coriander, creeper, primrose, dandelion, cilantro, wort, turmeric, lupin, licorice, oregano, lucerne, buttercup, buckwheat, angelique, clary, wasabi, pansy, blinks, seedling, soya, agave, nettle, cardamom, wildflower, catnip, salvia, plantain, hoya, balsam, anise, phytoplankton, cultivar, collard, morel, chives, chamomile, woodbine, agueweed†, boneset, feverroot†, quinquina†, flow'ret gay†
+  herbaceous plant, baby blue-eyes, forget-me-not, earth-ball, touch-me-not, rock plant, money plant, gas plant, bar-room plant, air plant, wild coffee, garden plant, love apple, mad apple, cast-iron plant, silver dollar, garden egg, dead-men's-fingers, golden thread, yellow root, stone-root, stone root, pot plant, butter-flower, tall-grass, silver grass, short-grass, rush-grass, rush grass, love grass, giant star grass, finger grass, bunch grass, blue grass, beach grass, bay grass, sword grass, earth-tongue, drop-seed, morning glory, dead-man's-fingers, white rocket, wall rocket, sea-rocket, mouse ear, garden rocket, golden seal, devil grass, blue stem, blue devil, globe flower, mad-dog weed, heart-leaf, bible leaf, tobacco plant, sheep plant, ladies' tobacco, sea cole
   woods, pumpkin, woodland, raspberry, cucumber, watermelon, kiwi, bittersweet, swede
   seaweed, kelp, wrack, algae
   phyton
@@ -56,6 +56,7 @@ Texts:
   The Philosophy of Nature
     §§343–349
   The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 113
 Citations:
   In the plant, which is only the first, immediate stage of subjective vitality, the objective organism and its subjectivity are still immediately identical.
     — Encyclopedia §343 (tr. Miller)

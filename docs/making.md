@@ -146,6 +146,22 @@ hand. The drops are listed in `work/cite/drop_quotes.tsv`, which `build_plan` ho
 `Texts` locations such a quotation had added; the same pass skips a quotation an entry already has. `tools/dedupe.py`
 removes a word listed twice in the same part of speech of one entry, keeping the first place and any cross-reference.
 
+A second spot check (entries 15, 99, 303, 402, 555, 690, 888, 971, 1000, 1200) found three faults common enough to need
+routines. **Wrong-sense words**: the frequency, WordNet and coverage generators placed words by a homonym or into the
+wrong category (computer memory under Mechanical Memory, poker and lotto under the athlete, furniture under the house,
+a dreidel and a seatbelt under clothing, *widow* and *mouse* as verbs of motion). Neither the sentence model nor
+Wiktionary's labels separated these from good words, so they were read by hand; `tools/term_edits.tsv` lists every drop
+or correction with its reason and `tools/term_edits.py` applies it (564 words dropped, 4 corrected in the first pass;
+words that are only generic for a narrow head were left). **OCR and typesetting debris** in the quotations:
+`work/cite/text_repair.py` (copy in `tools/cite/`) corrects one-letter OCR confusions in German (*Zuknnft*,
+*Wirkliehe*) against the Werke's own vocabulary, trims section numbers and headings run into a German line (keeping the
+part the English renders), completes German cut off after an abbreviation, removes dangling section letters and
+footnote numbers. **Works without a location** in `Texts`: `tools/fill_locations.py` gives each the location of the
+entry's quotations from it, the English source's own location where it has one, otherwise the Suhrkamp Werke page
+(551 works; 59 works the entry does not quote are left as they are). A German line that renders the wrong sentence,
+but has no debris, is not caught by any of these: the sentence model scores a neighbouring sentence almost as high as
+the right one, so such cases are fixed by hand when found.
+
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 
 ## Build

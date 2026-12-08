@@ -5,9 +5,9 @@ Gloss: The breaking up of a compound into its components; analysis, decompositio
 HGloss: The separation of the neutral product into its components; reduction, the inverse of combination.
 
 N:
-  separation; decomposition, analysis, resolution, dissociation, disintegration, breakdown, breakup, extraction, distillation, sublimation, precipitation, refinement, purification, filtration, electrolysis, sublimination†, ebullioscope†
+  separation; decomposition, analysis, resolution, dissociation, disintegration, breakdown, breakup, extraction, distillation, sublimation, precipitation, refinement, purification, filtration, electrolysis
   dissection, catalysis, dissolution, corruption &c H0759, dispersion &c H0042, disjunction
-  parting, circumcision, detachment, segregation, divorce, sejunction, seposition†, diduction†, diremption, discerption†, elision, caesura, break, fracture, division, subdivision, rupture, compartition†, dismemberment, dislocation, luxation, severance, disseverance, scission, rescission, abscission, laceration, dilaceration†, disruption, abruption, avulsion, divulsion†, section, resection, cleavage, fission, partibility†, separability, evulsion†
+  parting, detachment, segregation, divorce, sejunction, seposition†, diduction†, diremption, discerption†, elision, caesura, break, fracture, division, subdivision, rupture, compartition†, dismemberment, dislocation, luxation, severance, disseverance, scission, rescission, abscission, laceration, dilaceration†, disruption, abruption, avulsion, divulsion†, section, resection, cleavage, fission, partibility†, separability, evulsion†
   reduction
 
 V:
@@ -19,7 +19,7 @@ V:
 
 Adj:
   separated, decomposed, isolated, refined, distilled, pure
-  disjoined, discontinuous &c H0050, multipartite, abstract, disjunctive, secant, insular, disparate, discrete, far between, loose, free, unattached, unannexed, unassociated, unconnected, distinct, straggling, rift, reft, breachy†, rimose†, rimulose†, crossbarred†, palmiped†
+  disjoined, discontinuous &c H0050, multipartite, abstract, disjunctive, secant, insular, disparate, discrete, loose, free, unattached, unannexed, unassociated, unconnected, distinct, straggling, rift, reft, breachy†, rimose†, rimulose†
   catalytic, analytical, resolvent, separative, solvent
   analytic
 

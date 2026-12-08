@@ -6,12 +6,12 @@ HGloss: The stipulation, the outward form in which the agreement of wills exists
 
 N:
   form of the contract; stipulation, formality, formal requirements, execution, signature, seal &c H0661, deed, the written instrument, the spoken word, the handshake, consideration, terms and conditions, clause, provision
-  voucher, certificate, document, warranty &c H0704, testamur†, pi ce justificative†
+  voucher, certificate, document, warranty &c H0704, testamur†, pièce justificative†
   acceptance, indorsement†, stamp
   promise, word, pledge, vow, oath &c H0662
   condition, proviso &c H0113, specification
   clauses, provisions, covenant, obligation, ultimatum, sine qua non
-  mark, autograph, autography, attestation, hand, hand writing, sign manual, cipher, hand and seal [Law], paraph†, brand, superscription, endorsement
+  mark, autograph, autography, attestation, hand, sign manual, cipher, hand and seal [Law], paraph†, brand, superscription, endorsement
   ratification, completion, signet
   conditions, terms, articles, articles of agreement, memorandum, muniment
   memo
@@ -25,19 +25,17 @@ V:
 
 Adj:
   formal, executed, signed and sealed, stipulated, written, verbal
-  writing, in black and white, under one's hand
+  in black and white, under one's hand
 
 Adv:
   in writing, in due form, formally
   under seal
 
 F:
-  Latin: stipulatio, sine qua non, casus foederris, sigil
+  Latin: stipulatio, sine qua non, casus foederis
 
 Phr:
   signed, sealed, and delivered
-  in for a penny in for a pound
-  gage d'amour
 
 # ---- Hegel ----
 Def: The form of contract is the stipulation, the outward expression in which the agreement of wills exists. Contract is formal when only one party alienates and the other appropriates, as in gift, and real when each both alienates and acquires, as in exchange. In the stipulation the will, the substance of the contract, already exists before performance.
@@ -45,6 +43,7 @@ Texts:
   The Philosophy of Right
     §§76–79
   The Philosophical Propaedeutic
+    Werke 4, S. 242
 Citations:
   Contract is formal when the double consent whereby the common will is brought into existence is apportioned between the two contracting parties so that one of them has the negative moment—the alienation of a thing—and the other the positive moment—the appropriation of the thing. Such a contract is gift. But contract may be called real [reell] when each of the two contracting wills is the totality of these mediating moments and therefore in such a contract becomes a property owner and remains so. This is a contract of exchange.
     — The Philosophy of Right §76 (tr. Knox, rev. Houlgate)

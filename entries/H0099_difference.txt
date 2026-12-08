@@ -7,22 +7,22 @@ HGloss: The negativity of reflection, essence distinguishing itself from itself;
 N:
   difference; distinction, distinctness, otherness, alterity, heterogeneity, dissimilarity &c H0101, unlikeness, disparity &c H0054, discrepancy, divergence, deviation, variance, variation, contrast, discrimination &c H0669, differentiation, diversity &c H0101; nuance, shade of difference, subtlety, fine distinction, hair-splitting, discrepance†
   variety, disagreement &c H0103, contradistinction, alteration
-  dissimilaritude†, dissemblance, oogamy†
+  dissimilaritude†, dissemblance
   nice distinction, delicate distinction, subtle distinction, differentia
   diorism†, perception of difference
   mismatch, disproportion, dissimilitude, inequality, disproportionateness†, repugnance, inequation†
   non-identity
-  variant, variability, degenerate, deviant
+  variant, variability
 
 V:
-  differ, vary &c H0007, diverge &c H0238, deviate &c H0238, contrast, depart from, be distinct from, be different; distinguish, discriminate, differentiate, tell apart, set apart, mark off, draw a distinction, split hairs, gybe
+  differ, vary &c H0007, diverge &c H0238, deviate &c H0238, contrast, depart from, be distinct from, be different; distinguish, discriminate, differentiate, tell apart, set apart, mark off, draw a distinction, split hairs
   ablude†, divaricate
   severalize†, draw the line
   alternate, swerve
 
 Adj:
   different, differing, distinct, other, unlike, dissimilar, disparate, divergent, discrepant, heterogeneous, contrasting, contrastive, distinguishable, distinctive, differential, diacritical
-  diverse, multifarious, polyglot, varied, modified, various, divers†, all manner of, all kinds of, variform &c H0101, daedal†
+  diverse, multifarious, varied, modified, various, divers†, all manner of, all kinds of, variform &c H0101, daedal†
   of a different kind, unique
   polymorphous, multiform, diversified, manifold, many-sided
   another, not the same, unequal &c H0054
@@ -35,7 +35,6 @@ F:
   Latin: differentia, differentia specifica [specific difference], per contra, differ toto coelo, distinctio formalis [formal distinction] [Duns Scotus]
   Greek: diaphora
   French: différance [Derrida], répétition [Deleuze]
-  Italian: differ longo intervallo
   Sanskrit: bheda [difference], viśeṣa [distinction, particularity]
 
 Phr:
@@ -56,6 +55,7 @@ Texts:
     ¶202
     ¶586
   Nuremberg and Heidelberg Writings
+    Werke 4, S. 117
   The Philosophy of Mind
     §423
   The Encyclopaedia Logic
@@ -63,17 +63,17 @@ Texts:
 Citations:
   Difference is, therefore, itself and identity. The two together constitute difference; difference is the whole and its moment.
     — The Science of Logic, The determinations of reflection › Difference (tr. di Giovanni)
-    DE: Der Unterschied, so als Einheit seiner und der Identität, ist an sich selbst bestimmter Unterschied.
+    DE: Er ist also er selbst und die Identität. Beide zusammen machen den Unterschied aus; er ist das Ganze und sein Moment.
     — Wissenschaft der Logik II, Werke 6, S. 48
   This is to be regarded as the essential nature of reflection and as the determined primordial origin of all activity and self-movement.
     — The Science of Logic, The determinations of reflection › Difference (tr. di Giovanni)
-    DE: Es ist ein höchst wichtiger Begriff, daß die Veränderungen der Monade als passivitätslose Aktionen, als Manifestationen ihrer selbst vorgestellt [werden] und das Prinzip der Reflexion-in-sich oder der Individuation als wesentlich hervorsteht.
-    — Wissenschaft der Logik II, Werke 6, S. 200
+    DE: Dies ist als die wesentliche Natur der Reflexion und als bestimmter Urgrund aller Tätigkeit und Selbstbewegung zu betrachten.
+    — Wissenschaft der Logik II, Werke 6, S. 48
   The differences which in the pure thinking of itself are only the abstraction of differences become here all of the differences, and every differentiated being becomes a difference of self-consciousness.
     — The Phenomenology of Spirit ¶202 (tr. Pinkard)
     DE: Die Unterschiede, welche im reinen Denken seiner selbst nur die Abstraktion der Unterschiede sind, werden hier zu allen Unterschieden und alles unterschiedene Sein zu einem Unterschiede des Selbstbewußtseins.
     — Phänomenologie des Geistes, Werke 3, S. 160
-  The difference, however, which accrues to numbers as quanta is external identity and external distinction, equality and inequality, and these are moments of reflection which we shall have to treat among the determinations of essence under the heading of “difference.”28 …
+  The difference, however, which accrues to numbers as quanta is external identity and external distinction, equality and inequality, and these are moments of reflection which we shall have to treat among the determinations of essence under the heading of “difference.” …
     — The Science of Logic (tr. di Giovanni)
     DE: Der Unterschied aber, der den Zahlen als Quantis zukommt, ist die äußerliche Identität und der äußerliche Unterschied, die Gleichheit und Ungleichheit, welches Reflexionsmomente und unter den Bestimmungen des Wesens beim Unterschiede abzuhandeln sind.
     — Wissenschaft der Logik I, Werke 5, S. 235
@@ -83,11 +83,11 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
   Difference in itself is the difference that refers itself to itself; thus it is the negativity of itself, the difference not from another but of itself from itself; it is not itself but its other.
     — The Science of Logic (tr. di Giovanni)
-    DE: Hier in der Sphäre der Reflexion tritt der Unterschied als reflektierter auf, der so gesetzt ist, wie er an sich ist. 2. Der Unterschied an sich ist der sich auf sich beziehende Unterschied; so ist er die Negativität seiner selbst, der Unterschied nicht von einem Anderen, sondern seiner von sich selbst; er ist nicht er selbst, sondern sein Anderes.
+    DE: Der Unterschied an sich ist der sich auf sich beziehende Unterschied; so ist er die Negativität seiner selbst, der Unterschied nicht von einem Anderen, sondern seiner von sich selbst; er ist nicht er selbst, sondern sein Anderes.
     — Wissenschaft der Logik II, Werke 6, S. 47
   Difference, inasmuch as it has two such moments which are themselves reflections into themselves, is diversity.
     — The Science of Logic (tr. di Giovanni)
-    DE: Der Unterschied, indem er zwei solche Momente hat, die selbst die Reflexionen-in-sich sind, ist Verschiedenheit. 2. Die Verschiedenheit 1. Die Identität zerfällt an ihr selbst in Verschiedenheit, weil sie als absoluter Unterschied in sich selbst sich als das Negative ihrer setzt und diese ihre Momente, sie selbst und das Negative ihrer, Reflexionen-in-sich, identisch mit sich sind; oder eben weil sie ihr Negieren unmittelbar selbst aufhebt und in ihrer Bestimmung in sich reflektiert ist.
+    DE: Der Unterschied, indem er zwei solche Momente hat, die selbst die Reflexionen-in-sich sind, ist Verschiedenheit.
     — Wissenschaft der Logik II, Werke 6, S. 48
   Difference in general contains both its sides as moments; in diversity, these sides fall apart as indifferent to each other; and in opposition as such, they are the moments of difference, each determined by the other and hence only moments.
     — The Science of Logic (tr. di Giovanni)
