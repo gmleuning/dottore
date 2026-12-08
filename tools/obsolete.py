@@ -22,7 +22,8 @@ OBS = os.path.join(ROOT, 'work', 'obs')
 sys.path.insert(0, os.path.join(ROOT, 'work', 'cite'))
 OLD = {'obsolete', 'archaic'}             # tags that make a sense not current
 SECS = ('N', 'V', 'Adj', 'Adv')
-CURRENT = {'extenuate'}   # checked by hand: Wiktionary's extract labels it obsolete in every sense (tags leaking between senses)
+CURRENT = {'extenuate'}
+OBSOLETE = {'Jahweh'}     # checked by hand: an archaic spelling (now Yahweh) that Wiktionary lacks   # checked by hand: Wiktionary's extract labels it obsolete in every sense (tags leaking between senses)
 STOP = set('a an the of to in on at by for with and or as be is it its his her their one oneself no not all out up off '
            'from into upon over under than that this so do make get have give take go come put set'.split())
 
@@ -70,6 +71,7 @@ def main():
     def word_status(c, sec):
         if c.lower() in HEG: return 'hegel', None
         if c in CURRENT: return 'current', []
+        if c in OBSOLETE: return 'old', [{'tags': ['archaic'], 'raw': [], 'g': 'archaic spelling', 'formof': False}]
         ds = lookup(c)
         if not ds: return ('unused' if unused(c) else 'absent'), None
         inpos = [d for d in ds if d['pos'] in POS.get(sec, ())] or ds
