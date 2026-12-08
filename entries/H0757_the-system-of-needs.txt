@@ -14,13 +14,13 @@ N:
   money, legal tender, money matters, money market, finance, funds, treasure, capital, stock, assets &c H0684, wealth &c H0763, supplies, ways and means, wherewithal, sinews of war, almighty dollar, needful, cash, mammon, reenforcements†
   currency counter, currency exchange
   exchange rate, rate of exchange, floating exchange rates, fixed rates
-  paper money, greenback, major denomination, minor denomination, money order, postal money order, Post Office order, bank note, bond, bill of exchange, order, warrant, coupon, debenture, exchequer bill, assignat†, blueback [U.S.], hundi†, shinplaster [U.S.]
+  paper money, greenback, major denomination, minor denomination, money order, postal money order, Post Office order, bank note, bond, bill of exchange, order, warrant, coupon, debenture, exchequer bill, assignat†, blueback [U.S.], hundi, shinplaster [U.S.]
   note, note of hand, promissory note, I O U, draft, check, cheque, back-dated check, negotiable order of withdrawal, NOW
-  currency, circulating medium, specie, coin, hard cash, cold cash, dollar, sterling coin, pounds shillings and pence, Ls.d, pocket, breeches pocket, purse, money in hand, cash at hand, ready money, ready cash, slug [U.S.], wad [Slang] wad of bills [U.S.], wad of money, thick wad of bills, roll of dough [Coll.], rhino†, blunt†, dust†, mopus†, tin†, salt†, chink†, bottom dollar, buzzard dollar†, checks, dibs [Slang], droil†
+  currency, circulating medium, specie, coin, hard cash, cold cash, dollar, sterling coin, pounds shillings and pence, Ls.d, pocket, breeches pocket, purse, money in hand, cash at hand, ready money, ready cash, slug [U.S.], wad [Slang] wad of bills [U.S.], wad of money, thick wad of bills, roll of dough [Coll.], rhino, blunt, dust, mopus, tin, salt, chink, bottom dollar, buzzard dollar†, checks, dibs [Slang], droil†
   the economic order, the market
-  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half- dime†, V nickel†, disme†, mercury dime†, Susan B. Anthony dollar†
+  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half- dime†, V nickel, disme†, mercury dime, Susan B. Anthony dollar†
   appropriation, kale, quid, cryptocurrency, lev, clams, franc, medallion, subunit, coinage, baht, hao, taka, sou, fen, lolly, schilling, agora, fiver, sixpence, naira, kobo, farthing
-  guinea, rand, yuan, tanner, lettuce, heller, som, shilling, housework, rupee, peso, lira, ruble, doit†, stiver†, rouleau†
+  guinea, rand, yuan, tanner, lettuce, heller, som, shilling, housework, rupee, peso, lira, ruble, doit, stiver†, rouleau
   income, earnings, profit, profits, revenue, turnover, costs, cost, expense, expenses, pricing, price, finances, funding, financing, investment, investing, banking, accounting, audit, payroll, pension, subsidy, tax, taxes, taxpayer, inflation, recession, the economy, capitalism, socialism, monopoly, billionaire, millionaire, the one percent, nonprofit, charity, fundraiser, crowdfunding, crypto, bitcoin, credit card, debit card, ATM, cash machine, cashback, mortgage, rent, loan, debt, overdraft, impropriation†, usucaption†, accepta†
   oeconomy
   chrysology†
@@ -33,7 +33,7 @@ V:
 
 Adj:
   economic, commercial, interdependent, market-based, productive
-  financial, fiscal, monetary, profitable, affordable, cheap, pricey, expensive, costly, overpriced, broke, skint [Brit. Slang], loaded [Slang], minted [Brit. Slang], well off, poor, rich, wealthy, crumenal†, numismatical†, nummary†, fortuneless†, dowerless†, moneyless†, unportioned†, unmoneyed†, unexpensive†
+  financial, fiscal, monetary, profitable, affordable, cheap, pricey, expensive, costly, overpriced, broke, skint [Brit. Slang], loaded [Slang], minted [Brit. Slang], well off, poor, rich, wealthy, crumenal†, numismatical†, nummary†, fortuneless†, dowerless†, moneyless, unportioned†, unmoneyed†, unexpensive†
 
 Adv:
   economically, on the market

@@ -6,10 +6,10 @@ HGloss: The elements in their living process with one another, the life of the e
 
 N:
   meteorological process; weather, climate, atmosphere, meteorology; rain, snow, hail, sleet, fog, mist, cloud, storm, tempest, thunder, lightning, wind, gale, hurricane, typhoon, cyclone, monsoon, drought; precipitation, evaporation, condensation, the water cycle; elemental process
-  gust, blast, squall, half a gale, whirlwind, tornado, samiel, anticyclone, simoon†, simoom, harmattan†, trade wind, sirocco, mistral, bise†, tramontane, levanter, capful of wind, fresh breeze, stiff breeze, keen blast, blizzard, barber [Can.], candelia†, chinook, foehn, khamsin†, norther, vendaval†, wuther†
+  gust, blast, squall, half a gale, whirlwind, tornado, samiel, anticyclone, simoon†, simoom, harmattan, trade wind, sirocco, mistral, bise, tramontane, levanter, capful of wind, fresh breeze, stiff breeze, keen blast, blizzard, barber [Can.], candelia†, chinook, foehn, khamsin, norther, vendaval†, wuther†
   rainfall, serein†, shower, scud, downpour, driving rain, drenching rain, cloudburst, hyetology†, hyetography†, predominance of Aquarius†, reign of St. Swithin, stillicidum†, plash, dropping, falling weather, northeaster
-  vapor, haze, steam, geyser, messenger, rack, nimbus, cumulus, woolpack†, cirrus, stratus, cirrostratus, cumulostratus, cirrocumulus, mackerel sky, mare's tale, dirty sky, curl cloud, frost smoke, thunderhead
-  ice, snowflake, snow crystal, snow drift, hailstone, rime, frost, hoar frost, white frost, hard frost, sharp frost, barf, glaze [U.S.], lolly [U.S.], icicle, thick-ribbed ice, fall of snow, heavy fall, iceberg, icefloe, floe berg, glacier, nevée, serac†, pruina†, snowdrift
+  vapor, haze, steam, geyser, messenger, rack, nimbus, cumulus, woolpack, cirrus, stratus, cirrostratus, cumulostratus, cirrocumulus, mackerel sky, mare's tale, dirty sky, curl cloud, frost smoke, thunderhead
+  ice, snowflake, snow crystal, snow drift, hailstone, rime, frost, hoar frost, white frost, hard frost, sharp frost, barf, glaze [U.S.], lolly [U.S.], icicle, thick-ribbed ice, fall of snow, heavy fall, iceberg, icefloe, floe berg, glacier, nevée, serac, pruina†, snowdrift
   draught, flatus, afflatus, efflation†, eluvium†, air, breath, breath of air, puff, whiff, zephyr, breeze, drift, aura, stream, current, jet stream, undercurrent
   rise and fall of the barometer, isobar
   turmoil &c H0196, ferment &c H0238, rough weather, earthquake, volcano, thunderstorm, barm†, ventosity†
@@ -24,12 +24,12 @@ N:
 
 V:
   rain, pour, drizzle, snow, hail, storm, blow, thunder, lighten, cloud over, clear up, evaporate, condense, precipitate, displode†
-  rain hard, rain in torrents, rain cats and dogs, rain pitchforks, pour with rain, spit, set in, mizzle†
+  rain hard, rain in torrents, rain cats and dogs, rain pitchforks, pour with rain, spit, set in, mizzle
 
 Adj:
-  meteorological, atmospheric, climatic, climatological, stormy, tempestuous, rainy, cloudy, clear, fair, foul, inclement, clement, meandry†, meandrous†, streamy†, stillicidous†, stillatitious†
+  meteorological, atmospheric, climatic, climatological, stormy, tempestuous, rainy, cloudy, clear, fair, foul, inclement, clement, meandry†, meandrous†, streamy, stillicidous†, stillatitious†
   blowing, windy, flatulent, breezy, gusty, squally, blustering, boisterous &c H0131
-  airy, aerial, aeriform†, weatherwise†
+  airy, aerial, aeriform, weatherwise
   wet, sunny, foggy, misty, snowy, icy, humid, muggy, sticky, chilly, nippy [Brit. Coll.], freezing, baltic [Brit. Slang], boiling, roasting, scorching, sweltering, mild, balmy, grey, gray, algid†
 
 Adv:

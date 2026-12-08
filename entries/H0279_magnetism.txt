@@ -6,11 +6,11 @@ HGloss: Shape as the linear tension of opposed poles united in a neutral middle,
 
 N:
   magnetism; magnet, lodestone, loadstone, magnetic needle, compass, polarity, poles, north pole, south pole, magnetic field, lines of force, attraction and repulsion; neutral point, point of indifference; animal magnetism &c H0433
-  lodestar, loadstar†, permanent magnet, siderite, magnetite, electromagnet, magnetic coil, voice coil, magnetic dipole, motor coil, rotor, stator, handpost†, fingerpost†, balize†
+  lodestar, loadstar, permanent magnet, siderite, magnetite, electromagnet, magnetic coil, voice coil, magnetic dipole, motor coil, rotor, stator, handpost†, fingerpost†, balize†
   magnetic pole, magnetic monopole
-  contraposition†, opposition, inversion &c H0228, opposite side, reverse, inverse, counterpart, antipodes, opposite poles
+  contraposition, opposition, inversion &c H0228, opposite side, reverse, inverse, counterpart, antipodes, opposite poles
   electrical attraction, electricity, static electricity, static, static cling, magnetic attraction, gravity, attraction of gravitation
-  attraction, attractiveness, attractivity†, drawing to, pulling towards, adduction†
+  attraction, attractiveness, attractivity†, drawing to, pulling towards, adduction
   electrical charge, positive charge, negative charge
   magnetic repulsion, magnetic levitation, antigravity
   magnetic force
@@ -19,7 +19,7 @@ N:
 V:
   magnetize, attract, repel, polarize, draw, orient, point north
   draw towards, pull towards, drag towards, adduce
-  push from, drive apart, drive from &c H0242, chase, dispel, retrude†, abduce†, abduct, send away, repulse
+  push from, drive apart, drive from &c H0242, chase, dispel, retrude†, abduce, abduct, send away, repulse
 
 Adj:
   magnetic, polar, bipolar, attractive, magnetized, ferromagnetic

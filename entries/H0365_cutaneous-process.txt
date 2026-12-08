@@ -7,10 +7,10 @@ HGloss: The cutaneous process, the skin's absorbing and exhaling, the organism's
 N:
   cutaneous process
   perspiration, sweat, transpiration, skin, hide, integument
-  tegument, pellicle, cuticle, epidermis, shagreen†, peltry†, cordwain†, derm†
+  tegument, pellicle, cuticle, epidermis, shagreen, peltry†, cordwain†, derm
   the skin process
-  birthday suit, pore, zit [Slang], pimple, spot, blackhead, whitehead, acne, freckle, mole, wart, wrinkle, crease, goosebumps, goose pimples, BO, body odour, pit stains, armpit, pits [Slang], blobber lip†, blain†, wem†
-  hair, mop, mane, locks, tresses, barnet [Cockney], thatch, beard, stubble, five o'clock shadow, body hair, pubes, fuzz, bald patch, baldness, educt†
+  birthday suit, pore, zit [Slang], pimple, spot, blackhead, whitehead, acne, freckle, mole, wart, wrinkle, crease, goosebumps, goose pimples, BO, body odour, pit stains, armpit, pits [Slang], blobber lip†, blain, wem
+  hair, mop, mane, locks, tresses, barnet [Cockney], thatch, beard, stubble, five o'clock shadow, body hair, pubes, fuzz, bald patch, baldness, educt
   excretion, emanation, exudation, secretion
 
 V:

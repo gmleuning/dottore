@@ -7,7 +7,7 @@ HGloss: Geschmack, the sense of the body's dissolution into the neutral element 
 N:
   taste
   gustation, flavour, savour, tongue, taste buds, palate, mouthfeel, umami
-  flavor, gust, gusto, gout, sapor†, sapidity†, aftertaste, tang
+  flavor, gust, gusto, gout, sapor, sapidity†, aftertaste, tang
   tasting, degustation
 
 V:
@@ -16,7 +16,7 @@ V:
 
 Adj:
   gustatory, sapid, yummy, scrummy [Brit.], moreish, delish [Slang], lush [Brit. Slang], finger-licking good
-  saporific†, gustable†, gustful†, strong, gamy, palatable &c H0294
+  saporific†, gustable†, gustful, strong, gamy, palatable &c H0294
   savoury
 
 Adv:

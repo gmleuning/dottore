@@ -15,7 +15,7 @@ N:
   noesis
   inquiry; request &c H0689; search, research, quest, pursuit &c H0676
   examination, review, scrutiny, investigation, indagation†; perquisition†, perscrutation†, pervestigation†; inquest, inquisition; exploration; exploitation, ventilation
-  sifting; calculation, analysis, dissection, resolution, induction; Baconian method†
+  sifting; calculation, analysis, dissection, resolution, induction; Baconian method
   strict inquiry, close inquiry, searching inquiry, exhaustive inquiry; narrow search, strict search
   scire facias [Lat.], ad referendum; trial
   questioning &c v.; interrogation, interrogatory; interpellation; challenge, cross-examination, catechism; feeler, Socratic method, zetetic philosophy†; leading question; discussion &c (reasoning) H0670
@@ -26,9 +26,9 @@ N:
 V:
   think, cogitate, reason, ratiocinate, reflect, ponder, deliberate, consider, conceive
   excogitate†, bestow thought upon, bestow consideration upon, speculate, contemplate, meditate, muse, dream, ruminate, brood over, con over, animadvert, bend the mind, apply the mind &c H0649, digest, hammer at, weigh, perpend, appreciate, fancy &c H0656
-  hold, take, take it, opine, be of opinion, trow†, ween†, fancy, apprehend, have it, hold a belief, possess, entertain a belief, adopt a belief, imbibe a belief, embrace a belief, get hold of a belief, hazard, foster, nurture a belief, cherish a belief, have an opinion, hold an opinion, entertain an opinion, adopt an opinion, imbibe an opinion, embrace an opinion, get hold of an opinion, hazard an opinion, foster an opinion, nurture an opinion, cherish an opinion
+  hold, take, take it, opine, be of opinion, trow, ween, fancy, apprehend, have it, hold a belief, possess, entertain a belief, adopt a belief, imbibe a belief, embrace a belief, get hold of a belief, hazard, foster, nurture a belief, cherish a belief, have an opinion, hold an opinion, entertain an opinion, adopt an opinion, imbibe an opinion, embrace an opinion, get hold of an opinion, hazard an opinion, foster an opinion, nurture an opinion, cherish an opinion
   view as, consider as, take as, hold as, conceive as, regard as, esteem as, deem as, look upon as, account as, set down as
-  argue, discuss, debate, dispute, wrangle†, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert &c H0662, canvass, comment upon, moralize upon, spiritualize
+  argue, discuss, debate, dispute, wrangle, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert &c H0662, canvass, comment upon, moralize upon, spiritualize
   believe, credit, give faith to, give credit to, credence to, see, realize, assume, receive, set down for, take for, esteem, presume
   examine, study, calculate, dip into, dive into, delve into, go deep into, make sure of, probe, sound, fathom, probe to the bottom, probe to the quick, scrutinize, analyze, anatomize, dissect, parse, resolve, sift, winnow, view in all its phases, try in all its phases, thresh out, perstringe†
   make inquiry &c n.; inquire, ask, seek
@@ -50,7 +50,7 @@ Adj:
   thinking, thoughtful, reflective, rational, cogitative, conceptual, noetic
   pensive, meditative, museful†, wistful, contemplative, speculative, deliberative, studious, sedate, introspective, Platonic, philosophical
   indubious†, questionless†
-  inquiry &c v.; inquisitive &c (curious) H0646; requisitive†, requisitory†; catechetical†, inquisitorial, analytic; in search of, in quest of; on the lookout for, interrogative, zetetic†; all searching
+  inquiry &c v.; inquisitive &c (curious) H0646; requisitive†, requisitory†; catechetical, inquisitorial, analytic; in search of, in quest of; on the lookout for, interrogative, zetetic†; all searching
   undetermined, untried, undecided; in question, in dispute, in issue, in course of inquiry; under discussion, under consideration, under investigation &c n.; sub judice [Lat.], moot, proposed; doubtful
 
 Adv:

@@ -5,9 +5,9 @@ Gloss: Music that accompanies words.
 HGloss: Music accompanying words, which expresses the feeling of the text without becoming its servant.
 
 N:
-  music as accompaniment; vocal music, song, aria, recitative, opera, oratorio, mass, cantata, chorale, setting of words, vocalism†, recitativo†, solfeggio†
+  music as accompaniment; vocal music, song, aria, recitative, opera, oratorio, mass, cantata, chorale, setting of words, vocalism, recitativo†, solfeggio
   chant, psalm, psalmody, hymn, song &c H1067, canticle, lay, ballad, ditty, carol
-  music, strain, tune, air, melody &c H1053, arietta†
+  music, strain, tune, air, melody &c H1053, arietta
   accompaniment, vocal setting, word-setting, the art song, libretto, text, the voice, church music, anthem, motet
   obbligato
 

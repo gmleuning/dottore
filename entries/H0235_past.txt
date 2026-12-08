@@ -6,7 +6,7 @@ HGloss: The no-longer, the now that has been, the being of time as already gone 
 
 N:
   past; bygone times, former times, yesteryear, yesterday, days of yore, olden days, the old days, antiquity, ancient times, history, the record, memory, recollection, tradition, heritage, the dead past; what has been, antiqueness†
-  the past, past time, times of yore, days of old, times of old, days past, times past, days gone by, times gone by, bygone days, old times, fore time, the good old days, the olden time, good old time, auld lang syne†, eld†
+  the past, past time, times of yore, days of old, times of old, days past, times past, days gone by, times gone by, bygone days, old times, fore time, the good old days, the olden time, good old time, auld lang syne, eld
   yore
   foretime
 
@@ -20,14 +20,14 @@ Adj:
   gone by, passed away, foregone, lapsed, preterlapsed†, expired, no more, run out, blown over, has-been, that has been, antediluvian, antebellum, never to return, exploded, forgotten, irrecoverable, obsoleteformer, pristine, quondam, ancestral, unblest†
   of long standing, time-honored, venerable, elder, eldest, firstborn
   pre- existing, pre-existent, aforementioned, before- mentioned, introductory &c H0232
-  preceding, precedent, antecedent, anterior, prior &c H0232, foregoing, beforementioned†, abovementioned†, aforesaid, said, precursory, precursive†, prevenient†, preliminary, prefatory, introductory, prelusive, prelusory, proemial†, preparatory, aforenamed†, preterperfect†, preterpluperfect†
+  preceding, precedent, antecedent, anterior, prior &c H0232, foregoing, beforementioned†, abovementioned, aforesaid, said, precursory, precursive†, prevenient, preliminary, prefatory, introductory, prelusive, prelusory, proemial†, preparatory, aforenamed†, preterperfect†, preterpluperfect†
   perished, annihilated, exhausted, lost, vanished, departed, gone with the wind, defunct &c H0394
   disregarded
-  old as Adam†
+  old as Adam
 
 Adv:
-  formerly, before, previously, once, once upon a time, of old, in the past, long ago, in days of yore, ago, heretofore, hitherto, erst†, whilom†, erstwhile
-  paleo-, archaeo-, of yore, erewhile†, time was, in the olden time, anciently, long since, a long while, a long time ago, years ago, ages ago, some time ago, some time since, some time back, afore†, aforehand†
+  formerly, before, previously, once, once upon a time, of old, in the past, long ago, in days of yore, ago, heretofore, hitherto, erst, whilom, erstwhile
+  paleo-, archaeo-, of yore, erewhile, time was, in the olden time, anciently, long since, a long while, a long time ago, years ago, ages ago, some time ago, some time since, some time back, afore, aforehand†
   retrospectively, ere now, before now, till now, no longer, from time immemorial, from prehistoric times, in the memory of man, time out of mind, already, yet, up to this time, ex post facto
 
 F:

@@ -9,7 +9,7 @@ N:
   skillfulness, address, dexterousness, expertness, competence, technical competence, craft, callidity†, trick, sleight, mastership, excellence, panurgy†, ambidexterity, ambidextrousness†, sleight of hand &c H0710, masterdom†
   adept, dab, dabster†, crackerjack, connoisseur &c H0646, master hand, first fiddle, top gun, chef de cuisine, top sawyer, protagonist, past master, mahatma
   ease, easiness, capability, feasibility &c H0142, flexibility, pliancy &c H0270, smoothness &c H0277
-  knowledge of the world, world wisdom, tact, mother wit &c H0646, discretion &c H0405, craftiness &c H0710, management &c H0671, self-help, cunningness†
+  knowledge of the world, world wisdom, tact, mother wit &c H0646, discretion &c H0405, craftiness &c H0710, management &c H0671, self-help, cunningness
   ascendancy
   unskillfulness, want of skill, incompetence, incompentency†, inability, infelicity, indexterity†, inexperience, disqualification, unproficiency†, quackery
   folly, stupidity &c H0455, indiscretion &c H0677, thoughtlessness &c H0649 &c H0649, sabotage
@@ -18,12 +18,12 @@ N:
   blunder &c H0214, act of folly, balourdise†, botch, botchery†, bad job, sad work
   sprat sent out to catch a whale, much ado about nothing, wild- goose chase
   bungler, fool &c H0455
-  blunderer, blunderhead†, marplot, fumbler, lubber, duffer, dauber, stick, bad hand, poor hand, poor shot, butterfingers†
-  no conjurer, flat, muff, slow coach, looby†, swab, clod, yokel, awkward squad, blanc-bec, galoot†, slow goer†, doyley†, lubbard†
+  blunderer, blunderhead†, marplot, fumbler, lubber, duffer, dauber, stick, bad hand, poor hand, poor shot, butterfingers
+  no conjurer, flat, muff, slow coach, looby, swab, clod, yokel, awkward squad, blanc-bec, galoot, slow goer†, doyley, lubbard†
   land lubber, fresh water sailor, fair weather sailor, horse marine, fish out of water, ass in lion's skin, jackdaw in peacock's feathers, quack &c H0710, lord of misrule
-  sloven, slattern, trapes†, malkin†, slammerkin†, slammock†, slummock†, mudlark†
+  sloven, slattern, trapes†, malkin, slammerkin†, slammock†, slummock†, mudlark
   amateur, novice, greenhorn &c H0752
-  prizeman†, disencumbrance†, deoppilation†
+  prizeman, disencumbrance†, deoppilation†
 
 V:
   master, practise, perfect, excel, have the knack, have it at one's fingertips
@@ -42,14 +42,14 @@ V:
 Adj:
   dexterous, dextrous, adroit, deft, skilful, skilled, practised, proficient, expert, masterly, virtuosic, handy, nimble-fingered, accomplished
   skillful, apt, quick, ready, gain, slick, smart &c H0404, good at, up to, at home in, master of, a good hand at, au fait, thoroughbred, crack, conversant &c H0646, usucapient†
-  experienced, practiced, hackneyed, up in, well up in, in practice, in proper cue, competent, efficient, qualified, capable, fitted, fit for, up to the mark, trained, initiated, prepared, primed, finished, pukka†
+  experienced, practiced, hackneyed, up in, well up in, in practice, in proper cue, competent, efficient, qualified, capable, fitted, fit for, up to the mark, trained, initiated, prepared, primed, finished, pukka
   neat-handed, fine-fingered, ambidextrous, sure- footed, cut out for, fitted for
   easy, facile, feasible &c H0142, easily managed, easily accomplished, within reach, accessible, easy of access, for the million, open to, superable†, suasible†
   unskillful, inexpert, awkward, clumsy, unhandy, lubberly, gauche, maladroit, left-handed, heavy-handed, slovenly, slatternly, gawky, hulky†
   adrift, at fault
   inapt, unapt, untractable†, unteachable, giddy &c H0649, inconsiderate &c H0649, stupid &c H0455, inactive &c H0404, incompetent, unqualified, disqualified, ill-qualified, unfit, quackish, raw, green, inexperienced, rusty, out of practice
-  unaccustomed, unused, untrained &c H0752, uninitiated, unconversant &c H0646 [Obs.], shiftless, unstatesmanlike
-  unadvised, ill-advised, misadvised, ill-devised, ill-imagined, ill-judged, ill-contrived, ill-conducted, unguided, misguided, misconducted, foolish, wild, infelicitous, penny wise and pound foolish &c H0679, unphilosophical†
+  unaccustomed, unused, untrained &c H0752, uninitiated, unconversant† &c H0646, shiftless, unstatesmanlike
+  unadvised, ill-advised, misadvised†, ill-devised, ill-imagined, ill-judged, ill-contrived, ill-conducted, unguided, misguided, misconducted, foolish, wild, infelicitous, penny wise and pound foolish &c H0679, unphilosophical†
   unprofessional, effortless, unskilled
   well-versed, versed, conversant, seasoned, an old hand at
 

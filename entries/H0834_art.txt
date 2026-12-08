@@ -6,11 +6,11 @@ HGloss: Absolute spirit in the shape of sensuous intuition: the idea present to 
 
 N:
   art; fine art, aesthetics, philosophy of art, the beautiful, artistry, artwork, creative work, the arts
-  representation, representment†, imitation &c H0101, illustration, delineation, depictment†, imagery, portraiture, iconography, designing, fine arts, painting &c H1030, sculpture &c H0987, engraving &c H1030, photography, cinematography, radiography, autoradiography [Bioch.], fluorography [Chem], sciagraphy†
+  representation, representment†, imitation &c H0101, illustration, delineation, depictment†, imagery, portraiture, iconography, designing, fine arts, painting &c H1030, sculpture &c H0987, engraving &c H1030, photography, cinematography, radiography, autoradiography [Bioch.], fluorography [Chem], sciagraphy
   figure
   the beautiful arts, the sensuous shining of the idea
   graphics
-  museum, gallery, art gallery, exhibition, exhibit, show, installation, masterpiece, artist, curator, museology†, collector
+  museum, gallery, art gallery, exhibition, exhibit, show, installation, masterpiece, artist, curator, museology, collector
   techne
 
 V:
@@ -25,7 +25,7 @@ Adj:
   artistic, aesthetic, creative, beautiful, fine, imaginative, expressive
   representing, representative, represented, imitative, figurative, iconic
   tasteful, esthetic
-  artistical†, picturesque, pictorial, well-composed, well grouped, well varied, curious
+  artistical, picturesque, pictorial, well-composed, well grouped, well varied, curious
 
 Adv:
   artistically, aesthetically, artfully

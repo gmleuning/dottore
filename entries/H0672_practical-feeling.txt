@@ -9,15 +9,15 @@ N:
   sensibility, sensibleness, sensitiveness, moral sensibility, impressibility, affectibility†, susceptibleness, susceptibility, susceptivity†, mobility, vivacity, vivaciousness, tenderness, softness, sentimentality, sentimentalism, persuasibility†, persuasibleness†, attractability†, tantalization†
   penitence, contrition, compunction, repentance
   timidity, diffidence, want of confidence, apprehensiveness, fearfulness, solicitude, anxiety, care, apprehension, misgiving, feeze [U.S.], mistrust &c H0532, suspicion, qualm, hesitation &c H0405
-  repining, homesickness, nostalgia, mal du pays, lamentation &c H0479, penitence &c H0733, anhedonia†
+  repining, homesickness, nostalgia, mal du pays, lamentation &c H0479, penitence &c H0733, anhedonia
   hopes, desire &c H0676, fervent hope, sanguine expectation, confidence, reliance, faith &c H0667, affiance, assurance, secureness, security, reassurance
   disappointment, blighted hope, balk, blow, anticlimax, slip 'twixt cup and lip, nonfulfillment of one's hopes, sad disappointment, bitter disappointment, trick of fortune, afterclap, false expectation, vain expectation, miscalculation &c H0669, fool's paradise, much cry and little wool, inexpectation†
   discontent, discontentment, dissatisfaction, dissent &c H0667
   mortification, cold comfort, taking on, heart-burning, heart-grief, querulousness &c H0479, hypercriticism
   inquietude, vexation of spirit, soreness, worry, concern, malcontent, grumbler, growler, croaker, dissenter, censurer, complainer, fault-finder, murmerer†
-  cave of Adullam†, indignation meeting, winter of our discontent, with what I most enjoy contented least [Shakespeare]
-  wonder, marvel, astonishment, amazement, wonderment, bewilderment, amazedness†, admiration, awe, stupor, stupefaction, stound†, fascination, sensation, surprise &c H0646 [Obs.]
-  note of admiration, thaumaturgy &c H1164 [Obs.]
+  cave of Adullam, indignation meeting, winter of our discontent, with what I most enjoy contented least [Shakespeare]
+  wonder, marvel, astonishment, amazement, wonderment, bewilderment, amazedness†, admiration, awe, stupor, stupefaction, stound, fascination, sensation, surprise &c H0646
+  note of admiration, thaumaturgy &c H1164
   pity, compassion, commiseration, bowels, of compassion, fellow-feeling, yearning, forbearance, humanity, clemency, leniency &c H0790, charity, ruth, long- suffering
   melting mood, quarter, grace, lachrymation†
   sympathizer, advocate, friend, partisan, patron, wellwisher
@@ -40,8 +40,8 @@ V:
   disappoint, frustrate, discomfit, crush, defeat &c H0207, crush one's hope, dash one's hope, balk one's hope, disappoint one's hope, blight one's hope, falsify one's hope, defeat one's hope, discourage, jilt, bilk, play one false, play a trick, dash the cup from the lips, tantalize, dumbfound, dumbfounder
   be discontented, quarrel with one's bread and butter, wish one at the bottom of the Red Sea, take on, take to heart, shrug the shoulders, make a wry face, pull a long face, knit one's brows, look black, look black as thunder, look glum, look askant†
   take in bad part, take ill, fret, chafe, grumble, croak, lament &c H0479
-  cause discontent, dissatisfy, mortify, put out, disconcert, cut up, dishearten, feaze†, ashame†
-  admire, be surprised, start, stare, open one's eyes, rub one's eyes, turn up one's eyes, gloar†, gape, open one's mouth, hold one's breath, stand agog, not believe one's eyes, not believe one's ears, not believe one's senses, ope†
+  cause discontent, dissatisfy, mortify, put out, disconcert, cut up, dishearten, feaze†, ashame
+  admire, be surprised, start, stare, open one's eyes, rub one's eyes, turn up one's eyes, gloar†, gape, open one's mouth, hold one's breath, stand agog, not believe one's eyes, not believe one's ears, not believe one's senses, ope
   not be able to account for &c H0662, not know whether one stands on one's head or one's heels
   surprise, astonish, amaze, astound, dumfound, dumfounder, startle, dazzle, daze, strike, strike with wonder, strike with awe, electrify, stun, stupefy, petrify, confound, bewilder, flabbergast, stagger, throw on one's beam ends, fascinate, turn the head, take away one's breath, strike dumb, make one's hair stand on end, make one's tongue cleave to the roof of one's mouth, make one stare, moider†, raise apprehensions†
   take by surprise &c H0646
@@ -58,7 +58,7 @@ Adj:
   practical, affective, sentimental, moral
   feeling, sentient, sensuous, sensorial, sensory, emotive, emotional, of feeling, with feeling
   warm, quick, lively, smart, strong, sharp, acute, cutting, piercing, incisive, keen, keen as a razor, trenchant, pungent, racy, piquant, poignant, caustic
-  sensible, sensitive, impressible, impressionable, susceptive, susceptible, alive to, impassionable†, gushing, warm hearted, tender hearted, soft hearted, tender as a chicken, soft, romantic, enthusiastic, highflying†, spirited, mettlesome, vivacious, expressive, mobile, tremblingly alive, excitable &c H0677, oversensitive, without skin, thin-skinned, fastidious, delicat†
+  sensible, sensitive, impressible, impressionable, susceptive, susceptible, alive to, impassionable†, gushing, warm hearted, tender hearted, soft hearted, tender as a chicken, soft, romantic, enthusiastic, highflying, spirited, mettlesome, vivacious, expressive, mobile, tremblingly alive, excitable &c H0677, oversensitive, without skin, thin-skinned, fastidious, delicat†
   disappointed, disconcerted, disgruntled, out of one's reckoning
   discontented, dissatisfied, unsatisfied, ungratified, dissident, dissentient &c H0667, malcontented, exigent, exacting, hypercritical
   regretful, down in the mouthin high dudgeon, in a fume, in the sulks, in the dumps, in bad humor, glum, sulky, sour as a crab, soured, sore, out of humor, out of temper, knaggy†, torvous†
@@ -66,14 +66,14 @@ Adj:
   frustrated &c H0207
   Int, so much the worse
   surprised, aghast, all agog, breathless, agape, open- mouthed, awestruck, thunderstruck, moonstruck, planet-struck, spellbound, lost in amazement, lost in wonder, lost in astonishment, struck all of a heap, unable to believe one's senses, like a duck ion thunder, nonexpectant†
-  wonderful, wondrous, surprising, unexpected &c H0646, unheard of, mysterious &c H0662, miraculous, unpredicted†
+  wonderful, wondrous, surprising, unexpected &c H0646, unheard of, mysterious &c H0662, miraculous, unpredicted
   indescribable, inexpressible, inaffable†, unutterable, unspeakable
   monstrous, prodigious, stupendous, marvelous, inconceivable, incredible, inimaginable†, unimaginable, strange &c H0073, passing strange
   striking, overwhelming, wonder-working
   pitying, pitiful, compassionate, sympathetic, touched, unenvied†
-  merciful, clement, ruthful, humane, humanitarian &c H0728, tender, unhardened†, lenient &c H0790, exorable†, forbearing, melting, weak
+  merciful, clement, ruthful, humane, humanitarian &c H0728, tender, unhardened, lenient &c H0790, exorable†, forbearing, melting, weak
   for pity's sake, mercy, have mercy, cry you mercy, God help you, poor thing, poor dear, poor fellow, woe betide
-  pitiless, merciless, ruthless, bowelless, unpitying, unmerciful, inclement, grim-faced, grim-visaged, incompassionate†, uncompassionate, inexorable, harsh &c H0790, unrelenting &c H0716
+  pitiless, merciless, ruthless, bowelless†, unpitying, unmerciful, inclement, grim-faced, grim-visaged, incompassionate†, uncompassionate, inexorable, harsh &c H0790, unrelenting &c H0716
   felt, heartfelt
   sorry, shocked, unacceptable, marvellous, appalled
   aggravable†

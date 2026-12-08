@@ -7,12 +7,12 @@ HGloss: A rambling in which the mind cannot hold fast to anything, a self that l
 N:
   desipience; rambling, raving, babbling, prattle, twaddle, drivel, gibberish, incoherence, wandering, maundering, delirium, rigmarole, word salad, logorrhoea, evagation†
   nonsense, jargon, rant, balderdash
-  gabble, caquet†, bavardage†, bibble-babble†, gibble-gabble†
+  gabble, caquet†, bavardage†, bibble-babble, gibble-gabble
   frenzy
-  gibberish &c H0662, babu English†
+  gibberish &c H0662, babu English
 
 V:
-  ramble, rave, babble, prattle, drivel, maunder, wander, blather, blether, gibber, jabber, maud†, mauder†, missay†
+  ramble, rave, babble, prattle, drivel, maunder, wander, blather, blether, gibber, jabber, maud, mauder†, missay†
   dote, drivel &c H0455, radoter†
   prate, chatter
   digress, meander, divagate

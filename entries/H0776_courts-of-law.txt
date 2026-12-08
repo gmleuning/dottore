@@ -10,8 +10,8 @@ N:
   board, judicatory†, court of justice, court of law, court of arbitration, administrative court, inquisition, guild
   decision, determination, finding, decree, findings of fact, findings of law
   condemnation, conviction, penalty, proscription, damnation, death warrant
-  justice, justiciar†, justiciary†, chancellor, justice of assize, judge of assize, recorder, common sergeant, puisne judge, assistant judge, county court judge, conservator of the peace, justice of the peace, J.P, magistrate, police magistrate, beak [Slang], his worship, his honor, his lordship
-  justice seat, judgment seat, mercy seat, woolsack†, bar of justice, dock, hustings, bureau, drumhead, jury box, witness box, cutcherry†
+  justice, justiciar, justiciary, chancellor, justice of assize, judge of assize, recorder, common sergeant, puisne judge, assistant judge, county court judge, conservator of the peace, justice of the peace, J.P, magistrate, police magistrate, beak [Slang], his worship, his honor, his lordship
+  justice seat, judgment seat, mercy seat, woolsack, bar of justice, dock, hustings, bureau, drumhead, jury box, witness box, cutcherry†
   municipality, corporation, bailiwick, shrievalty [Brit.], lord lieutenant, sheriff, shire reeve, shrieve†, constable, selectman, police, police force, the fuzz [Sarc.], constabulary, bumbledom†
   accusation, charge, imputation, inculpation, exprobration†, delation, crimination, incrimination, accrimination†, recrimination, invective, denunciation, denouncement, libel, citation, arraignment, impeachment, appeachment†, indictment, bill of indictment, true bill, lawsuit
   gravamen of a charge, head and front of one's offending, scandal &c H0604
@@ -26,13 +26,13 @@ N:
   detective, investigator, investigation, prosecution, defence attorney, settlement, testimony, witness, evidence, alibi, acquittal, parole, probation, bail, testification†
   judicature, assizes
   attainture†, attaintment†
-  trier, hearing officer, hearing examiner, chief justice, trial judge, public prosecutor, prosecuting officer, prosecuting attorney, state attorney, district attorney, state's attorney, vakil†
+  trier, hearing officer, hearing examiner, chief justice, trial judge, public prosecutor, prosecuting officer, prosecuting attorney, state attorney, district attorney, state's attorney, vakil
 
 V:
   try, hear, adjudicate, judge, sentence, acquit, convict, rule, sue
   settle, pass an opinion, give an opinion, decide, pronounce, pass judgment, pass sentence, find, give judgment, deliver judgment, adjudge, arbitrate, award, report, bring in a verdict, make absolute, set a question at rest, confirm &c H0667
   hear a cause, sit in judgment, adjudicate &c H0669
-  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint, confiscate, proscribe, sequestrate, nonsuit†, accroach†
+  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint, confiscate, proscribe, sequestrate, nonsuit, accroach†
   accuse, tax, impute, twit, taunt with, reproach
   brand with reproach, stigmatize, slur, cast a stone at, cast a slur on, incriminate, criminate, inculpate, implicate, call to account &c H0535, take to blame, take to task, put in the black book, betongue†
   inform against, indict, denounce, arraign, impeach, appeach†, have up, show up, pull up, challenge, cite, lodge a complaint, prosecute, bring an action against, blow upon

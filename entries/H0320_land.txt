@@ -7,9 +7,9 @@ HGloss: The land as productive, covered with vegetation, the terrestrial ground 
 N:
   land; dry land, ground, earth, soil, continent, mainland, landmass, island, shore, coast, interior, hinterland, countryside, terrain, territory, landscape
   peninsula, delta, tongue of land, neck of land, isthmus, oasis, promontory &c H0277, highland &c H0230
-  scar, strand, beach, playa, bank, lea, seaboard, seaside, seabank†, seacoast, seabeach†, ironbound coast, loom of the land, derelict, innings, alluvium, alluvion†, ancon
+  scar, strand, beach, playa, bank, lea, seaboard, seaside, seabank†, seacoast, seabeach†, ironbound coast, loom of the land, derelict, innings, alluvium, alluvion, ancon
   region, area, district
-  isle, islet, eyot†, ait†, holf†, reef, atoll, breaker, archipelago, islander
+  isle, islet, eyot†, ait, holf†, reef, atoll, breaker, archipelago, islander
   glebe, clay, loam, marl, cledge†, chalk, gravel, mold, subsoil, clod, clot, rock, crag
   landed property, realty, lands, acres
   the solid earth

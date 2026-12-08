@@ -10,7 +10,7 @@ N:
   reflection, refractivity
   diffraction grating, beam splitter, half-wave plate, quarter-wave plate
   meniscus
-  flexure, flexion, bending, inflection, curvity†, curvation†, incurvature†, incurvity†, incurvation†, flection†, conflexure†, concameration†, recurvity†, recurvation†
+  flexure, flexion, bending, inflection, curvity†, curvation†, incurvature†, incurvity†, incurvation, flection†, conflexure†, concameration†, recurvity†, recurvation†
   dioptrics, catoptrics†
   glasses, specs
   refrangibility

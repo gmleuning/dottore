@@ -6,9 +6,9 @@ HGloss: The mind's free activity with its images: reproduction, association and 
 
 N:
   imagination; the imaginative faculty, fancy, fantasy, invention, creativity, the image-making power, the mind's eye, vision, inventiveness, ingenuity
-  conceit, maggot, figment, myth, dream, shadow, chimera, phantasm, phantasy, whim, whimsey†, whimsy, vagary, rhapsody, romance, gest†, geste†, extravaganza, air drawn dagger, bugbear, nightmare, whimwham†
+  conceit, maggot, figment, myth, dream, shadow, chimera, phantasm, phantasy, whim, whimsey, whimsy, vagary, rhapsody, romance, gest, geste†, extravaganza, air drawn dagger, bugbear, nightmare, whimwham†
   originality, inspiration, verve
-  idealist, romanticist, mopus†, romancer, dreamer, somnambulist, rhapsodist &c H0455, fanciful projector
+  idealist, romanticist, mopus, romancer, dreamer, somnambulist, rhapsodist &c H0455, fanciful projector
   warm imagination, heated imagination, excited imagination, sanguine imagination, ardent imagination, fiery imagination, boiling imagination, wild imagination, bold imagination, daring imagination, playful imagination, lively imagination, fertile imagination
   genius
   imaginative power, image-making, envisioning
@@ -23,7 +23,7 @@ V:
 
 Adj:
   imaginative, fanciful, inventive, creative, visionary, fantastical, imaginary
-  fabulous, legendary, mythical, mythic, mythological, chimerical, notional, fantastic, whimsical, fairy, fairy-like, gestic†
+  fabulous, legendary, mythical, mythic, mythological, chimerical, notional, fantastic, whimsical, fairy, fairy-like, gestic
   imagining, fertile
   original
   imagined, airbuilt†

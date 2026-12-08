@@ -8,8 +8,8 @@ N:
   contract of gift; donation, gratuitous contract, unilateral contract, liberality, benefaction
   present, cadeau†, free gift, boon, favor, offering, oblation, sacrifice, immolation
   alms, largess, bounty, offertory, gratuity
-  almsgiving†, charity, generosity
-  bestowal, bestowment†, presentation, presentment, accordance, concession, delivery, consignment, dispensation, communication, endowment, investment, investiture
+  almsgiving, charity, generosity
+  bestowal, bestowment, presentation, presentment, accordance, concession, delivery, consignment, dispensation, communication, endowment, investment, investiture
   donation &c H0693
   deed of gift, formal contract
   largesse
@@ -21,7 +21,7 @@ V:
 
 Adj:
   gratuitous, donative, unilateral, liberal
-  giving, given, allowed, allowable, concessional†, communicable, charitable, eleemosynary, sportulary†, tributary, gratis &c H0699
+  giving, given, allowed, allowable, concessional, communicable, charitable, eleemosynary, sportulary†, tributary, gratis &c H0699
   gratis, free, for nothing, without charge, free of cost, expenseless†, shotfree†
 
 Adv:

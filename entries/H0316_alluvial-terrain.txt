@@ -8,10 +8,10 @@ N:
   alluvial terrain; alluvium, alluvion, silt, mud, sand, gravel, loess, delta, floodplain, bottomland, river flats, sandbank, sandbar, estuary, mire, marsh, fen, bog; tertiary and quaternary deposits
   sludge, slime
   strand, bank
-  swamp, morass, quagmire, slough, marish†, cienaga†, jhil†, vlei†
+  swamp, morass, quagmire, slough, marish, cienaga†, jhil†, vlei
   slush, ooze
   sediment, detritus, drift
-  debris, rubble, scobs†, magistery†, orts†, offscourings†, rudera†, deads†
+  debris, rubble, scobs†, magistery, orts, offscourings†, rudera†, deads
   diluvium
 
 V:

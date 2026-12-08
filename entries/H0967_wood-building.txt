@@ -7,7 +7,7 @@ HGloss: Der Holzbau: building in wood, the hut, whose posts and beams supply the
 N:
   wood building
   timber construction, beam, timber building, woodwork, carpentry, the hut
-  framework, rafter, girder, lintel, joist, corner stone, transom, travis†, trave†, modillion†
+  framework, rafter, girder, lintel, joist, corner stone, transom, travis, trave, modillion†
 
 V:
   frame, mortise

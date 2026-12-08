@@ -6,7 +6,7 @@ HGloss: Music, the art of inner feeling, whose material is tone, sound vibrating
 
 N:
   music; tone, sound, harmony, melody, composition, tonal art, the art of the inner life
-  concert, strain, tune, air, melody &c H1053, aria, arietta†, work, number, opus, sonata, rondo, pastorale, cavatina†, roulade†, fantasia, concerto, overture, symphony, variations, cadenza, fugue, canon, quodlibet, serenade, dithyramb, operetta, oratorio, movement, stave, toccata
+  concert, strain, tune, air, melody &c H1053, aria, arietta, work, number, opus, sonata, rondo, pastorale, cavatina, roulade, fantasia, concerto, overture, symphony, variations, cadenza, fugue, canon, quodlibet, serenade, dithyramb, operetta, oratorio, movement, stave, toccata
   rhythm, measure, timbre, intonation
   opera
   cadence, resonance &c H0274
@@ -28,7 +28,7 @@ Adj:
 Adv:
   musically, melodiously
   tunefully, harmoniously, in tones, in sound
-  andantino†, maestoso†, spiritoso†, vivace†, veloce†, prestissimo†, capriccioso†, scherzando†, rallentando†, affettuoso†, desto†
+  andantino, maestoso, spiritoso†, vivace, veloce, prestissimo, capriccioso, scherzando, rallentando†, affettuoso†, desto
 
 F:
   German: Tonkunst, Vorspiel

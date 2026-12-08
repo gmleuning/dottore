@@ -12,14 +12,14 @@ N:
 
 V:
   syllogize, infer, deduce, reason, ratiocinate, argue, conclude, derive, draw a conclusion, follow, mediate, connect
-  gather, collect, draw an inference, make a deduction, weet†, ween†
+  gather, collect, draw an inference, make a deduction, weet, ween
   chop logic
   come to a conclusion
 
 Adj:
   syllogistic, inferential, deductive, illative, ratiocinative, argumentative, demonstrative, logical, valid, sound, mediated
   rationalistic, dialectic, discursive, discursory†, discoursive†
-  by implication, steganographic†
+  by implication, steganographic
 
 Adv:
   syllogistically, deductively, by inference, therefore, thus, hence, consequently, it follows that

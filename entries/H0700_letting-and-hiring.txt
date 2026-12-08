@@ -6,7 +6,7 @@ HGloss: The alienation of use for a price, while the ownership remains.
 
 N:
   letting and hiring; lease, leasing, letting, hire, rental, renting, tenancy
-  rent roll, rentage†, rack-rent
+  rent roll, rentage, rack-rent
   occupancy, holding, tenure
   lessor, lessee
   bailment
@@ -14,7 +14,7 @@ N:
 V:
   let, lease, rent, hire, charter, sublet
   farm, take a demise
-  demise, sett†, underlet
+  demise, sett, underlet
   grant a lease, take a lease, hold a lease
 
 Adj:

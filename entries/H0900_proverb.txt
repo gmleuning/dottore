@@ -7,7 +7,7 @@ HGloss: Das Sprichwort: a single case taken from ordinary life and so stated tha
 N:
   proverb
   adage, saw, maxim, aphorism, gnome, apophthegm, saying, dictum, byword
-  apothegm, sentence, motto, word, moral, phylactery, protasis†, periapt†, telesm†
+  apothegm, sentence, motto, word, moral, phylactery, protasis, periapt†, telesm†
   received truth, wise maxim, sage maxim, received maxim, admitted maxim, recognized maxim, true saying, common saying, hackneyed saying, trite saying, commonplace saying
 
 V:

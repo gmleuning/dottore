@@ -124,6 +124,17 @@ its review also dropped rows that used the head in another sense than the entry'
 artist's theme, Leibniz's harmony under the harmony of abstract form, chemistry under the sculptor's gold. `locgen` adds further § and ¶ locations to `Texts` where the head is the subject of a statement close in
 meaning to the entry (only those scoring 0.65 or more are applied). `spell.py` repairs OCR misreadings in the German.
 
+The obsolete mark (†) was re-judged by `tools/obsolete.py`. In the source text the dagger merged three marks: Roget's
+own for words obsolete in 1911, MICRA's 1991 `|!`, and its spell-checker flag `[obs3]` (which made *Allah* obsolete and
+left *Jahweh* alone); the tag `[Obs.]` came the same way. Today is the bar, and a mark changes only on positive modern
+evidence: Wiktionary's sense labels (the kaikki.org extract, filtered to Dottore's words by `work/obs/filt.py`) and
+frequency in modern English (`wordfreq`). A mark is removed when the word has a current sense and is measurably in use,
+or is in Hegel's vocabulary (three or more uses in the modern translations); it is added only when every sense is
+labelled obsolete and the word is barely used (Zipf below 1.5). Where neither source says anything (many rare words
+that Wiktionary lists without a label), the mark is left as it was. Sense-by-sense matching proved too unreliable to add
+marks with (it proposed *trill* = 'to twirl' under Melody), and the extract's tags can leak between nested senses
+(*extenuate*), so additions were read by hand; `work/obs/review.tsv` lists every change and why.
+
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 
 ## Build

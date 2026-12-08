@@ -10,8 +10,8 @@ N:
   humor, vein
   proclivity, bent, bias, predisposition, propensity
   habit, spirit, grain
-  principle, type, quality, crasis†, diathesis†
-  sadness, melancholia, dismals†, blues, lachrymals†, mumps†, dumps, blue devils, doldrums, vapors, megrims, spleen, horrors, hypochondriasis [Med.], pessimism, despondency, slough of Despond, disconsolateness, hope deferred, blank despondency, voiceless woe, morosity†
+  principle, type, quality, crasis, diathesis
+  sadness, melancholia, dismals†, blues, lachrymals†, mumps, dumps, blue devils, doldrums, vapors, megrims, spleen, horrors, hypochondriasis [Med.], pessimism, despondency, slough of Despond, disconsolateness, hope deferred, blank despondency, voiceless woe, morosity†
   the four temperaments
   personality type, type A, type B, introvert, extrovert, introversion, extroversion, hothead, cold fish, wet blanket, sunny disposition, short fuse
   indiligence†, dawdling
@@ -22,10 +22,10 @@ V:
 
 Adj:
   temperamental, constitutional, dispositional; sanguine, choleric, phlegmatic, melancholic, melancholy, bilious, splenetic, mercurial, saturnine, jovial, equable, even-tempered
-  sad, pensive, hypochondriacal, atrabilious†, tristful†, dolesome†, hypped†
-  hasty, overhasty, quick, warm, hot, testy, touchy, techy†, tetchy, like touchwood, like tinder, huffy, pettish, petulant, waspish, snappish, peppery, fiery, passionate, shrewish, sudden and quick in quarrel, subitaneous†
+  sad, pensive, hypochondriacal, atrabilious, tristful†, dolesome†, hypped†
+  hasty, overhasty, quick, warm, hot, testy, touchy, techy, tetchy, like touchwood, like tinder, huffy, pettish, petulant, waspish, snappish, peppery, fiery, passionate, shrewish, sudden and quick in quarrel, subitaneous
   moody, spleenish†, spleenly†, cankered
-  joyful, joyous, jocund, blithesome, gleeful, merry as a grig†, jolly as a sandboy†, gleesome†
+  joyful, joyous, jocund, blithesome, gleeful, merry as a grig, jolly as a sandboy†, gleesome†
   dismal, somber, gloomy, lugubrious, mournful
   humoral
   hot-headed, hot-tempered, short-fused, laid-back, chill [Slang], easygoing, uptight, high-strung, highly strung, chilled out, prickly, grumpy, crabby, cranky, stroppy [Brit. Coll.]

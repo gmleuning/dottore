@@ -7,31 +7,31 @@ HGloss: War, in which the ideality of the particular is shown, and the ethical h
 N:
   war; warfare, hostilities, armed conflict, combat, battle, campaign, the ethical health of nations
   fighting, arms, the sword, Mars, Bellona, grim visaged war, bloodshed
-  conflict, skirmish, rencounter†, encounter, rencontre†, collision, affair, brush, battle royal, action, engagement, joust, tournament, tilt, tilting [Mediev.], tournay†, list, pitched battle, ruckus
+  conflict, skirmish, rencounter†, encounter, rencontre, collision, affair, brush, battle royal, action, engagement, joust, tournament, tilt, tilting [Mediev.], tournay, list, pitched battle, ruckus
   battle array, crusade, expedition, operations, mobilization, state of siege, battlefield, theater of operations, warpath
-  tug of war &c H0520, service, campaigning, active service, tented field, fire cross, trumpet, clarion, bugle, pibroch†, slogan, war-cry, war-whoop, battle cry, beat of drum, rappel, tom-tom, calumet of war, word of command, password, watchword, angelus†, sacring bell†
+  tug of war &c H0520, service, campaigning, active service, tented field, fire cross, trumpet, clarion, bugle, pibroch, slogan, war-cry, war-whoop, battle cry, beat of drum, rappel, tom-tom, calumet of war, word of command, password, watchword, angelus, sacring bell
   combatant
-  camouflage, mimicry, hiding place, secret place, secret drawer, recess, hold, holes and corners, closet, crypt, adytum†, abditory†, oubliette, retrocession†, retrograduation†, reculade†, almshouse†
+  camouflage, mimicry, hiding place, secret place, secret drawer, recess, hold, holes and corners, closet, crypt, adytum, abditory†, oubliette, retrocession, retrograduation†, reculade†, almshouse
   ambush, ambuscade, stalking horse, lurking hole, lurking place, secret path, back stairs, retreat &c H0778
   screen, cover, shade, blinker, veil, curtain, blind, cloak, cloud
-  mask, visor, vizor†, disguise, masquerade dress, domino, steganography†, disguisement†
+  mask, visor, vizor, disguise, masquerade dress, domino, steganography, disguisement†
   pitfall &c H0142, trap &c H0710
   opponent, antagonist, adversary, adverse party, opposition, enemy &c H0537, the other side
   oppositionist, obstructive, brawler, wrangler, brangler†, disputant, filibuster [U.S.], obstructionist
   malcontent, Jacobin, Fenian, demagogue, reactionist†
   competitor, corrival†, prizer†
   attack, assault, assault and battery, onset, onslaught, charge
-  aggression, offense, incursion, inroad, invasion, irruption, outbreak, estrapade†, ruade†, coupe de main, sally, sortie, camisade†, raid, foray, run against, dead set at, sackage†, fustigation†, strappado†
-  storm, storming, boarding, escalade†, siege, investment, obsession†, bombardment, cannonade
+  aggression, offense, incursion, inroad, invasion, irruption, outbreak, estrapade†, ruade†, coupe de main, sally, sortie, camisade†, raid, foray, run against, dead set at, sackage†, fustigation†, strappado
+  storm, storming, boarding, escalade, siege, investment, obsession, bombardment, cannonade
   fire, volley, platoon fire, file fire, fusillade, sharpshooting, broadside, raking fire, cross fire, volley of grapeshot, whiff of the grape, noyade†, Thuggism†
-  cut, thrust, lunge, pass, passado†, home thrust, punch &c H0242
-  battue†, razzia†, Jacquerie, dragonnade†, devastation &c H0124, biblioclasm†
+  cut, thrust, lunge, pass, passado, home thrust, punch &c H0242
+  battue†, razzia, Jacquerie, dragonnade†, devastation &c H0124, biblioclasm†
   assailant, aggressor, invader
   base of operations, point of attack, echelon
   armed strife, belligerency, the ethical moment of war, the state of war
-  grunt [Slang], squaddie [Brit.], GI [U.S.], doughboy†, Tommy†, dogface, jarhead, leatherneck, boots on the ground, firefight, SNAFU [Slang], FUBAR [Slang], clusterfuck [Vulg.], collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
+  grunt [Slang], squaddie [Brit.], GI [U.S.], doughboy, Tommy, dogface, jarhead, leatherneck, boots on the ground, firefight, SNAFU [Slang], FUBAR [Slang], clusterfuck [Vulg.], collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
   bombing, gilbert, attacker, barrage, shelling, bloodbath
-  allies, enemy, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet [Coll.], strategics†, castrametation†, legist†
+  allies, enemy, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet [Coll.], strategics, castrametation†, legist†
   embedded journalist, embedded reporter, embed
   belligerence, bellicosity
   tank, bomber, destroyer, corvette, warship, battleship, panzer, interceptor, dreadnought, military vehicle, military plane, army tank, combat ship, war vessel, weapons carrier, personnel carrier, troop transport, troop carrier, armored combat vehicle, landing craft, half track, scout car
@@ -61,8 +61,8 @@ V:
 Adj:
   warlike, martial, bellicose, belligerent, military, hostile
   unpacific†, unpeaceful†, combative, armigerous†, militant, soldier-like, soldierly
-  competitive, rival, contentious, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric†, palestrical†, exceptious†
-  contending, contentious &c H0520, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled, mural†
+  competitive, rival, contentious, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†, exceptious†
+  contending, contentious &c H0520, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled, mural
   camouflaged, hidden, concealed, delitescent†
   attacking, aggressive, offensive, obsidional†
   scrappy

@@ -19,7 +19,7 @@ V:
 
 Adj:
   tectonic, volcanic, plutonic, seismic, erosive, orogenic, telluric
-  igneous, isothermal†, isothermic†, isotheral†
+  igneous, isothermal, isothermic†, isotheral†
   formative, Neptunian, Vulcanian
   decomposed, disintegrated, weathered, crumbling
 

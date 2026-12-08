@@ -15,9 +15,9 @@ N:
   have the stomach of an ostrich, play a good knife and fork &c H0676
   pamper
   assimilation of food, nutrition, alimentation
-  grub [Slang], chow [Slang], nosh [Brit. Slang], scran [Brit. Slang], tucker [Austral.], eats, munchies, nibbles, snacks, scoff [Brit.], vittles, victuals, chuck [U.S. Slang], slop, comfort food, elevenses, din-dins, tea [Brit.], pig-out, food coma, prog†, cerealia†, cates†
-  produce, apple, treat, mix, meat, eggs, honey, provisions, lemon, pork, vitamin, organs, vegetable, hay, rack, coconut, greens, seafood, blackberry, bouilli†
-  citrus, nutrient, cling, pear, octopus, avocado, squid, roe, herbal, catfish, potion, melon, veg, veggie, eel, carp, veal, mackerel, shank, agar, raisin, mutton, smelt, prune, windfall, venison, haddock, perishable, flounder, atole†
+  grub [Slang], chow [Slang], nosh [Brit. Slang], scran [Brit. Slang], tucker [Austral.], eats, munchies, nibbles, snacks, scoff [Brit.], vittles, victuals, chuck [U.S. Slang], slop, comfort food, elevenses, din-dins, tea [Brit.], pig-out, food coma, prog, cerealia†, cates
+  produce, apple, treat, mix, meat, eggs, honey, provisions, lemon, pork, vitamin, organs, vegetable, hay, rack, coconut, greens, seafood, blackberry, bouilli
+  citrus, nutrient, cling, pear, octopus, avocado, squid, roe, herbal, catfish, potion, melon, veg, veggie, eel, carp, veal, mackerel, shank, agar, raisin, mutton, smelt, prune, windfall, venison, haddock, perishable, flounder, atole
   solid food, edible fruit, fresh food, rose apple, drinking water, garden truck, green goods, star fruit, passion fruit, fresh foods, blade apple, dried fruit, root vegetable, raw vegetable, frog legs, coconut meat
   rice, berry, trout, strawberry, lobster, pea, barley, herring, partridge, quail, dieting, savoy, whiting, yolk, eggplant, chou, lentil
   shrimp, prawn, garlic, peanut, water, dairy, organic, calorie
@@ -28,7 +28,7 @@ N:
 
 V:
   digest, chew, masticate, swallow, absorb, break down, metabolize, ingurgitate†
-  eat, feed, fare, devour, take, bolt, snap, fall to, despatch, dispatch, discuss, take down, get down, gulp down, lay in, tuck in [Slang], lick, pick, peck, gormandize &c H0676, bite, champ, munch, cranch†, craunch†, crunch, nibble, gnaw, mumble, incide†, levigate†, contund†, scranch†
+  eat, feed, fare, devour, take, bolt, snap, fall to, despatch, dispatch, discuss, take down, get down, gulp down, lay in, tuck in [Slang], lick, pick, peck, gormandize &c H0676, bite, champ, munch, cranch, craunch†, crunch, nibble, gnaw, mumble, incide†, levigate, contund†, scranch†
   ingest, imbibe, take in
   drink in, drink up, quaff, sip, sup, suck, swig
   assimilate, nourish
@@ -41,7 +41,7 @@ V:
 
 Adj:
   digestive, peptic, gastric, digestible
-  eatable, edible, esculent†, comestible, alimentary, cereal, cibarious†, dietetic, culinary, nutritive, nutritious, succulent, potable, potulent†, bibulous, alexipharmic†, alexiteric†
+  eatable, edible, esculent†, comestible, alimentary, cereal, cibarious, dietetic, culinary, nutritive, nutritious, succulent, potable, potulent†, bibulous, alexipharmic†, alexiteric†
   gluttonous, greedy, gormandizing, edacious†, omnivorous, crapulent†, swinish
   avaricious &c H0677, selfish &c H0619
   pampered, overfed, overgorged†

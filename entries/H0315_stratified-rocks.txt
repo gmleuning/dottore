@@ -15,7 +15,7 @@ V:
 
 Adj:
   stratified, sedimentary, layered, laminated, bedded, fossiliferous, secondary
-  lamellar, laminiferous†, schistose, stratiform, foliated, micaceous†, flaky, syncretistic†, lamellated†, lamelliform†, schistous†, foliaceous†, spathic†, spathose†
+  lamellar, laminiferous†, schistose, stratiform, foliated, micaceous, flaky, syncretistic, lamellated†, lamelliform†, schistous, foliaceous, spathic†, spathose†
 
 Adv:
   layer upon layer, in strata

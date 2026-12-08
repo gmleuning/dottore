@@ -7,18 +7,18 @@ HGloss: The power of ultimate decision, in which the moments of the state are br
 N:
   the sovereign power; the crown, monarchy, sovereignty, princely power, kingship, majesty, the throne, royal prerogative, the monarch, the sovereign
   potentate, liege, liege lord, suzerain, monarch, autocrat, despot, tyrant, oligarch
-  kinghood†, royalty, regality, aristarchy†, mobocracy†, ochlocracy†, beadledom†
-  crowned head, emperor, king, anointed king, protector, president, stadholder†, judge
+  kinghood†, royalty, regality, aristarchy†, mobocracy, ochlocracy, beadledom†
+  crowned head, emperor, king, anointed king, protector, president, stadholder, judge
   sway the scepter, wear the crown
   coronet, diadem, tiara, cap of maintenance, decoration, title &c H0537, portfolio
   dominion, supremacy, suzerainty
   authority, influence, patronage, power, preponderance, credit, prestige, prerogative, jurisdiction, right &c H0683, direction &c H0796, government
   sway, predominance, dominance
   the ultimate decision
-  empress, tsar, czar, soldan†, padishah†, sophi†, cazique†, voivode†, landamman†, seyyid†, Abuna†, cacique†, czarowitz†, margravine†, czarevna†, czarita†, rectrix†
+  empress, tsar, czar, soldan, padishah, sophi†, cazique†, voivode, landamman†, seyyid, Abuna, cacique, czarowitz†, margravine, czarevna†, czarita†, rectrix†
   prime minister, ex-president, male monarch
   backing, clientele
-  dictator, strongman, sirdar†
+  dictator, strongman, sirdar
   doge
 
 V:

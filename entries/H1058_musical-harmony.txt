@@ -9,10 +9,10 @@ N:
   concord, emmeleia†, unison, unisonance†, homophony, euphony, euphonism†, consent, part
   discord, discordance, cacophony, want of harmony, harshness &c H0274
   gamut, diapason, diatonic chromatic scale†, enharmonic scale†, clef, chords
-  note, musical note, notes of a scale, sharp, flat, natural, high note &c H0274, low note &c H0274, semitone, second, third, fourth, diatessaron†
-  harmony, harmonics, thorough-bass, fundamental-bass, faburden†
+  note, musical note, notes of a scale, sharp, flat, natural, high note &c H0274, low note &c H0274, semitone, second, third, fourth, diatessaron
+  harmony, harmonics, thorough-bass, fundamental-bass, faburden
   modulation, temperament, syncope, syncopation, preparation, suspension
-  cadence, the common chord, concent†, chord progression, voice-leading, the tonic, the dominant
+  cadence, the common chord, concent, chord progression, voice-leading, the tonic, the dominant
 
 V:
   harmonize, resolve, modulate, chord
@@ -22,7 +22,7 @@ V:
 Adj:
   harmonic, consonant, dissonant, tonal, modal, contrapuntal, polyphonic
   discordant, absonant†, out of tune, tuneless, unmusical, untunable†, unmelodious, immelodious†, unharmonious†, inharmonious, singsong, cacophonous, harsh &c H0274, jarring, absonous†
-  harmonious, harmonical†, in concord, in tune, in concert, unisonant†, concentual†, symphonizing†, isotonic, homophonous†, assonant, ariose†
+  harmonious, harmonical†, in concord, in tune, in concert, unisonant†, concentual†, symphonizing†, isotonic, homophonous, assonant, ariose†
   chordal, concordant, euphonious, attuned, triadic, diatonic
 
 Adv:

@@ -9,10 +9,10 @@ N:
   size, wafer, solder, putty, birdlime, mortar, stucco, plaster, grout, viscum†
   coherence, adhesiveness, concretion accretion, conglutination, agglomeration, aggregation, consolidation, set, cementation, soldering, connection, dependence
   tenacity, toughness, strength, grip, grasp, sequacity†, stubbornness, glutinousness†, sequaciousness†
-  semiliquidity, viscidity, gummosity†, glutinosity†, mucosity†, spissitude†, crassitude†, lentor†, adhesiveness &c H0268
-  jelly, gelatin, gluten, carlock†, fish glue, ichthyocol†, ichthycolla†, isinglass, mucus, phlegm, goo, pituite†, lava, glair†, starch, albumen, milk, cream, protein†, treacle, glue &c H0270, wax, beeswax
-  junction, joining, joinder [Law], union connection, conjunction, conjugation, annexion†, annexation, annexment†, astriction†, compagination†, vincture†, ligation, alligation†, accouplement†, infibulation†, inosculation†, symphysis [Anat.], anastomosis, confluence, communication, concatenation, meeting, reunion, assemblage &c H0043, intertexture†, corrivation†
-  nonadhesion†, immiscibility, incoherence, looseness, laxity, relaxation, loosening, freedom, disjunction &c H0303, rope of sand, irreligion†, indevotion†
+  semiliquidity, viscidity, gummosity†, glutinosity†, mucosity†, spissitude†, crassitude†, lentor, adhesiveness &c H0268
+  jelly, gelatin, gluten, carlock, fish glue, ichthyocol†, ichthycolla†, isinglass, mucus, phlegm, goo, pituite†, lava, glair†, starch, albumen, milk, cream, protein, treacle, glue &c H0270, wax, beeswax
+  junction, joining, joinder [Law], union connection, conjunction, conjugation, annexion†, annexation, annexment†, astriction, compagination†, vincture†, ligation, alligation†, accouplement†, infibulation, inosculation†, symphysis [Anat.], anastomosis, confluence, communication, concatenation, meeting, reunion, assemblage &c H0043, intertexture†, corrivation
+  nonadhesion†, immiscibility, incoherence, looseness, laxity, relaxation, loosening, freedom, disjunction &c H0303, rope of sand, irreligion, indevotion†
   clamp, fluttering
   inspissation†, incrassation†
 
@@ -26,7 +26,7 @@ V:
 
 Adj:
   adhesive, adherent, sticky, tacky, gluey, gummy, viscous, viscid, clinging, tenacious
-  gelatinous, albuminous, mucilaginous, glutinous, glutenous, mastic, amylaceous†, ropy, clammy, clotted, gooey, slab, slabby†, lentous†, pituitous†, mucid†, muculent†, mucous
+  gelatinous, albuminous, mucilaginous, glutinous, glutenous, mastic, amylaceous†, ropy, clammy, clotted, gooey, slab, slabby, lentous†, pituitous†, mucid†, muculent†, mucous
   cohesive, adhering, cohering, tough
   nonadhesive, immiscible, incoherent, detached, loose, baggy, slack, lax, relaxed, flapping, streaming, disheveled, segregated, like grains of sand unconsolidated &c H0230, uncombined &c H0298, noncohesive†
   clogged
