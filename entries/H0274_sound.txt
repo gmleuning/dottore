@@ -7,7 +7,7 @@ HGloss: The body's inner ideality set free in its own vibration: the soul of a b
 N:
   sound; tone, note, ring, ringing, resonance, reverberation, vibration, oscillation, tremor, sonority, timbre, clang, peal, chime; voice of a body, inner trembling, ideality of body
   tintinabulation, reflexion [Brit.], reflection, buzz
-  loudness, power, loud noise, din, blare, clangor, clatter, bombilation†, uproar, racket, hubbub, bobbery†, fracas, charivari†, trumpet blast, flourish of trumpets, fanfare, tintamarre†, blast, larum†, bang, pudder†, stour†, subsultus†, berloque†, bombination†, tantara†, rataplan†, rixation†, embranglement†, shindy†
+  loudness, power, loud noise, din, blare, clangor, clatter, bombilation†, uproar, racket, hubbub, bobbery†, fracas, charivari, trumpet blast, flourish of trumpets, fanfare, tintamarre†, blast, larum†, bang, pudder†, stour, subsultus†, berloque†, bombination†, tantara†, rataplan, rixation†, embranglement†, shindy
   noise, strain, accent, twang, intonation, cadence, sonorousness, audibility, voice &c H0662, aspirate, ideophone†, rough breathing
   libration, motion of a pendulum, nutation, undulation, pulsation, pulse
   faintness, faint sound, whisper, breath, undertone, underbreath†, murmur, susurration, still small voice, goneness†
@@ -20,18 +20,18 @@ N:
   creak, discord, stridor, roughness, sharpness, cacophony, cacoepy†, orthoepy†
   acute note, high note, soprano, treble, tenor, alto, falsetto, penny trumpet, aphony†, aphonia†, obmutescence†, dysphony†, titubancy†, traulism†, tardiloquence†
   cry, bark
-  vociferation, outcry, hullabaloo, chorus, clamor, hue and cry, plaint, lungs, stentor, vocality†, ecphonesis†, vendue†
+  vociferation, outcry, hullabaloo, chorus, clamor, hue and cry, plaint, lungs, stentor, vocality, ecphonesis†, vendue
   wow, click, rolling, roaring, whispering, ting, altercation, screeching
   raucity†
 
 V:
   sound, ring, resound, resonate, reverberate, vibrate, chime, peal, clang, tinkle, toll, echo
-  reecho, jingle, gingle†, chink, clink, tink†, gurgle, plash, goggle, ring in the ear
+  reecho, jingle, gingle†, chink, clink, tink, gurgle, plash, goggle, ring in the ear
   be loud, swell, boom, thunder, fulminate, roar, detonize†
   hum, trill, shake, tick, beat
   produce sound, make a noise, give out sound, emit sound
   be silent, hold one's tongue &c H0662
-  render silent, stifle, muffle, stop, muzzle, put to silence &c H0662, mump†
+  render silent, stifle, muffle, stop, muzzle, put to silence &c H0662, mump
   sound dead, stop the sound, damp the sound, deaden the sound, deaden the reverberations, dampen the reverberations
   hiss, whiz, rustle, fizz, fizzle, wheeze, whistle, snuffle, squash, sneeze, sizzle, swish
   grate, jar, burr, pipe, jangle, clank, scream, yelp, brangle†
@@ -49,7 +49,7 @@ Adj:
   silent, still, stilly, noiseless, soundless, hushed, mute, solemn, awful, deathlike, silent as the grave, inaudible, mute as a stockfish†, unconversable†
   nonresonant†, dead, dampened, muffled
   sibilant, hissing, wheezy, sternutative†
-  creaking, stridulous†, harsh, coarse, hoarse, horrisonous†, rough, grum†, susurrant†, susurrous†, reechy†, unbeseeming†, unpresentable†
+  creaking, stridulous†, harsh, coarse, hoarse, horrisonous†, rough, grum, susurrant†, susurrous†, reechy†, unbeseeming†, unpresentable
   sharp, high, acute, shrill, trumpet-toned, piercing, ear-piercing, high-pitched, high-toned, cracked, discordant &c H1058, cacophonous
   crying, clamant†, clamorous, vociferous, stentorian, open-mouthed
   noisy, unspoken, squeaky, multisonous†

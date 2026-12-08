@@ -7,11 +7,11 @@ HGloss: The will reflecting on its drives and deciding among them, free and yet 
 N:
   choice; decision, resolution, determination, selection, election, option, preference, deliberate choice
   will, resolve &c H0724
-  discretion &c H0681, preoption†, alternative, dilemma, adoption, cooptation†, novation†, decision &c H0669
+  discretion &c H0681, preoption†, alternative, dilemma, adoption, cooptation, novation, decision &c H0669
   prelation†, predilection &c H0676
-  unwillingness, indisposition, indisposedness†, disinclination, aversation†, nolleity†, nolition†, renitence†, renitency, reluctance, indifference &c H0473, backwardness, slowness &c H0238, want of alacrity, want of readiness, indocility [Obs.], diuturnity†, displacency†
-  scrupulousness, scrupulosity, qualms of conscience, twinge of conscience, delicacy, qualm, shrinking, hesitation &c H0405, fastidiousness &c H0672, titbit†
-  averseness &c H0672 [Obs.], dissent &c H0667, refusal
+  unwillingness, indisposition, indisposedness†, disinclination, aversation†, nolleity†, nolition†, renitence†, renitency, reluctance, indifference &c H0473, backwardness, slowness &c H0238, want of alacrity, want of readiness, indocility†, diuturnity†, displacency†
+  scrupulousness, scrupulosity, qualms of conscience, twinge of conscience, delicacy, qualm, shrinking, hesitation &c H0405, fastidiousness &c H0672, titbit
+  averseness† &c H0672, dissent &c H0667, refusal
   irresolution, infirmity of purpose, indecision, indetermination, undetermination†, unsettlement, uncertainty &c H0667, suspense, hesitating, hesitation, hesitancy, vacillation, changeableness &c H0007, fluctuation, alternation &c H0238, caprice, diaporesis†
   fickleness, levity, pliancy &c H0270, weakness, timidity &c H0672, cowardice &c H0801, half measures
   waverer, ass between two bundles of hay, shuttlecock, butterfly, wimp, doughface [U.S.]
@@ -40,7 +40,7 @@ Adj:
   irresolute, infirm of purpose, double-minded, half-hearted, undecided, unresolved, undetermined, shilly-shally, fidgety, tremulous, off one's balance, at a loss &c H0667
   vacillating, unsteady &c H0007, unsteadfast†, fickle, without ballast, capricious, volatile, frothy, light, lightsome, light-minded, giddy, fast and loose, unstaid†
   weak, feeble-minded, frail, timid, wimpish, wimpy &c H0672, cowardly &c H0801, dough-faced [U.S.], facile, pliant &c H0270, unable to say 'no', easy-going revocable, reversible
-  rejected, rejectaneous†, rejectious†, not chosen, to be thought of, out of the question, unsurmountable†, seemless†
+  rejected, rejectaneous†, rejectious†, not chosen, to be thought of, out of the question, unsurmountable, seemless
   arbitrary
   hesitant, itchy
 

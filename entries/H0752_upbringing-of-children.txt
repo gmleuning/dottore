@@ -9,16 +9,16 @@ N:
   qualification, preparation, excitation
   instruction, edification, tuition, tutorage, tutelage, direction, guidance, opsimathy†
   inurement &c H0471, novitiate, semination†
-  misteaching†, misinformaton, misintelligence†, misguidance, misdirection, mispersuasion†, misinstruction†, misleading, perversion, false teaching, sophistry &c H0646, college of Laputa, the blind leading the blind
+  misteaching†, misinformaton, misintelligence, misguidance, misdirection, mispersuasion†, misinstruction†, misleading, perversion, false teaching, sophistry &c H0646, college of Laputa, the blind leading the blind
   propaganda, disinformation, agitprop, indoctrination, propagandism†
   teacher, trainer, instructor, institutor, master, director, Corypheus, dry nurse, grinder, crammer, don, governor, bear leader, governess, disciplinarian
-  professor, lecturer, reader, prelector†, prolocutor, preacher, chalk talker, khoja†, pastor &c H1191, schoolmaster, usher, pedagogue, abecedarian, schoolmistress, dame, monitor, pupil teacher
-  expositor &c H0662, preceptor, guide, guru, mentor &c H0792, pioneer, missionary, munshi†, example &c H0073
+  professor, lecturer, reader, prelector†, prolocutor, preacher, chalk talker, khoja, pastor &c H1191, schoolmaster, usher, pedagogue, abecedarian, schoolmistress, dame, monitor, pupil teacher
+  expositor &c H0662, preceptor, guide, guru, mentor &c H0792, pioneer, missionary, munshi, example &c H0073
   professorship
   learner, scholar, student, pupil, apprentice, prentice†, journeyman, articled clerk, beginner, tyro, amateur, rank amateur, alphabetarian†, alumnus
-  recruit, raw recruit, novice, neophyte, inceptor†, catechumen, probationer, seminarian, chela, fellow-commoner, debutant, amoroso†
+  recruit, raw recruit, novice, neophyte, inceptor, catechumen, probationer, seminarian, chela, fellow-commoner, debutant, amoroso
   intern, resident
-  schoolboy, fresh, freshman, frosh, junior soph†, junior, senior soph†, senior, sophister†, sophomore, questionist†
+  schoolboy, fresh, freshman, frosh, junior soph, junior, senior soph†, senior, sophister†, sophomore, questionist†
   undergraduate, graduate student, law student, medical student, pre-med, post-doctoral student, post-doc, matriculated student, part-time student, night student, auditor
   class, grade, seminar, remove, pupilage, pupilarity†
   disciple, follower, apostle, proselyte, fellow-student, condisciple†
@@ -48,7 +48,7 @@ V:
 Adj:
   educational, formative, disciplinary, nurturing, parental
   scholastic, academic, collegiate
-  teaching, taught, doctrinal, disciplinal†, instructive, instructional, didactic, propaedeutic†, propaedeutical†, intervolved†
+  teaching, taught, doctrinal, disciplinal†, instructive, instructional, didactic, propaedeutic, propaedeutical†, intervolved†
   unedifying
   professorial
   in leading strings

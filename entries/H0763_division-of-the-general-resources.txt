@@ -9,7 +9,7 @@ N:
   provision, livelihood, maintenance, alimony, dowry, means, resources, substance, property &c H0684, command of money
   rich man, moneyed man, warm man, man of substance, capitalist, millionaire, tippybob [Slang], Nabob, Croesus, idas, Plutus, Dives, Timon of Athens†, Timocracy, Plutocracy, Danae
   pelf, Mammon, lucre, filthy lucre, loaves and fishes†
-  treasurer, bursar, bursary, purser, purse bearer, cash keeper, banker, depositary, questor†, receiver, steward, trustee, accountant, Accountant General, almoner, liquidator, paymaster, cashier, teller, cambist†, money changer &c H0768
+  treasurer, bursar, bursary, purser, purse bearer, cash keeper, banker, depositary, questor, receiver, steward, trustee, accountant, Accountant General, almoner, liquidator, paymaster, cashier, teller, cambist†, money changer &c H0768
   financier
   Secretary of the Treasury, Chancellor of the Exchequer, minister of finance
   treasury, bank, exchequer, fisc, hanaper†, cash register, kutcherry†, strong box, strong hold, strong room, coffer, chest &c H0237, safe, bank vault, depository, till, tiller, purse, money bag, money box
@@ -22,7 +22,7 @@ N:
   prodigal, spendthrift, waste thrift, losel†, squanderer†, locust, high roller [U.S.]
   parsimony, parcity†, parsimoniousness†, stinginess, illiberality, tenacity
   avarice, greed &c H0759
-  miser, niggard, churl, screw, skinflint, crib, codger, muckworm†, scrimp, lickpenny†, hunks, curmudgeon, Harpagon, harpy, extortioner, usurer, Hessian [U.S.], pinch fist, pinch penny
+  miser, niggard, churl, screw, skinflint, crib, codger, muckworm†, scrimp, lickpenny, hunks, curmudgeon, Harpagon†, harpy, extortioner, usurer, Hessian [U.S.], pinch fist, pinch penny
   the universal resources, the general wealth, class-division
   bourgeoisie, petty bourgeoisie, proletariat, working class, class in itself, class for itself, class consciousness
 
@@ -30,7 +30,7 @@ V:
   belong, rank, occupy a station
   reserve, keep back, hold back, husband, husband one's resources
   worship the golden calf, worship Mammon
-  enrich, imburse
+  enrich, imburse†
   become rich, strike it rich, come into a sum of money, receive a windfall, receive an inheritance, hit the jackpot, win the lottery, fill one's pocket &c H0796, feather one's nest, make a fortune, make money &c H0685
   afford, well afford, command money, command a sum, make both ends meet, hold one's head above water
   be rich, roll in wealth, roll in riches, wallow in wealth, wallow in riches
@@ -44,7 +44,7 @@ V:
 
 Adj:
   social, class-based, estate-based, occupational, stratified
-  flush, flush of cash, flush of money, flush of tin [Slang], in funds, in cash, in full feather, solvent, pecunious†, out of debt, in the black, all straight, unowed†
+  flush, flush of cash, flush of money, flush of tin [Slang], in funds, in cash, in full feather, solvent, pecunious†, out of debt, in the black, all straight, unowed
   made of money, rich as Croesus, filthy rich, rolling in riches, rolling in wealth, rich as a Jew†
   wealthy, rich, affluent, opulent, moneyed, monied, worth much, well to do, well off, warm, comfortable, well, well provided for
   economical, frugal, careful, thrifty, saving, chary, spare, sparing, parsimonious &c H0677

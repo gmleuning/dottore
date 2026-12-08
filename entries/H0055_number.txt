@@ -5,30 +5,30 @@ Gloss: A definite amount fully specified as a count of units.
 HGloss: Quantum completely determined as amount and unit; the thought of quantity in its most external form.
 
 N:
-  number; figure, digit, numeral, cipher, integer, whole number, natural number, unit, units; amount, count, tally, total, sum, aggregate, score, tale†; annumeration†, numeration, enumeration, counting, numbering, reckoning, calculation, computation; arithmetic, number theory, numerology, doubleacrostic†
+  number; figure, digit, numeral, cipher, integer, whole number, natural number, unit, units; amount, count, tally, total, sum, aggregate, score, tale; annumeration, numeration, enumeration, counting, numbering, reckoning, calculation, computation; arithmetic, number theory, numerology, doubleacrostic†
   the one and the many &c H0039; cardinal number, ordinal number; zero; Pythagoreanism
-  pagination, recension†, summation, supputation†, calculus, algorithm, algorism†, rhabdology†, dactylonomy†, measurement &c H0069, statistics
+  pagination, recension, summation, supputation†, calculus, algorithm, algorism†, rhabdology†, dactylonomy†, measurement &c H0069, statistics
   symbol, counter, round number, formula, function, series
-  difference, complement, subtrahend, product, multiplicand, multiplier, multiplicator†, coefficient, multiple, dividend, divisor, factor, quotient, submultiple [Math.], fraction, rational number, surd, irrational number, transcendental number, mixed number, complex number, complex conjugate, numerator, denominator, circulating decimal, repetend, common measure, aliquot part, prime number, relative prime, prime factor, prime pair, totient†, ritornello†
+  difference, complement, subtrahend, product, multiplicand, multiplier, multiplicator†, coefficient, multiple, dividend, divisor, factor, quotient, submultiple [Math.], fraction, rational number, surd, irrational number, transcendental number, mixed number, complex number, complex conjugate, numerator, denominator, circulating decimal, repetend, common measure, aliquot part, prime number, relative prime, prime factor, prime pair, totient†, ritornello
   all, the whole, sum total
-  addition, annexation, adjection†, junction &c H0269, superposition, superaddition, superjunction†, superfetation, accession, reinforcement, increase &c H0060, increment, supplement, accompaniment &c H0130, interposition &c H0228, insertion &c H0238, additament†, appelidage†, annexe†, inunction†, obduction†, reenforcement†
-  subtraction, subduction†, deduction, retrenchment, removal, withdrawal, ablation, sublation†, abstraction &c H0685, garbling, mutilation, detruncation†, amputation, abscission, excision, recision, curtailment &c H0230, minuend, decrease &c H0060, abrasion
+  addition, annexation, adjection†, junction &c H0269, superposition, superaddition, superjunction†, superfetation, accession, reinforcement, increase &c H0060, increment, supplement, accompaniment &c H0130, interposition &c H0228, insertion &c H0238, additament†, appelidage†, annexe, inunction†, obduction, reenforcement†
+  subtraction, subduction, deduction, retrenchment, removal, withdrawal, ablation, sublation, abstraction &c H0685, garbling, mutilation, detruncation†, amputation, abscission, excision, recision, curtailment &c H0230, minuend, decrease &c H0060, abrasion
   duplication, doubling, gemination, ingemination†, reduplication, iteration, renewal
-  triplication, triplicity†, trebleness†, trine
+  triplication, triplicity, trebleness†, trine
   trisection, tripartition†, trichotomy, third, third part
   quadruplication
-  quadrisection, quadripartition†, quartering, fourth, quart, quartern†, farthing†, fourthing, quadrant, graphometer†
+  quadrisection, quadripartition†, quartering, fourth, quart, quartern†, farthing, fourthing, quadrant, graphometer†
   five, quint, quincux†, six, half-a- dozen, half dozen, seven, eight, nine, three times three, dicker, ten, decade, eleven, twelve, dozen, thirteen, long dozen, baker's dozen, quintuplet, twenty, twenty-four, four and twenty, two dozen, twenty-five, five and twenty, quarter of a hundred, forty, two score, fifty, half a hundred, sixty, three score, seventy, three score and ten, eighty, four score, ninety, fourscore and ten, sestiad†
   hundred, centenary, hecatomb, century, hundredweight, cwt, one hundred and forty-four, gross
-  thousand, chiliad, millennium, thousand years, grand [Coll.], myriad, ten thousand, ten thousand years, lac, one hundred thousand, plum, million, thousand million, milliard, billion, trillion, Atlantis†, Arabian nights†
+  thousand, chiliad, millennium, thousand years, grand [Coll.], myriad, ten thousand, ten thousand years, lac, one hundred thousand, plum, million, thousand million, milliard, billion, trillion, Atlantis, Arabian nights†
   division by five, quinquesection, decimation
   amount and unit
-  trio, trinity, figuring, threesome, Triality†, ternion†, septett†, bourdon†, morceau†, terzetto†
+  trio, trinity, figuring, threesome, Triality†, ternion†, septett†, bourdon, morceau, terzetto†
   numerosity
-  figurate numbers†, tetract†
+  figurate numbers, tetract†
 
 V:
-  number, count, enumerate, numerate, reckon, tally, tell†, compute, calculate, cipher, figure, total, sum, add up, tot up; amount to, come to, run to
+  number, count, enumerate, numerate, reckon, tally, tell, compute, calculate, cipher, figure, total, sum, add up, tot up; amount to, come to, run to
   call over, run over, take an account of, muster, poll, recite, recapitulate, sum up, cast up, tell off, suppute†, add, subtract, multiply, divide, extract roots
   list, itemize, sort, collate, tabulate, catalog
   annex, affix, superadd†, subjoin, superpose, clap on, saddle on, tack to, append, tag, ingraft†, saddle with, sprinkle, introduce &c H0228, insert &c H0238, inosculate†
@@ -49,21 +49,21 @@ V:
 Adj:
   numerical, numeric, numeral, arithmetical, countable, numerable, enumerable, computable, calculable; cardinal, ordinal; integral, whole; odd, even, prime
   analytic, algebraic, statistical, commensurable, commensurate, incommensurate, innumerable, unfathomable, infinite
-  complementary, divisible, aliquot, reciprocal, relatively prime, fractional, decimal, figurate†, incommensurable
+  complementary, divisible, aliquot, reciprocal, relatively prime, fractional, decimal, figurate, incommensurable
   added, additional, supplemental, supplementary, suppletory†, subjunctive, adjectitious†, adscititious†, ascititious†, additive, accessory
   subtracted, subtractive
-  doubled, bicipital†, bicephalous†, bidental†, bilabiate, bivalve, bivalvular†, bifold†, biform†, bilateral, bifarious†, bifacial†, two-sided, disomatous†, duplex, double-faced, double-headed, twin, ingeminate†, second
+  doubled, bicipital, bicephalous†, bidental†, bilabiate, bivalve, bivalvular†, bifold, biform†, bilateral, bifarious†, bifacial, two-sided, disomatous†, duplex, double-faced, double-headed, twin, ingeminate†, second
   tern, ternary, threefold, trilogistic†, trinal†
   trifid, trisected, tripartite, trichotomous†, trisulcate†
-  Triadelphous†, triangular, tricuspid, tricapsular†, tridental†, tridentate, tridentiferous†, trifoliate, trifurcate, trigonal†, trigrammic†, trigrammatic†, tripetalous†, tripodal, tripodic†, triquetral†, triquetrous†, cuneate†, multangular†, oxygonal†
+  Triadelphous†, triangular, tricuspid, tricapsular†, tridental†, tridentate, tridentiferous†, trifoliate, trifurcate, trigonal, trigrammic†, trigrammatic†, tripetalous†, tripodal, tripodic†, triquetral†, triquetrous†, cuneate, multangular†, oxygonal†
   fourfold, quadrable†, quadrumanous†, quadruple, quadrible†
   quadrifoliate†, quadrifoliolate†, quadrigeminal†, quadrigeminate†, quadriplanar†, quadriserial†
   quartered, quadrifid†, quadripartite
   rectangular
-  quinary†, quintuple, fifth, senary†, sextuple, sixth, seventh, septuple, octuple, eighth, ninefold, ninth, tenfold, denary†, decuple†, eleventh, duodenary†, duodenal, in one's 'teens, thirteenth
+  quinary, quintuple, fifth, senary†, sextuple, sixth, seventh, septuple, octuple, eighth, ninefold, ninth, tenfold, denary†, decuple†, eleventh, duodenary, duodenal, in one's 'teens, thirteenth
   vicesimal†, vigesimal, twentieth, twenty-fourth, vicenary†, vicennial†
   centuple†, centuplicate†, centennial, centurial†, secular, hundredth, thousandth
-  quinquefid, quinquelateral, quinquepartite, quinqevalent, pentavalent, quinquarticular†, octifid†, tenth, tithe, duodecimal, twelfth, sexagesimal†, sexagenary†, centesimal, millesimal
+  quinquefid, quinquelateral, quinquepartite, quinqevalent, pentavalent, quinquarticular†, octifid†, tenth, tithe, duodecimal, twelfth, sexagesimal, sexagenary†, centesimal, millesimal
   multilateral
 
 Adv:

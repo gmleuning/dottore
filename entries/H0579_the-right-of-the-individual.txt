@@ -5,12 +5,12 @@ Gloss: The duty of the family to bury its dead, by which the individual is honou
 HGloss: The family's duty to the dead, which raises the singular individual out of nature into the universal.
 
 N:
-  the right of the individual; burial of the dead, burial, interment, inhumation, entombment, sepulture, funeral, obsequies, exequies, last rites, funeral rites, mourning, lamentation, threnody, dirge, keening, wake, memorial, rest, honouring the dead, ancestor reverence, the shades
+  the right of the individual; burial of the dead, burial, interment, inhumation, entombment, sepulture, funeral, obsequies, exequies†, last rites, funeral rites, mourning, lamentation, threnody, dirge, keening, wake, memorial, rest, honouring the dead, ancestor reverence, the shades
   pyre, funeral pile, cremation
   funeral rite, funeral solemnity, passing bell, tolling, dirge &c H0479, dead march, muffled drum, undertaker, mute, elegy, funeral oration, funeral sermon, epitaph
   weeds, willow, cypress, crape, deep mourning, sackcloth and ashes, lachrymatory†, knell, deep death song, coronach†, nenia†, requiem, epicedium†, threne†, monody, jeremiad, jeremiade†, ullalulla†
   wail
-  grave, pit, sepulcher, tomb, vault, crypt, catacomb, mausoleum, Golgotha, house of death, narrow house, cemetery, necropolis, burial place, burial ground, grave yard, church yard, God's acre, tope, cromlech, barrow, tumulus, cairn, ossuary, bone house, charnel house, dead house, morgue, lich gate†, burning ghat†, crematorium, crematory, dokhma†, mastaba†, potter's field, stupa†, Tower of Silence
+  grave, pit, sepulcher, tomb, vault, crypt, catacomb, mausoleum, Golgotha, house of death, narrow house, cemetery, necropolis, burial place, burial ground, grave yard, church yard, God's acre, tope, cromlech, barrow, tumulus, cairn, ossuary, bone house, charnel house, dead house, morgue, lich gate, burning ghat†, crematorium, crematory, dokhma†, mastaba, potter's field, stupa, Tower of Silence
   the burial rite, the last duty, the honour of the dead
   graveyard, burying
   zoothapsis†
@@ -22,11 +22,11 @@ V:
   exhume, disinter, unearth, embowel†, disbowel†
   honour
   the underworld, the nether world, Hades, realm of the dead, realms of Pluto, Pluto, Erebus, infernal regions, inferno, shades below
-  Styx, Stygian creek, Acheron†, pit of Acheron†, Cocytus, Avernus, Rhadamanthus†
+  Styx, Stygian creek, Acheron, pit of Acheron†, Cocytus, Avernus, Rhadamanthus
 
 Adj:
   funeral, funereal, sepulchral, mortuary, obsequial, elegiac, mournful
-  funebrial†, cinerary†, necroscopic†
+  funebrial†, cinerary, necroscopic†
   lamenting, sorrowing, threnetic†
   lugubrious
   funerary

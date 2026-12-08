@@ -6,9 +6,9 @@ HGloss: The legislative power, the power to determine the universal.
 
 N:
   legislative power; the legislature, parliament, assembly, chamber, diet, estates, congress, senate, house, lawmaking, xenodochium†
-  chamber of deputies, directory, rigsdag, storthing†, witenagemote†, junta, divan, musnud†, sanhedrim, classis†, Amphictyonic council†, duma [Rus.], legislative assembly, legislative council, riksdag†, witan†, caput†, consistory, chapter, syndicate, court of appeal &c H0776, board of control, board of works, vestry, county council, local board, gazetter†, gemote†
+  chamber of deputies, directory, rigsdag, storthing†, witenagemote†, junta, divan, musnud†, sanhedrim, classis, Amphictyonic council†, duma [Rus.], legislative assembly, legislative council, riksdag, witan, caput, consistory, chapter, syndicate, court of appeal &c H0776, board of control, board of works, vestry, county council, local board, gazetter†, gemote†
   cabinet council, privy council, cockpit, convocation, synod, convention, states-general
-  caucus, conclave, clique, conventicle, meeting, sitting, seance, conference, exhibition, session, palaver, pourparler, durbar†, quorum, council fire [U.S.], powwow [U.S.], primary [U.S.], referment†, Areopagus†
+  caucus, conclave, clique, conventicle, meeting, sitting, seance, conference, exhibition, session, palaver, pourparler, durbar, quorum, council fire [U.S.], powwow [U.S.], primary [U.S.], referment†, Areopagus
   council, committee, subcommittee, court, cabinet, board, bench, staff
   election, poll, ballot, referendum, recall, initiative, voice, suffrage, plumper, cumulative vote, plebiscite, vox populi, electioneering, voting, elective franchise, straight ticket [U.S.], opinion poll, popularity poll
   house of representatives
@@ -22,14 +22,14 @@ N:
   journalism
   media, news media, the press, the information industry, newspaper, magazine, tract, journal, gazette, publication &c H0662, radio, television, ticker (electronic information transmission)
   United Press International, UPI, Associated Press, AP, The Dow Jones News Service, DJ, The New York Times News Service, NYT, Reuters [Brit.], TASS [Rus.]
-  newscaster, newsman, newswoman, reporter, journalist, correspondent, foreign correspondent, special correspondent, war correspondent, news team, news department, anchorman, anchorwoman†, sportscaster, weatherman
+  newscaster, newsman, newswoman, reporter, journalist, correspondent, foreign correspondent, special correspondent, war correspondent, news team, news department, anchorman, anchorwoman, sportscaster, weatherman
   press secretary, public relations department, public relations man
   the lawmaking power, legislation, the Estates assembly
   broadcast
   columnist, telecast, photojournalist, newscast
   mass medium, school paper, sports writer, school newspaper, radio broadcast, broadcast medium, broadcast journalist, sob sister, radio news, cable radio, newspaper columnist, agony uncle, agony aunt, gossip columnist
   broadcasting, rumour
-  video, footage, documentary, coverage, interview, audio, viewers, audience, ratings, publicity, billboard, advertisement, ad, advert [Brit.], advertising, commercial, promo, hype, spin, trend, influencer, followers, following, social media, the media, mainstream media, fake news, clickbait, viral video, censorship, paparazzi, celebrity, celeb [Coll.], spotlight, tabloid, headline, anchor, pundit, affiche†
+  video, footage, documentary, coverage, interview, audio, viewers, audience, ratings, publicity, billboard, advertisement, ad, advert [Brit.], advertising, commercial, promo, hype, spin, trend, influencer, followers, following, social media, the media, mainstream media, fake news, clickbait, viral video, censorship, paparazzi, celebrity, celeb [Coll.], spotlight, tabloid, headline, anchor, pundit, affiche
   Whig, Tory
   elected official, city father, lame duck
 
@@ -43,7 +43,7 @@ V:
 
 Adj:
   legislative, parliamentary, deliberative, representative, bicameral
-  senatorial, curule†, congressional, law-making, regulatory
+  senatorial, curule, congressional, law-making, regulatory
   statutory, legislatorial
   many-tongued, rumored, publicly rumored, currently rumored, currently reported, rife, current, floating, afloat, going about, in circulation, in every one's mouth, all over the town
   in progress, live, on the spot, in person

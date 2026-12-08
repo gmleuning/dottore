@@ -7,8 +7,8 @@ HGloss: Spirit estranged from itself, the world of culture, where the self must 
 N:
   self-alienated spirit; culture, cultivation, formation, education, refinement, civilization; alienation, estrangement, self-estrangement, divided world, courtly society
   improvement, amelioration, betterment
-  fashion, style, ton, bon ton†, society, good society, polite society, drawing-room, civilized life, town, high life, court, world, fashionable world, gay world, Vanity Fair, show &c H0672
-  manners, breeding &c H0478, air, demeanor &c H0418, gentlemanliness†, gentility, decorum, propriety, conventions of society, Mrs
+  fashion, style, ton, bon ton, society, good society, polite society, drawing-room, civilized life, town, high life, court, world, fashionable world, gay world, Vanity Fair, show &c H0672
+  manners, breeding &c H0478, air, demeanor &c H0418, gentlemanliness, gentility, decorum, propriety, conventions of society, Mrs
   Grundy, punctilio, formality, etiquette, point of etiquette, dress &c H0759
   dilettantism, dilettanteism, virtu, fine art
   dislike &c H0672, hate &c H0537
@@ -20,8 +20,8 @@ V:
 
 Adj:
   cultured, cultivated, refined, educated, alienated, estranged, divided, courtly
-  polished, thoroughbred, unembarrassed, janty†, jaunty, dashing, fast, canty†, jimp†
-  courteous, polite, civil, mannerly, urbane, well-behaved, well- mannered, well-bred, well-brought up, good-mannered, civilized, refined &c H0835, gentlemanlike [Obs.], gallant, on one's good behavior
+  polished, thoroughbred, unembarrassed, janty†, jaunty, dashing, fast, canty, jimp†
+  courteous, polite, civil, mannerly, urbane, well-behaved, well- mannered, well-bred, well-brought up, good-mannered, civilized, refined &c H0835, gentlemanlike, gallant, on one's good behavior
   tasteful, classical, aesthetic
 
 Adv:

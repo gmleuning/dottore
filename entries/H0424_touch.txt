@@ -6,9 +6,9 @@ HGloss: The sense of solid reality, feeling or touch, which encounters the weigh
 
 N:
   touch; feeling, tactility, contact, handling, palpation, the tactile sense, the sense of the solid, resistance, pressure, hardness, warmth
-  tact, taction†, palpability, contrectation†, manipulation, massage
-  contiguity, proximity, apposition, abuttal†, juxtaposition, abutment, osculation, meeting, appulse†, rencontre†, rencounter†, syzygy [Astr.], coincidence, coexistence, adhesion &c H0268, remigration†
-  hand, forefinger, thumb, paw, feeler, antenna, palpus†
+  tact, taction†, palpability, contrectation, manipulation, massage
+  contiguity, proximity, apposition, abuttal†, juxtaposition, abutment, osculation, meeting, appulse†, rencontre, rencounter†, syzygy [Astr.], coincidence, coexistence, adhesion &c H0268, remigration
+  hand, forefinger, thumb, paw, feeler, antenna, palpus
   numbness &c H0416, anaesthesia, pins and needles
   cuddle, hug, squeeze, snuggle, pat, slap, pinch, nudge, rub, backrub
   squeezing, nestle
@@ -24,7 +24,7 @@ Adj:
   tactile, tactual, tangible, palpable, haptic, touching
   corporeal, sensible, ponderable
   contiguous, in contact, conterminous, end to end, osculatory, pertingent†, tangential
-  numb, benumbed, deadened, intangible, impalpable, homoeopathic†
+  numb, benumbed, deadened, intangible, impalpable, homoeopathic
   itching, stereognostic†, titillative
   touchy-feely, handsy [Slang], squishy, squidgy [Brit.], sticky, gooey, slimy
 

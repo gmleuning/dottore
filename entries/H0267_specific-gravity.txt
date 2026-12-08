@@ -10,8 +10,8 @@ N:
   lightness, levity, imponderability
   consistence, impenetrability, incompressibility
   hydrometer, areometer†
-  rarity, tenuity, absence of solidity, subtility†, subtilty†, subtlety, sponginess, compressibility, macilency†, marcor†
-  rarefaction, expansion, dilatation, inflation, subtilization†
+  rarity, tenuity, absence of solidity, subtility, subtilty†, subtlety, sponginess, compressibility, macilency†, marcor†
+  rarefaction, expansion, dilatation, inflation, subtilization
   vaporization, evaporation, diffusion, gassification†
   ether &c H0257
   relative weight
@@ -28,8 +28,8 @@ Adj:
   scandent†, superfluitant†
   massive, serried, impenetrable
   weighty, ponderable, heavy as lead
-  imponderable, weightless, tenuous, imponderous†, astatic†, suberose†, suberous†
-  rare, subtile, thin, fine, compressible, flimsy, slight, cavernous, spongy &c H0277, spongious†, cushiony†
+  imponderable, weightless, tenuous, imponderous†, astatic, suberose†, suberous†
+  rare, subtile, thin, fine, compressible, flimsy, slight, cavernous, spongy &c H0277, spongious†, cushiony
   rarefied, unsubstantial, uncompact†, incompressed†, rarefiable†, shattery†, craichy†
   specific
 

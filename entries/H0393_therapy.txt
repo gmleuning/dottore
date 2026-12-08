@@ -6,15 +6,15 @@ HGloss: The remedy as an external stimulus that the organism must assimilate, pr
 
 N:
   therapy; therapeutics, medicine, healing, cure, treatment, remedy, physic, medication, drug, nostrum, panacea, elixir, balm, salve, tonic, specific, antidote; homeopathy, allopathy, Brownianism
-  anthelmintic [Med.], antifebrile [Med.], antipoison†, counterpoison†, antitoxin, antispasmodic, bracer, faith cure, placebo, helminthagogue†, lithagogue†, pick-meup, stimulant, vermifuge, sedative &c H0131, febrifuge, alterant†, alterative, antiseptic, emetic, analgesic, pain-killer, antitussive [Med.], antiinflammatory [Med.], antibiotic, antiviral [Med.], antifungal [Med.], carminative, Nepenthe, Mithridate, Euphrosyne†
-  receipt, recipe, prescription, catholicon†, elixir vitae, philosopher's stone, balsam, cordial, theriac†, ptisan†
-  pharmacy, pharmacology, pharmaceutics, pharmacopoeia, formulary, acology†, posology†, heteropathy [Med.], osteopathy, hydropathy [Med.], cold water cure, dietetics, chirurgery [Med.], chirurgy†, healing art, leechcraft†, orthopedics, orthopedy†, orthopraxy†, pediatrics, dentistry, midwifery, obstetrics, gynecology, tocology†, sarcology†
+  anthelmintic [Med.], antifebrile [Med.], antipoison†, counterpoison†, antitoxin, antispasmodic, bracer, faith cure, placebo, helminthagogue†, lithagogue†, pick-meup, stimulant, vermifuge, sedative &c H0131, febrifuge, alterant†, alterative, antiseptic, emetic, analgesic, pain-killer, antitussive [Med.], antiinflammatory [Med.], antibiotic, antiviral [Med.], antifungal [Med.], carminative, Nepenthe, Mithridate, Euphrosyne
+  receipt, recipe, prescription, catholicon, elixir vitae, philosopher's stone, balsam, cordial, theriac, ptisan†
+  pharmacy, pharmacology, pharmaceutics, pharmacopoeia, formulary, acology†, posology†, heteropathy [Med.], osteopathy, hydropathy [Med.], cold water cure, dietetics, chirurgery [Med.], chirurgy†, healing art, leechcraft†, orthopedics, orthopedy†, orthopraxy, pediatrics, dentistry, midwifery, obstetrics, gynecology, tocology†, sarcology†
   help, medicament, diagnosis, medical examination, medical treatment, surgery, preventive medicine
-  Galenicals†, simples, pharmaceutical, potion, draught, pill, bolus, injection, infusion, drip, suppository, electuary†, linctus†, lincture†, pharmacon†, gobbet†, sippet†, lixivium†
-  physician, surgeon, medical practitioner, general practitioner, specialist, medical attendant, apothecary, druggist, leech, osteopath, osteopathist†, optometrist, ophthalmologist, internist, oncologist, gastroenterologist, epidemiologist [Med.], public health specialist, dermatologist, podiatrist, witch doctor, shaman, faith healer, quack, exorcist, Aesculapius†, Hippocrates, Galen, midwife, oculist, aurist†, operator, registered nurse, practical nurse, monthly nurse, sister, nurse's aide, candystriper, dresser, bonesetter, pharmaceutist†, pharmacist, chemist, pharmacopolist†, dispensatory†, archiater†
+  Galenicals†, simples, pharmaceutical, potion, draught, pill, bolus, injection, infusion, drip, suppository, electuary†, linctus†, lincture†, pharmacon, gobbet†, sippet†, lixivium†
+  physician, surgeon, medical practitioner, general practitioner, specialist, medical attendant, apothecary, druggist, leech, osteopath, osteopathist†, optometrist, ophthalmologist, internist, oncologist, gastroenterologist, epidemiologist [Med.], public health specialist, dermatologist, podiatrist, witch doctor, shaman, faith healer, quack, exorcist, Aesculapius, Hippocrates, Galen, midwife, oculist, aurist†, operator, registered nurse, practical nurse, monthly nurse, sister, nurse's aide, candystriper, dresser, bonesetter, pharmaceutist†, pharmacist, chemist, pharmacopolist†, dispensatory†, archiater†
   regimen, radical cure, perfect cure, certain cure, sovereign remedy
   health, sanity, soundness, vigor, good health, perfect health, excellent health, rude health, robust health, bloom
-  Hygeia†, incorruption, incorruptibility, good state of health, clean bill of health, eupepsia†, euphoria, euphory†, St. Anthony's fire†
+  Hygeia, incorruption, incorruptibility, good state of health, clean bill of health, eupepsia†, euphoria, euphory†, St. Anthony's fire
   hospital, acoustic, flooding, dentist, veterinary, shrink, psychiatrist, intern
   chemotherapy, preventive, morphine, infirmary, aspirin, veterinarian, pathologist, caregiver, radiotherapy, psychoanalysis, pediatrician, penicillin, neurologist, ointment, ibuprofen, antidepressant, cardiologist, antibacterial, codeine, physiotherapy, hakeem, enema, sanatorium, neurosurgeon, gynecologist, interferon, immunotherapy, madhouse, acetaminophen, obstetrician, disinfection, sanitarium, laxative, warfarin, radiologist, bronzer, heparin, anesthesiologist, drugging, aromatherapy, cupping, glyster†, lavement†, cowkeeper†, apiarian†, deobstruent†, pesthouse†, lazarhouse†
   medical care, health professional, medical aid, primary care provider, health care provider, medicinal drug, military hospital, hospital care, primary care, mental hospital, mental home, cold medicine, medical assistant, fixed-combination drug, mental institution, nursing care, patent medicine, blocking agent, ethical drug, intensive care, pain pill, prescription medicine, prescription drug, pill roller, insane asylum, drug cocktail, atomic cocktail, psychiatric hospital, anti-inflammatory drug, anti-inflammatory, maternity hospital, soothing syrup, natural Ems salt, herbal medicine, holistic medicine, lipid-lowering medicine, lipid-lowering medication, calcium-channel blocker, calcium blocker, pill pusher, antidepressant drug, antibacterial drug, tyrosine kinase inhibitor, antiviral drug, antiviral agent, lazar house, histamine blocker, medical woman, medical man, field hospital, crazy house, medical officer, funny house, eye-drop, cancer drug, funny farm, speech therapy, physical therapy, shock treatment
@@ -25,7 +25,7 @@ N:
 
 V:
   heal, cure, treat, remedy, medicate, doctor, nurse, minister to, restore, rehabilitate, mend, recover, convalesce, subminister to†
-  redress, recure†, bring round, set on one's legs, set agoing†
+  redress, recure, bring round, set on one's legs, set agoing†
   apply a remedy, dose, attend, dress the wounds, plaster, drain, prevent &c H0026, relieve &c H0672, palliate &c H0803, drench with physic, bleed, cup, let blood
   be in health
   bloom, flourish
@@ -35,7 +35,7 @@ V:
 
 Adj:
   therapeutic, curative, healing, medicinal, remedial, restorative, salutary, tonic, sanative, iatric, medical
-  corrective, palliative, sanatory†, prophylactic, preventative, immunizing, chirurgical [Med.], epulotic†, paregoric, corroborant, analeptic†, balsamic, anodyne, hypnotic, neurotic, narcotic, sedative, lenitive, demulcent†, emollient, depuratory†, detersive†, detergent, abstersive†, disinfectant, febrifugal†, traumatic, vulnerary, unirritating†, antiorgastic†, anaphrodisiac†, obstruent†, impeditive†, impedient†, intercipient†, assuasive†
+  corrective, palliative, sanatory†, prophylactic, preventative, immunizing, chirurgical [Med.], epulotic†, paregoric, corroborant, analeptic, balsamic, anodyne, hypnotic, neurotic, narcotic, sedative, lenitive, demulcent, emollient, depuratory†, detersive†, detergent, abstersive†, disinfectant, febrifugal†, traumatic, vulnerary, unirritating†, antiorgastic†, anaphrodisiac†, obstruent, impeditive†, impedient†, intercipient†, assuasive†
   restoring, recuperative, reparative, reparatory†, emendatory†
   salubrious, salutiferous†, wholesome, healthy, healthful, sanitary, benign, bracing, invigorating, good for, nutritious, hygeian†, hygienic, preservatory†
   in health, well, sound, hearty, hale, fresh, green, whole, florid, flush, hardy, stanch, staunch, brave, robust, vigorous, weatherproof

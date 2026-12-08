@@ -8,9 +8,9 @@ N:
   place; location, position, situation, site, spot, point, station, seat, locale, locality, venue, whereabouts, address; here-now; placement, emplacement, positioning; place as boundary of the containing body [Aristotle]
   ground, bearings &c H0238
   status, latitude and longitude, footing, standing, standpoint, stage, aspect, attitude, posture, pose
-  lieu, dot, niche, nook &c H0277, hole, pigeonhole, compartment, premises, precinct, area, courtyard, square, abode &c H0740, coign†, fontanel†, transforation†
+  lieu, dot, niche, nook &c H0277, hole, pigeonhole, compartment, premises, precinct, area, courtyard, square, abode &c H0740, coign†, fontanel, transforation†
   displacement, elocation†, transposition
-  ejectment &c H0238 [Obs.], exile &c H0537, removal &c H0238
+  ejectment &c H0238, exile &c H0537, removal &c H0238
   misplacement, dislocation &c H0196, fish out of water
   locating
   ubiety, ubiquitariness†
@@ -25,11 +25,11 @@ V:
 
 Adj:
   local, locative, topical, positional, situated, stationary
-  displaced, unplaced, unhoused†, unharbored†, unestablished†, unsettled, houseless†, homeless, out of place, out of a situation, in the wrong place, lorn†
+  displaced, unplaced, unhoused, unharbored†, unestablished, unsettled, houseless, homeless, out of place, out of a situation, in the wrong place, lorn
   misplaced, out of its element, misjoined†, uncommensurable†, abnormous†
   placed
   located, aligning
-  ensconced, nestled, lodged, embedded, imbedded, set in, inlaid, embosomed†, unremoved†, begirt†, lapt†
+  ensconced, nestled, lodged, embedded, imbedded, set in, inlaid, embosomed†, unremoved†, begirt†, lapt
 
 Adv:
   here, there, in place, on the spot, on site, locally

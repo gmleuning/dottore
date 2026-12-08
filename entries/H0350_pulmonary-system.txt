@@ -6,9 +6,9 @@ HGloss: The blood in the pulmonary circulation, the purely negative immaterial l
 
 N:
   pulmonary system
-  lungs, respiration, lights†
-  lung, bellows [Slang], windpipe, trachea, bronchus, bronchi, bronchial tubes, bronchioles, alveoli, air sacs, pleura, diaphragm, larynx, voice box, Adam's apple, epiglottis, pharynx, punkah†, airhole†, breathinghole†, weasand†, ventiduct†, jhilmil†
-  asthma, consumption, phthisis†, tuberculosis, pneumonia, emphysema, bronchitis, smoker's cough, London fog†
+  lungs, respiration, lights
+  lung, bellows [Slang], windpipe, trachea, bronchus, bronchi, bronchial tubes, bronchioles, alveoli, air sacs, pleura, diaphragm, larynx, voice box, Adam's apple, epiglottis, pharynx, punkah, airhole†, breathinghole†, weasand†, ventiduct†, jhilmil†
+  asthma, consumption, phthisis, tuberculosis, pneumonia, emphysema, bronchitis, smoker's cough, London fog
   pulmonary circulation, the lesser circulation, the first breath, oxygenation, arterial blood
 
 V:

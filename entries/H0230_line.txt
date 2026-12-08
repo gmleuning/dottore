@@ -13,9 +13,9 @@ N:
   orbit
   direction, bearing
   rank, file, row, range, tier
-  parallelism, coextension†, equidistance†, similarity &c H0101
+  parallelism, coextension†, equidistance, similarity &c H0101
   perpendicularity, orthogonality, verticality
-  obliquity, inclination, slope, slant, crookedness, slopeness†, leaning, bevel, tilt, bias, list, swag, cant, lurch, distortion &c H0277, bend &c H0277, tower of Pisa, detortion†, malconformation†, talipes†
+  obliquity, inclination, slope, slant, crookedness, slopeness†, leaning, bevel, tilt, bias, list, swag, cant, lurch, distortion &c H0277, bend &c H0277, tower of Pisa, detortion†, malconformation†, talipes
   acclivity, rise, ascent, gradient, khudd†, rising ground, hill, bank, declivity, downhill, dip, fall, devexity†, gentle slope, rapid slope, easy ascent, easy descent, shelving beach, talus
   one-dimensional extension
   road
@@ -31,7 +31,7 @@ V:
 Adj:
   linear, lineal, straight, rectilinear, curvilinear, one-dimensional, filiform, threadlike
   longitudinal, oblong
-  rectilineal†, direct, even, right, true, unbent, virgate†, undeviating, unturned, undistorted, unswerving, straight as an arrow &c H0238, inflexible &c H0270
+  rectilineal†, direct, even, right, true, unbent, virgate, undeviating, unturned, undistorted, unswerving, straight as an arrow &c H0238, inflexible &c H0270
   parallel, coextensive, equidistant
   orthogonal, perpendicular, rectangular, uncorrelated
 

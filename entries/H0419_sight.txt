@@ -6,10 +6,10 @@ HGloss: Gesicht, the sense of physical ideality, related to light, the ideal phy
 
 N:
   sight
-  view, glance, glimpse, gaze, ken, espial†, perlustration†, conspection†, conspectuity†
+  view, glance, glimpse, gaze, ken, espial, perlustration†, conspection†, conspectuity†
   spectator, beholder, observer, looker-on, onlooker, eyewitness, bystander, passer by, sightseer, rubbernecker [U.S.]
   vision, seeing, eye, peepers [Slang], baby blues, orbs, iris, pupil, retina, cornea, lens, eyelid, eyelash, lash, eyebrow, lid, viewer, watcher
-  lippitude†, presbyopia†, chromato pseudo blepsis†, nyctalopia†, strabism†, blearedness†, hemeralopia†, xanthocyanopia†, chromatrope†, thaumatrope†, pseudoscope†, polyscope†, eriometer†, actinometer†, lucimeter†, abdominoscopy†
+  lippitude†, presbyopia, chromato pseudo blepsis†, nyctalopia†, strabism†, blearedness†, hemeralopia†, xanthocyanopia†, chromatrope†, thaumatrope†, pseudoscope†, polyscope, eriometer†, actinometer†, lucimeter†, abdominoscopy†
 
 V:
   see, look, watch, behold
@@ -20,7 +20,7 @@ V:
 Adj:
   visual, optical
   ocular, optic
-  periscopic†
+  periscopic
 
 Adv:
   by sight

@@ -8,8 +8,8 @@ N:
   painting; pictorial art, the painter's art, depiction, canvas, panel, fresco, tempera, oil painting, watercolour, the picture
   tableau, cartoon, easel picture, cabinet picture, draught, draft, pencil drawing, water color drawing, etching, pen-and-ink, outline, study
   pallet, palette, easel, brush, pencil, stump, black lead, charcoal, crayons, chalk, pastel, paint &c H0285, watercolor, body color, oil color, oils, oil paint, varnish &c H0300, priming, gouache, distemper, water glass, enamel, encaustic painting, mosaic, tapestry
-  depicting, drawing, perspective, sciagraphy†, skiagraphy†, chiaroscuro &c H0251, composition, treatment
-  historical painting, portrait painting, miniature painting, landscape painting, marine painting, still life, flower painting, scene painting, scenography†
+  depicting, drawing, perspective, sciagraphy, skiagraphy†, chiaroscuro &c H0251, composition, treatment
+  historical painting, portrait painting, miniature painting, landscape painting, marine painting, still life, flower painting, scene painting, scenography
   picture gallery, exhibit, studio, atelier, pinacotheca†
   limning, brushwork, easel-picture
   graphite

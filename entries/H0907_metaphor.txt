@@ -7,7 +7,7 @@ HGloss: Die Metapher: an abbreviated comparison, in which image and meaning are 
 N:
   metaphor
   trope, figure, kenning, conceit, transference
-  phrase &c H0662, enallage†, catachresis†, metonymy [Gramm.], synecdoche [Sem.], autonomasia†, irony, figurativeness, metalepsis†, anagoge†, personification, prosopopoeia†, allegory, apologue†, parable, fable, allusion, adumbration, application
+  phrase &c H0662, enallage†, catachresis†, metonymy [Gramm.], synecdoche [Sem.], autonomasia†, irony, figurativeness, metalepsis†, anagoge†, personification, prosopopoeia†, allegory, apologue, parable, fable, allusion, adumbration, application
   figure of speech, way of speaking, colloquialism
   exaggeration, hyperbole &c H0662
 
@@ -17,7 +17,7 @@ V:
 
 Adj:
   metaphorical, figurative, tropical [in the rhetorical sense]
-  catachrestical†, typical, tralatitious†, parabolic, allegorical, allusive, anagogical†, ironical, colloquial
+  catachrestical†, typical, tralatitious, parabolic, allegorical, allusive, anagogical†, ironical, colloquial
 
 Adv:
   metaphorically, figuratively, so to speak

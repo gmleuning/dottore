@@ -6,9 +6,9 @@ HGloss: Gravity as the true concept of matter, its striving toward a centre outs
 
 N:
   universal gravitation; gravitation, gravity, gravitational pull, gravitational attraction, weight, the inverse-square law, law of universal gravitation, attraction of bodies, mutual attraction, Newtonian gravity, general relativity, curvature of spacetime
-  heaviness, specific gravity, pondorosity†, pressure, burden, burthen†, ballast, counterpoise, lump of, mass of, weight of
-  weighing, ponderation†, trutination†, weights, avoirdupois weight, troy weight, apothecaries' weight, grain, scruple, drachma†, ounce, pound, lb, arroba†, stone, hundredweight, cwt, ton, long ton, metric ton, quintal, carat, pennyweight, tod†
-  balance, scale, scales, steelyard, beam, weighbridge†, spring balance, piezoelectric balance, analytical balance, two-pan balance, one-pan balance, postal scale, baby scale
+  heaviness, specific gravity, pondorosity†, pressure, burden, burthen, ballast, counterpoise, lump of, mass of, weight of
+  weighing, ponderation†, trutination†, weights, avoirdupois weight, troy weight, apothecaries' weight, grain, scruple, drachma, ounce, pound, lb, arroba, stone, hundredweight, cwt, ton, long ton, metric ton, quintal, carat, pennyweight, tod
+  balance, scale, scales, steelyard, beam, weighbridge, spring balance, piezoelectric balance, analytical balance, two-pan balance, one-pan balance, postal scale, baby scale
   gram, centigram, milligram, microgram, kilogram, nanogram, picogram, femtogram, attogram
   universal attraction, the law of gravity
   tonne, kilo
@@ -21,8 +21,8 @@ V:
 
 Adj:
   gravitational, gravitative, attractive, centripetal, ponderous, universal
-  weighty, heavy as lead, ponderable, lumpish†, lumpy, cumbersome, burdensome, cumbrous, unwieldy, massive
-  incumbent, superincumbent†
+  weighty, heavy as lead, ponderable, lumpish, lumpy, cumbersome, burdensome, cumbrous, unwieldy, massive
+  incumbent, superincumbent
   converging, convergent, confluent, concurrent, asymptotical, asymptotic, confluxible†
 
 Adv:

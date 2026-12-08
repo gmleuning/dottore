@@ -7,8 +7,8 @@ HGloss: Der Steinbau: building in stone, the temple column recalling the tree tr
 N:
   stone building
   masonry, stonework, column, pillar, architrave, frieze, cornice, ashlar, petrification
-  coping stone, capital, epistyle†, pediment, entablature†, tympanum, zoophorus†
-  post, shaft, pilaster, pedestal, plinth, buttress, jamb, mullion, abutment, baluster, thill†, socle†, zocle†
+  coping stone, capital, epistyle†, pediment, entablature, tympanum, zoophorus†
+  post, shaft, pilaster, pedestal, plinth, buttress, jamb, mullion, abutment, baluster, thill, socle, zocle†
 
 V:
   hew, lay, joint, mason, carve, chisel

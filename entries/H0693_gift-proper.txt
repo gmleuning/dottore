@@ -7,8 +7,8 @@ HGloss: The giving of a thing outright.
 N:
   gift proper; gift, present, donation, offering, largesse, bounty, benefaction, gratuity, boon, grant
   cadeau†, fairing, free gift, favor, sacrifice, immolation, lagniappe [U.S.], pilon [U.S.]
-  alms, largess, dole, sportule†, donative†, help, oblation, offertory, honorarium, Peter pence, sportula†, Christmas box, Easter offering, vail†, drink money, pourboire, bakshish†, fee &c H0703, consideration
-  giving, bestowal, bestowment†, presentation, presentment, accordance, concession, delivery, consignment, dispensation, communication, endowment, investment, investiture
+  alms, largess, dole, sportule†, donative, help, oblation, offertory, honorarium, Peter pence, sportula†, Christmas box, Easter offering, vail, drink money, pourboire, bakshish†, fee &c H0703, consideration
+  giving, bestowal, bestowment, presentation, presentment, accordance, concession, delivery, consignment, dispensation, communication, endowment, investment, investiture
   liberality, generosity, munificence, bounteousness, bountifulness, hospitality, charity
   benefactor, savior, good genius, tutelary saint, guardian angel, good Samaritan, salt of the earth, auxiliary &c H0788
   saviour
@@ -23,7 +23,7 @@ V:
 Adj:
   gifted, given, donated, gratuitous, bountiful, munificent, generous
   liberal, free, charitable &c H0728, hospitable, bounteous, handsome, unsparing, ungrudging, unselfish, open handed, free handed, full handed, open hearted, large hearted, free hearted, princely
-  allowed, allowable, concessional†, communicable, charitable, eleemosynary, sportulary†, tributary, gratis &c H0699
+  allowed, allowable, concessional, communicable, charitable, eleemosynary, sportulary†, tributary, gratis &c H0699
   suscipient†
 
 Adv:

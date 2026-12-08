@@ -22,6 +22,7 @@ OBS = os.path.join(ROOT, 'work', 'obs')
 sys.path.insert(0, os.path.join(ROOT, 'work', 'cite'))
 OLD = {'obsolete', 'archaic'}             # tags that make a sense not current
 SECS = ('N', 'V', 'Adj', 'Adv')
+CURRENT = {'extenuate'}   # checked by hand: Wiktionary's extract labels it obsolete in every sense (tags leaking between senses)
 STOP = set('a an the of to in on at by for with and or as be is it its his her their one oneself no not all out up off '
            'from into upon over under than that this so do make get have give take go come put set'.split())
 
@@ -64,9 +65,11 @@ def main():
            'Adj': {'adj', 'phrase', 'prep_phrase'}, 'Adv': {'adv', 'phrase', 'prep_phrase'}}
     def lookup(c):
         return W.get(c) or (W.get(c.lower()) if c != c.lower() else None) or (W.get(c[:1].upper() + c[1:]) if c[:1].islower() else None)
+    def zipfq(c): return zipf_frequency(c, 'en')
     def unused(c): return ' ' not in c and zipf_frequency(c, 'en') == 0
     def word_status(c, sec):
         if c.lower() in HEG: return 'hegel', None
+        if c in CURRENT: return 'current', []
         ds = lookup(c)
         if not ds: return ('unused' if unused(c) else 'absent'), None
         inpos = [d for d in ds if d['pos'] in POS.get(sec, ())] or ds
@@ -90,7 +93,7 @@ def main():
     def tok_old(c):
         toks = [t for t in re.findall(r"[A-Za-z][A-Za-z'-]*", c) if t.lower() not in STOP and len(t) > 2]
         if len(toks) <= 1 and ' ' not in c: return []
-        return [t for t in toks if word_status(t, None)[0] in ('old', 'unused')]
+        return [t for t in toks if t[:1].islower() and word_status(t, None)[0] == 'old']   # positive evidence only; not names
     import emb, numpy as np
     mixed = [k for k, o in enumerate(occ) if st[(o[4], o[6])][0] == 'mixed']
     ctx = [f"{occ[k][4]}: {', '.join(x for x in occ[k][5] if x != occ[k][4])[:300]}" for k in mixed]
@@ -109,14 +112,22 @@ def main():
     rows = []; newmark = {}
     for k, (f, i, j, it, c, _, sec) in enumerate(occ):
         had = '†' in it or '[Obs.]' in it; s, ss = st[(c, sec)]
-        if s == 'old': mark, why = True, 'obsolete in every sense: ' + '; '.join(x['g'] for x in ss)[:160]
-        elif s == 'unused': mark, why = True, ('archaic, and' if ss else 'not in Wiktionary, and') + ' no frequency in modern English'
-        elif s in ('current', 'hegel'): mark, why = False, s
+        if s == 'old':                            # the extract's tags can leak between nested senses: add a mark only
+            if had or zipfq(c) < 1.5: mark, why = True, 'obsolete in every sense: ' + '; '.join(x['g'] for x in ss)[:160]
+            else: mark, why = False, 'labelled obsolete, but in use today (frequency %.1f)' % zipfq(c)
+        elif s == 'unused':                       # no label, no frequency: no modern evidence either way
+            mark, why = had, 'no modern evidence (' + ('archaic' if ss else 'not in Wiktionary') + ', no frequency): left as it was'
+        elif s == 'hegel': mark, why = False, "in Hegel's vocabulary (modern translations)"
+        elif s == 'current':
+            if ' ' not in c and zipfq(c) == 0: mark, why = had, 'listed without label but no frequency: left as it was'
+            else: mark, why = False, 'current'
         elif s == 'mixed':
             m, bo, bc, go, gc = decide[k]
+            if m and not had: m = False                         # sense matching is too unreliable to add a mark on
             mark, why = m, f"sense here {'old' if m else 'current'} ({bo} vs {bc}): {go if m else gc}"[:200]
         else:
-            old = tok_old(c); mark, why = bool(old), ('contains ' + ', '.join(old)) if old else 'not in Wiktionary; no obsolete word in it'
+            old = [t for t in tok_old(c) if zipfq(t) < 1.5]
+            mark, why = (True, 'contains ' + ', '.join(old)) if old else (had, 'not in Wiktionary; no obsolete word in it: left as it was')
         newmark[(f, i, j)] = mark
         if mark != had: rows.append(('add' if mark else 'remove', s, c, os.path.basename(f)[:5], why))
     with open(os.path.join(OBS, 'review.tsv'), 'w', encoding='utf-8') as o:

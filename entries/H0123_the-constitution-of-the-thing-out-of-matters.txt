@@ -7,7 +7,7 @@ HGloss: The properties made self-subsistent as matters, free stuffs, so that the
 N:
   constitution of the thing out of matters; composition, makeup, constitution, structure, fabric, texture, ingredients, components, constituents, elements, materials, stuffs, matters; caloric, phlogiston, imponderables, imponderable fluids, electric fluid, magnetic fluid, luminiferous ether; compound, composite, aggregate; porosity, pores, interpenetration
   component part, integral part, integrant part†, element, ingredient, leaven, part and parcel, contents, appurtenance, feature, member &c H0130, personnel
-  crasis†, combination &c H0298, inclusion, admission, comprehension, reception, embodiment, formation
+  crasis, combination &c H0298, inclusion, admission, comprehension, reception, embodiment, formation
   alloy, amalgam
   stuff, stock
   total, sum, complexus†, intrication†
@@ -24,7 +24,7 @@ V:
 
 Adj:
   composite, compound, complex, constituent, component, elemental, material, porous, permeable
-  pervious, honeycombed, foraminous†, cribriform†, infundibular†, tubulous†, tubulated†, tubate†
+  pervious, honeycombed, foraminous†, cribriform, infundibular, tubulous†, tubulated†, tubate†
   constituted, composed
   complicated, leaky
 

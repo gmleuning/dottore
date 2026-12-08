@@ -19,7 +19,7 @@ V:
 
 Adj:
   true, veritable, veracious, real, actual, factual, correct, accurate, right, valid, sound, authentic, genuine
-  actual &c H0004, certain &c H0667, substantially true, categorically true, definitively true, true to the letter, true as gospel, unimpeachable, veracious &c H0731, unreconfuted†, unconfuted†, unideal†, unimagined, realistic, unrefuted†
+  actual &c H0004, certain &c H0667, substantially true, categorically true, definitively true, true to the letter, true as gospel, unimpeachable, veracious &c H0731, unreconfuted†, unconfuted†, unideal, unimagined, realistic, unrefuted†
   true &c H0214
   legitimate
   veridical, adequate

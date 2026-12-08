@@ -7,7 +7,7 @@ HGloss: Die Waffen: the weapons of gods and heroes, Apollo's bow, Athena's spear
 N:
   weapons
   bow
-  banner, banneret†, bannerol†, bandrol†, flag, colors, streamer, standard, labarum†, oriflamb†, oriflamme, figurehead, ensign, pennon, pennant, pendant, burgee†, blue Peter, jack, ancient, gonfalon, union jack, banderole, old glory [U.S.], quarantine flag, vexillum†, yellow-flag, yellow jack, tricolor, stars and stripes, bunting
+  banner, banneret, bannerol†, bandrol†, flag, colors, streamer, standard, labarum†, oriflamb†, oriflamme, figurehead, ensign, pennon, pennant, pendant, burgee, blue Peter, jack, ancient, gonfalon, union jack, banderole, old glory [U.S.], quarantine flag, vexillum, yellow-flag, yellow jack, tricolor, stars and stripes, bunting
   spear, shield, helmet, sword, quiver, arrows, club, armour
 
 V:
