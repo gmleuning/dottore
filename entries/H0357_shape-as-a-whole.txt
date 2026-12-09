@@ -16,9 +16,7 @@ N:
   arm, upper arm, forearm, elbow, armpit, oxter, wrist, hand, palm, forefinger, digit, knuckle, fingertip
   leg, thigh, knee, shin, calf, ankle, foot, feet, sole, heel, arch, instep, big toe, little toe, tootsies, shanks, hams, kimbo†
   build, curves, hourglass figure, pear shape, apple shape, beach body, love handles, thigh gap, stature, height, girth, bulk, procerity†, conoid
-  face, neck, finger, lap, lip, toe, thumb, fist, limb, hooks, sprit, handspike†, gavelock†, jemmy, neaf†, neif†
   pinky, mitt, ruff, pes, cervix, extremity, manus, pinkie, visage, appendage
-  external body part, human face, human head, bull neck, pedal extremity, vertebrate foot, right hand, left hand, human foot, animal foot, ring finger, middle finger, little finger, index finger, great toe, meat hooks, pudding-face, pudding face, hind limb, dorsal fin, pelvic fin, ventral fin, pectoral fin, clenched fist, caudal fin, animal leg, bow leg, hind leg, bird's foot, shanks' pony, shanks' mare, horse's foot
   glove
 
 V:
@@ -48,6 +46,10 @@ Slang:
   udder
   paw
   hoof, trotter
+
+Inst:
+  face, neck, finger, lap, lip, toe, thumb, fist, limb, hooks, sprit, handspike†, gavelock†, jemmy, neaf†, neif†
+  external body part, human face, human head, bull neck, pedal extremity, vertebrate foot, right hand, left hand, human foot, animal foot, ring finger, middle finger, little finger, index finger, great toe, meat hooks, pudding-face, pudding face, hind limb, dorsal fin, pelvic fin, ventral fin, pectoral fin, clenched fist, caudal fin, animal leg, bow leg, hind leg, bird's foot, shanks' pony, shanks' mare, horse's foot
 
 F:
   German: Kopf, Rumpf, Glieder, Busen, Hintern

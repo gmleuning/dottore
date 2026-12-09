@@ -17,13 +17,15 @@ N:
   reed, tuning fork, triangle, Jew's harp, musical box, harmonicon†, xylophone
   sordine†, sordet†, sourdine†, sourdet†, mute
   harper, musician, rapper, drummer, guitarist
-  vibes, pianist, alto, diva, vocalist, soprano, cello, bassist, chime, violinist, ukulele, soloist, baritone, organist, bongo, tuba, fiddler, hummer, warbler, saxophonist, bombard, cellist, trumpeter, mezzo, barytone, fifer
-  musical instrument, music box, band player, guitar player, piano player, mouth bow, wind instrument, electronic musical instrument, electronic instrument, steam organ, keyboard instrument, jazz musician, grind organ, recorder player, flute player, wheel fiddle, jews' harp, percussion instrument, bell ringer, trombone player, stringed instrument, percussive instrument, rock star, rain stick, string bass, double bass, bass guitar, opera star, pipe major, folk singer, poet-singer, post horn, pipe organ, organ pipe, electronic organ, electric organ, bass horn, steel drum, electronic drum set, electronic drum kit, free-reed instrument, brass instrument, squeeze box, torch singer, bull fiddle, bass fiddle, orchestral bells, forte-piano, operatic star, finger cymbals, tenor saxophonist, alto saxophonist, bowed stringed instrument, steel guitar, electric guitar
   piper, buzzer, rattling, doorbell
   instrumentalist, player
 
 V:
   pipe, strike up, sweep the chords, tweedle, fiddle, strike the lyre, beat the drum, blow the horn, sound the horn, wind the horn, touch the guitar, thrum, strum, beat time
+
+Inst:
+  vibes, pianist, alto, diva, vocalist, soprano, cello, bassist, chime, violinist, ukulele, soloist, baritone, organist, bongo, tuba, fiddler, hummer, warbler, saxophonist, bombard, cellist, trumpeter, mezzo, barytone, fifer
+  musical instrument, music box, band player, guitar player, piano player, mouth bow, wind instrument, electronic musical instrument, electronic instrument, steam organ, keyboard instrument, jazz musician, grind organ, recorder player, flute player, wheel fiddle, jews' harp, percussion instrument, bell ringer, trombone player, stringed instrument, percussive instrument, rock star, rain stick, string bass, double bass, bass guitar, opera star, pipe major, folk singer, poet-singer, post horn, pipe organ, organ pipe, electronic organ, electric organ, bass horn, steel drum, electronic drum set, electronic drum kit, free-reed instrument, brass instrument, squeeze box, torch singer, bull fiddle, bass fiddle, orchestral bells, forte-piano, operatic star, finger cymbals, tenor saxophonist, alto saxophonist, bowed stringed instrument, steel guitar, electric guitar
 
 F:
   French: viola d'amore, cor Anglais

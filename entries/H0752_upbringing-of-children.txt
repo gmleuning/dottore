@@ -25,9 +25,7 @@ N:
   the pedagogical
   tech, prof
   educator, skipper, preschool, highschool, postgraduate, headmaster, polytechnic, fresher, schoolteacher, demonstrator, undergrad, headmistress, yeshiva
-  educational institution, head teacher, school principal, sixth-former, eleven-plus, night school, public school, play group, private school, training school, middle school, dance school, section teacher, science teacher, school teacher, reading teacher, music teacher, art teacher, religious school, grade school, technical school, direct-grant school, dancing school, riding school, math teacher, elementary school, finishing school, grammar school, mathematics teacher, section instructor, private instructor, nursery school, alma mater
   academy, seminary, grooming, newcomer, newbie, fledgling
-  university, uni, college, campus, high school, secondary school, primary school, kindergarten, nursery, classroom, lesson, tutorial, course, module, semester, term, exam, test, quiz, homework, assignment, essay, coursework, mark, degree, diploma, bachelor's degree, master's degree, PhD, graduation, grad, classmate, dean, headteacher, principal, literacy, studying, revision, cramming, enrollment, enrolment, scholarship, student loan, gap year, inrollment†
   rearing, pedagogy
   propaedeutics†
 
@@ -58,6 +56,10 @@ Adj:
 Adv:
   in upbringing
   by upbringing, through discipline
+
+Inst:
+  educational institution, head teacher, school principal, sixth-former, eleven-plus, night school, public school, play group, private school, training school, middle school, dance school, section teacher, science teacher, school teacher, reading teacher, music teacher, art teacher, religious school, grade school, technical school, direct-grant school, dancing school, riding school, math teacher, elementary school, finishing school, grammar school, mathematics teacher, section instructor, private instructor, nursery school, alma mater
+  university, uni, college, campus, high school, secondary school, primary school, kindergarten, nursery, classroom, lesson, tutorial, course, module, semester, term, exam, test, quiz, homework, assignment, essay, coursework, mark, degree, diploma, bachelor's degree, master's degree, PhD, graduation, grad, classmate, dean, headteacher, principal, literacy, studying, revision, cramming, enrollment, enrolment, scholarship, student loan, gap year, inrollment†
 
 F:
   German: Bildung

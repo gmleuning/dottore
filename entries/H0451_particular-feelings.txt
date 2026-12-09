@@ -11,9 +11,6 @@ N:
   envy, enviousness, rivalry, illwill, spite
   the particular passions, specific feelings, affections
   mood swings, triggers, baggage, emotional baggage, hang-up
-  wish, feeling, hate, fit, feelings, desire, affect, joy, mood, favour, caring, emotion, preference, hatred, sentiment, enthusiasm, ego, harassment, liking, wishing, affection, ambition, leaning, attachment, outrage, humour, enjoyment, wrath
-  fetish, compatibility, seriousness, bitterness, nirvana, malice, grudge, whim, aversion, ire, misogyny, animosity, propensity, alienation, grievance, closeness, tantrum, penchant, fervor, complacency, emulation, rhapsody, lightness, buoyancy, pall, friendliness, distaste, shyness, eagerness, chagrin, caprice, coolness, conceit, togetherness, peeve, ambivalence, exuberance, elan, irritability, antipathy, animus, gloating, gloat, levity, byssa†, misogamy†
-  emotional state, conditioned emotional response, conditioned emotion, self-love, ill will, soft spot, self-importance, self-pride, self-regard, ill humor, good humor, puppy love, fond regard, ill humour, good humour, ill temper, good temper, bad temper, calf love, inferiority complex, bad blood, sexual love, acquired taste, self-torture, self-consciousness, short temper, quick temper, erotic love, self-torment
   bragging
   regret, regrets, temptation, crush, mood swing, meltdown, breakdown, agacerie†
 
@@ -56,6 +53,11 @@ Slang:
   freak
   hangry, salty, triggered, butthurt, extra, stoked, psyched, pumped, pissed off, pissed, cheesed off, hacked off, browned off, bummed
   gutted
+
+Inst:
+  wish, feeling, hate, fit, feelings, desire, affect, joy, mood, favour, caring, emotion, preference, hatred, sentiment, enthusiasm, ego, harassment, liking, wishing, affection, ambition, leaning, attachment, outrage, humour, enjoyment, wrath
+  fetish, compatibility, seriousness, bitterness, nirvana, malice, grudge, whim, aversion, ire, misogyny, animosity, propensity, alienation, grievance, closeness, tantrum, penchant, fervor, complacency, emulation, rhapsody, lightness, buoyancy, pall, friendliness, distaste, shyness, eagerness, chagrin, caprice, coolness, conceit, togetherness, peeve, ambivalence, exuberance, elan, irritability, antipathy, animus, gloating, gloat, levity, byssa†, misogamy†
+  emotional state, conditioned emotional response, conditioned emotion, self-love, ill will, soft spot, self-importance, self-pride, self-regard, ill humor, good humor, puppy love, fond regard, ill humour, good humour, ill temper, good temper, bad temper, calf love, inferiority complex, bad blood, sexual love, acquired taste, self-torture, self-consciousness, short temper, quick temper, erotic love, self-torment
 
 F:
   Latin: alieni appetens, angustia(e), dolus, desiderium

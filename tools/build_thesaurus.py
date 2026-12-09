@@ -7,9 +7,9 @@ sys.path.insert(0, HERE)
 import entries
 
 KEYS = {'G': 'Head (German)', 'Gloss': 'Gloss', 'HGloss': 'Hegelian gloss', 'F': 'Foreign', 'N': 'Nouns', 'V': 'Verbs', 'Adj': 'Adjective',
-        'Adv': 'Adverbs', 'Slang': 'Slang', 'Phr': 'Phrases',
+        'Adv': 'Adverbs', 'Slang': 'Slang', 'Inst': 'Instances', 'Phr': 'Phrases',
         'Def': 'Hegel definition', 'Texts': 'Hegel texts', 'Citations': 'Hegel citations'}
-FIELDS = ['node_id', 'Head', 'Head (German)', 'Path', 'Gloss', 'Hegelian gloss', 'Nouns', 'Verbs', 'Adjective', 'Adverbs', 'Slang', 'Foreign', 'Phrases',
+FIELDS = ['node_id', 'Head', 'Head (German)', 'Path', 'Gloss', 'Hegelian gloss', 'Nouns', 'Verbs', 'Adjective', 'Adverbs', 'Slang', 'Instances', 'Foreign', 'Phrases',
           'Hegel definition', 'Hegel texts', 'Hegel citations']
 
 nodes = entries.nodes()

@@ -18,8 +18,6 @@ N:
   horse &c H0238, cattle, kine, ox, bull, bullock, cow, milch cow, calf, heifer, shorthorn, sheep, lamb, lambkin, ewe, ram, tup, pig, swine, boar, hog, sow, steer, stot, tag, teg, bison, buffalo, yak, zebu, cat, gibcat†
   the classes of animals, the animal kingdom, classification
   giant, beast, creature, chick, bot, kitten, fetus
-  bulldog, doggy, piggy, stallion, greyhound, filly, albino, starfish, doggie, larva, vertebrate, pooch, mutt, foal, corgi, piglet, cocker, centipede, maggot, foetus, critter, invertebrate, gelding, bloodhound, purebred, dachshund, basset, aurelia†, nympha, staddle†, blinkard
-  animate being, work animal, sea animal, range animal, domestic animal, marine animal, sea creature, marine creature, predatory animal, domesticated animal, big game, small game, house cat, male horse, domestic dog, domestic cat, young bird, draft animal, church mouse, lamp shell, sea moss, moss animal, sea mat, peanut worm, bladder worm, comb jelly, young mammal, working dog, sea star, coach dog, pack animal, baby bird, hunting dog, tiger cat, bow-wow, sea spider, basket star, basket fish, kitty-cat, alley cat, carriage dog, velvet worm, tongue worm, tomato worm, potato worm, measuring worm, army worm, wolf pup, glass sponge, wolf cub, serpent star, sea cucumber, tent caterpillar, brittle-star, brittle star, horseshoe crab
   zoo, jellyfish
   phylum
 
@@ -35,6 +33,10 @@ Adj:
 Adv:
   zoologically, by species
   by genus and species
+
+Inst:
+  bulldog, doggy, piggy, stallion, greyhound, filly, albino, starfish, doggie, larva, vertebrate, pooch, mutt, foal, corgi, piglet, cocker, centipede, maggot, foetus, critter, invertebrate, gelding, bloodhound, purebred, dachshund, basset, aurelia†, nympha, staddle†, blinkard
+  animate being, work animal, sea animal, range animal, domestic animal, marine animal, sea creature, marine creature, predatory animal, domesticated animal, big game, small game, house cat, male horse, domestic dog, domestic cat, young bird, draft animal, church mouse, lamp shell, sea moss, moss animal, sea mat, peanut worm, bladder worm, comb jelly, young mammal, working dog, sea star, coach dog, pack animal, baby bird, hunting dog, tiger cat, bow-wow, sea spider, basket star, basket fish, kitty-cat, alley cat, carriage dog, velvet worm, tongue worm, tomato worm, potato worm, measuring worm, army worm, wolf pup, glass sponge, wolf cub, serpent star, sea cucumber, tent caterpillar, brittle-star, brittle star, horseshoe crab
 
 F:
   Latin: zoologia, Systema Naturae, ferae naturae

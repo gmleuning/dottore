@@ -225,7 +225,7 @@ const BYID=new Map(D.map((e,i)=>[e.id,i]));
 const DEF={theme:'auto',acc:'#a8261b',size:17,leading:1.55,width:980,font:'palatino',
   char:{light:'dottore',dark:'dialectica'},
   partial:false,full:false,hideobs:false,gloss:false,path:true,jump:'line',
-  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,F:true,Phr:true},   // N. V. Adj. Adv. Sl. F. Phr.
+  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,Inst:true,F:true,Phr:true},   // N. V. Adj. Adv. Sl. Inst. F. Phr.
   scripts:{},
   wk:{on:true,langs:'all',open:'en-de',examples:2,ety:'timeline',ipa:true,audio:true}};
 const FONTS={palatino:'"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif',
@@ -236,6 +236,7 @@ let S=(()=>{ let s={}; try{ s=JSON.parse(localStorage.getItem('dottore.settings'
 function saveS(){ try{ localStorage.setItem('dottore.settings',JSON.stringify(S)); }catch(e){} }
 const slug=l=>l.toLowerCase().replace(/[^a-z]+/g,'-');
 // languages whose foreign words carry an original-script form (marked nativeromanization by the build)
+const ROWNAME={'N.':'Nouns','V.':'Verbs','Adj.':'Adjectives','Adv.':'Adverbs','Sl.':'Slang','Inst.':'Instances','F.':'Foreign','Phr.':'Phrases'};
 const SCRIPT_LANGS=[...new Set(D.flatMap(e=>e.pos.filter(g=>g[0]==='F.').flatMap(g=>g[1].filter(s=>s.includes('')).map(s=>(s.match(/^\[([^\]]+)\]/)||[])[1]))).filter(Boolean))].sort();
 
 // ---------- text folding (length-preserving: one char in, one char out) ----------
@@ -319,7 +320,7 @@ function entryHTML(e,re,full){
       const L=tag==='F.'?(s.match(/^\[([^\]]+)\]/)||[])[1]:(tag==='Phr.'&&s.includes('')?({Gr:'Greek',Chin:'Chinese',Rus:'Russian'})[(s.match(/\[(Gr|Chin|Rus)\.\]/)||[])[1]]||null:null);
       if(full||r.length||!re) rows+=`<div class="sense${L?' L-'+slug(L):''}">${renderSense(s,r)}</div>`; else hidden++;
     });
-    if(rows) body+=`<div class="pos" data-t="${tag}"><span class="pt">${tag}</span>${rows}</div>`;
+    if(rows) body+=`<div class="pos" data-t="${tag}"><span class="pt" title="${ROWNAME[tag]||''}">${tag}</span>${rows}</div>`;
   }
   const path=e.p.map(x=>`<span>${esc(x)}</span>`).join('');
   return `<article id="a${e.id}"${S.gloss&&e.d?' class="open"':''}><div class="eh"><a class="num" href="#e=${e.id}">${e.id}</a><span class="head${e.d?' hasdef" title="Show the gloss':''}">${head}</span>${e.g?`<span class="gloss">${decorate(esc(e.g))}</span>`:''}${e.H?`<button class="hgb" type="button" data-id="${e.id}" title="Hegel's definition, quotations and where he treats it">Hegel</button>`:''}${opp}</div>
