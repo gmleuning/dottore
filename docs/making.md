@@ -153,8 +153,8 @@ a dreidel and a seatbelt under clothing, *widow* and *mouse* as verbs of motion)
 Wiktionary's labels separated these from good words, so they were read by hand; `tools/term_edits.tsv` lists every drop
 or correction with its reason and `tools/term_edits.py` applies it (564 words dropped, 4 corrected in the first pass;
 words that are only generic for a narrow head were left). A second pass covered the whole project: every word not
-found in Roget's 1911 text (about 37,000, in 5,200 lines) was read entry by entry, and 1,362 more were dropped from
-311 entries — unrelated senses (aphids under world history, taxes under the Roman arch, sex toys under *toy*),
+found in Roget's 1911 text (about 37,000, in 5,200 lines) was read entry by entry, and 1,426 more were dropped from
+311 entries — unrelated senses (aphids under world history, computers under Mechanical Memory, taxes under the Roman arch, sex toys under *toy*),
 shape and medical terms carried in by a shared suffix, misplaced Roget heads (brothels under the family, dances under
 comedy), garbled tokens and stray headings. A WordNet relatedness score was tried first and abandoned: it caught 2 of the
 88 known drops while flagging 99 good words. The pass reads only words outside Roget, so a whole Roget group placed
