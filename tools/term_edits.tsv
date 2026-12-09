@@ -503,3 +503,6 @@ H1191	Adj	drop	panharmonic
 H1198	N	drop	folkland		
 H1224	N	drop	moodishness		
 H1229	Adv	drop	honestly		
+H0666	N	drop	data | website | internet | computer | software | laptop | iPad | malware | metadata | spreadsheet | ethernet | workstation | mainframe | cyberspace | bbs | autocorrect | keypad | supercomputer | spyware | ransomware | assembler | parser | logometer | suan- pan | abacist		computing and calculating devices: 'memory' in the machine sense, not rote memory
+H0666	V	drop	download | upload | delete | sync | reboot | restart | install | uninstall | update | upgrade | log in | log on | log off | click | scroll | swipe | tap | copy and paste | google | hack | code | program | crash | freeze | glitch | back up | zoom		computer use
+H0666	Adj	drop	online | offline | digital | virtual | wireless | electronic | computerized | automated | high-tech | techy | user-friendly | glitchy		computer use

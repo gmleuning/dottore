@@ -10,9 +10,6 @@ N:
   echo, mocking bird, copyist
   imitation, copying
   rote learning, learning by heart, parroting, mechanical repetition
-  data, website, internet, computer, software, laptop, iPad
-  malware, metadata, spreadsheet, ethernet, workstation, mainframe, cyberspace, bbs, autocorrect, keypad, supercomputer, spyware, ransomware, assembler, parser
-  logometer†, suan- pan†, abacist†
   mnemonics
 
 V:
@@ -23,12 +20,10 @@ V:
   get into the knack of, learn &c H0752
   imitate, copy, reproduce
   learn by rote, con
-  download, upload, delete, sync, reboot, restart, install, uninstall, update, upgrade, log in, log on, log off, click, scroll, swipe, tap, copy and paste, google, hack, code, program, crash, freeze, glitch, back up, zoom
 
 Adj:
   mechanical, rote, automatic, by-heart, parrot-like, routine
   involuntary, instinctive, unconscious, unthinking
-  online, offline, digital, virtual, wireless, electronic, computerized, automated, high-tech, techy, user-friendly, glitchy
 
 Adv:
   by rote, by heart, mechanically, parrot-fashion
