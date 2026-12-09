@@ -6,7 +6,7 @@ HGloss: The mediation that prepares and acquires means for the particularized ne
 
 N:
   division of labour; labour, work &c H0719, toil, specialization, abstraction of labour, trade &c H0698, occupation, industry
-  office, place, post, chargeship†, incumbency, living, situation, berth, employ, service &c H0527, engagement, undertaking, vocation, calling, profession, cloth, faculty, art, industrial arts, mystery, delitescence†, advowson
+  office, place, post, chargeship†, incumbency, living, situation, berth, employ, service &c H0527, engagement, undertaking, vocation, calling, profession, cloth, faculty, art, industrial arts, mystery, advowson
   labor, travail, manual labor, sweat of one's brow, swink†, drudgery, slavery, fagging, hammering, industriousness, operoseness†, operosity†
   business, employment, pursuit &c H0676, what one is doing, what one is about, affair, concern, matter, case
   exercise, avocation, press of business &c H0404
@@ -14,15 +14,15 @@ N:
   production
   construction, fabrication
   workhouse, workplace, shop, place of business, cabinet, studio, branch office bureau
-  hive, hive of industry, nursery, hothouse, hotbed, kitchen, mint, loom, dock, dockyard, alveary†, armory, laboratory, lab, research institute, power plant, beauty parlor, beehive, forcing pit, slip, yard, wharf, furnace, vineyard, crucible, alembic, caldron†, matrix, agalloch, agallochium†, calambac†, calambour†, champak, lign-aloes†, marrubium†, napha water†, olibanum†, spirit of myrcia†, stillroom†
+  hive, hive of industry, nursery, hothouse, hotbed, kitchen, mint, loom, dock, dockyard, alveary†, armory, laboratory, lab, research institute, power plant, beauty parlor, beehive, forcing pit, slip, yard, wharf, furnace, vineyard, crucible, alembic, caldron†, matrix, stillroom†
   the mode of labour
   gig, day job, side hustle [Slang], nine-to-five, the daily grind, rat race, donkey work, scut work, grunt work, shift, overtime, hustle culture, burnout, gig economy, temp, wage slave, workaholic
   stove, kiln, oven, cracker, focus, combustion chamber, athanor†, hypocaust, reverberatory, volcano, fiery furnace, limekiln, Dutch oven, tuyere, brasier, salamander, heater, warming pan, boiler, seething caldron†, pot, urn, kettle, chafing-dish, retort, still, waffle irons, muffle furnace, induction furnace, electric heater, electric furnace, electric resistance heat
   open-hearth furnace
   runner, courier
   rider, horseman, equestrian, cavalier, jockey, roughrider, trainer
-  driver, coachman, whip, Jehu, charioteer, postilion, postboy†, carter, wagoner, drayman, cabman, cabdriver, voiturier†, vetturino†, condottiere, engine driver, stoker, fireman, guard, chauffeur, engineer, gharry-wallah†, gari-wala†, hackman, syce†, truckman†, tirailleur†
-  carrier, porter, bearer, tranter†, conveyer, cargador†, express, expressman, stevedore, conductor, motor, pavior, navvy, chokra†, hamal
+  driver, coachman, whip, Jehu, charioteer, postilion, postboy†, carter, wagoner, drayman, cabman, cabdriver, voiturier†, vetturino†, engine driver, stoker, fireman, guard, chauffeur, engineer, gharry-wallah†, gari-wala†, hackman, syce†, truckman†
+  carrier, porter, bearer, tranter†, conveyer, cargador†, express, expressman, stevedore, conductor, pavior, navvy, chokra†, hamal
   shovel, spool, spatula, ladle, hod, hoe, spade, spaddle†, loy, spud, pitchfork, post hole digger
 
 V:
@@ -45,10 +45,10 @@ Adv:
   by labour, by division of labour
 
 Inst:
-  services, career, guide, teaching, assistant, editor, employee, lesson, worker, hire, coaching, chef, servant, fisher, clerk, sailing, spinning, critic, recruit, maid, booking, mechanic, sailor, technician, costing, salesman, catering, tracker, practitioner, waiter, premiership, breaker, attendant, circumrotation†, circumgyration†, volutation†, circination, turbination†, ayudante†, coaid†, coadjutrix†, barracker†
+  services, career, guide, teaching, assistant, editor, employee, lesson, worker, hire, coaching, chef, servant, fisher, clerk, sailing, spinning, critic, recruit, maid, booking, mechanic, sailor, technician, costing, salesman, catering, tracker, practitioner, waiter, breaker, attendant, ayudante†, coaid†, coadjutrix†
   librarian, miner, waitress, bartender, fisherman, helper, collier, gunner, unionist, housekeeper, receptionist, packer, electrician, mover, paramedic, undertaker, valet, hairdresser, digger, rower, staffer, postman, lifeguard, mariner, freelancer, bookkeeping, huntsman, docker, clinician, aviator, workman, trapper, labourer, earner, waterman, welder, facilitator, sweeper, laborer, mailman, airman, lackey, harvester, handyman, salesperson, menial, itinerant, wiper, falconer, scab, trimmer, barman, paralegal, machinist, excavator, breadwinner, typist, prospector, stewardess, crewman, wrecker, winemaking, serviceman, huntress, seafaring, caddie, artilleryman, matross†, footboy†, ostler, gillie, counterjumper† [Slang], khansamah†, khansaman†, khitmutgar†, agentship†
   professional person, trained worker, skilled worker, working girl, union member, crew member, military personnel, temporary worker, power-station worker, power worker, oil worker, hard worker, self-employed person, funeral director, bread maker, bill poster, lens maker, seasonal worker, free-lance, free lance†, unpaid worker, bill sticker, part-timer, lobster worker, charcoal burner, trade unionist, funeral undertaker, skilled workman, company person, public service, working person, public office, military woman, military man, office boy, water dog, staff member, career woman, career man, career girl, sea dog, professional life, air force officer, girl Friday, boy Friday, organization man, fashion model, wine making, chief assistant, domestic help, paper route, serving girl, copy editor, art editor
-  cook, miller, server, arsenal, butler, cox, bunny, wheeler, fowler, registrar, rocker, commando, reaper, gliding, topper, loader, roper, oiler, redact, registrary, camarista†, potwalloper†, bedmaker†
+  cook, miller, server, butler, cox, wheeler, fowler, registrar, commando, reaper, loader, roper, oiler, registrary, camarista†, potwalloper†, bedmaker†
 
 F:
   Latin: limae labor, opus

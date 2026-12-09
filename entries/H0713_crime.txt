@@ -7,25 +7,25 @@ HGloss: The negative infinite judgment, the deliberate negation of right as righ
 N:
   crime; offence, felony, misdemeanour, delict, malfeasance, transgression, violation, lawbreaking, wrongdoing, iniquity, outrage, atrocity, criminality, delinquency
   offense, trespass, misdemeanor, misfeasance, misprision, malefaction, malversation
-  misconduct, misbehavior, misdoing, misdeed, malpractice, fault, error, dereliction, indiscretion, lapse, slip, trip, peccadillo, flaw, blot, omission, failing, failure, bad break!, capital crime, procacity†
-  culprit, crook, hoodlum, thug, malefactor, offender, perpetrator, disorderly person, misdemeanant [Law], outlaw, scofflaw, vandal, felon, (convicted criminal), convict, prisoner, inmate, jail bird, ticket of leave man, multiple offender, repressionist†
+  misconduct, misbehavior, misdoing, misdeed, malpractice, fault, error, dereliction, indiscretion, lapse, slip, trip, peccadillo, flaw, blot, omission, failing, failure, capital crime, procacity†
+  culprit, crook, hoodlum, thug, malefactor, offender, perpetrator, disorderly person, misdemeanant [Law], outlaw, scofflaw, vandal, felon, (convicted criminal), convict, prisoner, inmate, jail bird, ticket of leave man, multiple offender
   infringement, infraction, piracy
   enormity, deadly sin, mortal sin, deed without a name [Macbeth]
   evil-doing, wickedness
   thief, robber, pilferer, rifler, filcher†, plagiarist
-  spoiler, depredator, pillager, marauder, harpy, land shark, falcon, mosstrooper†, bushranger, Bedouin, brigand, freebooter, bandit, dacoit, corsair, viking, Paul Jones, buccaneer, buccanier†, piqueerer†, pickeerer†, rover, ranger, privateer, filibuster, rapparee†, wrecker, picaroon, smuggler, poacher, abductor, bunko man, cattle thief, chor, contrabandist†, hawk, holdup man, hold-up, jackleg, kidnaper, rustler, cattle rustler, sandbagger, sea king, sneak thief, strong-arm man
+  spoiler, depredator, pillager, marauder, harpy, land shark, mosstrooper†, bushranger, Bedouin, brigand, freebooter, bandit, dacoit, corsair, viking, Paul Jones, buccaneer, buccanier†, piqueerer†, pickeerer†, rover, ranger, privateer, filibuster, rapparee†, wrecker, picaroon, smuggler, poacher, abductor, bunko man, cattle thief, chor, contrabandist†, holdup man, hold-up, jackleg, kidnaper, rustler, cattle rustler, sandbagger, sea king, sneak thief, strong-arm man
   highwayman, Dick Turpin, Claude Duval, Macheath, footpad, sturdy beggar
-  cut purse, pick purse, pickpocket, light-fingered gentry, sharper, card sharper, skittle sharper, thimblerigger, Greek, blackleg, leg, defaulter, Autolycus, Jeremy Diddler, Robert Macaire, artful dodger, trickster, shoplifter, blackquarter†
+  cut purse, pick purse, pickpocket, light-fingered gentry, sharper, card sharper, skittle sharper, thimblerigger, Greek, blackleg, leg, defaulter, Autolycus, Jeremy Diddler, Robert Macaire, artful dodger, trickster, shoplifter
   swindler, peculator, forger, coiner, fence, receiver of stolen goods, duffer, smasher
   burglar, housebreaker, cracksman†, Bill Sikes, Jack Sheppard, Jonathan Wild
   gang, gang of thieves, theft ring, organized crime, mafia, the Sicilian Mafia, the mob
   Dillinger, Al Capone, Robin Hood
   booty, spoil, plunder, prize, loot, pickings, prey, blackmail, stolen goods
   the negatively infinite judgment
-  jailbird, mobster, mafioso, goon, heavy, lowlife, scum, villain, repeat offender, career criminal, recrement†
+  jailbird, mobster, mafioso, goon, heavy, lowlife, scum, villain, repeat offender, career criminal
   heist, job, hit, mugging, holdup, stickup, smash-and-grab, carjacking, joyriding, shoplifting, rap, rap sheet
   fraud, stealing, punk, theft, robbery, scam, treason, bravo, prostitution, hustle, traitor, latrociny†, direption†, autoplagiarism†, latrocinium†
-  petty, predator, apache, stealth, havoc, looting, inquination†, delaceration†, scath†
+  predator, apache, havoc, looting, inquination†, delaceration†, scath†
 
 V:
   commit, perpetrate, offend, transgress, break the law, violate
@@ -42,7 +42,6 @@ Adj:
   manubial†
   Interchange of Property
   crooked, dodgy, hot, on the lam, on the run
-  cheesy
 
 Adv:
   criminally, feloniously
@@ -65,9 +64,9 @@ Slang:
   knock over
 
 Inst:
-  gangster, mayhem, burglary, abduction, bribery, gunman, raider, perjury, ripper, collaborator, hijack, hijacking, yakuza, sedition, embezzlement, molestation, henchman, larceny, ghoul, racketeering, rustling, cutthroat, conspirator, thieving, swindle, infanticide, misappropriation, foeticide, uxoricide†, vaticide†, filibusterism†, coemption†
+  gangster, mayhem, burglary, abduction, bribery, gunman, raider, perjury, ripper, collaborator, hijack, hijacking, yakuza, sedition, embezzlement, molestation, henchman, larceny, ghoul, racketeering, rustling, cutthroat, conspirator, thieving, swindle, infanticide, misappropriation, foeticide, uxoricide†, vaticide†, filibusterism†
   law-breaking, criminal offense, criminal offence, war crime, vice crime, desperate criminal, capital offense, regulatory offense, drug dealer, regulatory offence, high treason, statutory offense, statutory offence, law offender, habitual criminal, gun moll, drug peddler, sex crime, road agent, sexual abuse, hired gun, positive fraud, mail fraud, legal fraud, election fraud, sex offense, bearing false witness, arms-runner, identity theft, lying under oath, literary pirate, serial murderer, mass murderer, constructive fraud, collateral fraud, fifth columnist, intrinsic fraud, public nudity, indecent exposure, disorderly conduct, disorderly behavior, hatchet man, false pretense, false pretence, extrinsic fraud, hit man, hit woman, confidence game, confidence trick, shell game, con game, grand theft, sea rover, spree killer, wharf rat, mutineering†, prodition†
-  murder, killer, murderer, homicide, manslaughter, assassination, assassin, serial killer, hitman, kidnapping, kidnapper, rapist, sexual assault, abuser, bullying, harassment, stalking, stalker, terrorism, terrorist, genocide, hate crime, cartel, dealer, trafficking, trafficker, smuggling, hacker, cybercrime, vandalism, graffiti, arson, arsonist, mugger, gambling, trucidation†, iccusion†, Gothicism†
+  murder, killer, murderer, homicide, manslaughter, assassination, assassin, serial killer, hitman, kidnapping, kidnapper, rapist, sexual assault, abuser, bullying, harassment, stalking, stalker, terrorism, terrorist, genocide, hate crime, cartel, dealer, trafficking, trafficker, smuggling, hacker, cybercrime, vandalism, graffiti, arson, arsonist, mugger, gambling, trucidation†
 
 F:
   Latin: crimen, in flagrante delicto, delictum, homo triumliterarum, spolia opima

@@ -6,10 +6,10 @@ HGloss: Memory that holds the name together with its meaning, so that the name i
 
 N:
   name-retaining memory; memory for names, retention of words, vocabulary, lexicon, nomenclature, word-memory, verbal memory, naming
-  nuncupation†, nomination, baptism, orismology†, onomatopoeia, antonomasia†, pasigraphie†, betacism†, myatism†, nunnation†, pasigraphy†
+  nuncupation†, nomination, baptism, orismology†, onomatopoeia, antonomasia†
   dictionary, glossary, index, concordance
   thesaurus
-  appelation†, appelative†, designation, title, heading, rubric, caption, denomination, by-name, epithet, fatihah†
+  appelation†, appelative†, designation, title, heading, rubric, caption, denomination, by-name, epithet
   word, term, vocable, name &c H0662, phrase &c H0662, root, etymon, derivative, part of speech &c H0662, ideophone†
   misnomer, Mrs
   Malaprop, what d'ye call 'em† &c H0662, Hoosier

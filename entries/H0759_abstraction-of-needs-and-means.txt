@@ -9,18 +9,17 @@ N:
   requirement, necessaries, necessaries of life, stress, pinch, sine qua non, matter of necessity, case of need, case of life or death
   scarcity, dearth, poverty, exigency, inanition, starvation, famine, drought
   intemperance &c H0676, extravagance &c H0677, exorbitance, lavishment†
-  expenditure, exhaustion, dispersion &c H0042, ebb, leakage &c H0238, loss &c H0685, wear and tear, waste, prodigality &c H0677, misuse &c H0686, wasting, rubbishmountain in labor
+  expenditure, exhaustion, dispersion &c H0042, ebb, leakage &c H0238, loss &c H0685, wear and tear, waste, prodigality &c H0677, misuse &c H0686, wasting
   requisition &c H0689, run upon, call for
   leisure, convenience, spare time, spare hours, spare moments, vacant hour, time, time to spare, time on one's hands, holiday, relaxation &c H0760, ease
   no hurry, no big rush, no deadline
   the nature of needs, refinement
   stuff, gear, kit, essentials, must-haves, consumerism, retail therapy, shopping, splurge, bling [Slang], swag [Slang], merch
-  meal, repast†, spread, mess, dish, plate, course, regale, regalement†, refreshment, entertainment, refection, collation, picnic, feast, banquet, junket, breakfast, lunch, luncheon, bever, tiffin, dinner, supper, snack, junk food, fast food, whet, bait, dessert, potluck, hearty meal, square meal, substantial meal, full meal, blowout [Slang], light refreshment, bara, chotahazri†, bara khana†, refocillation†, titbit, kantikoy†, nautch†, Turnerfest†
+  meal, repast†, spread, mess, dish, plate, course, regale, regalement†, refreshment, entertainment, refection, collation, picnic, feast, banquet, junket, breakfast, lunch, luncheon, bever, tiffin, dinner, supper, snack, junk food, fast food, whet, bait, dessert, potluck, hearty meal, square meal, substantial meal, full meal, blowout [Slang], light refreshment, bara, chotahazri†, bara khana†, refocillation†, titbit, kantikoy†
   epicurism, good living, high living, edacity†, gulosity†, crapulence†, guttling†, guzzling, pantophagy†, inabstinence†
   good cheer, blow out, gastronomy
   epicure, bon vivant, gourmand, glutton, cormorant, hog, belly god, Apicius†, gastronome, gourmet &c H0676
   superfluity, sufficiency
-  hanky, immundity†, immundicity†
 
 V:
   need, want, require, demand, satisfy, consume, refine, multiply
@@ -36,7 +35,6 @@ Adj:
   voluptuous
   leisurely, slow &c H0238, deliberate, quiet, calm, undisturbed, at leisure, at one's ease, at loose ends, at a loose end
   needed, coveted
-  napless†, unscoured†, unswept, unwiped†, unpurified, lutose†, slammocky†, slummocky†, sozzly†
 
 Adv:
   of necessity, luxuriously
@@ -44,12 +42,12 @@ Adv:
   according to need, by multiplication
 
 Inst:
-  cheese, pizza, butter, juice, sauce, candy, chips, jam, soup, salad, sandwich, cookie, flour, steak, fries, sausage, jelly, syrup, chili, mayo, beverage, vinegar, cocoa, hash, pudding, fatling†, roti, potage, spoonmeat†, volauvent†, kickshaws†, sporule†
+  cheese, pizza, butter, juice, sauce, candy, chips, jam, soup, salad, sandwich, cookie, flour, steak, fries, sausage, jelly, syrup, chili, mayo, beverage, vinegar, cocoa, hash, pudding, roti, potage, spoonmeat†, volauvent†, kickshaws†
   coloring, patty, baba, bun, salsa, cider, stuffing, ketchup, brunch, cracker, lemonade, noodle, blanc, espresso, leftovers, oatmeal, conserve, preserves, duff, pancake, muffin, cupcake, fudge, donut, waffle, latte, tofu, chilli, seasoning, mayonnaise, colouring, cheesecake, bagel, custard, marshmallow, lollipop, caviar, chipotle, cheeseburger, porridge, mozzarella, mulligan, marge, casserole, tortilla, goody, kebab, gingerbread, nacho, mince, banger [Slang], yoghurt, roux, pepperoni, pita, molasses, hummus, dumplings, pretzel, granola, fizz, ade, sprinkles, buttermilk, trifle, grits, curd, bleu, guacamole, sweetener, toffee, marmalade, salami, pesto, pate, gyro, risotto, puree, meatball, brisket, ravioli, appetizer, omelette, meatloaf, poi, margarine, popsicle, jello, baguette, croissant, chowder, bap, miso, flavoring, bisquit†, entremet†, ashcake†, chupatty†, frumenty†, salmis†, trepang
   baked goods, side order, health food, fish ball, fish stick, spring roll, tea-like drink, afternoon tea, near beer, soft drink, breakfast food, fruit drink, piece de resistance, hot chocolate, drinking chocolate, fish finger, wish-wash, egg roll, dropped egg, fruit juice, apple sauce, side dish, pizza pie, fruit crush, buffalo wing, sandwich plate, monkey bread, fried rice, fried egg, rabbit food, convenience food, cottage pie, pepper steak, stuffed egg, ginger beer, baked egg, baked Alaska, snack food, stuffed tomato, hot stuffed tomato, cold stuffed tomato, frozen dessert
   coffee, dressing, burger, pasta, cola, spaghetti, gravy, hamburger, biscuit, broth, cheddar, kosher, bologna, halal, lasagna, jerky, foodie, fryer
   cooking, baking, dining, cuisine, recipe, chef, takeaway, takeout, delivery, taco, burrito, sushi, curry, noodles, toast, yogurt, ice cream, chocolate, sweets, cake, soda, pop, fizzy drink, smoothie, cappuccino, milkshake, sparkling water, gluten-free
-  cigar, tequila, margarita, martini, sens, vape, gage, bootleg, downer, sedative, methamphetamine, hock, liqueur, bock, bennie, homebrew, bitters, rickey, lacing, diazepam
+  cigar, tequila, margarita, martini, vape, bootleg, downer, sedative, methamphetamine, hock, liqueur, bock, bennie, homebrew, bitters, rickey, diazepam
   street drug, alcoholic drink, alcoholic beverage, strong drink, hard drink, proof spirit, soft drug, mixed drink, rice beer, neutral spirits, hard liquor, gateway drug, home brew, pep pill [Slang], hard cider, sedative drug, ethyl alcohol, white wine, table wine, rose wine, red wine, pink wine, smoking mixture, generic wine, dessert wine, altar wine, sparkling wine, blush wine, fortified wine, spruce beer, rowan vodka, rowan berry vodka, jug wine, ardent spirits, sedative-hypnotic drug, sedative-hypnotic, amphetamine sulfate, creme de cacao, walnut liqueur, vanilla liqueur, sweet cherry liqueur, raspberry liqueur, quince liqueur, plum liqueur, peach liqueur, orange liqueur, mulberry liqueur, cranberry liqueur, coffee liqueur, blueberry liqueur, blackberry liqueur, apricot liqueur, aqua vitae, methamphetamine hydrochloride, draft beer
 
 F:

@@ -8,7 +8,7 @@ N:
   nervous system; nerves, neurons, nerve cells, brain, spinal cord, ganglia, synapses, neural network, sensorium; sensibility; nervous tissue
   cerebrum
   the cerebrospinal system
-  encephalon, cerebellum, brainstem, medulla, medulla oblongata, pons, midbrain, forebrain, hindbrain, cortex, cerebral cortex, neocortex, grey matter, white matter, frontal lobe, prefrontal cortex, temporal lobe, parietal lobe, occipital lobe, hemispheres, corpus callosum, limbic system, hippocampus, amygdala, thalamus, hypothalamus, pineal gland, pituitary gland, meninges, dura mater, pia mater, cerebrospinal fluid, glume
+  encephalon, cerebellum, brainstem, medulla, medulla oblongata, pons, midbrain, forebrain, hindbrain, cortex, cerebral cortex, neocortex, grey matter, white matter, frontal lobe, prefrontal cortex, temporal lobe, parietal lobe, occipital lobe, hemispheres, corpus callosum, limbic system, hippocampus, amygdala, thalamus, hypothalamus, pineal gland, pituitary gland, meninges, dura mater, pia mater, cerebrospinal fluid
   neuron, nerve fibre, axon, dendrite, myelin, myelin sheath, nerve ending, receptor, neurotransmitter, dopamine, serotonin, nerve impulse, action potential, cranial nerves, optic nerve, vagus nerve, sciatic nerve, spinal nerves, nerve trunk, plexus
   noggin, brainbox, brainpan, headpiece, grey cells, the old grey matter, hardwiring, sensorium commune†, noddle
   nerves of steel, frayed nerves, jangled nerves, nerve storm, neuralgia, neuritis, pins and needles, brain fog
@@ -22,7 +22,6 @@ Adj:
   nervous, neural, neuronal, cerebral, spinal, synaptic, sensory
   sensitive
   brainy, cerebellar, cortical, neurological, myelinated, neurotypical, neurodivergent, nervy, highly strung, high-strung, twitchy
-  cheeky
 
 Adv:
   neurally, nervously

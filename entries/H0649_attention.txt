@@ -34,9 +34,9 @@ Adj:
   guarded, on one's guard, on the alert, on watch, on the lookout, awake, broad awake, watchful, wakeful, wistful, Argus-eyed, wide awake &c H0646, on the watch for &c H0646
   neglecting, unmindful, negligent, neglectful, heedless, careless, thoughtless, perfunctory, remiss, feebleness &c H0662
   inconsiderate, uncircumspect†, incircumspect†, off one's guard, unwary, unwatchful†, unguarded, offhand
-  supine &c H0404, inattentive, insouciant &c H0473, imprudent, reckless &c H0677, slovenly &c H0196, inexact &c H0214, improvident &c H0206, jacent†, recubant†, unexact inaccurate†, uncalculating†
-  neglected, unheeded, uncared-for, unperceived, unseen, unobserved, unnoticed, unnoted, unmarked, unattended to, unthought of, unregarded, unremarked, unmissed†, shunted, shelved, unconspicuous†, unglorified†, unrespected†, unworshiped†, unenvied†, unsaluted†
-  unexamined, unstudied, unsearched, unscanned†, unweighed†, unsifted, unexplored, uninvestigated, untraced, uninvented†
+  supine &c H0404, inattentive, insouciant &c H0473, imprudent, reckless &c H0677, slovenly &c H0196, inexact &c H0214, improvident &c H0206, unexact inaccurate†, uncalculating†
+  neglected, unheeded, uncared-for, unperceived, unseen, unobserved, unnoticed, unnoted, unmarked, unattended to, unthought of, unregarded, unremarked, unmissed†, shunted, shelved, unconspicuous†, unglorified†, unrespected†
+  unexamined, unstudied, unsearched, unscanned†, unweighed†, unsifted, unexplored, uninvestigated, untraced
   abandoned, buried in a napkin, hid under a bushel
   focused
   ignored, overlooked, fascinated, focussed
@@ -45,7 +45,6 @@ Adv:
   attentively, heedfully, intently, with bated breath, d la sourdine†
   negligently, hand over head, anyhow, in an unguarded moment &c H0646, headforemost†
   Int, never mind, no matter, let it pass
-  anyway, anyways
 
 F:
   Latin: intentio, per incuriam

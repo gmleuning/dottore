@@ -8,10 +8,10 @@ N:
   taste; savour, flavour, relish, tang, smack, zest, piquancy, sapidity, palate, sweet, sour, salt, bitter, umami, astringency; specific water, dissolution into water
   flavor, gust, gusto, gout, sapor†, aftertaste
   condiment, seasoning, sauce, appetizer
-  bitterness, acridness†, caustic, alkali, gall, wormwood, bitters, astringent bitters, heartburning†, mordacity†
+  bitterness, acridness†, caustic, alkali, gall, wormwood, bitters, astringent bitters, mordacity†
   Angostura, aromatic bitters
   sourness, pungency
-  alkaloids, turmeric
+  alkaloids
   unsavoriness, amaritude†, acrimony, roughness, acerbity, austerity, gall and wormwood, rue, quassia, aloes, marah, sickener†, acritude†, causiticity†
   sweetness, dulcitude†
   sugar, syrup, treacle, molasses, honey, manna, confection, confectionary, sweets, grocery, conserve, preserve, confiture, jam, julep, sugar-candy, sugar-plum, licorice, marmalade, plum, lollipop, bonbon, jujube, comfit, sweetmeat, apple butter, caramel, damson, glucose, maple sirup, maple syrup, maple sugar, mithai, sorghum, taffy
@@ -29,7 +29,7 @@ N:
 
 V:
   taste, savour, sample, relish, smack of, flavour, season, spice
-  render pungent, pepper, pickle, brine, devil, kyanize†
+  render pungent, pepper, pickle, brine, devil
   savor, smatch†, twang, tickle the palate
   spice up
   render palatable
@@ -46,7 +46,7 @@ Adj:
   saporific†, gustable†, gustful, gamy
   saline, brackish, briny, salty as brine, salty as a herring, salty as Lot's wife
   pungent, strong, high-, full-flavored, high-tasted, high-seasoned, sharp, stinging, rough, racy, biting, mordant, spicy, seasoned, hot, hot as pepper, peppery, vellicating†, escharotic†, meracious†, acrid, acrimonious, unsavory
-  bland, void of taste, tasteless, gustless, savorless, ingustible†, mawkish, milk and water, weak, stale, flat, vapid, fade, wishy-washy, mild, untasted†, finikin†, fingle-fangle†
+  bland, void of taste, tasteless, gustless, savorless, ingustible†, mawkish, milk and water, weak, stale, flat, vapid, fade, wishy-washy, mild, untasted†, finikin†
   bitterish, acerb†, acerbic
   unpalatable, unsweetened, unsweet, ill-flavored, bitter as gall
   offensive, repulsive, nasty, sickening, nauseous, loathsome, fulsome, unpleasant &c H0672, loathful†
@@ -55,7 +55,6 @@ Adj:
   sickly sweet
   acidulous, acidulated, tart, crabbed, acetous, acetose†, acetic, sour as vinegar, sourish, acescent†, subacid [Chem], styptic, hard
   astringent, harsh
-  (5) Sound (i) SOUND IN GENERAL
   flavoured
   sugary, distasteful
 

@@ -10,8 +10,8 @@ N:
   paunch, venter, ventricle, crop, craw, gizzard
   mouth, oral cavity, jaws, lips, tongue, palate, gums, salivary glands, uvula, tonsils, throat, gorge, esophagus, pharynx, weasand†, mazard†
   tummy, tum, pot, potbelly, beer belly, beer gut, spare tyre, midriff, pylorus, rumen, reticulum, omasum, abomasum
-  small intestine, large intestine, bowel, colon, caecum, appendix, vermiform appendix, rectum, anus, sphincter, back passage, fundament, cloaca, vent, keddah†, imperforation†
-  kidneys, ureter, bladder, urethra, prostate, innards, insides, tripe, tripes, chitterlings, chitlins, giblets, vitals, inwards, bowels of compassion†
+  small intestine, large intestine, bowel, colon, caecum, appendix, vermiform appendix, rectum, anus, sphincter, back passage, fundament, cloaca, vent, imperforation†
+  kidneys, ureter, bladder, urethra, prostate, innards, insides, tripe, tripes, chitterlings, chitlins, giblets, vitals, inwards
 
 V:
   digest, ingest, absorb, secrete, excrete

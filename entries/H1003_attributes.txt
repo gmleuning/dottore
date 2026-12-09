@@ -7,7 +7,7 @@ HGloss: Die Attribute: the signs, eagle, owl, trident or thyrsus, by which the i
 N:
   attributes
   attribute, emblem, symbol, insignia, thunderbolt, trident, caduceus, aegis, lyre, owl, eagle
-  badge, token, insigne, trapping, the thyrsus, brocatelle†
+  badge, token, insigne, trapping, the thyrsus
 
 V:
   identify

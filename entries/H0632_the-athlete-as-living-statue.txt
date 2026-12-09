@@ -6,11 +6,11 @@ HGloss: The athlete in festival, the beautiful body as the living statue.
 
 N:
   the athlete as living statue; the athlete, the victor, Olympic champion, the beautiful body, gymnastics, the games, the agon, the Olympic games, the Pythian games, the victory ode, Pindar's odes, sloyd
-  arena, field, platform, scene of action, theater, walk, course, hustings, stare, boards &c H1137, amphitheater, Coliseum, Colosseum, Flavian amphitheater, hippodrome, circus, race course, turf, cockpit, bear garden, playground, gymnasium, palestra, ring, lists, tiltyard†, tilting ground, Campus Martins, Champ de Allars†, campus, ambo, fantoccini†
+  arena, field, platform, scene of action, theater, walk, course, hustings, stare, boards &c H1137, amphitheater, Coliseum, Colosseum, Flavian amphitheater, hippodrome, circus, race course, turf, cockpit, bear garden, playground, gymnasium, palestra, ring, lists, tiltyard†, tilting ground, Campus Martins, Champ de Allars†, campus
   boxing ring, canvas
-  theater of war, seat of war, battle-field, battle-ground, field of battle, field of slaughter, Aceldama†, camp, the enemy's camp, trusting place &c H0197, castrametation†, casemate, casern†
+  theater of war, seat of war, battle-field, battle-ground, field of battle, field of slaughter, Aceldama†, camp, the enemy's camp
   the living statue, the champion, the festival, the torch-bearer, the beautiful warrior, the honour of the people
-  semi, swimming, gym, hockey, turner, pitcher, polo, bolivia, bowler, lineman, blocker, finisher, natation
+  swimming, gym, hockey, turner, pitcher, polo, bowler, lineman, blocker, finisher, natation
   chess, draughts, checkers, dice, die, backgammon, dominoes, mah-jong, merelles†
   Olympionike, palaestra
 
@@ -22,7 +22,6 @@ V:
 Adj:
   athletic, agonistic, Olympian, sculptural, beautiful, victorious
   statuesque, living, festive
-  curled
   sporty, competitive, unbeaten, undefeated, sporting
 
 Adv:
@@ -30,7 +29,7 @@ Adv:
   in the festival, in living form
 
 Inst:
-  meet, football, cards, sport, tournament, golf, basketball, baseball, contest, racing, riding, soccer, fishing, hearts, hunting, rugby, tennis, auction, jumping, swim, boxing, playoff, athlete, cycling, bowling, diving, quarterback, striker, doubles, volleyball, skiing, skating, athletics, freestyle, goalkeeper, bowls, surfing, bingo, monte, footballer, softball, basophobia†, phthisozoics†, knurr and spell, besique†, drole†, picquet, allfours†, boaston†, cassino, snip-snap-snoren†, reversis†
+  meet, football, cards, sport, tournament, golf, basketball, baseball, contest, racing, riding, soccer, fishing, hearts, hunting, rugby, tennis, jumping, swim, boxing, playoff, athlete, cycling, bowling, diving, quarterback, striker, doubles, volleyball, skiing, skating, athletics, freestyle, goalkeeper, bowls, surfing, bingo, monte, footballer, softball, knurr and spell, besique†, drole†, picquet, allfours†, boaston†, cassino, snip-snap-snoren†, reversis†
   winger, batter, hurdles, catcher, curling, hitter, swimmer, plunge, goalie, hoops [Slang], kicker, jacks, darts, lacrosse, batsman, rowing, linebacker, skater, jock [Slang], badminton, judo, cricketer, archery, tumbling, sevens, fullback, bathe, skier, sprinter, marbles, fielder, sportsman, letterman, skateboarding, hurling, slalom, fives, tourney, netball, cornerback, gymnast, ducking, shortstop, snooker, outfielder, angling, halfback, goaltender, quarterfinal, regatta, billiards, slugger, rusher, dressage, skittles, parkour, mountaineer, discus, acrobatics, acrobat, lifter, croquet, bicycling, coursing, snorkeling, rounders, sharpshooter, backstop, funambulist†, tipcat†, pallone, hunt the slopper†, jackstones†, American bowls†, toxophilite†, turfman†
   football player, field trial, water sport, team sport, field sport, contact sport, blood sport, basketball player, baseball player, soccer player, ice-hockey player, hockey player, tennis player, outdoor sport, rock climbing, athletic game, athletic contest, athletic competition, child's game, water-skiing, water skiing, ball hawk, pole jumper, spectator sport, lacrosse player, horseback riding, second-stringer, pall-mall, shot putter, tightrope walking, gymnastic exercise, home game, away game, court game, road game, field event, home stand, test match, match game, football game, car race, practice game, cross country, sports meeting, foot race
   win, winner, winning, loser, losing, victory, championship, champion, title, trophy, medal, gold medal, Olympics, World Cup, league, season, fixture, match, final, semifinal, scoring, goal, touchdown, home run, inning, teammate, team, squad, rookie, roster, coach, manager, referee, umpire, fan, fans, supporter, stadium, workout, fitness, training, jogging, running, marathon, climbing, snowboarding, yoga, varsity

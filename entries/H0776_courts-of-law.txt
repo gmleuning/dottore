@@ -22,7 +22,7 @@ N:
   attorney, lawyer, counsel, tubman†
   barrister
   trial attorney, defense attorney, trial lawyer, defense lawyer, divorce lawyer, public defender, law agent
-  minutes, blame, transactions, complainant, commendation, responder, discommendation†
+  minutes, blame, transactions, complainant, responder, discommendation†
   detective, investigator, investigation, prosecution, defence attorney, settlement, testimony, witness, evidence, alibi, acquittal, parole, probation, bail, testification†
   judicature, assizes
   attainture†, attaintment†
@@ -32,7 +32,7 @@ V:
   try, hear, adjudicate &c H0669, judge, sentence, acquit, convict, rule, sue
   settle, pass an opinion, give an opinion, decide, pronounce, pass judgment, pass sentence, find, give judgment, deliver judgment, adjudge, arbitrate, award, report, bring in a verdict, make absolute, set a question at rest, confirm &c H0667
   hear a cause, sit in judgment
-  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint†, confiscate, proscribe, sequestrate, nonsuit, accroach†
+  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint†, confiscate, proscribe, sequestrate, nonsuit
   accuse, tax, impute, twit, taunt with, reproach
   brand with reproach, stigmatize, slur, cast a stone at, cast a slur on, incriminate, criminate, inculpate, implicate, call to account &c H0535, take to blame, take to task, put in the black book, betongue†
   inform against, indict, denounce, arraign, impeach, appeach†, have up, show up, pull up, challenge, cite, lodge a complaint, prosecute, bring an action against, blow upon
@@ -47,7 +47,7 @@ Adj:
   executive, administrative, municipal, inquisitorial, causidical†, judiciary
   learned in the law, at the bar, esquire, esquired
   accusing, accusatory, accusative, imputative, denunciatory, recriminatory, criminatory†
-  suspected, under suspicion, under a cloud, under surveillance, in custody, in detention, in the lockup, in the watch house, in the house of detention, unintroduced†
+  suspected, under suspicion, under a cloud, under surveillance, in custody, in detention, in the lockup, in the watch house, in the house of detention
   accusable, imputable, indefensible, inexcusable, unpardonable, unjustifiable, vicious &c H0836, irremissible†
   Int, look at home
   answering, appellate, incriminating, unforgivable

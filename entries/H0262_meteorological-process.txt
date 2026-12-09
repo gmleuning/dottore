@@ -12,7 +12,7 @@ N:
   ice, snowflake, snow crystal, snow drift, hailstone, rime, frost, hoar frost, white frost, hard frost, sharp frost, barf, glaze, lolly, icicle, thick-ribbed ice, fall of snow, heavy fall, iceberg, icefloe, floe berg, glacier, nevée, serac, pruina†, snowdrift
   draught, flatus, afflatus, efflation†, eluvium†, air, breath, breath of air, puff, whiff, zephyr, breeze, drift, aura, stream, current, jet stream, undercurrent
   rise and fall of the barometer, isobar
-  turmoil &c H0196, ferment &c H0238, rough weather, earthquake, volcano, thunderstorm, barm†, ventosity†
+  turmoil &c H0196, ferment &c H0238, rough weather, earthquake, volcano, thunderstorm, ventosity†
   the atmospheric process, the tension of the elements
   elements, bolt
   icing, twister, westerly
@@ -34,7 +34,7 @@ Adv:
   come rain or shine, in all weathers
 
 Inst:
-  dew, torrent, sprinkle, inversion, snowfall, thunderbolt, overcast, clemency, firestorm, snowstorm, sprites, sandstorm, afterglow, rainstorm, dissilience†, displosion†, madefaction†
+  dew, torrent, sprinkle, inversion, snowfall, thunderbolt, overcast, firestorm, snowstorm, sprites, sandstorm, afterglow, rainstorm, madefaction†
   weather condition, violent storm, atmospheric phenomenon, atmospheric condition, air current, good weather, fair weather, cold weather, bad weather, silver storm, ice storm, electric storm, air hole, air pocket, electrical storm, midnight sun, atmospheric state, atmospheric electricity, greenhouse warming, greenhouse effect, meteor stream, meteor shower, cold front, air mass, west wind, south wind, north wind, high wind, east wind, warm front, line storm, southern lights, northern lights, cold wave, calm air, raw weather, storm cloud, rain cloud, cloud cover, cloud bank, dust storm, blue jet, reverse lightning, fine spray, gentle wind, northwest wind, polar front, solar halo, prevailing wind, snow eater, condensation trail, chinook wind, red sprites, aurora borealis, cirrus cloud, aurora australis, nimbus cloud, light air
 
 F:

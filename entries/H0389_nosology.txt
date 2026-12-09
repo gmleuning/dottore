@@ -17,14 +17,13 @@ N:
   sting, fang, thorn, tang, bramble, brier, nettle
   poison, toxin, teratogen, leaven, virus venom, arsenic, antimony, tartar emetic, strychnine, nicotine, azote, sewer gas, pest
   Albany hemp†, arsenious oxide, arsenious acid, bichloride of mercury, carbonic acid, carbonic gas, choke damp, corrosive sublimate†, fire damp, hydrocyanic acid, cyanide, Prussic acid†, hydrogen cyanide, marsh gas, ratsbane†
-  hemlock, hellebore, nightshade, belladonna, henbane, aconite, banewort†, bhang, ganja, hashish, Upas tree
-  Toxline (online)
+  hemlock, hellebore, nightshade, belladonna, henbane, aconite, banewort†, bhang, hashish, Upas tree
   rust, worm, helminth [Med.], moth, moth and rust, fungus, mildew, dry rot, canker, cankerworm, cancer, torpedo, viper &c H0732, demon &c H1164, rubigo†
   toxicology
   the theory of disease
   bug, a dose, sick note
-  pain, suffering, burn, collapse, hurting, autism, cough, scar, twitch, swelling, congestion, symptom
-  scrutiny, contamination, filth, sinus, indagation, perquisition†, perscrutation†, pervestigation†, defoedation†, soilure†, soiliness†, venenation†
+  pain, suffering, burn, collapse, hurting, cough, scar, twitch, swelling, congestion, symptom
+  contamination, filth, sinus, defoedation†, soilure†, soiliness†, venenation†
   obesity, allergy, allergic reaction, wound, injury, concussion, fracture, bruise, sprain, headache, sneeze, sore throat, runny nose
 
 V:
@@ -44,8 +43,8 @@ Adj:
   baneful &c H0732, poisonous, scathful†
   Contingent Subservience
   peaky, off-colour, sick as a dog, ropy, rough, green around the gills
-  reckless, weakened, autistic, polluted, septic, azotic†
-  allergic, immune, wounded, injured, hurt, sore, achy, feverish, nauseous, queasy, obese, overweight, squeasy†
+  weakened, polluted, septic, azotic†
+  allergic, wounded, injured, hurt, sore, achy, feverish, nauseous, queasy, obese, overweight, squeasy†
   innutritious†
 
 Adv:
@@ -59,7 +58,7 @@ Slang:
   crook
 
 Inst:
-  nausea, mono, aura, coughing, ache, corona, creeps, torment, pip, gall, aching, malnutrition, wilt, kink, shivering, hickey, stinging, sneezing, soreness, hardening, clubbing, redness, hiccup, toothache, throb, chafing, knarl†, caruncle, errhine†, sternutatory†, horripilation†, rubescence†, rubification†, scotomy†
+  nausea, mono, aura, coughing, ache, corona, creeps, torment, pip, gall, aching, malnutrition, wilt, shivering, hickey, stinging, sneezing, soreness, hardening, clubbing, redness, hiccup, toothache, throb, chafing, caruncle, horripilation†, rubescence†, rubification†, scotomy†
   eye disease, plant disease, animal disease, hot flash, cat scratch disease, food poisoning, milk sickness, catastrophic illness, side effect, black spot, labor pain, yellow spot, referred pain, pink disease, chest pain, sand crack, sword-cut
 
 F:

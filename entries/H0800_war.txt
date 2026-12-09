@@ -9,27 +9,26 @@ N:
   fighting, arms, the sword, Mars, Bellona, grim visaged war, bloodshed
   conflict, skirmish, rencounter†, encounter, rencontre†, collision, affair, brush, battle royal, action, engagement, joust, tournament, tilt, tilting [Mediev.], tournay, list, pitched battle, ruckus
   battle array, crusade, expedition, operations, mobilization, state of siege, battlefield, theater of operations, warpath
-  tug of war &c H0520, service, campaigning, active service, tented field, fire cross, trumpet, clarion, bugle, pibroch, slogan, war-cry, war-whoop, battle cry, beat of drum, rappel, tom-tom, calumet of war, word of command, password, watchword, angelus, sacring bell
+  tug of war &c H0520, service, campaigning, active service, tented field, fire cross, trumpet, clarion, bugle, pibroch, slogan, war-cry, war-whoop, battle cry, beat of drum, rappel, tom-tom, calumet of war, word of command, password, watchword
   combatant
-  camouflage, mimicry, hiding place, secret place, secret drawer, recess, hold, holes and corners, closet, crypt, adytum, abditory†, oubliette, retrocession, retrograduation†, reculade†, almshouse
+  camouflage, mimicry, hiding place, secret place, secret drawer, recess, hold, holes and corners, closet, crypt, adytum, oubliette, retrocession
   ambush, ambuscade, stalking horse, lurking hole, lurking place, secret path, back stairs, retreat &c H0778
   screen, cover, shade, blinker, veil, curtain, blind, cloak, cloud
-  mask, visor, vizor†, disguise, masquerade dress, domino, steganography, disguisement†
   pitfall &c H0142, trap &c H0710
   opponent, antagonist, adversary, adverse party, opposition, enemy &c H0537, the other side
   oppositionist, obstructive, brawler, wrangler, brangler†, disputant, filibuster, obstructionist
   malcontent, Jacobin, Fenian, demagogue, reactionist†
   competitor, corrival†, prizer†
   attack, assault, assault and battery, onset, onslaught, charge
-  aggression, offense, incursion, inroad, invasion, irruption, outbreak, estrapade†, ruade†, coupe de main, sally, sortie, camisade†, raid, foray, run against, dead set at, sackage†, fustigation†, strappado
+  aggression, offense, incursion, inroad, invasion, irruption, outbreak, estrapade†, ruade†, coupe de main, sally, sortie, camisade†, raid, foray, run against, dead set at, sackage†
   storm, storming, boarding, escalade, siege, investment, obsession, bombardment, cannonade
-  fire, volley, platoon fire, file fire, fusillade, sharpshooting, broadside, raking fire, cross fire, volley of grapeshot, whiff of the grape, noyade†, Thuggism†
+  fire, volley, platoon fire, file fire, fusillade, sharpshooting, broadside, raking fire, cross fire, volley of grapeshot, whiff of the grape
   cut, thrust, lunge, pass, passado, home thrust, punch &c H0242
-  battue†, razzia, Jacquerie, dragonnade†, devastation &c H0124, biblioclasm†
+  battue†, razzia, Jacquerie, dragonnade†, devastation &c H0124
   assailant, aggressor, invader
   base of operations, point of attack, echelon
   armed strife, belligerency, the ethical moment of war, the state of war
-  bombing, gilbert, attacker, barrage, shelling, bloodbath
+  bombing, attacker, barrage, shelling, bloodbath
   embedded journalist, embedded reporter, embed
   belligerence, bellicosity
   tank, bomber, destroyer, corvette, warship, battleship, panzer, interceptor, dreadnought, military vehicle, military plane, army tank, combat ship, war vessel, weapons carrier, personnel carrier, troop transport, troop carrier, armored combat vehicle, landing craft, half track, scout car
@@ -50,7 +49,7 @@ V:
   lay about one, run amuck, tund†, fustigate†
   aim at, draw a bead on
   fire upon, fire at, fire a shot at, shoot at, pop at, level at, let off a gun at, open fire, pepper, bombard, shell, pour a broadside into, fire a volley, fire red-hot shot, spring a mine
-  throw a stone, throw stones at, stone, lapidate†, pelt, hurl at, hurl against, hurl at the head of, rock beset, besiege, beleaguer, lay siege to, invest, open the trenches, plant a battery, sap, mine, board, scale the walls
+  throw a stone, throw stones at, stone, lapidate†, pelt, hurl at, hurl against, hurl at the head of, besiege, beleaguer, lay siege to, invest, open the trenches, plant a battery, sap, mine, board, scale the walls
   cut and thrust, bayonet, butt, kick, strike &c H0242, whip &c H0717
   assail, impugn, malign &c H0604
   bomb, rocket, blast
@@ -60,8 +59,8 @@ Adj:
   warlike, martial, bellicose, belligerent, military, hostile
   unpacific†, unpeaceful†, combative, armigerous†, militant, soldier-like, soldierly
   competitive, rival, contentious &c H0520, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†, exceptious†
-  contending, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled, mural
-  camouflaged, hidden, concealed, delitescent†
+  contending, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled
+  camouflaged, hidden, concealed
   attacking, aggressive, offensive, obsidional†
   scrappy
 
@@ -78,7 +77,7 @@ Slang:
 
 Inst:
   GI, doughboy, Tommy, dogface, leatherneck, boots on the ground, firefight, collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
-  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet, strategics, castrametation†, legist†
+  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet, strategics, castrametation†
 
 F:
   German: sittliche Gesundheit der Völker, kriegspiel, Kriegsspiel

@@ -152,7 +152,13 @@ wrong category (computer memory under Mechanical Memory, poker and lotto under t
 a dreidel and a seatbelt under clothing, *widow* and *mouse* as verbs of motion). Neither the sentence model nor
 Wiktionary's labels separated these from good words, so they were read by hand; `tools/term_edits.tsv` lists every drop
 or correction with its reason and `tools/term_edits.py` applies it (564 words dropped, 4 corrected in the first pass;
-words that are only generic for a narrow head were left). **OCR and typesetting debris** in the quotations:
+words that are only generic for a narrow head were left). A second pass covered the whole project: every word not
+found in Roget's 1911 text (about 37,000, in 5,200 lines) was read entry by entry, and 1,362 more were dropped from
+311 entries — unrelated senses (aphids under world history, taxes under the Roman arch, sex toys under *toy*),
+shape and medical terms carried in by a shared suffix, misplaced Roget heads (brothels under the family, dances under
+comedy), garbled tokens and stray headings. A WordNet relatedness score was tried first and abandoned: it caught 2 of the
+88 known drops while flagging 99 good words. The pass reads only words outside Roget, so a whole Roget group placed
+under the wrong head (concealment under War) is still to be reviewed. **OCR and typesetting debris** in the quotations:
 `work/cite/text_repair.py` (copy in `tools/cite/`) corrects one-letter OCR confusions in German (*Zuknnft*,
 *Wirkliehe*) against the Werke's own vocabulary, trims section numbers and headings run into a German line (keeping the
 part the English renders), completes German cut off after an abbreviation, removes dangling section letters and

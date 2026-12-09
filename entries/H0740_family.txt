@@ -6,14 +6,14 @@ HGloss: Ethical spirit in its immediacy, the substantiality whose determination 
 
 N:
   family; household, kin, kindred, kinsfolk, relatives, domestic circle, hearth, home, family unit, nuclear family, extended family
-  fatherland, country, homestead, homestall†, fireside, hearth stone, chimney corner, inglenook, ingle side, harem, seraglio, zenana, household gods, roof, housing, paternal domicile, native soil, native land, bagnio, bawdyhouse†, lupanar†, bordel†
+  fatherland, country, homestead, homestall†, fireside, hearth stone, chimney corner, inglenook, ingle side, harem, seraglio, zenana, household gods, roof, housing, paternal domicile, native soil, native land
   consanguinity, relationship, blood, parentage, filiation, affiliation, lineage, agnation†, connection, alliance, family connection, family tie, ties of blood, nepotism, sonship
   posterity, progeny, breed, issue, offspring, brood, litter, seed, farrow, spawn, spat, grandchildren, heirs, great-grandchild
   house, stem, trunk, tree, stock, stirps, pedigree, line, tribe, sept, race, clan, genealogy, descent, extraction, birth, ancestry, forefathers, forbears, patriarchs
   fraternity, brotherhood, sisterhood, cousinhood†
   the immediate ethical substance, the natural ethical spirit, piety
-  folks, the fam [Slang], kinfolk, nearest and dearest, flesh and blood, mum, mam, ma, mama, mommy, pa, pop, pops, papa, old man [Slang], old lady [Slang], the olds [Slang], sis, bro [Slang], sib, sibling, granny, nan, gramps, the in-laws, the outlaws, stepfamily, blended family, single parent, spahee†, spahi†
-  bride, popping, groom, parenthood, pascal, descendant, bloodline, butcha†
+  folks, the fam [Slang], kinfolk, nearest and dearest, flesh and blood, mum, mam, ma, mama, mommy, pa, pop, pops, papa, old man [Slang], old lady [Slang], the olds [Slang], sis, bro [Slang], sib, sibling, granny, nan, gramps, the in-laws, the outlaws, stepfamily, blended family, single parent
+  bride, groom, parenthood, descendant, bloodline, butcha†
 
 V:
   raise, nurture, kin, marry, rear
@@ -30,7 +30,7 @@ Adv:
   in the family
 
 Inst:
-  mother, wife, mom, daughter, husband, dad, partner, parent, relative, uncle, cousin, daddy, grandfather, aunt, grandmother, grandma, babe, nephew, infant, spouse, grandson, niece, grandpa, quad, eldest, granddaughter, cousin- german†, fathership†, mabap†, settlement heeltap†, drossiness†
+  mother, wife, mom, daughter, husband, dad, partner, parent, relative, uncle, cousin, daddy, grandfather, aunt, grandmother, grandma, babe, nephew, infant, spouse, grandson, niece, grandpa, eldest, granddaughter, cousin- german†, fathership†, mabap†
   mummy, ancestor, mater, gran, momma, hubby, housewife, mamma, auntie, stepfather, consort, ux., stepmother, aunty, grandchild, dada, scion, grandad, firstborn, stepson, cuckold, progenitor, grandparent, homemaker, stepdaughter, missus, bridegroom, quin, kinsman, granddad, antecedent
   better half, married person, blood relative, second cousin, full cousin, first cousin, cousin-german, blood relation, kissing cousin, kissing kin, love child, half blood, married woman, married man, male sibling, female sibling, illegitimate child, family man, man-child, blood brother, house husband, great-uncle, identical twin, great-aunt, great-nephew, maiden aunt, great-niece, male offspring, female offspring, prince consort, great grandchild, fraternal twin, great grandparent, war baby, little brother, half-brother, half brother, big brother, little sister, half-sister, half sister, big sister, test-tube baby, great grandfather, great grandmother, war bride
 

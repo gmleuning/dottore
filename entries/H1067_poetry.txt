@@ -7,7 +7,7 @@ HGloss: Poetry, the universal art of the spirit which has become free in itself,
 N:
   poetry; verse, poesy, the universal art, the art of speech, song, lay, rhyme
   poetics, Muse, Calliope, tuneful Nine, Parnassus, Helicon, Pierides, Pierian spring
-  assonance, crambo†, meter, measure, foot, numbers, strain, rhythm, accentuation &c H0662, dactyl, spondee, trochee, anapest, hexameter, pentameter, Alexandrine, anacrusis, antispast†, blank verse, ictus, macrology†
+  assonance, crambo†, meter, measure, foot, numbers, strain, rhythm, accentuation &c H0662, dactyl, spondee, trochee, anapest, hexameter, pentameter, Alexandrine, anacrusis, antispast†, blank verse, ictus
   dramatic poetry, lyric poetry, opera, posy, anthology, love song, drinking song, war song, sea song, lullaby, music &c H1048, nursery rhymes
   canto, stanza, distich, line, couplet, triplet, quatrain, strophe, antistrophe†
   canticle, canzonet†, ballad, ditty
@@ -25,7 +25,7 @@ V:
 
 Adj:
   poetic, poetical, lyrical, metrical, bardic
-  lyric, tuneful, dithyrambic, elegiac, iambic, trochaic, anapestic†, amoebaeic, Melibean, skaldic, Ionic, Sapphic, Alcaic, Pindaric, a catalectin†
+  lyric, tuneful, dithyrambic, elegiac, iambic, trochaic, anapestic†, amoebaeic, Melibean, skaldic, Ionic, Sapphic, Alcaic, Pindaric
   versified, rhymed, rhythmic, imaginative, Parnassian, Heliconian, Pierian, Castalian
 
 Adv:

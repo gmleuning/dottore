@@ -6,7 +6,7 @@ HGloss: The will in its immediate form, which finds itself determined as a feeli
 
 N:
   practical feeling; feeling of what ought to be, moral feeling, practical sentiment, agreeableness and disagreeableness, pleasure and displeasure, joy, contentment, regret, remorse, shame, hope, fear, the ought felt
-  sensibility, sensibleness, sensitiveness, moral sensibility, impressibility, affectibility†, susceptibleness, susceptibility, susceptivity†, mobility, vivacity, vivaciousness, tenderness, softness, sentimentality, sentimentalism, persuasibility†, persuasibleness†, attractability†, tantalization†
+  sensibility, sensibleness, sensitiveness, moral sensibility, impressibility, affectibility†, susceptibleness, susceptibility, susceptivity†, mobility, vivacity, vivaciousness, tenderness, softness, sentimentality, sentimentalism, persuasibility†, persuasibleness†
   penitence &c H0733, contrition, compunction, repentance
   timidity, diffidence, want of confidence, apprehensiveness, fearfulness, solicitude, anxiety, care, apprehension, misgiving, feeze, mistrust &c H0532, suspicion, qualm, hesitation &c H0405
   repining, homesickness, nostalgia, mal du pays, lamentation &c H0479, anhedonia
@@ -25,7 +25,6 @@ N:
   condolence, sympathy, consolation, languishment†
   the feeling will, the heart, sentiment, affect, moral sentiment
   hedonic tone
-  utopist†, unthankfulness†
 
 V:
   feel, approve, disapprove, rue, regret, hope, fear
@@ -67,10 +66,10 @@ Adj:
   Int, so much the worse
   surprised, aghast, all agog, breathless, agape, open- mouthed, awestruck, thunderstruck, moonstruck, planet-struck, spellbound, lost in amazement, lost in wonder, lost in astonishment, struck all of a heap, unable to believe one's senses, like a duck ion thunder, nonexpectant†
   wonderful, wondrous, surprising, unexpected &c H0646, unheard of, mysterious &c H0662, miraculous, unpredicted
-  indescribable, inexpressible, inaffable†, unutterable, unspeakable
+  indescribable, inexpressible, unutterable, unspeakable
   monstrous, prodigious, stupendous, marvelous, inconceivable, incredible, inimaginable†, unimaginable, strange &c H0073, passing strange
   striking, overwhelming, wonder-working
-  pitying, pitiful, compassionate, sympathetic, touched, unenvied†
+  pitying, pitiful, compassionate, sympathetic, touched
   merciful, clement, ruthful, humane, humanitarian &c H0728, tender, unhardened, lenient &c H0790, exorable†, forbearing, melting, weak
   for pity's sake, mercy, have mercy, cry you mercy, God help you, poor thing, poor dear, poor fellow, woe betide
   pitiless, merciless, ruthless, bowelless†, unpitying, unmerciful, inclement, grim-faced, grim-visaged, incompassionate†, uncompassionate, inexorable, harsh &c H0790, unrelenting &c H0716
@@ -83,8 +82,7 @@ Adv:
   wonderfully, fearfully, for a wonder, in the name of wonder, strange to say, to one's great surprise
   with wonder, with gaping mouth, with open eyes, with upturned eyes
   lo, lo and behold, heyday, halloo, what, indeed, really, surely, humph, hem, good lack, good heavens, good gracious, Ye gods, good Lord, good grief, Holy cow, My word, Holy shit! [Vulg.], gad so, welladay!†, dear me, only think, lackadaisy!†, my stars, my goodness, gracious goodness, goodness gracious, mercy on us, heavens and earth, God bless me, bless us, bless my heart, odzookens!†, O gemini, adzooks!†, hoity-toity†, Heaven save the mark, bless the mark, can such things be, zounds, 'sdeath! [Contr.], what on earth, what in the world, who would have thought it, you don't say so, You're kidding
-  No kidding, what do you say to that, how now, where am I. from the heart
-  superbly
+  No kidding, what do you say to that, how now
 
 F:
   Latin: infandum renovare dolorem, laudator temporis acti, mirabile dictu, mirabile visu, argumentum ad misericordiam, locus paenitentiae, parcere subjectis, quis talia fando temperet a lachrymiss! [Vergil]

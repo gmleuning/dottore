@@ -16,8 +16,8 @@ N:
   triumph &c H1161, flying colors &c H0478
   monumentum aere perennius [Horace]
   title, knighthood &c H0764
-  highness, excellency, grace, lordship, worship, reverence, reverend, esquire, sir, master, Mr, signor, senor, mynheer†, your honor, his honor, serene highness, handle to one's name
-  laurel, palm, wreath, garland, bays, ribbon, riband, blue ribbon, cordon, cross, coronet, star, garter, feather, epaulet, epaulette, colors, cockade, livery, order, arms, shield, scutcheon, reward &c H0703, cestus, hatchment, calisthenics
+  highness, excellency, grace, lordship, worship, reverence, reverend, esquire, sir, master, Mr, signor, senor, your honor, his honor, serene highness, handle to one's name
+  laurel, palm, wreath, garland, bays, ribbon, riband, blue ribbon, cordon, cross, coronet, star, garter, feather, epaulet, epaulette, colors, cockade, livery, order, arms, shield, scutcheon, reward &c H0703, calisthenics
   self-respect, pride, personal worth, inviolability, satisfaction, the duel
   accolade
   punctilio, amour propre
@@ -34,7 +34,7 @@ Adj:
   high-principled, high-minded, scrupulous, respectable
   in good odor in, favor, in high favor, creditable
   great, proud, noble, honorable, worshipful, lordly, grand, stately, august, princely
-  inviolable, irrevealable†, unbribed†
+  inviolable, unbribed†
 
 Adv:
   honourably, on one's honour, upon my honour
