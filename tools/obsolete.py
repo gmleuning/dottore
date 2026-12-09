@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OBS = os.path.join(ROOT, 'work', 'obs')
 sys.path.insert(0, os.path.join(ROOT, 'work', 'cite'))
 OLD = {'obsolete', 'archaic'}             # tags that make a sense not current
-SECS = ('N', 'V', 'Adj', 'Adv', 'Slang')
+SECS = ('N', 'V', 'Adj', 'Adv', 'Slang', 'Inst')
 # checked by hand: the extract labels these obsolete or archaic in every sense, but the label belongs to a nested
 # sense (tags leak between senses); they are current
 CURRENT = {'extenuate', 'adulterate', 'alight', 'anatomize', 'betroth', 'caucus', 'lucerne', 'scot-free',

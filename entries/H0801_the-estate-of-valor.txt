@@ -24,9 +24,6 @@ N:
   poltroonery, baseness, dastardness†, dastardy†, abject fear, Dutch courage, fear &c H0672, white feather, faint heart, cold feet
   coward, poltroon, sneak, recreant, shy cock, dunghill cock, coistril†, milksop, white liver, lily liver, nidget†, one that cannot say 'boo' to a goose, Bob Acres
   alarmist, terrorist, pessimist, runagate &c H0676
-  officer, division, enemy, squad, commander, colonel, corps, patrol, infantry, regiment, brigade, battalion, armour, troop, firearm, aide, battalia†, sotnia†, levy
-  kylie, vanguard, platoon, orderly, commodore, fodder, handgun, knuckles, brigadier, trident, ensign, commandant, machete, adjutant, hatchet, quartermaster, bombardier, cannonball, lancer, gat, sarin, mujahideen, dragoon, flamethrower, halberdier, cockarouse†, werowance†
-  military group, military force, military officer, military unit, weapon system, point person, army officer, army unit, air unit, fire ship, executive officer, light arm, task force, tank driver, foot soldier, trip wire, desk officer, inspector general, warrant officer, naval unit, naval officer, pole weapon, military advisor, commissioned officer, military adviser, commanding officer, cavalry soldier, enlisted officer, aide-de-camp, standard-bearer, color bearer, stun gun, stun baton, cannon fodder, brass knuckles, point man, air group, point woman, staff officer, line officer, set gun, minute gun, gas gun, battle group, spring gun, air division, supply officer, throw stick, small-arm, home guard, aircraft officer, nuclear weapon, chemical weapon, wing commander, throwing stick, Tommy Atkins, sepoy, pikeman, carabineer†, yager, fusileer†, marechal, seraskier†, hetman, jemidar†, dizdar†, naik
   captain, marshall, sergeant, admiral, squadron, nightclub, ammo, trooper, cabaret, arming, canister, sabre, equipping, navarch†
   cavalry, sniper, marine, commando, special forces, paratrooper, defender, defence, defense, the navy, the air force, recruit, cadet
   recruiting-sergeant
@@ -69,6 +66,11 @@ Slang:
   shiv
   brass hat
   badass
+
+Inst:
+  officer, division, enemy, squad, commander, colonel, corps, patrol, infantry, regiment, brigade, battalion, armour, troop, firearm, aide, battalia†, sotnia†, levy
+  kylie, vanguard, platoon, orderly, commodore, fodder, handgun, knuckles, brigadier, trident, ensign, commandant, machete, adjutant, hatchet, quartermaster, bombardier, cannonball, lancer, gat, sarin, mujahideen, dragoon, flamethrower, halberdier, cockarouse†, werowance†
+  military group, military force, military officer, military unit, weapon system, point person, army officer, army unit, air unit, fire ship, executive officer, light arm, task force, tank driver, foot soldier, trip wire, desk officer, inspector general, warrant officer, naval unit, naval officer, pole weapon, military advisor, commissioned officer, military adviser, commanding officer, cavalry soldier, enlisted officer, aide-de-camp, standard-bearer, color bearer, stun gun, stun baton, cannon fodder, brass knuckles, point man, air group, point woman, staff officer, line officer, set gun, minute gun, gas gun, battle group, spring gun, air division, supply officer, throw stick, small-arm, home guard, aircraft officer, nuclear weapon, chemical weapon, wing commander, throwing stick, Tommy Atkins, sepoy, pikeman, carabineer†, yager, fusileer†, marechal, seraskier†, hetman, jemidar†, dizdar†, naik
 
 F:
   German: Tapferkeit

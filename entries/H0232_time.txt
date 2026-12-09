@@ -27,11 +27,7 @@ N:
   delay, delation, cunctation†, procrastination, deferring, deferral, postponement, adjournment, prorogation, retardation, respite, pause, reprieve, stay of execution, protraction, prolongation, Fabian policy, chancery suit, federal case, leeway, high time, moratorium, holdover, tensure†
   untimeliness, unseasonableness, inexpedience, unsuitable time, improper time, unreasonableness, evil hour, contretemps, intrusion
   bad time, wrong time, inappropriate time, not the right occasion, inopportune time, poor timing
-  March, month, summer, June, April, July, September, October, November, August, January, December, February, tomorrow, minute, Friday, none, spring, Sunday, yesterday, winter, Saturday, Monday, Tuesday, Thursday, Wednesday, Jan, Feb, Nov, Sept, Oct, Aug, Dec, dawn, autumn, Mar, sunset, Apr, Sep, Mon, twilight, sunrise, Nissan, Wed, decenniumm lustrum†, dayspring†, foreday†, cockcrowing†, Allhallows, Allhallowmas†
-  bedtime, Sabbath, dusk, morrow†, Fri, midday, lunchtime, summertime, Ramadan, nightfall, springtime, daybreak, Pus, sundown, workday, Midweek, Tues, dawning, candlelighting†
-  time unit, calendar month, mean time, small hours, first light, rest day, late-night hour, happy hour, half-hour, early-morning hour, dry season, quarter-hour, twenty-four hours, zero hour, solar day, mean solar time, mean solar day, rush hour, closing time, Jewish calendar month, Islamic calendar month, Revolutionary calendar month, twelve noon, high noon, harvest time, Hindu calendar month, rainy season, ship's bell, terrestrial time, canonical hour, terrestrial dynamical time, Gregorian calendar month, work day, working day, person hour, man hour, snow day, lunch period, breakfast time, solar month, morning prayer, leap second, lunar month, Lord's Day, D-day, future date, due date, rain date, maturity date, natal day†, Normandy landings, Whit-Tuesday
   waiting, eve, interim
-  week, weekend, weekday, afternoon, evening, tonight, overnight, midnight, noon, birthday, anniversary, timeline, deadline, timetable, timing, timer, a while, the other day, bissextile, Candlemas, Hallowmas†
   secondariness†, afterburden†, aorist, isochronism†, coetanian†
 
 V:
@@ -79,6 +75,12 @@ Adv:
   successively
   rapidly, instantly, promptly
   later, earlier, sooner, someday, awhile, afterwards, nowadays, anymore, lately, recently, at the moment, right now, ASAP
+
+Inst:
+  March, month, summer, June, April, July, September, October, November, August, January, December, February, tomorrow, minute, Friday, none, spring, Sunday, yesterday, winter, Saturday, Monday, Tuesday, Thursday, Wednesday, Jan, Feb, Nov, Sept, Oct, Aug, Dec, dawn, autumn, Mar, sunset, Apr, Sep, Mon, twilight, sunrise, Nissan, Wed, decenniumm lustrum†, dayspring†, foreday†, cockcrowing†, Allhallows, Allhallowmas†
+  bedtime, Sabbath, dusk, morrow†, Fri, midday, lunchtime, summertime, Ramadan, nightfall, springtime, daybreak, Pus, sundown, workday, Midweek, Tues, dawning, candlelighting†
+  time unit, calendar month, mean time, small hours, first light, rest day, late-night hour, happy hour, half-hour, early-morning hour, dry season, quarter-hour, twenty-four hours, zero hour, solar day, mean solar time, mean solar day, rush hour, closing time, Jewish calendar month, Islamic calendar month, Revolutionary calendar month, twelve noon, high noon, harvest time, Hindu calendar month, rainy season, ship's bell, terrestrial time, canonical hour, terrestrial dynamical time, Gregorian calendar month, work day, working day, person hour, man hour, snow day, lunch period, breakfast time, solar month, morning prayer, leap second, lunar month, Lord's Day, D-day, future date, due date, rain date, maturity date, natal day†, Normandy landings, Whit-Tuesday
+  week, weekend, weekday, afternoon, evening, tonight, overnight, midnight, noon, birthday, anniversary, timeline, deadline, timetable, timing, timer, a while, the other day, bissextile, Candlemas, Hallowmas†
 
 F:
   German: angeschautes Werden, Ewigkeit, gegenwärtig, anwesend, Gegenwart, Anwesenheit, vergangen, gewesen, zukünftig, Wetter

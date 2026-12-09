@@ -29,9 +29,7 @@ N:
   assailant, aggressor, invader
   base of operations, point of attack, echelon
   armed strife, belligerency, the ethical moment of war, the state of war
-  GI, doughboy, Tommy, dogface, leatherneck, boots on the ground, firefight, collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
   bombing, gilbert, attacker, barrage, shelling, bloodbath
-  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet, strategics, castrametation†, legist†
   embedded journalist, embedded reporter, embed
   belligerence, bellicosity
   tank, bomber, destroyer, corvette, warship, battleship, panzer, interceptor, dreadnought, military vehicle, military plane, army tank, combat ship, war vessel, weapons carrier, personnel carrier, troop transport, troop carrier, armored combat vehicle, landing craft, half track, scout car
@@ -77,6 +75,10 @@ Slang:
   grunt, squaddie, jarhead, SNAFU, FUBAR, clusterfuck
   pitch into
   waste, frag
+
+Inst:
+  GI, doughboy, Tommy, dogface, leatherneck, boots on the ground, firefight, collateral damage, friendly fire, shell shock, PTSD, fog of war, drone strike, shock and awe, the front, no man's land
+  allies, occupation, insurgency, insurgent, rebel, guerrilla, civilian, civilians, casualty, casualties, deployment, troops, tactics, strategy, ceasefire, truce, airstrike, drone, missile, nuclear war, cyberwar, veteran, vet, strategics, castrametation†, legist†
 
 F:
   German: sittliche Gesundheit der Völker, kriegspiel, Kriegsspiel

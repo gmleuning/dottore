@@ -29,7 +29,6 @@ N:
   columnist, telecast, photojournalist, newscast
   mass medium, school paper, sports writer, school newspaper, radio broadcast, broadcast medium, broadcast journalist, sob sister, radio news, cable radio, newspaper columnist, agony uncle, agony aunt, gossip columnist
   broadcasting, rumour
-  video, footage, documentary, coverage, interview, audio, viewers, audience, ratings, publicity, billboard, advertisement, ad, advert, advertising, commercial, promo, hype, spin, trend, influencer, followers, following, social media, the media, mainstream media, fake news, clickbait, viral video, censorship, paparazzi, celebrity, celeb, spotlight, tabloid, headline, anchor, pundit, affiche
   Whig, Tory
   elected official, city father, lame duck
 
@@ -53,6 +52,9 @@ Adv:
   by vote, by act of parliament
   as the story goes, as the story runs, as they say, it is said, by telegraph, by wireless
   legislatively, by statute
+
+Inst:
+  video, footage, documentary, coverage, interview, audio, viewers, audience, ratings, publicity, billboard, advertisement, ad, advert, advertising, commercial, promo, hype, spin, trend, influencer, followers, following, social media, the media, mainstream media, fake news, clickbait, viral video, censorship, paparazzi, celebrity, celeb, spotlight, tabloid, headline, anchor, pundit, affiche
 
 F:
   German: Landtag, reichsrath, volksraad

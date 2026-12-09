@@ -164,6 +164,8 @@ the right one, so such cases are fixed by hand when found.
 
 **Register tags.** `tools/slang.py` drops [Coll.] and the places on slang tags ([Brit. Slang], [U.S. Slang] become [Slang]; a bare [U.S.] or [Brit.] goes, since many marked plain regional words such as *pram*). It marks unmarked words [Slang] or [Vulg.] where Wiktionary labels every sense it has in that part of speech slang or vulgar (132 words, after reading the candidates and keeping out those meant in another sense: *crickets*, *trillion*), and a hand-read list of 120 words that also have an ordinary sense but are used here in their slang one (*smashed* under intoxication, *slammer* under punishment). An entry with more than five slang or vulgar words gets a Slang row after Adv.: they move there without tags (39 entries, 783 words). Slang phrases stay in Phr. Slang that Wiktionary does not list, or lists only with an ordinary sense, stays unmarked unless read by hand.
 
+**Instances.** The generators also left long lines of assorted things in the biggest entries (foods, household objects, jobs, months and festivals, buildings, garments). `tools/instances.py` moves them out of N. into an Instances row after Sl.; `tools/instances.tsv` names the 89 lines, read by hand in the 65 entries of more than 250 words, each a noun line of more than fifteen words with no order or single kind to it (31 entries, 3832 words). Roget's own lists of one kind (swords, boats, dog breeds, bones, instruments) stay in N.
+
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 
 ## Build

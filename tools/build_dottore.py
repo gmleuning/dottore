@@ -10,7 +10,7 @@ Heads are shown without parentheticals, [Tetrad] tags and quotation marks, excep
 heads identical (Logic, Nature, Spirit, Subjectivity, Phenomenology of Spirit); the source files keep the full names.
 
 Each entry is headed "6 Reines Nichts • Pure Nothing", with its place in the Hegelian system
-(the node's ancestors) as the path line below. Rows: N., V., Adj., Adv., Sl. (slang), F. (one line per language), Phr.
+(the node's ancestors) as the path line below. Rows: N., V., Adj., Adv., Sl. (slang), Inst. (instances), F. (one line per language), Phr.
 Cross-references "&c (becoming) H0007" become "&c (becoming) 7", which the page links to entry 7."""
 import csv, json, os, re, runpy, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # run from the project root
@@ -36,7 +36,7 @@ def label(node):
     if depth == 2: return lab.upper()
     return lab
 
-ROWS = [('Nouns', 'N.'), ('Verbs', 'V.'), ('Adjective', 'Adj.'), ('Adverbs', 'Adv.'), ('Slang', 'Sl.'), ('Foreign', 'F.'), ('Phrases', 'Phr.')]
+ROWS = [('Nouns', 'N.'), ('Verbs', 'V.'), ('Adjective', 'Adj.'), ('Adverbs', 'Adv.'), ('Slang', 'Sl.'), ('Instances', 'Inst.'), ('Foreign', 'F.'), ('Phrases', 'Phr.')]
 HOLD = '\x01'
 
 

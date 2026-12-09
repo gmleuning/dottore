@@ -25,10 +25,7 @@ N:
   jailbird, mobster, mafioso, goon, heavy, lowlife, scum, villain, repeat offender, career criminal, recrement†
   heist, job, hit, mugging, holdup, stickup, smash-and-grab, carjacking, joyriding, shoplifting, rap, rap sheet
   fraud, stealing, punk, theft, robbery, scam, treason, bravo, prostitution, hustle, traitor, latrociny†, direption†, autoplagiarism†, latrocinium†
-  gangster, mayhem, burglary, abduction, bribery, gunman, raider, perjury, ripper, collaborator, hijack, hijacking, yakuza, sedition, embezzlement, molestation, henchman, larceny, ghoul, racketeering, rustling, cutthroat, conspirator, thieving, swindle, infanticide, misappropriation, foeticide, uxoricide†, vaticide†, filibusterism†, coemption†
-  law-breaking, criminal offense, criminal offence, war crime, vice crime, desperate criminal, capital offense, regulatory offense, drug dealer, regulatory offence, high treason, statutory offense, statutory offence, law offender, habitual criminal, gun moll, drug peddler, sex crime, road agent, sexual abuse, hired gun, positive fraud, mail fraud, legal fraud, election fraud, sex offense, bearing false witness, arms-runner, identity theft, lying under oath, literary pirate, serial murderer, mass murderer, constructive fraud, collateral fraud, fifth columnist, intrinsic fraud, public nudity, indecent exposure, disorderly conduct, disorderly behavior, hatchet man, false pretense, false pretence, extrinsic fraud, hit man, hit woman, confidence game, confidence trick, shell game, con game, grand theft, sea rover, spree killer, wharf rat, mutineering†, prodition†
   petty, predator, apache, stealth, havoc, looting, inquination†, delaceration†, scath†
-  murder, killer, murderer, homicide, manslaughter, assassination, assassin, serial killer, hitman, kidnapping, kidnapper, rapist, sexual assault, abuser, bullying, harassment, stalking, stalker, terrorism, terrorist, genocide, hate crime, cartel, dealer, trafficking, trafficker, smuggling, hacker, cybercrime, vandalism, graffiti, arson, arsonist, mugger, gambling, trucidation†, iccusion†, Gothicism†
 
 V:
   commit, perpetrate, offend, transgress, break the law, violate
@@ -66,6 +63,11 @@ Slang:
   bust
   torpedo, iceman, moll
   knock over
+
+Inst:
+  gangster, mayhem, burglary, abduction, bribery, gunman, raider, perjury, ripper, collaborator, hijack, hijacking, yakuza, sedition, embezzlement, molestation, henchman, larceny, ghoul, racketeering, rustling, cutthroat, conspirator, thieving, swindle, infanticide, misappropriation, foeticide, uxoricide†, vaticide†, filibusterism†, coemption†
+  law-breaking, criminal offense, criminal offence, war crime, vice crime, desperate criminal, capital offense, regulatory offense, drug dealer, regulatory offence, high treason, statutory offense, statutory offence, law offender, habitual criminal, gun moll, drug peddler, sex crime, road agent, sexual abuse, hired gun, positive fraud, mail fraud, legal fraud, election fraud, sex offense, bearing false witness, arms-runner, identity theft, lying under oath, literary pirate, serial murderer, mass murderer, constructive fraud, collateral fraud, fifth columnist, intrinsic fraud, public nudity, indecent exposure, disorderly conduct, disorderly behavior, hatchet man, false pretense, false pretence, extrinsic fraud, hit man, hit woman, confidence game, confidence trick, shell game, con game, grand theft, sea rover, spree killer, wharf rat, mutineering†, prodition†
+  murder, killer, murderer, homicide, manslaughter, assassination, assassin, serial killer, hitman, kidnapping, kidnapper, rapist, sexual assault, abuser, bullying, harassment, stalking, stalker, terrorism, terrorist, genocide, hate crime, cartel, dealer, trafficking, trafficker, smuggling, hacker, cybercrime, vandalism, graffiti, arson, arsonist, mugger, gambling, trucidation†, iccusion†, Gothicism†
 
 F:
   Latin: crimen, in flagrante delicto, delictum, homo triumliterarum, spolia opima

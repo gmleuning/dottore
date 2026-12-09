@@ -16,10 +16,6 @@ N:
   pamper
   assimilation of food, nutrition, alimentation
   tucker, eats, nibbles, snacks, vittles, victuals, slop, comfort food, elevenses, din-dins, tea, pig-out, food coma, cerealia†, cates†
-  produce, apple, treat, mix, meat, eggs, honey, provisions, lemon, pork, vitamin, organs, vegetable, hay, rack, coconut, greens, seafood, blackberry, bouilli
-  citrus, nutrient, cling, pear, octopus, avocado, squid, roe, herbal, catfish, potion, melon, veg, veggie, eel, carp, veal, mackerel, shank, agar, raisin, mutton, smelt, prune, windfall, venison, haddock, perishable, flounder, atole
-  solid food, edible fruit, fresh food, rose apple, drinking water, garden truck, green goods, star fruit, passion fruit, fresh foods, blade apple, dried fruit, root vegetable, raw vegetable, frog legs, coconut meat
-  rice, berry, trout, strawberry, lobster, pea, barley, herring, partridge, quail, dieting, savoy, whiting, yolk, eggplant, chou, lentil
   shrimp, prawn, garlic, peanut, water, dairy, organic, calorie
   carrot, potato, onion, cabbage, lettuce, tomato
   spud, tater, tattie, pratie [Ire.], white potato, Irish potato, earth apple, new potato, seed potato, sweet potato, yam
@@ -59,6 +55,12 @@ Slang:
   tuck in
   snarf, pig out
   scoff, prog
+
+Inst:
+  produce, apple, treat, mix, meat, eggs, honey, provisions, lemon, pork, vitamin, organs, vegetable, hay, rack, coconut, greens, seafood, blackberry, bouilli
+  citrus, nutrient, cling, pear, octopus, avocado, squid, roe, herbal, catfish, potion, melon, veg, veggie, eel, carp, veal, mackerel, shank, agar, raisin, mutton, smelt, prune, windfall, venison, haddock, perishable, flounder, atole
+  solid food, edible fruit, fresh food, rose apple, drinking water, garden truck, green goods, star fruit, passion fruit, fresh foods, blade apple, dried fruit, root vegetable, raw vegetable, frog legs, coconut meat
+  rice, berry, trout, strawberry, lobster, pea, barley, herring, partridge, quail, dieting, savoy, whiting, yolk, eggplant, chou, lentil
 
 F:
   French: dejeuner, table d'hote, dejeuner a la fourchette, batterie de cuisine

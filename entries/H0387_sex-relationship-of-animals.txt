@@ -19,7 +19,6 @@ N:
   a roll in the hay, a quickie, a one-night stand, a hookup, friends with benefits, rumpy-pumpy, hanky-panky, the deed, the act, the beast with two backs, swiving†, venery, tupping, covering, stud service, mounting, libertinish†, libertinage†
   horniness, randiness, orgasm, climax, the big O, ejaculation, wet dream, nocturnal emission, foreplay, petting, necking, making out, oral sex, fellatio, cunnilingus, masturbation, self-abuse, onanism, aphrodisia†
   mates, courting
-  porn, porno, pornography, sex work, sex worker, prostitute, prostitution, escort, pimp, brothel, strip club, stripper, condom, contraception, the pill, STD, advoutress†, fornicatress†, sapphist†, pandar†
   archegenesis†, archebiosis†, abiogenesis, digenesis†, dysmerogenesis†, eumerogenesis†, heterogenesis†, merogenesis†, metogenesis†, monogenesis†, homogenesis†, xenogenesis1†
 
 V:
@@ -57,6 +56,9 @@ Slang:
   hoo-ha
   come
   stiff
+
+Inst:
+  porn, porno, pornography, sex work, sex worker, prostitute, prostitution, escort, pimp, brothel, strip club, stripper, condom, contraception, the pill, STD, advoutress†, fornicatress†, sapphist†, pandar†
 
 F:
   Latin: membrum virile, pudenda, coitus

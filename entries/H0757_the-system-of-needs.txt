@@ -18,10 +18,7 @@ N:
   note, note of hand, promissory note, I O U, draft, check, cheque, back-dated check, negotiable order of withdrawal, NOW
   currency, circulating medium, specie, coin, hard cash, cold cash, dollar, sterling coin, pounds shillings and pence, Ls.d, pocket, breeches pocket, purse, money in hand, cash at hand, ready money, ready cash, slug, wad of money, thick wad of bills, wad of bills, roll of dough, salt, chink, bottom dollar, buzzard dollar†, checks, droil†
   the economic order, the market
-  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half- dime†, V nickel, disme†, mercury dime, Susan B. Anthony dollar†
-  appropriation, quid, cryptocurrency, lev, clams, franc, medallion, subunit, coinage, baht, hao, taka, sou, fen, schilling, agora, fiver, sixpence, naira, kobo, farthing
   guinea, rand, yuan, tanner, heller, som, shilling, housework, rupee, peso, lira, ruble, doit, stiver†, rouleau
-  income, earnings, profit, profits, revenue, turnover, costs, cost, expense, expenses, pricing, price, finances, funding, financing, investment, investing, banking, accounting, audit, payroll, pension, subsidy, tax, taxes, taxpayer, inflation, recession, the economy, capitalism, socialism, monopoly, billionaire, millionaire, the one percent, nonprofit, charity, fundraiser, crowdfunding, crypto, bitcoin, credit card, debit card, ATM, cash machine, cashback, mortgage, rent, loan, debt, overdraft, impropriation†, usucaption†, accepta†
   oeconomy†
   chrysology†
   critique of political economy, capitalist mode of production, primitive accumulation, so-called primitive accumulation, simple reproduction, expanded reproduction, trinity formula
@@ -45,6 +42,11 @@ Slang:
   kale, lolly
   lettuce
   skint, loaded, minted
+
+Inst:
+  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half- dime†, V nickel, disme†, mercury dime, Susan B. Anthony dollar†
+  appropriation, quid, cryptocurrency, lev, clams, franc, medallion, subunit, coinage, baht, hao, taka, sou, fen, schilling, agora, fiver, sixpence, naira, kobo, farthing
+  income, earnings, profit, profits, revenue, turnover, costs, cost, expense, expenses, pricing, price, finances, funding, financing, investment, investing, banking, accounting, audit, payroll, pension, subsidy, tax, taxes, taxpayer, inflation, recession, the economy, capitalism, socialism, monopoly, billionaire, millionaire, the one percent, nonprofit, charity, fundraiser, crowdfunding, crypto, bitcoin, credit card, debit card, ATM, cash machine, cashback, mortgage, rent, loan, debt, overdraft, impropriation†, usucaption†, accepta†
 
 F:
   German: Staatsökonomie, Wirtschaft, Kapital, Kapitalismus, kapitalistische Produktionsweise, Kritik der politischen Ökonomie, einfache Reproduktion, erweiterte Reproduktion, sogenannte ursprüngliche Akkumulation, trinitarische Formel, Sozialismus

@@ -24,8 +24,6 @@ N:
   the theory of disease
   bug, a dose, sick note
   pain, suffering, burn, collapse, hurting, autism, cough, scar, twitch, swelling, congestion, symptom
-  nausea, mono, aura, coughing, ache, corona, creeps, torment, pip, gall, aching, malnutrition, wilt, kink, shivering, hickey, stinging, sneezing, soreness, hardening, clubbing, redness, hiccup, toothache, throb, chafing, knarl†, caruncle, errhine†, sternutatory†, horripilation†, rubescence†, rubification†, scotomy†
-  eye disease, plant disease, animal disease, hot flash, cat scratch disease, food poisoning, milk sickness, catastrophic illness, side effect, black spot, labor pain, yellow spot, referred pain, pink disease, chest pain, sand crack, sword-cut
   scrutiny, contamination, filth, sinus, indagation, perquisition†, perscrutation†, pervestigation†, defoedation†, soilure†, soiliness†, venenation†
   obesity, allergy, allergic reaction, wound, injury, concussion, fracture, bruise, sprain, headache, sneeze, sore throat, runny nose
 
@@ -59,6 +57,10 @@ Slang:
   lead poisoning
   throw a sickie
   crook
+
+Inst:
+  nausea, mono, aura, coughing, ache, corona, creeps, torment, pip, gall, aching, malnutrition, wilt, kink, shivering, hickey, stinging, sneezing, soreness, hardening, clubbing, redness, hiccup, toothache, throb, chafing, knarl†, caruncle, errhine†, sternutatory†, horripilation†, rubescence†, rubification†, scotomy†
+  eye disease, plant disease, animal disease, hot flash, cat scratch disease, food poisoning, milk sickness, catastrophic illness, side effect, black spot, labor pain, yellow spot, referred pain, pink disease, chest pain, sand crack, sword-cut
 
 F:
   Latin: damnosa hereditas, nux vomica, phr.. bibere venenum in auro

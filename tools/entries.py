@@ -21,7 +21,8 @@ they always show the entry's current place). G, Gloss and HGloss take one line. 
 thesaurus was built from (kept unchanged, so the word lists don't drift); HGloss is the Hegelian gloss the page shows. N, V, Adj and Adv take one indented line per
 sense-group (a group's closing period is optional); F one line per language; Phr one phrase per line. Blank lines are
 ignored, so groups can be spaced out freely. Slang (after Adv, same form as N) gathers an entry's slang and vulgar words
-when it has more than five; it carries no [Slang] or [Vulg.] tags, since the section names them.
+when it has more than five; it carries no [Slang] or [Vulg.] tags, since the section names them. Inst (after Slang, same form)
+holds the long grab-bag lines of assorted things moved out of N by tools/instances.py.
 
 The Hegel slide comes last: Def (Hegel's definition of the concept, one paragraph), Texts (where Hegel treats it: a
 work's title, then its locations indented deeper, one per line), Citations (quotations, one per line, each followed by a
@@ -50,13 +51,13 @@ sys.path.insert(0, HERE)
 from convert import split_paragraphs
 
 DIR = os.path.join(ROOT, 'entries')
-FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'Slang', 'F', 'Phr', 'Def', 'Texts', 'Citations']
+FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst', 'F', 'Phr', 'Def', 'Texts', 'Citations']
 SINGLE = {'G', 'Gloss', 'HGloss', 'Def'}
 LINES = {'Texts', 'Citations'}   # kept line by line (joined with newlines inside the tools)
 CITE = '— '    # in Citations, a line starting with this is the source of the quote (or of the German) above it
 DE = 'DE: '    # in Citations, the German original of the quote above
 SUB = '· '     # inside the tools, marks a location in Texts (in the file: a line indented deeper than its work's title)
-GROUPED = {'N', 'V', 'Adj', 'Adv', 'Slang'}
+GROUPED = {'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst'}
 END = ('.', '!', '?')
 
 
@@ -144,7 +145,7 @@ def render(nid, entry, N):
     out = header(nid, N)
     for k in ('G', 'Gloss', 'HGloss'):
         if entry.get(k): out.append(f'{k}: {entry[k]}')
-    for k in ('N', 'V', 'Adj', 'Adv', 'Slang', 'F', 'Phr'):
+    for k in ('N', 'V', 'Adj', 'Adv', 'Slang', 'Inst', 'F', 'Phr'):
         if entry.get(k):
             out.append('')
             out.append(f'{k}:')

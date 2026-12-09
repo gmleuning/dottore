@@ -20,7 +20,6 @@ N:
   catamaran, hydroplane, hovercraft, coracle, gondola, carvel, caravel, felucca, caique, canoe, birch bark canoe, dugout canoe, galley, galleyfoist†, bilander†, dogger, hooker, howker†, argosy, carack†, galliass†, galleon, polacca, polacre†, tartane†, junk, lorcha†, praam†, proa, prahu†, saick†, sampan, xebec, dhow, dahabeah†, nuggah†, kayak, keel boat, log canoe, pirogue, quadrireme†, trireme, stern-wheeler, wanigan†, wangan, wharf boat, tierce, triennium, trigon, trionym†, triplopia†, triseme†, triskele, trisula†
   ferry
   lifeboat, shipwreck, freighter, sailboat, outboard, dinghy, icebreaker, houseboat
-  weather ship, small boat, sea boat, river boat, police boat, mail boat, guard boat, narrow boat, fishing vessel, patrol ship, patrol boat, sailing ship, racing yacht, packet boat, fishing smack, ship's boat, training ship, small ship, sister ship, school ship, hospital ship, supply ship, transport ship, pleasure boat, racing boat, abandoned ship, passenger ship, slave ship, pleasure craft, nuclear-powered ship, cargo vessel, cargo ship, treasure ship, car-ferry, sailing boat, pirate ship, gas-turbine ship, water scooter, sea scooter, blockade-runner, cabin cruiser, three-decker, whaling ship, clipper ship, tank ship, factory ship, racing shell, cattle boat, container vessel, container ship, banana boat, racing gig
   scooter, tanker
 
 V:
@@ -37,6 +36,9 @@ Adj:
 Adv:
   at sea, by sea, afloat, offshore, overseas, on the high seas
   aboard, on board, on ship board, hard a lee, hard a port, hard a starboard, hard a weather
+
+Inst:
+  weather ship, small boat, sea boat, river boat, police boat, mail boat, guard boat, narrow boat, fishing vessel, patrol ship, patrol boat, sailing ship, racing yacht, packet boat, fishing smack, ship's boat, training ship, small ship, sister ship, school ship, hospital ship, supply ship, transport ship, pleasure boat, racing boat, abandoned ship, passenger ship, slave ship, pleasure craft, nuclear-powered ship, cargo vessel, cargo ship, treasure ship, car-ferry, sailing boat, pirate ship, gas-turbine ship, water scooter, sea scooter, blockade-runner, cabin cruiser, three-decker, whaling ship, clipper ship, tank ship, factory ship, racing shell, cattle boat, container vessel, container ship, banana boat, racing gig
 
 F:
   Latin: mare, oceanus
