@@ -23,7 +23,6 @@ N:
   beach umbrella, folding umbrella
   pure manifestation
   spotlight, daytime, nighttime, limelight
-  laser, radar, sensor, infrared, ultraviolet, UV, LED, bulb, light bulb, flashlight, torch, headlights
   irradiance
   firedrake†
 
@@ -52,6 +51,9 @@ Adj:
 Adv:
   brightly, brilliantly, luminously, by daylight, in broad daylight
   in the dark, in the shade
+
+Inst:
+  laser, radar, sensor, infrared, ultraviolet, UV, LED, bulb, light bulb, flashlight, torch, headlights
 
 F:
   Latin: lux, lumen, lux and lumen [source light and diffused light], Erebus, dark as Erebus

@@ -16,7 +16,6 @@ N:
   stopper, stopple, plug, cork, bung, spike, spill, stopcock, tap, rammer, ram, ramrod, piston, stop-gap, wadding, stuffing, padding, stopping, dossil†, pledget, tompion, tourniquet
   cover &c H0231, valve, vent peg, spigot, slide valve
   janitor, doorkeeper, porter, warder, beadle, cerberus, ostiary†
-  bath, bin, vat, hopper, casket, canteen, jigsaw, faucet, sandbox
 
 V:
   use, employ, utilize, exploit, apply, harness, wield, deploy, make use of, avail oneself of, put to use, instrumentalize
@@ -40,6 +39,7 @@ Inst:
   scissors, aquarium, suitcase, vase, kettle, shovel, crate, bathtub, pouch, blender, handbag, cassette, magnum, smoother, cooker, mailbox, jug, dishwasher, tote, hoe, crucible, plow, flask, chainsaw, sickle, screwdriver, grapple, whisk, vial, mower, fob, briefcase, skillet, churn, ard, cauldron, cleaver, dispenser, saucepan, pitchfork, cutlery, chalice, toolbox, manger, tun, caddy, sander, sledgehammer, inhaler, teapot, steeper, shears, satchel, pliers, maul, tamper, sawmill, locket, receptacle, toothpick, sarcophagus, pail, scythe, scraper, scalpel, ashtray, sump, creamer, scuttle, cesspool, matchbox, ladle, gridiron, gavel, airbrush, thermos, broiler, spreader, rucksack, posnet†
   hand tool, cutting implement, household appliance, home appliance, saw set, money box, tea ball, drinking glass, display case, white goods, power tool, garden tool, cutting tool, steam press, grab bag, savings bank, cooking pan, rolling pin, pipe bowl, bread-bin, food turner, coin bank, powder horn, waste-paper basket, waste basket, cookie sheet, nut tool, nut key, tin can, cargo container, cake tin, tire tool, tire iron, lawn tool, circular file, baking form, spray extraction machine, spray extraction cleaner, sausage maker, cake mold, baking mold, dice cup, dice box, baking tray, shaping tool, fuel pod, time capsule, pipe cutter, paper cutter, cookie cutter, cheese cutter, sewing machine, shaving cutter, watering pot, watering can, curling iron, wire stripper, mussuk†
   umbrella, torch, flashlight, lighter, matches, tape, glue, stapler, clipboard, pen, pencil, marker, notebook, notepad, binder, folder, box, cardboard box, trash can, garbage can, wheelie bin, mop, broom, vacuum cleaner, hoover, washing machine, dryer, iron, toaster, microwave, hob, frying pan, wok, plate, bowl, mug, glass, knife, fork, chopsticks, wrench, spanner, hammer, nail, screw, saw, ladder, battery, charger, adapter, periscopic lens†, convexo-concave lens†, besom
+  bath, bin, vat, hopper, casket, canteen, jigsaw, faucet, sandbox
 
 F:
   Latin: modus operandi, instrumentum, per, solertia, sapientia, sagacitas

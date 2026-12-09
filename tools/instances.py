@@ -3,9 +3,11 @@
 The frequency, WordNet and coverage generators added long lines of assorted things to the biggest entries: foods
 under Abstraction of Needs, household objects under The Means, months, weekdays and festivals under Time, jobs under
 Division of Labour. They are instances of the concept, not words for it, and they buried the synonym groups. The
-lines were read by hand in the 65 entries of more than 250 words; tools/instances.tsv lists the 89 chosen, each a
-noun line of more than fifteen words with no order or single kind to it. Roget's own lists of one kind (swords, boats,
-dog breeds, bones, musical instruments) are left in N., where they are ordered and belong.
+lines were read by hand: first the 65 entries of more than 250 words (89 noun lines of more than fifteen words), then
+lines of five words or more in entries of any length that a WordNet screen picked out (mostly concrete words in three or
+more WordNet categories; 16 chosen). tools/instances.tsv lists them; each is a true assortment, with no order or single
+kind to it. Roget's own lists of one kind (swords, boats, dog breeds, bones, musical instruments) are left in N., where
+they are ordered and belong, and so are lines that mix examples with words for the concept. Nothing is dropped.
 
 A line is named by the core of its first word (unique within the entry's N.). It moves whole, in its place in the
 order, with any [Slang] tags it carries. Lines already moved are skipped, so the routine is safe to run again; a

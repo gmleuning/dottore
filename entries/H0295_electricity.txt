@@ -10,7 +10,6 @@ N:
   electrical charge, positive charge, negative charge
   scintillation
   electric tension, positive and negative electricity, vitreous and resinous electricity
-  electron, proton, neutron, ion, atom, nucleus, radiation, radioactivity, nuclear power, reactor, battery, charger, power, power cut, blackout, socket, plug, outlet, wire, cable, watt, kilowatt
 
 V:
   electrify, charge, discharge, spark, shock, galvanize, energize, polarize, ground, earth
@@ -20,6 +19,9 @@ Adj:
 
 Adv:
   electrically, at the flick of a switch
+
+Inst:
+  electron, proton, neutron, ion, atom, nucleus, radiation, radioactivity, nuclear power, reactor, battery, charger, power, power cut, blackout, socket, plug, outlet, wire, cable, watt, kilowatt
 
 F:
   Latin: electricitas

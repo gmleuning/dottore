@@ -19,12 +19,12 @@ N:
   bob, bobsled, bobsleigh, cutter, double ripper, double runner, jumper, sled, sledge, sleigh, toboggan
   train, accommodation train, passenger train, express trail, special train, corridor train, parliamentary train, luggage train, freight train, goods train, 1st class train, 2nd class train, 3rd class train, 1st class carriage, 2nd class carriage, 3rd class carriage, 1st class compartment, 2nd class compartment, 3rd class compartment, rolling stock, horse box, cattle truck, baggage car, express car, freight car, parlor car, dining car, Pullman car, sleeping car, sleeper, dome car, surface car, tram car, trolley car, box car, box wagon, horse car, bullet train, cannonball, the Wabash cannonball, lightning express, luggage van, mail, mail car, mail van
   transport, aircraft, rocket, taxi, helicopter, airplane, pickup, spacecraft
-  rails, traveller, biker, conveyor, lander
 
 Inst:
   trolley, spaceship, limo, airbus, starship, skateboard, transporter, motorbike, aeroplane, hackney, gurney, glider, airliner, streetcar, hatchback, stagecoach, airship, forklift, tramway, rickshaw, hearse, moped, stanhope, pram, snowmobile, luge, wheelbarrow, flatbed
   passenger vehicle, railroad train, ski lift, mine cage, road roller, ski tow, bumper car, double-decker, wheeled vehicle, cable tramway, aerial tramway, car train, ground-effect machine, space vehicle, mail train, boat train, horse-drawn vehicle, surface lift, chair lift, railway car, railroad car, house trailer, test rocket, step rocket, research rocket, car carrier, test instrument vehicle, covered couch, subway train, welcome wagon, shuttle bus, baby carriage, rope tow, coaster wagon, motor scooter, self-propelled vehicle, ballistic capsule
   street, road, avenue, lane, alley, intersection, crossroads, highway, freeway, motorway, expressway, bypass, railway, railroad, subway, underground, tube, metro, terminal, ticket, fare, traffic, rush hour, traffic jam, gridlock, parking, car park, parking lot, garage, diesel, petrol, gas, brakes, steering, seatbelt, driving, lift, rideshare, Uber, alameda, trottoir†, carrefour†
+  rails, traveller, biker, conveyor, lander
 
 F:
   German: gemeinsame Nutzen, Straßenbau

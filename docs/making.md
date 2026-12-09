@@ -148,13 +148,13 @@ removes a word listed twice in the same part of speech of one entry, keeping the
 
 A second spot check (entries 15, 99, 303, 402, 555, 690, 888, 971, 1000, 1200) found three faults common enough to need
 routines. **Wrong-sense words**: the frequency, WordNet and coverage generators placed words by a homonym or into the
-wrong category (computer memory under Mechanical Memory, poker and lotto under the athlete, furniture under the house,
+wrong category (poker and lotto under the athlete, furniture under the house,
 a dreidel and a seatbelt under clothing, *widow* and *mouse* as verbs of motion). Neither the sentence model nor
 Wiktionary's labels separated these from good words, so they were read by hand; `tools/term_edits.tsv` lists every drop
-or correction with its reason and `tools/term_edits.py` applies it (564 words dropped, 4 corrected in the first pass;
+or correction with its reason and `tools/term_edits.py` applies it (449 words dropped, 4 corrected in the first pass;
 words that are only generic for a narrow head were left). A second pass covered the whole project: every word not
-found in Roget's 1911 text (about 37,000, in 5,200 lines) was read entry by entry, and 1,426 more were dropped from
-311 entries — unrelated senses (aphids under world history, computers under Mechanical Memory, taxes under the Roman arch, sex toys under *toy*),
+found in Roget's 1911 text (about 37,000, in 5,200 lines) was read entry by entry, and 1,355 more were dropped from
+311 entries — unrelated senses (aphids under world history, taxes under the Roman arch, sex toys under *toy*),
 shape and medical terms carried in by a shared suffix, misplaced Roget heads (brothels under the family, dances under
 comedy), garbled tokens and stray headings. A WordNet relatedness score was tried first and abandoned: it caught 2 of the
 88 known drops while flagging 99 good words. The pass reads only words outside Roget, so a whole Roget group placed
@@ -170,7 +170,7 @@ the right one, so such cases are fixed by hand when found.
 
 **Register tags.** `tools/slang.py` drops [Coll.] and the places on slang tags ([Brit. Slang], [U.S. Slang] become [Slang]; a bare [U.S.] or [Brit.] goes, since many marked plain regional words such as *pram*). It marks unmarked words [Slang] or [Vulg.] where Wiktionary labels every sense it has in that part of speech slang or vulgar (132 words, after reading the candidates and keeping out those meant in another sense: *crickets*, *trillion*), and a hand-read list of 120 words that also have an ordinary sense but are used here in their slang one (*smashed* under intoxication, *slammer* under punishment). An entry with more than five slang or vulgar words gets a Slang row after Adv.: they move there without tags (39 entries, 783 words). Slang phrases stay in Phr. Slang that Wiktionary does not list, or lists only with an ordinary sense, stays unmarked unless read by hand.
 
-**Instances.** The generators also left long lines of assorted things in the biggest entries (foods, household objects, jobs, months and festivals, buildings, garments). `tools/instances.py` moves them out of N. into an Instances row after Sl.; `tools/instances.tsv` names the 89 lines, read by hand in the 65 entries of more than 250 words, each a noun line of more than fifteen words with no order or single kind to it (31 entries, 3832 words). Roget's own lists of one kind (swords, boats, dog breeds, bones, instruments) stay in N.
+**Instances.** The generators also left lines of assorted things (foods, household objects, jobs, months and festivals, buildings, garments). `tools/instances.py` moves them out of N. into an Instances row after Sl., whole and in order; nothing in them is dropped. `tools/instances.tsv` names the lines: 89 first, read by hand in the 65 entries of more than 250 words (noun lines of more than fifteen words), then 16 more of five words or more found in entries of any length by a WordNet screen (lines whose words are mostly concrete and fall in three or more WordNet categories), each read by hand. A line moves only when it is a true assortment, with no order or single kind to it (laser, radar, bulb and headlights under Light; doc, vet, refill and contraceptive under Therapy). Roget's own lists of one kind (swords, boats, dog breeds, bones, instruments) stay in N., and so do lines where examples are mixed with words for the concept. The computer vocabulary under Mechanical Memory (*data*, *software*, *download*, *online*: memory in the machine sense, which the wrong-sense passes had dropped) was put back there by hand as Instances, nouns, verbs and adjectives alike. In all, 38 entries have an Instances row (112 lines, 4,204 words).
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
 

@@ -15,7 +15,6 @@ N:
   proprietor, tycoon, comptroller, magnate, licensee, marketer, businesswoman, bookkeeper, caterer, innkeeper, restaurateur, manciple†
   business leader, top executive, account executive, account representative, registered representative, oil operator, customer's broker, oil woman, travel agent, selling agent, real estate agent, land agent, insurance agent, house agent, general agent, estate agent, ticket agent, newspaper publisher, bean counter, small businessman, big businessman, dry cleaner, real estate broker, insurance broker, booking clerk, cost accountant, certified public accountant, pork butcher, chartered accountant, saloon keeper, lease giver, oil tycoon, customer's woman, customer's man, big businesswoman, press lord, hardware woman, talent scout
   recruiter
-  city, town, downtown, uptown, city centre, suburb, suburbs, the burbs, hometown, neighbourhood, neighborhood, mall, shopping centre, plaza, supermarket, grocery store, shop, store, boutique, outlet, chain store, restaurant, cafe, coffee shop, bar, pub, nightclub, club, hotel, motel, office, headquarters, factory, startup, company, corporation, brand, branding, marketing, sales, customer, client, buyer, consumer, shopper, investor, CEO, boss, manager, executive, employer, employee, staff, colleague, coworker, intern, freelancer, contractor, consultant
   burgher
   batch
 
@@ -29,6 +28,9 @@ Adj:
 Adv:
   in trade
   by trade, by industry
+
+Inst:
+  city, town, downtown, uptown, city centre, suburb, suburbs, the burbs, hometown, neighbourhood, neighborhood, mall, shopping centre, plaza, supermarket, grocery store, shop, store, boutique, outlet, chain store, restaurant, cafe, coffee shop, bar, pub, nightclub, club, hotel, motel, office, headquarters, factory, startup, company, corporation, brand, branding, marketing, sales, customer, client, buyer, consumer, shopper, investor, CEO, boss, manager, executive, employer, employee, staff, colleague, coworker, intern, freelancer, contractor, consultant
 
 F:
   Sanskrit: vaiśya [merchant estate]

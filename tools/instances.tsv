@@ -2,7 +2,7 @@
 H0662	phone	64
 H0662	handwriting	72
 H0662	written language	56
-H0662	above	20
+H0662	aside	19
 H0662	email	26
 H0232	March	50
 H0232	bedtime	19
@@ -88,3 +88,20 @@ H0740	better half	46
 H1066	vibes	26
 H1066	musical instrument	55
 H0699	business line	55
+# Second pass (December 2026): assortments in entries of any length, lines of five words or more
+H0201	oxygen	23
+H0206	bath	9
+H0251	laser	12
+H0295	electron	22
+H0309	rapid	12
+H0321	woods	9
+H0367	shrimp	8
+H0393	doc	6
+H0408	toys	25
+H0632	swimming	11
+H0740	bride	6
+H0768	city	59
+H0780	rails	5
+H0791	politics	50
+H0801	captain	12
+H0801	cavalry	13
