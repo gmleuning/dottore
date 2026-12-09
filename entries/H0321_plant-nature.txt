@@ -13,7 +13,6 @@ N:
   timber, forest, wood, woodlands, timberland, hurst, frith, holt, weald†, park, chase, greenwood, brake, grove, copse, coppice, bocage, tope, clump of trees, thicket, spinet, spinney, underwood, brushwood, scrub, boscage, bosk, chaparal, motte, arboretum, bush, jungle, prairie, heath, heather, fern, bracken, furze, gorse, whin, grass, turf, pasture, pasturage, sedge, rush, weed, fungus, mushroom, toadstool, lichen, moss, conferva, mold, alfalfa, alfilaria†, banyan, blowth†, floret, petiole, pin grass, timothy, yam, yew, zinnia
   acrospire†, plumule, off-shoot, ramification
   the vegetable organism
-  woods, pumpkin, woodland, raspberry, cucumber, watermelon, kiwi, bittersweet, swede
   seaweed, kelp, wrack, algae
   phyton
   herbist†, herbarist†, herborist†, herbarian†
@@ -37,6 +36,7 @@ Inst:
   cole, banana, lily, ginger, garlic, violet, ivy, herb, iris, vine, mustard, squash, cubeb
   pineapple, rosemary, rue, broccoli, spinach, sesame, medic, evergreen, cactus, hops, clover, ornamental, napa, celery, parsley, asparagus, thistle, cauliflower, tulip, climber, pia, dill, peppermint, angelica, thyme, truffle, aloe, beet, cumin, succulent, fennel, coriander, creeper, primrose, dandelion, cilantro, wort, turmeric, lupin, licorice, oregano, lucerne, buttercup, buckwheat, angelique, clary, wasabi, pansy, blinks, seedling, soya, agave, nettle, cardamom, wildflower, catnip, salvia, plantain, hoya, balsam, anise, phytoplankton, cultivar, collard, morel, chives, chamomile, woodbine, agueweed†, boneset, feverroot†, quinquina†, flow'ret gay†
   herbaceous plant, baby blue-eyes, forget-me-not, earth-ball, touch-me-not, rock plant, money plant, gas plant, bar-room plant, air plant, wild coffee, garden plant, love apple, mad apple, cast-iron plant, silver dollar, garden egg, dead-men's-fingers, golden thread, yellow root, stone-root, stone root, pot plant, butter-flower, tall-grass, silver grass, short-grass, rush-grass, rush grass, love grass, giant star grass, finger grass, bunch grass, blue grass, beach grass, bay grass, sword grass, earth-tongue, drop-seed, morning glory, dead-man's-fingers, white rocket, wall rocket, sea-rocket, mouse ear, garden rocket, golden seal, devil grass, blue stem, blue devil, globe flower, mad-dog weed, heart-leaf, bible leaf, tobacco plant, sheep plant, ladies' tobacco, sea cole
+  woods, pumpkin, woodland, raspberry, cucumber, watermelon, kiwi, bittersweet, swede
 
 F:
   Latin: regnum vegetabile, anima vegetativa, hortus siccus

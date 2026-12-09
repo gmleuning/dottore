@@ -15,7 +15,6 @@ N:
   toy, doll, teddy, teetotum†, gallanty show
   playhouse, catapult, slingshot, trapeze
   water gun, train set, stick horse, yo-yo, sand toy, jumping jack, jungle gym, spinning top, water pistol, sliding board, wendy house, playground slide, rocking horse, pea shooter, squirt gun, tilting board, hula-hoop, pogo stick, doll's house, beach ball, tree house, toy soldier, paper doll, whip top, cork gun, stunt kite, sport kite, rag doll, box kite, peg top, whipping top, humming top, sawdust doll, hand puppet, glove puppet, glove doll
-  toys, teddy bear, puzzle, Lego, playground, babysitter, nanny, daycare, kindergarten, twins, triplets, stroller, pram, buggy, pushchair, nappy, diaper, dummy, pacifier, cot, crib, bib, tantrum, the terrible twos, teething
   puerility
 
 V:
@@ -33,6 +32,9 @@ Adj:
 Adv:
   as a child, in childhood, from infancy, in one's cradle
   childishly
+
+Inst:
+  toys, teddy bear, puzzle, Lego, playground, babysitter, nanny, daycare, kindergarten, twins, triplets, stroller, pram, buggy, pushchair, nappy, diaper, dummy, pacifier, cot, crib, bib, tantrum, the terrible twos, teething
 
 F:
   Latin: infantia, pueritia, puer
