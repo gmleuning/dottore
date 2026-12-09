@@ -7,7 +7,7 @@ HGloss: Diskrete Größe, quantity as a plurality of ones outside one another, w
 N:
   discrete magnitude
   discreteness, discontinuity, separateness, distinctness, granularity, graininess, atomicity, digitality, units, ones, items, members, quanta, grain, particle, bit, quantum, abjunction†, cataclasm†, inconnection†
-  disjunction &c H0303, anacoluthon†, interruption, break, fracture, flaw, fault, crack, cut, gap &c H0228, solution of continuity†, caesura, broken thread, parenthesis, episode, rhapsody, patchwork, intermission, alternation &c H0232, dropping fire, transposal†, anastrophy†, hyperbaton†, anastrophe†, hypallage†, synchysis†, tmesis†
+  disjunction &c H0303, interruption, break, fracture, flaw, fault, crack, cut, gap &c H0228, solution of continuity†, caesura, broken thread, parenthesis, episode, rhapsody, patchwork, intermission, alternation &c H0232, dropping fire
   disconnection, isolation
 
 V:

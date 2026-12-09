@@ -6,11 +6,11 @@ HGloss: The dullness of mind from birth or from disease, a natural deficiency of
 
 N:
   imbecility &c H0455; idiocy, cretinism, mental deficiency, feeble-mindedness, simple-mindedness, stupidity &c H0455, dullness, fatuity, hebetude; epilepsy, falling sickness†, fit, seizure, convulsion, paroxysm; catalepsy &c H0436
-  want of intelligence &c H0646, want of intellect &c H0646, shadowness†, silliness, foolishness, incapacity, vacancy of mind, poverty of intellect, weakness of intellect, clouded perception, poor head, stolidity, dull understanding, meanest capacity, shortsightedness, incompetence &c H0474
+  want of intelligence &c H0646, want of intellect &c H0646, silliness, foolishness, incapacity, vacancy of mind, poverty of intellect, weakness of intellect, clouded perception, poor head, stolidity, dull understanding, meanest capacity, shortsightedness, incompetence &c H0474
   simplicity, puerility, babyhood, dotage, anility†, second childishness, idiotism†
   spasm, throe
   absence of intellect
-  heaviness, infestivity†
+  heaviness
   insensibility, inertness, apathy
   attack, stroke
   fool, idiot, tomfool, wiseacre, simpleton, witling†, dizzard†, donkey, ninny, ninnyhammer†, chowderhead†, chucklehead, dolt, booby, Tom Noddy, looby†, hoddy-doddy, noddy, nonny, noodle, nizy†, owl, goose, goosecap†, gaby, radoteur†, nincompoop, badaud†, zany†, trifler, babbler, pretty fellow, natural, niais†
@@ -18,7 +18,7 @@ N:
   oaf, lout, loon, lown, dullard, doodle, calf, colt, buzzard, block, put, stick, stock, numps†, tony, plowboy, groundling, Tony Lumpkin, pot- wallopper†, slubberdegullion†
   bull head, dunderhead, addlehead†, blockhead, dullhead†, loggerhead, jolthead†, jolterhead†, beetlehead†, beetlebrain, grosshead†, noodlehead, giddyhead†, numbskull, thickskull†, lackbrain†, shallowbrain†, dimwit, halfwit, lackwit†, dunderpate†, lunkhead sawney, gowk, clod, clod-hopper, clod-poll, clot-poll, clot-pate, bull calf, gawk, Gothamite, lummox, rube, men of Boeotia, wise men of Gotham
   sot, jobbernowl†, changeling, mooncalf, gobemouche†
-  dotard†, driveler, old fogey, old woman, crock, crone, grandmother, cotquean†, henhussy†
+  dotard†, driveler, old fogey, old woman, crock, crone, grandmother
   incompetent &c H0455
   greenhorn &c H0710, dunce &c H0646, lubber &c H0474, madman &c H0455
   one who will not set the Thames on fire, one who did not invent gunpowder, no conjuror
@@ -32,9 +32,9 @@ V:
 Adj:
   imbecilic, idiotic, cretinous, feeble-minded, simple, dull-witted, epileptic, convulsive, cataleptic
   unendowed with reason, void of reason, thoughtless, vegetative, moronic [Sarc.], brainless [Sarc.], reasoningless†
-  weak-minded, dull minded, shallow minded, lack- brained, rattle-brained, rattle headed, half witted, lean witted, short witted, dull witted, blunt-witted, shallow-pated†, clod-pated†, addle- pated†, addle-brained, dim-sighted, short-sighted, thick-skulled, weak in the upper story, presbyopic†, monoculous†
+  weak-minded, dull minded, shallow minded, lack- brained, rattle-brained, rattle headed, half witted, lean witted, short witted, dull witted, blunt-witted, shallow-pated†, clod-pated†, addle- pated†, addle-brained, dim-sighted, short-sighted, thick-skulled, weak in the upper story
   fatuous, imbecile, driveling, blatant, babbling, vacant, sottish, bewildered &c H0667
-  dumb, stupid, clueless, dim, thick, dense, slow, dopey, gormless, aphonous†
+  dumb, stupid, clueless, dim, thick, dense, slow, dopey, gormless
 
 Adv:
   fitfully

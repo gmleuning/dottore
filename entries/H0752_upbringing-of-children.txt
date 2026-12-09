@@ -8,7 +8,7 @@ N:
   upbringing of children; child-rearing, education, nurture, discipline, training, schooling
   qualification, preparation, excitation
   instruction, edification, tuition, tutorage, tutelage, direction, guidance, opsimathy†
-  inurement &c H0471, novitiate, semination†
+  inurement &c H0471, novitiate
   misteaching†, misinformaton, misintelligence, misguidance, misdirection, mispersuasion†, misinstruction†, misleading, perversion, false teaching, sophistry &c H0646, college of Laputa, the blind leading the blind
   propaganda, disinformation, agitprop, indoctrination, propagandism†
   teacher, trainer, instructor, institutor, master, director, Corypheus, dry nurse, grinder, crammer, don, governor, bear leader, governess, disciplinarian
@@ -16,7 +16,7 @@ N:
   expositor &c H0662, preceptor, guide, guru, mentor &c H0792, pioneer, missionary, munshi, example &c H0073
   professorship
   learner, scholar, student, pupil, apprentice, prentice†, journeyman, articled clerk, beginner, tyro, amateur, rank amateur, alphabetarian†, alumnus
-  recruit, raw recruit, novice, neophyte, inceptor, catechumen, probationer, seminarian, chela, fellow-commoner, debutant, amoroso
+  recruit, raw recruit, novice, neophyte, inceptor, catechumen, probationer, seminarian, chela, fellow-commoner, debutant
   intern, resident
   schoolboy, fresh, freshman, frosh, junior soph, junior, senior soph†, senior, sophister†, sophomore, questionist†
   undergraduate, graduate student, law student, medical student, pre-med, post-doctoral student, post-doc, matriculated student, part-time student, night student, auditor
@@ -24,7 +24,7 @@ N:
   disciple, follower, apostle, proselyte, fellow-student, condisciple†
   the pedagogical
   tech, prof
-  educator, skipper, preschool, highschool, postgraduate, headmaster, polytechnic, fresher, schoolteacher, demonstrator, undergrad, headmistress, yeshiva
+  educator, preschool, highschool, postgraduate, headmaster, polytechnic, fresher, schoolteacher, demonstrator, undergrad, headmistress, yeshiva
   academy, seminary, grooming, newcomer, newbie, fledgling
   rearing, pedagogy
   propaedeutics†
@@ -41,12 +41,12 @@ V:
   render unintelligible &c H0662, bewilder &c H0667, mystify &c H0662, unteach
   propagandist
   learn, practise
-  study, revise, graduate, enroll, enrol, lecture, homeschool, flunk, fail, pass, inscroll†
+  study, revise, graduate, enroll, enrol, lecture, homeschool, flunk, fail, pass
 
 Adj:
   educational, formative, disciplinary, nurturing, parental
   scholastic, academic, collegiate
-  teaching, taught, doctrinal, disciplinal†, instructive, instructional, didactic, propaedeutic, propaedeutical†, intervolved†
+  teaching, taught, doctrinal, disciplinal†, instructive, instructional, didactic, propaedeutic, propaedeutical†
   unedifying
   professorial
   in leading strings

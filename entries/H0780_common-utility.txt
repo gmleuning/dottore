@@ -24,7 +24,7 @@ N:
 Inst:
   trolley, spaceship, limo, airbus, starship, skateboard, transporter, motorbike, aeroplane, hackney, gurney, glider, airliner, streetcar, hatchback, stagecoach, airship, forklift, tramway, rickshaw, hearse, moped, stanhope, pram, snowmobile, luge, wheelbarrow, flatbed
   passenger vehicle, railroad train, ski lift, mine cage, road roller, ski tow, bumper car, double-decker, wheeled vehicle, cable tramway, aerial tramway, car train, ground-effect machine, space vehicle, mail train, boat train, horse-drawn vehicle, surface lift, chair lift, railway car, railroad car, house trailer, test rocket, step rocket, research rocket, car carrier, test instrument vehicle, covered couch, subway train, welcome wagon, shuttle bus, baby carriage, rope tow, coaster wagon, motor scooter, self-propelled vehicle, ballistic capsule
-  street, road, avenue, lane, alley, intersection, crossroads, highway, freeway, motorway, expressway, bypass, railway, railroad, subway, underground, tube, metro, terminal, ticket, fare, traffic, rush hour, traffic jam, gridlock, parking, car park, parking lot, garage, diesel, petrol, gas, brakes, steering, seatbelt, driving, lift, rideshare, Uber, alameda, decussation, transversion†, trottoir†, carrefour†
+  street, road, avenue, lane, alley, intersection, crossroads, highway, freeway, motorway, expressway, bypass, railway, railroad, subway, underground, tube, metro, terminal, ticket, fare, traffic, rush hour, traffic jam, gridlock, parking, car park, parking lot, garage, diesel, petrol, gas, brakes, steering, seatbelt, driving, lift, rideshare, Uber, alameda, trottoir†, carrefour†
 
 F:
   German: gemeinsame Nutzen, Straßenbau

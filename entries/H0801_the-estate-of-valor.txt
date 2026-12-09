@@ -6,7 +6,7 @@ HGloss: The military estate, the estate of valour, whose virtue is courage.
 
 N:
   the estate of valour; the military, the army, the soldiery, the warrior class, standing army, military estate, officers, knights, valour, bravery, courage
-  armed force, troops, soldiery, military forces, sabaoth, regulars, the line, troops of the line, militia, yeomanry, volunteers, trainband, fencible, auxiliary, bersagliere†, garde-nationale, minuteman, auxiliary forces, reserve forces, reserves, national guard, gendarme, beefeater, guards, guardsman, yeomen of the guard, life guards, household troops, sbirro†, alguazil†, kavass†, lictor, bedel
+  armed force, troops, soldiery, military forces, sabaoth, regulars, the line, troops of the line, militia, yeomanry, volunteers, trainband, fencible, auxiliary, bersagliere†, garde-nationale, minuteman, auxiliary forces, reserve forces, reserves, national guard, gendarme, beefeater, guards, guardsman, yeomen of the guard, life guards, household troops, sbirro†, alguazil†, kavass†, lictor
   valor, resoluteness, boldness, spirit, daring, gallantry, intrepidity, contempt of danger, defiance of danger, derring-do, audacity, rashness &c H0677, dash, defiance &c H0520, confidence, self-reliance
   prize fighter, pugilist, boxer, bruiser, the fancy, gladiator, athlete, wrestler, fighting-cock, game-cock, warrior, soldier, fighting man, Amazon, man at arms, armigerent†, campaigner, veteran, swordsman, sabreur†, redcoat, military man, Rajput
   arms, weapon, deadly weapon, armament, armaments, armature, panoply, stand of arms, armor &c H0800, armory &c H0763
@@ -14,17 +14,17 @@ N:
   explosive, gunpowder, guncotton, mercury fulminate, picrates, pentaerythritol tetranitrate, PETN
   high explosive, trinitrotoluene, TNT, dynamite, melinite†, cordite, lyddite, plastic explosive, plastique, pyroxyline†
   sword, saber, broadsword, cutlass, falchion, scimitar, cimeter†, brand, whinyard†, bilbo, glaive, glave, rapier, skean, Toledo, Ferrara, tuck, claymore, adaga†, baselard†, Lochaber ax, skean dhu, creese†, kris, dagger, dirk, poniard, stiletto, stylet, dudgeon, bayonet, sword-bayonet, sword-stick, side arms, foil, blade, steel, ax, bill, pole-ax, battle-ax, gisarme†, halberd, partisan, tomahawk, bowie knife, ataghan†, attaghan†, yataghan†, yatacban†, assagai, assegai, good sword, trusty sword, naked sword, cold steel
-  club, mace, truncheon, staff, bludgeon, cudgel, life preserver, shillelah, sprig, hand staff, quarter staff, bat, cane, stick, knuckle duster, billy, blackjack, sandbag, waddy, staddle†, bourdon, cowlstaff†, lathi, mahlstick†, fasces
+  club, mace, truncheon, staff, bludgeon, cudgel, life preserver, shillelah, sprig, hand staff, quarter staff, bat, cane, stick, knuckle duster, billy, blackjack, sandbag, waddy, bourdon, lathi, fasces
   gun, firearms, artillery, ordnance, siege train, battering train, park, battery, cannon, gun of position, heavy gun, mortar, howitzer, carronade, culverin, basilisk, falconet, jingal†, swivel, pederero†, petard, torpedo, infernal machine, smooth bore, rifled cannon, Armstrong gun, Lancaster gun, Paixhan gun, Whitworth gun, Parrott gun, Krupp gun, Gatling gun, Maxim gun, machine gun, pompom, ten pounder
-  small arms, musket, musketry, firelock†, rifle, fusil, caliver, carbine, blunderbuss, musketoon, Brown Bess, matchlock, harquebuss†, arquebus, haguebut†, pistol, postolet†, petronel†, small bore, breach-loader, muzzle-loader, revolver, repeater, Minis rifle, Enfield rifle, Flobert rifle, Westley Richards rifle, Snider rifle, Martini-Henry rifle, Lee-Metford rifle, Lee-Enfield rifle, Mauser rifle, magazine rifle, needle gun, chassepot, wind gun, air gun, automatic gun, automatic pistol, escopet†, escopette†, gunflint, gun- lock, hackbut†, shooting iron, six-shooter, shotgun, Uzzi, assault rifle, Kalashnikov, toxophilite†
+  small arms, musket, musketry, firelock†, rifle, fusil, caliver, carbine, blunderbuss, musketoon, Brown Bess, matchlock, harquebuss†, arquebus, haguebut†, pistol, postolet†, petronel†, small bore, breach-loader, muzzle-loader, revolver, repeater, Minis rifle, Enfield rifle, Flobert rifle, Westley Richards rifle, Snider rifle, Martini-Henry rifle, Lee-Metford rifle, Lee-Enfield rifle, Mauser rifle, magazine rifle, needle gun, chassepot, wind gun, air gun, automatic gun, automatic pistol, escopet†, escopette†, gunflint, gun- lock, hackbut†, shooting iron, six-shooter, shotgun, Uzzi, assault rifle, Kalashnikov
   bow, crossbow, balister†, catapult, sling, battering ram &c H0242, gunnery, ballistics &c H0238
-  missile, bolt, projectile, shot, ball, grape, grape shot, canister shot, bar shot, cannon shot, langrel shot†, langrage shot†, round shot, chain shot, balista, ballista, slung shot, trebucbet†, trebucket†, bullet, slug, stone, brickbat, grenade, shell, bomb, carcass, rocket, congreve, congreve rocket, shrapnel, levin bolt†, levin brand†, thunderbolt, locofoco†, linstock†
+  missile, bolt, projectile, shot, ball, grape, grape shot, canister shot, bar shot, cannon shot, langrel shot†, langrage shot†, round shot, chain shot, balista, ballista, slung shot, trebucbet†, trebucket†, bullet, slug, stone, brickbat, grenade, shell, bomb, carcass, rocket, congreve, congreve rocket, shrapnel, levin bolt†, levin brand†, thunderbolt, linstock†
   pike, lance, spear, spontoon†, javelin, dart, jereed†, jerid†, arrow, reed, shaft, boomerang, harpoon, gaff, eelspear†, oxgoad†, weet-weet†, wommerah†, cattle prod, chemical mace
-  cowardice, pusillanimity, cowardliness, timidity, effeminacy, feminality†
+  cowardice, pusillanimity, cowardliness, timidity, effeminacy
   poltroonery, baseness, dastardness†, dastardy†, abject fear, Dutch courage, fear &c H0672, white feather, faint heart, cold feet
   coward, poltroon, sneak, recreant, shy cock, dunghill cock, coistril†, milksop, white liver, lily liver, nidget†, one that cannot say 'boo' to a goose, Bob Acres
   alarmist, terrorist, pessimist, runagate &c H0676
-  captain, marshall, sergeant, admiral, squadron, nightclub, ammo, trooper, cabaret, arming, canister, sabre, equipping, navarch†
+  captain, marshall, sergeant, admiral, squadron, ammo, trooper, arming, canister, sabre, equipping, navarch†
   cavalry, sniper, marine, commando, special forces, paratrooper, defender, defence, defense, the navy, the air force, recruit, cadet
   recruiting-sergeant
 
@@ -41,7 +41,6 @@ V:
 Adj:
   valorous, brave, courageous, martial, soldierly &c H0800, military, chivalrous
   valiant, gallant, intrepid, spirited, spiritful†, high-spirited, high-mettled†, mettlesome, plucky, manly, manful, resolute, stout, stout-hearted, iron-hearted, lion-hearted, heart of oak, Penthesilean, chafing
-  startlish†
   unpacific†, unpeaceful†, belligerent, combative, armigerous†, bellicose, warlike, militant, soldier-like
   enterprising, adventurous, venturous, venturesome, dashing, heroic
   strategical, internecine
@@ -51,7 +50,7 @@ Adj:
   in face a lion but in heart a deer
   unmanned, frightened &c H0672
   Int, every man for himself! [Fr.Tr.], devil take the hindmost
-  strategic, bold, unsure, feisty
+  strategic, bold, feisty
   tactical, armed, defensive, offensive
   fortified, entrenched, garrisoned, defended, impregnable, imperdible†
 
@@ -69,7 +68,7 @@ Slang:
 
 Inst:
   officer, division, enemy, squad, commander, colonel, corps, patrol, infantry, regiment, brigade, battalion, armour, troop, firearm, aide, battalia†, sotnia†, levy
-  kylie, vanguard, platoon, orderly, commodore, fodder, handgun, knuckles, brigadier, trident, ensign, commandant, machete, adjutant, hatchet, quartermaster, bombardier, cannonball, lancer, gat, sarin, mujahideen, dragoon, flamethrower, halberdier, cockarouse†, werowance†
+  kylie, vanguard, platoon, orderly, commodore, fodder, handgun, knuckles, brigadier, trident, ensign, commandant, machete, adjutant, hatchet, quartermaster, bombardier, cannonball, lancer, gat, sarin, mujahideen, dragoon, flamethrower, halberdier
   military group, military force, military officer, military unit, weapon system, point person, army officer, army unit, air unit, fire ship, executive officer, light arm, task force, tank driver, foot soldier, trip wire, desk officer, inspector general, warrant officer, naval unit, naval officer, pole weapon, military advisor, commissioned officer, military adviser, commanding officer, cavalry soldier, enlisted officer, aide-de-camp, standard-bearer, color bearer, stun gun, stun baton, cannon fodder, brass knuckles, point man, air group, point woman, staff officer, line officer, set gun, minute gun, gas gun, battle group, spring gun, air division, supply officer, throw stick, small-arm, home guard, aircraft officer, nuclear weapon, chemical weapon, wing commander, throwing stick, Tommy Atkins, sepoy, pikeman, carabineer†, yager, fusileer†, marechal, seraskier†, hetman, jemidar†, dizdar†, naik
 
 F:

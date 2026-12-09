@@ -44,3 +44,462 @@ H0801	N	drop	banger | fresh fish		a sausage; a recruit in slang
 H0964	N	drop	bed | chair | desk | cabinet | settle | couch | sofa | console | wheelchair | cab | grill | locker | men's | furniture | toilet | cockpit | mantleshelf | teapoy | stool | cradle | pew | dresser | armchair | bookcase | chaise | confessional | repertorium | baby bed | wall unit | wash-hand stand		furniture and vehicles, not buildings
 H1062	N	drop	religious song | folk song | gospel singing | folk ballad | scat singing | musical drama | rock opera | grand opera | comic opera | rap music		music with a text: the opposite of music alone
 H1145	N	drop	skin flick | rodeo rider | corner man		not theatre
+# Whole-project wrong-sense pass (December 2026): every word not found in Roget 1911 read by hand, entry by entry
+H0006	N	drop	Cluricaune | dwerger | ouphe | pigwidgeon | nixie		fairies and a water sprite, not nothing
+H0029	N	drop	jailbreak		a prison escape
+H0047	Adj	drop	flabelliform | rhipidate | oedematous | enchymatous | tumefacient | tumefying		fan-shaped; medical swelling
+H0048	Adj	drop	brevipennate		short-winged
+H0052	N	drop	anacoluthon | transposal | anastrophy | hyperbaton | anastrophe | hypallage | synchysis | tmesis		figures of word order, not discrete magnitude
+H0053	N	drop	shortcut		a short route
+H0055	N	drop	ritornello | Atlantis | Arabian nights | figuring | bourdon | morceau | inunction | graphometer		music, legend, anointing, an instrument
+H0055	Adj	drop	duodenal		of the duodenum
+H0058	Adv	drop	nathless		'nevertheless'
+H0060	N	drop	anaphrodisia | dignification | hydrophthalmus		sexual, honour, an eye disease
+H0060	V	drop	sluggardize | fiscalize | outvie		idling, taxing, rivalry
+H0069	N	drop	easing		no sense of measure
+H0076	N	drop	ankylosis		a stiff joint
+H0079	N	drop	matrimony		marriage
+H0082	N	drop	rigadoon | saraband | dancing | catadupe		dances; a waterfall
+H0083	N	drop	epact		a calendar term
+H0098	Adj	drop	isobath | isobathic		lines of equal depth
+H0101	Adj	drop	cymophanous		opalescent
+H0101	N	drop	apograph		a copy
+H0104	N	drop	caudex crib | glossology | terminology orismology		garbled; terminology, not ground
+H0107	Adj	drop	peeled		stripped of skin
+H0107	N	drop	pabulum		food
+H0108	N	drop	wafture		a waving
+H0027	N	drop	knag		a knot in wood
+H0031	Adj	drop	transmarine | transpontine		across the sea, across a bridge
+H0042	N	drop	humectation | balneation | aspersion | respersion | affusion | spargefaction		wetting and bathing
+H0112	N	drop	bellyful | brimmer		a surfeit; a full glass
+H0112	Adj	drop	comforting		consoling
+H0117	N	drop	bassetting		a geological outcrop
+H0123	Adj	drop	infundibular | tubulous | tubulated | tubate		funnel- and tube-shaped
+H0124	V	drop	resperse | circumfuse | overthwart		sprinkling; crossing
+H0127	Adj	drop	biparous | biduous | diphyletic | dispermic | unijugate | conduplicate | binate		biological and botanical 'two'
+H0130	Adv	drop	a outrance		to the bitter end
+H0131	N	drop	jiva		the soul
+H0131	Adj	drop	unfeared | undreaded		fear, not power
+H0132	N	drop	orchiotomy		castration
+H0147	Adj	drop	digenetic | heterogenetic | xenogenetic | ectogenous | gamic | haematobious		biological generation
+H0158	Adj	drop	reigning		ruling
+H0161	N	drop	garbage | scraps		refuse
+H0173	Adj	drop	outtasight		excellent
+H0175	Adj	drop	steganographic		hidden writing
+H0196	N	drop	slattern | slut (libertine) H0412		untidy or loose women
+H0197	N	drop	latchet		a shoe strap
+H0201	N	drop	Amberlite | cauterizer | apozem | moxa | catheretic		a brand; medical cauteries and a decoction
+H0205	Adj	drop	protruding		sticking out
+H0205	Adv	drop	with withers unwrung		unconcerned
+H0206	N	drop	garth | soke | recapper | tenpenny | votograph | drugget | hygiastics | hygiantics		land and jurisdiction; a rug; hygiene; garbled
+H0206	Adv	drop	airwind | abovestairs		no sense of means
+H0206	Inst	drop	testaceology | elytron | elytrum | drawee | sheaf | bunk | storage ring | magnetic bottle | rollingstone		shell study, beetle wings, a payer, physics devices
+H0207	Adj	drop	featly | damnatory | undefeated		skilful; condemning; the opposite
+H0222	N	drop	adytum prefiguration		garbled
+H0224	N	drop	heelpiece | piste | dissyllable		a shoe part; a ski run; a word
+H0228	N	drop	dustman | fulgurite | thundertube | eagre | hygre | backside scut | overweight | micrography		'bore' as a tidal wave; lightning tubes; garbled
+H0228	Adj	drop	retrousse | portative | latifoliate | latifolous | macrocolous | wiredrawn | exceptious		a nose; broad-leaved; drawn thin; captious
+H0228	V	drop	connaturalize | jugulate | displume | inspissate		no sense of space
+H0230	N	drop	talipes | batophobia | bathometer | tabouret		club foot; fear of heights; a stool
+H0230	V	drop	have no correlation | emphasise		statistics; stress
+H0231	N	drop	eschar | slicing		a scab
+H0231	V	drop	disfurnish | uncoif | down under | double down		stripping; Australia; a gamble
+H0231	Adj	drop	fleckered | brinded | graphitic		spotted
+H0232	N	drop	cashbook | petty cashbook | marigraph | pneumatograph | stethograph | afterburden		account books; recording gauges; the placenta
+H0232	Adj	drop	deckle- edged | reptatorial		paper edges; creeping
+H0232	Inst	drop	none | Nissan | decenniumm lustrum | Pus | Normandy landings		no time word; a carmaker; garbled
+H0235	Adj	drop	obsoleteformer | unblest		garbled
+H0237	N	drop	fontanel | transforation		a baby's skull; boring
+H0237	V	drop	disendow | deoppilate		no sense of place
+H0238	N	drop	snakestone | juggernaut		a fossil; a vehicle of destruction
+H0238	V	drop	tailgate | kip down | bed down | hot-dog | shoot down | back down | go under | fisk		sleep, show off, defeat, criticize
+H0238	Adj	drop	quasative | amoebean		alternating verse
+H0240	N	drop	multure		a miller's fee
+H0240	V	drop	grindset one's teeth on edge | mundify		garbled; cleanse
+H0241	N	drop	for bearance | statuvolence heaviness		garbled
+H0241	Adj	drop	relaxing		restful
+H0243	N	drop	pony tail | terret | lapidation		hair, harness ring, stoning
+H0243	V	drop	laniate | spin like a teetotum | disturb | misarrange | deorganize		tearing, spinning, disorder
+H0243	Adj	drop	stalked		
+H0244	N	drop	metage		official weighing
+H0251	N	drop	sciolism | infestivity | noctivagation | baldachino | baldaquin | cullender | cribble		shallow learning; a canopy; strainers
+H0251	V	drop	undeceive		disabuse
+H0251	Adj	drop	tide | stammell blood red | noctivagant | noctivagous		night-wandering
+H0254	N	drop	Aldebaran | anthelion | sun dog		a star; halo phenomena
+H0257	N	drop	formication | flight attendant		a skin sensation; cabin crew
+H0259	N	drop	code violation | citation		legal notices
+H0260	V	drop	begrease | beslime | faddle fribble		smearing; garbled
+H0260	Adj	drop	sultry		hot and humid
+H0262	N	drop	barm		yeast froth
+H0262	Inst	drop	clemency | dissilience | displosion		mercy; bursting
+H0264	Adj	drop	with alligned with		garbled
+H0267	N	drop	macilency | marcor		leanness
+H0267	Adj	drop	scandent | craichy		climbing
+H0269	N	drop	irreligion | indevotion | fluttering		unbelief
+H0269	V	drop	inerclude | misbecome		garbled; unbefit
+H0270	Adj	drop	pukka		genuine
+H0272	N	drop	torvity | larigo | capsheaf | trigon | oxygon | koniology | sticker		sternness; triangles; dust science
+H0272	Adj	drop	dighted | tumous | lentiform | selliform | subclavate | torose | ventricose | verrucose | insulse | leafy | well-wooded | anguilliform | taeniate | taeniform | taenioid | decorated | crispy | hilly		swollen and other shapes; insipid; wooded
+H0273	N	drop	Buna- S. want of elasticity		garbled
+H0273	Adj	drop	aluminous		of alum
+H0274	N	drop	goneness | cacoepy | orthoepy | vendue | altercation		pronunciation; an auction; a quarrel
+H0274	V	drop	mump		
+H0274	Adj	drop	uncomplaisant | sternutative | unbeseeming | unpresentable | unspoken		manners; sneezing; the opposite
+H0275	V	drop	hob and nob | give | horripilate | refocillate		drinking together; goosebumps; reviving
+H0277	N	drop	lines tournure | formatting		garbled; computing
+H0277	V	drop	unrip		
+H0278	V	drop	hough | surbate		hamstring; foot-sore
+H0278	Adj	drop	baccate		berry-like
+H0278	N	drop	evection		a lunar term
+H0279	N	drop	handpost | fingerpost | balize		signposts
+H0280	N	drop	grille | rivulation | curing		
+H0283	Adj	drop	uliginous | tremellose | muggy | snuffy		swampy; humid
+H0284	Adj	drop	sloping		
+H0285	N	drop	April showers | conciliatrix | procuress | wittol | pani		a pimp, a cuckold; no colour
+H0285	Adj	drop	uncommenced | aplanatic | sapromyiophyllous | pukka | grewsome		a lens term; garbled
+H0286	N	drop	abdominoscope | polemoscope		medical and military scopes
+H0287	N	drop	unacquaintance		ignorance
+H0287	Adj	drop	unphilosophical | simious | seemless | blockish		apelike; stupid
+H0293	N	drop	dedecoration | aperient | benolin		disgrace; a laxative
+H0293	Adj	drop	lentiginous | impetiginous		freckled; a skin disease
+H0294	N	drop	heartburning | turmeric		resentment
+H0294	V	drop	kyanize		wood preserving
+H0294	Adj	drop	fingle-fangle | (5) Sound (i) SOUND IN GENERAL		a trifle; a stray heading
+H0296	N	drop	lasciviency | mineral | mineral rock | mineral crystal | cerement | engobe | collyrium | eyewater | arquebusade | pepastic | sinapism		lewdness; a shroud; eye lotions and plasters
+H0297	N	drop	matrimony		marriage
+H0297	V	drop	exulcerate | empoison		ulcerate; poison
+H0300	N	drop	adiathermancy | chloride of sodium | laundry | washhouse | dhobi | washerman | stockpile		salt; washing
+H0300	Adj	drop	sudorific		sweat-inducing
+H0303	Adj	drop	breachy		fence-breaking cattle
+H0307	Adj	drop	isothermal | isothermic | isotheral		temperature lines
+H0309	N	drop	gasometer | sordes | argol | (of air) flowmeter | pantile | pentile		filth, tartar, roof tiles
+H0313	V	drop	slake		quench
+H0315	Adj	drop	syncretistic		merging beliefs
+H0316	N	drop	magistery		an alchemical precipitate
+H0317	Adj	drop	periculous		dangerous
+H0319	N	drop	deosculation | tierce | triennium | trigon | trionym | triplopia | triseme | triskele | trisula		stray 'tri-' words, not boats
+H0321	N	drop	romona | turbary		
+H0321	Inst	drop	achar | fitchet | fitchew | fourmart		a pickle; polecats
+H0332	N	drop	samba | belvedere | sal ammoniac | dahl		a dance; a building; a salt; lentils
+H0333	N	drop	sprit		a spar
+H0337	N	drop	tearing		
+H0338	Adj	drop	null and void | of no effect | gainless		legal and financial
+H0339	Adj	drop	inhumane		cruel
+H0341	N	drop	callaesthetics		
+H0342	N	drop	athlete's heart		
+H0343	N	drop	glume		a grass husk
+H0343	Adj	drop	cheeky		impudent
+H0344	N	drop	ratlings | Antaeus | Atlantes | ichnography | scotograph | sciagraph | heliogram | madstone | mascotte | Aum | sudarium | fylfot | gammadion | crassamentum | legumin | whitleather | arrastra | gaselier | electrolier | girandole		'atlas' and 'sconce' read as other things; rope, chandeliers, a mill
+H0347	Adj	drop	blowed		
+H0348	Adj	drop	chopped | sliced		'cut' as kitchen work
+H0350	N	drop	punkah | airhole | breathinghole | ventiduct | jhilmil | London fog		'bellows' as a fan or vent; a smog
+H0351	N	drop	xantho- cyanopia		colour blindness
+H0352	N	drop	dissepiment		a botanical partition
+H0352	V	drop	interpel		
+H0353	N	drop	keddah | bowels of compassion		an elephant trap
+H0357	N	drop	foreland | laterality | conoid | ruff		a headland; a collar
+H0357	Inst	drop	sprit | handspike | gavelock		'jemmy' as a crowbar; spars
+H0359	V	drop	make two bites of a cherry		
+H0359	Adj	drop	untreasured		
+H0365	N	drop	educt		
+H0366	N	drop	introception		
+H0367	N	drop	v.. gormandize		garbled
+H0367	Adj	drop	alexipharmic | alexiteric		antidotes
+H0367	Inst	drop	rack | mix | potion | herbal | dieting		not foods
+H0370	N	drop	lustration | pauciloquy		a purification rite; speaking little
+H0370	V	drop	unpeople | dispeople		depopulate
+H0370	Adj	drop	inconversable | allopathic | heteropathic | antiluetic | chalybeate | roborant | riggish		medical schools and tonics; wanton
+H0371	N	drop	Augean stable		
+H0373	N	drop	rascallion | cullion | kern | drole | ronian | Arcades ambo		'cur' as a rogue
+H0373	Inst	drop	staddle | blinkard		a support; a dullard
+H0374	N	drop	wiggle		
+H0383	N	drop	harridan | Aesop | satyr		not apes
+H0386	N	drop	chickaree | clavis | terceron | quarteron | quinteron | griffo | zambo | cafuzo | fustee | fustie | mestee | opinionist | opinionatist | opiniator		a squirrel; 'mule' as mixed descent and as stubbornness
+H0387	N	drop	xenogenesis1 | libertinish		garbled; an adjective
+H0387	Adj	drop	hotbrained | tricksy | humorsome		
+H0388	V	drop	run to waste swale | sweal		
+H0388	Adj	drop	improsperous		
+H0389	N	drop	ganja | Toxline (online) | autism | scrutiny | indagation | perquisition | perscrutation | pervestigation		a database; a condition, not a disease; 'search' words
+H0389	Adj	drop	reckless | autistic | immune		
+H0389	Inst	drop	kink | knarl | errhine | sternutatory		a knot; snuffs
+H0393	N	drop	Euphrosyne | dispensatory | acoustic | flooding | St. Anthony's fire | eudiometer		a Grace; a book; a disease; a gas gauge
+H0393	V	drop	finedraw		fine sewing
+H0393	Adj	drop	neurotic | obstruent | impeditive | impedient | intercipient | antiorgastic | anaphrodisiac		obstructing, not healing
+H0393	Inst	drop	bronzer | cowkeeper | apiarian		cosmetics; herdsmen and beekeepers
+H0394	N	drop	heeltap | cheesepairings | orts | spindleshanks | footmark		'remains' as leftovers
+H0394	V	drop	go to the wall		fail
+H0397	N	drop	humanitarian		
+H0399	Adj	drop	haematobious		
+H0401	N	drop	pererration | opinator		wandering; opinionated
+H0401	V	drop	welch		to renege, not Welsh
+H0402	N	drop	reclination | decumbence | decumbency | discumbency		lying down
+H0402	Adj	drop	pathoscopic		
+H0405	Adv	drop	a tort et a travers		
+H0406	N	drop	metaplasm		a grammatical term
+H0408	N	drop	dildo | sex toy | adult toy | cock ring | tension ring | erection ring		'toy' read as sex toy
+H0409	N	drop	pucelage | trull		virginity; a prostitute
+H0411	N	drop	highflier | lamia		a monster
+H0412	N	drop	nis | kobold | agamist		goblins; an opponent of marriage
+H0412	V	drop	hob and nob		
+H0412	Adj	drop	hegemonical | attollent		
+H0418	N	drop	covercle		a lid
+H0419	N	drop	thaumatrope | eriometer | actinometer | lucimeter | abdominoscopy | chromatrope		toys and instruments
+H0424	N	drop	remigration		
+H0424	V	drop	appetize		
+H0424	Adj	drop	homoeopathic		
+H0425	N	drop	ferity | immanity | detriment		savagery
+H0425	Adj	drop	Special Sensation (1) Touch		a stray heading
+H0426	V	drop	twire		
+H0428	V	drop	look askant | askant askance | nictate		looking sideways; winking
+H0428	Adj	drop	delitescent | fimetarious | fimicolous | unsessile | infrangible | furcular | kimbo | geniculated | hypped | hyppish | leuco-		dung-dwelling; shapes; garbled
+H0439	Adj	drop	cured | healed		'recovery' as cure
+H0451	N	drop	Foxy Quiller		
+H0451	Adj	drop	inofficious | fascinating | riveting | unenjoyed		
+H0451	Inst	drop	harassment | favour | byssa		
+H0454	N	drop	dilection		love, the opposite
+H0455	Adj	drop	bewilderedmad as a March hare | circumrotatory | trochilic | vorticose | buffle headed | grossheaded | inhuman		whirling, not giddy-mad; stupidity; garbled
+H0457	N	drop	shadowness | infestivity | cotquean | henhussy		garbled; joylessness; men who meddle in housework
+H0457	Adj	drop	presbyopic | monoculous | aphonous		eyesight; voiceless 'dumb'
+H0458	Adj	drop	rantipole		
+H0459	N	drop	babu English		
+H0460	N	drop	sesquipedality | blah		long words
+H0462	N	drop	incivism | demonophobia | gynephobia | negrophobia | woman hater | misogynist | misogamist		misanthropy and phobias
+H0462	Adj	drop	dumfoundered		
+H0471	N	drop	workflow | life hack		
+H0471	V	drop	abnormalize		
+H0471	Adj	drop	licensed | adespotic		
+H0471	Adv	drop	newly | freshly		
+H0472	N	drop	anaphrodisia | anorexy | hemiplegia		
+H0472	Adj	drop	innavigable		
+H0473	N	drop	couch potato | slacker | shirker | layabout | anaphrodisiac | antaphrodisiac | passion-queller		laziness; drugs
+H0473	Adj	drop	unpretending | unboastful | lazy | idle | slack | workshy | bone idle		modesty; laziness
+H0474	N	drop	petticoat government | gynarchy | gynocracy | gynaeocracy | disencumbrance | deoppilation | mudlark		misrule by women; clearing
+H0474	Adj	drop	usucapient | suasible		
+H0478	N	drop	astrology		
+H0478	Adj	drop	gratulatory		
+H0479	N	drop	telegraphy | steganography | redition		
+H0479	V	drop	librate | wamble | wabble		oscillation
+H0481	N	drop	astral body | astral plane		
+H0481	Adj	drop	pneumatoscopic		
+H0509	N	drop	sapphism | Alsatia		
+H0515	V	drop	put to task		
+H0520	N	drop	horse racing | heat | steeple chase | handicap | regatta | field day | Derby day | turf | sporting | bullfight | tauromachy | gymkhana | boat race | torpids | Bairam | wayz-goos		sports, not a struggle to the death
+H0520	Adj	drop	oscitant		yawning
+H0521	Adj	drop	strait- laced		
+H0522	N	drop	verticity | dionaea | Venus's flytrap | flytrap		
+H0527	N	drop	sizar		a student
+H0528	N	drop	sizar		
+H0528	Adj	drop	palestric		
+H0531	N	drop	Quakerism		
+H0532	Adj	drop	astounding		
+H0533	N	drop	impanation | subpanation | juramentado | pilgarlic		eucharistic doctrine; a Moro fighter
+H0535	N	drop	disestimation		
+H0535	Adj	drop	homiletical | unbewailed | unpitied		
+H0537	N	drop	champain | point champain | friend in needcomrade | propugn		a heraldic mark; garbled
+H0537	V	drop	dispeople | unpeople		
+H0537	Adj	drop	struck | matured		
+H0544	N	drop	(imbecility) 499 (folly) 501 moron | asshole | criminologist		garbled; insults
+H0554	N	drop	cark | sortilege | pilot engine | adventurer | dicer		worry; divination; gambler
+H0557	N	drop	oneirology acception		garbled
+H0568	N	drop	premices premises		garbled
+H0579	V	drop	embowel | disbowel		disembowelling
+H0579	Adj	drop	necroscopic		autopsy
+H0595	N	drop	township		
+H0595	Adj	drop	fast | canty | jimp		cheerful; slender
+H0603	N	drop	fanfaronade | braggardism | jactitation | jactancy		boasting
+H0603	Slang	drop	beat | dead beat | sucker | mumper		beggars and dupes
+H0604	Adj	drop	minacious | comminatory		threatening
+H0605	N	drop	atomy | sempstress | agapemone		
+H0608	Adj	drop	restringent		astringent
+H0609	N	drop	limitarian | ubiquitarian		Christian sects
+H0615	N	drop	logan | loggan | vibroscope		rocking stone
+H0624	N	drop	hatchment		funeral escutcheon
+H0628	N	drop	yule candle		
+H0632	N	drop	ambo | fantoccini | trusting place | castrametation | casemate | casern | semi | bolivia		pulpit; puppets; fortifications; garbled
+H0632	Adj	drop	curled		
+H0632	Inst	drop	basophobia | phthisozoics | auction		
+H0634	Adj	drop	heliophagous		
+H0636	N	drop	kill | cleanup		
+H0646	N	drop	refinementhead | catopsis		garbled; keen sight
+H0646	V	drop	paralogize		
+H0649	Adj	drop	jacent | recubant | unworshiped | unenvied | unsaluted | uninvented		lying down; neglect of other kinds
+H0649	Adv	drop	anyway | anyways		
+H0662	N	drop	oneirocritic | (Edipus, oracle) | cresset | (news) 532 reporter | mouchard | discommodity | rouleau | pigmy | pigwidgeon | countercheck | countermark | dib | tessera | parvitude | parvity | Hop-o'-my-thumb | dapperling		dream-reader; torch; spy; smallness; tokens
+H0662	Adj	drop	cadastral | inconcealable		
+H0662	Adv	drop	into the realms supersensible		
+H0662	Inst	drop	hukm | above | lineup | arranging | empowerment | giro		
+H0663	Adj	drop	denotable		
+H0664	N	drop	betacism | myatism | nunnation | pasigraphie | pasigraphy | fatihah		faults of pronunciation; universal writing
+H0666	N	drop	lynx | Argus | trojan		
+H0667	N	drop	exploitation | scire facias		
+H0667	V	drop	beat up one's quarters		
+H0669	N	drop	venditation		boasting
+H0669	Adj	drop	unwished		
+H0672	N	drop	attractability | tantalization | utopist | unthankfulness		
+H0672	Adj	drop	inaffable | unenvied		unsociable
+H0672	Adv	drop	where am I. from the heart | superbly		garbled
+H0676	N	drop	novation | gymnosophist		
+H0677	N	drop	cahotage | carphology | floccillation | tilmus | stereognosis		jolting; picking at bedclothes; touch
+H0677	Adj	drop	intransmutable | incommutable | irresoluble | reverseless		
+H0679	N	drop	diuturnity | titbit | anything | anything whatever | anything at all		
+H0679	V	drop	chaser-balancer | blow hot and coldshuffle | balbutiate | balbucinate		garbled; stammering
+H0679	Adj	drop	dogsick | unsurmountable | seemless		
+H0679	Adv	drop	kinda		
+H0681	Adj	drop	gratis | feodal		
+H0683	V	drop	lay under contribution		
+H0684	N	drop	doxy | landsman		a mistress; a landlubber
+H0686	N	drop	stupration | cuckoldom | advoutry		sexual 'abuse' and adultery
+H0686	V	drop	dehort | put to task		
+H0686	Adj	drop	unnurtured		
+H0687	V	drop	redo | rework		
+H0689	V	drop	mendicate | mump		begging
+H0689	Adj	drop	precatory | obsecratory | unbesought		
+H0693	N	drop	immolation | saviour		
+H0698	V	drop	outvie		
+H0699	N	drop	beloved | dearest | deadhead		'dear' as loved
+H0699	Adj	drop	loved		
+H0699	Adv	drop	affectionately		
+H0702	Adj	drop	extraregarding | exomorphic | unthanked		
+H0703	N	drop	remigration		
+H0704	N	drop	godchild | godfather | godmother		'sponsor' at a baptism
+H0704	V	drop	let | sett | grant a lease | take a lease | hold a lease		leasing, not pledging
+H0710	N	drop	saggittary | merfolk | sacrilegist | caricatura | daubing | bad likeness | sign painting | scratch | anamorphosis | lampoon | take-off | misproportion | clone		bad likenesses in art
+H0710	Adj	drop	catchy		
+H0712	N	drop	malison | maranatha		curses
+H0712	V	drop	dissuade | dehort		
+H0713	N	drop	bad break! | repressionist | falcon | hawk | blackquarter | recrement | petty | stealth		birds; a cattle disease; dross
+H0713	Adj	drop	cheesy		
+H0713	Inst	drop	coemption | iccusion | Gothicism		
+H0717	N	drop	cauf | abductee | mecate | inkle | cestus | legadero | oxreim | lassoo | cavesson | locking | mancipation		ropes and halters
+H0720	Adj	drop	incogitable		
+H0725	N	drop	insuavity | uncourteousness | inurbanity | incivility displacency		rudeness
+H0725	Adj	drop	well-off		
+H0730	N	drop	abord		
+H0731	N	drop	white man | ugly duckling		
+H0732	N	drop	enphagy | dophagy | exophagy | brusquerie | precisian | accipitres | raptorials | raptors | gyrfalcon | gerfalcon | Aspasia | lorette | cocotte | grisette | teratism | bizarrerie | crosspatch		birds of prey; courtesans; oddity
+H0732	Adj	drop	uncourteous | uncourtly | catheretic | Achillean | irritating | bleak | pesky | niveous | humorsome		
+H0734	Adj	drop	overwise		
+H0736	Adj	drop	spleenless		
+H0740	N	drop	bagnio | bawdyhouse | lupanar | bordel | spahee | spahi | popping | pascal		brothels; soldiers
+H0740	Inst	drop	quad | settlement heeltap | drossiness		
+H0741	N	drop	inhospitality | dissociability		
+H0745	Adj	drop	meek | unoffended		
+H0746	Slang	drop	motherfucker | mother-fucker | mofo | muthafucka | sisterfucker | motherfucking		insults, not incest
+H0750	N	drop	obtestation		
+H0752	N	drop	semination | amoroso | skipper		
+H0752	V	drop	inscroll		
+H0752	Adj	drop	intervolved		
+H0753	N	drop	widowhood | viduity | weeds		
+H0753	V	drop	wear the horns		cuckoldry
+H0757	N	drop	reenforcements | droil | housework		
+H0757	Inst	drop	medallion | impropriation | usucaption | accepta		
+H0759	N	drop	rubbishmountain in labor | nautch | Turnerfest | hanky | immundity | immundicity		garbled; dirt
+H0759	Adj	drop	napless | unscoured | unswept | unwiped | unpurified | lutose | slammocky | slummocky | sozzly		dirtiness
+H0759	Inst	drop	fatling | sporule | sens | gage | lacing		
+H0760	N	drop	delitescence | agalloch | agallochium | calambac | calambour | champak | lign-aloes | marrubium | napha water | olibanum | spirit of myrcia | condottiere | tirailleur | motor		perfumes and resins; soldiers
+H0760	Inst	drop	premiership | circumrotation | circumgyration | volutation | circination | turbination | barracker | bunny | rocker | topper | gliding | arsenal | redact		'spinning' as rotation
+H0763	Adj	drop	rich as a Jew | putid		an ethnic slur
+H0764	N	drop	estrade | pantisocracy | monocracy | boulevard		
+H0764	Adj	drop	incondite | unclassical		
+H0767	N	drop	three- tailed bashaw		
+H0768	N	drop	grisette | brothel keeper | killer bee | trafficker | grindery warehouse		
+H0771	N	drop	bale | fardel | seron | seroon		packages
+H0772	N	drop	marland		
+H0775	V	drop	averuncate		
+H0776	N	drop	commendation		
+H0776	V	drop	accroach		
+H0776	Adj	drop	unintroduced		
+H0779	N	drop	dehortation | Mother Cary's chickens		
+H0780	Inst	drop	decussation | transversion		crossing
+H0785	N	drop	gossoon | runnion		
+H0786	N	drop	propugner		
+H0787	N	drop	waveson | Arab | wilding		
+H0788	N	drop	affrayment | velitation | colluctation | luctation | brabble | stramash | bushfighting | candle- holder		fighting
+H0791	N	drop	susteritation | vis conservatrix		
+H0792	N	drop	mobocracy | ochlocracy | beadledom | backing | clientele		mob rule; customers
+H0796	N	drop	lanthorn | Argand | querist | neatherd | liegeman | traveler | bagman | touter | commercial traveler | drummer | traveling man | navigation | piloting		lamps; salesmen; steering
+H0796	Adj	drop	abdicant		
+H0797	N	drop	gazetter | milliary		
+H0800	N	drop	angelus | sacring bell | abditory | retrograduation | reculade | almshouse | mask | visor | vizor | disguise | masquerade dress | domino | steganography | disguisement | fustigation | strappado | noyade | Thuggism | biblioclasm | gilbert		bells; hiding and disguise; punishments
+H0800	V	drop	rock beset		
+H0800	Adj	drop	mural | delitescent		
+H0800	Inst	drop	legist		
+H0801	N	drop	bedel | mahlstick | cowlstaff | staddle | toxophilite | locofoco | feminality | nightclub | cabaret		'club' and 'canister' in other senses
+H0801	Adj	drop	startlish | unsure		
+H0801	Inst	drop	cockarouse | werowance		
+H0803	N	drop	puceron | vinefretter | vinegrub		aphids
+H0803	Adj	drop	accultural		
+H0830	N	drop	Babism | Turcism		
+H0831	N	drop	plaisance		
+H0832	N	drop	monkery		
+H0834	N	drop	autoradiography | fluorography | sciagraphy		X-ray imaging
+H0836	N	drop	sublimification		
+H0844	N	drop	isogamy		
+H0844	Adj	drop	unreversed		
+H0846	Adj	drop	isotonic		
+H0848	N	drop	adactylism | acomia		missing fingers; baldness
+H0848	Adj	drop	marescent		
+H0857	Adj	drop	sesquipedal		
+H0876	N	drop	graphoidea | graphomania | phrenoia		
+H0881	Adj	drop	tricksy		
+H0887	Adj	drop	androgynal | adelomorphous | monoclinous | simous | taliped | talipedic | increased		botanical and medical terms
+H0889	Adj	drop	insessorial		perching birds
+H0900	N	drop	phylactery | periapt | telesm		amulets
+H0901	N	drop	deev | lamia		monsters
+H0917	V	drop	disbench		
+H0930	N	drop	Candlemas		
+H0936	N	drop	mynheer | cestus | hatchment		
+H0936	Adj	drop	irrevealable		
+H0942	N	drop	fax		
+H0947	N	drop	diaster		
+H0952	N	drop	hatchment		funeral escutcheon
+H0963	Adj	drop	dorsigerous		
+H0964	N	drop	circumvallation | enceinte | balistraria | muniment | kila | contravallation | stoccado | laager | sangar | abattis | abbatis | vallum | escarp | casemate | vallation | vanfos | groyne		fortifications, not the house
+H0964	Inst	drop	aparejo | pannel		pack saddles
+H0968	N	drop	thill		a cart shaft
+H0976	N	drop	cess | sess | tallage | abkari		taxes
+H0976	Adj	drop	crump | falciform | falcated | luniform | lunular | conchoidal | cordiform | cordated | lentiform | bicorn | bicornuous | bicornute | clypeate | clypeiform | cymbiform | galeiform | hamate | hamiform | hamous | linguiform | lingulate | lobiform | navicular | peltate | remiform | rhamphoid | rostrate | rostriferous | rostroid | scutate | scaphoid | uncate | unguiform | clavated | hummocky | moutonne | mammiliform | papulous | papilose		shape terms (heart-, shield-, beak-shaped), not arched
+H0981	N	drop	obreption | slynesslatitancy | latitation		concealment
+H0986	N	drop	barracoon		slave barracks
+H0987	N	drop	aglet | fantoccini		
+H1000	Inst	drop	bolo | prore | wedding band | wedding ring		
+H1003	N	drop	brocatelle		
+H1005	N	drop	floridness c | scagliola | albata | paktong		garbled; alloys
+H1006	N	drop	workforce | manpower		
+H1013	N	drop	albata		
+H1023	N	drop	megatherium		
+H1038	N	drop	holograph | lapidary | lapidarian | hologram		
+H1052	N	drop	gyneolatry		
+H1052	V	drop	adeem | reave		taking away
+H1053	Adj	drop	isotonic		
+H1058	Adj	drop	isotonic		
+H1062	N	drop	four | quaternity		
+H1066	N	drop	cylindroid		
+H1067	N	drop	macrology		prolixity
+H1067	Adj	drop	a catalectin		garbled
+H1069	Adj	drop	debile		
+H1069	Adv	drop	gravely		
+H1071	N	drop	polemic | e		
+H1137	N	drop	film the film		garbled
+H1140	N	drop	amourette		
+H1149	N	drop	bayadere | skirtdance | galop | galopade | strathspey | gavot | vibratiuncle | dynamitard | nonsuch | figurante		dances; a bomber
+H1155	N	drop	dinarchy | duarchy | heterarchy		rule by two
+H1155	Adj	drop	strick		
+H1158	N	drop	accubation | supination | resupination		lying postures
+H1159	N	drop	Aristides | noble liver		
+H1161	N	drop	zarabanda		a dance
+H1162	N	drop	Lyking		
+H1162	Adj	drop	sylphic		
+H1164	N	drop	electrobiology | inexpression | merfolk | smoothie | smoothy		
+H1164	V	drop	imparadise		
+H1166	N	drop	ecclesiolatry | felo de se		suicide
+H1170	Adv	drop	midships		
+H1179	Adj	drop	preglacial		
+H1183	N	drop	sabbatism | sacerdotalism		
+H1185	Adj	drop	subdititious		
+H1190	V	drop	bringword		garbled
+H1191	N	drop	babu | schnorrer | ruralist | podesta | cadi | kadi | Rhadamanthus		judges and beggars
+H1191	Adj	drop	panharmonic		
+H1198	N	drop	folkland		
+H1224	N	drop	moodishness		
+H1229	Adv	drop	honestly		

@@ -10,9 +10,8 @@ N:
   hopelessness, desperation, depression &c H0404, pessimism, Job's comforter, bird of bad omen, bird of ill omen
   disgust, loathing, sickness, satiety &c H0680, taedium vitae &c H0404, boredom, ennui
   hypochondriac, seek sorrow, self-tormentor, heautontimorumenos†, croaker, pessimist, mopus†
-  misanthropy, incivism, egotism &c H0732, moroseness &c H0404, cynicism, demonophobia†, gynephobia†, negrophobia†
+  misanthropy, egotism &c H0732, moroseness &c H0404, cynicism
   misanthrope, misanthropist, egotist, cynic, man hater, Timon, Diogenes
-  woman hater, misogynist, misogamist†
   weariness of life, life-weariness, tedium vitae
   the blahs, a funk, burnout, existential dread, the doldrums, the black dog [Churchill], low mood
 
@@ -28,7 +27,7 @@ Adj:
   woebegone, hypochondriacal, saturnine
   tired, drowsy &c H0404, uninterested, flagging, used up, worn out, blase, life-weary, weary of life, sick of
   dreary, flat, dull, dull as a beetle, dull as ditchwater, depressing, hebetudinous†
-  melancholy as a gib cat, oppressed with melancholy, a prey to melancholy, downcast, downhearted, down in the mouth, down in one's luck, heavy-hearted, in the dumps, down in the dumps, in the suds, in the sulks, in the doldrums, in doleful dumps, in bad humor, sullen, mumpish†, dumpish, mopish†, moping, moody, glum, sulky &c H0680, out of sorts, out of humor, out of heart, out of spirits, ill at ease, low spirited, in low spirits, a cup too low, discouraged, disheartened, desponding, chapfallen†, chopfallen†, jaw fallen, crest fallen, dumfoundered†
+  melancholy as a gib cat, oppressed with melancholy, a prey to melancholy, downcast, downhearted, down in the mouth, down in one's luck, heavy-hearted, in the dumps, down in the dumps, in the suds, in the sulks, in the doldrums, in doleful dumps, in bad humor, sullen, mumpish†, dumpish, mopish†, moping, moody, glum, sulky &c H0680, out of sorts, out of humor, out of heart, out of spirits, ill at ease, low spirited, in low spirits, a cup too low, discouraged, disheartened, desponding, chapfallen†, chopfallen†, jaw fallen, crest fallen
   cheerless, joyless, spiritless, dismal, gloomy, lugubrious, funereal, uncheery†, unlively†
   misanthropic, antisocial, unpatriotic, egotistical &c H0732, morose &c H0404
   depressed, down, low, fed up, sick and tired, over it, burnt out, blue

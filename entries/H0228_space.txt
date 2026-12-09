@@ -6,7 +6,7 @@ HGloss: The first determination of nature: the abstract universality of its self
 
 N:
   space; extension, extent, expanse, spread, room, area, volume, capacity, dimension, three dimensions, length &c H0230, breadth, depth, height; continuum, plenum; void, vacuum, emptiness; infinity of space, boundless space, outer space; juxtaposition, side-by-sideness; the outside-each-other
-  superficial extent, hyperspace, scope, range, field, way, compass, sweep, swing, dustman
+  superficial extent, hyperspace, scope, range, field, way, compass, sweep, swing
   size, magnitude, bulk, largeness, greatness &c H0054, amplitude, mass, proportions
   hypervolume
   distance, remoteness, farness†, far- cry to, longinquity†, elongation, offing, background, remote region, removedness†, parallax, reach, stride
@@ -20,30 +20,30 @@ N:
   shortening, abbreviation, abbreviature, abridgment, concision, retrenchment, curtailment, decurtation†, reduction, epitome &c H0662
   elision, ellipsis, conciseness &c H0662, laconism†, monostich†
   abridger, epitomist†, epitomizer†
-  width, latitude, diameter, bore, caliber, radius, fulgurite, thundertube†, eagre†, hygre†
+  width, latitude, diameter, bore, caliber, radius
   thickness, crassitude†, corpulence, dilation
   lowness, debasement, depression &c H0277, prostration &c H0231, lowlihood†
   molehill, lowlands, basement floor, ground floor, cellar, hold, bilge, feet, gibbosity†
   low water, low tide, ebb tide, neap tide, spring tide, siccity†
   shallowness, shoals, mere scratch
   rear, posteriority, rear rank, rear guard, hinterland
-  occiput [Anat.], nape, chine, heels, tail, rump, croup, buttock, posteriors, backside scut†, breech, dorsum, loin, dorsal region, lumbar region, hind quarters, aitchbone†, natch, natch bone
+  occiput [Anat.], nape, chine, heels, tail, rump, croup, buttock, posteriors, breech, dorsum, loin, dorsal region, lumbar region, hind quarters, aitchbone†, natch, natch bone
   stern, poop, afterpart†, heelpiece†, crupper
   wake, train &c H0238
   reverse, other side of the shield
   dextrality†, right, right hand, offside, starboard
   sinistrality†, left, left hand, a gauche, nearside, larboard†, port
   self-externality, asunderness
-  neighbourhood, overweight, neighbour
+  neighbourhood, neighbour
   spatiality
-  micrography†, metacenter†
+  metacenter†
 
 V:
   extend, spread, stretch, span, occupy, fill, space out, lie beside
   be near, adjoin, hang about, trench on, border upon, verge upon, stand by, approximate, tread on the heels of, cling to, clasp, hug, huddle, hang upon the skirts of, hover over, burn
-  touch, bring near, draw near &c H0238, converge &c H0238, crowd &c H0043, place side by side, connaturalize†
-  be short, render short, shorten, curtail, abridge, abbreviate, take in, reduce, compress, epitomize, retrench, cut short, obtruncate†, cut, chop up, hack, hew, cut down, pare down, clip, dock, lop, prune, shear, shave, mow, reap, crop, snub, truncate, pollard, stunt, nip, check the growth of, foreshorten (in drawing), jugulate†, displume†
-  be broad, become broad, render broad, expand, thicken, widen, calibrate, inspissate†
+  touch, bring near, draw near &c H0238, converge &c H0238, crowd &c H0043, place side by side
+  be short, render short, shorten, curtail, abridge, abbreviate, take in, reduce, compress, epitomize, retrench, cut short, obtruncate†, cut, chop up, hack, hew, cut down, pare down, clip, dock, lop, prune, shear, shave, mow, reap, crop, snub, truncate, pollard, stunt, nip, check the growth of, foreshorten (in drawing)
+  be broad, become broad, render broad, expand, thicken, widen, calibrate
   be low, lie low, lie flat, underlie, crouch, slouch, wallow, grovel, lower &c H0238
   be behind, fall astern, bend backwards, bring up the rear
 
@@ -51,14 +51,14 @@ Adj:
   spatial, spacious, extended, three-dimensional, roomy, vast, boundless &c H0063, extensive, dimensional, juxtaposed
   expansive, capacious, ample, widespread, world-wide, uncircumscribed, shoreless, trackless, pathless, invious†
   near, nigh, close at hand, near at hand, close, neighboring, bordering upon, contiguous, adjacent, adjoining, proximate, proximal, at hand, handy, near the mark, near run, home, intimate
-  short, brief, curt, compendious, compact, stubby, scrimp, shorn, stubbed, stumpy, pug, chunky, decurtate†, retrousse†, stocky, squabby†, little, curtailed of its fair proportions, short by, oblate, concise &c H0662, summary, portative
-  broad, wide, discous†, fanlike, outspread, outstretched, wide as a church-door, latifoliate†, latifolous†, longsome†, wiredrawn†, macrocolous†
+  short, brief, curt, compendious, compact, stubby, scrimp, shorn, stubbed, stumpy, pug, chunky, decurtate†, stocky, squabby†, little, curtailed of its fair proportions, short by, oblate, concise &c H0662, summary
+  broad, wide, discous†, fanlike, outspread, outstretched, wide as a church-door, longsome†
   thick, dumpy, squab, squat, thickset, thick as a rope
   low, neap, debased, nether, nether most, flat, level with the ground, lying low, crouched, subjacent, prostrate &c H0231
   shallow, slight, superficial, skin deep, ankle deep, knee deep, just enough to wet one's feet, shoal, shoaly†
   back, hind, hinder, hindmost, hindermost†, postern†, posterior, dorsal, caudal, lumbar, mizzen, tergal†, vergent†
   dextral, right-handed, dexter, dextrorsal†, dextrorse†, ambidextral†, ambidextrous, dextro-
-  left-handed, sinister, sinistral, sinistrorsal†, sinistrorse†, sinistrous†, laevo- [Pref.], exceptious†
+  left-handed, sinister, sinistral, sinistrorsal†, sinistrorse†, sinistrous†, laevo- [Pref.]
   remaining, neighbouring, clockwise, abbreviated
 
 Adv:

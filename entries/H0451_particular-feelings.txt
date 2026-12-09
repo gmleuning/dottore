@@ -6,7 +6,7 @@ HGloss: The particular feelings in which the self finds itself, its self-feeling
 
 N:
   particular feelings; emotions, passions, affects, sentiments, moods, humours, impulses, fixations; being caught up in a feeling; preoccupation, obsession, absorption
-  boaster, braggart, braggadocio, fanfaron†, pretender, blower, bluffer, Foxy Quiller†, blusterer &c H0521, charlatan, jack-pudding, trumpeter, puppy &c H0595
+  boaster, braggart, braggadocio, fanfaron†, pretender, blower, bluffer, blusterer &c H0521, charlatan, jack-pudding, trumpeter, puppy &c H0595
   jealousy, jealousness, jaundiced eye, envious suspicion, suspicion, green-eyed monster [Othello], yellows, Juno
   envy, enviousness, rivalry, illwill, spite
   the particular passions, specific feelings, affections
@@ -35,11 +35,11 @@ Adj:
   elate, elated, jubilant, triumphant, exultant, in high feather, flushed, flushed with victory, cock-a-hoop, on stilts, hyperbolical†, heartsome†
   boasting, magniloquent, flaming, Thrasonic†, stilted, gasconading, boastful, pretentious, vainglorious, highfalutin, highfaluting†, spread- eagle
   jealous, jealous as a barbary pigeon†, jaundiced, yellow-eyed, hornmad
-  envious, invidious, covetous, inofficious†
+  envious, invidious, covetous
   affective, emotional
   chuffed, peeved, miffed, stressed, stressed out, freaked out, creeped out, grossed out
-  fascinating, annoyed, irritated, stung, riveting
-  angry, mad, afraid, scared, frightened, terrified, worried, nervous, anxious, excited, thrilled, amazed, impressed, relieved, embarrassed, ashamed, frustrated, disappointed, hurt, lonely, homesick, grateful, thankful, proud, bothered, miserable, unhappy, sad, happy, glad, cheerful, moody, wonderful, awful, terrible, horrible, hopeless, unenjoyed†, afeard†
+  annoyed, irritated, stung
+  angry, mad, afraid, scared, frightened, terrified, worried, nervous, anxious, excited, thrilled, amazed, impressed, relieved, embarrassed, ashamed, frustrated, disappointed, hurt, lonely, homesick, grateful, thankful, proud, bothered, miserable, unhappy, sad, happy, glad, cheerful, moody, wonderful, awful, terrible, horrible, hopeless, afeard†
 
 Adv:
   in the grip of, under the sway of
@@ -55,8 +55,8 @@ Slang:
   gutted
 
 Inst:
-  wish, feeling, hate, fit, feelings, desire, affect, joy, mood, favour, caring, emotion, preference, hatred, sentiment, enthusiasm, ego, harassment, liking, wishing, affection, ambition, leaning, attachment, outrage, humour, enjoyment, wrath
-  fetish, compatibility, seriousness, bitterness, nirvana, malice, grudge, whim, aversion, ire, misogyny, animosity, propensity, alienation, grievance, closeness, tantrum, penchant, fervor, complacency, emulation, rhapsody, lightness, buoyancy, pall, friendliness, distaste, shyness, eagerness, chagrin, caprice, coolness, conceit, togetherness, peeve, ambivalence, exuberance, elan, irritability, antipathy, animus, gloating, gloat, levity, byssa†, misogamy†
+  wish, feeling, hate, fit, feelings, desire, affect, joy, mood, caring, emotion, preference, hatred, sentiment, enthusiasm, ego, liking, wishing, affection, ambition, leaning, attachment, outrage, humour, enjoyment, wrath
+  fetish, compatibility, seriousness, bitterness, nirvana, malice, grudge, whim, aversion, ire, misogyny, animosity, propensity, alienation, grievance, closeness, tantrum, penchant, fervor, complacency, emulation, rhapsody, lightness, buoyancy, pall, friendliness, distaste, shyness, eagerness, chagrin, caprice, coolness, conceit, togetherness, peeve, ambivalence, exuberance, elan, irritability, antipathy, animus, gloating, gloat, levity, misogamy†
   emotional state, conditioned emotional response, conditioned emotion, self-love, ill will, soft spot, self-importance, self-pride, self-regard, ill humor, good humor, puppy love, fond regard, ill humour, good humour, ill temper, good temper, bad temper, calf love, inferiority complex, bad blood, sexual love, acquired taste, self-torture, self-consciousness, short temper, quick temper, erotic love, self-torment
 
 F:

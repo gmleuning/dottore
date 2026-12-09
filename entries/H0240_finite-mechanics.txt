@@ -10,7 +10,7 @@ N:
   synovia [Anat.], glycerine, lubricating oil, grease &c H0300, saliva
   smoothness &c H0277, unctuousness &c H0268
   rolling friction, sliding friction, starting friction
-  friction, attrition, rubbing, abrasion, scraping, confrication†, detrition, contrition, affriction†, arrosion, limature†, frication†, elbow grease, rosin, massage, roughness &c H0277, comminution, subaction, levigation†, multure†, tripsis†
+  friction, attrition, rubbing, abrasion, scraping, confrication†, detrition, contrition, affriction†, arrosion, limature†, frication†, elbow grease, rosin, massage, roughness &c H0277, comminution, subaction, levigation†, tripsis†
   impulsion, impetus, momentum, pulsion, jog, jolt, brunt, booming, boost, throw, explosion &c H0131, propulsion &c H0238
   the mechanics of finite bodies, common mechanics, externally moved bodies
   scratching
@@ -19,7 +19,7 @@ N:
 V:
   move, push, impel, accelerate, decelerate, collide
   lubricate, lubricitate†, oil, grease, lather, soap, wax
-  rub, scratch, scrape, scrub, slide, fray, rasp, graze, curry, scour, polish, rub out, wear down, gnaw, file, grindset one's teeth on edge, mundify†
+  rub, scratch, scrape, scrub, slide, fray, rasp, graze, curry, scour, polish, rub out, wear down, gnaw, file
   drive, thrust, shove
   pull, move from outside
 

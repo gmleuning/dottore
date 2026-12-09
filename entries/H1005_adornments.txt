@@ -6,8 +6,8 @@ HGloss: Der Schmuck: ornament and adornment, which ideal sculpture keeps sparing
 
 N:
   adornments
-  ornament, jewellery, floridness c†
-  jewel [general], jewelry &c H0857, bijoutry†, bijou, trinket, fine jewelry, costume jewelry, junk jewelry, gem, gemstone, precious stone, scagliola, albata†, paktong†
+  ornament, jewellery
+  jewel [general], jewelry &c H0857, bijoutry†, bijou, trinket, fine jewelry, costume jewelry, junk jewelry, gem, gemstone, precious stone
   ornamentation, ornamental art, ornature†, ornateness, adornment, decoration, embellishment, architecture
   wreath, festoon, garland, chaplet, flower, nosegay, bouquet, posy, daisies pied and violets blue, tassel, knot, shoulder knot, apaulette†, epaulet, aigulet†, frog, star, rosette, feather, plume, pompom, panache, aigrette
   pearl, cultured pearl, fresh-water pearl, mother of pearl, coral

@@ -7,7 +7,7 @@ HGloss: The contract made complete by a pledge, which secures its performance.
 N:
   contract completed by pledge; pledge, security, guarantee, collateral, surety, bail, caution, earnest, pawn
   guaranty, gage, warranty, bond, tie, debenture, hypothecation, bill of sale, lien, pignoration†, real security, vadium†
-  sponsor, cosponsor, sponsion†, sponsorship, mainpernor†, hostage, godchild, godfather, godmother, cojuror†
+  sponsor, cosponsor, sponsion†, sponsorship, mainpernor†, hostage, cojuror†
   stake, deposit, handsel
   troth†, plight, word of honor
   promissory note, bill, bill of exchange, I.O.U, personal security, covenant, specialty, parole &c H0690
@@ -19,7 +19,7 @@ V:
   give security, give bail, give substantial bail, go bail, impawn†, spout, mortgage, hypothecate, impignorate†
   warrant, warrantee, assure, accept, indorse†, underwrite, insure, cosign, countersign
   lend on security &c H0691
-  let, sett, grant a lease, take a lease, hold a lease, hold in pledge
+  hold in pledge
   hold out an expectation, contract an obligation, become bound to, become sponsor for, answer for, be answerable for
   ensure
 

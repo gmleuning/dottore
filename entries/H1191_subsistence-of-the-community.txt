@@ -20,8 +20,8 @@ N:
   Pope, Papa, pontiff, cardinal, ancient flamen†, flamen, confessor, penitentiary, spiritual director
   cenobite, conventual, abbot, prior, monk, friar, lay brother, beadsman†, mendicant, pilgrim, palmer, canon regular, canon secular, Franciscan, Friars minor, Minorites, Observant, Capuchin, Dominican, Carmelite, Augustinian, Gilbertine, Austin Friars†, Black Friars, White Friars, Gray Friars, Crossed Friars, Crutched Friars, Carthusian, Benedictine, Cistercian, Trappist, Cluniac, Premonstatensian, Maturine, Templar, Hospitaler, Bernardine, Lorettine, pillarist†, stylite†
   abbess, prioress, canoness†, nun, novice, postulant
-  prophet, priest, high priest, Levite, Rabbi, Rabbin, Rebbe, scribe, babu
-  mullah, muezzin, ayatollah, ulema, imaum†, imam, sheik, sufi, kahin†, kassis, mufti, hadji, dervish, fakir, faquir†, brahmin, guru, kaziaskier†, poonghie†, sanyasi, druid, bonze, santon, abdal, Lama, talapoin†, caloyer†, schnorrer†, ruralist, podesta, mollah†, cadi, kadi, Rhadamanthus
+  prophet, priest, high priest, Levite, Rabbi, Rabbin, Rebbe, scribe
+  mullah, muezzin, ayatollah, ulema, imaum†, imam, sheik, sufi, kahin†, kassis, mufti, hadji, dervish, fakir, faquir†, brahmin, guru, kaziaskier†, poonghie†, sanyasi, druid, bonze, santon, abdal, Lama, talapoin†, caloyer†, mollah†
   continuance, continuation, preservation, maintenance, persistence, perpetuation, upkeep, permanence, duration, the existing community, the standing church, the visible church, the Church militant, the institution, the establishment, perennity†
   the ministry, the clergy, the teaching office, the magisterium, instruction, catechesis, edification, cure of souls, pastoral care, the deposit of faith, the faith handed down, apostolic succession
   cultus, worship, liturgy, rite, ritual, devotion, prayer, confession, penance, absolution, confirmation, repentance, rebirth, the means of grace, the mystical union, partaking, the Host, the Lord's table
@@ -41,7 +41,7 @@ V:
 
 Adj:
   sacramental, doctrinal, ecclesiastical, eucharistic
-  ecclesiological, clerical, sacerdotal, priestly, prelatical, pastoral, ministerial, capitular, theocratic, hierarchical, archiepiscopal, episcopal, episcopalian, canonical, monastic, monachal†, monkish, abbatial†, abbatical†, Anglican, pontifical, papal, apostolic, Roman, Popish, ultramontane, panharmonic†
+  ecclesiological, clerical, sacerdotal, priestly, prelatical, pastoral, ministerial, capitular, theocratic, hierarchical, archiepiscopal, episcopal, episcopalian, canonical, monastic, monachal†, monkish, abbatial†, abbatical†, Anglican, pontifical, papal, apostolic, Roman, Popish, ultramontane
   didactic
   the Reverend, the very Reverend, the Right Reverend, ordained, in orders, called to the ministry
   subsisting, continuing, abiding, enduring, standing, established, existing, institutional, traditional, liturgical, catechetical, baptismal, confessional, creedal, dogmatic, devotional, churchly, ecclesial, communicant, orthodox, cultic, homiletic

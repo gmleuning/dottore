@@ -7,7 +7,7 @@ HGloss: The defect of natural beauty: the living thing does not show its inner s
 N:
   deficiency of natural beauty; limitation of nature, imperfection of the natural, contingency, the dependence of natural beauty, the need for art, nature's shortfall
   stain, blot, blur
-  blemish, disfigurement, deformity, adactylism†, flaw, defect &c H0018, injury &c H0803, spots on the sun†, eyesore, acomia†, inconcinnity†
+  blemish, disfigurement, deformity, flaw, defect &c H0018, injury &c H0803, spots on the sun†, eyesore, inconcinnity†
   imperfection, shortcoming, inadequacy, want, insufficiency, limitation, finitude, dependence
 
 V:
@@ -17,7 +17,7 @@ V:
 
 Adj:
   deficient &c H0130, imperfect &c H0018, contingent, limited, wanting
-  incomplete, defective, marescent†
+  incomplete, defective
   insufficient, inadequate
   faulty, crude &c H0206
   pitted, freckled, discolored, blobber-lipped, bloodshot, injured &c H0803

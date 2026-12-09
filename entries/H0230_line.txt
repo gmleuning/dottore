@@ -15,18 +15,16 @@ N:
   rank, file, row, range, tier
   parallelism, coextension†, equidistance, similarity &c H0101
   perpendicularity, orthogonality, verticality
-  obliquity, inclination, slope, slant, crookedness, slopeness†, leaning, bevel, tilt, bias, list, swag, cant, lurch, distortion &c H0277, bend &c H0277, tower of Pisa, detortion†, malconformation†, talipes
+  obliquity, inclination, slope, slant, crookedness, slopeness†, leaning, bevel, tilt, bias, list, swag, cant, lurch, distortion &c H0277, bend &c H0277, tower of Pisa, detortion†, malconformation†
   acclivity, rise, ascent, gradient, khudd†, rising ground, hill, bank, declivity, downhill, dip, fall, devexity†, gentle slope, rapid slope, easy ascent, easy descent, shelving beach, talus
   one-dimensional extension
   road
   linearity
-  batophobia†, bathometer†, tabouret†
 
 V:
   line, draw, trace, stroke, streak, extend, rule, underline, delineate
-  be perpendicular, be orthogonal, intersect at right angles, be rectangular, be at right angles to, intersect at 90 degrees, have no correlation
+  be perpendicular, be orthogonal, intersect at right angles, be rectangular, be at right angles to, intersect at 90 degrees
   intersect, lack parallelism
-  emphasise
 
 Adj:
   linear, lineal, straight, rectilinear, curvilinear, one-dimensional, filiform, threadlike

@@ -8,7 +8,7 @@ N:
   service; labour, work, toil, travail, drudgery, servitude, discipline, formative activity, shaping of things; the servant's labour that forms
   labor, manual labor, sweat of one's brow, swink†, slavery, fagging, hammering, industry, industriousness, operoseness†, operosity†
   formation
-  serf, vassal, helot, bondsman, bondswoman†, bondslave†, odalisque, ryot, villian, villein, beadsman†, bedesman†, sizar, pensioner, pensionary, client, dependant, dependent, hanger on, satellite, parasite &c H0603, led captain, ward, hireling, mercenary, puppet, tool, creature
+  serf, vassal, helot, bondsman, bondswoman†, bondslave†, odalisque, ryot, villian, villein, beadsman†, bedesman†, pensioner, pensionary, client, dependant, dependent, hanger on, satellite, parasite &c H0603, led captain, ward, hireling, mercenary, puppet, tool, creature
   servitorship†, tendence†, employ, tutelage, clientship†, liability &c H0142, constraint &c H0712, oppression &c H0790, yoke &c H0717, submission &c H0790, obedience &c H0790
   servile labour, bondage, the fear of the lord
   helping
@@ -24,7 +24,7 @@ V:
 Adj:
   serviceable, laborious, toilsome, formative, disciplined
   laboring
-  operose†, elaborate, strained, troublesome, wearisome, uphill, herculean, gymnastic, palestric
+  operose†, elaborate, strained, troublesome, wearisome, uphill, herculean, gymnastic
   onerous, arduous
   serving, servile
 

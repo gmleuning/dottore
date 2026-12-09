@@ -12,8 +12,8 @@ N:
   coming after, going after &c H0238, consecution
   neverness, absence of time, no time, dies non, Tib's eve, Greek Kalends, a blue moon
   chronometry, horometry†, horology, epoch, style, era
-  almanac, calendar, ephemeris, register, registry, annals, journal, diary, Almanach de Gotha†, almanack†, cashbook†, petty cashbook†
-  chronogram, wall clock, pendulum clock, grandfather's clock, cuckoo clock, alarm clock, clock radio, watch, wristwatch, pocket watch, stopwatch, Swiss watch, atomic clock, digital clock, analog clock, quartz watch, water clock, chronometer, chronoscope, chronograph, repeater, timepiece, dial, sundial, gnomon, horologe†, pendulum, hourglass, clepsydra, ghurry†, marigraph†, pneumatograph†, stethograph†
+  almanac, calendar, ephemeris, register, registry, annals, journal, diary, Almanach de Gotha†, almanack†
+  chronogram, wall clock, pendulum clock, grandfather's clock, cuckoo clock, alarm clock, clock radio, watch, wristwatch, pocket watch, stopwatch, Swiss watch, atomic clock, digital clock, analog clock, quartz watch, water clock, chronometer, chronoscope, chronograph, repeater, timepiece, dial, sundial, gnomon, horologe†, pendulum, hourglass, clepsydra, ghurry†
   chronographer†, chronologer, chronologist, timekeeper, annalist
   calendar year, leap year, Julian calendar, Gregorian calendar, Chinese calendar, Jewish calendar, perpetual calendar, Farmer's almanac, fiscal year
   anachronism, metachronism, parachronism, prochronism, prolepsis, antichronism†
@@ -28,7 +28,7 @@ N:
   untimeliness, unseasonableness, inexpedience, unsuitable time, improper time, unreasonableness, evil hour, contretemps, intrusion
   bad time, wrong time, inappropriate time, not the right occasion, inopportune time, poor timing
   waiting, eve, interim
-  secondariness†, afterburden†, aorist, isochronism†, coetanian†
+  secondariness†, aorist, isochronism†, coetanian†
 
 V:
   elapse, pass, go by, roll on, flow, run, slip by, fly, march on; last, endure, continue, persist; time, clock, schedule, measure time
@@ -54,10 +54,10 @@ Adj:
   misdated, undated, overdue, past due, out of date
   Time with reference to Succession
   early, prime, forward, prompt &c H0404, summary
-  premature, precipitate, precocious, prevenient, anticipatory, deckle- edged†, indigested
+  premature, precipitate, precocious, prevenient, anticipatory, indigested
   sudden &c H0233, unexpected &c H0646, near, near at hand, immediate
   seasonable, punctual, timeful†
-  late, tardy, slow, behindhand, serotine†, belated, postliminious†, posthumous, delayed, postponed, dilatory &c H0238, in abeyance, postnate†, postdiluvial†, postdiluvian†, reptatorial†
+  late, tardy, slow, behindhand, serotine†, belated, postliminious†, posthumous, delayed, postponed, dilatory &c H0238, in abeyance, postnate†, postdiluvial†, postdiluvian†
   ill-timed, mistimed, ill-fated, ill-omened, ill-starred, untimely, unseasonable, out of season, inopportune, timeless, intrusive, untoward, unlucky, inauspicious, infelicitous, unbefitting, unpropitious, unfortunate, unfavorable, unsuited &c H0103, inexpedient &c H0206, discommodious†, unblest†, misbecoming†, indign†, unbeseeming†
   unpunctual, too late for, too soon for, wise after the event, monday morning quarterbacking, twenty-twenty hindsight
 
@@ -77,9 +77,9 @@ Adv:
   later, earlier, sooner, someday, awhile, afterwards, nowadays, anymore, lately, recently, at the moment, right now, ASAP
 
 Inst:
-  March, month, summer, June, April, July, September, October, November, August, January, December, February, tomorrow, minute, Friday, none, spring, Sunday, yesterday, winter, Saturday, Monday, Tuesday, Thursday, Wednesday, Jan, Feb, Nov, Sept, Oct, Aug, Dec, dawn, autumn, Mar, sunset, Apr, Sep, Mon, twilight, sunrise, Nissan, Wed, decenniumm lustrum†, dayspring†, foreday†, cockcrowing†, Allhallows, Allhallowmas†
-  bedtime, Sabbath, dusk, morrow†, Fri, midday, lunchtime, summertime, Ramadan, nightfall, springtime, daybreak, Pus, sundown, workday, Midweek, Tues, dawning, candlelighting†
-  time unit, calendar month, mean time, small hours, first light, rest day, late-night hour, happy hour, half-hour, early-morning hour, dry season, quarter-hour, twenty-four hours, zero hour, solar day, mean solar time, mean solar day, rush hour, closing time, Jewish calendar month, Islamic calendar month, Revolutionary calendar month, twelve noon, high noon, harvest time, Hindu calendar month, rainy season, ship's bell, terrestrial time, canonical hour, terrestrial dynamical time, Gregorian calendar month, work day, working day, person hour, man hour, snow day, lunch period, breakfast time, solar month, morning prayer, leap second, lunar month, Lord's Day, D-day, future date, due date, rain date, maturity date, natal day†, Normandy landings, Whit-Tuesday
+  March, month, summer, June, April, July, September, October, November, August, January, December, February, tomorrow, minute, Friday, spring, Sunday, yesterday, winter, Saturday, Monday, Tuesday, Thursday, Wednesday, Jan, Feb, Nov, Sept, Oct, Aug, Dec, dawn, autumn, Mar, sunset, Apr, Sep, Mon, twilight, sunrise, Wed, dayspring†, foreday†, cockcrowing†, Allhallows, Allhallowmas†
+  bedtime, Sabbath, dusk, morrow†, Fri, midday, lunchtime, summertime, Ramadan, nightfall, springtime, daybreak, sundown, workday, Midweek, Tues, dawning, candlelighting†
+  time unit, calendar month, mean time, small hours, first light, rest day, late-night hour, happy hour, half-hour, early-morning hour, dry season, quarter-hour, twenty-four hours, zero hour, solar day, mean solar time, mean solar day, rush hour, closing time, Jewish calendar month, Islamic calendar month, Revolutionary calendar month, twelve noon, high noon, harvest time, Hindu calendar month, rainy season, ship's bell, terrestrial time, canonical hour, terrestrial dynamical time, Gregorian calendar month, work day, working day, person hour, man hour, snow day, lunch period, breakfast time, solar month, morning prayer, leap second, lunar month, Lord's Day, D-day, future date, due date, rain date, maturity date, natal day†, Whit-Tuesday
   week, weekend, weekday, afternoon, evening, tonight, overnight, midnight, noon, birthday, anniversary, timeline, deadline, timetable, timing, timer, a while, the other day, bissextile, Candlemas, Hallowmas†
 
 F:

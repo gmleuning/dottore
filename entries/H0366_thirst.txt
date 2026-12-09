@@ -6,7 +6,7 @@ HGloss: Thirst, the animal's process with water, the felt lack that turns it tow
 
 N:
   thirst
-  dryness, drought, drinking, immission†, introception†
+  dryness, drought, drinking, immission†
   ingestion, imbibation†, absorption, suction
   aridity
   dipsesis

@@ -8,7 +8,7 @@ N:
   colour, color; hue, tint, tinge, shade, tone, cast, coloration, colouring, complexion, pigment, dye, stain, wash, saturation, chroma, brightness, value, spectrum, rainbow, iris; light and darkness, the turbid medium; Goethe's theory of colours
   tincture, livery, glow, flush, key
   coloring matter, distemper, medium, mordant, oil paint &c H1030
-  tulip, peacock, chameleon, butterfly, tortoise shell, mackerel, mackerel sky, zebra, leopard, cheetah, nacre, ocelot, ophite†, mother-of-pearl, opal, marble, April showers, conciliatrix†, procuress, wittol†
+  tulip, peacock, chameleon, butterfly, tortoise shell, mackerel, mackerel sky, zebra, leopard, cheetah, nacre, ocelot, ophite†, mother-of-pearl, opal, marble
   blackness, darkness, swartliness†, lividity, dark color, chiaroscuro, nigrification†, infuscation†
   local color, coloring, keeping, aerial perspective
   brown, bister ocher, sepia, Vandyke brown
@@ -22,7 +22,7 @@ N:
   cardinal bird, cardinal flower, cardinal grosbeak, cardinal lobelia (a flowering plant)
   the dimming of light
   yellow, blonde, amber, coral, scarlet, crimson
-  complementary, aqua, beige, teal, drab, whiteness, carmine, vermilion, sanguine, cyan, pani†
+  complementary, aqua, beige, teal, drab, whiteness, carmine, vermilion, sanguine, cyan
   burgundy
   chromatism†, chromatography, chromatology†, albification†, lactescence†, verditer†, verdine, orpiment, aureolin†, xanthin†, zaofulvin†
 
@@ -40,9 +40,9 @@ V:
 
 Adj:
   coloured, chromatic, polychromatic, multicoloured, colourful, vivid, bright, rich, deep, pale, pastel, muted, faded, achromatic, bicolor, versicolor†
-  intense, fresh, unfaded†, gorgeous, gay, uncommenced†
+  intense, fresh, unfaded†, gorgeous, gay
   colored, colorific, tingent, tinctorial†, prismatic, full-colored, high-colored, deep-colored, doubly-dyed, chromatogenous†, tingible†
-  uncolored, colorless, aplanatic†, etiolate, etiolated, hueless†, pallid, palefaced†, tallow-faced, faint, dull, cold, muddy, leaden, dun, wan, sallow, dead, dingy, ashy, ashen, ghastly, cadaverous, glassy, lackluster, discolored, sapromyiophyllous†, obnubilated†, favillous†, cinereous, cineritious†, pukka, grewsome†
+  uncolored, colorless, etiolate, etiolated, hueless†, pallid, palefaced†, tallow-faced, faint, dull, cold, muddy, leaden, dun, wan, sallow, dead, dingy, ashy, ashen, ghastly, cadaverous, glassy, lackluster, discolored, obnubilated†, favillous†, cinereous, cineritious†
   light-colored, fair, blond, white
   bay, dapple, auburn, castaneous†, chestnut, nut-brown, cinnamon, russet, tawny, fuscous, chocolate, maroon, foxy, brunette, whitey brown†, fawn-colored, snuff-colored, liver-colored, brown as a berry, brown as mahogany, brown as the oak leaves, khaki, erubescent†, fulvous, fulvid†, luteous†, xanthic†, xanthous†, auricomous†
   sun-burnt, tanned

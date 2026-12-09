@@ -31,7 +31,7 @@ N:
 V:
   feel vaguely, sense, intuit, divine, have a presentiment
   take the pledge
-  get drunk, be drunk, see double, take a drop too much, take a glass too much, tipple, tope†, guzzle, bum, besot, have a jag on, have a buzz on, bib, swig, carouse, sacrifice at the shrine of Bacchus†, take to drinking, drink hard, drink deep, drink like a fish, drain the cup, splice the main brace, take a hair of the dog that bit you, look askant†, askant askance†, nictate†
+  get drunk, be drunk, see double, take a drop too much, take a glass too much, tipple, tope†, guzzle, bum, besot, have a jag on, have a buzz on, bib, swig, carouse, sacrifice at the shrine of Bacchus†, take to drinking, drink hard, drink deep, drink like a fish, drain the cup, splice the main brace, take a hair of the dog that bit you
   liquor, liquor up, wet one's whistle, take a whet, crack a bottle, pass the bottle, toss off &c H0367, go to the alehouse, go to the public house
   make one drunk, inebriate, fuddle, befuddle, fuzzle†, get into one's head
   feel, be immersed, remain undivided
@@ -42,16 +42,16 @@ V:
 Adj:
   undifferentiated, preconscious, subconscious, unconscious, oceanic, inchoate, symbiotic, vague, dim &c H0251, obscure
   dark, nebulous
-  confused, indistinct, shadowy, indefinite, undefined, delitescent†
+  confused, indistinct, shadowy, indefinite, undefined
   sober, sober as a judge
-  drunk, tipsy, intoxicated, inebrious†, inebriated, in one's cups, in a state of intoxication, temulent†, temulentive†, fuddled, mellow, boozy, fou, merry, flustered, groggy, beery, potvaliant†, glorious, potulent†, overcome, overtaken, whittled, primed, raddled, nappy, muddled, muzzy, maudlin, crapulous†, dead drunk, fimetarious†, fimicolous†
+  drunk, tipsy, intoxicated, inebrious†, inebriated, in one's cups, in a state of intoxication, temulent†, temulentive†, fuddled, mellow, boozy, fou, merry, flustered, groggy, beery, potvaliant†, glorious, potulent†, overcome, overtaken, whittled, primed, raddled, nappy, muddled, muzzy, maudlin, crapulous†, dead drunk
   woozy, flush, flushed
   inter pocula, in liquor, the worse for liquor, having had a drop too much, three sheets in the wind, three sheets to the wind, under the table
   drunk as a lord, drunk as a skunk, drunk as a piper, drunk as a fiddler, drunk as Chloe, drunk as an owl, drunk as David's sow
   drunken, bibacious†, sottish, given to drink, addicted to drink, addicted to the bottle, toping
-  immediate, undivided, unseparated, immersed, unsessile†, infrangible†
+  immediate, undivided, unseparated, immersed
   happy, tiddly, pie-eyed, half-cut, well-oiled, blind drunk, falling-down drunk, crapulent, bibulous, hungover, hung over
-  high as a kite, spaced out, out of it, junked up, on the nod, dopey, doped, drugged, narcotized, stupefied, stuporous, comatose, dazed, befuddled, glassy-eyed, bleary-eyed, out cold, addicted, hooked, dependent, stone-cold sober, dry, teetotal, clean, furcular†, kimbo†, geniculated†, hypped†, hyppish†, leuco-
+  high as a kite, spaced out, out of it, junked up, on the nod, dopey, doped, drugged, narcotized, stupefied, stuporous, comatose, dazed, befuddled, glassy-eyed, bleary-eyed, out cold, addicted, hooked, dependent, stone-cold sober, dry, teetotal, clean
 
 Adv:
   dimly, obscurely, vaguely, below the threshold of consciousness
