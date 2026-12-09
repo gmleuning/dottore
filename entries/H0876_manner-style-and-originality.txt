@@ -1,11 +1,11 @@
-# 876 Authorship
+# 876 Manner, Style and Originality
 # Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › iii. The Artist
 G: Manier, Stil und Originalität
 Gloss: The artist's individual manner, the general style of the art, and the originality that unites them.
 HGloss: The artist's subjective manner, the objective style, and originality as their identity.
 
 N:
-  authorship
+  manner, style and originality; authorship
 
 F:
   Latin: stylus, sui generis uncommon, arbiter elegantiarum [judge of taste] [Tacitus on Petronius]
@@ -18,7 +18,7 @@ F:
   Dutch: manjer, handeling, wijze van doen
 
 # ---- Hegel ----
-Def: Authorship, in the section on manner, style and originality, concerns the identity of the artist's subjectivity with the true objectivity of the work. Having wholly identified with the topic and shaped it from inner heart and imagination, the artist unites what had been separated as genius and objectivity. This unity is the essence of genuine originality, to be reached by overcoming the one-sidedness of subjective manner and of style.
+Def: Manner, style and originality concern the identity of the artist's subjectivity with the true objectivity of the work. Having wholly identified with the topic and shaped it from inner heart and imagination, the artist unites what had been separated as genius and objectivity. This unity is the essence of genuine originality, to be reached by overcoming the one-sidedness of subjective manner and of style.
 Texts:
   Aesthetics
     The Beauty of Art or the Ideal › The Artist › Manner, Style, and Originality
