@@ -1,11 +1,11 @@
-# 877 Mere Manner
-# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › iii. The Artist › 3. Authorship
-G: Bloße Manier
+# 877 Subjective Manner
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › iii. The Artist › 3. Manner, Style and Originality
+G: Die subjektive Manier
 Gloss: The artist's merely personal way of doing things, which intrudes on the demands of the subject.
-HGloss: Bloße Manier, the particular and contingent peculiarity of the artist, which Hegel calls the worst an artist can give himself up to.
+HGloss: Subjective manner, which as bloße Manier is the particular and contingent peculiarity of the artist, which Hegel calls the worst an artist can give himself up to.
 
 N:
-  mere manner; manner, mannerism &c H0734, the mannered, affectation, artifice, preciosity, schmaltz, kitsch
+  subjective manner; mere manner, manner, mannerism &c H0734, the mannered, affectation, artifice, preciosity, schmaltz, kitsch
   euphuism†, marinism†
 
 V:
@@ -21,7 +21,7 @@ Phr:
   die Manier das Schlechteste, dem sich der Künstler hingeben kann [Ger.] [Hegel, Aesthetics]
 
 # ---- Hegel ----
-Def: Mere manner, or mannerism, must be essentially distinguished from originality: it concerns the particular and accidental idiosyncrasies of the artist, which come forward in place of the topic and its ideal representation. So understood it is the worst thing to which an artist can submit, since in it one indulges only personal, restricted whims, whereas art demands that such accidental peculiarity be extinguished.
+Def: Subjective manner, mere manner or mannerism, must be essentially distinguished from originality: it concerns the particular and accidental idiosyncrasies of the artist, which come forward in place of the topic and its ideal representation. So understood it is the worst thing to which an artist can submit, since in it one indulges only personal, restricted whims, whereas art demands that such accidental peculiarity be extinguished.
 Texts:
   Aesthetics
     The Beauty of Art or the Ideal › The Artist › Manner, Style, and Originality

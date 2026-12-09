@@ -5,7 +5,7 @@ Gloss: The course of human history, understood as progress in the consciousness 
 HGloss: The world court, the development of the consciousness of freedom, in which the spirits of peoples rise and pass.
 
 N:
-  world history; universal history, history of the world, the world-court, the progress of freedom, the cunning of reason, world-historical individuals, the march of history, the philosophy of history
+  world history; universal history, history of the world, the world-court, the progress of freedom, the world spirit, the cunning of reason, world-historical individuals, the march of history, the philosophy of history
   progression, progressiveness, advancement, ongoing, flood, tide, headway, march &c H0238, rise
   improvement, amelioration, melioration†, betterment, mend, amendment, emendation, mending, ascent &c H0238, promotion, preferment, elevation &c H0238, cultivation, civilization, culture, march of intellect, menticulture†, race-culture, eugenics
   the world's court of judgment, the march of the world-spirit, theodicy
@@ -43,7 +43,7 @@ F:
 Phr:
   world history is the world's court of judgment, die Weltgeschichte ist das Weltgericht [Ger.] [Schiller, Hegel]
   the history of the world is none other than the progress of the consciousness of freedom [Hegel]
-  urbent latericiam invenit marmoream reliquit [Lat.]
+  the slaughter-bench of history [Hegel]
 
 # ---- Hegel ----
 Def: World history is the court of judgement of the world, in which the universal spirit exercises its right over the finite spirits of peoples. It is the necessary development, from the concept of spirit's freedom, of the moments of reason and so of spirit's self-consciousness; peoples rise and pass as the bearers of its successive principles.

@@ -71,6 +71,8 @@ The tree draws on the whole of Hegel's work, not only the *Encyclopaedia*'s outl
 
 Its three parts are **Logic**, following the *Science of Logic*: Being, Essence, Concept. **Nature** follows the *Encyclopaedia*: Mechanics, Physics, Organics. **Spirit** runs from Subjective Spirit (soul, consciousness, mind) through Objective Spirit (right, morality, ethical life, the state and world history) to Absolute Spirit (art, religion, philosophy), with art, religion and philosophy filled out from the lectures.
 
+The *Phenomenology* of 1807 is folded into Subjective Spirit, where the *Encyclopaedia* gives it its place, and its chapters keep the 1807 order. In 1807 the chapters on Spirit, Religion and Absolute Knowing stand with Reason inside one division (C). In the *Encyclopaedia*, phenomenology ends with Reason, and their themes return as Objective and Absolute Spirit. So the 1807 forms of Spirit, Religion and Absolute Knowing appear here under Reason, and the later forms appear again in their *Encyclopaedia* places.
+
 ### Editorial decisions
 
 - **The History of Philosophy is cut down.** Hegel's lectures run from Thales to Schelling through hundreds of figures. To keep with the formal triadic and tetradic modeling of the system, they have been converted to four, Oriental, Greek, Medieval and Modern philosophy, with the Greeks in three stages and the moderns in scholastic triads of Rationalism (Descartes, Spinoza, Leibniz), Empiricism (Locke, Berkeley, Hume) and Critical Philosophy (Kant, Fichte, Schelling). 
