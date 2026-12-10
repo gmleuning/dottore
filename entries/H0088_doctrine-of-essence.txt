@@ -1,11 +1,11 @@
-# 88 Doctrine of Essence
+# 88 Doctrine of Essence (Mediation)
 # Logic
 G: Lehre vom Wesen
 Gloss: The study of concepts by which things are understood through what lies beneath their surface. These concepts come in pairs, each defined only by its relation to the other.
-HGloss: The truth of being: being gone into itself, a reflection in which each determination is only in relation to its other.
+HGloss: The truth of being: being gone into itself, the sphere of reflection and mediation, in which each determination is only in relation to its other.
 
 N:
-  doctrine of essence; essence, quiddity, whatness; nature, inner nature, true nature, real nature, intrinsic nature, inwardness, core, kernel, heart, marrow, pith, gist &c H0091, crux, nub, sum and substance, the heart of the matter, the nitty-gritty
+  doctrine of essence; essence, quiddity, whatness; nature, inner nature, true nature, real nature, intrinsic nature, inwardness, core, kernel, heart, marrow, pith, gist &c H0091, crux, nub, sum and substance, the heart of the matter, the nitty-gritty; the for-itself, the being-for-itself of the concept; shining into another
   reflection; mediation; depth, profundity, the inner, the hidden, the underlying; correlates, paired concepts, pairs, correlatives, relata; surface and depth, appearance and reality
   intrinsicality†, inbeing, inherence, noumenon, essentialness†, quintessence, egohood
   substance
@@ -43,10 +43,14 @@ Phr:
   to ti ēn einai [Gr.] [Aristotle]
 
 # ---- Hegel ----
-Def: Essence is the truth of being. Knowledge does not stop at what is immediate but penetrates behind it, and this is no activity of cognition external to being: it is the movement of being itself, which recollects itself and by this inwardness becomes essence, being that is past, but timelessly past, as the language has kept essence (Wesen) in the past participle of the verb to be, gewesen. Essence is not what abstraction leaves over when it has removed all determinacy. It first shines within itself as reflection, then determines itself in the essentialities, and as ground passes into concrete existence and appearance.
+Def: Essence is the truth of being. Knowledge does not stop at what is immediate but penetrates behind it, and this is no activity of cognition external to being: it is the movement of being itself, which recollects itself and by this inwardness becomes essence, being that is past, but timelessly past, as the language has kept essence (Wesen) in the past participle of the verb to be, gewesen. Essence is not what abstraction leaves over when it has removed all determinacy. It first shines within itself as reflection, then determines itself in the essentialities, and as ground passes into concrete existence and appearance. In the Encyclopaedia's division it is the doctrine of thought in its reflection and mediation, the being-for-itself and shine of the concept, and its dialectical process is no longer passing over into another but shining into another.
 Texts:
   The Science of Logic
     The Doctrine of Essence
+  The Encyclopaedia Logic
+    §83
+    §112
+    §161
 Citations:
   The truth of being is essence. Being is the immediate.
     — The Science of Logic, The Doctrine of Essence (tr. di Giovanni)
@@ -56,3 +60,7 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 14
   Dies ist die Lehre von dem Wesen, die zwischen der Lehre vom Sein und der vom Begriff inmitten steht. - Sie ist in der allgemeinen Einteilung dieses logischen Werks noch unter die objektive Logik gestellt worden, insofern, ob das Wesen zwar bereits das Innere, dem Begriffe der Charakter des Subjekts ausdrücklich vorzubehalten ist.
     — Wissenschaft der Logik I, Werke 5, S. 59
+  In the sphere of Being the dialectical process is passing-over into another, whilst in the sphere of Essence it is shining into another. In contrast, the movement of the Concept is development, through which only that is posited which is already implicitly present.
+    — Encyclopedia §161, Addition (tr. Geraets, Suchting and Harris)
+    DE: Übergehen in Anderes ist der dialektische Prozeß in der Sphäre des Seins und Scheinen in Anderes in der Sphäre des Wesens. Die Bewegung des Begriffs ist dagegen Entwicklung, durch welche nur dasjenige gesetzt wird, was an sich schon vorhanden ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §161 Zusatz, Werke 8, S. 308–309
