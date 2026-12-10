@@ -251,7 +251,7 @@ function fold(s){
   return o;
 }
 for(const e of D){
-  e.fh=fold(e.h);
+  e.fh=fold(e.h); e.fx=e.x?fold(e.x):'';
   for(const g of e.pos) g.push(g[1].map(fold));   // g = [tag, senses, foldedSenses]
 }
 
@@ -346,7 +346,7 @@ function search(q){
   const headHits=[], bodyHits=[], cnt=new Map();
   for(const e of D){
     let c=0; for(const g of e.pos) for(const f of g[2]) c+=hits(re,f).length;
-    if(hits(re,e.fh).length){ headHits.push(e); cnt.set(e,c); continue; }
+    if(hits(re,e.fh).length||(e.fx&&hits(re,e.fx).length)){ headHits.push(e); cnt.set(e,c); continue; }
     if(c){ bodyHits.push(e); cnt.set(e,c); }
   }
   const byCount=(a,b)=>cnt.get(b)-cnt.get(a);   // D is already in the order of the system, and sort is stable

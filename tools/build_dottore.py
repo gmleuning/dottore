@@ -6,7 +6,7 @@ In order: data/dottore.csv (build_thesaurus.py); the page, pages/dottore.html in
 (sitepath.py), from the interface source tools/dottore_page.html; a text copy, work/text/dottore.md (not
 published); and the play's page (build_play.py). tools/publish_site.py then puts the pages online.
 
-Heads are shown without parentheticals, [Tetrad] tags and quotation marks, except where trimming would make two
+Heads are shown without parentheticals, [Tetrad] tags and quotation marks (search still matches the full head), except where trimming would make two
 heads identical (Logic, Nature, Spirit, Subjectivity, Phenomenology of Spirit); the source files keep the full names.
 
 Each entry is headed "6 Reines Nichts • Pure Nothing", with its place in the Hegelian system
@@ -135,6 +135,7 @@ def main():
         e = {'id': num(nid), 'h': head, 'g': '', 'o': None, 'p': path, 'pos': pos}
         e['l'], e['k'] = label(nodes[nid]), int(nodes[nid]['depth'])   # label and depth, for the map
         e['d'] = d      # the gloss, revealed by clicking the headword
+        if r['Head'].strip() != en[nid]: e['x'] = r['Head'].strip()   # the full head, parentheticals included: searched, not shown
         hd, ht, hc = (r.get(k, '').strip() for k in ('Hegel definition', 'Hegel texts', 'Hegel citations'))
         texts = []                                        # [work, [locations]]
         for line in ht.split('\n') if ht else []:

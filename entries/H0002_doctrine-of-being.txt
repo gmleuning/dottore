@@ -1,4 +1,4 @@
-# 2 Doctrine of Being
+# 2 Doctrine of Being (Immediacy, In Itself)
 # Logic
 G: Lehre vom Sein
 Gloss: The study of the simplest concepts, those that describe a thing directly as it is, without reference to anything behind it. Each such concept, when thought through, gives way to another.
@@ -37,10 +37,13 @@ Phr:
   the way of all flesh
 
 # ---- Hegel ----
-Def: The doctrine of being is the first book of the Logic, in which being is considered as the indeterminate immediate and as the sphere within which its own determinations and the movement of its reflection fall. It is one sphere of the concept, set off against essence. In it being posits itself in three determinations: as determinateness, that is quality; as sublated determinateness, magnitude or quantity; and as qualitatively determined quantity, measure.
+Def: The doctrine of being is the first book of the Logic, in which being is considered as the indeterminate immediate and as the sphere within which its own determinations and the movement of its reflection fall. It is one sphere of the concept, set off against essence. In it being posits itself in three determinations: as determinateness, that is quality; as sublated determinateness, magnitude or quantity; and as qualitatively determined quantity, measure. In the Encyclopaedia's division it is the doctrine of thought in its immediacy, of the concept only in itself, or implicitly; its dialectical process is passing over into another.
 Texts:
   The Science of Logic
     The Doctrine of Being
+  The Encyclopaedia Logic
+    §83
+    §84
 Citations:
   Being is determined, first, as against another in general; secondly, it is internally self-determining; thirdly, as this preliminary division is cast off, it is the abstract indeterminateness and immediacy in which it must be the beginning.
     — The Science of Logic, The Doctrine of Being (tr. di Giovanni)
@@ -52,3 +55,7 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 80
   Die Lehre vom Sein enthält den ersten Satz »Das Sein ist Wesen«.
     — Wissenschaft der Logik II, Werke 6, S. 125
+  Logic falls into three parts: I. The Doctrine of Being; II. The Doctrine of Essence; III. The Doctrine of the Concept and [of the] Idea. In other words [it is divided] into the doctrine of thought: I. In its immediacy—the doctrine of the Concept in-itself; II. In its reflection and mediation—[the doctrine of] the being-for-itself and shine [or semblance] of the Concept; III. In its being-returned-into-itself and its developed being-with-itself—[the doctrine of] the Concept in- and for-itself.
+    — Encyclopedia §83 (tr. Geraets, Suchting and Harris)
+    DE: Die Logik zerfällt in drei Teile: I. Die Lehre von dem Sein. II. Die Lehre von dem Wesen. III. Die Lehre von dem Begriffe und der Idee. Nämlich in die Lehre von dem Gedanken: I. In seiner Unmittelbarkeit, - dem Begriffe an sich. II. In seiner Reflexion und Vermittlung, - dem Fürsichsein und Schein des Begriffes. III. In seinem Zurückgekehrtsein in sich selbst und seinem entwickelten Beisichsein, - dem Begriffe an und für sich.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §83, Werke 8, S. 179

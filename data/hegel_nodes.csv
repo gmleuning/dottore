@@ -1,228 +1,228 @@
 ﻿node_id,label,name,parent_id,depth,path
 H0001,一.,Logic,,0,一. Logic
-H0002,1.,Doctrine of Being,H0001,1,一. Logic › 1. Doctrine of Being
-H0003,i.,Determinateness (Quality),H0002,2,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality)
-H0004,α.,Being,H0003,3,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being
-H0005,a.,Pure Being,H0004,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › a. Pure Being
-H0006,b.,Pure Nothing,H0004,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › b. Pure Nothing
-H0007,c.,Becoming,H0004,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › c. Becoming
-H0008,i.,Unity of Being and Nothing,H0007,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › c. Becoming › i. Unity of Being and Nothing
-H0009,ii.,Moments of Becoming,H0007,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › c. Becoming › ii. Moments of Becoming
-H0010,1.,Coming-to-Be,H0009,6,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › c. Becoming › ii. Moments of Becoming › 1. Coming-to-Be
-H0011,2.,Ceasing-to-Be,H0009,6,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › c. Becoming › ii. Moments of Becoming › 2. Ceasing-to-Be
-H0012,iii.,Sublation,H0007,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › α. Being › c. Becoming › iii. Sublation
-H0013,β.,Determinate Being,H0003,3,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being
-H0014,a.,Determinate Being as Such,H0013,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such
-H0015,i.,Determinate Being in General,H0014,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › i. Determinate Being in General
-H0016,ii.,Quality,H0014,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › ii. Quality
-H0017,iii.,Something,H0014,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › iii. Something
-H0018,b.,Finitude,H0013,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude
-H0019,i.,Something and Other,H0018,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › i. Something and Other
-H0020,ii.,"Determination, Constitution, and Limit",H0018,5,"一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit"
-H0021,1.,Determination,H0020,6,"一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit › 1. Determination"
-H0022,2.,Constitution,H0020,6,"一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit › 2. Constitution"
-H0023,3.,Limit,H0020,6,"一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit › 3. Limit"
-H0024,iii.,Finitude as Such,H0018,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such
-H0025,1.,The Immediacy of Finitude,H0024,6,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 1. The Immediacy of Finitude
-H0026,2.,Restriction and the Ought,H0024,6,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought
-H0027,a.,Restriction,H0026,7,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought › a. Restriction
-H0028,b.,The Ought,H0026,7,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought › b. The Ought
-H0029,3.,Transition of the Finite into the Infinite,H0024,6,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 3. Transition of the Finite into the Infinite
-H0030,c.,Infinity,H0013,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › c. Infinity
-H0031,i.,The Infinite in General,H0030,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › c. Infinity › i. The Infinite in General
-H0032,ii.,Alternating Determination of the Finite and the Infinite,H0030,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › c. Infinity › ii. Alternating Determination of the Finite and the Infinite
-H0033,iii.,Affirmative Infinity,H0030,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › β. Determinate Being › c. Infinity › iii. Affirmative Infinity
-H0034,γ.,Being-for-Self,H0003,3,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self
-H0035,a.,Being-for-Self as Such,H0034,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such
-H0036,i.,Determinate Being and Being-for-Self,H0035,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such › i. Determinate Being and Being-for-Self
-H0037,ii.,Being-for-One,H0035,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such › ii. Being-for-One
-H0038,iii.,The One,H0035,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such › iii. The One
-H0039,b.,The One and the Many,H0034,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many
-H0040,i.,The One in Its Own Self,H0039,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many › i. The One in Its Own Self
-H0041,ii.,The One and the Void,H0039,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many › ii. The One and the Void
-H0042,iii.,Plurality,H0039,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many › iii. Plurality
-H0043,c.,Repulsion and Attraction,H0034,4,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction
-H0044,i.,Repulsion,H0043,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction › i. Repulsion
-H0045,ii.,Attraction,H0043,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction › ii. Attraction
-H0046,iii.,The Relation of Repulsion and Attraction,H0043,5,一. Logic › 1. Doctrine of Being › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction › iii. The Relation of Repulsion and Attraction
-H0047,ii.,Magnitude,H0002,2,一. Logic › 1. Doctrine of Being › ii. Magnitude
-H0048,α.,Quantity,H0047,3,一. Logic › 1. Doctrine of Being › ii. Magnitude › α. Quantity
-H0049,a.,Pure Quantity,H0048,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › α. Quantity › a. Pure Quantity
-H0050,b.,Continuous and Discrete Magnitude,H0048,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude
-H0051,i.,Continuous Magnitude,H0050,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude › i. Continuous Magnitude
-H0052,ii.,Discrete Magnitude,H0050,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude › ii. Discrete Magnitude
-H0053,c.,Limitation of Quantity,H0048,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › α. Quantity › c. Limitation of Quantity
-H0054,β.,Quantum,H0047,3,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum
-H0055,a.,Number,H0054,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › a. Number
-H0056,b.,Extensive and Intensive Quantum (Degree),H0054,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree)
-H0057,i.,Extensive Quantum,H0056,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › i. Extensive Quantum
-H0058,ii.,Intensive Quantum,H0056,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › ii. Intensive Quantum
-H0059,iii.,Identity of Extensive and Intensive Magnitude,H0056,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › iii. Identity of Extensive and Intensive Magnitude
-H0060,iv.,Alteration of Quantum,H0056,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › iv. Alteration of Quantum
-H0061,c.,Quantitative Infinity,H0054,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › c. Quantitative Infinity
-H0062,i.,Concept of Quantitative Infinity,H0061,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › c. Quantitative Infinity › i. Concept of Quantitative Infinity
-H0063,ii.,The Quantitative Infinite Progress,H0061,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › c. Quantitative Infinity › ii. The Quantitative Infinite Progress
-H0064,iii.,The Infinity of Quantum,H0061,5,一. Logic › 1. Doctrine of Being › ii. Magnitude › β. Quantum › c. Quantitative Infinity › iii. The Infinity of Quantum
-H0065,γ.,Quantitative Ratio,H0047,3,一. Logic › 1. Doctrine of Being › ii. Magnitude › γ. Quantitative Ratio
-H0066,a.,Direct Ratio,H0065,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › γ. Quantitative Ratio › a. Direct Ratio
-H0067,b.,Inverse Ratio,H0065,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › γ. Quantitative Ratio › b. Inverse Ratio
-H0068,c.,Ratio of Powers,H0065,4,一. Logic › 1. Doctrine of Being › ii. Magnitude › γ. Quantitative Ratio › c. Ratio of Powers
-H0069,iii.,Measure,H0002,2,一. Logic › 1. Doctrine of Being › iii. Measure
-H0070,α.,Specific Quantity,H0069,3,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity
-H0071,a.,The Specific Quantum,H0070,4,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity › a. The Specific Quantum
-H0072,b.,Specifying Measure,H0070,4,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity › b. Specifying Measure
-H0073,i.,The Rule,H0072,5,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity › b. Specifying Measure › i. The Rule
-H0074,ii.,Specifying Measure Proper,H0072,5,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity › b. Specifying Measure › ii. Specifying Measure Proper
-H0075,iii.,Relation of the Two Sides as Qualities,H0072,5,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity › b. Specifying Measure › iii. Relation of the Two Sides as Qualities
-H0076,c.,Being-for-Self in Measure,H0070,4,一. Logic › 1. Doctrine of Being › iii. Measure › α. Specific Quantity › c. Being-for-Self in Measure
-H0077,β.,Real Measure,H0069,3,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure
-H0078,a.,The Relation of Self-Subsistent Measures,H0077,4,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures
-H0079,i.,Combination of Two Measures,H0078,5,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures › i. Combination of Two Measures
-H0080,ii.,Measure as a Series of Measure Relations,H0078,5,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures › ii. Measure as a Series of Measure Relations
-H0081,iii.,Elective Affinity of Measures,H0078,5,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures › iii. Elective Affinity of Measures
-H0082,b.,Nodal Line of Measure Relations,H0077,4,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure › b. Nodal Line of Measure Relations
-H0083,c.,The Measureless,H0077,4,一. Logic › 1. Doctrine of Being › iii. Measure › β. Real Measure › c. The Measureless
-H0084,γ.,The Becoming of Essence,H0069,3,一. Logic › 1. Doctrine of Being › iii. Measure › γ. The Becoming of Essence
-H0085,a.,Absolute Indifference,H0084,4,一. Logic › 1. Doctrine of Being › iii. Measure › γ. The Becoming of Essence › a. Absolute Indifference
-H0086,b.,Indifference as Inverse Ratio of Its Factors,H0084,4,一. Logic › 1. Doctrine of Being › iii. Measure › γ. The Becoming of Essence › b. Indifference as Inverse Ratio of Its Factors
-H0087,c.,Transition into Essence,H0084,4,一. Logic › 1. Doctrine of Being › iii. Measure › γ. The Becoming of Essence › c. Transition into Essence
-H0088,2.,Doctrine of Essence,H0001,1,一. Logic › 2. Doctrine of Essence
-H0089,i.,Essence as Reflection Within Itself,H0088,2,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself
-H0090,α.,Shine,H0089,3,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine
-H0091,a.,The Essential and the Unessential,H0090,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine › a. The Essential and the Unessential
-H0092,b.,Shine Proper,H0090,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine › b. Shine Proper
-H0093,c.,Reflection,H0090,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine › c. Reflection
-H0094,i.,Positing Reflection,H0093,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine › c. Reflection › i. Positing Reflection
-H0095,ii.,External Reflection,H0093,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine › c. Reflection › ii. External Reflection
-H0096,iii.,Determining Reflection,H0093,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › α. Shine › c. Reflection › iii. Determining Reflection
-H0097,β.,Determinations of Reflection,H0089,3,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection
-H0098,a.,Identity,H0097,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection › a. Identity
-H0099,b.,Difference,H0097,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference
-H0100,i.,Absolute Difference,H0099,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference › i. Absolute Difference
-H0101,ii.,Diversity,H0099,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference › ii. Diversity
-H0102,iii.,Opposition,H0099,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference › iii. Opposition
-H0103,c.,Contradiction,H0097,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › β. Determinations of Reflection › c. Contradiction
-H0104,γ.,Ground,H0089,3,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground
-H0105,a.,Absolute Ground,H0104,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground
-H0106,i.,Form and Essence,H0105,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground › i. Form and Essence
-H0107,ii.,Form and Matter,H0105,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground › ii. Form and Matter
-H0108,iii.,Form and Content,H0105,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground › iii. Form and Content
-H0109,b.,Determinate Ground,H0104,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground
-H0110,i.,Formal Ground,H0109,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground › i. Formal Ground
-H0111,ii.,Real Ground,H0109,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground › ii. Real Ground
-H0112,iii.,The Complete Ground,H0109,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground › iii. The Complete Ground
-H0113,c.,Condition,H0104,4,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › c. Condition
-H0114,i.,The Relatively Unconditioned,H0113,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › c. Condition › i. The Relatively Unconditioned
-H0115,ii.,The Absolutely Unconditioned,H0113,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › c. Condition › ii. The Absolutely Unconditioned
-H0116,iii.,Emergence of the Fact (Sache) into Existence,H0113,5,一. Logic › 2. Doctrine of Essence › i. Essence as Reflection Within Itself › γ. Ground › c. Condition › iii. Emergence of the Fact (Sache) into Existence
-H0117,ii.,Appearance,H0088,2,一. Logic › 2. Doctrine of Essence › ii. Appearance
-H0118,α.,Existence,H0117,3,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence
-H0119,a.,The Thing and Its Properties,H0118,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence › a. The Thing and Its Properties
-H0120,i.,Thing-in-Itself and Existence,H0119,5,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence › a. The Thing and Its Properties › i. Thing-in-Itself and Existence
-H0121,ii.,Property of the Thing,H0119,5,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence › a. The Thing and Its Properties › ii. Property of the Thing
-H0122,iii.,Reciprocal Action of Things,H0119,5,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence › a. The Thing and Its Properties › iii. Reciprocal Action of Things
-H0123,b.,The Constitution of the Thing out of Matters,H0118,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence › b. The Constitution of the Thing out of Matters
-H0124,c.,Dissolution of the Thing,H0118,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › α. Existence › c. Dissolution of the Thing
-H0125,β.,Appearance Proper,H0117,3,一. Logic › 2. Doctrine of Essence › ii. Appearance › β. Appearance Proper
-H0126,a.,The Law of Appearance,H0125,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › β. Appearance Proper › a. The Law of Appearance
-H0127,b.,The World of Appearance and the World-in-Itself,H0125,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › β. Appearance Proper › b. The World of Appearance and the World-in-Itself
-H0128,c.,Dissolution of Appearance,H0125,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › β. Appearance Proper › c. Dissolution of Appearance
-H0129,γ.,Essential Relation,H0117,3,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation
-H0130,a.,Relation of Whole and Parts,H0129,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation › a. Relation of Whole and Parts
-H0131,b.,Relation of Force and Its Expression,H0129,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression
-H0132,i.,Conditionedness of Force,H0131,5,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression › i. Conditionedness of Force
-H0133,ii.,Solicitation of Force,H0131,5,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression › ii. Solicitation of Force
-H0134,iii.,Infinity of Force,H0131,5,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression › iii. Infinity of Force
-H0135,c.,Relation of Outer and Inner,H0129,4,一. Logic › 2. Doctrine of Essence › ii. Appearance › γ. Essential Relation › c. Relation of Outer and Inner
-H0136,iii.,Actuality,H0088,2,一. Logic › 2. Doctrine of Essence › iii. Actuality
-H0137,α.,The Absolute,H0136,3,一. Logic › 2. Doctrine of Essence › iii. Actuality › α. The Absolute
-H0138,a.,Exposition of the Absolute,H0137,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › α. The Absolute › a. Exposition of the Absolute
-H0139,b.,The Absolute Attribute,H0137,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › α. The Absolute › b. The Absolute Attribute
-H0140,c.,The Mode of the Absolute,H0137,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › α. The Absolute › c. The Mode of the Absolute
-H0141,β.,Modal Actuality,H0136,3,一. Logic › 2. Doctrine of Essence › iii. Actuality › β. Modal Actuality
-H0142,a.,"Contingency (Formal Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence › iii. Actuality › β. Modal Actuality › a. Contingency (Formal Actuality, Possibility, and Necessity)"
-H0143,b.,"Relative Necessity (Real Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence › iii. Actuality › β. Modal Actuality › b. Relative Necessity (Real Actuality, Possibility, and Necessity)"
-H0144,c.,Absolute Necessity,H0141,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › β. Modal Actuality › c. Absolute Necessity
-H0145,γ.,Absolute Relation,H0136,3,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation
-H0146,a.,Relation of Substantiality,H0145,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation › a. Relation of Substantiality
-H0147,b.,Relation of Causality,H0145,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation › b. Relation of Causality
-H0148,i.,Formal Causality,H0147,5,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation › b. Relation of Causality › i. Formal Causality
-H0149,ii.,The Determinate Relation of Causality,H0147,5,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation › b. Relation of Causality › ii. The Determinate Relation of Causality
-H0150,iii.,Action and Reaction,H0147,5,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation › b. Relation of Causality › iii. Action and Reaction
-H0151,c.,Reciprocity,H0145,4,一. Logic › 2. Doctrine of Essence › iii. Actuality › γ. Absolute Relation › c. Reciprocity
-H0152,3.,Doctrine of the Concept,H0001,1,一. Logic › 3. Doctrine of the Concept
-H0153,i.,Subjectivity,H0152,2,一. Logic › 3. Doctrine of the Concept › i. Subjectivity
-H0154,α.,The Concept as Such,H0153,3,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › α. The Concept as Such
-H0155,a.,The Universal Concept,H0154,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › α. The Concept as Such › a. The Universal Concept
-H0156,b.,The Particular Concept,H0154,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › α. The Concept as Such › b. The Particular Concept
-H0157,c.,The Singular Concept,H0154,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › α. The Concept as Such › c. The Singular Concept
-H0158,β.,Judgment,H0153,3,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment
-H0159,a.,Judgment of Existence (Qualitative Judgment),H0158,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment)
-H0160,i.,Positive Judgment,H0159,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment) › i. Positive Judgment
-H0161,ii.,Negative Judgment,H0159,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment) › ii. Negative Judgment
-H0162,iii.,Infinite Judgment,H0159,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment) › iii. Infinite Judgment
-H0163,b.,Judgment of Reflection,H0158,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › b. Judgment of Reflection
-H0164,i.,Singular Judgment,H0163,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › b. Judgment of Reflection › i. Singular Judgment
-H0165,ii.,Particular Judgment,H0163,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › b. Judgment of Reflection › ii. Particular Judgment
-H0166,iii.,Universal Judgment,H0163,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › b. Judgment of Reflection › iii. Universal Judgment
-H0167,c.,Judgment of Necessity,H0158,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › c. Judgment of Necessity
-H0168,i.,Categorical Judgment,H0167,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › c. Judgment of Necessity › i. Categorical Judgment
-H0169,ii.,Hypothetical Judgment,H0167,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › c. Judgment of Necessity › ii. Hypothetical Judgment
-H0170,iii.,Disjunctive Judgment,H0167,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › c. Judgment of Necessity › iii. Disjunctive Judgment
-H0171,d.,Judgment of the Concept,H0158,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › d. Judgment of the Concept
-H0172,i.,Assertoric Judgment,H0171,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › d. Judgment of the Concept › i. Assertoric Judgment
-H0173,ii.,Problematic Judgment,H0171,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › d. Judgment of the Concept › ii. Problematic Judgment
-H0174,iii.,Apodictic Judgment,H0171,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › β. Judgment › d. Judgment of the Concept › iii. Apodictic Judgment
-H0175,γ.,Syllogism,H0153,3,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism
-H0176,a.,Syllogism of Existence (Qualitative Syllogism),H0175,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism)
-H0177,i.,First Figure,H0176,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › i. First Figure
-H0178,ii.,Second Figure,H0176,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › ii. Second Figure
-H0179,iii.,Third Figure,H0176,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › iii. Third Figure
-H0180,iv.,Fourth (Mathematical) Figure,H0176,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › iv. Fourth (Mathematical) Figure
-H0181,b.,Syllogism of Reflection,H0175,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection
-H0182,i.,Syllogism of Allness,H0181,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection › i. Syllogism of Allness
-H0183,ii.,Syllogism of Induction,H0181,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection › ii. Syllogism of Induction
-H0184,iii.,Syllogism of Analogy,H0181,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection › iii. Syllogism of Analogy
-H0185,c.,Syllogism of Necessity,H0175,4,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity
-H0186,i.,Categorical Syllogism,H0185,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity › i. Categorical Syllogism
-H0187,ii.,Hypothetical Syllogism,H0185,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity › ii. Hypothetical Syllogism
-H0188,iii.,Disjunctive Syllogism,H0185,5,一. Logic › 3. Doctrine of the Concept › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity › iii. Disjunctive Syllogism
-H0189,ii.,Objectivity,H0152,2,一. Logic › 3. Doctrine of the Concept › ii. Objectivity
-H0190,α.,Mechanism,H0189,3,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism
-H0191,a.,The Mechanical Object,H0190,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › a. The Mechanical Object
-H0192,b.,The Mechanical Process,H0190,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › b. The Mechanical Process
-H0193,i.,The Formal Mechanical Process,H0192,5,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › b. The Mechanical Process › i. The Formal Mechanical Process
-H0194,ii.,The Real Mechanical Process,H0192,5,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › b. The Mechanical Process › ii. The Real Mechanical Process
-H0195,iii.,The Product of the Mechanical Process,H0192,5,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › b. The Mechanical Process › iii. The Product of the Mechanical Process
-H0196,c.,Absolute Mechanism,H0190,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › c. Absolute Mechanism
-H0197,i.,The Centre,H0196,5,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › c. Absolute Mechanism › i. The Centre
-H0198,ii.,Law,H0196,5,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › c. Absolute Mechanism › ii. Law
-H0199,iii.,Transition of Mechanism,H0196,5,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › α. Mechanism › c. Absolute Mechanism › iii. Transition of Mechanism
-H0200,β.,Chemism,H0189,3,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › β. Chemism
-H0201,a.,The Chemical Object,H0200,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › β. Chemism › a. The Chemical Object
-H0202,b.,The Chemical Process,H0200,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › β. Chemism › b. The Chemical Process
-H0203,c.,Transition of Chemism,H0200,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › β. Chemism › c. Transition of Chemism
-H0204,γ.,Teleology,H0189,3,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › γ. Teleology
-H0205,a.,The Subjective End,H0204,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › γ. Teleology › a. The Subjective End
-H0206,b.,The Means,H0204,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › γ. Teleology › b. The Means
-H0207,c.,The Realized End,H0204,4,一. Logic › 3. Doctrine of the Concept › ii. Objectivity › γ. Teleology › c. The Realized End
-H0208,iii.,Idea,H0152,2,一. Logic › 3. Doctrine of the Concept › iii. Idea
-H0209,α.,Life,H0208,3,一. Logic › 3. Doctrine of the Concept › iii. Idea › α. Life
-H0210,a.,The Living Individual,H0209,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › α. Life › a. The Living Individual
-H0211,b.,The Life Process,H0209,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › α. Life › b. The Life Process
-H0212,c.,The Genus,H0209,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › α. Life › c. The Genus
-H0213,β.,The Idea of Cognition,H0208,3,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition
-H0214,a.,The Idea of the True,H0213,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › a. The Idea of the True
-H0215,i.,Analytic Cognition,H0214,5,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › i. Analytic Cognition
-H0216,ii.,Synthetic Cognition,H0214,5,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition
-H0217,1.,Definition,H0216,6,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition › 1. Definition
-H0218,2.,Division,H0216,6,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition › 2. Division
-H0219,3.,Theorem,H0216,6,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition › 3. Theorem
-H0220,b.,The Idea of the Good,H0213,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › β. The Idea of Cognition › b. The Idea of the Good
-H0221,γ.,The Absolute Idea,H0208,3,一. Logic › 3. Doctrine of the Concept › iii. Idea › γ. The Absolute Idea
-H0222,a.,Beginning,H0221,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › γ. The Absolute Idea › a. Beginning
-H0223,b.,Advance,H0221,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › γ. The Absolute Idea › b. Advance
-H0224,c.,End,H0221,4,一. Logic › 3. Doctrine of the Concept › iii. Idea › γ. The Absolute Idea › c. End
+H0002,1.,"Doctrine of Being (Immediacy, In Itself)",H0001,1,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself)"
+H0003,i.,Determinateness (Quality),H0002,2,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality)"
+H0004,α.,Being,H0003,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being"
+H0005,a.,Pure Being,H0004,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › a. Pure Being"
+H0006,b.,Pure Nothing,H0004,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › b. Pure Nothing"
+H0007,c.,Becoming,H0004,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › c. Becoming"
+H0008,i.,Unity of Being and Nothing,H0007,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › c. Becoming › i. Unity of Being and Nothing"
+H0009,ii.,Moments of Becoming,H0007,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › c. Becoming › ii. Moments of Becoming"
+H0010,1.,Coming-to-Be,H0009,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › c. Becoming › ii. Moments of Becoming › 1. Coming-to-Be"
+H0011,2.,Ceasing-to-Be,H0009,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › c. Becoming › ii. Moments of Becoming › 2. Ceasing-to-Be"
+H0012,iii.,Sublation,H0007,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › α. Being › c. Becoming › iii. Sublation"
+H0013,β.,Determinate Being,H0003,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being"
+H0014,a.,Determinate Being as Such,H0013,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such"
+H0015,i.,Determinate Being in General,H0014,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › i. Determinate Being in General"
+H0016,ii.,Quality,H0014,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › ii. Quality"
+H0017,iii.,Something,H0014,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › iii. Something"
+H0018,b.,Finitude,H0013,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude"
+H0019,i.,Something and Other,H0018,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › i. Something and Other"
+H0020,ii.,"Determination, Constitution, and Limit",H0018,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit"
+H0021,1.,Determination,H0020,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit › 1. Determination"
+H0022,2.,Constitution,H0020,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit › 2. Constitution"
+H0023,3.,Limit,H0020,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit › 3. Limit"
+H0024,iii.,Finitude as Such,H0018,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such"
+H0025,1.,The Immediacy of Finitude,H0024,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 1. The Immediacy of Finitude"
+H0026,2.,Restriction and the Ought,H0024,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought"
+H0027,a.,Restriction,H0026,7,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought › a. Restriction"
+H0028,b.,The Ought,H0026,7,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought › b. The Ought"
+H0029,3.,Transition of the Finite into the Infinite,H0024,6,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 3. Transition of the Finite into the Infinite"
+H0030,c.,Infinity,H0013,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › c. Infinity"
+H0031,i.,The Infinite in General,H0030,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › c. Infinity › i. The Infinite in General"
+H0032,ii.,Alternating Determination of the Finite and the Infinite,H0030,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › c. Infinity › ii. Alternating Determination of the Finite and the Infinite"
+H0033,iii.,Affirmative Infinity,H0030,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › β. Determinate Being › c. Infinity › iii. Affirmative Infinity"
+H0034,γ.,Being-for-Self,H0003,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self"
+H0035,a.,Being-for-Self as Such,H0034,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such"
+H0036,i.,Determinate Being and Being-for-Self,H0035,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such › i. Determinate Being and Being-for-Self"
+H0037,ii.,Being-for-One,H0035,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such › ii. Being-for-One"
+H0038,iii.,The One,H0035,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › a. Being-for-Self as Such › iii. The One"
+H0039,b.,The One and the Many,H0034,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many"
+H0040,i.,The One in Its Own Self,H0039,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many › i. The One in Its Own Self"
+H0041,ii.,The One and the Void,H0039,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many › ii. The One and the Void"
+H0042,iii.,Plurality,H0039,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › b. The One and the Many › iii. Plurality"
+H0043,c.,Repulsion and Attraction,H0034,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction"
+H0044,i.,Repulsion,H0043,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction › i. Repulsion"
+H0045,ii.,Attraction,H0043,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction › ii. Attraction"
+H0046,iii.,The Relation of Repulsion and Attraction,H0043,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › i. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction › iii. The Relation of Repulsion and Attraction"
+H0047,ii.,Magnitude,H0002,2,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude"
+H0048,α.,Quantity,H0047,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › α. Quantity"
+H0049,a.,Pure Quantity,H0048,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › α. Quantity › a. Pure Quantity"
+H0050,b.,Continuous and Discrete Magnitude,H0048,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude"
+H0051,i.,Continuous Magnitude,H0050,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude › i. Continuous Magnitude"
+H0052,ii.,Discrete Magnitude,H0050,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude › ii. Discrete Magnitude"
+H0053,c.,Limitation of Quantity,H0048,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › α. Quantity › c. Limitation of Quantity"
+H0054,β.,Quantum,H0047,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum"
+H0055,a.,Number,H0054,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › a. Number"
+H0056,b.,Extensive and Intensive Quantum (Degree),H0054,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree)"
+H0057,i.,Extensive Quantum,H0056,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › i. Extensive Quantum"
+H0058,ii.,Intensive Quantum,H0056,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › ii. Intensive Quantum"
+H0059,iii.,Identity of Extensive and Intensive Magnitude,H0056,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › iii. Identity of Extensive and Intensive Magnitude"
+H0060,iv.,Alteration of Quantum,H0056,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › b. Extensive and Intensive Quantum (Degree) › iv. Alteration of Quantum"
+H0061,c.,Quantitative Infinity,H0054,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › c. Quantitative Infinity"
+H0062,i.,Concept of Quantitative Infinity,H0061,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › c. Quantitative Infinity › i. Concept of Quantitative Infinity"
+H0063,ii.,The Quantitative Infinite Progress,H0061,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › c. Quantitative Infinity › ii. The Quantitative Infinite Progress"
+H0064,iii.,The Infinity of Quantum,H0061,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › β. Quantum › c. Quantitative Infinity › iii. The Infinity of Quantum"
+H0065,γ.,Quantitative Ratio,H0047,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › γ. Quantitative Ratio"
+H0066,a.,Direct Ratio,H0065,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › γ. Quantitative Ratio › a. Direct Ratio"
+H0067,b.,Inverse Ratio,H0065,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › γ. Quantitative Ratio › b. Inverse Ratio"
+H0068,c.,Ratio of Powers,H0065,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › ii. Magnitude › γ. Quantitative Ratio › c. Ratio of Powers"
+H0069,iii.,Measure,H0002,2,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure"
+H0070,α.,Specific Quantity,H0069,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity"
+H0071,a.,The Specific Quantum,H0070,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity › a. The Specific Quantum"
+H0072,b.,Specifying Measure,H0070,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity › b. Specifying Measure"
+H0073,i.,The Rule,H0072,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity › b. Specifying Measure › i. The Rule"
+H0074,ii.,Specifying Measure Proper,H0072,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity › b. Specifying Measure › ii. Specifying Measure Proper"
+H0075,iii.,Relation of the Two Sides as Qualities,H0072,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity › b. Specifying Measure › iii. Relation of the Two Sides as Qualities"
+H0076,c.,Being-for-Self in Measure,H0070,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › α. Specific Quantity › c. Being-for-Self in Measure"
+H0077,β.,Real Measure,H0069,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure"
+H0078,a.,The Relation of Self-Subsistent Measures,H0077,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures"
+H0079,i.,Combination of Two Measures,H0078,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures › i. Combination of Two Measures"
+H0080,ii.,Measure as a Series of Measure Relations,H0078,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures › ii. Measure as a Series of Measure Relations"
+H0081,iii.,Elective Affinity of Measures,H0078,5,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures › iii. Elective Affinity of Measures"
+H0082,b.,Nodal Line of Measure Relations,H0077,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure › b. Nodal Line of Measure Relations"
+H0083,c.,The Measureless,H0077,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › β. Real Measure › c. The Measureless"
+H0084,γ.,The Becoming of Essence,H0069,3,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › γ. The Becoming of Essence"
+H0085,a.,Absolute Indifference,H0084,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › γ. The Becoming of Essence › a. Absolute Indifference"
+H0086,b.,Indifference as Inverse Ratio of Its Factors,H0084,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › γ. The Becoming of Essence › b. Indifference as Inverse Ratio of Its Factors"
+H0087,c.,Transition into Essence,H0084,4,"一. Logic › 1. Doctrine of Being (Immediacy, In Itself) › iii. Measure › γ. The Becoming of Essence › c. Transition into Essence"
+H0088,2.,Doctrine of Essence (Mediation),H0001,1,一. Logic › 2. Doctrine of Essence (Mediation)
+H0089,i.,Essence as Reflection Within Itself,H0088,2,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself
+H0090,α.,Shine,H0089,3,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine
+H0091,a.,The Essential and the Unessential,H0090,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine › a. The Essential and the Unessential
+H0092,b.,Shine Proper,H0090,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine › b. Shine Proper
+H0093,c.,Reflection,H0090,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine › c. Reflection
+H0094,i.,Positing Reflection,H0093,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine › c. Reflection › i. Positing Reflection
+H0095,ii.,External Reflection,H0093,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine › c. Reflection › ii. External Reflection
+H0096,iii.,Determining Reflection,H0093,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › α. Shine › c. Reflection › iii. Determining Reflection
+H0097,β.,Determinations of Reflection,H0089,3,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection
+H0098,a.,Identity,H0097,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection › a. Identity
+H0099,b.,Difference,H0097,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference
+H0100,i.,Absolute Difference,H0099,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference › i. Absolute Difference
+H0101,ii.,Diversity,H0099,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference › ii. Diversity
+H0102,iii.,Opposition,H0099,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference › iii. Opposition
+H0103,c.,Contradiction,H0097,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › β. Determinations of Reflection › c. Contradiction
+H0104,γ.,Ground,H0089,3,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground
+H0105,a.,Absolute Ground,H0104,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground
+H0106,i.,Form and Essence,H0105,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground › i. Form and Essence
+H0107,ii.,Form and Matter,H0105,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground › ii. Form and Matter
+H0108,iii.,Form and Content,H0105,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground › iii. Form and Content
+H0109,b.,Determinate Ground,H0104,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground
+H0110,i.,Formal Ground,H0109,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground › i. Formal Ground
+H0111,ii.,Real Ground,H0109,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground › ii. Real Ground
+H0112,iii.,The Complete Ground,H0109,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground › iii. The Complete Ground
+H0113,c.,Condition,H0104,4,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › c. Condition
+H0114,i.,The Relatively Unconditioned,H0113,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › c. Condition › i. The Relatively Unconditioned
+H0115,ii.,The Absolutely Unconditioned,H0113,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › c. Condition › ii. The Absolutely Unconditioned
+H0116,iii.,Emergence of the Fact (Sache) into Existence,H0113,5,一. Logic › 2. Doctrine of Essence (Mediation) › i. Essence as Reflection Within Itself › γ. Ground › c. Condition › iii. Emergence of the Fact (Sache) into Existence
+H0117,ii.,Appearance,H0088,2,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance
+H0118,α.,Existence,H0117,3,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence
+H0119,a.,The Thing and Its Properties,H0118,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence › a. The Thing and Its Properties
+H0120,i.,Thing-in-Itself and Existence,H0119,5,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence › a. The Thing and Its Properties › i. Thing-in-Itself and Existence
+H0121,ii.,Property of the Thing,H0119,5,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence › a. The Thing and Its Properties › ii. Property of the Thing
+H0122,iii.,Reciprocal Action of Things,H0119,5,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence › a. The Thing and Its Properties › iii. Reciprocal Action of Things
+H0123,b.,The Constitution of the Thing out of Matters,H0118,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence › b. The Constitution of the Thing out of Matters
+H0124,c.,Dissolution of the Thing,H0118,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › α. Existence › c. Dissolution of the Thing
+H0125,β.,Appearance Proper,H0117,3,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › β. Appearance Proper
+H0126,a.,The Law of Appearance,H0125,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › β. Appearance Proper › a. The Law of Appearance
+H0127,b.,The World of Appearance and the World-in-Itself,H0125,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › β. Appearance Proper › b. The World of Appearance and the World-in-Itself
+H0128,c.,Dissolution of Appearance,H0125,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › β. Appearance Proper › c. Dissolution of Appearance
+H0129,γ.,Essential Relation,H0117,3,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation
+H0130,a.,Relation of Whole and Parts,H0129,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation › a. Relation of Whole and Parts
+H0131,b.,Relation of Force and Its Expression,H0129,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression
+H0132,i.,Conditionedness of Force,H0131,5,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression › i. Conditionedness of Force
+H0133,ii.,Solicitation of Force,H0131,5,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression › ii. Solicitation of Force
+H0134,iii.,Infinity of Force,H0131,5,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation › b. Relation of Force and Its Expression › iii. Infinity of Force
+H0135,c.,Relation of Outer and Inner,H0129,4,一. Logic › 2. Doctrine of Essence (Mediation) › ii. Appearance › γ. Essential Relation › c. Relation of Outer and Inner
+H0136,iii.,Actuality,H0088,2,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality
+H0137,α.,The Absolute,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute
+H0138,a.,Exposition of the Absolute,H0137,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute › a. Exposition of the Absolute
+H0139,b.,The Absolute Attribute,H0137,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute › b. The Absolute Attribute
+H0140,c.,The Mode of the Absolute,H0137,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute › c. The Mode of the Absolute
+H0141,β.,Modal Actuality,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality
+H0142,a.,"Contingency (Formal Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality › a. Contingency (Formal Actuality, Possibility, and Necessity)"
+H0143,b.,"Relative Necessity (Real Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality › b. Relative Necessity (Real Actuality, Possibility, and Necessity)"
+H0144,c.,Absolute Necessity,H0141,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality › c. Absolute Necessity
+H0145,γ.,Absolute Relation,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation
+H0146,a.,Relation of Substantiality,H0145,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › a. Relation of Substantiality
+H0147,b.,Relation of Causality,H0145,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › b. Relation of Causality
+H0148,i.,Formal Causality,H0147,5,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › b. Relation of Causality › i. Formal Causality
+H0149,ii.,The Determinate Relation of Causality,H0147,5,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › b. Relation of Causality › ii. The Determinate Relation of Causality
+H0150,iii.,Action and Reaction,H0147,5,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › b. Relation of Causality › iii. Action and Reaction
+H0151,c.,Reciprocity,H0145,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › c. Reciprocity
+H0152,3.,Doctrine of the Concept (In and For Itself),H0001,1,一. Logic › 3. Doctrine of the Concept (In and For Itself)
+H0153,i.,Subjectivity,H0152,2,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity
+H0154,α.,The Concept as Such,H0153,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › α. The Concept as Such
+H0155,a.,The Universal Concept,H0154,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › α. The Concept as Such › a. The Universal Concept
+H0156,b.,The Particular Concept,H0154,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › α. The Concept as Such › b. The Particular Concept
+H0157,c.,The Singular Concept,H0154,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › α. The Concept as Such › c. The Singular Concept
+H0158,β.,Judgment,H0153,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment
+H0159,a.,Judgment of Existence (Qualitative Judgment),H0158,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment)
+H0160,i.,Positive Judgment,H0159,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment) › i. Positive Judgment
+H0161,ii.,Negative Judgment,H0159,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment) › ii. Negative Judgment
+H0162,iii.,Infinite Judgment,H0159,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment) › iii. Infinite Judgment
+H0163,b.,Judgment of Reflection,H0158,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › b. Judgment of Reflection
+H0164,i.,Singular Judgment,H0163,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › b. Judgment of Reflection › i. Singular Judgment
+H0165,ii.,Particular Judgment,H0163,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › b. Judgment of Reflection › ii. Particular Judgment
+H0166,iii.,Universal Judgment,H0163,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › b. Judgment of Reflection › iii. Universal Judgment
+H0167,c.,Judgment of Necessity,H0158,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › c. Judgment of Necessity
+H0168,i.,Categorical Judgment,H0167,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › c. Judgment of Necessity › i. Categorical Judgment
+H0169,ii.,Hypothetical Judgment,H0167,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › c. Judgment of Necessity › ii. Hypothetical Judgment
+H0170,iii.,Disjunctive Judgment,H0167,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › c. Judgment of Necessity › iii. Disjunctive Judgment
+H0171,d.,Judgment of the Concept,H0158,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › d. Judgment of the Concept
+H0172,i.,Assertoric Judgment,H0171,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › d. Judgment of the Concept › i. Assertoric Judgment
+H0173,ii.,Problematic Judgment,H0171,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › d. Judgment of the Concept › ii. Problematic Judgment
+H0174,iii.,Apodictic Judgment,H0171,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › β. Judgment › d. Judgment of the Concept › iii. Apodictic Judgment
+H0175,γ.,Syllogism,H0153,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism
+H0176,a.,Syllogism of Existence (Qualitative Syllogism),H0175,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism)
+H0177,i.,First Figure,H0176,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › i. First Figure
+H0178,ii.,Second Figure,H0176,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › ii. Second Figure
+H0179,iii.,Third Figure,H0176,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › iii. Third Figure
+H0180,iv.,Fourth (Mathematical) Figure,H0176,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism) › iv. Fourth (Mathematical) Figure
+H0181,b.,Syllogism of Reflection,H0175,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection
+H0182,i.,Syllogism of Allness,H0181,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection › i. Syllogism of Allness
+H0183,ii.,Syllogism of Induction,H0181,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection › ii. Syllogism of Induction
+H0184,iii.,Syllogism of Analogy,H0181,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › b. Syllogism of Reflection › iii. Syllogism of Analogy
+H0185,c.,Syllogism of Necessity,H0175,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity
+H0186,i.,Categorical Syllogism,H0185,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity › i. Categorical Syllogism
+H0187,ii.,Hypothetical Syllogism,H0185,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity › ii. Hypothetical Syllogism
+H0188,iii.,Disjunctive Syllogism,H0185,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › i. Subjectivity › γ. Syllogism › c. Syllogism of Necessity › iii. Disjunctive Syllogism
+H0189,ii.,Objectivity,H0152,2,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity
+H0190,α.,Mechanism,H0189,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism
+H0191,a.,The Mechanical Object,H0190,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › a. The Mechanical Object
+H0192,b.,The Mechanical Process,H0190,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › b. The Mechanical Process
+H0193,i.,The Formal Mechanical Process,H0192,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › b. The Mechanical Process › i. The Formal Mechanical Process
+H0194,ii.,The Real Mechanical Process,H0192,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › b. The Mechanical Process › ii. The Real Mechanical Process
+H0195,iii.,The Product of the Mechanical Process,H0192,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › b. The Mechanical Process › iii. The Product of the Mechanical Process
+H0196,c.,Absolute Mechanism,H0190,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › c. Absolute Mechanism
+H0197,i.,The Centre,H0196,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › c. Absolute Mechanism › i. The Centre
+H0198,ii.,Law,H0196,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › c. Absolute Mechanism › ii. Law
+H0199,iii.,Transition of Mechanism,H0196,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › α. Mechanism › c. Absolute Mechanism › iii. Transition of Mechanism
+H0200,β.,Chemism,H0189,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › β. Chemism
+H0201,a.,The Chemical Object,H0200,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › β. Chemism › a. The Chemical Object
+H0202,b.,The Chemical Process,H0200,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › β. Chemism › b. The Chemical Process
+H0203,c.,Transition of Chemism,H0200,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › β. Chemism › c. Transition of Chemism
+H0204,γ.,Teleology,H0189,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › γ. Teleology
+H0205,a.,The Subjective End,H0204,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › γ. Teleology › a. The Subjective End
+H0206,b.,The Means,H0204,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › γ. Teleology › b. The Means
+H0207,c.,The Realized End,H0204,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › ii. Objectivity › γ. Teleology › c. The Realized End
+H0208,iii.,Idea,H0152,2,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea
+H0209,α.,Life,H0208,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › α. Life
+H0210,a.,The Living Individual,H0209,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › α. Life › a. The Living Individual
+H0211,b.,The Life Process,H0209,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › α. Life › b. The Life Process
+H0212,c.,The Genus,H0209,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › α. Life › c. The Genus
+H0213,β.,The Idea of Cognition,H0208,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition
+H0214,a.,The Idea of the True,H0213,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › a. The Idea of the True
+H0215,i.,Analytic Cognition,H0214,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › i. Analytic Cognition
+H0216,ii.,Synthetic Cognition,H0214,5,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition
+H0217,1.,Definition,H0216,6,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition › 1. Definition
+H0218,2.,Division,H0216,6,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition › 2. Division
+H0219,3.,Theorem,H0216,6,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › a. The Idea of the True › ii. Synthetic Cognition › 3. Theorem
+H0220,b.,The Idea of the Good,H0213,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › β. The Idea of Cognition › b. The Idea of the Good
+H0221,γ.,The Absolute Idea,H0208,3,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › γ. The Absolute Idea
+H0222,a.,Beginning,H0221,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › γ. The Absolute Idea › a. Beginning
+H0223,b.,Advance,H0221,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › γ. The Absolute Idea › b. Advance
+H0224,c.,End,H0221,4,一. Logic › 3. Doctrine of the Concept (In and For Itself) › iii. Idea › γ. The Absolute Idea › c. End
 H0225,二.,Nature,,0,二. Nature
 H0226,1.,Mechanics,H0225,1,二. Nature › 1. Mechanics
 H0227,i.,Mathematical Mechanics (Space and Time),H0226,2,二. Nature › 1. Mechanics › i. Mathematical Mechanics (Space and Time)
@@ -1284,5 +1284,8 @@ H1282,a.,Phenomenology of Spirit (1807),H1281,4,三. Spirit › 3. Absolute Spir
 H1283,b.,Science of Logic,H1281,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › b. Science of Logic
 H1284,c.,Encyclopaedia of the Philosophical Sciences,H1281,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences
 H1285,i.,Logic (一),H1284,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一)
-H1286,ii.,Nature (二),H1284,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › ii. Nature (二)
-H1287,iii.,Spirit (三),H1284,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › iii. Spirit (三)
+H1286,1.,Understanding (the Abstract Side),H1285,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 1. Understanding (the Abstract Side)
+H1287,2.,Dialectic (the Negatively Rational Side),H1285,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 2. Dialectic (the Negatively Rational Side)
+H1288,3.,The Speculative (the Positively Rational Side),H1285,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 3. The Speculative (the Positively Rational Side)
+H1289,ii.,Nature (二),H1284,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › ii. Nature (二)
+H1290,iii.,Spirit (三),H1284,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › iii. Spirit (三)

@@ -1,11 +1,11 @@
 # 223 Advance
-# Logic › 3. Doctrine of the Concept › III. Idea › γ. The Absolute Idea
+# Logic › 3. Doctrine of the Concept (In and For Itself) › III. Idea › γ. The Absolute Idea
 G: Fortgang
 Gloss: The middle step of method: the unfolding of what was contained in the start.
 HGloss: The progress in which the immediate shows itself as the determinate, the negative, its own other.
 
 N:
-  advance, progress, progression, procession, development, unfolding, explication, evolution, movement, course, march, onward movement, forward movement, headway, step, stage, phase; determinate negation; differentiation, diremption, judgment; immanent development
+  advance, progress, progression, procession, development, unfolding, explication, evolution, movement, course, march, onward movement, forward movement, headway, step, stage, phase; determinate negation; differentiation, diremption, judgment; immanent development; the dialectical moment &c H1287
   progressiveness, advancement
   evolvement, unfoldment, eversion
 
@@ -31,7 +31,7 @@ Phr:
   advancing in the Way can look like retreat, jin dao ruo quan [Chin.] [Laozi]
 
 # ---- Hegel ----
-Def: The advance is the universal determining itself and becoming for itself, a singular and a subject, since only in its consummation is it the absolute. The concrete totality that begins already holds the beginning of development in it: as concrete it differentiates itself, and the method finds the determination of the universal within it. Through the negative of the negative it returns to immediacy, so that the form of the method may be counted as threefold or fourfold.
+Def: The advance is the universal determining itself and becoming for itself, a singular and a subject, since only in its consummation is it the absolute. The concrete totality that begins already holds the beginning of development in it: as concrete it differentiates itself, and the method finds the determination of the universal within it. Through the negative of the negative it returns to immediacy, so that the form of the method may be counted as threefold or fourfold. This moment, as much synthetic as analytic, by which the initial universal determines itself from within as the other of itself, Hegel calls the dialectical.
 Texts:
   The Science of Logic
     The Doctrine of the Concept › The absolute idea
