@@ -35,10 +35,11 @@ Phr:
   omnia in mensura et numero et pondere disposuisti [Lat.] [Bible, Wisdom 11:20]
   numero, pondere et mensura Deus omnia condidit [Lat.]
   what gets measured gets managed
+  a field stays a field, however its bounds are shifted
   in round numbers
 
 # ---- Hegel ----
-Def: Magnitude is determinateness that has become indifferent to being, a limit which is just as much no limit, as against quality, the first and immediate determinateness. It is being-for-itself identical with being-for-another, the repulsion of the many ones turned into their continuity. The sphere runs from pure quantity through quantum to quantitative ratio, in which quantum returns to itself in its otherness and passes into measure. In ordinary use magnitude means a quantum, a determinate quantity, which Hegel distinguishes from quantity as such.
+Def: Magnitude is determinateness that has become indifferent to being, a limit which is just as much no limit, as against quality, the first and immediate determinateness. It is being-for-itself identical with being-for-another, the repulsion of the many ones turned into their continuity. The sphere runs from pure quantity through quantum to quantitative ratio, in which quantum returns to itself in its otherness and passes into measure. A field that changes its quantitative limit stays a field; if its qualitative limit changes it becomes meadow or wood. A red that is more or less intense is still red. In ordinary use magnitude means a quantum, a determinate quantity, which Hegel distinguishes from quantity as such. The usual mathematical definition, that magnitude is what can be increased or diminished, is clumsy (ungeschickt), since it uses the very determination it is meant to define.
 Texts:
   The Science of Logic
     The Doctrine of Being › Magnitude (Quantity)
