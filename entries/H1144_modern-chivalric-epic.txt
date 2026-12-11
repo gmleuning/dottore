@@ -1,0 +1,32 @@
+# 1144 Modern Chivalric Epic
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › iii. Modern Epic Poetry
+G: Mittelalterliche Stoffe im neuen Geiste (Ariost, Cervantes, Tasso, Camões)
+Gloss: Renaissance epics on medieval chivalric matter, comic or serious.
+HGloss: Medieval matter grasped in a spirit formed by the ancients: Ariosto and Cervantes laugh chivalry into dissolution, Tasso builds an art epic on the crusade, Camoens sings Portugal's voyages.
+
+N:
+  modern chivalric epic; the romance epic, the mock-chivalric, Orlando Furioso, Ariosto, Orlando Innamorato, Boiardo, Don Quixote, Cervantes, Jerusalem Delivered, Gerusalemme liberata, Tasso, the Lusiads, Os Lusíadas, Camões, Camoens, the Faerie Queene, Spenser
+  the crusade, the Holy Sepulchre, Godfrey of Bouillon, Rinaldo, Armida, Angelica, Astolfo, the voyage to India, Vasco da Gama
+
+Adj:
+  Ariostan, Quixotic, Tassoesque, mock-heroic, comic, playful, crusading
+
+F:
+  Italian: poema cavalleresco, ottava rima, poema eroico
+  Spanish: Quijote, quijotesco
+  Portuguese: Os Lusíadas
+
+# ---- Hegel ----
+Def: The Middle Ages still supply the matter, but grasped in a spirit formed by the ancients, in two directions. Progressive consciousness laughs at the arbitrariness of medieval adventure: Ariosto lets the fantastic dissolve itself in merry absurdity, while Cervantes's deeper novel has chivalry behind it as a past that enters prosaic reality only as madness, yet rises above that reality's shortcomings. Tasso, without comic mood, makes the crusade the centre of a studied art epic after Homer and Virgil, rounded and melodious but lacking the originality to be a nation's book. Camoens's Lusiads, wholly national in matter, already announce a new era, yet the split between national matter and borrowed art form robs it of epic originality.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  First it is still the Middle Ages, which, as before, provide the materials for epic although these are grasped and portrayed in a new spirit permeated by the culture of antiquity.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Erstens ist es noch das Mittelalter, welches wie bisher die Stoffe für das Epos liefert, obschon dieselben in einem neuen, von der Bildung nach den Alten durchdrungenen Geiste aufgefaßt und dargestellt werden.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 411
+  And yet this poem is lacking most of all precisely in the primitiveness which alone could make it the bible of a whole nation.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: dennoch aber fehlt es gerade diesem Gedicht am meisten an der Ursprünglichkeit, welche es zum Grundbuche einer ganzen Nation machen konnte.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 412

@@ -1,0 +1,42 @@
+# 1098 Unification of Verse and Rhyme
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification
+G: Vereinigung von Rhythmus und Reim
+Gloss: The joining of rhythmic measure and rhyme.
+HGloss: The union of accentual rhythm and rhyme in modern verse.
+
+N:
+  unification of verse and rhyme; rhymed metrical verse, modern prosody
+  the union of metre and rhyme, combination, blending, fusion
+  iamb, trochee
+
+V:
+  combine, unite
+  unify, join, blend, fuse, marry, wed, reconcile
+
+Adj:
+  rhymed and metred
+  combined, united, blended, rhymed, metrical
+
+Adv:
+  in rhymed verse
+  jointly, together
+
+Phr:
+  the marriage of metre and rhyme
+  accent and rhyme
+  the stressed syllable
+
+# ---- Hegel ----
+Def: The union of rhythmic versification and rhyme is considered chiefly in modern languages, which have partly restored rhythm or joined it with rhyme. Lacking the plasticity of ancient quantity, they compensate with metrical accent and caesura, which now coincide with word accent; and the combination is allowed only within limits, since the two systems rest on opposed principles.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Unification of Rhythmical Versification and Rhyme
+Citations:
+  But while in the way indicated we have distinguished and contrasted rhythmic versification and rhyme, the question arises whether a unification of the two is not conceivable and has not actually occurred.
+    — Aesthetics, Versification › Unification of Rhythmical Versification and Rhyme (tr. Knox)
+    DE: Wenn wir nun aber in der angegebenen Weise die rhythmische Versifikation von dem Reim gesondert und beide einander entgegengesetzt haben, so fragt es sich drittens, ob nicht auch eine Vereinigung beider denkbar und wirklich eingetreten sei.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 314
+  This element is the metrical accent and the caesura, which now instead of proceeding independently of the word-accent coincide with it.
+    — Aesthetics, Versification › Unification of Rhythmical Versification and Rhyme (tr. Knox)
+    DE: Dies Element ist der Akzent des Verses sowie der Zäsur, welche jetzt, statt sich unabhängig von dem Wortakzent fortzubewegen …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 316

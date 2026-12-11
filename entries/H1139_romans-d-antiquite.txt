@@ -1,0 +1,27 @@
+# 1139 Romans d'Antiquité
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › ii. Medieval Epic Poetry › cc. Chivalric Epic
+G: Die Ritterepopöen antiker Stoffe
+Gloss: Medieval verse romances retelling the stories of Troy, Aeneas and Alexander.
+HGloss: The last circle of chivalric epic, which turns to the ancients and sings Troy, Aeneas and Alexander unchanged in the manner of the knightly romance.
+
+N:
+  romans d'antiquité; the romances of antiquity, the matter of Rome, the classical romance, the Trojan romance, the Alexander romance, the Thebes romance, the Roman de Thèbes, Benoît de Sainte-Maure, Heinrich von Veldeke
+  medievalized antiquity, anachronism, knights of Troy
+
+Adj:
+  antique, classicizing, anachronistic, chivalric
+
+F:
+  French: roman d'antiquité, matière de Rome
+  German: Antikenroman
+
+# ---- Hegel ----
+Def: A last circle turns, with a rough knowledge of Homeric and Virgilian epic and ancient legend and history, to the ancients, and in the unchanged manner of the chivalric epic sings the deeds of the Trojan heroes, the founding of Rome by Aeneas, the adventures of Alexander, and the like.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  A final group, with a rough knowledge of the Homeric and Virgilian epic and the sagas and stories of antiquity, turned to Greece and Rome and in the style of the epics of chivalry, without altering it in any way, sang the deeds of the Trojan heroes, the founding of Rome by Aeneas, Alexander the Great's adventures and lots more of the same.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Ein letzter Kreis endlich wendet sich mit einer ungefähren Kenntnis des Homerischen und Vergilschen Epos und der antiken Sage und Geschichte den Alten zu und besingt in der unveränderten Weise der Ritterepopöe nun auch die Taten der trojanischen Helden, die Gründung Roms durch Äneas, die Abenteuer Alexanders und dergleichen mehr.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 410

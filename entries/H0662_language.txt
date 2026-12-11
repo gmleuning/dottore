@@ -42,7 +42,7 @@ N:
   library, bibliotheca
   press
   definitive work, treatise, comprehensive treatise
-  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1139, poet &c H1069, intelligencer
+  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1174, poet &c H1069, intelligencer
   bookseller, publisher, bibliopole†, bibliopolist†, librarian, bookstore, bookshop, bookseller's shop
   knowledge of books, bibliography, book learning
   compend, compendium, precis, epitome, analysis, pandect†, digest, sum and substance, brief, abridgment, summary, apercu, draft, minute, excerpt, synopsis, textbook, conspectus, outlines, syllabus, contents, heads, prospectus
@@ -75,7 +75,7 @@ V:
 
 Adj:
   linguistic, verbal, oral, spoken, written, scriptural, alphabetic, ideographic, phonetic
-  speaking, not written, unwritten, outspoken, eloquent, elocutionary, oratorical, rhetorical, declamatory, grandiloquent &c H1076, talkative, Ciceronian, nuncupative, Tullian, unbreathed†, untalked of†, unproclaimed†, altiloquent†, linguacious†, multiloquous†, largiloquent†
+  speaking, not written, unwritten, outspoken, eloquent, elocutionary, oratorical, rhetorical, declamatory, grandiloquent &c H1079, talkative, Ciceronian, nuncupative, Tullian, unbreathed†, untalked of†, unproclaimed†, altiloquent†, linguacious†, multiloquous†, largiloquent†
   vocal, ejaculatory, distinct, stertorous, euphonious &c H1055
   in black and white, under one's hand
   lingual, dialectic, current, bilingual, diglot†, hexaglot†, polyglot, literary

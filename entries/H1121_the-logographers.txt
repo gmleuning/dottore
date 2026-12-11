@@ -1,0 +1,26 @@
+# 1121 The Logographers
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xx. Classical Epic of Greece and Rome › a. Homeric Epic
+G: Die Logographen
+Gloss: The early Greek prose chroniclers before Herodotus.
+HGloss: The logographers, the first prose chroniclers, toward whose history-writing the cyclic poets carried epic.
+
+N:
+  the logographers; the pre-Herodotean chroniclers, the early Ionian historians, Hecataeus, Hellanicus, Pherecydes, Acusilaus
+  prose chronicle, genealogy, local history, ethnography, the beginning of historiography, the passage from epos to logos
+
+Adj:
+  logographic, chronicling, genealogical, Ionian, pre-Herodotean, prosaic
+
+F:
+  Greek: logographos [prose-writer], logos, historiē [inquiry], genealogiai
+
+# ---- Hegel ----
+Def: Hegel names the logographers only as the end toward which epic drifted: the cyclic poets, by holding to the completeness of events or the unity of a person, gave epic a historical tendency and led it toward the history-writing of the logographers. Here epic hands its matter over to prose.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Classical Epic of Greece and Rome
+Citations:
+  The result was that epic poetry was given an historical tendency and became assimilated to the work of the pre-Herodotean chroniclers.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: und die epische Poesie in selbst schon historischer Tendenz der Geschichtsschreibung der Logographen entgegenführen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 401

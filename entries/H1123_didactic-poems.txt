@@ -1,0 +1,28 @@
+# 1123 Didactic Poems
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xx. Classical Epic of Greece and Rome › a. Homeric Epic
+G: Lehrgedichte
+Gloss: Poems that teach, setting out knowledge or a craft in verse.
+HGloss: The didactic poems of late Greek and Roman epic, which lack the original fresh animation.
+
+N:
+  didactic poems; didactic poetry, the didactic epic, the Lehrgedicht, the georgic, Hesiod, the Works and Days, Aratus, the Phaenomena, Nicander, Lucretius, De rerum natura, Virgil's Georgics, Manilius
+  verse treatise, poem of instruction, the art of love, the art of hunting
+
+Adj:
+  didactic, instructive, georgic, Hesiodic, Lucretian, learned
+
+F:
+  Greek: didaktikon epos
+  Latin: carmen didacticum
+  German: Lehrgedicht
+
+# ---- Hegel ----
+Def: Late Greek epic after Alexander produces, besides bucolic and learned epics, didactic poems, which with the whole sphere lack more and more the original fresh animation. In Rome the didactic poem appears early beside the art epic and the historical epic, proof that the Romans were suited to the half-prosaic regions of poetry. At the start of the epic section Hegel treats the didactic poem, with epigrams and gnomes, as one of the first and still incomplete kinds of epic (Werke 15:325ff).
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Classical Epic of Greece and Rome
+Citations:
+  These, like everything else in this sphere, lack in an increasing degree the naive freshness and animation of the original epics.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: welche wie diese ganze Sphäre der ursprünglichen unbefangenen Frische und Beseelung in steigendem Grade entbehren.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 401
