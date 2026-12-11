@@ -40,6 +40,7 @@ F:
 Phr:
   das Wissen des göttlichen Geistes von sich durch Vermittlung des endlichen Geistes [Ger.] [Hegel, Lectures on the Philosophy of Religion, of religion]
   the opium of the people [Marx]
+  Mythologie der Vernunft [Ger.] [Hegel, System Programme]
 
 # ---- Hegel ----
 Def: Religion is the consciousness of absolute truth in the way that it occurs for all human beings, and therefore primarily in the form of representation. Philosophy has the same content and only transforms representation into concepts. Within religion God is felt, pictured and thought, and in worship the subject joins itself with God. God can be known, for it is God's nature to be revealed.
@@ -58,6 +59,11 @@ Texts:
     §562
   Berlin Writings
     Werke 11, S. 57
+  Early Writings
+    Werke 1, S. 14
+    Werke 1, S. 236
+    Werke 1, S. 242
+    Werke 1, S. 421
 Citations:
   [R]eligion is the consciousness of absolute truth in the way that it occurs for all human beings. Thus it is found primarily in the form of representation.
     — Lectures on the Philosophy of Religion, The Concept of Religion (1827) (tr. Brown, Hodgson and Stewart)
@@ -87,3 +93,11 @@ Citations:
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
   Gründet sich die Religion im Menschen nur auf ein Gefühl, so hat solches richtig keine weitere Bestimmung, als das Gefühl seiner Abhängigkeit zu sein, und so wäre der Hund der beste Christ, denn er trägt dieses am stärksten in sich und lebt vornehmlich in diesem Gefühle.
     — Berliner Schriften, Werke 11, S. 57
+  Subjektive Religion ist lebendig, Wirksamkeit im Innern des Wesens und Tätigkeit nach außen.
+    — Frühe Schriften, Werke 1, S. 14
+  wir müssen eine neue Mythologie haben, diese Mythologie aber muß im Dienste der Ideen stehen, sie muß eine Mythologie der Vernunft werden.
+    — Frühe Schriften, Werke 1, S. 236
+  Wo Subjekt und Objekt oder Freiheit und Natur so vereinigt gedacht wird, daß Natur Freiheit ist, daß Subjekt und Objekt nicht zu trennen sind, da ist Göttliches - ein solches Ideal ist das Objekt jeder Religion.
+    — Frühe Schriften, Werke 1, S. 242
+  Diese Erhebung des Menschen, nicht vom Endlichen zum Unendlichen - denn dieses sind nur Produkte der bloßen Reflexion, und als solcher ist ihre Trennung absolut -, sondern vom endlichen Leben zum unendlichen Leben ist Religion.
+    — Frühe Schriften, Werke 1, S. 421

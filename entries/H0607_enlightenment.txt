@@ -37,6 +37,7 @@ Phr:
   sapere aude [Lat.] [dare to know] [Horace, Kant]
   écrasez l'infâme [Fr.] [Voltaire]
   enlightenment is man's emergence from his self-incurred immaturity [Kant]
+  a multitude of little Zeitgeists [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: Enlightenment is the diffusion of pure insight, which, born of substance, knows the pure self of consciousness as absolute and takes it up into the consciousness of all actuality. At first without content, it gives itself one by its negative movement against faith. It strips faith of its content and leaves it an empty longing, and divides itself between pure thought and pure matter, finding its positive truth in utility, out of which absolute freedom arises.
@@ -52,6 +53,8 @@ Texts:
     Werke 20, S. 289
   Lectures on the Philosophy of Religion
     Werke 17, S. 333
+  Aphorisms from the Wastebook
+    Werke 2, S. 567
 Citations:
   This is so because pure insight is born from the substance, and it both knows the pure self of consciousness as absolute, and it incorporates that self into the pure consciousness of the absolute essence of all actuality.
     — The Phenomenology of Spirit ¶541 (tr. Pinkard)
@@ -77,3 +80,7 @@ Citations:
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Es ist dies das negative und formelle Tun, das in seiner konkreten Gestalt die Aufklärung genannt worden, daß das Denken sich gegen die Äußerlichkeit wendet und die Freiheit des Geistes behauptet wird, die in der Versöhnung liegt.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 333
+  One enlightens the age, others exalt it into sonnets, educate it up, reflect on it and look up to it, pray up to it. … Hence, a multitude of little Zeitgeists now run around, which each represents differently: as a little salt man, as a little wooden man, as a smallpoxed little Zeitgeist.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Der eine klärt das Zeitalter auf, der andere empfindet es in Sonetten hinauf, erzieht es auf, reflektiert, schaut es hinauf, betet es hinauf. … so daß nun eine Menge von Zeitalterchen herumlaufen, die alle anders schildern: Salzmännisches, Campesches, Kuhpockenzeitälterchen
+    — Jenaer Schriften, Werke 2, S. 567

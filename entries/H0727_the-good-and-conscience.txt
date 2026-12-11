@@ -23,6 +23,7 @@ Adv:
 Phr:
   the good and conscience
   to do the right thing
+  conscience is a moral lantern which illuminates only the good path [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: The good and conscience form the third moment of morality. The good is the Idea, the unity of the concept of the will with the particular will, in which right and welfare are superseded and preserved. Conscience is the subject's absolute inward certainty of itself, which determines what is good; the two still stand apart.
@@ -32,6 +33,8 @@ Texts:
     §§129–141
   The Philosophy of Mind
     §508
+  Aphorisms from the Wastebook
+    Werke 2, S. 544
 Citations:
   The good is the Idea as the unity of the concept of the will with the particular will.
     — The Philosophy of Right §129 (tr. Knox, rev. Houlgate)
@@ -41,3 +44,7 @@ Citations:
     — Grundlinien der Philosophie des Rechts, §136, Werke 7, S. 254
   Die Beziehung der sich widersprechenden Bestimmungen aufeinander ist nur die abstrakte Gewißheit seiner selbst, und für diese Unendlichkeit der Subjektivität ist der allgemeine Wille, das Gute, Recht und Pflicht, ebensowohl als auch nicht; sie ist es, welche sich als das Wählende und Entscheidende weiß.
     — Enzyklopädie III: Die Philosophie des Geistes, §508, Werke 10, S. 316
+  One may say to a scrupulous man, that conscience is a moral lantern which illuminates only the good path. If one takes the bad path, one blows it out.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Einem Skrupulanten kann man sagen, daß das Gewissen eine moralische Laterne sei, die nur auf gutem Wege leuchtet; geht man auf bösen, so bläst man sie aus.
+    — Jenaer Schriften, Werke 2, S. 544

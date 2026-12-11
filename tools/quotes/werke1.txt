@@ -1,0 +1,201 @@
+# Hegel, Frühe Schriften (Werke 1): Tübingen, Bern, Frankfurt and early Jena writings, 1793–1802
+# German-only citations: no English translation of these texts is in data/txt (Knox's Early Theological Writings,
+# Harris's renderings and Knox's Political Writings would supply it). Harris's translation of the System Programme
+# is there as a scan, but its OCR is too garbled to check against.
+# Title stays "Early Writings", the heading the 32 Werke 1 citations already in entries/ use; each Note names the piece.
+# Werke 1 prints the System Programme (pp. 234–236) from Hegel's hand; the authorship (Hegel, Schelling, Hölderlin)
+# is disputed. Werke places the mythology passage on S. 236; the Werke text in data/txt has no page 236, so the
+# check finds it on the next page.
+
+Title: Early Writings
+DE-file: data/txt/Hegel, GWF. Werke 01 Fruehe Schriften.md
+DE-cite: Frühe Schriften, Werke 1, S. {page}
+DE-location: Werke 1, S. {page}
+
+## H1155 Religion
+Page: 14
+DE: Subjektive Religion ist lebendig, Wirksamkeit im Innern des Wesens und Tätigkeit nach außen.
+Note: Tübingen Essay (1793). Subjective against objective religion: religion as the living disposition of the heart, not a body of knowledge.
+
+## H0805 World History
+Page: 42
+DE: Geist des Volks, Geschichte, Religion, Grad der politischen Freiheit desselben lassen sich weder nach ihrem Einfluß aufeinander, noch nach ihrer Beschaffenheit abgesondert betrachten, sie sind in ein Band zusammenverflochten
+Phr: Geist des Volks [Ger.] [Hegel, Tübingen Essay]
+Note: Tübingen Essay (1793). The first statement of what becomes the Volksgeist: a people's spirit, history, religion and constitution as one.
+
+## H0533 Unhappy Consciousness
+Page: 209
+DE: Außer früheren Versuchen blieb es unseren Tagen vorzüglich aufbehalten, die Schätze, die an den Himmel verschleudert worden sind, als Eigentum der Menschen, wenigstens in der Theorie, zu vindizieren, aber welches Zeitalter wird die Kraft haben, dieses Recht geltend zu machen und sich in den Besitz zu setzen?
+Phr: die Schätze, die an den Himmel verschleudert worden sind [Ger.] [Hegel, Positivity Essay]
+Note: Positivity Essay (1795/96). Under Roman despotism man's worth was given away to a God beyond; the root of the unchangeable beyond that unhappy consciousness cannot reach. A judgment call: the passage is historical, not a shape of consciousness.
+
+## H1164 Determinate Religion
+Page: 217
+DE: Der Begriff der Positivität einer Religion ist erst in neueren Zeiten entstanden und wichtig geworden; eine positive Religion wird der natürlichen entgegengesetzt und damit vorausgesetzt, daß es nur eine natürliche gebe, weil die menschliche Natur nur eine ist, daß aber der positiven Religionen viele sein können.
+Note: Positivity Essay, new beginning (1800). Filed under the entry that carries religio positiva; the early sense (religion resting on authority) is narrower than Determinate Religion.
+
+## H0791 The State
+Page: 234
+DE: Die Idee der Menschheit voran, will ich zeigen, daß es keine Idee vom Staat gibt, weil der Staat etwas Mechanisches ist, so wenig als es eine Idee von einer Maschine gibt. Nur was Gegenstand der Freiheit ist, heißt Idee. Wir müssen also über den Staat hinaus!
+Note: System Programme (1796/97). The opposite of the mature state as the actuality of the ethical idea; kept as the starting point Hegel's later view answers.
+
+## H0841 The Idea of the Beautiful
+Page: 235
+DE: Zuletzt die Idee, die alle vereinigt, die Idee der Schönheit, das Wort in höherem platonischen Sinne genommen. Ich bin nun überzeugt, daß der höchste Akt der Vernunft, der, in dem sie alle Ideen umfaßt, ein ästhetischer Akt ist und daß Wahrheit und Güte nur in der Schönheit verschwistert sind.
+Phr: Wahrheit und Güte nur in der Schönheit verschwistert [Ger.] [Hegel, System Programme]
+Note: System Programme (1796/97). Beauty as the idea uniting truth and good; the later Aesthetics keeps the unity but puts philosophy above art.
+
+## H1155 Religion
+Page: 236
+DE: wir müssen eine neue Mythologie haben, diese Mythologie aber muß im Dienste der Ideen stehen, sie muß eine Mythologie der Vernunft werden.
+Phr: Mythologie der Vernunft [Ger.] [Hegel, System Programme]
+Note: System Programme (1796/97). A sensuous religion for the people and the philosopher alike.
+
+## H1164 Determinate Religion
+Page: 239
+DE: Positiv wird ein Glaube genannt, in dem das Praktische theoretisch vorhanden ist - das ursprünglich Subjektive nur als ein Objektives; eine Religion, die Vorstellungen von etwas Objektivem, das nicht subjektiv werden kann, als Prinzip des Lebens und der Handlungen aufstellt.
+Note: Drafts on Religion and Love (1797/98). Hegel's definition of positive faith.
+
+## H1155 Religion
+Page: 242
+DE: Wo Subjekt und Objekt oder Freiheit und Natur so vereinigt gedacht wird, daß Natur Freiheit ist, daß Subjekt und Objekt nicht zu trennen sind, da ist Göttliches - ein solches Ideal ist das Objekt jeder Religion.
+Note: Drafts on Religion and Love (1797/98).
+
+## H0741 Marriage
+Page: 244
+DE: Die Religion ist eins mit der Liebe. Der Geliebte ist uns nicht entgegengesetzt, er ist eins mit unserem Wesen; wir sehen nur uns in ihm, und dann ist er doch wieder nicht wir - ein Wunder, das wir nicht zu fassen vermögen.
+Note: Drafts on Religion and Love (1797/98). The beloved one with our essence and yet not us: what marriage makes objective as one person (Philosophy of Right §162).
+
+## H0740 Family
+Page: 246
+DE: In der Liebe ist das Getrennte noch, aber nicht mehr als Getrenntes, [sondern] als Einiges, und das Lebendige fühlt das Lebendige.
+Phr: das Lebendige fühlt das Lebendige [Ger.] [Hegel, Love fragment]
+Note: Love fragment (1797/98). Love as the feeling of unity, the family's determination.
+
+## H0675 Thought
+Page: 247
+DE: dieses Zürnen der Liebe über Individualität ist die Scham
+Note: Love fragment (1797/98). Shame, one of the feelings this entry names.
+
+## H0751 Parental Love
+Page: 249
+DE: Und so ist nun: das Einige, die Getrennten und das Wiedervereinigte. Die Vereinigten trennen sich wieder, aber im Kind ist die Vereinigung selbst ungetrennt worden.
+Note: Love fragment (1797/98). The unity of the lovers objective in the child (Philosophy of Right §173).
+
+## H0748 Property in Common
+Page: 250
+DE: In der Gütergemeinschaft sind die Sachen kein Eigentum, aber es ist in ihr das Recht, das Eigentum an einem Teil derselben versteckt.
+Note: Love fragment (1797/98).
+
+## H0158 Judgment
+Page: 251
+DE: Vereinigung und Sein sind gleichbedeutend; in jedem Satz drückt das Bindewort »ist« die Vereinigung des Subjekts und Prädikats aus - ein Sein; Sein kann nur geglaubt werden; Glauben setzt ein Sein voraus
+Note: Faith and Being (1798). The copula as union; Hölderlin's "Urtheil und Seyn" is the background.
+
+## H1159 Immediate Knowledge
+Page: 252
+DE: Das, was ist, muß nicht geglaubt werden, aber was geglaubt wird, muß sein.
+Note: Faith and Being (1798).
+
+## H1178 The Religion of Sublimity
+Page: 277
+DE: Der erste Akt, durch den Abraham zum Stammvater einer Nation wird, ist eine Trennung, welche die Bande des Zusammenlebens und der Liebe zerreißt, das Ganze der Beziehungen, in denen er mit Menschen und Natur bisher gelebt hatte
+Note: The Spirit of Christianity (1798–1800). The early, harsher reading of the Jewish religion as separation; the Lectures on Religion revise it.
+
+## H0619 Evil and Its Forgiveness
+Page: 306
+DE: Vergebung der Sünden ist daher nicht Aufhebung der Strafen (denn jede Strafe ist etwas Positives, Objektives, das nicht vernichtet werden kann), nicht Aufhebung des bösen Gewissens, denn keine Tat kann zur Nicht-Tat werden; sondern durch Liebe versöhntes Schicksal.
+Phr: durch Liebe versöhntes Schicksal [Ger.] [Hegel, Spirit of Christianity]
+Note: The Spirit of Christianity, basic draft (1798). Werke 1, S. 346 has the later wording.
+
+## H0713 Crime
+Page: 343
+DE: Der Verbrecher meinte es mit fremdem Leben zu tun zu haben; aber er hat nur sein eigenes Leben zerstört; denn Leben ist vom Leben nicht verschieden, weil das Leben in der einigen Gottheit ist
+Note: The Spirit of Christianity (1798–1800). The crime turning against the criminal, the root of the later self-annulling negation of right.
+
+## H0593 Destiny
+Page: 346
+DE: Dies Gefühl des Lebens, das sich selbst wiederfindet, ist die Liebe, und in ihr versöhnt sich das Schicksal.
+Note: The Spirit of Christianity (1798–1800).
+
+## H0713 Crime
+Page: 353
+DE: Vor dem Gesetze ist der Verbrecher nichts als ein Verbrecher; aber so wie jenes ein Fragment der menschlichen Natur ist, also auch dieser
+Note: The Spirit of Christianity (1798–1800).
+
+## H1158 The Knowledge of God
+Page: 354
+DE: Glauben ist eine Erkenntnis des Geistes durch Geist, und nur gleiche Geister können sich erkennen und verstehen
+Note: The Spirit of Christianity (1798–1800).
+
+## H1158 The Knowledge of God
+Page: 382
+DE: Wie könnte dasjenige einen Geist erkennen, was nicht selbst ein Geist wäre? … Glauben an Göttliches ist nur dadurch möglich, daß im Glaubenden selbst Göttliches ist, welches in dem, woran es glaubt, sich selbst, seine eigene Natur wiederfindet
+Note: The Spirit of Christianity (1798–1800).
+
+## H1191 Community and Spirit
+Page: 394
+DE: Gibt es eine schönere Idee als ein Volk von Menschen, die durch Liebe aufeinander bezogen sind? eine erhebendere, als einem Ganzen anzugehören, das als Ganzes, Eines der Geist Gottes ist, - dessen Söhne die Einzelnen sind?
+Note: The Spirit of Christianity (1798–1800). The community of love, before Hegel shows its fate (its flight from the world).
+
+## H0740 Family
+Page: 394
+DE: In der Liebe hat der Mensch sich selbst in einem anderen wiedergefunden
+Note: The Spirit of Christianity (1798–1800). The formula the Philosophy of Right keeps for love (§158 Zusatz).
+
+## H0395 Spirit
+Page: 411
+DE: Dem Geiste, dem Leben wird nichts gegeben; was er empfangen hat, das ist er selbst geworden, das ist so in ihn übergegangen, daß es jetzt eine Modifikation desselben, daß es sein Leben ist.
+Note: The Spirit of Christianity (1798–1800).
+
+## H0225 Nature
+Page: 420
+DE: die Natur nicht selbst Leben, sondern ein von der Reflexion obzwar aufs würdigste behandeltes fixiertes Leben ist
+Note: System Fragment (1800). Nature as life fixed by reflection.
+
+## H1155 Religion
+Page: 421
+DE: Diese Erhebung des Menschen, nicht vom Endlichen zum Unendlichen - denn dieses sind nur Produkte der bloßen Reflexion, und als solcher ist ihre Trennung absolut -, sondern vom endlichen Leben zum unendlichen Leben ist Religion.
+Note: System Fragment (1800).
+
+## H0395 Spirit
+Page: 421
+DE: Das unendliche Leben kann man einen Geist nennen, im Gegensatz der abstrakten Vielheit, denn Geist ist die lebendige Einigkeit des Mannigfaltigen
+Note: System Fragment (1800).
+
+## H0209 Life
+Page: 422
+DE: ich müßte mich ausdrücken, das Leben sei die Verbindung der Verbindung und der Nichtverbindung
+Phr: die Verbindung der Verbindung und der Nichtverbindung [Ger.] [Hegel, System Fragment]
+Note: System Fragment (1800). The formula the Differenzschrift turns into the identity of identity and non-identity. The Werke text has the OCR slips "Lehen" and "NichtVerbindung".
+
+## H1195 Philosophy
+Page: 422–423
+DE: Die Philosophie muß eben darum mit der Religion aufhören, weil jene ein Denken ist, also einen Gegensatz teils des Nichtdenkens hat, teils des Denkenden und des Gedachten
+Note: System Fragment (1800). The position the mature system reverses: religion ends in philosophy.
+
+## H1163 The Cultus
+Page: 425
+DE: daß es das Wesen des Gottesdienstes ist, die beschauende oder denkende Betrachtung des objektiven Gottes aufzuheben oder vielmehr mit Subjektivität Lebendiger in Freude zu verschmelzen
+Note: System Fragment (1800).
+
+## H0830 Rome under the Emperors
+Page: 436
+DE: Das Große war nicht mehr übernatürlich, sondern widernatürlich, denn die Natur war nicht mehr göttlich, also nicht mehr schön und nicht mehr frei. In dieser Trennung der Natur und des Göttlichen wurde ein Mensch der Verbinder beider, also der Versöhner und Erlöser.
+Note: Positivity Essay, revised (1800). Why Christianity arose in the empire.
+
+## H0791 The State
+Page: 461
+DE: Deutschland ist kein Staat mehr. … Was nicht mehr begriffen werden kann, ist nicht mehr.
+Phr: Deutschland ist kein Staat mehr [Ger.] [Hegel, German Constitution]
+Note: The German Constitution (1799–1802), opening.
+
+## H0800 External Sovereignty
+Page: 472
+DE: Eine Menschenmenge kann sich nur einen Staat nennen, wenn sie zur gemeinschaftlichen Verteidigung der Gesamtheit ihres Eigentums verbunden ist.
+Note: The German Constitution (1799–1802). The minimal concept of a state as a power for common defence; the Philosophy of Right rejects the state as protector of property (§258), so filed under the state's outward individuality, not The State.
+
+## H1150 Tragedy
+Page: 618
+DE: Der unmittelbare Eindruck nach der Lesung Wallensteins ist trauriges Verstummen über den Fall eines mächtigen Menschen unter einem schweigenden und tauben, toten Schicksal. Wenn das Stück endigt, so ist alles aus, das Reich des Nichts, des Todes hat den Sieg behalten; es endigt nicht als eine Theodizee.
+Note: On Wallenstein (1800/01). Tragedy measured by whether it ends in reconciliation.

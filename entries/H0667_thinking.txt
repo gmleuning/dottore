@@ -92,6 +92,7 @@ Phr:
   stands not within the prospect of belief [Macbeth]
   tarde quae credita laedunt credimus [Lat.] [Ovid]
   vide et crede [Lat.]
+  the last royal road in studying is thinking for oneself [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: Thinking is the third and last stage of theoretical mind, in which intelligence knows its universal as genuine universal overarching itself and being. Its product, the thought, is the thing: the simple identity of subjective and objective. It knows that what is thought is, and that what is, is only so far as it is thought. Here intelligence reaches its goal, self-knowing truth, and, determining its own content, becomes will.
@@ -112,6 +113,8 @@ Texts:
     Werke 15, S. 244
   The Encyclopaedia Logic
     §28 Zusatz
+  Aphorisms from the Wastebook
+    Werke 2, S. 556
 Citations:
   It knows that what is thought, is; and that what is, only is in so far as it is a thought
     — Encyclopedia §465 (tr. Wallace and Miller, rev. Inwood)
@@ -145,3 +148,7 @@ Citations:
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Dies ist der wahrhafte Boden, der bereitet werden soll, der sich selbst entfaltet, bestimmt und auf diese Weise dem besonderen Inhalt einen Platz gibt, ihn gewähren läßt und in sich erhält. In der orientalischen Anschauung taumelt das Besondere, ist bestimmt, vorüberzugehen; im Boden des Denkens dagegen hat es auch seine Stelle.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 168–169
+  The usual royal road in philosophy is to read prefaces and book reviews, in order to get an approximate idea of things. … The last royal road in studying is thinking for oneself.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Der gewöhnliche königliche Weg in der Philosophie ist, die Vorreden und Rezensionen zu lesen, um eine ungefähre Vorstellung von der Sache zu bekommen. … Der letzte königliche Weg beim Studium ist das Selbstdenken.
+    — Jenaer Schriften, Werke 2, S. 556
