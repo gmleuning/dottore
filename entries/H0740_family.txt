@@ -51,6 +51,7 @@ Phr:
   hombre bueno no le busquen abolengo [Sp.]
   philosophia stemma non inspicit [Lat.] [Seneca]
   the fruit doesn't fall far from the tree, like father, like son
+  das Lebendige fühlt das Lebendige [Ger.] [Hegel, Love fragment]
 
 # ---- Hegel ----
 Def: The family is ethical spirit in its immediacy, characterized by love, spirit's feeling of its own unity. In it one has self-consciousness of one's individuality within this unity, and so exists in it not as an independent person but as a member. It comprises marriage, family resources, and the education of children with the dissolution of the family.
@@ -71,6 +72,9 @@ Texts:
     Werke 15, S. 544
   Lectures on the History of Philosophy
     Werke 18, S. 505
+  Early Writings
+    Werke 1, S. 246
+    Werke 1, S. 394
 Citations:
   The family, as the immediate substantiality of spirit, is specifically characterized by love, which is spirit’s feeling of its own unity.
     — The Philosophy of Right §158 (tr. Knox, rev. Houlgate)
@@ -106,3 +110,7 @@ Citations:
     — Vorlesungen über die Ästhetik III, Werke 15, S. 544
   Der Sohn wie die Tochter muß sich aus seiner natürlichen Einheit mit der Familie reißen und selbständig werden, - aber eine ungezwungene, ungewaltsame Trennung, die nicht feindselig und verachtend ist.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 505
+  In der Liebe ist das Getrennte noch, aber nicht mehr als Getrenntes, [sondern] als Einiges, und das Lebendige fühlt das Lebendige.
+    — Frühe Schriften, Werke 1, S. 246
+  In der Liebe hat der Mensch sich selbst in einem anderen wiedergefunden
+    — Frühe Schriften, Werke 1, S. 394
