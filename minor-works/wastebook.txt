@@ -1,0 +1,317 @@
+# Hegel, Aphorisms from the Wastebook (Jena, 1803–06)
+# German: Werke 2 (Jenaer Schriften), S. 540–567, "Aphorismen aus Hegels Wastebook", from Rosenkranz's printing of 1842.
+# English: tr. Susanne Klein, David L. Roochnik and George Elliott Tucker, The Independent Journal of Philosophy 3 (1979),
+# pp. 1–6, a selection made from the same Werke text. Aphorisms it omits are cited in German alone.
+# Check and apply with tools/add_quotes.py (see docs/making.md, "Minor works").
+
+Title: Aphorisms from the Wastebook
+Translator: Klein, Roochnik and Tucker
+EN-file: data/txt/Hegel, GWF. 1803-06 Aphorisms from the Wastebook.pdf
+DE-title: Aphorismen aus Hegels Wastebook
+DE-volume: 2
+DE-file: data/txt/Hegel, GWF. Werke 02 Jenaer Schriften.md
+Order: same
+
+## H0609 The Truth of Enlightenment
+Page: 540
+EN: A party may be said to exist when it falls apart internally. Thus the case of Protestantism, whose differences are now supposed to coincide in the attempts at unification - a proof that it no longer exists. For in falling apart the inner difference establishes itself as what is real.
+DE: Eine Partei ist dann, wenn sie in sich zerfällt. So der Protestantismus, dessen Differenzen jetzt in Unionsversuchen zusammenfallen sollen; - ein Beweis, daß er nicht mehr ist. Denn im Zerfallen konstituiert sich die innere Differenz als Realität.
+Note: the thought the Phenomenology puts at the head of The Truth of Enlightenment: "Eine Partei bewährt sich erst dadurch als die siegende, daß sie in zwei Parteien zerfällt" (Werke 3, S. 424).
+
+## H0285 Color
+Page: 541
+EN: The shadow which candlelight projects, when illuminated by the early morning light, becomes blue; the shadow which daylight casts (which is weaker, and in order for it to become visible one must move away from the light), when lit up by candlelight, becomes red. The shadow cast by candlelight, when held quite near to the light, shimmers almost green.
+DE: Der Schatten, den das Kerzenlicht projiziert, von dem Tageslicht des Morgens erleuchtet, wird blau; der Schatten, den Tageslicht wirft (der schwächer ist, und um welchen aufkommen zu lassen man sich vom Licht entfernen muß), vom Kerzenlicht erhellt, wird rot. - Der Schatten, vom Kerzenlicht geworfen, ganz nahe an das Licht gehalten, schimmert gegen das Grünliche hin.
+Note: Goethe's coloured shadows, which the Philosophy of Nature takes up (§320 Zusatz, Werke 9: Tageslicht und Kerzenlicht).
+
+## H0177 First Figure
+Page: 541
+DE: Zur historischen Logik. Es wird versichert, daß wir urteilen: das Gold ist gelb. Diese Versicherung ist wahrscheinlich. Aber nicht ebenso wahrscheinlich ist, daß wir schließen: alle Menschen sind sterblich: Cajus ist ein Mensch; also ist er sterblich. Ich wenigstens habe nie so plattes Zeug gedacht.
+Note: not in the translation.
+
+## H1200 History of Philosophy
+Page: 542
+EN: To the philosopher, infinity, knowledge, movement, empirical laws, etc. are things just as familiar. And as her dead brother and uncle are present to the peasant woman, thus Plato, Spinoza, etc. are present to the philosopher. The one has as much reality as the other, but the latter are immortal.
+DE: So familiäre Dinge sind dem Philosophen die Unendlichkeit, das Erkennen, die Bewegung, die sinnlichen Gesetze usf. Und wie der Bauersfrau ihr verstorbener Bruder und Ohm, so dem Philosophen Platon, Spinoza usf. Eins hat soviel Wirklichkeit als das andere, diese aber haben die Ewigkeit voraus.
+Note: the peasant woman's world (her cow Liese, her boy Märten) is set out in the sentence before.
+
+## H0001 Logic
+Page: 543
+DE: Wenn das Absolute ausgleitet und aus dem Boden, wo es herumspaziert, ins Wasser fällt, so wird es ein Fisch, ein Organisches, Lebendiges. Wenn es nun ebenso ausgleitet und ins reine Denken fällt - denn auch das reine Denken soll nicht sein Boden sein -, so soll es, dahineinplumpend, etwas Schlechtes, Endliches werden, von dem man sich eigentlich schämen muß zu sprechen, wenn's nicht amtshalber geschähe und weil einmal nicht zu leugnen ist, daß eine Logik da sei. … Soll denn das Denken ein viel schlechteres Element sein?
+Note: not in the translation. Aimed at the Naturphilosophen who held logic to be finite, the Absolute at home in nature but not in thought.
+
+## H0538 Reason
+Page: 544
+DE: Sei keine Schlafmütze, sondern immer wach! Denn wenn du eine Schlafmütze bist, so bist du blind und stumm. Bist du aber wach, so siehst du alles und sagst zu allem, was es ist. Dieses aber ist die Vernunft und das Beherrschen der Welt.
+Note: not in the translation.
+
+## H0727 The Good and Conscience
+Page: 544
+EN: One may say to a scrupulous man, that conscience is a moral lantern which illuminates only the good path. If one takes the bad path, one blows it out.
+DE: Einem Skrupulanten kann man sagen, daß das Gewissen eine moralische Laterne sei, die nur auf gutem Wege leuchtet; geht man auf bösen, so bläst man sie aus.
+Phr: conscience is a moral lantern which illuminates only the good path [Hegel, Wastebook]
+
+## H1190 Passage into Spirit
+Page: 545
+EN: In Swabia one says of something which happened long ago, it is already so long ago that it is almost no longer true. Thus Christ has already died so long for our sins that it is almost no longer true.
+DE: In Schwaben sagt man von etwas längst Geschehenem: es ist schon so lange, daß es bald nicht mehr wahr ist. So ist Christus schon so lange für unsere Sünden gestorben, daß es bald nicht mehr wahr ist.
+Note: a death that is only a past event grows untrue; the passage into spirit is its becoming present in the community.
+
+## H0718 Morality
+Page: 545
+EN: Balls, public places and plays are no longer well-attended. On s'assemble en famille, on revient aux moeurs. These moeurs constitute the universal boredom of the public, morality.
+DE: Die Bälle, öffentlichen Örter, Schauspiele sind nicht mehr viel besucht. On s'assemble en famille, on revient aux mœurs. Diese mœurs sind die allgemeine Langeweile des Öffentlichen, die Moralität.
+Phr: morality, the universal boredom of the public [Hegel, Wastebook]
+
+## H0643 Science: The Concept Grasping Itself
+Page: 545
+EN: The truth of science is a calm and quiet light, illuminating and joyous to all, like a warmth in which everything sprouts up in abundance and at the same time inner riches unfold in the broad spectrum of life. A flash of inspiration is like Capaneus who imitates this heavenly fire, but in a manner which is formal, inferior and ephemeral, being destructive and incapable of achieving any lasting life.
+DE: Die Wahrheit der Wissenschaft ist ein ruhiges, alles erleuchtendes und erfreuendes Licht sowie eine Wärme, in der alles zugleich gedeihlich hervorsprießt und die inneren Schätze in der Breite des Lebens auseinanderlegt. Der Gedankenblitz ist der Kapaneus, der dies himmlische Feuer auf eine schlechte verschwindende Weise formal vernichtend nachahmt und zu keinem bestehenden Leben zu kommen vermag.
+
+## H0612 Terror
+Page: 546
+DE: Die Antwort, die Robespierre auf alles gab - hier hatte einer dies gedacht, jenes getan, dies gewollt oder jenes gesagt -, war: la mort! Ihre Einförmigkeit ist höchst langweilig, aber sie paßt auf alles. … Ich kann alles töten, von allem abstrahieren. So ist der Eigensinn unüberwindlich und kann an ihm selbst alles überwinden. Aber das Höchste, was zu überwinden wäre, wäre gerade diese Freiheit, dieser Tod selbst.
+Phr: la mort [Fr.] [Robespierre's answer to everything, Hegel, Wastebook]
+Note: not in the translation. Runs onto S. 547.
+
+## H1163 The Cultus
+Page: 547
+EN: Reading the morning newspaper is the realist's morning prayer. One orients one's attitude towards the world either by God or by what the world is. The former gives as much security as the latter, in that one knows how one stands.
+DE: Das Zeitungslesen des Morgens früh ist eine Art von realistischem Morgensegen. Man orientiert seine Haltung gegen die Welt an Gott oder an dem, was die Welt ist. Jenes gibt dieselbe Sicherheit wie hier, daß man wisse, wie man daran sei.
+Phr: reading the morning newspaper is the realist's morning prayer [Hegel, Wastebook]
+
+## H0528 Service
+Page: 547
+EN: Ora et labora! Pray and curse. … The earth is accursed and in the sweat of thy brow thou shalt eat thy bread. To work is to destroy or to curse the world.
+DE: Ora et labora! Bete und fluche! … Die Erde sei verflucht und im Schweiß deines Angesichts sollst du dein Brot essen! Arbeiten heißt die Welt vernichten oder fluchen.
+Phr: to work is to destroy or to curse the world [Hegel, Wastebook]
+
+## H0222 Beginning
+Page: 547
+EN: It is necessary to study a system of philosophy as a whole. The principle of a philosophy contains everything in undeveloped form, but only as undeveloped, latent, as the empty formal concept, not the thing itself. Just like a miser keeps all his enjoyments in his purse as possibility, and spares himself the actuality, the toil of enjoyment itself.
+DE: Notwendigkeit, ein System der Philosophie ganz zu studieren. Das Prinzip enthält alles eingehüllt, aber auch nur eingehüllt, latent, den leeren formalen Begriff, nicht die Sache selbst. Wie ein Geiziger im Beutel alle Genüsse als Möglichkeit behält und sich die Wirklichkeit, die Beschwerlichkeit des Genusses selbst erspart.
+
+## H1195 Philosophy
+Page: 547
+EN: The questions which philosophy does not answer are answered in that they should not be so posed.
+DE: Die Fragen, welche die Philosophie nicht beantwortet, sind so beantwortet, daß sie nicht so gemacht werden sollen.
+Phr: the questions philosophy does not answer are answered in that they should not be so posed [Hegel, Wastebook]
+
+## H0651 Representation
+Page: 548
+EN: Common thinking does not construct: here is a linden tree next to the willows, the saplings, etc., and below a cow walks by. It does not prove, but rather takes its effort as a proof of something, boredom for depth and its fatigue for the result.
+DE: Das gemeine Denken konstruiert nicht: hier ein Lindenbaum neben Weiden, Stecklingen usw. und unten läuft eine Kuh vorbei. Es beweist nicht, sondern es nimmt seine Anstrengung zum Beweise für etwas, die Langeweile für Tiefe und seine Ermattung für das Resultat.
+Note: the "here … and also" of representation, which sets things side by side without connecting them.
+
+## H1200 History of Philosophy
+Page: 548
+EN: Yet these philosophies were defeated less by proofs than by the empirical experience of how far is to be gotten with them. … The truth is that this vanished wisdom itself is what has brought both of them here.
+DE: Doch erlagen diese Philosophien weniger dem Beweise als der empirischen Erfahrung, wie weit mit ihnen zu kommen ist. … Das Wahre ist indes, daß dies Verschwundene selbst sie hierher gebracht hat.
+Note: of the Kantian, Fichtean and Schellingian philosophies, named just before. Runs onto S. 549.
+
+## H1272 Descartes
+Page: 549
+EN: The first imperative in the study of the sciences is honesty with oneself. Universal doubt is easily conceived and asserted, but the question is whether it is true. The empty word, unless the whole nature of things be denied, is a lie
+DE: Das erste Subjektive im Studium der Wissenschaften ist Ehrlichkeit gegen sich selbst. Zweifeln an allem ist leicht gedacht und gesagt, aber die Frage ist, ob es wahr ist? Das leere Wort, wenn nicht die ganze Natur des Wesens sich verleugnet, ist eine Lüge
+Note: "Zweifeln an allem", Descartes' de omnibus dubitandum.
+
+## H0646 Theoretical Mind
+Page: 549
+EN: In the study of a science one must not let oneself be put off by the principles. They are general and mean very little. … One must keep studying. At first consciousness is opaque. One does not want to have to comprehend and prove step by step. One throws the book away, keeps reading as between waking and sleeping, gives up on one's consciousness, that is, on one's individuality, which is embarrassing. This is the way I studied differential calculus and other things.
+DE: Zum Studium einer Wissenschaft ist notwendig, sich nicht durch die Prinzipien abwendig machen zu lassen. Sie sind allgemein und bedeuten nicht viel. … Man studiere fort. Zuerst ist das Bewußtsein trüb. Nur nicht Schritt für Schritt begriffen und bewiesen haben wollen, sondern man wirft das Buch weg, liest wie zwischen Wachen und Schlafen fort, resigniert auf sein Bewußtsein, d. h. auf seine Einzelheit, was peinlich ist. So habe ich Differentialrechnung und anderes studiert.
+Note: learning, which this entry's words refer to (learning &c 646 under 213). "Einzelheit" is singularity; "peinlich" is painful rather than embarrassing.
+
+## H0884 Originality
+Page: 550
+EN: Original and astonishing works of culture are like a bomb which falls on a lazy, stupified town, where everybody sits with their mug of beer and is very wise, and is oblivious of the fact that their insipid well-being is precisely the cause of the thunder's crash.
+DE: Originelle ganz wunderbare Werke in der Bildung gleichen einer Bombe, die in eine faule Stadt fällt, worin alles beim Bierkrug sitzt und höchst weise ist und nicht fühlt, daß ihr plattes Wohlsein eben das Krachen des Donners herbeigeführt.
+
+## H0482 Phenomenology of Spirit (Consciousness)
+Page: 550
+EN: The most damaging thing is to want to save oneself from errors. The fear of intentionally making a mistake is the comfort and accompaniment of a wholly unintentional error. … This stoneness, stonyness or stonity … this stiffness, is what must be renounced. Malleability, not the instinctual non aridet, is the truth.
+Shown: The most damaging thing is to want to save oneself from errors. The fear of actively making a mistake is the comfort and accompaniment of a wholly passive error. … This stoneness, stonyness or stonity … this stiffness, is what must be renounced. Malleability, not the instinctual non aridet, is the truth.
+DE: Am schädlichsten ist es, sich vor Irrtümern bewahren zu wollen. Die Furcht, aktiv sich Irrtum zu schaffen, ist die Behaglichkeit und die Begleitung von absolut passivem Irrtum. … Diese Steinheit oder Steinigkeit oder Steinernheit … diese Strengflüssigkeit ist es, auf die man Verzicht tun muß. Die Bildsamkeit, nicht das instinktmäßige non aridet, ist die Wahrheit.
+Note: the Introduction's fear of error that is itself the error (¶74). The translation's "intentionally"/"unintentional" for aktiv/passiv is revised. "Strengflüssigkeit" (refractoriness, of an ore hard to melt) is rendered "stiffness".
+
+## H0224 End
+Page: 550
+EN: The fundamental principle of a system of philosophy is its result. Just as we read the last scene of a play or the last page of a novel, or as Sancho considered it better to reveal beforehand the solution to a riddle, so the beginning of a philosophy is also its point of return, which is not the case with these other things. However, no one is satisfied with the end of a play or a novel or with the answer to a riddle; rather, the process by means of which this result is attained is considered the essential element.
+DE: Der Grundsatz eines Systems der Philosophie ist ihr Resultat. Wie wir die letzte Szene eines Schauspiels, das letzte Blatt eines Romans lesen oder Sancho die Auflösung des Rätsels vorher zu sagen für besser hielt, so ist der Anfang einer Philosophie allerdings auch ihr Ausgang, was bei jenen nicht der Fall ist. Aber niemand wird sich mit diesem Ende jener oder dem Worte des Rätsels begnügen, sondern die Bewegung, durch welche es zustande kommt, wird für das Wesentliche gehalten.
+Note: "Ausgang" is the beginning's going-out as well as its outcome; "die Bewegung" is the movement, here "process".
+
+## H1159 Immediate Knowledge
+Page: 551
+EN: On the other hand, not to go beyond intuition, the intuition of for example Jacob Bohme, is barbarism, just as it is superficiality not to go beyond fundamental principles. … Bohme's intuition is deeper than is revealed by Jacobi's faith.
+DE: Bei der Anschauung dagegen, z. B. Jakob Böhmes, stehenbleiben, ist Barbarei, wie bei den Grundsätzen Oberflächlichkeit. … Böhmes Anschauung ist eine tiefere, als Jacobis Glauben offenbart.
+
+## H1288 Understanding (the Abstract Side)
+Page: 551
+EN: The barbarian is amazed when he hears that the square of the hypothenuse is equal to the sum of the squares of the other two sides. He thinks it could also be otherwise, is in a perfect fright before the understanding and cannot go beyond perception. Reason without understanding is nothing, but the understanding is still something without reason. Understanding is not free for the having.
+Shown: The barbarian is amazed when he hears that the square of the hypotenuse is equal to the sum of the squares of the other two sides. He thinks it could also be otherwise, is in a perfect fright before the understanding and cannot go beyond intuition. Reason without understanding is nothing, but the understanding is still something without reason. Understanding cannot be given as a gift.
+DE: Der Barbar verwundert sich, wenn er hört, daß das Quadrat der Hypotenuse gleich sei der Summe des Quadrats beider Katheten. Er meint, es könne auch anders sein, fürchtet sich vorzüglich vor dem Verstande und bleibt in der Anschauung. Die Vernunft ohne Verstand ist nichts, der Verstand doch etwas ohne Vernunft. Der Verstand kann nicht geschenkt werden.
+Phr: reason without understanding is nothing, but the understanding is still something without reason [Hegel, Wastebook]
+Note: revised: Anschauung is "intuition" (the translators' own note gives it), and "kann nicht geschenkt werden" is "cannot be given as a gift".
+
+## H1162 Religious Thought
+Page: 551
+EN: The words eternal, holy, absolute and infinite elevate the man who is affected by them; they enthuse and enflame him. … Only the comprehension of them kills them as powers. … These words elevate man - but how much more the knowledge of them! This knowledge gives man, the I, his freedom; and in this elevation the fire or the feeling of the individual is extinguished.
+DE: Die Worte ewig, heilig, absolut, unendlich ziehen den Menschen, der etwas dabei fühlt, in die Höhe, erwärmen, erhitzen ihn. … Nur das Begreifen tötet sie als Macht. … Jene Worte erheben den Menschen, - wieviel mehr ihr Erkennen! Aber ihr Erkennen gibt dem Menschen, dem Ich, seine Freiheit, und die Erhebung ist die getilgte Hitze oder das (getilgte) Gefühl des Individuums.
+Note: runs onto S. 552.
+
+## H0095 External Reflection
+Page: 554
+EN: Faulty reflection is the fear of a deep immersion in a subject; it always wants to go beyond the subject and return to itself. … The essential thing is not only an insight into the dependence of the particular on the whole, but just as much that every moment itself, independent of the whole, is the whole - and this is the deep immersion in a subject.
+DE: Die schlechte Reflexion ist die Furcht, sich in die Sache zu vertiefen, [sie will] immer über sie hinaus und in sich zurückkehren. … Nicht nur die Einsicht in die Abhängigkeit des Einzelnen vom Ganzen ist allein das Wesentliche, [sondern] ebenso, daß jedes Moment selbst, unabhängig vom Ganzen, das Ganze ist, und dies ist das Vertiefen in die Sache.
+Note: the analyst who gives himself over to the calculation (Laplace) comes between the two sentences.
+
+## H0565 Virtue and the Way of the World
+Page: 556
+EN: Everyone wishes and believes himself to be better than his world. He who is however in fact better, only expresses his world better than others.
+DE: Jeder will und meint besser zu sein als diese seine Welt. Wer besser ist, drückt nur diese seine Welt besser aus als andere.
+Phr: he who is better only expresses his world better than others [Hegel, Wastebook]
+
+## H0667 Thinking
+Page: 556
+EN: The usual royal road in philosophy is to read prefaces and book reviews, in order to get an approximate idea of things. … The last royal road in studying is thinking for oneself.
+DE: Der gewöhnliche königliche Weg in der Philosophie ist, die Vorreden und Rezensionen zu lesen, um eine ungefähre Vorstellung von der Sache zu bekommen. … Der letzte königliche Weg beim Studium ist das Selbstdenken.
+Phr: the last royal road in studying is thinking for oneself [Hegel, Wastebook]
+Note: two aphorisms in a row. Runs onto S. 557.
+
+## H1200 History of Philosophy
+Page: 557
+EN: Those who say so much against philosophical systems overlook the fact that a specific system is a philosophy. This is the most important fact, just as an oak is a tree.
+DE: Die soviel gegen philosophische Systeme sprechen, übersehen bei einem bestimmten Systeme den Umstand, daß es eine Philosophie ist; [den] Hauptumstand, so wie daß eine Eiche ein Baum ist.
+
+## H0662 Language (Speech and Writing)
+Page: 557
+DE: In seiner Sprache reden, ist eines der höchsten Bildungsmomente. Ein Volk gehört sich.
+Note: not in the translation.
+
+## H1195 Philosophy
+Page: 557
+EN: To the public, philosophy deals with religion, which has been lost, and not with science. Concern for this only comes later.
+DE: Es ist dem Publikum bei der Philosophie um die Religion, die verlorene, zu tun; nicht um Wissenschaft; um diese erst hinterher.
+
+## H0718 Morality
+Page: 558
+DE: Zur Moral: Ihr Höchstes, die Schuld und die Leiden dieses Herzens in ihm selbst [zu] begraben, das Herz zum Grabe des Herzens zu machen.
+Note: not in the translation.
+
+## H0936 Miracles and Legends
+Page: 558
+DE: Bei den Wundern des Neuen Testaments kommt es nicht auf den Inhalt des Wunders an, sondern darauf, daß es ein Wunder ist. Was liegt an der Heilung einer verdorrten Hand, an der Vertrocknung eines Feigenbaums oder der Trunkenheit der Hochzeitsgäste!
+Note: not in the translation.
+
+## H0604 The Language of Disruption
+Page: 558
+EN: A mended sock is better than a torn one; not so with self-consciousness.
+DE: Ein geflickter Strumpf [ist] besser als ein zerrissener; nicht so das Selbstbewußtsein.
+Phr: a mended sock is better than a torn one, not so with self-consciousness [Hegel, Wastebook]
+Note: zerrissen, the word of the Phenomenology's torn consciousness (Zerrissenheit).
+
+## H0646 Theoretical Mind
+Page: 558
+EN: To study means to take at face value as the truth what others have thought. But if from the start one acts as though one is to be immediately done with what is to be taken as false, one does not understand things.
+DE: Studieren heißt, das als wahr anzusehen zu bekommen, was andere gedacht haben. Aber [wenn man damit] zuerst als mit einem Falschen gleich fertig [zu] sein [meint], kennt man die Dinge nicht.
+
+## H1195 Philosophy
+Page: 558
+EN: It is demanded of philosophy, since religion is lost, that it devote itself to edification and replace the priests.
+DE: Man fordert von der Philosophie, da die Religion verloren, daß sie sich aufs Erbauen lege und den Pfarrer vertrete.
+
+## H1290 The Speculative (the Positively Rational Side)
+Page: 559
+EN: It is not good for philosophy to have a principle and to be able to say: this is or is nothing.
+Shown: It does not go so well with philosophy that it can have a proposition and say: this is or is nothing.
+DE: Es wird der Philosophie nicht so gut, einen Satz zu haben und sagen zu können: das ist oder ist nichts.
+Note: revised: "Satz" is a proposition, not a principle; the point is the one the Phenomenology's Preface makes about the form of the proposition.
+
+## H1280 Kant
+Page: 559
+EN: Kant is quoted with admiration as having said that he taught philosophizing and not philosophy; as if someone could teach carpentry but not how to build a table, a chair, a door, a cabinet, etc.
+DE: Kant wird mit Bewunderung angeführt, daß er Philosophieren, nicht Philosophie lehre; als ob jemand das Tischlern lehrte, aber nicht, einen Tisch, Stuhl, Tür, Schrank usf. zu machen.
+
+## H0948 The System of the Individual Arts
+Page: 559
+EN: The perfect is everywhere the simple, but particularly so with what is great in art: not to want to colour statues; nor to combine the lyrics of the chorus with the drama of the characters; also not to want to combine philosophizing with poeticizing; generally, to resolve on a necessary separation, and to observe it strictly.
+Shown: The perfect is, to be sure, everywhere only one, but particularly so with what is great in art: not to want to colour statues; nor to combine the lyrics of the chorus with the drama of the characters; also not to want to combine philosophizing with poeticizing; generally, to resolve on a necessary separation, and to observe it strictly.
+DE: Das Vollkommene ist freilich überall nur Eines, aber besonders in der Kunst das Große: die Bildsäule nicht farbig machen zu wollen; das Lyrische des Chors nicht mit dem Dramatischen der Personen zu vereinigen; - so auch das Philosophieren nicht mit dem Poetisieren, - überhaupt zur notwendigen Trennung sich zu entschließen und sie streng zu erhalten.
+Note: revised: "nur Eines" is "only one", not "the simple".
+
+## H0866 Genius
+Page: 560
+DE: Platon studierte bei vielen Philosophen, gab sich lange, saure Mühe, machte Reisen, war wohl kein produktives Genie, auch kein dichterisches, sondern ein langsamer Kopf. Gott gibt es dem Genie im Schlafe, was er ihnen im Schlaf gibt, sind dafür auch nur Träume.
+Note: not in the translation.
+
+## H0805 World History
+Page: 560
+EN: Philosophy rules the representation of things and these rule the world. Through consciousness spirit intervenes in the order of the world. … Bayonets, money and stratagems are not what rules. These must also exist, just as a clock must have cogs and wheels, but its soul is time and the spirit which subordinates matter under its law. Just as an Iliad is not to be thrown together out of chance elements, so also a great work is not the product of bayonets and cannons. Spirit is rather the author.
+DE: Die Philosophie regiert die Vorstellungen, und diese regieren die Welt. Durch das Bewußtsein greift der Geist in die Herrschaft der Welt ein. … Nicht Bajonette, nicht das Geld, nicht einzelne Kniffe und Pfiffe sind das Herrschende. Dies muß auch sein, wie die Uhr Räder hat, aber ihre Seele ist die Zeit und der die Materie ihrem Gesetz unterwerfende Geist. Eine Iliade wird nicht zusammengewürfelt, so auch nicht ein großes Werk aus Bajonetten und Kanonen, sondern der Compositeur ist der Geist.
+Phr: philosophy rules the representation of things and these rule the world [Hegel, Wastebook]
+Note: runs onto S. 561.
+
+## H0102 Opposition
+Page: 561
+DE: Einheit und Unterschied klingt arm und dürftig z. B. gegen die Pracht der Sonne, gegen Osten und Westen, daß jedes Ding seinen Osten und Westen in sich habe.
+Note: not in the translation.
+
+## H1282 Schelling
+Page: 561
+DE: Naturphilosophie. Es wird noch geraume Zeit vergehen, ehe es ganz ohne Flunkern darin abgeht. … Das Absolute: in der Nacht sind alle Kühe schwarz. - Das absolute Erkennen [ist] der große Besen, der alles wegfegt, qui fait la maison nette.
+Note: not in the translation. The night in which all cows are black, before the Phenomenology's Preface.
+
+## H1234 Aristotle
+Page: 562
+EN: In philosophizing there is nothing to be represented. Now and then there is an image. Men cling to this. The tabula rasa of Aristotle is accidental and used as a makeshift. Everyone is familiar with this. However, it does not express the essence of Aristotle's concept of the soul.
+DE: Im Philosophieren gibts nichts zum Vorstellen. Hier und da ein Bild. An das halten sich die Menschen. Tabula rasa von Aristoteles zufälligerweise, zur Notdurft gebraucht. Soviel weiß jeder vom Aristoteles. Es drückt von seinem Begriff der Seele nicht das Wesentliche aus.
+
+## H0630 The Living Work of Art
+Page: 563
+DE: Die Gottheit wird im Kunstwerk, im schlechten wie im vorzüglichen, angebetet. … Sie erkennen sich als Leben, tönen sich es einander zu, ergreifen die Hände, fühlen sich und gehen in Bewegung, Tanz über. … So genießt sich die Gottheit ihrer selbst, und der Mensch hat sich mit ihr identifiziert.
+Note: not in the translation.
+
+## H1189 Death of Christ
+Page: 563
+DE: Übersprungen ist dieser Genuß im Essen der Gottheit, aber es drückt tief den unendlichen Schmerz, das völlige Zerbrechen des Innersten aus. Gott opfert sich auf, gibt sich zur Vernichtung hin. Gott selbst ist tot; die höchste Verzweiflung der völligen Gottverlassenheit.
+Note: not in the translation.
+
+## H1163 The Cultus
+Page: 563
+DE: Diese Freude braucht nur als Ernst genommen zu werden, so ist sie ein Gottesdienst. Aber sie wird nicht so genommen. Der Mensch, in der Religion des Schmerzes, verachtet seine Freude, verwirft das Bewußtsein von ihr. - Anders bei den Griechen, die selbst das Essen zu einem Gottesdienst machten, d. h. mit Bewußtsein und Willen genossen.
+Note: not in the translation. Of the joy in the midsummer bonfires (Johannisfeuer). Runs onto S. 564.
+
+## H1177 The Religion of Beauty (Greek)
+Page: 564
+DE: Bei uns ist die Langeweile zu Hause. Eine Gesellschaft schämt sich des Essens. Es gibt keine ernsthafteren Menschen als die Griechen und keine fröhlicheren.
+Phr: es gibt keine ernsthafteren Menschen als die Griechen und keine fröhlicheren [Ger.] [Hegel, Wastebook]
+Note: not in the translation.
+
+## H0108 Form and Content
+Page: 565
+DE: Unter dem Wie einer Sache meint man ihre Art. Vier hölzerne Beine, ein Brett darüber, ist das Wie eines Stuhls, d. h. eben der Stuhl.
+Note: not in the translation.
+
+## H0783 Protection of the Market
+Page: 565
+EN: It is necessary to have laws against usury. … This inconstancy is what raises the price, for the hope of selling at a higher or at least not lower price is stronger than the fear of the opposite, and the former is a stronger motive to hold than the latter is an inducement to sell. Hence, taxes on bread, meat, etc. are necessary.
+Shown: It is necessary to have laws against usury. … This inconstancy is what raises the price, for the hope of selling at a higher or at least not lower price is stronger than the fear of the opposite, and the former is a stronger motive to hold than the latter is an inducement to sell. Hence, fixed prices for bread, meat, etc. are necessary.
+DE: Notwendigkeit der Gesetze gegen den Wucher. … Diese Unbeständigkeit ist es, die den Preis erhöht, denn die Hoffnung, höher oder wenigstens nicht niedriger zu verkaufen, ist stärker als die Furcht des Gegenteils, und jene bewirkt stärker das Zurückhalten als diese das Losschlagen. Daher Taxen auf Brot, Fleisch usw. notwendig.
+Note: revised: "Taxe" is an official price rate, not a tax; the Philosophy of Right §236 fixes prices of the commonest necessities.
+
+## H0499 The Supersensible World
+Page: 566
+EN: I remember very well how long I wandered about in the sciences, believing in good faith that what was openly revealed was not everything. From the manner in which what was being done was discussed, I decided that the essence of things lay still hidden in the background, and everyone knew much more than they let on … I found that as a matter of fact there was nothing more to these things than I already knew, except the tone of assurance, the capriciousness and the presumption.
+DE: Ich erinnere mich sehr gut, wie lange ich in den Wissenschaften mich herumtrieb, ehrlicherweise meinend, was davon offenkundig, sei noch nicht alles. Aus den Redensarten, die Sache zu führen, schloß ich, das Wesen stecke noch im Hintergrunde und alle wüßten bei weitem mehr, als sie gesagt … fand ich, daß in der Tat nicht mehr daran sei, als ich wohl begriff, und darüber nur noch dieses, der Ton der Zuversicht, die Willkür und die Vermessenheit.
+Note: the essence supposed hidden behind what is manifest, and nothing behind it (the Phenomenology's curtain, ¶165).
+
+## H0558 Phrenological Observation
+Page: 566
+DE: Ein Freund der echten Naturkunde schlägt vor, den hinlänglich bekannten Herrn Dr. Gall, der zur größten Verwunderung bereits einen Kurs absolviert hat, aufzufordern, noch einen zu halten, da aus seinem Vortrage erhellt, daß er unerschöpflich ist und uns immer noch neue Geschichten zu erzählen wissen wird. Vorläufig hat er sich bereits nicht ungeneigt dazu bezeugt und versprochen, durch neue Veranstaltungen seine Schädelleere noch mehr an den Tag zu legen.
+Note: not in the translation. Runs onto S. 567.
+
+## H0607 Enlightenment
+Page: 567
+EN: One enlightens the age, others exalt it into sonnets, educate it up, reflect on it and look up to it, pray up to it. … Hence, a multitude of little Zeitgeists now run around, which each represents differently: as a little salt man, as a little wooden man, as a smallpoxed little Zeitgeist.
+DE: Der eine klärt das Zeitalter auf, der andere empfindet es in Sonetten hinauf, erzieht es auf, reflektiert, schaut es hinauf, betet es hinauf. … so daß nun eine Menge von Zeitalterchen herumlaufen, die alle anders schildern: Salzmännisches, Campesches, Kuhpockenzeitälterchen
+Phr: a multitude of little Zeitgeists [Hegel, Wastebook]
+Note: Salzmann and Campe, Enlightenment pedagogues; "Kuhpocken" the new cowpox vaccine.

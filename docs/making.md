@@ -15,6 +15,7 @@ dottore/
 ├── tools/         the build: build_dottore.py, build_thesaurus.py, build_play.py, entries.py, convert.py, native_script.py, publish_site.py, sitepath.py and
 │                  the page's interface source dottore_page.html
 ├── docs/          this file
+├── minor-works/   source sheets for quotations from Hegel's minor works (see Minor works)
 └── work/          LOCAL ONLY (git-ignored): preparatory and superseded work
     ├── text/      dottore.md and dottore_map.md, text copies of the page
     ├── work/review/    proposal sheets, applied/ (every sheet already merged), raid/ (the Roget raid's tables)
@@ -173,6 +174,35 @@ the right one, so such cases are fixed by hand when found.
 **Instances.** The generators also left lines of assorted things (foods, household objects, jobs, months and festivals, buildings, garments). `tools/instances.py` moves them out of N. into an Instances row after Sl., whole and in order; nothing in them is dropped. `tools/instances.tsv` names the lines: 89 first, read by hand in the 65 entries of more than 250 words (noun lines of more than fifteen words), then 16 more of five words or more found in entries of any length by a WordNet screen (lines whose words are mostly concrete and fall in three or more WordNet categories), each read by hand. A line moves only when it is a true assortment, with no order or single kind to it (laser, radar, bulb and headlights under Light; doc, vet, refill and contraceptive under Therapy). Roget's own lists of one kind (swords, boats, dog breeds, bones, instruments) stay in N., and so do lines where examples are mixed with words for the concept. The computer vocabulary under Mechanical Memory (*data*, *software*, *download*, *online*: memory in the machine sense, which the wrong-sense passes had dropped) was put back there by hand as Instances, nouns, verbs and adjectives alike. In all, 38 entries have an Instances row (112 lines, 4,204 words).
 
 The system's structure (names, numbering, which entry sits under which) stays in `data/hegel_nodes.csv`.
+
+## Minor works
+
+Quotations and phrases from Hegel's lesser works (the Jena aphorisms, letters, reviews, occasional pieces) are gathered
+one work at a time in a source sheet in `minor-works/`, checked against the texts in `data/txt`, and then written into
+`entries/`. The sheet is the record of what was taken from the work and why it was filed where it is; `entries/` stays
+the book.
+
+```bash
+python tools/add_quotes.py minor-works/wastebook.txt            # check only
+python tools/add_quotes.py minor-works/wastebook.txt --apply    # check, then add to entries/
+```
+
+A sheet starts with a header naming the work (`Title`, as `Texts` and the English source line give it), its translator,
+the translation's file, the *Werke* title, volume and file, and `Order: same` when the translation keeps the German
+order. Then one block per quotation, headed `## H0123 Entry name`, with `Page` (the *Werke* page where the German
+starts), `EN` (the translation, word for word), `DE` (the *Werke* German), and optionally `Shown` (the English as the
+page shows it, when the translation is revised: the source line then reads `tr. …, rev.`), any number of `Phr` lines
+(phrases for the entry's Phr row, with their attribution in brackets) and a `Note` (why it is filed here, what was
+revised; never written to the entry). A block without `EN` is a German-only citation. ` … ` marks a cut; each part is
+looked for in order.
+
+The check finds every part of the English in the translation and of the German on its *Werke* page or the next,
+listing what differs (OCR slips corrected in the sheet, page numbers and footnotes the quotation skips); more than 5%
+difference is an error. With `Order: same` it also checks that the quotations come in the same order in both texts,
+which catches an English sentence paired with the German of another passage. The apply skips a quotation or phrase an
+entry already has, adds the work and *Werke* page to the entry's `Texts`, and writes German sources as
+`Aphorismen aus Hegels Wastebook, Werke 2, S. 546` (the piece's own *Werke* title, so a reader can find it inside the
+volume). File a quotation under the entry whose sense it fits, judged from Hegel's sentence, not from a shared word.
 
 ## Build
 

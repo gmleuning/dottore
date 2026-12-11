@@ -24,6 +24,7 @@ Phr:
   the right of the subjective will
   on moral grounds
   a matter of principle
+  morality, the universal boredom of the public [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: Morality is the standpoint of the will that is infinite not only in itself but for itself: the will reflected into itself, which makes the person a subject. Its right is to recognize as its own only what it knows and wills. It moves through purpose and responsibility, intention and welfare, to the good and conscience. Hegel takes morality and ethical life, ordinarily held to be synonyms, in essentially different senses. Kant's usage prefers morality, and his practical principles are confined to it, so as to make the standpoint of ethical life impossible.
@@ -43,6 +44,9 @@ Texts:
   The Philosophical Propaedeutic
   Nuremberg and Heidelberg Writings
     Werke 4, S. 257
+  Aphorisms from the Wastebook
+    Werke 2, S. 545
+    Werke 2, S. 558
 Citations:
   The standpoint of morality is the standpoint of the will which is infinite not merely in itself but for itself
     — The Philosophy of Right §105 (tr. Knox, rev. Houlgate)
@@ -78,3 +82,9 @@ Citations:
     — The Phenomenology of Spirit ¶603 (tr. Pinkard)
     DE: Denn die Moralität ist nur moralisches Bewußtsein als das negative Wesen, für dessen reine Pflicht die Sinnlichkeit nur eine negative Bedeutung, nur nicht gemäß ist.
     — Phänomenologie des Geistes, Werke 3, S. 446–447
+  Balls, public places and plays are no longer well-attended. On s'assemble en famille, on revient aux moeurs. These moeurs constitute the universal boredom of the public, morality.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Die Bälle, öffentlichen Örter, Schauspiele sind nicht mehr viel besucht. On s'assemble en famille, on revient aux mœurs. Diese mœurs sind die allgemeine Langeweile des Öffentlichen, die Moralität.
+    — Aphorismen aus Hegels Wastebook, Werke 2, S. 545
+  Zur Moral: Ihr Höchstes, die Schuld und die Leiden dieses Herzens in ihm selbst [zu] begraben, das Herz zum Grabe des Herzens zu machen.
+    — Aphorismen aus Hegels Wastebook, Werke 2, S. 558

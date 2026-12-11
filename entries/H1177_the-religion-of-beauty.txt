@@ -28,6 +28,7 @@ F:
 Phr:
   the gods of Greece [Schiller]
   beauty is truth
+  es gibt keine ernsthafteren Menschen als die Griechen und keine fröhlicheren [Ger.] [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: The Greek religion, the religion of beauty, is a religion of humanity, in which what the human being concretely is gets portrayed as divine. Its substantial content is rationality, the freedom of spirit, which is ethical life. Many gods represent spiritual and ethical powers; above them stands fate, a blind and empty necessity. In the manner in which the gods appear, beauty is everywhere dominant.
@@ -36,6 +37,8 @@ Texts:
     Determinate Religion (1827) › The Religion of the Greeks and the Jews › The Religion of Beauty
   Aesthetics
     Werke 14, S. 103
+  Aphorisms from the Wastebook
+    Werke 2, S. 564
 Citations:
   The content that especially interests us is that this religion is a religion of humanity. Humanity comes to its right, to its affirmation, in which what the human being concretely is, is portrayed as the divine.
     — Lectures on the Philosophy of Religion, The Religion of the Greeks and the Jews › The Religion of Beauty (tr. Brown, Hodgson and Stewart)
@@ -59,3 +62,5 @@ Citations:
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 50
   Auf der vorhergehenden Stufe, in der Religion der Schönheit, sind es freie, allgemeine und sittliche Mächte, welche den Gegenstand der Verehrung ausmachen.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 168
+  Bei uns ist die Langeweile zu Hause. Eine Gesellschaft schämt sich des Essens. Es gibt keine ernsthafteren Menschen als die Griechen und keine fröhlicheren.
+    — Aphorismen aus Hegels Wastebook, Werke 2, S. 564
