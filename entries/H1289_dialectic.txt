@@ -56,3 +56,12 @@ Citations:
     — The Science of Logic, The absolute idea (tr. di Giovanni)
     DE: Dieses sosehr synthetische als analytische Moment des Urteils, wodurch das anfängliche Allgemeine aus ihm selbst als das Andere seiner sich bestimmt, ist das dialektische zu nennen. Die Dialektik ist eine derjenigen alten Wissenschaften, welche in der Metaphysik der Modernen und dann überhaupt durch die Popularphilosophie sowohl der Alten als der Neueren am meisten verkannt worden.
     — Wissenschaft der Logik II, Werke 6, S. 557
+
+# ---- Secondary ----
+Secondary:
+  le second est celui de l'anéantissement des déterminations, il saisit le premier moment comme négation et comme négation seulement.
+    — Jean Hyppolite, Logique et existence (1953), p. 86
+    Tr: the second is the moment of the annihilation of the determinations; it grasps the first moment as negation, and as negation only.
+  C'est la chose même qui est dialectique dans ses déterminations, ou, si l'on veut, c'est le mouvement dialectique des déterminations qui constitue la chose même.
+    — Jean Hyppolite, Logique et existence (1953), p. 219
+    Tr: It is the thing itself that is dialectical in its determinations, or, if you like, it is the dialectical movement of the determinations that constitutes the thing itself.

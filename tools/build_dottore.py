@@ -96,6 +96,18 @@ def trim(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def cites(text):
+    """a Citations (or Secondary) field -> [quotation, source] + [original, its source] where there is one
+    + [translation] where an unsourced one is given (of a quotation in the original alone)"""
+    quotes = []
+    for line in text.split('\n') if text else []:
+        if line.startswith(DE) and quotes: quotes[-1][2] = line[len(DE):].strip()
+        elif line.startswith(TR) and quotes: quotes[-1][4] = line[len(TR):].strip()
+        elif line.startswith(CITE) and quotes: quotes[-1][3 if quotes[-1][2] else 1] = line[len(CITE):].strip()
+        else: quotes.append([line.strip(), '', '', '', ''])
+    return [q if q[4] else q[:4] if q[2] else q[:2] for q in quotes]
+
+
 def main():
     runpy.run_path(os.path.join(ROOT, 'tools', 'build_thesaurus.py'))   # entries/ -> the table read below
     rows = list(csv.DictReader(open('data/dottore.csv', encoding='utf-8-sig')))
@@ -141,16 +153,11 @@ def main():
         for line in ht.split('\n') if ht else []:
             if line.startswith(SUB) and texts: texts[-1][1].append(line[len(SUB):].strip())
             else: texts.append([line.strip(), []])
-        quotes = []                                       # [quotation, source, German, German source, translation]
-        for line in hc.split('\n') if hc else []:
-            if line.startswith(DE) and quotes: quotes[-1][2] = line[len(DE):].strip()
-            elif line.startswith(TR) and quotes: quotes[-1][4] = line[len(TR):].strip()
-            elif line.startswith(CITE) and quotes: quotes[-1][3 if quotes[-1][2] else 1] = line[len(CITE):].strip()
-            else: quotes.append([line.strip(), '', '', '', ''])
-        # the German only where there is one; an unsourced translation (of a quotation in the original alone) as a fifth
-        quotes = [q if q[4] else q[:4] if q[2] else q[:2] for q in quotes]
-        if hd or texts or quotes:
+        quotes = cites(hc)
+        sec = cites(r.get('Secondary citations', '').strip())   # commentators' quotations, shown below Hegel's
+        if hd or texts or quotes or sec:
             e['H'] = {'d': hd, 't': texts, 'q': quotes}   # the Hegel slide
+            if sec: e['H']['s'] = sec
         entries.append(e)
         md += [f"## {num(nid)} {head}", '']
         if path: md += ['*' + ' › '.join(path) + '*', '']
@@ -162,6 +169,11 @@ def main():
             md += ['**Hegel.** ' + e['H']['d'], ''] if e['H']['d'] else []
             for w, ls in e['H']['t']: md += [f'**{w}** ' + '; '.join(ls), '']
             for q, c, *dq in e['H']['q']:
+                md += [f'> {q}' + (f' — {c}' if c else ''), '']
+                if dq and dq[0]: md += [f'> *{dq[0]}*' + (f' — {dq[1]}' if dq[1] else ''), '']
+                if len(dq) > 2: md += [f'> *{dq[2]}* — unsourced translation', '']
+            if e['H'].get('s'): md += ['**Secondary.**', '']
+            for q, c, *dq in e['H'].get('s', []):
                 md += [f'> {q}' + (f' — {c}' if c else ''), '']
                 if dq and dq[0]: md += [f'> *{dq[0]}*' + (f' — {dq[1]}' if dq[1] else ''), '']
                 if len(dq) > 2: md += [f'> *{dq[2]}* — unsourced translation', '']

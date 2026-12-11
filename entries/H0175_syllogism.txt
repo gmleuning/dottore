@@ -97,3 +97,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Der kategorische Schluß ist daher insofern nicht mehr subjektiv; in jener Identität fängt die Objektivität an; die Mitte ist die inhaltsvolle Identität ihrer Extreme, welche in derselben nach ihrer Selbständigkeit enthalten sind, denn ihre Selbständigkeit ist jene substantielle Allgemeinheit, die Gattung.
     — Wissenschaft der Logik II, Werke 6, S. 393–394
+
+# ---- Secondary ----
+Secondary:
+  C'est seulement le raisonnement, la médiation, qui développe le caractère dialectique de ce est, en montrant à la fois l'opposition des termes, leur contradiction, et leur identité.
+    — Jean Hyppolite, Logique et existence (1953), p. 130
+    Tr: Only the syllogism, mediation, develops the dialectical character of this "is", by showing at once the opposition of the terms, their contradiction and their identity.
