@@ -75,12 +75,14 @@ Citations:
     — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 67
   Die Logik ist daher an sich selbst spekulative Philosophie, denn die spekulative Betrachtungsart der Dinge ist nichts anderes als die Betrachtung des Wesens der Dinge, welches ebensosehr reiner, der Vernunft eigentümlicher Begriff als die Natur und das Gesetz der Dinge ist.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 12
+    Tr: Logic is therefore in itself speculative philosophy, for the speculative way of considering things is nothing other than the consideration of the essence of things, which is just as much the pure concept proper to reason as it is the nature and the law of things.
   Since logic is the science of the absolute form, this formal discipline, in order to be true, must have a content in it which is adequate to its form; all the more so, because logical form is pure form and logical truth, accordingly, the pure truth itself.
     — The Science of Logic (tr. di Giovanni)
     DE: Indem die Logik Wissenschaft der absoluten Form ist, so muß dies Formelle, damit es ein Wahres sei, an ihm selbst einen Inhalt haben, welcher seiner Form gemäß sei, und um so mehr, da das logische Formelle die reine Form, also das logische Wahre die reine Wahrheit selbst sein muß.
     — Wissenschaft der Logik II, Werke 6, S. 267
   Der Inhalt der Logik sind die eigentümlichen Bestimmungen des Denkens selbst, die gar keinen anderen Grund als das Denken haben.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 162
+    Tr: The content of logic is the proper determinations of thinking itself, which have no other ground at all than thinking.
   Speculative Logic contains the older logic and metaphysics; it preserves the same forms of thought, laws, and ob-jects, but it develops and transforms them with further categories.
     — Encyclopedia §9 (tr. Geraets, Suchting and Harris)
     DE: Die spekulative Logik enthält die vorige Logik und Metaphysik, konserviert dieselben Gedankenformen, Gesetze und Gegenstände, aber sie zugleich mit weiteren Kategorien weiterbildend und umformend.
@@ -97,3 +99,4 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
   Wenn das Absolute ausgleitet und aus dem Boden, wo es herumspaziert, ins Wasser fällt, so wird es ein Fisch, ein Organisches, Lebendiges. Wenn es nun ebenso ausgleitet und ins reine Denken fällt - denn auch das reine Denken soll nicht sein Boden sein -, so soll es, dahineinplumpend, etwas Schlechtes, Endliches werden, von dem man sich eigentlich schämen muß zu sprechen, wenn's nicht amtshalber geschähe und weil einmal nicht zu leugnen ist, daß eine Logik da sei. … Soll denn das Denken ein viel schlechteres Element sein?
     — Jenaer Schriften, Werke 2, S. 543
+    Tr: If the absolute slips and falls from the ground where it is strolling about into the water, it becomes a fish, something organic, living. If it now slips in the same way and falls into pure thinking (for pure thinking too is not supposed to be its ground), then, plopping into it, it is supposed to become something bad, finite, which one ought really to be ashamed to speak of, were it not done in the line of duty and because it cannot be denied that there is such a thing as a logic. … Is thinking, then, supposed to be a far worse element?

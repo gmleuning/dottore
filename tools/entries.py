@@ -27,7 +27,9 @@ holds the long grab-bag lines of assorted things moved out of N by tools/instanc
 The Hegel slide comes last: Def (Hegel's definition of the concept, one paragraph), Texts (where Hegel treats it: a
 work's title, then its locations indented deeper, one per line), Citations (quotations, one per line, each followed by a
 deeper-indented line '— source'; a quotation may then have its German original on a line 'DE: ...', followed by the
-German's own '— source' line). The Citations header is written even when there are none yet:
+German's own '— source' line). A quotation that stands in the original alone (German, Latin) and has no published
+translation may carry an unsourced translation, made by Claude, on a line 'Tr: ...' after its source; the page shows
+the original and opens the translation on a click. The Citations header is written even when there are none yet:
 
     Def: The feeling soul is ...
     Texts:
@@ -38,6 +40,9 @@ German's own '— source' line). The Citations header is written even when there
         — Encyclopedia §403
         DE: Die Seele ist ...
         — Enzyklopädie §403, Werke 10, S. 122
+      Das Absolute ist der Geist ...
+        — Enzyklopädie §384, Werke 10, S. 29
+        Tr: The absolute is spirit ...
 
 Inside the tools an entry is a dict of field strings in the old one-line form ({'N': 'a, b. c, d.', 'F': 'German: x;
 Latin: y.', ...}), so the merge code (raid_merge, apply_review) works on it unchanged.
@@ -56,6 +61,7 @@ SINGLE = {'G', 'Gloss', 'HGloss', 'Def'}
 LINES = {'Texts', 'Citations'}   # kept line by line (joined with newlines inside the tools)
 CITE = '— '    # in Citations, a line starting with this is the source of the quote (or of the German) above it
 DE = 'DE: '    # in Citations, the German original of the quote above
+TR = 'Tr: '    # in Citations, an unsourced (Claude) translation of the original-language quote above
 SUB = '· '     # inside the tools, marks a location in Texts (in the file: a line indented deeper than its work's title)
 GROUPED = {'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst'}
 END = ('.', '!', '?')
@@ -159,7 +165,7 @@ def render(nid, entry, N):
             out += ['    ' + l[len(SUB):] if l.startswith(SUB) else '  ' + l for l in to_lines('Texts', entry['Texts'])]
         out.append('Citations:')
         if entry.get('Citations'):
-            out += [('    ' if l.startswith((CITE, DE)) else '  ') + l for l in to_lines('Citations', entry['Citations'])]
+            out += [('    ' if l.startswith((CITE, DE, TR)) else '  ') + l for l in to_lines('Citations', entry['Citations'])]
     return '\n'.join(out) + '\n'
 
 
