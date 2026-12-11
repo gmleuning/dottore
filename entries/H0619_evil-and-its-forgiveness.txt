@@ -49,6 +49,7 @@ Phr:
   comprendre tout c'est tout pardonner [Fr.]
   the offender never pardons [Herbert]
   bonis nocet quisquis pepercerit malis [Lat.] [Syrus]
+  durch Liebe versöhntes Schicksal [Ger.] [Hegel, Spirit of Christianity]
 
 # ---- Hegel ----
 Def: Evil and its forgiveness is the movement between the acting conscience, which gives duty a content from its own particular self, and the universal consciousness that judges it as evil. The agent confesses, and the judge, whose hard heart must also break, renounces its one-sided judgement and forgives. The wounds of spirit heal and leave no scars. The word of reconciliation is a reciprocal recognition in which each knows itself in its opposite, and this is absolute spirit.
@@ -57,6 +58,8 @@ Texts:
     ¶¶659–671
   Berlin Writings
     Werke 11, S. 374
+  Early Writings
+    Werke 1, S. 306
 Citations:
   The wounds of the spirit heal and leave no scars behind
     — The Phenomenology of Spirit ¶669 (tr. Pinkard)
@@ -70,3 +73,5 @@ Citations:
     — Phänomenologie des Geistes, Werke 3, S. 494
   Dies entwickelt der Herr Verfasser so: Die Versöhnung ist nicht ohne Vergebung; Böses verzeihen enthält aber das Gedoppelte: nämlich [erstens], daß darin das Böse als Böses anerkannt wird (nicht wie oben, daß der Mensch gut geboren und das Böse nicht böse, nur Schranke, Endlichkeit, Sinnlichkeit sei), indem es der Verzeihung bedürfen soll (die Schranke, Endlichkeit, Sinnlichkeit, bedarf keiner Verzeihung; für sie ist die Versöhnung und Erlösung überflüssig, sogar sinnlos) …
     — Berliner Schriften, Werke 11, S. 374
+  Vergebung der Sünden ist daher nicht Aufhebung der Strafen (denn jede Strafe ist etwas Positives, Objektives, das nicht vernichtet werden kann), nicht Aufhebung des bösen Gewissens, denn keine Tat kann zur Nicht-Tat werden; sondern durch Liebe versöhntes Schicksal.
+    — Frühe Schriften, Werke 1, S. 306

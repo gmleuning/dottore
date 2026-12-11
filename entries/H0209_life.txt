@@ -36,6 +36,7 @@ Phr:
   grey is all theory, and green the golden tree of life [Goethe]
   while there's life, there's hope, dum spiro spero [Lat.]
   life and soul
+  die Verbindung der Verbindung und der Nichtverbindung [Ger.] [Hegel, System Fragment]
 
 # ---- Hegel ----
 Def: Life is the immediate idea. It belongs in logic because the subject matter of logic is absolute truth, truth lies essentially in cognition, and cognition presupposes the idea in its immediacy, which is life. Logical life is to be distinguished from natural life, treated in the philosophy of nature, and from life as bound to spirit: it is life as idea, apprehended in pure thought, and has arisen through the concept's own necessity.
@@ -55,6 +56,8 @@ Texts:
     §216 Zusatz
   Lectures on the Philosophy of Religion
     Werke 17, S. 248
+  Early Writings
+    Werke 1, S. 422
 Citations:
   But the immediate idea is life.
     — The Science of Logic, Life (tr. di Giovanni)
@@ -88,3 +91,5 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Denn im Leben ist die Realität der Idee als Einzelheit; die Allgemeinheit oder die Gattung ist das Innere \ die Wahrheit des Lebens als absolute negative Einheit ist daher, die abstrakte oder, was dasselbe ist, die unmittelbare Einzelheit aufzuheben und als Identisches mit sich identisch, als Gattung sich selbst gleich zu sein.
     — Wissenschaft der Logik II, Werke 6, S. 494
+  ich müßte mich ausdrücken, das Leben sei die Verbindung der Verbindung und der Nichtverbindung
+    — Frühe Schriften, Werke 1, S. 422

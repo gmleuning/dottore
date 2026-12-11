@@ -22,7 +22,7 @@ A sheet is a header followed by one block per quotation (format in docs/making.m
     Note: (optional) why the quotation is filed here; not written to the entry
     Title: (optional) the piece within the work, when the sheet covers several (each poem of a group, say)
 
-A block without EN is a German-only citation (no current translation covers it). " … " separates the parts of a cut
+A block without EN is a German-only citation, and a sheet with no EN-file or Translator has only such blocks (no current translation covers it). " … " separates the parts of a cut
 quotation; each part must be found in the text, in order. The check:
   * every EN part occurs in the translation, every DE part on the given page (or the next), allowing for OCR
     slips and footnotes in the source (95% of the characters must match; corrections are listed);
@@ -70,6 +70,9 @@ def english(path):
     return open(path, encoding='utf-8').read()
 
 
+OCR_DIGITS = str.maketrans('SOolIB', '500118')
+
+
 def werke_pages(path):
     """page number -> text, from a file with one printed page per line ending in its number (the Werke in data/txt).
     OCR spoils some numbers ('55°', '$66', '*34') and section ends carry none, so each line takes its position plus
@@ -88,6 +91,11 @@ def werke_pages(path):
             num = raw[i]                                # its own number, confirmed by a neighbour (a jump at a section)
         else:
             num = i + best
+            tail = lines[i].split()[-1].translate(OCR_DIGITS)   # '*34', '*3S', '10/': a nearby number, garbled
+            if sum(c.isdigit() for c in tail) >= 2:
+                fits = [n for n in range(num - 3, num + 4) if n not in out and len(str(n)) == len(tail)
+                        and all(not c.isdigit() or c == d for c, d in zip(tail, str(n)))]
+                if fits: num = min(fits, key=lambda n: abs(n - num))
             if num in out: num += 1                     # a section end without a number, after its last page
         out.setdefault(num, l)
     return out
@@ -127,14 +135,14 @@ def locate(quote, text):
 
 def check(head, blocks):
     N = E.nodes()
-    en_text = norm(english(head['EN-file']))
+    en_text = norm(english(head['EN-file'])) if head.get('EN-file') else ''
     pages = werke_pages(head['DE-file'])
     errors, notes, order = [], [], []
     for b in blocks:
         where = f"block at line {b['line']} ({b['node']})"
         if b['node'] not in N: errors.append(f'{where}: no such entry'); continue
         if 'DE' not in b or 'Page' not in b: errors.append(f'{where}: needs Page and DE'); continue
-        page = int(b['Page'])
+        page = int(re.match(r'\d+', b['Page']).group())      # '422–423' for a quotation across a page break
         de_text = norm(' '.join(pages.get(p, '') for p in (page, page + 1)))
         hit = locate(b['DE'], de_text)
         if not hit: errors.append(f'{where}: German not found on page {page} of {head["DE-file"]}'); continue
@@ -154,7 +162,7 @@ def check(head, blocks):
 
 def apply(head, blocks):
     entries, changed = E.load(), set()
-    title, tr = head['Title'], head['Translator']
+    title, tr = head['Title'], head.get('Translator')
     de_src = lambda p: head['DE-cite'].format(page=p)       # noqa: E731
     de_loc = lambda p: head['DE-location'].format(page=p)   # noqa: E731
     added_c = added_p = 0
