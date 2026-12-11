@@ -1,20 +1,17 @@
-"""Add quotations and phrases from one of Hegel's minor works, kept in a source sheet in minor-works/.
+"""Add quotations and phrases chosen by hand from one text, kept in a quotation sheet in tools/quotes/.
 
-    python tools/add_quotes.py minor-works/wastebook.txt            # check the sheet against the texts in data/txt
-    python tools/add_quotes.py minor-works/wastebook.txt --apply    # check, then write into entries/
+    python tools/add_quotes.py tools/quotes/wastebook.txt            # check the sheet against the texts in data/txt
+    python tools/add_quotes.py tools/quotes/wastebook.txt --apply    # check, then write into entries/
 
-A sheet is a header followed by one block per quotation (format in docs/making.md, "Minor works"):
+A sheet is a header followed by one block per quotation (format in docs/making.md, "Adding quotations from a text by hand"):
 
     Title: Aphorisms from the Wastebook          the work as Texts and the English source line name it
     Translator: Klein, Roochnik and Tucker
     EN-file: data/txt/....pdf                    the translation (pdf or txt)
-    DE-title: Aphorismen aus Hegels Wastebook
-    DE-volume: 2
+    DE-cite: Jenaer Schriften, Werke 2, S. {page}   the German source line
+    DE-location: Werke 2, S. {page}               the location under the text's title in Texts
     DE-file: data/txt/Hegel, GWF. Werke 02 Jenaer Schriften.md
     Order: same                                  the translation keeps the German order (lets the check catch mispairings)
-    DE-cite / DE-location: (optional) for German that is not in the Werke, the source line and the Texts location,
-                           with {page} for the page, e.g. "Rosenkranz, Hegels Leben (1844), S. {page}"; DE-file then
-                           names a transcription in the same one-page-per-line format
 
     ## H0609 The Truth of Enlightenment
     Page: 540
@@ -27,7 +24,7 @@ A sheet is a header followed by one block per quotation (format in docs/making.m
 
 A block without EN is a German-only citation (no current translation covers it). " … " separates the parts of a cut
 quotation; each part must be found in the text, in order. The check:
-  * every EN part occurs in the translation, every DE part on the given Werke page (or the next), allowing for OCR
+  * every EN part occurs in the translation, every DE part on the given page (or the next), allowing for OCR
     slips and footnotes in the source (95% of the characters must match; corrections are listed);
   * with Order: same, the quotations come in the same order in both texts, so an English sentence paired with the
     German of another aphorism shows up as out of order;
@@ -150,8 +147,8 @@ def check(head, blocks):
 def apply(head, blocks):
     entries, changed = E.load(), set()
     title, tr = head['Title'], head['Translator']
-    de_src = lambda p: head.get('DE-cite', f"{head.get('DE-title')}, Werke {head.get('DE-volume')}, S. {{page}}").format(page=p)   # noqa: E731
-    de_loc = lambda p: head.get('DE-location', f"Werke {head.get('DE-volume')}, S. {{page}}").format(page=p)   # noqa: E731
+    de_src = lambda p: head['DE-cite'].format(page=p)       # noqa: E731
+    de_loc = lambda p: head['DE-location'].format(page=p)   # noqa: E731
     added_c = added_p = 0
     for b in blocks:
         e, nid = entries[b['node']], b['node']
