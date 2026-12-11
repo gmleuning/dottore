@@ -35,7 +35,7 @@ Phr:
   to lay down
 
 # ---- Hegel ----
-Def: Positing reflection is reflection as the movement of nothing to nothing, negation coinciding with itself. Its self-coincidence is immediacy, but only as the turning back of the negative into itself, which is positedness. There is nothing beforehand from which or to which it would return: only in this turning back is there that which starts out or returns. Because it produces immediacy by sublating the negative, it at the same time presupposes, and in sublating what it posits, passes into external reflection.
+Def: Positing reflection is reflection as the movement of nothing to nothing, negation coinciding with itself. Its self-coincidence is immediacy, but only as the turning back of the negative into itself, which is positedness. There is nothing beforehand from which or to which it would return: only in this turning back is there that which starts out or returns. Its movement is therefore an absolute internal counter-repelling (absoluter Gegenstoß in sich selbst). Because it produces immediacy by sublating the negative, it at the same time presupposes, and in sublating what it posits, passes into external reflection.
 Texts:
   The Science of Logic
     The Doctrine of Essence › Shine › Reflection › Positing reflection
@@ -47,4 +47,8 @@ Citations:
   It is a positing, inasmuch as it is immediacy as a turning back; that is to say, there is not an other beforehand, one either from which or to which it would turn back; it is, therefore, only as a turning back or as the negative of itself.
     — The Science of Logic, Reflection › Positing reflection (tr. di Giovanni)
     DE: Sie ist Setzen, insofern sie die Unmittelbarkeit als ein Rückkehren ist; es ist nämlich nicht ein Anderes vorhanden, weder ein solches, aus dem sie, noch in das sie zurückkehrte; sie ist also nur als Rückkehren oder als das Negative ihrer selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 27
+  It follows from these considerations that the movement of reflection is to be taken as an absolute internal counter-repelling. For the presupposition of the turning back into itself – that from which essence arises, essence being only as this coming back – is only in the turning back itself.
+    — The Science of Logic, Reflection › Positing reflection (tr. di Giovanni)
+    DE: Die reflektierende Bewegung ist somit nach dem Betrachteten als absoluter Gegenstoß in sich selbst zu nehmen. Denn die Voraussetzung der Rückkehr in sich — das, woraus das Wesen herkommt und erst als dieses Zurückkommen ist -, ist nur in der Rückkehr selbst.
     — Wissenschaft der Logik II, Werke 6, S. 27
