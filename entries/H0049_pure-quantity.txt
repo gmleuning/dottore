@@ -7,6 +7,7 @@ HGloss: Quantity without determinate limit, the sublated being-for-self, as cont
 N:
   pure quantity; quantity as such, sheer magnitude, abstract magnitude, measurability, extensiveness; space and time as pure quantities; the continuum, continuous magnitude; indefinite amount, indeterminate quantity, unspecified quantity, x, unknown quantity; mass noun, uncountable, determinability
   sheer quantity, continuity, space and time as pure quantity
+  divisibility, infinite divisibility, the antinomy of divisibility
   indefinite quantity
 
 V:
@@ -31,7 +32,7 @@ Phr:
   no matter how much
 
 # ---- Hegel ----
-Def: Pure quantity is quantity with as yet no determinateness or limit in it, a compact, infinite unity that continues itself into itself. It is attraction as the moment of continuity: simple self-same reference to itself, unbroken by any limit or exclusion, though not an immediate unity but the unity of ones that are for themselves. Plurality is still in it, without distinctions, so that it immediately possesses the moment of discreteness. It is repulsion flowing creatively away from itself into what is the same, and therefore unbroken.
+Def: Pure quantity is quantity with as yet no determinateness or limit in it, a compact, infinite unity that continues itself into itself. It is attraction as the moment of continuity: simple self-same reference to itself, unbroken by any limit or exclusion, though not an immediate unity but the unity of ones that are for themselves. Plurality is still in it, without distinctions, so that it immediately possesses the moment of discreteness. It is repulsion flowing creatively away from itself into what is the same, and therefore unbroken. The antinomy of the infinite divisibility of space, time and matter, Kant's second, falls within its nature: it consists only in this, that discreteness must be asserted just as much as continuity. Asserting discreteness alone gives the indivisible as principle; asserting continuity alone gives infinite divisibility.
 Texts:
   The Science of Logic
     The Doctrine of Being › Quantity › Pure quantity
