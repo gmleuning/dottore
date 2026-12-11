@@ -55,8 +55,10 @@ Citations:
     — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 67
   Die Logik ist insofern die metaphysische Theologie, welche die Evolution der Idee Gottes in dem Äther des reinen Gedankens betrachtet, so daß sie eigentlich derselben, die an und für sich schlechthin selbständig ist, nur zusieht.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 419
+    Tr: Logic is to this extent metaphysical theology, which considers the evolution of the idea of God in the ether of pure thought, so that it really only watches this evolution, which is in and for itself simply independent.
   In der Logik ist das Denken, wie es erst an sich ist und sich die Vernunft in diesem gegensatzlosen Elemente entwickelt.
     — Enzyklopädie III: Die Philosophie des Geistes, §467, Werke 10, S. 285
+    Tr: In logic there is thinking as it is at first in itself, and reason develops itself in this element without opposition.
   Logic is the pure science, that is, pure knowledge in the full compass of its development.
     — The Science of Logic (tr. di Giovanni)
     DE: Die Logik ist die reine Wissenschaft, d. i. das reine Wissen in dem ganzen Umfange seiner Entwicklung.
@@ -65,12 +67,17 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Die Logik zerfällt also zwar überhaupt in objektive und subjektive Logik; bestimmter aber hat sie die drei Teile: I. Die Logik des Seins, II. die Logik des Wesens und III. die Logik des Begriffs.
     — Wissenschaft der Logik I, Werke 5, S. 63
-  Solcher Gebrauch der Kategorien, der vorhin die natürliche Logik genannt worden ist, ist bewußtlos; und wenn ihnen in wissenschaftlicher Reflexion das Verhältnis, als Mittel zu dienen, im Geiste angewiesen wird, so wird das Denken überhaupt zu etwas den anderen geistigen Bestimmungen Untergeordnetem gemacht.
+  The use of thought determinations that we earlier called “natural logic” is unconscious; and when in science this role of serving as means is reflectively attributed to them, then thinking as such is made subordinate in the life of spirit to the other spiritual activities.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Solcher Gebrauch der Kategorien, der vorhin die natürliche Logik genannt worden ist, ist bewußtlos; und wenn ihnen in wissenschaftlicher Reflexion das Verhältnis, als Mittel zu dienen, im Geiste angewiesen wird, so wird das Denken überhaupt zu etwas den anderen geistigen Bestimmungen Untergeordnetem gemacht.
     — Wissenschaft der Logik I, Werke 5, S. 24
-  Die kritische Philosophie machte zwar bereits die Metaphysik zur Logik, aber sie wie der spätere Idealismus gab, wie vorhin erinnert worden, aus Angst vor dem Objekt den logischen Bestimmungen eine wesentliche subjektive Bedeutung; dadurch blieben sie zugleich mit dem Objekte, das sie flohen, behaftet, und ein Ding-an-sich, ein unendlicher Anstoß, blieb als ein Jenseits an ihnen übrig.
+  Critical philosophy did indeed already turn metaphysics into logic but, like the subsequent idealism, it gave to the logical determinations an essentially subjective significance out of fear of the object, as we said earlier; for that reason, these determinations remained affected by the very object that they avoided, and were left with the remains of a thing-in-itself, an infinite check, as a beyond.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die kritische Philosophie machte zwar bereits die Metaphysik zur Logik, aber sie wie der spätere Idealismus gab, wie vorhin erinnert worden, aus Angst vor dem Objekt den logischen Bestimmungen eine wesentliche subjektive Bedeutung; dadurch blieben sie zugleich mit dem Objekte, das sie flohen, behaftet, und ein Ding-an-sich, ein unendlicher Anstoß, blieb als ein Jenseits an ihnen übrig.
     — Wissenschaft der Logik I, Werke 5, S. 45
   Die anderen Wissenschaften haben die regelrechte Methode, eine Folge von Definitionen, Axiomen, Theoremen und deren Beweisen usf. zu sein, im Ganzen abgeworfen; die sogenannte natürliche Logik macht sich für sich in ihnen geltend und hilft sich ohne besondere, auf das Denken selbst gerichtete Erkenntnis fort.
     — Wissenschaft der Logik I, Werke 5, S. 54
+    Tr: The other sciences have on the whole thrown off the regular method of being a sequence of definitions, axioms, theorems and their proofs and so on; so-called natural logic asserts itself for itself in them and gets along without any particular cognition directed at thinking itself.
   In accordance with these determinations, thoughts can be called objective thoughts; and among them the forms which are considered initially in ordinary logic and which are usually taken to be only forms of conscious thinking have to be counted too.
     — Encyclopedia §23 (tr. Geraets, Suchting and Harris)
     DE: Die Gedanken können nach diesen Bestimmungen objektive Gedanken genannt werden, worunter auch die Formen, die zunächst in der gewöhnlichen Logik betrachtet und nur für Formen des bewußten Denkens genommen zu werden pflegen, zu rechnen sind.
