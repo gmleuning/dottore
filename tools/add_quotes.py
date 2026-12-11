@@ -71,18 +71,26 @@ def english(path):
 
 
 def werke_pages(path):
-    """page number -> text, from a Werke file with one printed page per line ending in its number.
-    OCR spoils some numbers ('55°', '$66'); they are counted on from the last good one."""
+    """page number -> text, from a file with one printed page per line ending in its number (the Werke in data/txt).
+    OCR spoils some numbers ('55°', '$66', '*34') and section ends carry none, so each line takes its position plus
+    the offset (number minus position) most of its neighbours agree on."""
     lines = [l.strip() for l in open(os.path.join(ROOT, path), encoding='utf-8') if l.strip()]
     raw = [int(m.group(1)) if (m := re.search(r'(\d+)\s*$', l)) else None for l in lines]
-    nums = list(raw)
-    for i in range(1, len(raw)):
-        prev = nums[i - 1]
-        if prev is None or nums[i] == prev + 1: continue
-        j = next((j for j in range(i + 1, min(i + 4, len(raw))) if raw[j] is not None), None)
-        if j is not None and raw[j] == prev + (j - i + 1):
-            nums[i] = prev + 1                      # a spoilt or missing number between good ones
-    return {n: l for n, l in zip(nums, lines) if n is not None}
+    out = {}
+    for i, l in enumerate(lines):
+        offs = [raw[k] - k for k in range(max(0, i - 4), min(len(raw), i + 5)) if raw[k] is not None]
+        if not offs: continue
+        mid = sorted(offs)[len(offs) // 2]
+        best = max(set(offs), key=lambda o: (offs.count(o), -abs(o - mid)))
+        if offs.count(best) < 2: continue
+        own = raw[i] - i if raw[i] is not None else None
+        if own is not None and abs(own - best) <= 3 and offs.count(own) >= 2:
+            num = raw[i]                                # its own number, confirmed by a neighbour (a jump at a section)
+        else:
+            num = i + best
+            if num in out: num += 1                     # a section end without a number, after its last page
+        out.setdefault(num, l)
+    return out
 
 
 def find(part, text, start=0):
