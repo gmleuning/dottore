@@ -672,8 +672,10 @@ function hegel(id){
   let h=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`;
   if(H.d) h+=`<p class="hgd">${esc(H.d)}</p>`;
   if(H.t.length) h+='<h3>Texts</h3>'+H.t.map(([w,ls])=>`<div class="tx"><b>${esc(w)}</b>${ls.map(l=>`<div>${esc(l)}</div>`).join('')}</div>`).join('');
-  // a quotation with its German: click the English (or "Deutsch") to open the original beneath it
-  h+='<h3>Citations</h3>'+H.q.map(([q,c,d,dc])=>`<blockquote><div class="qt${q.length>600?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?'<button class="qdb" type="button" aria-expanded="false">Deutsch ▾</button>':''}</cite>${d?`<div class="qd" lang="de" hidden>${esc(d)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`).join('');
+  // a quotation with its German: click the English (or "Deutsch") to open the original beneath it.
+  // A quotation in the original alone, with an unsourced translation t: the original shows, the translation opens beneath.
+  const tq=(q,c,t)=>`<blockquote><div class="qt hd${q.length>600?' long':''}" lang="de" title="Click for an English translation">${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}<button class="qdb" type="button" aria-expanded="false" data-l="English">English ▾</button></cite><div class="qd qtr" lang="en" hidden>${esc(t)}<cite>unsourced translation</cite></div></blockquote>`;
+  h+='<h3>Citations</h3>'+H.q.map(([q,c,d,dc,t])=>t?tq(q,c,t):`<blockquote><div class="qt${q.length>600?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?'<button class="qdb" type="button" aria-expanded="false">Deutsch ▾</button>':''}</cite>${d?`<div class="qd" lang="de" hidden>${esc(d)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`).join('');
   $('#hgb').innerHTML=h; $('#hgb').scrollTop=0;
 }
 $('#hgx').addEventListener('click',closeSides);
@@ -684,7 +686,7 @@ $('#hgb').addEventListener('click',ev=>{
   const qd=bq.querySelector('.qd'); if(!qd||m.matches('.qm')) return;
   if(window.getSelection&&String(window.getSelection()).length&&!m.matches('.qdb')) return;   // selecting text is not a click
   qd.hidden=!qd.hidden; const b=bq.querySelector('.qdb');
-  if(b){ b.textContent=qd.hidden?'Deutsch ▾':'Deutsch ▴'; b.setAttribute('aria-expanded',String(!qd.hidden)); }
+  if(b){ const l=b.dataset.l||'Deutsch'; b.textContent=l+(qd.hidden?' ▾':' ▴'); b.setAttribute('aria-expanded',String(!qd.hidden)); }
 });
 $('#gear').addEventListener('click',()=>{
   if(document.body.classList.contains('set')){ closeSides(); return; }
