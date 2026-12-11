@@ -1,0 +1,69 @@
+# 846 Regularity and Symmetry
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › b. Natural Beauty › ii. External Beauty › 1. Beauty of Abstract Form
+G: Regelmäßigkeit und Symmetrie
+Gloss: The repetition of like forms, and the correspondence of parts on either side of a centre.
+HGloss: The repetition of an identical form, and symmetry, the like joined to the unlike; the lowest unity of form.
+
+N:
+  regularity and symmetry; regularity, uniformity &c H0098, evenness, repetition, symmetry, balance, bilateral symmetry, correspondence, equilibrium, proportion, parallelism
+  shapeliness, finish, beauty &c H0838, eurythmy, trilateral symmetry, multilateral symmetry, centrality &c H0228
+  order, music of the spheres
+  conformity &c H0073
+  equality, parity
+  constancy, clock-work precision, even tenor
+  sameness
+  eurhythmy
+
+V:
+  regularize, symmetrize, balance, mirror, match
+  repeat, correspond
+
+Adj:
+  regular &c H0232, uniform, even, symmetrical, symmetric, balanced, proportionate, equal &c H0054
+  parallel, coextensive
+  orderly, methodical, systematic
+  homogeneous, homologous, consistent, connatural, monotonous, invariable, unchanged, undeviating, unvaried, unvarying
+  coequal, equiparant†
+  shapely, well set, finished, beautiful &c H0838, classic, chaste, severe
+  conformable to rule, well regulated
+  bilateral
+
+Adv:
+  symmetrically, regularly, evenly
+  uniformly
+
+F:
+  Latin: lucidus ordo
+  Greek: symmetria, eurhythmia
+  French: of a piece
+
+Phr:
+  Tyger Tyger, burning bright... what immortal hand or eye could frame thy fearful symmetry? [Blake]
+  in perfect symmetry
+  like for like
+  ab uno disce omnes [Lat.]
+
+# ---- Hegel ----
+Def: Regularity is sameness in something external, the repetition of one and the same shape as the determining unity of objects; being abstract, its beauty is that of the abstract understanding. Symmetry adds unlikeness, connecting a form with another of its kind that differs from it, so that a new and richer unity arises. Both are chiefly determinations of quantity, external to what makes a thing what it is.
+Texts:
+  Aesthetics
+    The Beauty of Nature › The External Beauty of the Abstract Form › Beauty of Abstract Form › Regularity and Symmetry
+Citations:
+  Regularity as such is in general sameness in something external and, more precisely, the same repetition of one and the same specific shape which affords the determining unity for the form of objects.
+    — Aesthetics, Beauty of Abstract Form › Regularity and Symmetry (tr. Knox)
+    DE: Die Regelmäßigkeit α) Die Regelmäßigkeit als solche ist überhaupt Gleichheit am Äußerlichen und näher die gleiche "Wiederholung ein und derselben bestimmten Gestalt, welche die bestimmende Einheit für die Form der Gegenstände abgibt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 175
+  Symmetry is provided only by the uniform connection of characteristics that are unlike one another.
+    — Aesthetics, Beauty of Abstract Form › Regularity and Symmetry (tr. Knox)
+    DE: Erst die gleichmäßige Verbindung solcher gegeneinander ungleichen Bestimmtheiten gibt Symmetrie.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 177
+  In ihnen haben wir nicht nur Ungleiche wie in der Symmetrie, die zu äußerlicher Einheit sich regelmäßig zusammenstellen, sondern direkte Gegensätze, wie Gelb und Blau, und deren Neutralisation und konkrete Identität.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 183
+  Here too, regularity and symmetry are the systematic rule, and throughout are necessary to this external side of poetry.
+    — Aesthetics (tr. Knox)
+    DE: Auch hier macht die Regelmäßigkeit und Symmetrie die ordnende Regel aus und ist dieser Außenseite durchaus notwendig.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 323
+  Now of course nature in general, contrary to spirit, is existence external to itself, yet regularity prevails in it only where externality as such remains the predominant thing.
+    — Aesthetics (tr. Knox)
+    DE: Nun ist zwar die Natur überhaupt dem Geiste gegenüber das sich selbst äußerliche Dasein, doch waltet auch in ihr die Regelmäßigkeit nur da vor, wo die Äußerlichkeit als solche das Vorherrschende bleibt. …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 178

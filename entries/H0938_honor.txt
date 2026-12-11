@@ -1,0 +1,99 @@
+# 938 Honor
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › c. Romantic Art › ii. Chivalry
+G: Ehre
+Gloss: The knight's sense of personal worth.
+HGloss: Honour, the infinite worth of the person in their own eyes.
+
+N:
+  honour; personal honour, point of honour, dignity, repute, reputation, good name, face, prestige, esteem, the code duello, vindication, affront, insult, vilipendency†
+  distinction, name, good repute, high repute, fame
+  glory, honor, luster &c H0251, respectability &c H0731, good report, fair name
+  deference
+  estimation, good opinion, golden opinions, approvement†
+  indignity
+  stateliness, solemnity, grandeur, splendor, nobility, majesty, sublimity, optimacy†
+  trophy, medal, prize, award, laurels, crown, chaplet, civic crown, insignia &c H0661, feather in one's cap &c H0537, decoration &c H0537, triumphal arch, Victoria Cross, Iron Cross
+  triumph &c H1163, flying colors &c H0478
+  monumentum aere perennius [Horace]
+  title, knighthood &c H0766
+  highness, excellency, grace, lordship, worship, reverence, reverend, esquire, sir, master, Mr, signor, senor, your honor, his honor, serene highness, handle to one's name
+  laurel, palm, wreath, garland, bays, ribbon, riband, blue ribbon, cordon, cross, coronet, star, garter, feather, epaulet, epaulette, colors, cockade, livery, order, arms, shield, scutcheon, reward &c H0703, calisthenics
+  self-respect, pride, personal worth, inviolability, satisfaction, the duel
+  accolade
+  punctilio, amour propre
+
+V:
+  honour, respect, vindicate, defend one's honour, avenge an insult, demand satisfaction
+  regard, revere, esteem &c H0535, look up to
+  dishonor
+  avenge, challenge, uphold one's honour
+  diss [Slang]
+
+Adj:
+  honourable, honoured, dignified, reputable, touchy, punctilious
+  high-principled, high-minded, scrupulous, respectable
+  in good odor in, favor, in high favor, creditable
+  great, proud, noble, honorable, worshipful, lordly, grand, stately, august, princely
+  inviolable, unbribed†
+
+Adv:
+  honourably, on one's honour, upon my honour
+  with honour
+
+F:
+  German: Mein Herr
+  French: point d'honneur, vergogne, honte, fierté
+  Italian: punto d'onore, bella figura, brutta figura [good and bad showing], omertà [the code of silence], vergogna
+  Spanish: pundonor, vergüenza [shame as honour]
+  Arabic: sharaf [honour], ʿirḍ [personal honour]
+  Chinese: mianzi [face]
+  Japanese: giri
+  Korean: chemyeon [face, honour]
+  Greek: aidōs
+  Latin: verecundia
+
+Phr:
+  death before dishonour
+  tout est perdu fors l'honneur [Fr.] [all is lost save honour] [Francis I, attrib.]
+  on my honour
+  a point of honour
+  for valor
+
+# ---- Hegel ----
+Def: Honour, unknown to classical art, is the romantic value an individual ascribes to themselves on their own account, as infinite as they are in their own eyes. Its injury touches not property or position but the personality and its idea of itself, which is placed wholly in some particular possession. Its measure depends not on what a person actually is but on that idea; in it one first has affirmative consciousness of infinite subjectivity.
+Texts:
+  Aesthetics
+    The Romantic Form of Art › Chivalry › Honour
+  The Phenomenology of Spirit
+    ¶504
+  The Philosophy of Mind
+    §431
+Citations:
+  In honour, therefore, the man has the first affirmative consciousness of his infinite subjectivity, no matter what the circumstances.
+    — Aesthetics, Chivalry › Honour (tr. Knox)
+    DE: In der Ehre hat daher der Mensch das nächste affirmative Bewußtsein seiner unendlichen Subjektivität, unabhängig von dem Inhalt derselben.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 178
+  The measure of honour thus does not depend on what the man actually is but on what this idea of himself is.
+    — Aesthetics, Chivalry › Honour (tr. Knox)
+    DE: Der Maßstab der Ehre geht also nicht auf das, was das Subjekt wirklich ist, sondern auf das, was in dieser Vorstellung ist.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 178
+  It is the self-consciousness of the proud vassal, who actively works for state-power insofar as the latter is not a particular will but rather an essential will, and, to himself, he himself counts for something only within this honor, only in the essential ideas of general opinion and not in the grateful opinion on the part of a particular individuality, for he has not helped this latter individuality to achieve its being-for-itself.
+    — The Phenomenology of Spirit ¶504 (tr. Pinkard)
+    DE: Es ist der stolze Vasall, der für die Staatsmacht tätig ist, insofern sie nicht eigener Willen, sondern wesentlicher ist, und der sich nur in dieser Ehre gilt, nur in dem wesentlichen Vorstellen der allgemeinen Meinung, nicht in dem dankbaren der Individualität, denn dieser hat er nicht zu ihrem Fürsichsein verholfen.
+    — Phänomenologie des Geistes, Werke 3, S. 374
+  In this way his honour has a content that is substantial, universal, objective, and no longer dependent on empty subjectivity; honour of this kind is still lacking in the state of nature where individuals, whatever they may be and whatever they may do, want to compel others to recognize them.
+    — Encyclopedia §431, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Seine Ehre hat dadurch einen substantiellen, allgemeinen, objektiven, nicht mehr von der leeren Subjektivität abhängigen Inhalt, dergleichen im Naturzustande noch fehlt, wo die Individuen, wie sie auch sein und was sie auch tun mögen, sich Anerkennung erzwingen wollen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §431 Zusatz, Werke 10, S. 222
+  Honour, i.e., has on its side the same infinity as love, and some point of honour may stand in love's way as an absolute hindrance.
+    — Aesthetics (tr. Knox)
+    DE: Die Ehre nämlich hat ihrerseits dieselbe Unendlichkeit als die Liebe und kann einen Inhalt aufnehmen, welcher sich der Liebe als ein absolutes Hindernis in den Weg stellt.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 187
+  But, on the other hand honour may also become something entirely formal and without worth, when it contains nothing but the arid self which is infinite in its own eyes or even adopts an entirely bad action as obligatory.
+    — Aesthetics (tr. Knox)
+    DE: Umgekehrt aber kann die Ehre auch zu etwas ganz Formellem und Gehaltlosem werden, insofern sie nichts als mein trockenes Ich, das für sich unendlich ist, enthalt oder gar einen ganz schlechten Inhalt als verpflichtend in sich aufnimmt.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 180
+  Spanish tragedy too borders on this abstract characterization; but in this case the passion of love, in conflict with honour, friendship, royal authority, etc., is itself of such an abstractly subjective kind, and the rights and duties involved are so sharply emphasized, that a fuller individualization of the characters is impossible, since in this as it were subjective substantiality this passion is supposed to be prominent as the real interest of the piece.
+    — Aesthetics (tr. Knox)
+    DE: Hier aber ist das Pathos der Liebe im Konflikt mit der Ehre, Freundschaft, königlichen Autorität usf. selbst so abstrakt-subjektiver Art und in Rechten und Pflichten von so scharfer Ausprägung, daß es, wenn es in dieser gleichsam subjektiven Substantialität als das eigentliche Interesse hervorstechen soll, eine vollere Partikularisation der Charaktere kaum zulaßt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 561

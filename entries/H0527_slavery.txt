@@ -8,7 +8,7 @@ N:
   slavery; bondage, enslavement, thraldom, serfdom, servitude, captivity, chattel slavery, the yoke, chains, fetters, shackles; slave, bondsman, bondswoman, serf, thrall, helot, villein, chattel
   subjection, dependence, dependency, subordination, thralldom, enthrallment, subjugation, feudalism, feudality†, vassalage, villenage, involuntary servitude, conquest
   vassal, bondslave†, odalisque, villian, beadsman†, bedesman†, pensioner, pensionary, client, dependant, hanger on, satellite, parasite &c H0603, led captain, ward, hireling, mercenary, puppet, tool, creature, almsman†
-  service, servitorship†, tendence†, employ, tutelage, clientship†, liability &c H0142, constraint &c H0712, oppression &c H0791, yoke &c H0717, submission &c H0791, obedience &c H0791
+  service, servitorship†, tendence†, employ, tutelage, clientship†, liability &c H0142, constraint &c H0712, oppression &c H0792, yoke &c H0717, submission &c H0792, obedience &c H0792
   bond, bandage, irons, pinion, gyve, trammel, manacle, handcuff, straight jacket, strait jacket, strait-jacket, strait-waistcoat, hopples†, vice, vise
   churl, ryot, fellah, carle, kern, chuff
   chattelhood
@@ -16,16 +16,16 @@ N:
 
 V:
   enslave, enthral, subjugate, shackle, fetter, chain, bind; serve &c H0528, toil, slave
-  break in, tame, master &c H0207, tread down, tread under foot, weigh down, drag at one's chariot wheels, reduce to subjection, reduce to slavery, enthrall, inthrall†, bethrall†, lead captive, take into custody &c H0712, rule &c H0793, drive into a corner, hold at the sword's point, keep under, hold in bondage, hold in leading strings, hold in swaddling clothes
+  break in, tame, master &c H0207, tread down, tread under foot, weigh down, drag at one's chariot wheels, reduce to subjection, reduce to slavery, enthrall, inthrall†, bethrall†, lead captive, take into custody &c H0712, rule &c H0794, drive into a corner, hold at the sword's point, keep under, hold in bondage, hold in leading strings, hold in swaddling clothes
   enchain, fasten &c H0269, entrammel†, bridle, muzzle, hopple, gag, tie one's hands, hobble, bind hand and foot, swathe, swaddle, pin down, tether, picket, tie down, tie up, secure, forge fetters, disable, hamstring &c H0131, inwrap†
   drudge
-  obey &c H0791, submit &c H0791
+  obey &c H0792, submit &c H0792
   own
 
 Adj:
   enslaved, servile, slavish, bonded, captive, unfree, in chains
   cringing, groveling, abject
-  subject, dependent, subordinate, feudal, feudatory, in subjection to, under control, in leading strings, in harness, subjected, constrained &c H0712, downtrodden, overborne, overwhelmed, under the lash, on the hip, led by the nose, henpecked, the puppet of, the sport of, the plaything of, under one's orders, under one's command, under one's thumb, a slave to, at the mercy of, in the power of, in the hands of, in the clutches of, at the feet of, at one's beck and call &c H0791, liable &c H0142, parasitical, stipendiary
+  subject, dependent, subordinate, feudal, feudatory, in subjection to, under control, in leading strings, in harness, subjected, constrained &c H0712, downtrodden, overborne, overwhelmed, under the lash, on the hip, led by the nose, henpecked, the puppet of, the sport of, the plaything of, under one's orders, under one's command, under one's thumb, a slave to, at the mercy of, in the power of, in the hands of, in the clutches of, at the feet of, at one's beck and call &c H0792, liable &c H0142, parasitical, stipendiary
   imprisoned, jailed
 
 Adv:

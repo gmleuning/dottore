@@ -1,0 +1,46 @@
+# 954 Obelisks
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › i. Symbolic Architecture › 2. Sculptural Architecture
+G: Obelisken
+Gloss: Tall, tapering stone pillars, dedicated to the sun and bearing inscriptions.
+HGloss: The obelisks, which receive the sun's rays and bear its signs.
+
+N:
+  obelisks; obelisk, monolith, needle, Cleopatra's Needle, pillar, shaft, sunbeam in stone
+  monument, slab, tablet, memorial
+  tower, column, spire
+  pedestal, plinth
+  stele, sun-pillar, ray, Heliopolis, hieroglyphic inscription
+
+V:
+  raise, erect, quarry
+  set up, rear, uprear, upbear†, upcast, uphoist†
+  taper, rise, point, inscribe, dedicate
+
+Adj:
+  obeliscal, monolithic, tapering, Egyptian
+  pointed, four-sided, inscribed, solar
+
+Adv:
+  skyward
+  to the sun, upright
+
+F:
+  Greek: obeliskos
+  Egyptian: tekhen
+
+Phr:
+  a ray of the sun in stone
+  reaching for the sun
+
+# ---- Hegel ----
+Def: Obelisks are Egyptian works between architecture and sculpture whose form is not taken from living nature but is purely regular, without yet serving as house or temple. They stand freely as symbols meaning the sun's rays, dedicated to the sun god, whose rays they were to catch. Hegel sets beside them the colossal seated Memnon figures and the sphinxes.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture › Architectural Works wavering between Architecture and Sculpture › Obelisks
+Citations:
+  Amongst these are obelisks which do not derive their form from the living organic life of nature, from plants and animals or the human form
+    — Aesthetics, Architectural Works wavering between Architecture and Sculpture › Obelisks (tr. Knox)
+    DE: Hierher gehören z. B. die Obelisken, welche ihre Form zwar nicht aus der organisch-lebendigen Natur, von Pflanzen, Tieren oder der Menschengestalt hernehmen …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 281
+  [T]hey stand freely on their own account and independently and are symbols meaning the rays of the sun.
+    — Aesthetics, Architectural Works wavering between Architecture and Sculpture › Obelisks (tr. Knox)

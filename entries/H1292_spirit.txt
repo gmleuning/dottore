@@ -1,0 +1,78 @@
+# 1292 Spirit (三)
+# Spirit › 3. Absolute Spirit › III. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences
+G: Geist
+Gloss: The third part of the system: mind, in which thought returns to itself and closes the circle that leads back to the beginning.
+HGloss: The philosophy of spirit, the science of the idea that returns into itself from its otherness.
+
+N:
+  spirit; the third part, philosophy of spirit, the idea returned to itself, mind, soul, culture
+  philosophy of mind, realm of spirit, self-knowing reason, the idea in and for itself, subjective spirit, objective spirit, absolute spirit, self-consciousness, freedom, return into self, the closing of the circle
+  pneumatology
+
+V:
+  return, know, free oneself
+  come to itself, return into itself, comprehend itself, recollect, close the circle
+
+Adj:
+  spiritual, mental, free
+  self-conscious, self-knowing, self-returning, intellectual, noetic, pneumatic
+
+Adv:
+  spiritually, in and for itself
+  mentally, self-consciously, for itself, freely
+
+F:
+  German: Philosophie des Geistes
+
+Phr:
+  the idea that has returned to itself out of its otherness [Hegel]
+  spirit knows itself
+
+# ---- Hegel ----
+Def: The philosophy of spirit is the third part of the Encyclopaedia, the science of the idea that returns into itself from its otherness in nature. It treats spirit as subjective, objective and absolute. Its knowledge is the most concrete and therefore the highest and most difficult, answering the command to know oneself, understood as knowledge of what is genuinely human, since all activity of spirit is an apprehension of itself.
+Texts:
+  The Philosophy of Mind
+    §§377–577
+  Berlin Writings
+    Werke 11, S. 522
+  The Phenomenology of Spirit
+    ¶656
+    ¶680
+    ¶684
+    ¶786
+    ¶802
+  The Philosophy of Nature
+  Lectures on the Philosophy of Religion
+  Lectures on the History of Philosophy
+    Werke 19, S. 407
+  The Philosophy of Right
+    §4
+Citations:
+  The knowledge of mind is the most concrete knowledge, and thus the highest and most difficult.
+    — Encyclopedia §377 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Erkenntnis des Geistes ist die konkreteste, darum höchste und schwerste.
+    — Enzyklopädie III: Die Philosophie des Geistes, §377, Werke 10, S. 9
+  All activity of the mind is, therefore, only an apprehension of itself, and the aim of all genuine science is just this, that mind shall recognize itself in everything in heaven and on earth.
+    — Encyclopedia §377, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Alles Tun des Geistes ist deshalb nur ein Erfassen seiner selbst, und der Zweck aller wahrhaften Wissenschaft ist nur der, daß der Geist in allem, was im Himmel und auf Erden ist, sich selbst erkenne.
+    — Enzyklopädie III: Die Philosophie des Geistes, §377 Zusatz, Werke 10, S. 10
+  Die Philosophie des Geistes kann weder empirisch noch metaphysisch sein, sondern hat den Begriff des Geistes in seiner immanenten, notwendigen Entwicklung aus sich selbst zu einem System seiner Tätigkeit zu betrachten.
+    — Berliner Schriften, Werke 11, S. 522
+  Spirit, on the other hand, is the Idea asserting its intrinsic unity in ever clearer, and therefore more complex, conscious forms, and overcoming various forms of 'alienation', various natural and social barriers, until it achieves absolute ness, and a consciousness of absolute ness, in the spiritual transformations of the world and life and experience involved in Art, Religion, and Philosophy.
+    — Encyclopedia (tr. Miller)
+  Spirit is in itself the movement which is cognition – the transformation of that former in-itself into for-itself, of substance into subject, of the object of consciousness into the object of self-consciousness, i.e., into an object that is just as much sublated, or into the concept.
+    — The Phenomenology of Spirit ¶802 (tr. Pinkard)
+    DE: Diese Substanz aber, die der Geist ist, ist das Werden seiner zu dem, was er an sich ist; und erst als dies sich in sich reflektierende Werden ist er an sich in Wahrheit der Geist. Er ist an sich die Bewegung, die das Erkennen ist, - die Verwandlung jenes Ansicht in das Fürsich, der Substanz in das Subjekt, des Gegenstandes des Bewußtseins in Gegenstand des Selbstbewußtseins, d. h. in ebensosehr aufgehobenen Gegenstand oder in den Begriff.
+    — Phänomenologie des Geistes, Werke 3, S. 585
+  Spirit's knowing of itself as it is implicitly is the being-in-and-for-self of spirit, the consummate, absolute religion in which it is manifest what spirit is, what God is; and this religion is the Christian religion.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  Spirit consists in making a presupposition for itself, in giving to itself the natural domain as its foundation, in separating itself from the natural and making the natural into spirit's object, its presupposition, something that spirit then has to work upon or mold and so to bring forth or produce from itself, to reconstruct from itself.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Das ist die Form des Geistes überhaupt; nur als in sich sich bestimmendes Denken hat der Geist Sinn.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 407
+  Spirit knowing spirit is consciousness of itself, and it is, to itself, in the form of the objective; it is – and is at the same time being-for-itself.
+    — The Phenomenology of Spirit ¶684 (tr. Pinkard)
+  Spirit is thought in general, and the human being is distinguished from the animal by thought But it must not be imagined [sich vorstellro] that a human being thinks on the one hand and wills on the other, and that he has thought in one pocket and volition in the other, for this would be an empty representation [Vorstelltl1lg].
+    — The Philosophy of Right §4, Addition (tr. Nisbet)
+    DE: Der Geist ist das Denken überhaupt, und der Mensch unterscheidet sich vom Tier durch das Denken. Aber man muß sich nicht vorstellen, daß der Mensch einerseits denkend, andererseits wollend sei und daß er in der einen Tasche das Denken, in der anderen das Wollen habe, denn dies wäre eine leere Vorstellung.
+    — Grundlinien der Philosophie des Rechts, §4 Zusatz, Werke 7, S. 46

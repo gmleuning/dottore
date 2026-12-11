@@ -89,6 +89,10 @@ Slang:
   juiced
   tripping, wired, cracked out, strung out
 
+Inst:
+  cigar, tequila, margarita, martini, vape, bootleg, downer, sedative, methamphetamine, hock, liqueur, bock, bennie, homebrew, bitters, rickey, diazepam
+  street drug, alcoholic drink, alcoholic beverage, strong drink, hard drink, proof spirit, soft drug, mixed drink, rice beer, neutral spirits, hard liquor, gateway drug, home brew, pep pill [Slang], hard cider, sedative drug, ethyl alcohol, white wine, table wine, rose wine, red wine, pink wine, smoking mixture, generic wine, dessert wine, altar wine, sparkling wine, blush wine, fortified wine, spruce beer, rowan vodka, rowan berry vodka, jug wine, ardent spirits, sedative-hypnotic drug, sedative-hypnotic, amphetamine sulfate, creme de cacao, walnut liqueur, vanilla liqueur, sweet cherry liqueur, raspberry liqueur, quince liqueur, plum liqueur, peach liqueur, orange liqueur, mulberry liqueur, cranberry liqueur, coffee liqueur, blueberry liqueur, blackberry liqueur, apricot liqueur, aqua vitae, methamphetamine hydrochloride, draft beer
+
 F:
   German: Gemüt [heart, disposition], Ahnung [presentiment], Rausch, Trunkenheit, Kater [hangover], Betäubung [stupor], unbewusst, Unbewusste, Unbewusstheit, Unbewusstsein
   Latin: ebrietas, temulentia, crapula

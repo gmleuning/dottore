@@ -1,0 +1,70 @@
+# 760 Refinement of Needs (Luxury)
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › a. The System of Needs › ii. Abstraction of Needs and Means
+G: Verfeinerung der Bedürfnisse (Luxus)
+Gloss: Cookery, dining and luxury: needs and their satisfaction refined beyond necessity.
+HGloss: The refinement of needs, means and pleasures, which begins when food is no longer left raw and ends in luxury.
+
+N:
+  refinement of needs; luxury, luxuriousness, sumptuousness, refinement, comfort, comforts, the comfortable, creature comforts, conveniences, amenities, fashion, taste, good taste, opinion
+  cookery, cooking, cuisine, the culinary art, gastronomy, haute cuisine, the table, fare, board, menu, bill of fare, recipe, kitchen
+  stuff, gear, kit, essentials, must-haves, consumerism, retail therapy, shopping, splurge, bling [Slang], swag [Slang], merch
+  meal, repast†, spread, mess, dish, plate, course, regale, regalement†, refreshment, entertainment, refection, collation, picnic, feast, banquet, junket, breakfast, lunch, luncheon, bever, tiffin, dinner, supper, snack, junk food, fast food, whet, bait, dessert, potluck, hearty meal, square meal, substantial meal, full meal, blowout [Slang], light refreshment, bara, chotahazri†, bara khana†, refocillation†, titbit, kantikoy†
+  epicurism, good living, high living, edacity†, gulosity†, crapulence†, guttling†, guzzling, pantophagy†, inabstinence†
+  good cheer, blow out, gastronomy
+  epicure, bon vivant, gourmand, glutton, cormorant, hog, belly god, Apicius†, gastronome, gourmet &c H0676
+
+V:
+  refine, cultivate, indulge, treat oneself, live well, live high, live on the fat of the land, keep a good table, wine and dine, dine out
+  cook, bake, fry, stir-fry, boil, microwave, barbecue, order in, eat out, dine
+  marinate, roast, grill
+  pickle, lard, refrigerate
+  freeze-dry
+
+Adj:
+  luxurious, sumptuous, refined, comfortable, plush, de luxe, fashionable
+  culinary, gastronomic, gourmet, epicurean
+  roasted, grilled, smoked, fried, baked, homemade
+  voluptuous
+
+Adv:
+  luxuriously, in the lap of luxury, in comfort, à la carte, à table
+
+Inst:
+  cheese, pizza, butter, juice, sauce, candy, chips, jam, soup, salad, sandwich, cookie, flour, steak, fries, sausage, jelly, syrup, chili, mayo, beverage, vinegar, cocoa, hash, pudding, roti, potage, spoonmeat†, volauvent†, kickshaws†
+  coloring, patty, baba, bun, salsa, cider, stuffing, ketchup, brunch, cracker, lemonade, noodle, blanc, espresso, leftovers, oatmeal, conserve, preserves, duff, pancake, muffin, cupcake, fudge, donut, waffle, latte, tofu, chilli, seasoning, mayonnaise, colouring, cheesecake, bagel, custard, marshmallow, lollipop, caviar, chipotle, cheeseburger, porridge, mozzarella, mulligan, marge, casserole, tortilla, goody, kebab, gingerbread, nacho, mince, banger [Slang], yoghurt, roux, pepperoni, pita, molasses, hummus, dumplings, pretzel, granola, fizz, ade, sprinkles, buttermilk, trifle, grits, curd, bleu, guacamole, sweetener, toffee, marmalade, salami, pesto, pate, gyro, risotto, puree, meatball, brisket, ravioli, appetizer, omelette, meatloaf, poi, margarine, popsicle, jello, baguette, croissant, chowder, bap, miso, flavoring, bisquit†, entremet†, ashcake†, chupatty†, frumenty†, salmis†, trepang
+  baked goods, side order, health food, fish ball, fish stick, spring roll, tea-like drink, afternoon tea, near beer, soft drink, breakfast food, fruit drink, piece de resistance, hot chocolate, drinking chocolate, fish finger, wish-wash, egg roll, dropped egg, fruit juice, apple sauce, side dish, pizza pie, fruit crush, buffalo wing, sandwich plate, monkey bread, fried rice, fried egg, rabbit food, convenience food, cottage pie, pepper steak, stuffed egg, ginger beer, baked egg, baked Alaska, snack food, stuffed tomato, hot stuffed tomato, cold stuffed tomato, frozen dessert
+  coffee, dressing, burger, pasta, cola, spaghetti, gravy, hamburger, biscuit, broth, cheddar, kosher, bologna, halal, lasagna, jerky, foodie, fryer
+  cooking, baking, dining, cuisine, recipe, chef, takeaway, takeout, delivery, taco, burrito, sushi, curry, noodles, toast, yogurt, ice cream, chocolate, sweets, cake, soda, pop, fizzy drink, smoothie, cappuccino, milkshake, sparkling water, gluten-free
+
+F:
+  German: Luxus, Verfeinerung, Kochkunst, Küche, Genuss, Genüsse, comfortable [Hegel]
+  French: dejeuner, table d'hote, dejeuner a la fourchette, batterie de cuisine
+  Spanish: sobremesa [lingering at table after the meal]
+
+Phr:
+  across the walnuts and the wine [Tennyson]
+  blessed hour of our dinners! [O. Meredith]
+  was die Engländer comfortable nennen, ist etwas durchaus Unerschöpfliches und ins Unendliche Fortgehendes [Ger.] [Hegel, Philosophy of Right §191 Zusatz]
+  to keep up with the Joneses
+  the soul of this man is his clothes [All's Well]
+
+# ---- Hegel ----
+Def: The refinement of needs begins where the human being no longer leaves food raw but makes it fit to eat, destroying its natural immediacy, so that, as spirit, it may not live as comfortably as the animal. The understanding brings multiplicity into needs; taste and utility become standards of judgment, and in the end it is no longer need but opinion that has to be satisfied. Needs and means are divided and multiplied without end, each comfort revealing its discomfort, and this is refinement. The tendency of social life towards an indeterminate multiplication and specification of needs, means and pleasures is luxury, which has no limit and is an equally infinite increase in dependence and want: where luxury is at its height, want and depravity are as great on the other side.
+Texts:
+  The Philosophy of Right
+    §190 Zusatz
+    §191
+    §195
+Citations:
+  The need for food and clothing, the necessity of renouncing raw food and of making it fit to eat and destroying its natural immediacy, means that the human being's life is less comfortable than that of the animal - as indeed it ought to be, since man is a spiritual being. The understanding, which can grasp distinctions, brings multiplicity into these needs; and since taste and utility become criteria of judgement, the needs themselves are also affected by them. In the end, it is no longer need but opinion which has to be satisfied.
+    — The Philosophy of Right §190, Addition (tr. Nisbet)
+    DE: Das Bedürfnis der Wohnung und Kleidung, die Notwendigkeit, die Nahrung nicht mehr roh zu lassen, sondern sie sich adäquat zu machen und ihre natürliche Unmittelbarkeit zu zerstören, macht, daß es der Mensch nicht so bequem hat wie das Tier und es als Geist auch nicht so bequem haben darf. Der Verstand, der die Unterschiede auffaßt, bringt Vervielfältigung in diese Bedürfnisse, …
+    — Grundlinien der Philosophie des Rechts, §190 Zusatz, Werke 7, S. 348
+  What the English call 'comfortable' is something utterly inexhaustible; its ramifications are infinite, for every comfort in turn reveals its less comfortable side, and the resulting inventions are endless.
+    — The Philosophy of Right §191, Addition (tr. Nisbet)
+    DE: Das, was die Engländer comfortable nennen, ist etwas durchaus Unerschöpfliches und ins Unendliche Fortgehendes, denn jede Bequemlichkeit zeigt wieder ihre Unbequemlichkeit, und diese Erfindungen nehmen kein Ende.
+    — Grundlinien der Philosophie des Rechts, §191 Zusatz, Werke 7, S. 349
+  The tendency of the social condition towards an indeterminate multiplication and specification of needs, means, and pleasures - i.e. luxury - a tendency which, like the distinction between natural and educated needs, has no limits, involves an equally infinite increase in dependence and want.
+    — The Philosophy of Right §195 (tr. Nisbet)
+    DE: Die Richtung des gesellschaftlichen Zustandes auf die unbestimmte Vervielfältigung und Spezifizierung der Bedürfnisse, Mittel und Genüsse, welche, so wie der Unterschied zwischen natürlichem und ungebildetem Bedürfnisse, keine Grenzen hat, - der Luxus - ist eine ebenso unendliche Vermehrung der Abhängigkeit und Not, …
+    — Grundlinien der Philosophie des Rechts, §195, Werke 7, S. 350–351

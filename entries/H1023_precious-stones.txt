@@ -1,0 +1,39 @@
+# 1023 Precious Stones
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 2. Materials for Sculpture › c. Precious Stones and Glass
+G: Edelsteine
+Gloss: Engraving in gems, cameos and seal-stones, sculpture on the smallest scale.
+HGloss: Edelsteine: the cut stones and cameos of glyptic art, in which the whole wealth of sculpture is repeated in miniature.
+
+N:
+  precious stones
+  gem engraving, glyptics, cameo, intaglio, seal-stone, signet, carved gems, gem-cutting, gem-engraving, the glyptic art, lapidary work, carved gem, onyx, sardonyx, agate, carnelian
+  jasper, adamant, opal, garnet, amethyst, gemstone, moonstone
+  semi-precious stone, transparent gem, opaque gem, red coral, precious coral, water sapphire, cat's eye, black diamond, cinnamon stone, star sapphire, fire opal, black opal, harlequin opal, moss agate
+
+V:
+  engrave, cut, set, incise, facet
+
+Adj:
+  glyptic, engraved, precious, gemlike, lapidary, incised, gem-cut, etched
+
+Adv:
+  in gem, in intaglio
+
+Phr:
+  the art of the gem-cutter
+  a world in a stone
+
+# ---- Hegel ----
+Def: Precious stones were cut as gems, in which the finest figures show supreme beauty like organic works of nature and bear magnification without losing purity of line. Here technique approaches feeling, since the carver holds the stone against small wheels and must have the design in the sense of touch; cameos, by contrast, emboss figures from layered onyx.
+Texts:
+  Aesthetics
+    Sculpture › The Different Kinds of Portrayal and Material › Materials for Sculpture › Precious Stones and Glass
+Citations:
+  As for gems, the genuine and more perfect figures display supreme beauty like the organic works of nature and they can be examined with a magnifying glass without losing the purity of their delineation.
+    — Aesthetics, Materials for Sculpture › Precious Stones and Glass (tr. Knox)
+    DE: Was erstens die Gemmen betrifft, so zeigen die echten und vollendeteren Figuren von höchster Schönheit, wie organische Naturwerke, und können doch durch die Lupe betrachtet werden, ohne von der Reinheit ihrer Züge zu verlieren.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 446
+  In this way it is the sense of touch which is in possession of the conception, of the intention of the strokes and marks, and it directs them so perfectly that when we see these stones lit up we think we have before us a relief work.
+    — Aesthetics, Materials for Sculpture › Precious Stones and Glass (tr. Knox)
+    DE: In dieser Weise ist es der Tastsinn, der die Konzeption, die Intention der Striche und Zeichnung innehat und so vollkommen dirigiert, daß man bei diesen Steinen, wenn man sie durchs Licht sieht, eine erhobene Arbeit vor sich zu haben glaubt.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 447

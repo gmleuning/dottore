@@ -1,0 +1,44 @@
+# 1026 Egyptian Sculpture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 3. Historical Stages in the Development of Sculpture
+G: Ägyptische Skulptur
+Gloss: The sculpture of Egypt.
+HGloss: Egyptian sculpture, rigid, symmetrical and without the freedom of individual life.
+
+N:
+  Egyptian sculpture; Egyptian statuary, rigid frontality, stiff posture, symmetry, colossi, the seated pharaoh, animal-headed gods
+  the Memnon statues, the sphinx, the fixed type, canon of proportion, stiffness, rigidity, immobility, frontality, lifelessness, granite, basalt
+  colossus
+
+V:
+  carve, stylize
+  hew, stiffen, fix, typify, repeat
+
+Adj:
+  Egyptian, frontal, rigid, hieratic, stylized
+  Pharaonic, colossal, stiff, immobile, typical, lifeless
+
+Adv:
+  rigidly, frontally
+  stiffly, by rule
+
+Phr:
+  the arms at the sides
+  arms at their sides
+  fixed by convention
+
+# ---- Hegel ----
+Def: Egyptian sculpture is a starting point and source for Greek forms, an imperfect art that classical art had to negate. Its content begins to meet the ideal but cannot be ideally treated because it still belongs to a symbolic outlook that cannot fuse universal meaning with individual visible shape; despite technical perfection it lacks inner creative freedom.
+Texts:
+  Aesthetics
+    Sculpture › Historical Stages in the Development of Sculpture › Egyptian Sculpture
+Citations:
+  Now this [pre-classical] process of becoming classical consists in the fact that the content of the presentation begins to meet the ideal, yet remains incapable of an ideal treatment because it still belongs to the symbolic outlook which cannot form into one the universality of the meaning and the individual visible shape.
+    — Aesthetics, Historical Stages in the Development of Sculpture › Egyptian Sculpture (tr. Knox)
+    DE: Dies Werden als solches nun besteht darin, daß der Gehalt der Darstellung erst dem Ideal beginnt entgegenzugehen, doch einer idealen Auffassung unfähig bleibt, indem er noch der symbolischen Anschauung angehört, welche das Allgemeine der Bedeutung und die individuelle anschaubare Gestalt noch nicht in eins zu bilden imstande ist.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 450
+  The first thing to mention is the lack of inner and creative freedom, despite all perfection of technique.
+    — Aesthetics, Historical Stages in the Development of Sculpture › Egyptian Sculpture (tr. Knox)
+    DE: … dessen zu erwähnen wäre, ist der Mangel an innerer, schöpferischer "Freiheit, aller Vollendung der Technik zum Trotz.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 450
+  Doch waren es unter den Völkern, bei denen das Symbolische den Grundtypus ihrer Kunstproduktionen ausmachte, vornehmlich nur die Ägypter, welche für ihre Götter anfingen, die aus dem bloßen Naturdasein sich herausringende menschliche Gestalt anzuwenden, so daß wir bei ihnen hauptsächlich, da sie überhaupt ihren Anschauungen im Materiellen als solchem eine Kunstexistenz gaben, auch der Skulptur begegnen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 448

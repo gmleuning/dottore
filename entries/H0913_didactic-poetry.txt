@@ -1,0 +1,56 @@
+# 913 Didactic Poetry
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › a. Symbolic Art › iii. Conscious Symbolism of the Comparative Art-Form › 3. Disappearance of the Symbolic Art-Form
+G: Lehrgedicht
+Gloss: Poetry that teaches.
+HGloss: Didactic poetry, in which the meaning is given in prose and the art is only external ornament.
+
+N:
+  didactic poetry; didactic verse, instructive poetry, Hesiod's Works and Days, Lucretius' De rerum natura, Virgil's Georgics, Pope's Essay on Man, moral verse
+  didactics, the didactic poem, instructive verse, teaching poem, gnomic poetry, the Georgics, De Rerum Natura, Works and Days, lesson, precept, instruction
+
+V:
+  instruct, teach, versify, moralize
+  educate, edify, enlighten &c H0662
+  inculcate, preach
+
+Adj:
+  didactic, instructive, moralizing, pedagogical, georgic
+  educational, doctrinal, instructional
+  preceptive, gnomic, sententious, edifying
+
+Adv:
+  didactically
+  instructively, sententiously
+
+F:
+  Arabic: urjūza [didactic verse]
+
+Phr:
+  utile dulci [Lat.] [the useful with the sweet] [Horace]
+  to point a moral
+  teaching in verse
+
+# ---- Hegel ----
+Def: Didactic poetry arises when a meaning is grasped on its own account, already fully formed in prose, and merely embellished externally with artistic ornament for instruction. It is not among the proper forms of art, since art can concern only externals such as metre, diction and episodes that stand beside the content and do not penetrate it. Early Greek philosophy, Hesiod, Lucretius and Virgil offer examples.
+Texts:
+  Aesthetics
+    The Symbolic Form of Art › Conscious Symbolism of the Comparative Art-Form › Disappearance of the Symbolic Form of Art › Didactic Poetry
+Citations:
+  Didactic poetry is not to be numbered amongst the proper forms of art.
+    — Aesthetics, Disappearance of the Symbolic Form of Art › Didactic Poetry (tr. Knox)
+    DE: Den eigentlichen Formen der Kunst ist didaktische Poesie nicht zuzuzählen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 541
+  What has become prosaic in itself is not to be reshaped poetically; it can only be dressed up
+    — Aesthetics, Disappearance of the Symbolic Form of Art › Didactic Poetry (tr. Knox)
+    DE: Das an sich selbst prosaisch Gewordene soll nicht poetisch umgestaltet, sondern nur überkleidet werden …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 542
+  Eigentümlich ist den Römern nur jede Kunstweise, welche in ihrem Prinzip prosaisch ist, das Lehrgedicht z. B., besonders wenn es moralischen Inhalt hat und seinen allgemeinen Reflexionen nur von außen her den Schmuck des Metrums, der Bilder, Gleichnisse und einer rhetorisch schönen Diktion gibt; vor allem aber die Satire.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 125
+  To this group of hybrids there also belong various didactic poems, compendiums of physics, astronomy, medicine, chess, fishing, and the art of love.
+    — Aesthetics (tr. Knox)
+    DE: Auch die mannigfaltigen Lehrgedichte, Kompendien der Physik, Astronomie, Medizin, des Schachspiels, der Fischerei, Jagd, Kunst zu lieben, mit prosaischem Inhalt in dichterisch verzierender Einfassung, wie sie schon in der späteren griechischen Poesie und dann bei den Römern und neuerdings vornehmlich bei den Franzosen sehr kunstreich sind ausgearbeitet worden, gehören in dieses Bereich.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 392
+  To the content explicitly known in its prosaic universality the art-form appears thoroughly external, as in didactic poetry, while on the other side the explicitly external is treated and represented in its mere externality in so-called descriptive poetry.
+    — Aesthetics (tr. Knox)
+    DE: Dem für sich seiner prosaischen Allgemeinheit nach gewußten Inhalt erscheint wie im Lehrgedicht die Kunstgestalt durchweg äußerlich, während auf der anderen Seite das für sich Äußerliche seiner bloßen Äußerlichkeit nach in der sogenannten beschreibenden Poesie aufgefaßt und dargestellt wird.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 417

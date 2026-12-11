@@ -1,0 +1,42 @@
+# 1256 Church Fathers
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity
+G: Die Kirchenväter
+Gloss: The early Christian thinkers who gave the faith a doctrinal form, using Greek philosophy as their tool.
+HGloss: The Church Fathers, who worked out the faith into doctrine.
+
+N:
+  Church Fathers, the Fathers, Fathers of the Church, the Doctors of the Church; patristics, patrology, patristic theology, patristic philosophy, apologetics; John of Damascus, Pseudo-Dionysius, the Cappadocians, Gnostics; the creed, the rule of faith, the homoousion; the councils, Nicaea, Chalcedon, dogma, heresy, orthodoxy, Arianism, Christian Platonism
+
+V:
+  define, defend, anathematize, dogmatize, formulate, expound, catechize, condemn, systematize
+
+Adj:
+  patristic, patristical, orthodox, conciliar, ante-Nicene, dogmatic, doctrinal, catholic, creedal
+
+Adv:
+  patristically, dogmatically, doctrinally, orthodoxly, by the creed, in council
+
+# ---- Hegel ----
+Def: The Church Fathers were philosophically cultivated men who introduced philosophy, particularly Neoplatonic philosophy, into the church. They built the philosophical idea into the Christian principle and so developed a system of doctrine, dealing with the nature of God, human freedom, and the origin of evil. Hegel defends this development against those who would return to the letter, since the Spirit gives life.
+Texts:
+  Lectures on the History of Philosophy
+    Medieval Philosophy › The Idea of Christianity › The Church Fathers
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 47
+Citations:
+  We know that the church fathers were very cultivated men philosophically and that they introduced philosophy, in particular Neoplatonic philosophy, into the church.
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › The Church Fathers (tr. Brown)
+    DE: Wir wissen, daß die Kirchenväter sehr philosophisch gebildete Männer waren und daß sie die Philosophie, besonders die neuplatonische, in die Kirche eingeführt haben.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 501
+  They conformed the Christian principle to the philosophical idea and built the philosophical idea into it, and in doing that they developed a Christian system of doctrine [Lehrbegriff].
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › The Church Fathers (tr. Brown)
+    DE: Sie haben das christliche Prinzip der philosophischen Idee gemäß gemacht und die philosophische Idee in dasselbe hineingebildet; sie haben dadurch einen christlichen Lehrbegriff ausgebildet …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 501
+  Dies ist die Philosophie der Kirchenväter; sie haben die Kirche erzeugt, wie denn der entwickelte Geist einer entwickelten Lehre bedarf und nichts so ungeschickt ist, als das Bestreben oder Verlangen einiger Neueren, die Kirche in ihre erste Form zurückzuführen.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 530
+  The church fathers maintained the unity of divine and human nature, a unity that, in this individual, has entered the consciousness of the church, and in this consciousness [they] stood opposed to the Arians.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Jenes Aufspreizen zu einer höheren Natur ist eine Hohlheit, die nicht genügen kann; gegen diese haben die Kirchenväter behauptet die Einheit der göttlichen und menschlichen Natur, die in den Individuen der Kirche zum Bewußtsein gekommen ist, und dies ist die Hauptgrundbestimmung.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 507
+  Wenn aber auch zugegeben werden muß, daß die Kirchenväter die griechische Philosophie studiert haben, so ist es zunächst doch gleichgültig, woher jene Lehre gekommen sei; die Frage ist allein die, ob sie an und für sich wahr ist; aber das wird nicht untersucht, und doch ist jene Lehre die Grundbestimmung der christlichen Religion.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 47

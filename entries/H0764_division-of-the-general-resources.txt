@@ -1,0 +1,46 @@
+# 764 Division of the General Resources
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › a. The System of Needs
+G: Teilung des allgemeinen Vermögens
+Gloss: The wealth of society and the classes into which it is divided.
+HGloss: The universal permanent resources and their division into estates, systems of need, means and work.
+
+N:
+  division of the general resources; social classes, estates, orders, ranks, stations, conditions, callings, social strata, occupations, the general resources
+  class-division
+  bourgeoisie, petty bourgeoisie, proletariat, working class, class in itself, class for itself, class consciousness
+
+V:
+  belong, rank, occupy a station
+  divide, share, stratify
+
+Adj:
+  social, class-based, estate-based, occupational, stratified
+  class
+
+Adv:
+  according to one's station
+  by estate, by class
+
+F:
+  German: Stände, das allgemeine Vermögen, Bildungsbürgertum [the educated middle class], Bourgeoisie, Proletariat, Klasse an sich, Klasse für sich, Klassenbewusstsein
+  French: Tiers État
+  Sanskrit: varṇa [estate, class]
+  Korean: sinbun [estate, status]
+
+Phr:
+  my station and its duties [F. H. Bradley]
+  the station in life
+  to know one's place
+
+# ---- Hegel ----
+Def: The division of the general resources is the way in which the universal permanent resources, arising from the interdependence of all, are shared out. Each draws a share by their education and skill, and in doing so maintains and increases the general resources; but shares are unequal and form particular systems of need, means and work, the estates.
+Texts:
+  The Philosophy of Right
+    §§199–208
+Citations:
+  [S]ubjective self-seeking turns into a contribution to the satisfaction of the needs of everyone else.
+    — The Philosophy of Right §199 (tr. Knox, rev. Houlgate)
+  [N]ow presents itself to each individual as the universal permanent resources (see § 170) which give each the opportunity, by the exercise of his education and skill, to draw a share from it and so be assured of his livelihood, while what he thus earns by means of his work maintains and increases the general resources.
+    — The Philosophy of Right §199 (tr. Knox, rev. Houlgate)
+    DE: … die in der allseitigen Verschlingung der Abhängigkeit aller liegt, ist nunmehr für jeden das allgemeine, bleibende Vermögen (s. § 170), das für ihn die Möglichkeit enthält, durch seine Bildung und Geschicklichkeit daran teilzunehmen, um für seine Subsistenz gesichert zu sein, - so wie dieser durch seine Arbeit vermittelte Erwerb das allgemeine Vermögen erhält und vermehrt.
+    — Grundlinien der Philosophie des Rechts, §199, Werke 7, S. 353

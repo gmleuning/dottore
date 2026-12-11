@@ -1,0 +1,28 @@
+# 1049 German Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 3. Historical Development of Painting › c. Flemish and German Painting
+G: Die oberdeutsche Malerei
+Gloss: The painting of the old German masters, Dürer, Holbein and Cranach.
+HGloss: Die oberdeutsche Malerei: the old painting of upper Germany, close to the Netherlandish school, intense in piety and expression.
+
+N:
+  German painting
+  Dürer, Holbein, Cranach, the old German masters, Schongauer, Grünewald
+  the Isenheim altarpiece, woodcut, the Danube school
+
+Adj:
+  German, Düreresque
+
+# ---- Hegel ----
+Def: German painting, which Hegel joins to that of the Low Countries, expresses depth of feeling in faith together with the stubborn individuality of characters. North German masters excelled in torments and ugliness, showing in the Passion the crudity and hatred of soldiers, with confused crowds and little harmony, though painters such as Dürer kept inner nobility and rose above mere barbarity.
+Texts:
+  Aesthetics
+    Painting › Historical Development of Painting › Flemish and German Painting
+Citations:
+  As for German painting we may affiliate what is strictly German to that of the Low Countries.
+    — Aesthetics, Historical Development of Painting › Flemish and German Painting (tr. Knox)
+    DE: Was nun drittens die deutsche Malerei angeht, so können wir die eigentlich deutsche mit der niederländischen zusammenstellen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 121
+  This is the sphere in which especially the masters of North Germany excel when, in scenes from the Passion story, it is the crudity of the soldiers, the malignity of the mockery, the barbarity of their hatred of Christ in his suffering and death, that they reveal with great energy in characterizing the greatest uglinesses and deformities which are external forms corresponding to an inner corruption of heart.
+    — Aesthetics, Historical Development of Painting › Flemish and German Painting (tr. Knox)
+    DE: Hierin zeichnen sich besonders die oberdeutschen Meister aus, wenn sie in Szenen aus der Passionsgeschichte die Roheit der Kriegsknechte, die Bosheit des Spottes, die Barbarei des Hasses gegen Christus im Verlauf seines Leidens und Sterbens mit großer Energie in Charakteristik der Häßlichkeiten und Mißgestaltungen hervorkehren, welche als äußere Formen der inneren Verworfenheit des Herzens entsprechend sind.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 124

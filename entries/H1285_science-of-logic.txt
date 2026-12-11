@@ -1,0 +1,56 @@
+# 1285 Science of Logic
+# Spirit › 3. Absolute Spirit › III. Philosophy › γ. The Hegelian System
+G: Wissenschaft der Logik
+Gloss: The study of the basic concepts of thought in their necessary development.
+HGloss: The Science of Logic, the pure thought determinations, the idea in the element of thinking.
+
+N:
+  Science of Logic; the Greater Logic, logic as metaphysics, the exposition of God before the creation, the realm of shadows, Being, Essence, Concept, objective and subjective logic
+  the Logic, the Nuremberg Logic, the Doctrine of Being, the Doctrine of Essence, the Doctrine of the Concept, system of pure reason, science of pure thought, pure science, kingdom of pure thought, the truth without veil
+  thought-determinations
+
+V:
+  unfold, develop, determine
+  deduce, derive, think through, categorize, mediate
+
+Adj:
+  logical, ontological, categorial, systematic
+  speculative, dialectical, presuppositionless, immanent, pure
+
+Adv:
+  logically
+  dialectically, speculatively, immanently, categorially, in pure thought
+
+F:
+  German: Reich der Schatten
+
+Phr:
+  the presentation of God as he is in his eternal essence before the creation of nature and a finite spirit [Hegel]
+
+# ---- Hegel ----
+Def: The Science of Logic is Hegel's exposition of pure thought, whose introduction declares that no science needs more to begin with the matter itself, without preliminary reflections. Its subject matter and method are not given in advance but generated in the course of the work, and what precedes it can only make its standpoint more intuitable. To study it, to dwell and labour in this realm of shadows, the world of simple essentialities freed from all sensuous concretion, is the absolute discipline of consciousness.
+Texts:
+  The Science of Logic
+    Introduction
+  The Encyclopaedia Logic
+    §19
+  The Philosophical Propaedeutic
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 163
+Citations:
+  In no science is the need to begin with the fact [Sache] itself, without preliminary reflections, felt more strongly than in the science of logic.
+    — The Science of Logic, Introduction (tr. di Giovanni)
+    DE: Es fühlt sich bei keiner Wissenschaft stärker das Bedürfnis, ohne vorangehende Reflexionen von der Sache selbst anzufangen, als bei der logischen Wissenschaft.
+    — Wissenschaft der Logik I, Werke 5, S. 35
+  To study this science, to dwell and to labor in this realm of shadows, is the absolute culture and discipline of consciousness.
+    — The Science of Logic, Introduction (tr. di Giovanni)
+    DE: Das Studium dieser Wissenschaft, der Aufenthalt und die Arbeit in diesem Schattenreich ist die absolute Bildung und Zucht des Bewußtseins.
+    — Wissenschaft der Logik I, Werke 5, S. 56
+  The need to understand logic in a deeper sense than that of the science of merely formal thinking is sparked by the interests of religion, of the State, of law, and of ethical life.
+    — Encyclopedia §19, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Bedürfnis, die Logik in einem tieferen Sinne als dem der Wissenschaft des bloß formellen Denkens zu erfassen, ist veranlaßt durch das Interesse der Religion, des Staats, des Rechts und der Sittlichkeit.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §19, Werke 8, S. 71
+  The Science of Logic has for its object the Thinking Activity and the entire compass of its determinations. ' Natural Logic' is a name given to the natural understanding which man possesses by nature and the immediate use which he makes of it.
+    — The Philosophical Propaedeutic (tr. Miller)
+  Die Wissenschaft der Logik aber ist das Wissen von dem Denken in seiner Wahrheit.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 163

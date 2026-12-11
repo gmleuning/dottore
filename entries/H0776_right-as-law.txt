@@ -1,0 +1,67 @@
+# 776 Right as Law
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › b. Administration of Justice
+G: Recht als Gesetz
+Gloss: Right set down as known and binding law.
+HGloss: Right posited as law, a known universal.
+
+N:
+  right as law; positive law, codified law, statute, legislation, code, codification, enacted law
+  jurisprudence, nomology†
+  legislature, law, constitution, pandect†, charter, enactment, canon &c H0777, ordinance, institution, bylaw, byelaw, ordonnance, standing order, plebiscite &c H0679
+  rule, act, rubric, stage direction, regulation, formulary, technicality, norm
+  equity, common law, law of nations, international law, civil law, canon law, crown law, criminal law, statute law, ecclesiastical law, administrative law
+  lawyer, attorney, legal counsel &c H0778
+  legal process, form, formula, formality, rite, arm of the law, habeas corpus
+  court
+  constitutionalism, constitutionality, justice &c H0683
+  legality, legitimacy, legitimateness
+  posited right, the legal code
+
+V:
+  codify, enact, legislate, promulgate, posit
+  legalize, ordain, decree &c H0794, pass a law, enact a regulation, formulate, regulate
+
+Adj:
+  positive, statutory, codified, legislated, legal
+  legitimate, vested, constitutional, chartered, legalized, lawful &c H0780, statutable†, legislatorial†, legislative, regulatory, regulated
+  enacted
+
+Adv:
+  by statute, according to law
+  legally, in the eye of the law
+  by law, positively, by enactment
+
+F:
+  Latin: lex, ius positivum, corpus juris, lex scripta, lex nonscripta, jus gentium, jus civile, lex mercatoria, fieri facias, de jure
+  French: droit des gens, droits civils, droits civiques, loi
+  Arabic: sharʿ
+  Sanskrit: dharmaśāstra [law code]
+  Spanish: ley, derecho
+  Greek: nomos
+  Italian: diritto
+
+Phr:
+  ignorantia legis neminem excusat [Lat.] [ignorance of the law excuses no one]
+  the letter of the law
+  the rule of law
+  ignorantia legis neminem excusat [Lat.], ignorance of the law is no excuse
+  where law ends tyranny begins [Earl of Chatham]
+
+# ---- Hegel ----
+Def: Right as law is what is right in itself posited in its objective existence: made determinate by thought for consciousness and known as what is right and valid. In becoming law, right becomes positive right, and only what is law is binding.
+Texts:
+  The Philosophy of Right
+    §§211–214
+  The Philosophical Propaedeutic
+    Werke 4, S. 253
+Citations:
+  What is right in itself [an sich] becomes law [Gesetz] when it is posited [gesetzt] in its objective existence, i.e. when thinking makes it determinate for consciousness and makes it known as what is right and valid; and in acquiring this determinate character, right becomes positive right as such.
+    — The Philosophy of Right §211 (tr. Knox, rev. Houlgate)
+    DE: Was an sich Recht ist, ist in seinem objektiven Dasein gesetzt, d. i. durch den Gedanken für das Bewußtsein bestimmt und als das, was Recht ist und gilt, bekannt, das Gesetz; und das Recht ist durch diese Bestimmung positives Recht überhaupt.
+    — Grundlinien der Philosophie des Rechts, §211, Werke 7, S. 361
+  [T]he only right that is binding is what is law [Gesetz].
+    — The Philosophy of Right §212 (tr. Knox, rev. Houlgate)
+  The legally right act, in so far as it is done out of regard for the Law, is, at the same time, also moral. The legally right action, associated at the same time with a moral disposition, is to be carried out unconditionally before there can be room for the moral action in which there is no legal command, that is, legal obligation.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: … daß mit dem rechtlichen Verhalten die Gesinnung des Rechts nicht verbunden ist, ja sogar, daß eine unmoralische Gesinnung dabei stattfindet. Die rechtliche Handlung ist, insofern sie aus Achtung vor dem Gesetz geschieht, zugleich auch moralisch.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 253

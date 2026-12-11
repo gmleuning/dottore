@@ -1,0 +1,62 @@
+# 1218 Parmenides
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle › 1. Presocratics
+G: Parmenides
+Gloss: The philosopher of Elea who taught that being is and non-being is not, so that change and plurality are illusion.
+HGloss: Parmenides, with whom philosophy proper begins: pure being, the One, thought for which non-being simply is not.
+
+N:
+  Parmenides
+  being, the One, the Eleatics, the Eleatic school, Melissus
+  Parmenides of Elea, the way of truth, the way of opinion, the well-rounded sphere
+
+Adj:
+  Eleatic, Parmenidean
+
+F:
+  Greek: to eon
+
+Phr:
+  being is, non-being is not [Parmenides]
+  to gar auto noein estin te kai einai [Gr.] [Parmenides]
+
+# ---- Hegel ----
+Def: For Parmenides the One, grasped in its immediacy, is being. Only being is, and what is nothing is not at all; non-being cannot be known or expressed, and so change has no truth. With this, consciousness raised itself into the domain of free thought, and pure thought made itself its own object.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › The Eleatics
+  The Science of Logic
+    Werke 5, S. 98
+  The Encyclopaedia Logic
+    §83
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 20
+    Werke 16, S. 315
+Citations:
+  Only being is, and what is nothing is not at all. With this, consciousness raised itself up into the domain of free thought, and pure thought made itself the object and maintained itself therein.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Eleatics (tr. Brown)
+    DE: Sein; aber so ist es schon. Sein ist die Gleichheit, ausgesprochen als unmittelbar; hingegen Gleichheit, als Gleichheit, setzt die Bewegung des Gedankens und Vermittlung, Reflexion-in-sich voraus.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 297 (Parallelstelle)
+  For one path, only being is, and non-being is not. This is the path of conviction, of truth.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Eleatics (tr. Brown)
+    DE: Der eine, daß nur das Sein und daß nicht ist das Nichtsein, - dies ist der Überzeugung Pfad, auf ihm ist die Wahrheit.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 287
+  It is just as impossible for anything to break out of it as to break into it; with Parmenides as with Spinoza, there is no advance from being or from absolute substance to the negative, the finite.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Es kann ebensowenig etwas aus demselben hervorbrechen, als etwas in dasselbe einbrechen kann; bei Parmenides wie bei Spinoza soll von dem Sein oder der absoluten Substanz nicht fortgegangen werden zu dem Negativen, Endlichen.
+    — Wissenschaft der Logik I, Werke 5, S. 98
+  This starting point is to be found in Eleatic philosophy, and, more precisely, in the philosophy of Parmenides, who apprehends the Absolute as being.
+    — Encyclopedia §83, Addition (tr. Geraets, Suchting and Harris)
+    DE: Diesen Anfang finden wir in der eleatischen und näher in der Philosophie des Parmenides, welcher das Absolute als das Sein auffaßt, indem er sagt: »das Sein nur ist, und das Nichts ist nicht«.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §83 Zusatz, Werke 8, S. 185
+  Parmenides sagte so: das Sein nur ist, oder nur das Eine ist.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 20
+  Mit Parmenides hat das eigentliche Philosophieren angefangen; die Erhebung in das Reich des Ideellen ist hierin zu sehen.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 290
+  Bei Parmenides ist so das gar nicht mehr vorhanden, was Dasein heißt.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 315
+  Parmenides ist das Sein, abstrakt Allgemeine; Heraklit ist der Prozeß; die Bestimmung des Eins, Fürsichseins kommt dem Leukipp zu.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 356
+  Wenn Parmenides das Eins in der Tat als begrenzt bestimmt hätte, so widerspräche dies unmittelbar seiner Philosophie; denn die Grenze ist das Nichtsein des Seins, - er setzte das Nichtsein.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 294
+  Theophrast bemerkt nämlich in dieser Hinsicht: »Parmenides hat gar nichts Näheres hierüber bestimmt, sondern nur, daß, da es zwei Elemente gebe, die Erkenntnis nach dem Überwiegen des einen oder des anderen bestimmt sei; denn je nachdem das Warme oder das Kalte überwiege, werde der Gedanke ein anderer: besser und reiner sei der durch das Warme, doch bedürfe auch er noch eines gewissen Ebenmaßes.«
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 292

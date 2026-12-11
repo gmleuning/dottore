@@ -1,0 +1,41 @@
+# 1062 Relation Between Expression and Content
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music
+G: Verhältnis der musikalischen Ausdrucksmittel zum Inhalt
+Gloss: The relation between what music expresses and how it expresses it.
+HGloss: The relation of music to a definite content, either following a text or freely by itself.
+
+N:
+  relation between expression and content; text and music, accompaniment, absolute music
+  words and music, the fit of sound to sense, the means of expression, musical expression, musical content, correspondence, adequacy, congruence, suitability, characterization
+
+V:
+  express, accompany
+  fit, suit, match, correspond, convey, render, characterize
+
+Adj:
+  expressive, textual
+  adequate, congruent, fitting, characteristic, declamatory
+
+Adv:
+  expressively
+  fittingly, adequately, in keeping, with expression
+
+Phr:
+  prima la musica, poi le parole [It.] [first the music, then the words]
+
+# ---- Hegel ----
+Def: The relation of music's means of expression to content arises with melody, the sphere of free invention. Music may accompany a content already put into words, or tear itself free to be independent, a difference marked broadly by vocal and instrumental music. As accompaniment it must make its expression adequate to the text, yet it is no servant: the text serves the music.
+Texts:
+  Aesthetics
+    Music › Relation between Music's Means of Expression and their Content
+Citations:
+  But with melody we have entered the sphere of free artistic invention and actual musical creation and so the question arises at once of a subject-matter which is to gain an artistically adequate expression in rhythm, harmony, and melody.
+    — Aesthetics, Music › Relation between Music's Means of Expression and their Content (tr. Knox)
+    DE: Indem wir nun aber mit der Melodie in das Bereich der freien künstlerischen Erfindung und des wirklichen musikalischen Schaffens hereingetreten sind, handelt es sich sogleich um einen Inhalt, der in Rhythmus, Harmonie und Melodie einen kunstgemäßen Ausdruck erhalten soll.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 190
+  On the other hand, neither must we take the nature of such accompaniment in the sense of its being the servant of a purpose, for the truth is precisely the reverse: the text is the servant of the music and it has no worth other than creating for our minds a better idea of what the artist has chosen as the subject of his work.
+    — Aesthetics, Music › Relation between Music's Means of Expression and their Content (tr. Knox)
+    DE: Doch müssen wir den Begriff solcher Begleitung auf der anderen Seite ebensowenig im Sinne bloß dienstbarer Zweckmäßigkeit auffassen, denn die Sache verhält sich gerade umgekehrt: der Text steht im Dienste der Musik und hat keine weitere Gültigkeit, als dem Bewußtsein eine nähere Vorstellung von dem zu verschaffen, was sich der Künstler zum bestimmten Gegenstande seines Werks auserwählt hat.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 192
+  Insofern aber, dieser Einigung unerachtet, der vorgestellte Inhalt als Text für sich vernehmbar und lesbar ist und sich deshalb auch für die Vorstellung selbst von dem musikalischen Ausdruck unterscheidet, so wird die zu einem Text hinzukommende Musik dadurch begleitend, während in der Skulptur und Malerei der dargestellte Inhalt nicht schon für sich außerhalb seiner künstlerischen Gestalt an die Vorstellung gelangt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 191

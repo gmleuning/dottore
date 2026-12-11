@@ -1,0 +1,46 @@
+# 997 The Ideal of Sculpture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture
+G: Das Ideal der Skulptur
+Gloss: The perfected human figure as sculpture presents it.
+HGloss: The ideal human figure as sculpture shapes it.
+
+N:
+  the ideal of sculpture; ideal sculpture, perfected human form, the canon, Polyclitus' canon
+  the sculptural ideal, the ideal figure, the ideal body, the divine in human shape, plastic beauty, perfection of form, the gods of Greece
+  kouros
+
+V:
+  idealize, perfect, measure
+  embody, beautify, ennoble
+
+Adj:
+  ideal, canonical, perfected
+  plastic, godlike, statuesque, flawless
+  Polyclitan
+
+Adv:
+  ideally, by the canon
+  perfectly, in perfect form
+
+F:
+  Greek: kanōn
+
+Phr:
+  the Canon of Polyclitus
+  the measure of man
+  the perfect body
+
+# ---- Hegel ----
+Def: The ideal of sculpture presupposes, as all perfect art does, an imperfect stage, a sculpture still symbolic in character, such as the Egyptian. There art is hieroglyphic, a rough sketch that merely recalls its object, as a child's figure or a crude devotional image does, arousing a general idea. The ideal instead requires the living expression of the object's presence in a form fully shaped.
+Texts:
+  Aesthetics
+    Sculpture › The Ideal of Sculpture
+Citations:
+  In proceeding to consider the ideal style of sculpture we must once again recall that perfect art is necessarily preceded by imperfect, not merely in technique, which is not our prime concern here, but in the conception of the universal Idea and the manner of portraying it ideally.
+    — Aesthetics, Sculpture › The Ideal of Sculpture (tr. Knox)
+    DE: Bei dem Übergänge zur Betrachtung des eigentlich idealen Stils der Skulptur müssen wir uns noch einmal daran wieder erinnern, daß der vollkommenen Kunst notwendig die unvollkommene voranzugehen hat, und zwar nicht bloß der Technik nach, welche uns zunächst hier nichts angeht, sondern der allgemeinen Idee …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 376
+  So art at first is hieroglyphic, not an arbitrary and capricious sign but a rough sketch of the object for our apprehension.
+    — Aesthetics, Sculpture › The Ideal of Sculpture (tr. Knox)
+    DE: So ist die Kunst zunächst hieroglyphisch, kein zufälliges und willkürliches Zeichen, sondern eine ungefähre Zeichnung des Gegenstandes für die Vorstellung.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 377

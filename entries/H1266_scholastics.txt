@@ -1,0 +1,56 @@
+# 1266 Scholastics
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity
+G: Die Scholastiker
+Gloss: The medieval school philosophers, who used logic to articulate and defend church doctrine.
+HGloss: The scholastics, who brought logic to the faith.
+
+N:
+  Scholastics; scholasticism, the schoolmen, Anselm, Abelard, Peter Lombard, Albertus Magnus, Thomas Aquinas, Duns Scotus, William of Ockham, the Sentences, the summa, the quaestio, the disputation, realism and nominalism, universals
+  schoolman, school-doctor†, doctor, dialectician, disputant, summist, sententiary†, the Angelic Doctor, the Subtle Doctor, the Seraphic Doctor, the Invincible Doctor, the Irrefragable Doctor, the Master of the Sentences, Eriugena, Roscelin, William of Champeaux, Alexander of Hales, Bonaventure, Buridan, Thomism, Scotism, Ockhamism, the schools, school divinity, school philosophy, quodlibet, controvertist†
+
+V:
+  dispute, distinguish, define, systematize
+  syllogize, argue, comment, gloss, lecture, determine [a question], object, respond
+
+Adj:
+  scholastic, Thomist, Scotist, nominalist, realist
+  scholastical†, Ockhamist, Anselmian, Abelardian, Aristotelian, dialectical, disputatious, quodlibetal
+
+Adv:
+  scholastically
+  in the schools, syllogistically, disputatiously, in the scholastic manner
+
+F:
+  Latin: doctor angelicus, doctor subtilis, doctor seraphicus, doctor invincibilis, magister sententiarum, summa theologiae, quaestio disputata
+
+Phr:
+  entia non sunt multiplicanda praeter necessitatem [Lat.] [Ockham's razor, in a later formulation]
+  Summa Theologiae [Lat.] [Aquinas]
+  how many angels can dance on the head of a pin
+
+# ---- Hegel ----
+Def: The Scholastics are the European philosophy of the European Middle Ages. The content of their religion summons thinking, a summons they answered as the church fathers had before. Scholastic philosophy is essentially theology, and this theology is immediately philosophy; but because it starts from a presupposed content, its thinking is essentially inferential and not free.
+Texts:
+  Lectures on the History of Philosophy
+    Medieval Philosophy › The Scholastics
+  The Encyclopaedia Logic
+    §38
+Citations:
+  In this way Scholastic philosophy is essentially theology and this theology is immediately philosophy.
+    — Lectures on the History of Philosophy 1825–6, Medieval Philosophy › The Scholastics (tr. Brown)
+    DE: Die scholastische Philosophie ist so wesentlich Theologie und diese Theologie unmittelbar Philosophie.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 542
+  The consequence is that with this presupposition thinking will be essentially inferential.
+    — Lectures on the History of Philosophy 1825–6, Medieval Philosophy › The Scholastics (tr. Brown)
+    DE: Die Folge von dieser Bestimmung ist, daß das Denken mit dieser Voraussetzung sich wesentlich als schließend benehmen wird …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 547
+  The situation was much the same in Scholastic philosophy, for which the dog mas of the Christian church formed the presupposed content, and the issue was to determine and systematise this content more precisely through thought.
+    — Encyclopedia §38, Addition (tr. Geraets, Suchting and Harris)
+    DE: In ähnlicher Weise verhielt es sich mit der scholastischen Philosophie; für diese bildeten die Dogmen der christlichen Kirche den vorausgesetzten Inhalt, um dessen nähere Bestimmung und Systematisierung durch das Denken es zu tun war.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38, Werke 8, S. 110
+  Die Scholastiker sind berüchtigt wegen ihres endlosen Distinguierens.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 545
+  Die Scholastiker hießen fälschlich Aristoteliker; die Reformation stritt so gegen Aristoteles, eigentlich aber gegen die Scholastiker.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 15
+  Ebenso war der Scholastiker vorzügliches Treiben, die Grundlage, die christliche Intellektualwelt, gegen die Verwirrung des Begriffs zu retten und sie durch ihn ihm gemäß zu erweisen.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 546

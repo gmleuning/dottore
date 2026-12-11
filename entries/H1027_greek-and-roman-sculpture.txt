@@ -1,0 +1,34 @@
+# 1027 Greek and Roman Sculpture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 3. Historical Stages in the Development of Sculpture
+G: Skulptur der Griechen und Römer
+Gloss: The sculpture of Greece and Rome.
+HGloss: Greek and Roman sculpture, the realized ideal and its decline.
+
+N:
+  Greek and Roman sculpture
+  antique statuary, the antique
+
+V:
+  sculpt, chisel, model
+
+Adj:
+  classical
+  antique, plastic
+
+Adv:
+  classically
+
+# ---- Hegel ----
+Def: Greek and Roman sculpture shows sense of self fully alive, removing the Egyptian defects, though without violent leap: Aeginetan and Etruscan works are preliminaries, the ideal arrives when artistic freedom replaces the typical and traditional, and in Roman art classical sculpture begins to dissolve as spiritual animation yields to portraiture.
+Texts:
+  Aesthetics
+    Sculpture › Historical Stages in the Development of Sculpture › Greek and Roman Sculpture
+Citations:
+  This sense of self we see completely made alive for the first time, so far as sculpture is concerned, in the Greeks, and therefore we find all the deficiencies of this Egyptian preamble expunged.
+    — Aesthetics, Historical Stages in the Development of Sculpture › Greek and Roman Sculpture (tr. Knox)
+    DE: Dies Selbstgefühl sehen wir in betreff der Skulptur vollständig zuerst bei den Griechen lebendig werden und finden dadurch alle die Mängel dieser ägyptischen Vorstufe getilgt.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 455
+  Thirdly, in Roman art we see the dissolution of classical sculpture beginning.
+    — Aesthetics, Historical Stages in the Development of Sculpture › Greek and Roman Sculpture (tr. Knox)
+    DE: … y) In der römischen Kunst drittens zeigt sich schon die beginnende Auflösung der klassischen Skulptur.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 459

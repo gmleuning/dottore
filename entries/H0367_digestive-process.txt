@@ -29,20 +29,15 @@ V:
   assimilate, nourish
   scarf, scarf down, wolf down, gobble, chow down, inhale, demolish, polish off, stuff one's face, stuff one's gob, graze
   ready
-  pickle, lard, refrigerate
-  freeze-dry
-  cook, bake, fry, stir-fry, boil, microwave, barbecue, order in, eat out, dine
-  marinate, roast, grill
 
 Adj:
   digestive, peptic, gastric, digestible
-  eatable, edible, esculent†, comestible, alimentary, cereal, cibarious, dietetic, culinary, nutritive, nutritious, succulent, potable, potulent†, bibulous
+  eatable, edible, esculent†, comestible, alimentary, cereal, cibarious, dietetic, nutritive, nutritious, succulent, potable, potulent†, bibulous
   gluttonous, greedy, gormandizing, edacious†, omnivorous, crapulent†, swinish
   avaricious &c H0677, selfish &c H0619
   pampered, overfed, overgorged†
   peckish, starving, starved, famished, ravenous, stuffed, full, fit to burst, scrumptious, scrummy, moreish
   vegan, vegetarian
-  tasty, yummy, delicious, roasted, grilled, smoked, fried, baked, homemade, spicy, hot, mild, sweet, savoury, savory, crunchy, crispy, greasy, cheesy
 
 Adv:
   in digestion
@@ -62,16 +57,10 @@ Inst:
   rice, berry, trout, strawberry, lobster, pea, barley, herring, partridge, quail, savoy, whiting, yolk, eggplant, chou, lentil
   shrimp, prawn, garlic, peanut, water, dairy, organic, calorie
 
-F:
-  French: dejeuner, table d'hote, dejeuner a la fourchette, batterie de cuisine
-  Spanish: sobremesa [lingering at table after the meal]
-
 Phr:
   one man's meat is another man's poison
   food for thought
   to stomach something
-  across the walnuts and the wine [Tennyson]
-  blessed hour of our dinners! [O. Meredith]
   now good digestion wait on appetite, and health on both! [Macbeth]
   who can cloy the hungry edge of appetite? [Richard II],
   jejunus raro stomachus vulgaria temnit [Lat.] [Horace]

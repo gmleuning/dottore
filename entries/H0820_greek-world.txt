@@ -1,0 +1,66 @@
+# 820 Greek World (Beautiful Ethical Life)
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State › c. World History
+G: Die griechische Welt
+Gloss: The world of the Greeks, in which some are free; ethical life as beauty.
+HGloss: The Greek world, where some are free: beautiful ethical life, in which the individual lives the universal as custom without reflection.
+
+N:
+  the Greek world; beautiful ethical life, Hellas, ancient Greece, the Hellenes, the polis, classical antiquity, the youth of history, some are free
+  Greece, the Hellenic world, the youth of spirit, the freedom of some, the beautiful freedom, the realm of beauty
+  Hellenism
+
+V:
+  flourish, philosophize, sculpt, deliberate
+  bloom, beautify, shape, free
+
+Adj:
+  Greek, Hellenic, Attic, classical, beautiful, harmonious
+  Grecian, youthful
+
+Adv:
+  in Greece, in the Greek manner
+  in the Greek world, in beauty, as youth
+
+F:
+  German: schöne Sittlichkeit
+  Greek: Hellas, Hellēnes, eleutheria [the freedom of the free man, opposed to the slave]
+  Sanskrit: Yavana [Greeks]
+  French: cité, État, société, nation
+
+Phr:
+  the Greeks knew that some are free [Hegel]
+  we are all Greeks [Shelley]
+  the glory that was Greece
+
+# ---- Hegel ----
+Def: The second stage of world history, comparable to youth in its concrete freshness of soul. Its centre is individuality conditioned by beauty: spirit transforms what is natural into an expression of itself, in the culture of the body, the shaping of the gods and the form of the state. The universal is willed as custom, without reflective subjectivity, and slavery is a condition of its democracy.
+Texts:
+  The Philosophy of History
+    The Greek World
+  Lectures on the History of Philosophy
+    Werke 18, S. 124
+    Werke 19, S. 252
+    Werke 18, S. 514
+Citations:
+  At an earlier stage I compared the Greek world with the period of adolescence; not, indeed, in that sense, that youth bears within it a serious, anticipative destiny, and consequently by the very conditions of its culture urges towards an ulterior aim,—presenting thus an inherently incomplete and immature form, and being then most defective when it would deem itself perfect,—but in that sense, that youth does not yet present the activity of work,—does not yet exert itself for a definite intelligent aim,—but rather exhibits a concrete freshness of the soul
+    — The Philosophy of History, The Greek World (tr. Sibree)
+    DE: Ich habe früher bereits die griechische Welt mit dem Jugendalter verglichen, und zwar nicht in dem Sinne, wie die Jugend eine ernsthafte, künftige Bestimmung in sich trägt und somit notwendig zur Bildung für einen weiteren Zweck hindrängt, wie sie also eine für sich durchaus unvollendete und unreife Gestalt und gerade dann am meisten verkehrt ist, wenn sie sich für fertig ansehen wollte; sondern in dem Sinne, daß die Jugend noch nicht die Tätigkeit der Arbeit, noch nicht das Bemühen um einen beschränkten Verstandeszweck, sondern vielmehr die konkrete Lebensfrische des Geistes ist: sie tritt in der sinnlichen Gegenwart auf …
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 275
+  It was a necessary condition of such occupations, that the citizens should be freed from handicraft occupations; consequently, that what among us is performed by free citizens—the work of daily life—should be done by slaves.
+    — The Philosophy of History, The Greek World (tr. Sibree)
+    DE: Die Bedingung dieser Beschäftigungen war notwendig, daß der Bürger den Handwerksarbeiten entnommen sei und daß also, was bei uns den freien Bürgern zufällt, die Arbeit des täglichen Lebens, von den Sklaven verrichtet werde.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 311
+  What characterizes these two great contrasting epochs more explicitly is that the Greek I world developed thought to the point of the idea, while the Christian or the Germanic world, to the contrary, grasped the thought of spirit.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Die näheren Bestimmungen jener beiden Hauptgegensätze sind anzugeben. Die griechische Welt hat den Gedanken bis zur Idee entwickelt, die christlich-germanische Welt hat dagegen den Gedanken als Geist gefaßt; Idee und Geist sind die Unterschiede.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 124–125
+  Dem Jünglingsalter ist dann die griechische Welt zu vergleichen, denn hier sind es Individualitäten, die sich bilden.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 137
+  Homer ist das Element, worin die griechische Welt lebt, wie der Mensch in der Luft. - Das griechische Leben ist eine wahre Jünglingstat.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 275
+  In der heiteren griechischen Welt schloß sich das Subjekt an seinen Staat, seine Welt mehr an, war gegenwärtiger in derselben.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 252
+  Das Prinzip der griechischen Welt konnte noch nicht das Prinzip der subjektiven Reflexion ertragen; so ist es als feindlich zerstörend aufgetreten.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 514
+  So wie Achill, was schon oben bemerkt wurde, die griechische Welt beginnt, so beschließt sie Alexander, und diese Jünglinge geben nicht nur die schönste Anschauung von sich selbst, sondern liefern zu gleicher Zeit ein ganz vollendetes fertiges Bild des griechischen Wesens.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 333

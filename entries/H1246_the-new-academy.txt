@@ -1,0 +1,30 @@
+# 1246 The New Academy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › ii. Dogmatism and Skepticism › 2. Skepticism
+G: Die neuere Akademie
+Gloss: The Platonic Academy under Arcesilaus and Carneades, which denied certain knowledge and lived by the probable.
+HGloss: Die neuere Akademie: Arcesilaus and Carneades, who oppose the Stoic criterion and allow only the probable, a subjective conviction.
+
+N:
+  the New Academy
+  Arcesilaus, Carneades, probabilism, the Academics, the Middle Academy
+  the persuasive, the probable, the plausible impression, Philo of Larissa, Cicero's Academica
+
+Adj:
+  Academic
+
+# ---- Hegel ----
+Def: The New Academy, a continuation of the Platonic Academy opposed to dogmatism, confronted Stoicism and Epicureanism and stands very close to Skepticism; Arcesilaus begins the Middle Academy and Carneades the New. Carneades holds that criteria for the conduct of life are to be sought, but that they are only convincing representations, something subjective.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › Skepticism and the New Academy › Carneades and the New Academy
+Citations:
+  Carneades was a successor to Arcesilaus in the Academy
+    — Lectures on the History of Philosophy 1825–6, Skepticism and the New Academy › Carneades and the New Academy (tr. Brown)
+    DE: Karneades Gleich berühmt war Karneades, einer der Nachfolger des Arkesilaos in der Akademie …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 347
+  But these criteria are only convincing representations; in other words, they must be acknowledged to be something subjective.
+    — Lectures on the History of Philosophy 1825–6, Skepticism and the New Academy › Carneades and the New Academy (tr. Brown)
+    DE: Diese logischen Regeln sind aber selbst solche Sätze, die bewiesen werden müßten; so geht es fort ins Unendliche, - oder eine absolute Voraussetzung …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 398 (Parallelstelle)
+  Platons Philosophie erhielt sich freilich noch rein, vorzüglich die ältere Akademie; die neuere Akademie ist gänzlich in den Skeptizismus übergegangen.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 253
