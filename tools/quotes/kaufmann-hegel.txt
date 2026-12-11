@@ -1,12 +1,12 @@
 # Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (Garden City, NY: Doubleday, 1965)
 # Commentary, so it goes to each entry's Secondary field, below Hegel's own passages: it clarifies and checks Hegel,
 # never replaces him, and no Def was changed for it. Only Kaufmann's own sentences are taken, not his quotations of
-# Hegel. Several are critical of Hegel (the theodicy of history, "not actual"); they are kept as checks on him.
-# The scan supplied is partial (pp. 107-167, 190-198, 256-288 and parts of the letters and the Preface translation),
-# with nothing on the Aesthetics. Its text is kept out of the repository (in copyright; the repository is public):
-# restore it to work/txt/ from the project files (sources/kaufmann/) before running the check. Pages missing from the
-# scan stand as "[not in scan] N" lines so the numbering stays continuous. The OCR clips some line ends; only
-# sentences that came through whole were taken.
+# Hegel. Several are critical of Hegel (the theodicy of history, necessity as "not arbitrary", the ladder of the
+# Phenomenology, the philosophy of nature); they are kept as checks on him, not as verdicts.
+# Checked against the full scan (486 pp., text layer). Its text is kept out of the repository (in copyright; the
+# repository is public): restore it to work/txt/ from the project files (sources/kaufmann/) before running the check.
+# Pages that are blank or missing in the scan stand as "[blank or not in scan] N" lines so the numbering stays
+# continuous. Chapter VII (letters and documents) and Kaufmann's translations of Hegel were not mined.
 
 Title: Hegel: Reinterpretation, Texts, and Commentary
 Section: Secondary
@@ -24,7 +24,7 @@ EN: That is Hegel’s criticism of almost all the positions that pass in review:
 
 ## H1324 Dialectic (the Negatively Rational Side)
 Page: 168
-EN: Fichte introduced into German philosophy the three-step … antithesis, and synthesis, using these three terms. … Hegel did not. He never once used the terms together to designate three stages in an argument or in any of his books.
+EN: Fichte introduced into German philosophy the three-step of thesis, antithesis, and synthesis, using these three terms. Schelling took up this terminology; Hegel did not. He never once used these three terms together to designate three stages in an argument or account in any of his books.
 
 ## H0012 Sublation
 Page: 192
@@ -61,3 +61,167 @@ EN: Hegel takes more seriously than any major philosopher before him the problem
 ## H1324 Dialectic (the Negatively Rational Side)
 Page: 287
 EN: As a matter of fact, Hegel’s dialectic never was the rigorous method that Marx and his followers sought to make of it
+
+## H0718 Morality
+Page: 50
+EN: When Hegel in his later works reversed the sequence of Moralität and Sittlichkeit, he did not change his mind but merely ceased to deal with specifically Greek Sittlichkeit and discussed instead the higher harmony that might come after Kant.
+
+## H0395 Spirit
+Page: 54
+EN: Geist, in other words, is the heir of the sensuous drive and of the form drive; it is not—and this is important for understanding Hegel—primarily an epistemological faculty or organ of knowledge, like “mind,” but above all … a creative force.
+
+## H0625 Art-Religion
+Page: 60
+EN: in the Phenomenology we do not yet encounter Hegel’s later triad of art, religion, and philosophy: there, Greek art and religion are fused under the heading “Die Kunstreligion” or “art religion.”
+
+## H0144 Absolute Necessity
+Page: 85
+EN: The fact remains that Hegel uses “necessary” as an inclusive antonym of “arbitrary,” as if everything for which good reasons can be given and which was not, therefore, arbitrary could be reasonably called “necessary.”
+
+## H1230 Philosophy
+Page: 89
+EN: there are, strictly speaking, no branches; philosophy is a totality nourished as much by man’s thinking about ethics and his study of art and literature as it is by reading epistemology and metaphysics.
+
+## H0640 Spirit in Its Community (Death of the Mediator, Resurrection in the Community)
+Page: 99
+EN: The words “God is dead,” now widely associated with Nietzsche, occur more than once in Hegel’s writings; but Hegel, unlike Nietzsche whose dictum had for that very reason a far greater impact, proceeds beyond the death to the resurrection.
+
+## H0739 Ethical Life
+Page: 103
+EN: Sittlichkeit is a plain German word, not a specifically philosophical term, and one need not be interested in etymologies or know foreign languages to perceive its close connection with Sitte (custom).
+
+## H0820 Greek World (Beautiful Ethical Life)
+Page: 105
+EN: Hegel’s admiration for the Greeks was centered in Athens and based in large measure on the fusion there accomplished of art and religion with the ethical life of the citizens.
+
+## H0835 Absolute Spirit
+Page: 106
+EN: the ethical life and the state mark the pinnacle of what he calls objective spirit, while absolute spirit, which comprises art, religion, and philosophy, rises above that. Hegel’s reason for assigning such a high place to the ethical life and the state is that, largely under the influence of the example of Athens, he views them as the matrix in which art, religion, and philosophy develop.
+
+## H1319 Phenomenology of Spirit (1807)
+Page: 133
+EN: The basic idea of the Phenomenology of the Spirit is that a philosopher should not confine himself to views that have been held but penetrate behind these to the human reality they reflect.
+
+## H0574 True Spirit: The Ethical Order
+Page: 147
+EN: One does not have to engage in any special pleading for Hegel to suggest that the moral conflict between Antigone and Creon, as pictured by Sophocles, is not about a problem contrived by the poet: the issue is bound to arise where Sittlichkeit is conceived in a certain way—and that is what interests Hegel.
+
+## H1319 Phenomenology of Spirit (1807)
+Page: 148
+EN: To remain faithful to his conception, Hegel must never condemn any view from his own point of view, externally: his criticism must always be internal and consist in taking each view more seriously than its professed opponents take it.
+
+## H1319 Phenomenology of Spirit (1807)
+Page: 149
+EN: The idea of arranging all significant points of view in such a single sequence, on a ladder that reaches from the crudest to the most mature, is as dazzling to contemplate as it is mad to try seriously to implement it.
+
+## H0530 Freedom of Self-Consciousness
+Page: 157
+EN: These transitions are among the most plausible in the whole book, and few indeed of the many other transitions can brook comparison with them.
+
+## H0012 Sublation
+Page: 159
+EN: he may be said to visualize how something is picked up in order that it may no longer be there just the way it was, although, of course, it is not cancelled altogether but lifted up to be kept on a different level.
+
+## H0651 Representation
+Page: 160
+EN: When Hegel uses Vorstellung, he generally has in mind a contrast with Begriff. He relies on two associations Vorstellung usually has in ordinary language: vagueness and a sensuous quality.
+
+## H0641 Absolute Knowing
+Page: 162
+EN: The Phenomenology of the Spirit ends with the death of God, with Golgotha; and this time the “speculative Good Friday” … is not followed by any resurrection.
+
+## H0090 Shine
+Page: 164
+EN: For Hegel, Schein is not “mere appearance” in the sense of error and illusion.
+
+## H0526 Mastery and Servitude
+Page: 169
+EN: Readers with some understanding of Hegel have found his dialectic not in the triads of the table of contents but rather in the ironical reversal of the roles of master and servant, at the point where the servant becomes self-reliant because he depends on his own work, while the master comes to depend on the servant.
+
+## H1324 Dialectic (the Negatively Rational Side)
+Page: 175
+EN: In other words, Hegel’s dialectic is at most a method of exposition; it is not a method of discovery.
+
+## H0088 Doctrine of Essence (Mediation)
+Page: 201
+EN: Nothing, in other words, is absolutely immediate (unmittelbar) in the sense that it is in no way mediated; and nothing is mediated (vermittelt) in the absolute sense that it is in no sense immediate.
+
+## H0005 Pure Being
+Page: 214
+EN: He tried to strip them of their aura. He discussed them as the poorest and most abstract categories
+
+## H0137 The Absolute
+Page: 222
+EN: “the absolute” appears not at all at the pinnacle, but in the second part of the Objective Logic … and not even at the pinnacle of that but at the beginning of its third section, surmounted, of all things, by “actuality”
+
+## H0841 The Idea of the Beautiful
+Page: 223
+EN: suddenly, almost unaccountably, stops with “B. The idea of the good” and does not round it off with “C. The idea of the beautiful.” There is no “c” this time, and the beautiful is left out of the Logic.
+
+## H0836 Art
+Page: 233
+EN: Hotho’s little-known description is essentially true to life, while the lectures we read were never delivered in any such form by Hegel.
+
+## H1231 The Concept of Philosophy (the Three Syllogisms)
+Page: 242
+EN: The system, however, was not conceived as a ladder but as a circle, and charts that mechanically copy the table of contents are therefore misleading.
+
+## H0225 Nature
+Page: 244
+EN: Hegel’s philosophy of nature is unquestionably much less interesting and important than either the Logic or his philosophy of spirit, and few interpreters have had much to say in its favor.
+
+## H0805 World History
+Page: 251
+EN: By no stretch of the imagination is it, however often this has been asserted, “the culmination of the Hegelian system.” It is more nearly a stepchild
+
+## H0805 World History
+Page: 255
+EN: That history is the story of the development of human freedom, is the central idea of Hegel’s philosophy of history.
+
+## H0791 The State
+Page: 269
+EN: The state is important in Hegel’s philosophy because it is, he argues, the actualization of freedom, and because it alone makes possible the further development of spirit—the realm of absolute spirit.
+
+## H0739 Ethical Life
+Page: 271
+EN: Hegel did not suppose that tradition-directed Sittlichkeit was the alpha and omega of moral philosophy.
+
+## H1185 Tragedy
+Page: 273
+EN: Had he been the statist and totalitarian he has been called, how could he possibly have so loved this play, which is a song of songs on civil disobedience?
+
+## H1190 Religion
+Page: 274
+EN: In its relation to philosophy, however, religion, including even Christianity, is as a child compared to a man: it is an anticipation in less developed form of what finds mature expression in philosophy.
+
+## H0395 Spirit
+Page: 276
+EN: Geist, like the Latin spiritus, Greek pneuma, and Hebrew ruach (and unlike mind, nous, and logos) also means breath and wind, is essentially a moving force and the essence of life.
+
+## H1215 The Consummate Religion
+Page: 277
+EN: in his system Christianity was treated as an anticipation in mythological form—on the level of vague notions and feelings—of truths articulated in philosophy.
+
+## H0923 The Circle of Particular Gods
+Page: 277
+EN: Hegel on the gods in Homer is very good indeed and still worth reading, both for those interested in the Greeks and for those interested in Hegel’s conception of God, gods, and the divine.
+
+## H1235 History of Philosophy
+Page: 280
+EN: Instead of concentrating on the follies of his predecessors and then saying, as it were, “But I say unto you . . . ,” Hegel makes no point of his own originality but tries to show how the labors of the great philosophers of the past add up.
+
+## H0136 Actuality
+Page: 381
+EN: Hegel’s notorious equation of the actual and the rational is not a sanctification of the status quo; in his terminology, most states are not fully actual and rational.
+
+## H0595 Self-Alienated Spirit: Culture
+Page: 381
+EN: The Phenomenology of the Spirit is the story of the Bildung of the spirit.
+
+## H0838 The Concept of the Beautiful as Such
+Page: 409
+EN: Beauty which does not lack strength—say, the beauty of a late Rembrandt portrait—can abide analysis, which only brings to light more and more of its excellence.
+
+## H0395 Spirit
+Page: 413
+EN: Spirit is that which is not static, nor unstained self-identity; on the contrary, it is of its very essence that it is dynamic, is development, is sublimated otherhood.
