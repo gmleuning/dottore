@@ -12,6 +12,9 @@ A sheet is a header followed by one block per quotation (format in docs/making.m
     DE-volume: 2
     DE-file: data/txt/Hegel, GWF. Werke 02 Jenaer Schriften.md
     Order: same                                  the translation keeps the German order (lets the check catch mispairings)
+    DE-cite / DE-location: (optional) for German that is not in the Werke, the source line and the Texts location,
+                           with {page} for the page, e.g. "Rosenkranz, Hegels Leben (1844), S. {page}"; DE-file then
+                           names a transcription in the same one-page-per-line format
 
     ## H0609 The Truth of Enlightenment
     Page: 540
@@ -20,6 +23,7 @@ A sheet is a header followed by one block per quotation (format in docs/making.m
     DE: Eine Partei ist dann, wenn sie in sich zerfällt. … Denn im Zerfallen ...
     Phr: (optional, repeatable) a phrase for the entry's Phr row, with its attribution in brackets
     Note: (optional) why the quotation is filed here; not written to the entry
+    Title: (optional) the piece within the work, when the sheet covers several (each poem of a group, say)
 
 A block without EN is a German-only citation (no current translation covers it). " … " separates the parts of a cut
 quotation; each part must be found in the text, in order. The check:
@@ -128,8 +132,8 @@ def check(head, blocks):
         page = int(b['Page'])
         de_text = norm(' '.join(pages.get(p, '') for p in (page, page + 1)))
         hit = locate(b['DE'], de_text)
-        if not hit: errors.append(f'{where}: German not found on Werke {head["DE-volume"]}, S. {page}'); continue
-        if hit[1]: notes.append(f'{where}: German differs from the Werke text: ' + ', '.join(hit[1])[:300])
+        if not hit: errors.append(f'{where}: German not found on page {page} of {head["DE-file"]}'); continue
+        if hit[1]: notes.append(f'{where}: German differs from the source text: ' + ', '.join(hit[1])[:300])
         de_pos = page * 10 ** 6 + hit[0]
         if b.get('EN'):
             eh = locate(b['EN'], en_text)
@@ -146,10 +150,12 @@ def check(head, blocks):
 def apply(head, blocks):
     entries, changed = E.load(), set()
     title, tr = head['Title'], head['Translator']
-    de_src = lambda p: f"{head['DE-title']}, Werke {head['DE-volume']}, S. {p}"   # noqa: E731
+    de_src = lambda p: head.get('DE-cite', f"{head.get('DE-title')}, Werke {head.get('DE-volume')}, S. {{page}}").format(page=p)   # noqa: E731
+    de_loc = lambda p: head.get('DE-location', f"Werke {head.get('DE-volume')}, S. {{page}}").format(page=p)   # noqa: E731
     added_c = added_p = 0
     for b in blocks:
         e, nid = entries[b['node']], b['node']
+        title = b.get('Title', head['Title'])
         cites = e.get('Citations', '').split('\n') if e.get('Citations') else []
         have = {norm(l[len(E.DE):] if l.startswith(E.DE) else l) for l in cites if not l.startswith(E.CITE)}
         if norm(b['DE']) not in have and norm(b.get('Shown') or b.get('EN') or '') not in have:
@@ -160,7 +166,7 @@ def apply(head, blocks):
                 cites += [b['DE'], E.CITE + de_src(b['Page'])]
             e['Citations'] = '\n'.join(cites); added_c += 1; changed.add(nid)
             texts = e.get('Texts', '').split('\n') if e.get('Texts') else []
-            loc = E.SUB + f"Werke {head['DE-volume']}, S. {b['Page']}"
+            loc = E.SUB + de_loc(b['Page'])
             if title not in texts: texts += [title, loc]
             else:
                 i = texts.index(title) + 1

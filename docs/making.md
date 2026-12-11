@@ -202,7 +202,10 @@ difference is an error. With `Order: same` it also checks that the quotations co
 which catches an English sentence paired with the German of another passage. The apply skips a quotation or phrase an
 entry already has, adds the work and *Werke* page to the entry's `Texts`, and writes German sources as
 `Aphorismen aus Hegels Wastebook, Werke 2, S. 546` (the piece's own *Werke* title, so a reader can find it inside the
-volume). File a quotation under the entry whose sense it fits, judged from Hegel's sentence, not from a shared word.
+volume). German that is not in the *Werke* (the Frankfurt poems survive only in Rosenkranz's *Hegels Leben*)
+goes into a transcription in `minor-works/texts/`, in the same one-page-per-line form, and the header's `DE-cite` and
+`DE-location` give its source line and `Texts` location (`Rosenkranz, Hegels Leben (1844), S. {page}`); a block's own
+`Title` names the piece when a sheet covers several. File a quotation under the entry whose sense it fits, judged from Hegel's sentence, not from a shared word.
 
 ## Build
 
