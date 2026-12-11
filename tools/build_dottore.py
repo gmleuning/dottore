@@ -164,7 +164,7 @@ def main():
             for q, c, *dq in e['H']['q']:
                 md += [f'> {q}' + (f' — {c}' if c else ''), '']
                 if dq and dq[0]: md += [f'> *{dq[0]}*' + (f' — {dq[1]}' if dq[1] else ''), '']
-                if len(dq) > 2: md += [f'> *{dq[2]}* — unsourced translation (Claude)', '']
+                if len(dq) > 2: md += [f'> *{dq[2]}* — unsourced translation', '']
 
     html = open(TEMPLATE, encoding='utf-8').read()
     data = json.dumps(entries, ensure_ascii=False, separators=(',', ':'))
