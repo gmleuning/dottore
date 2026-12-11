@@ -1,0 +1,15 @@
+# Michael H. Hoffheimer, "Four Early Poems by Hegel", Clio 13:4 (1984), 401–405: the introduction to his translations
+# (the translations themselves are already quoted from tools/quotes/early-poems.txt). Commentary, so it goes to the
+# Secondary field. The article is in data/txt as a PDF; the check reads a one-page-per-line copy in work/txt/, made with
+# pdftotext and numbered from p. 401 (kept with the other sources in the project files, sources/hoffheimer/).
+
+Title: Four Early Poems by Hegel
+Section: Secondary
+Orig: EN
+EN-file: work/txt/Hoffheimer, Michael. 1984 Four Early Poems by Hegel.md
+EN-cite: Michael H. Hoffheimer, "Four Early Poems by Hegel", Clio 13:4 (1984), p. {page}
+
+## H0306 History of the Earth
+Page: 402
+EN: As regards their subjects, it should be noted that they reflect Hegel's ubiquitous preoccupation with nature and natural phenomena in this period and demonstrate his use of nature, especially organic nature, as a model for the harmonious resolution of antagonistic forces.
+Note: Filed with the Ode (1798), which this entry quotes: the aged earth whose power of change has left it.

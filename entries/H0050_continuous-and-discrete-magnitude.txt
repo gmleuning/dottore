@@ -37,3 +37,8 @@ Citations:
     — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
     DE: Der Unterschied der kontinuierlichen und diskreten Größen von den extensiven und intensiven besteht darin, daß die ersteren auf die Quantität überhaupt gehen, diese aber auf die Grenze oder Bestimmtheit derselben als solcher. - Gleichfalls sind die extensive und intensive Größe auch nicht zwei Arten, deren jede eine Bestimmtheit enthielte, welche die andere nicht hätte; was extensive Größe ist, ist ebensosehr als intensive, und umgekehrt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 216
+
+# ---- Secondary ----
+Secondary:
+  Continuity is thus already in itself the continuity of the discrete, and discreteness is in itself continuous discreteness, so neither has an identity that is immediately its own.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 364
