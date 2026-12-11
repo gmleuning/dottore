@@ -21,7 +21,7 @@ Adj:
   mortal, morbid, sickly &c H0389, ailing, infirm, frail, moribund &c H0394, dying
   unsound, unhealthy, morbose†, healthless†, chlorotic [Med.], unbraced
   morient†, hippocratic, in articulo, in extremis, in the jaws of death, in the agony of death, going off, one one's last legs, on one's death bed, at the point of death, at death's door, at the last gasp, near one's end, given over, booked, with one foot in the grave, tottering on the brink of the grave
-  languid, decayed &c H0803, languishing, wasted, faintish†, evanid†
+  languid, decayed &c H0805, languishing, wasted, faintish†, evanid†
   diseased, ill, ill of, taken ill, seized with, indisposed, unwell, sick, squeamish, poorly, seedy, affected with illness, afflicted with illness, laid up, confined, bedridden, invalided, in hospital, on the sick list, out of health, out of sorts, under the weather, valetudinary†
   weakly, weakened &c H0389, decrepit, incurable &c H0672, in declining health, cranky, in a bad way, in danger, prostrate, decrepid†
   inadequate, generic
@@ -57,7 +57,7 @@ Citations:
   The ground is the necessity of the transition of the individuality into universality
     — Encyclopedia §374, Addition (tr. Miller)
     DE: Dieser ist die Notwendigkeit des Übergangs der Individualität in die Allgemeinheit …
-    — Enzyklopädie II: Die Naturphilosophie, §374 Zusatz, Werke 9, S. 534
+    — Enzyklopädie II: Die Naturphilosophie, §374 Zusatz, Werke 9, S. 535
   Hence, what the organic does for the preservation of itself as a singular individual or as a genus is, according to this immediate content, fully lawless, for the universal and the concept belong outside its bounds.
     — The Phenomenology of Spirit ¶260 (tr. Pinkard)
     DE: Was das Organische zur Erhaltung seiner selbst als Individuums oder seiner als Gattung tut, ist daher diesem unmittelbaren Inhalte nach ganz gesetzlos, denn das Allgemeine und der Begriff fällt außer ihm.

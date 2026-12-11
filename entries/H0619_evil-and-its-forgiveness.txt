@@ -5,7 +5,7 @@ Gloss: Wrong done on conviction, the judgment of others upon it, and the mutual 
 HGloss: The acting conscience's confession of its evil and the judging consciousness's forgiveness, the reconciling yes.
 
 N:
-  evil and its forgiveness; evil, wickedness, wrong, sin, transgression; confession, avowal, admission; forgiveness, pardon, absolution, remission, amnesty, reconciliation &c H0802, clemency, mercy, grace, the reconciling yea; the hard heart, judgment, hypocrisy of the judge
+  evil and its forgiveness; evil, wickedness, wrong, sin, transgression; confession, avowal, admission; forgiveness, pardon, absolution, remission, amnesty, reconciliation &c H0804, clemency, mercy, grace, the reconciling yea; the hard heart, judgment, hypocrisy of the judge
   condonation, oblivion, indulgence, indulgency†, vouchsafement†
   acquittal, exculpation, exoneration, acquitment†, compurgation†
   acknowledgment, confessional, shrift
@@ -15,11 +15,11 @@ N:
 
 V:
   confess, avow, admit; forgive, pardon, absolve, remit, reconcile, relent, soften
-  let off, give absolution, reprieve, acquit &c H0776
+  let off, give absolution, reprieve, acquit &c H0778
   forgive and forget, condone, think no more of, let bygones be bygones, shake hands, forget an injury
   acknowledge, own up to, make a clean breast
   own
-  excuse, exonerate &c H0776, assoil†
+  excuse, exonerate &c H0778, assoil†
 
 Adj:
   evil, wicked, sinful; forgiving, merciful, clement, reconciled, contrite

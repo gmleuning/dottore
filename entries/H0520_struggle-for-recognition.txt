@@ -6,7 +6,7 @@ HGloss: The struggle of two self-consciousnesses, each risking its life to be re
 
 N:
   struggle for recognition; life-and-death struggle, duel, contest of wills, battle of wills, rivalry, combat, single combat, trial of strength, showdown, honour duel, vendetta
-  monomachy†, satisfaction, passage of arms, affair of honor, triangular duel, hostile meeting, digladiation†, deeds of arms, feats of arms, appeal to arms &c H0800
+  monomachy†, satisfaction, passage of arms, affair of honor, triangular duel, hostile meeting, digladiation†, deeds of arms, feats of arms, appeal to arms &c H0802
   conflict, skirmish, rencounter†, rencontre†, collision, affair, brush, battle, battle royal, action, engagement, joust, tournament, tilting [Mediev.], tournay, list, pitched battle
   controversy, polemics, debate &c H0670, war of words, logomachy†, litigation, paper war, high words, sparring, disceptation†, tracasserie†, towrow†, brabble†
   competition, corrivalry†, corrivalship†, agonism, concours, match, sham fight
@@ -21,15 +21,15 @@ N:
   class struggle
 
 V:
-  struggle, fight &c H0800, contend, clash, duel, risk one's life, stake one's life, challenge, defy
+  struggle, fight &c H0802, contend, clash, duel, risk one's life, stake one's life, challenge, defy
   contest, strive, scramble, wrestle, spar, square, exchange blows, exchange fisticuffs, fib, justle†, tussle, tilt, box, stave, fence, pickeer†, wrangle
-  stem, breast, encounter, stem the tide, breast the tide, stem the current, stem the flood, buffet the waves, beat up against, make head against, grapple with, kick against the pricks &c H0800, do battle with &c H0800, do battle against
-  dare, beard, brave &c H0801, bid defiance to, set at defiance, set at naught, hurl defiance at, dance the war dance, beat the war drums, snap the fingers at, laugh to scorn, disobey &c H0790
+  stem, breast, encounter, stem the tide, breast the tide, stem the current, stem the flood, buffet the waves, beat up against, make head against, grapple with, kick against the pricks &c H0802, do battle with &c H0802, do battle against
+  dare, beard, brave &c H0803, bid defiance to, set at defiance, set at naught, hurl defiance at, dance the war dance, beat the war drums, snap the fingers at, laugh to scorn, disobey &c H0792
   be discordant, disagree, come amiss &c H0103, jar, jostle, pull different ways, have no measures with, misunderstand one another, live like cat and dog, differ, dissent &c H0667, have a bone to pick, have a crow to pluck with
 
 Adj:
   agonistic, combative, rivalrous, mortal, life-and-death, contentious
-  competitive, rival, belligerent, bellicose, unpeaceful†, warlike &c H0800, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†
+  competitive, rival, belligerent, bellicose, unpeaceful†, warlike &c H0802, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†
   discordant, disagreeing, out of tune, ajar, on bad terms, dissentient &c H0667, unreconciled, unpacified
   struggling
 
@@ -75,12 +75,12 @@ Texts:
   The Phenomenology of Spirit
     ¶¶185–189
   Aesthetics
-    Werke 14, S. 172
+    Werke 14, S. 171–172
 Citations:
   The relation of both self-consciousnesses is thus determined in such a way that it is through a life and death struggle that each proves its worth to itself, and that both prove their worth to each other.
     — The Phenomenology of Spirit ¶187 (tr. Pinkard)
     DE: Sie müssen in diesen Kampf gehen, denn sie müssen die Gewißheit ihrer selbst, für sich zu sein, zur Wahrheit an dem Anderen und an ihnen selbst erheben.
-    — Phänomenologie des Geistes, Werke 3, S. 148
+    — Phänomenologie des Geistes, Werke 3, S. 149
   And it is solely by staking one’s life that freedom is proven to be the essence
     — The Phenomenology of Spirit ¶187 (tr. Pinkard)
     DE: Und es ist allein das Daransetzen des Lebens, wodurch die Freiheit, wodurch es bewährt wird …
@@ -92,4 +92,4 @@ Citations:
   For honour's fight for personal independence is not bravery defending the common weal and the call of justice in the same or of rectitude in the sphere of private life; on the contrary, honour's struggle is only for the recognition and the abstract inviolability of the individual person.
     — Aesthetics (tr. Knox)
     DE: Denn die persönliche Selbständigkeit, für welche die Ehre kämpft, zeigt sich nicht als die Tapferkeit für ein Gemeinwesen und für den Ruf der RechtschafTenheit in demselben oder der Rechtlichkeit im Kreise des privaten Lebens; sie streitet im Gegenteil nur für die Anerkennung und die abstrakte Unverletzlichkeit des einzelnen Subjekts.
-    — Vorlesungen über die Ästhetik II, Werke 14, S. 172
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 171–172

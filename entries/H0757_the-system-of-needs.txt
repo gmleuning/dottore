@@ -11,14 +11,10 @@ N:
   reciprocity
   bank account, savings account, checking account, money market account, NOW account, time deposit, deposit, demand deposit, super NOW account, certificate of deposit, CD
   accounts, accompts†, commercial arithmetic, monetary arithmetic, statistics &c H0055, budget, bill, score, reckoning, account
-  money, legal tender, money matters, money market, finance, funds, treasure, capital, stock, assets &c H0684, wealth &c H0763, supplies, ways and means, wherewithal, sinews of war, almighty dollar, cash, mammon
   currency counter, currency exchange
   exchange rate, rate of exchange, floating exchange rates, fixed rates
-  paper money, greenback, major denomination, minor denomination, money order, postal money order, Post Office order, bank note, bond, bill of exchange, order, warrant, coupon, debenture, exchequer bill, assignat†, blueback, hundi, shinplaster
   note, note of hand, promissory note, I O U, draft, check, cheque, back-dated check, negotiable order of withdrawal, NOW
-  currency, circulating medium, specie, coin, hard cash, cold cash, dollar, sterling coin, pounds shillings and pence, Ls.d, pocket, breeches pocket, purse, money in hand, cash at hand, ready money, ready cash, slug, wad of money, thick wad of bills, wad of bills, roll of dough, salt, chink, bottom dollar, buzzard dollar†, checks
   the economic order, the market
-  guinea, rand, yuan, tanner, heller, som, shilling, rupee, peso, lira, ruble, doit, stiver†, rouleau
   oeconomy†
   chrysology†
   critique of political economy, capitalist mode of production, primitive accumulation, so-called primitive accumulation, simple reproduction, expanded reproduction, trinity formula
@@ -30,44 +26,23 @@ V:
 
 Adj:
   economic, commercial, interdependent, market-based, productive
-  financial, fiscal, monetary, profitable, affordable, cheap, pricey, expensive, costly, overpriced, broke, well off, poor, rich, wealthy, crumenal†, numismatical†, nummary†, fortuneless†, dowerless†, moneyless, unportioned†, unmoneyed†, unexpensive†
+  financial, fiscal, monetary, profitable, affordable, cheap, pricey, expensive, costly, overpriced, crumenal†, numismatical†, nummary†, unexpensive†
 
 Adv:
   economically, on the market
   through others' work
 
-Slang:
-  needful
-  wad, rhino, blunt, dust, mopus, tin, dibs
-  kale, lolly
-  lettuce
-  skint, loaded, minted
-
 Inst:
-  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half- dime†, V nickel, disme†, mercury dime, Susan B. Anthony dollar†
-  appropriation, quid, cryptocurrency, lev, clams, franc, subunit, coinage, baht, hao, taka, sou, fen, schilling, agora, fiver, sixpence, naira, kobo, farthing
   income, earnings, profit, profits, revenue, turnover, costs, cost, expense, expenses, pricing, price, finances, funding, financing, investment, investing, banking, accounting, audit, payroll, pension, subsidy, tax, taxes, taxpayer, inflation, recession, the economy, capitalism, socialism, monopoly, billionaire, millionaire, the one percent, nonprofit, charity, fundraiser, crowdfunding, crypto, bitcoin, credit card, debit card, ATM, cash machine, cashback, mortgage, rent, loan, debt, overdraft
 
 F:
   German: Staatsökonomie, Wirtschaft, Kapital, Kapitalismus, kapitalistische Produktionsweise, Kritik der politischen Ökonomie, einfache Reproduktion, erweiterte Reproduktion, sogenannte ursprüngliche Akkumulation, trinitarische Formel, Sozialismus
-  Latin: argent comptant
   French: bureau de change, piece, économie
   Sanskrit: vārtā [economics, livelihood], arthaśāstra [science of wealth]
   Korean: yokgu chegye [system of needs]
 
 Phr:
   it is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner [Adam Smith]
-  barbarus ipse placet dummodo sit dives [Lat.] [Ovid]
-  but the jingling of the guinea helps the hurt that honor feels [Tennyson]
-  Gelt regiert die Welt [Ger.], money rules the world, money makes the world go round
-  nervos belli pecuniam infinitam [Lat.] [Cicero]
-  redet Geld so schweigt die Welt [Ger.]
-  money is the mother's milk of politics [Tip O'Neill]
-  money is the root of all evil
-  money isn't everything
-  as phony as a three-dollar bill
-  don't take any wooden nickels
-  no penny no paternoster [Lat.]
   point d'argent point de Suisse [Fr.], no longer pipe no longer dance, no song no supper, if you dance you have to pay the piper, you get what you pay for, there's no such thing as a free lunch
   one may have it for
   a bon marche [Fr.]
@@ -78,7 +53,7 @@ Texts:
   The Philosophy of Right
     §§189–208
   Aesthetics
-    Werke 13, S. 194
+    Werke 13, S. 196
 Citations:
   Particularity is in the first instance characterized in general by its contrast with the universal of the will and thus is subjective need (see § 59). This attains its objectivity, i.e. its satisfaction, by means of (α) external things, which at this stage are likewise the property and product of the needs and wills of others, and (β) the activity and work that mediate between the two sides.
     — The Philosophy of Right §189 (tr. Knox, rev. Houlgate)
@@ -87,4 +62,4 @@ Citations:
   The immediacy of existence is from this point of view a system of necessary connections between apparently independent individuals and powers, a system in which every individual is used as a means in the service of ends foreign to himself or else he needs as a means to his own ends just what is external to himself.
     — Aesthetics (tr. Knox)
     DE: Die Unmittelbarkeit des Daseins ist von dieser Seite her ein System notwendiger Verhältnisse zwischen scheinbar selbständigen Individuen und Mächten, in welchem jedes Einzelne in dem Dienste ihm fremder Zwecke als Mittel gebraucht wird oder des ihm Äußerlichen selbst als Mittels bedarf.
-    — Vorlesungen über die Ästhetik I, Werke 13, S. 194
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 196

@@ -1,0 +1,44 @@
+# 983 Form: Fully Enclosed House
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › iii. Romantic Architecture › 2. Particular Formations of Romantic Architecture
+G: Das vollständig geschlossene Haus
+Gloss: The house of God as a fully enclosed space, shut off from the outside world.
+HGloss: The house of God fully enclosed, shut off from external nature, a space for inward devotion.
+
+N:
+  form: fully enclosed house; enclosure, interior, sanctuary, cloister, the closed space of worship, interiority
+  the enclosed house, the house of God, enclosed space, the closed interior, the shutting-out of the world, church, cathedral, seclusion, shelter for the soul
+  privacy, secretness†
+  sanctum
+
+V:
+  enclose, shut in, cloister, seclude
+  confine, wall in
+  shut off, encompass, shelter
+
+Adj:
+  enclosed, interior, cloistered, secluded
+  internal, inner, inward, inmost, innermost
+  closed, shut-in, walled, self-enclosed, sheltering
+
+Adv:
+  within, inside
+  indoors, within walls
+
+Phr:
+  shut off from the world
+  a sanctuary within
+
+# ---- Hegel ----
+Def: The fully enclosed house is the basic form of the Gothic church: as the Christian spirit concentrates itself in the inner life, the building becomes a place shut in on every side for the congregation and its thoughts. Yet worship rises above the finite, so that churches grow out of the ground toward the sky, while light is excluded or glimmers dimly through stained glass.
+Texts:
+  Aesthetics
+    Architecture › Romantic Architecture › Particular Architectural Formations › The Fully Enclosed House as the Fundamental Form
+Citations:
+  In this way architecture acquires elevation to the infinite as the significance which it is driven to express in architectonic forms, a significance independent of mere purposiveness.
+    — Aesthetics, Particular Architectural Formations › The Fully Enclosed House as the Fundamental Form (tr. Knox)
+    DE: Die Baukunst gewinnt dadurch die Erhebung in das Unendliche zu ihrer von der bloßen Zweckmäßigkeit unabhängigen Bedeutung, welche sie durch räumliche architektonische Formen auszudrücken sich getrieben findet.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 332
+  Thus, while the buildings of classical architecture in the main lie on the ground horizontally, the opposite romantic character of Christian churches
+    — Aesthetics, Particular Architectural Formations › The Fully Enclosed House as the Fundamental Form (tr. Knox)
+    DE: Wenn daher die Bauten der klassischen Architektur im ganzen sich breit hinlagern, so besteht der entgegengesetzte romantische Charakter christlicher Kirchen in dem Herauswachsen aus dem Boden und Emporsteigen in die Höhe.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 332–333

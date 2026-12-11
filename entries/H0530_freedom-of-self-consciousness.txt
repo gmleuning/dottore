@@ -7,7 +7,7 @@ HGloss: Self-consciousness free in thought, withdrawn from the world into itself
 N:
   freedom of self-consciousness; inner freedom, freedom of thought, intellectual freedom, spiritual freedom, freedom in thought, liberty of mind, independence of mind, withdrawal into thought
   free thinker
-  freedom, liberty, independence, license &c H0778, facility &c H0474
+  freedom, liberty, independence, license &c H0780, facility &c H0474
   the thinking self-consciousness, Stoicism Scepticism and the Unhappy Consciousness
 
 V:
@@ -37,7 +37,7 @@ Phr:
   dragging one's tail in the mud, yao wei tu zhong [Chin.] [Zhuangzi]
 
 # ---- Hegel ----
-Def: The freedom of self-consciousness is that of consciousness which thinks: an I that is an object to itself in concepts, so that in moving among them it moves within itself and is not in an other. It is first free only as the universal essence, withdrawn from the manifold of objective being. Its history is stoicism, which withdraws into the simple essentiality of thought; skepticism, which realizes that freedom by annihilating the determinate world; and the unhappy consciousness, which holds the resulting contradiction within one doubled consciousness.
+Def: The freedom of self-consciousness is that of consciousness which thinks: an I that is an object to itself in concepts, so that in moving among them it moves within itself and is not in an other. It arises from servitude, whose formative work has shown the servant that the form of the thing is its own. It is first free only as the universal essence, withdrawn from the manifold of objective being. Its history is stoicism, which withdraws into the simple essentiality of thought; skepticism, which realizes that freedom by annihilating the determinate world; and the unhappy consciousness, which holds the resulting contradiction within one doubled consciousness.
 Texts:
   The Phenomenology of Spirit
     ¶¶197–230

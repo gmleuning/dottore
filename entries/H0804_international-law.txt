@@ -1,0 +1,71 @@
+# 804 International Law
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State
+G: Äußeres Staatsrecht
+Gloss: The law governing relations between states.
+HGloss: External state law between independent states, binding only through their particular wills, an ought.
+
+N:
+  international law; law of nations, public international law, treaties, comity of nations, diplomacy, recognition, alliances, the balance of power, the ought of treaties, perpetual peace
+  mediation, mediatorship†, mediatization, intervention, interposition, interference, intermeddling, intercession, arbitration, flag of truce, good offices, parley, negotiation &c H0698, diplomatics, compromise &c H0689
+  negotiator &c H0798
+  peace, amity &c H0537, harmony &c H0535, tranquility, calm &c H0238, truce, peace treaty, accord, peace pipe, pipe of peace, indisturbance†, imperturbation†
+  peace offering, olive branch, calumet of peace, preliminaries of peace
+  dove of peace, white dove
+  the law of peoples, treaty, comity, mutual recognition
+  armistice
+
+V:
+  negotiate, treat, ally, recognize, ratify
+  stipulate, make terms, bargain &c H0698
+  mediate, mediatize†, intercede, interpose, interfere, intervene, step in, meet halfway, arbitrate
+  conclude
+  raise a siege, lift a siege, put up the sword, sheathe the sword, bury the hatchet, lay down one's arms, turn swords into plowshares, smoke the calumet of peace, close the temple of Janus, be pacified, come round
+  pacify, tranquilize, compose, allay &c H0131, reconcile, propitiate, placate, conciliate, hold out the olive branch, heal the breach, make peace, restore harmony, bring to terms
+  be at peace, keep the peace &c H0535
+
+Adj:
+  international, diplomatic, inter-state, treaty-bound
+  interstate
+
+Adv:
+  diplomatically, by treaty
+  internationally, between states
+
+F:
+  German: Zum ewigen Frieden [Kant], Weltpolitik [world policy]
+  Latin: ius gentium, magnas componere lites, jus gentium, pacta sunt servanda
+  French: droit des gens, cordon sanitaire, corps diplomatique, chargé d'affaires
+  Arabic: siyar [Islamic law of nations]
+  Chinese: tianxia [all under heaven], duojihua [multipolarity]
+
+Phr:
+  pacta sunt servanda [Lat.]
+  perpetual peace [Kant]
+  the comity of nations
+  the storm blown over
+  the lion lies down with the lamb
+  all quiet on the Potomac
+  paritur pax bello [Lat.] [Nepos]
+  peace hath her victories no less renowned than war [Milton]
+  they make a desert and they call it peace
+
+# ---- Hegel ----
+Def: International law is right between independent states. Since its actuality depends on the different wills of sovereign states, what is right in and for itself in it keeps the form of an ought. Its principle is that treaties ought to be kept; but states are in a state of nature towards one another, and their disputes can be settled only by war.
+Texts:
+  The Philosophy of Right
+    §§330–340
+  The Philosophical Propaedeutic
+    Werke 4, S. 250
+Citations:
+  Right between states [das äußere Staatsrecht] springs from the relations between independent states. It is for this reason that what is in and for itself in it retains the form of an ought-to-be [Sollen], since its actuality depends on different wills each of which is sovereign.
+    — The Philosophy of Right §330 (tr. Knox, rev. Houlgate)
+    DE: Das äußere Staatsrecht geht von dem Verbältnisse selbständiger Staaten aus; was an und für sich in demselben ist, erhält daher die Form des Sollens, weil, daß es wirklich ist, auf unterschiedenen souveränen Willen beruht.
+    — Grundlinien der Philosophie des Rechts, §330, Werke 7, S. 497
+  It follows that if states disagree and their particular wills cannot be harmonized, the matter can only be settled by war.
+    — The Philosophy of Right §334 (tr. Knox, rev. Houlgate)
+    DE: Der Streit der Staaten kann deswegen, insofern die besonderen Willen keine Übereinkunft finden, nur durch Krieg entschieden werden.
+    — Grundlinien der Philosophie des Rechts, §334, Werke 7, S. 500
+  International Law concerns the relation o f independent peoples to each other through their governments and rests principally upon special Treaties Uus Gentium).
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Das äußere Staatsrecht betrifft das Verhältnis selbständiger Völker durch deren Regierungen zueinander und beruht vornehmlich auf besonderen Verträgen …
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 250

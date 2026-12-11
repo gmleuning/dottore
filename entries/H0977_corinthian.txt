@@ -1,0 +1,44 @@
+# 977 Corinthian
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 3. Styles of Classical Architecture › a. Greek
+G: Korinthisch
+Gloss: The richest Greek order, with a capital of acanthus leaves.
+HGloss: The Corinthian, the richest and most ornate, with its acanthus capital.
+
+N:
+  Corinthian; the Corinthian order, acanthus capital, foliage, ornate column, Callimachus, luxury, opulence
+  the Corinthian column, the Corinthian capital, acanthus, acanthus leaf, the bell, helix, caulicolus, richness, ornateness
+  abacus, fleuron
+
+V:
+  ornament, adorn, embellish
+  enrich, decorate, beautify
+  foliate
+
+Adj:
+  Corinthian, ornate, florid, acanthine, luxurious, rich
+  ornamented, festooned
+  foliated, leafy, luxuriant, slender
+
+Adv:
+  ornately
+  richly, luxuriantly
+
+Phr:
+  the acanthus capital
+  the maidenly order
+  leaves of acanthus
+
+# ---- Hegel ----
+Def: The Corinthian style keeps basically to the Ionic and its slenderness but develops it into tasteful brilliance with the final wealth of ornament, no longer letting the origin in wood glint through. Its column is no loftier but appears more slender and richer through a higher capital adorned with acanthus leaves, of which the Greeks told a charming story of a girl's grave.
+Texts:
+  Aesthetics
+    Architecture › Classical Architecture › The Different Styles in Classical Architecture › Doric, Ionic, and Corinthian Orders
+Citations:
+  Finally, the Corinthian style abides fundamentally by the Ionian but, keeping the same slenderness, it develops it into a tasteful brilliance and reveals the final wealth of decoration and ornament.
+    — Aesthetics, The Different Styles in Classical Architecture › Doric, Ionic, and Corinthian Orders (tr. Knox)
+    DE: … so behält sie die Grundlage der ionischen bei, die sich jetzt bei der gleichen Schlankheit zu geschmackvoller Pracht herausarbeitet und den letzten Reichtum des Schmucks und der Auszierung entfaltet.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 325
+  The Corinthian column is not loftier than the Ionic, because usually, with similar fluting, its height is only eight or eight-and-a-half times the diameter of its lower part, yet owing to a higher capital it appears more slender and, above all, richer.
+    — Aesthetics, The Different Styles in Classical Architecture › Doric, Ionic, and Corinthian Orders (tr. Knox)
+    DE: Die korinthische Säule übersteigt zwar die Höhe der ionischen nicht, indem sie sich gewöhnlich bei gleichartiger Kannelierung nur achtmal oder neuneinhalbmal so hoch als die untere Säulendicke erhebt, doch erscheint sie durch ein höheres Kapitell schlanker und vor allem reicher.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 326

@@ -5,7 +5,7 @@ Gloss: The freedom of thought that holds itself indifferent to circumstance, fre
 HGloss: Freedom of thought which is indifferent to existence, on the throne or in chains; free only abstractly.
 
 N:
-  stoicism; Stoic philosophy &c H1235, equanimity, impassivity, imperturbability, self-control &c H0405, self-possession, fortitude, endurance, resignation, indifference to fortune, inner citadel, the inner fortress; Epictetus on the throne and in chains
+  stoicism; Stoic philosophy &c H1237, equanimity, impassivity, imperturbability, self-control &c H0405, self-possession, fortitude, endurance, resignation, indifference to fortune, inner citadel, the inner fortress; Epictetus on the throne and in chains
   philosophy, command of temper, self-command, self-restraint, presence of mind
   sufferance, forbearance, longanimity†, supportance†, longsufferance†
   self-denial, self-abnegation
@@ -25,7 +25,7 @@ V:
 Adj:
   stoic, stoical, impassive, imperturbable, unflappable, equanimous, self-possessed, long-suffering, resigned, philosophical
   unexcitable, dispassionate, philosophic, staid, sober, inexcitable†
-  patient, patient as Job, submissive &c H0790, content, lamblike†
+  patient, patient as Job, submissive &c H0792, content, lamblike†
   impassible, passionless
   indifferent, unmoved
   fortified, steeled, unshaken, unweakened†, unwithered†, unexhausted†
@@ -55,7 +55,7 @@ Texts:
     ¶200
     ¶478
   Lectures on the History of Philosophy
-    Werke 19, S. 410
+    Werke 19, S. 411
 Citations:
   Its principle is this: Consciousness is the thinking essence and something only has essentiality for consciousness, or is true and good for it, insofar as consciousness conducts itself therein as a thinking being.
     — The Phenomenology of Spirit ¶198 (tr. Pinkard)
@@ -72,7 +72,7 @@ Citations:
   In the case of Stoicism too we saw this return of self-consciousness into itself, in the fact that spirit, as thinking and by thinking and by the purity of thinking, is inwardly free, is inwardly self-reliant and independent.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Bei den Stoikern haben wir besonders diese Rückkehr des Selbstbewußtseins in sich gesehen, daß der Geist durch das Denken und durch die Reinheit des Denkens frei, selbständig, unabhängig in sich ist.
-    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 410
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 411
   Stoicism is nothing but Cynicism more clearly elaborated by thought, and Epicureanism in like fashion has in common with Cyrenaic [philosophy] the principle of sensation-but in such a way that this principle is more freely established on its own account.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
   Stoicism is nothing but the consciousness that brings the state of legality, the self-sufficiency devoid of spirit, to its abstract form.

@@ -1,0 +1,59 @@
+# 1235 Dogmatism and Skepticism
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy
+G: Dogmatismus und Skeptizismus
+Gloss: The later Greek schools that sought a sure test of truth to secure the individual's peace of mind, and the school that denied any such test exists.
+HGloss: Dogmatism and skepticism, the schools that sought a criterion of truth.
+
+N:
+  dogmatism and skepticism; Hellenistic philosophy, Skepticism, the criterion of truth
+  doubt &c H0667, scepticism, misgiving, distrust, mistrust, misdoubt†, suspicion, scruple, qualm
+  pyrrhonism, agnosticism
+  incredulity
+  uncertainty
+  the post-Aristotelian schools, post-Aristotelian philosophy, the Sceptics, sceptic, Roman philosophy
+  suspension of judgment
+  peace of mind, imperturbability, tranquillity, ataraxy, inner freedom, self-sufficiency of the sage, the wise man, eudaemonism, the philosophy of self-consciousness
+  criteriology
+
+V:
+  doubt
+  be doubtful &c H0667, doubt the truth of, be skeptical as to
+  deny, suspend judgment, withhold assent, call in question, seek a criterion, withdraw into oneself
+
+Adj:
+  Hellenistic, sceptical
+  unbelieving, skeptical
+  post-Aristotelian, Pyrrhonian, doubting, zetetic, ephectic, criterial, ataractic, self-sufficient, imperturbable
+
+Adv:
+  sceptically
+  doubtingly, imperturbably, with suspended judgment
+
+F:
+  Latin: onus probandi
+  Greek: kritērion, epochē, ataraxia, autarkeia
+
+Phr:
+  the search for the criterion
+  dogma and doubt
+
+# ---- Hegel ----
+Def: Stoicism and Epicureanism, with Skepticism as their contrary, seek a criterion, a universal principle by which everything is to be determined and judged, and set up the figure of the sage who conforms to it. Their shared goal is freedom and independence of spirit, an imperturbability that has ties to nothing and is affected by nothing.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › Dogmatic and Skeptical Philosophy
+  The Encyclopaedia Logic
+    §81
+Citations:
+  One of them is the criterion—a principle in accord with which everything must be determined and everything can be judged
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Dogmatic and Skeptical Philosophy (tr. Brown)
+    DE: … die eine davon ist das Kriterium, ein Prinzip, woraus alles zu bestimmen ist, alles sich beurteilen lasse, - ein allgemeines Prinzip für sich …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 250 (Parallelstelle)
+  The shared standpoint of all these philosophies is that spirit's satisfaction consists only in indifference
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Dogmatic and Skeptical Philosophy (tr. Brown)
+    DE: Daß die Befriedigung des Geistes nur in der Gleichgültigkeit, Freiheit gegen alles besteht, ist der gemeinsame Standpunkt aller dieser Philosophien.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 254 (Parallelstelle)
+  Scepticism should not be regarded merely as a doctrine of doubt; rather, it is completely certain about its central point,- i.e., the nullity of everything finite. a.
+    — Encyclopedia §81, Addition (tr. Geraets, Suchting and Harris)
+    DE: Zusatz 2. Der Skeptizismus darf nicht bloß als eine Zweifelslehre betrachtet werden, vielmehr ist derselbe seiner Sache, d. h. der Nichtigkeit alles Endlichen, schlechthin gewiß.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81 Zusatz, Werke 8, S. 175

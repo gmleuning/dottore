@@ -1,0 +1,73 @@
+# 1233 Plato
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle › 3. Great Systems
+G: Platon
+Gloss: The thinker who placed true reality in unchanging forms grasped by thought, of which the world of the senses is only a copy; the turn from things to their intelligible patterns.
+HGloss: Plato, who held the ideas to be the true and gave philosophy its speculative form.
+
+N:
+  Plato; Platonism, the theory of Forms, the Good, the cave, the divided line, the dialogue, the Academy, recollection, the philosopher-king, the Republic
+  Platonist, the Platonists, the divine Plato, the Old Academy, the Ideas, the theory of Ideas, the doctrine of Ideas, the Idea of the Good, the intelligible world, the world of forms, the realm of ideas, archetypes, paradigms, participation, the Demiurge, the sun, the chariot, the tripartite soul, Platonic love, eros, the dialogues, the Symposium, the Phaedo, the Parmenides, the Sophist, the Timaeus, dialectic, the guardians, the ideal state, the noble lie, the myth of Er, the two worlds, the unwritten doctrines
+  anamnesis
+
+V:
+  idealize, ascend, recollect, dialogue
+  Platonize, contemplate, participate, partake, behold the forms, turn the soul, imitate, copy, mythologize, philosophize
+
+Adj:
+  Platonic, idealist, dialogical, otherworldly
+  Platonistic, Academic, ideal, archetypal, paradigmatic, transcendent, supersensible, noetic, eidetic, dialectical, two-world
+
+Adv:
+  Platonically
+  ideally, dialectically, archetypally, by recollection, by participation, in idea
+
+F:
+  Greek: eidos, idea, anamnēsis, methexis, chōrismos, to agathon, kosmos noētos, mimēsis, dialektikē, dēmiourgos
+  Arabic: Aflāṭūn
+
+Phr:
+  the allegory of the cave [Plato]
+  footnotes to Plato [Whitehead]
+  the Form of the Good
+
+# ---- Hegel ----
+Def: Plato is one of the world-historical individuals, and his philosophy turns consciousness toward the supersensible, spiritual realm. His speculative dialectic, which originates with him, does not culminate in a negative result but exhibits the unification of the opposites that have nullified themselves; it is the most interesting and most difficult element in his work.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › Plato
+  The Encyclopaedia Logic
+    §81
+  The Philosophy of Right
+Citations:
+  Plato is one of the 'world-historical' [ welthistorisch] individuals, and his philosophy is one of the 'world-historical' phenomena
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Plato (tr. Brown)
+    DE: Platon ist eins von den welthistorischen Individuen, seine Philosophie eine von den welthistorischen Existenzen …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 12 (Parallelstelle)
+  [I]t is speculative dialectic because it does not culminate in a negative result but exhibits the unification of the opposites that have nullified themselves.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Plato (tr. Brown)
+    DE: So ist die Dialektik als spekulativ, nicht mit einem negativen Resultat endigend; sondern sie zeigt die Vereinigung der Gegensätze auf, die sich vernichtet haben.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 65 (Parallelstelle)
+  Among the Ancients, Plato is called the inventor of the dialectic, and that is quite correct in that it is in the Platonic philosophy that dialectic first occurs in a form which is freely scientific, and hence also objective.
+    — Encyclopedia §81, Addition (tr. Geraets, Suchting and Harris)
+    DE: Unter den Alten wird Platon als der Erfinder der Dialektik genannt, und zwar insofern mit Recht, als in der Platonischen Philosophie die Dialektik zuerst in freier wissenschaftlichen und damit zugleich objektiver Form vorkommt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 174
+  Plato is not one to dally with abstract theories and principles; his truthful spirit discerned and presented what is true, and this could not be anything but what was true about the world in which he lived-what is true in the one spirit that was living in him no less than in his people.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Platon ist nicht der Mensch, der sich mit abstrakten Theorien und Grundsätzen herumtreibt, sein wahrhafter Geist hat Wahrhaftes erkannt und dargestellt; und dies konnte nichts anderes sein als das Wahrhafte der Welt, worin er lebte, dieses einen Geistes, der in ihm so gut lebendig gewesen ist wie in Griechenland.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 111
+  For Plato, however, it is of great importance to define the soul's immortality, because thinking is not the soul's property but its substance.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Bei Platon hingegen ist die Bestimmung der Unsterblichkeit der Seele von großer Wichtigkeit, insofern das Denken nicht Eigenschaft der Seele ist, sondern ihre Substanz, so daß die Seele dies selbst ist.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 48
+  In Plato's republic, subjective freedom is not yet recognized, because individuals still have their tasks assigned to them by the authorities [Obrigkeit]. In many oriental states, this assignment is governed by birth.
+    — The Philosophy of Right (tr. Nisbet)
+  For Plato the highest form is the identity of being and non-being.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Plato says that what is other is the same, that it is what is identical with itself; that the other, what is not identical with itself, is also the same; that what is equal to itself is also what is other, and indeed in one and the same relation.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Der Ausdruck Platons ist: das, was das Andere ist, ist Dasselbe, ist das mit sich Identische; das Andere, das nicht mit sich Identische, ist auch Dasselbe; das Sichselbstgleiche ist auch das Andere, und zwar in ein und derselben Beziehung.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 76
+  Solche Vereinigung der Früheren hat schon Platon, aber nicht durchgeführt; er ist die Idee nur überhaupt.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 188
+  He would have the children brought together and fed by wet-nurses chosen from the set of mothers who have given birth, none of whom knows her own child.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)

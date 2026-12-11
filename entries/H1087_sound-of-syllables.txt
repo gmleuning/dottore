@@ -1,0 +1,24 @@
+# 1087 Sound of Syllables
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › i. Rhythmic Verse
+G: Der Klang der Silben
+Gloss: The sound of syllables and words in themselves, which comes forward as rhythm recedes.
+HGloss: The sound of the syllables, which gains weight as the rhythmic element recedes.
+
+N:
+  sound of syllables; sound, euphony, tone, verbal music, vowel music, word music
+  cadence
+
+# ---- Hegel ----
+Def: The sound of syllables is the third element of rhythmic verse, which is not exhausted by the shaping of time but extends to the sound of words. Here there is an essential difference between classical languages, which keep rhythm as the chief thing, and modern ones, which are chiefly suited to rhyme.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhythmic Versification
+Citations:
+  But thirdly this first sphere of rhythmical versification is not exhausted by the mere figuration and enlivenment of temporal duration but is extended to the actual sound of syllables and words.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: … γ) Drittens aber bleibt auch dieses erste Gebiet der rhythmischen Versifikation nicht bei der bloßen Figuration und Belebung der Zeitdauer stehen, sondern geht auch wieder zum wirklichen Klingen der Silben und Worter fort.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 300
+  But in this matter of sound there is clearly an essential difference between the classical languages, where rhythm is firmly retained as the chief thing, in the way described, and the modem languages which are chiefly apt for rhyme.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: In Rücksicht auf diesen Klang jedoch zeigen die alten Sprachen, in denen der Rhythmus in der angegebenen Weise als Hauptseite festgehalten wird, einen wesentlichen Unterschied gegen die übrigen neueren, welche sich vorzugsweise dem Reime zuneigen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 300

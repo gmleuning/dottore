@@ -1,0 +1,47 @@
+# 962 Classical Architecture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture
+G: Klassische Architektur
+Gloss: Architecture that serves a purpose and is beautiful in doing so.
+HGloss: Building that serves a purpose and is beautiful in serving it, the house of the god, with function and form in harmony.
+
+N:
+  classical architecture; Greek architecture, Roman architecture, the orders, classicism, the temple, the colonnade, Palladianism, neoclassicism
+  architecture proper, the classical style, the columnar style, beauty in service, purposive beauty, the house of the god
+  peristyle, entablature, pediment
+
+V:
+  classicize, proportion, colonnade
+  build, serve, house, beautify
+
+Adj:
+  classical, Palladian, neoclassical, columnar, colonnaded
+  purposive, functional, trabeated, beautiful, harmonious
+
+Adv:
+  classically
+  purposively, beautifully, for the god
+
+Phr:
+  the glory that was Greece, and the grandeur that was Rome [Poe]
+  beauty in use
+
+# ---- Hegel ----
+Def: Classical architecture is subservient to an end and meaning not immanent in itself: an inorganic surrounding structure ordered by gravity and severe regular forms. Its beauty lies in appropriateness to purpose, freed from confusion with the organic and symbolic, a totality that lets its single purpose shine through all its forms and in the music of its proportions reshapes the useful into beauty.
+Texts:
+  Aesthetics
+    Architecture › Classical Architecture
+Citations:
+  The beauty of classical architecture consists precisely in this appropriateness to purpose which is freed from immediate confusion with the organic, the spiritual, and the symbolic; although it subserves a purpose, it comprises a perfect totality in itself which makes its one purpose shine clearly through all its forms, and in the music of its proportions reshapes the purely useful into beauty.
+    — Aesthetics, Architecture › Classical Architecture (tr. Knox)
+    DE: Ihre Schönheit besteht in dieser Zweckmäßigkeit selber, welche, von der unmittelbaren Vermischung mit dem Organischen, Geistigen, Symbolischen befreit, obschon sie dienend ist, dennoch eine in sich geschlossene Totalität zusammenfügt, die ihren einen Zweck klar durch alle ihre Formen hindurchscheinen läßt und in der Musik ihrer Verhältnisse das bloß Zweckmäßige zur Schönheit heraufgestaltet.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 303
+  Architecture at this stage, however, does correspond with its real essential nature because it cannot entirely endow the spiritual with an adequate existence and therefore can only frame the external and spiritless into a reflection of the spiritual.
+    — Aesthetics, Architecture › Classical Architecture (tr. Knox)
+    DE: Ihrem eigentlichen Begriff aber entspricht die Architektur auf dieser Stufe, weil sie an und für sich das Geistige zu seinem gemäßen Dasein zu bringen nicht imstande ist und deshalb nur das Äußerliche und Geistlose zum Widerschein des Geistigen umzubilden vermag.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 303
+  Was eine Mauer mit großem Aufwände zustande bringt, dasselbe tun wenige Säulen, und es ist eine große Schönheit der klassischen Architektur, nicht mehr Säulen hinzustellen, als in der Tat zum Tragen einer Balkenlast und dessen, was auf ihr ruht, nötig sind.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 299
+  In classical architecture a progress is visible in columns from heaviness, simplicity, and solidity to slenderness and decoration; so too something similar occurs in the pillar which, rising in greater slenderness, is less and less susceptible of fulfilling the purpose of support and floats freely upwards, though it closes at the top.
+    — Aesthetics (tr. Knox)
+  In classical architecture the basic form was provided by columns or stanchions with superimposed beams, so that the chief thing was rectangularity and therefore support.
+    — Aesthetics (tr. Knox)

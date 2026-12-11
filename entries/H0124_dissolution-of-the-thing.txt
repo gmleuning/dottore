@@ -13,7 +13,7 @@ N:
   rotting
   devastation, perdition; eboulement [Fr.], smash, havoc, delabrement [Fr.]; prostration; desolation, bouleversement [Fr.], wrack, shipwreck, cataclysm; washout
   extinction, annihilation; destruction of life &c H0713; knock-down blow; doom, crack of doom
-  destroying &c v.; demolition, demolishment; overthrow, subversion, suppression; abolition &c (abrogation) H0797; biblioclasm†; sacrifice; ravage, razzia; inactivation; incendiarism; revolution &c H0082; extirpation &c (extraction) H0238; beginning of the end, commencement de la fin [Fr.], road to ruin; dilapidation &c (deterioration) H0803; sabotage
+  destroying &c v.; demolition, demolishment; overthrow, subversion, suppression; abolition &c (abrogation) H0799; biblioclasm†; sacrifice; ravage, razzia; inactivation; incendiarism; revolution &c H0082; extirpation &c (extraction) H0238; beginning of the end, commencement de la fin [Fr.], road to ruin; dilapidation &c (deterioration) H0805; sabotage
 
 V:
   dissolve, decompose, disintegrate, break down, break up, fall apart, come apart, come to pieces, crumble, unravel &c H0238, dismantle, take apart, disassemble, resolve, analyse
@@ -23,7 +23,7 @@ V:
   take to pieces, pull to pieces, dismember, dislimb†, divellicate†, disbranch†, strow†, set abroach†
   corrode, erode, wear away, sap, undermine
   be destroyed &c; fall to the ground; tumble, topple; go to the dogs, go to the wall, go to smash [Slang], go to shivers, go to wreck, go to pot, go to wrack and ruin; go by the board, go all to smash; be all over, be all up, be all with; totter to its fall
-  destroy; do away with, make away with; nullify; annul &c H0797; demolish; tear up; overturn, overwhelm; upset, subvert, put an end to; seal the doom of, do in, do for, dish [Slang], undo; cut up; cut down, pull down, mow down, blow down, beat down; suppress, quash, put down, do a job on; cut short, take off, blot out; dispel, dissipate; consume
+  destroy; do away with, make away with; nullify; annul &c H0799; demolish; tear up; overturn, overwhelm; upset, subvert, put an end to; seal the doom of, do in, do for, dish [Slang], undo; cut up; cut down, pull down, mow down, blow down, beat down; suppress, quash, put down, do a job on; cut short, take off, blot out; dispel, dissipate; consume
   quell, squash, squelch, crumple up, shatter, shiver; batter to pieces, tear to pieces, crush to pieces, cut to pieces, shake to pieces, pick to pieces; laniate†; nip; tear to rags, tear to tatters; crush to atoms, knock to atoms; strike out; throw over, knock down over; fell, sink, swamp, scuttle, engulf, ingulf†, submerge; lay in ashes, lay in ruins; sweep away, erase, wipe out, expunge, raze; level with the dust, level with the ground; atomize, vaporize
   deal destruction, desolate, devastate, lay waste, gut; disorganize; dismantle &c (render useless) H0206; devour, swallow up, mine, blast, bomb, blow to smithereens, drop the big one, confound; exterminate, extinguish, quench, annihilate; snuff out, put out, stamp out, trample out; lay in the dust, trample in the dust; prostrate; tread under foot; crush under foot, trample under foot; lay the ax to the root of; make short work of, make clean sweep of, make mincemeat of; cut up root and branch, chop into pieces, cut into ribbons; fling to the winds, scatter to the winds; throw overboard; strike at the root of, sap the foundations of, spring a mine, blow up, ravage with fire and sword; cast to the dogs; eradicate &c H0238
 
@@ -60,11 +60,11 @@ Citations:
   The stuffs circulate unchecked in or out of “this” thing, and the thing itself is absolute porosity without measure or form of its own.
     — The Science of Logic, Concrete existence › Dissolution of the thing (tr. di Giovanni)
     DE: Die Stoffe zirkulieren aus diesem Dinge unaufgehalten hinaus oder herein; es selbst ist die absolute Porosität ohne eigenes Maß oder Form.
-    — Wissenschaft der Logik II, Werke 6, S. 143
+    — Wissenschaft der Logik II, Werke 6, S. 142
   The one matter is not what the other is according to the determinateness of its content as contrasted to that of an other; and the one is not to the extent that the other is, in accordance with their self-subsistence.
     — The Science of Logic, Concrete existence › Dissolution of the thing (tr. di Giovanni)
     DE: Die eine Materie ist nicht, was die andere ist, nach der Bestimmtheit ihres Inhalts gegeneinander; und die eine ist nicht, insofern die andere ist, nach ihrer Selbständigkeit.
-    — Wissenschaft der Logik II, Werke 6, S. 144
+    — Wissenschaft der Logik II, Werke 6, S. 143
   The former is the dissolution of the self-sufficiency of the thing, or, the passivity that is being for an other, whereas the latter, however, is being for itself.
     — The Phenomenology of Spirit ¶135 (tr. Pinkard)
     DE: … worin ihre Selbständigkeit vertilgt ist, zu sein. Jenes ist die Auflösung der Selbständigkeit des Dinges oder die Passivität, die ein Sein für ein Anderes ist, dies aber das Fürsichsein.

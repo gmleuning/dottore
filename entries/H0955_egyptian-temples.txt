@@ -1,0 +1,44 @@
+# 955 Egyptian Temples
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › i. Symbolic Architecture › 2. Sculptural Architecture
+G: Ägyptische Tempel
+Gloss: The temple precincts of Egypt, with their avenues, courts and colonnades.
+HGloss: The Egyptian temples, avenues of sphinxes, a labyrinth of courts and halls.
+
+N:
+  Egyptian temples; Karnak, Luxor, avenue of sphinxes, pylon, hypostyle hall, propylaea, colonnade, labyrinth
+  temple complex, temple precinct, sacred precinct, propylon, forecourt, Thebes, forest of columns
+
+V:
+  build, enclose, process
+  wall, align, range, lead on
+
+Adj:
+  Egyptian, hypostyle, colossal, monumental, labyrinthine, labyrinthic†, labyrinthian
+  huge, immense, enormous, vast, stupendous, gigantic
+  Theban, pyloned, roofless
+
+Adv:
+  between rows of sphinxes
+  in rows, in avenues, court after court
+
+F:
+  Greek: dromos
+
+Phr:
+  an avenue of sphinxes
+  temple of Karnak
+
+# ---- Hegel ----
+Def: Egyptian temple precincts are huge open constructions, without roofs, of gates, partitions, porticos and forests of columns, which astonish by colossal mass and variety. They do not house a god or a congregation but are symbols of universal meanings, even substitutes for books through their hieroglyphs: long avenues of sphinxes, pylons and courts end in a small shrine. Building was itself a cult uniting king and people.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture › Architectural Works wavering between Architecture and Sculpture › Egyptian Temples
+Citations:
+  It consists in the fact that they are open constructions, without roofing, gates, or passages between partitions, especially between porticos and whole forests of columns.
+    — Aesthetics, Architectural Works wavering between Architecture and Sculpture › Egyptian Temples (tr. Knox)
+    DE: … darin, daß es offene Konstruktionen sind, ohne Bedachung, Tore, Gänge zwischen Wandungen, vornehmlich zwischen Säulenhallen und ganzen "Wäldern von Säulen, "Werke vom größten Umfange und innerer Vielseitigkeit …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 283
+  For this reason this building and constructing is seen to be an end in itself, as itself a cult in which King and people are united.
+    — Aesthetics, Architectural Works wavering between Architecture and Sculpture › Egyptian Temples (tr. Knox)
+    DE: Dadurch zeigt sich dies Bauen und Schaffen als Zweck für sich, als selber ein Kultus, zu welchem sich Volk und König vereinen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 285

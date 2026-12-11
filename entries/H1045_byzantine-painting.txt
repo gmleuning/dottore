@@ -1,0 +1,39 @@
+# 1045 Byzantine Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 3. Historical Development of Painting
+G: Byzantinische Malerei
+Gloss: The painting of the Eastern Christian empire; icon painting.
+HGloss: Byzantine painting, traditional, rigid, without life.
+
+N:
+  Byzantine painting; icon, icon painting, mosaic, gold ground, Ravenna, hieratic style, iconostasis, the Pantocrator
+  the Byzantine school, the Byzantine style, the Greek manner, sacred image, holy image, panel, tempera, the Theotokos, nimbus, halo, stiffness, rigidity, frontality, the fixed type, tradition, miniature, illumination
+
+V:
+  gild, iconize, venerate
+  stylize, typify, copy, repeat, hallow, enshrine, tessellate
+
+Adj:
+  Byzantine, iconic, hieratic, gilded, mosaic
+  East Roman, Greek, Orthodox, stiff, rigid, frontal, formal, stylized, conventional, traditional, lifeless, sacred
+
+Adv:
+  on gold ground
+  hieratically, stiffly, rigidly, by tradition, frontally
+
+F:
+  Greek: eikōn
+
+Phr:
+  the Christ Pantocrator
+  fixed by tradition
+
+# ---- Hegel ----
+Def: Byzantine painting kept the practice of the Greeks, and with it a good technique in postures and drapery, but wholly abandoned nature and life: traditional facial expression, typical and stiff figures, architectural arrangement, no landscape, little modelling or perspective. Tied to settled types, painting and mosaic often sank into mere craft, though similar work spread to Italy and stirred an urge beyond it.
+Texts:
+  Aesthetics
+    Painting › Historical Development of Painting › Byzantine Painting
+Citations:
+  On the other hand, this art entirely forsook nature and life; in facial expressions it remained traditional, in figures and modes of expression typical and stiff
+    — Aesthetics, Historical Development of Painting › Byzantine Painting (tr. Knox)
+  The art of painting and mosaic often sank into a mere craft and therefore became more lifeless and spiritless
+    — Aesthetics, Historical Development of Painting › Byzantine Painting (tr. Knox)

@@ -12,7 +12,7 @@ N:
 V:
   deny, negate, gainsay, contradict, refute, rebut &c H0670, disavow, disclaim, repudiate &c H0679, reject, say no &c H0662, demur
   contravene, controvert, give denial to, shake the head
-  disown, disaffirm, recant &c H0679, revoke &c H0797
+  disown, disaffirm, recant &c H0679, revoke &c H0799
   dissent, disagree, refuse assent
   confute†, disprove
   refuse &c H0689
@@ -45,7 +45,7 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment › The judgment of existence › The negative judgment
   Nuremberg and Heidelberg Writings
-    Werke 4, S. 145
+    Werke 4, S. 144–145
 Citations:
   It is because of this purely logical content that the positive judgment is not true but has its truth in the negative judgment.
     — The Science of Logic, The judgment of existence › The negative judgment (tr. di Giovanni)
@@ -54,7 +54,7 @@ Citations:
   The positive judgment first attains its truth in the negative judgment
     — The Science of Logic, The judgment of existence › The negative judgment (tr. di Giovanni)
   Durch diese Negation der Bestimmtheit wird die ganze Sphäre des Prädikats und die positive Beziehung, welche im vorhergehenden negativen Urteil noch statthatte, aufgehoben; unendliches Urteil.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 145
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 144–145
   The negative judgment is again, in and for itself, already the second negation or the negation of negation, and this, what it is in and for itself, is to be posited.
     — The Science of Logic (tr. di Giovanni)
     DE: Vielmehr ist schon das negative Urteil an und für sich die zweite oder Negation der Negation, und dies, was es an und für sich ist, ist zu setzen.

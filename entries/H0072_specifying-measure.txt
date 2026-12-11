@@ -5,7 +5,7 @@ Gloss: Measure that applies its own standard to something else, fixing the amoun
 HGloss: Measure as a standard that determines another quantum by itself.
 
 N:
-  specifying measure; standard, rule &c H0775, norm, criterion, gauge, yardstick, benchmark, touchstone, canon, model; regulation, calibration, standardization, normalization; specification, spec, tolerance
+  specifying measure; standard, rule &c H0777, norm, criterion, gauge, yardstick, benchmark, touchstone, canon, model; regulation, calibration, standardization, normalization; specification, spec, tolerance
   measure
   regularity, formula
   pattern
@@ -45,4 +45,4 @@ Citations:
   Its measure reacts against it, behaves towards the aggregate as an intensive measure and assimilates it in a way typically its own; it alters the externally imposed alteration, makes something else out of this quantum and demonstrates through this specifying function that in this externality it is for-itself.
     — The Science of Logic, Specific quantity › Specifying measure (tr. di Giovanni)
     DE: Sein Maß reagiert dagegen, verhält sich als ein Intensives gegen die Menge und nimmt sie auf eine eigentümliche Weise auf; es verändert die äußerlich gesetzte Veränderung, macht aus diesem Quantum ein Anderes und zeigt sich durch diese Spezifikation als Fürsichsein in dieser Äußerlichkeit.
-    — Wissenschaft der Logik I, Werke 5, S. 399
+    — Wissenschaft der Logik I, Werke 5, S. 399–400

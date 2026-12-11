@@ -1,0 +1,97 @@
+# 1195 Philosophy
+# Spirit › 3. Absolute Spirit
+G: Philosophie
+Gloss: The mind's knowledge of the highest truth in the form of rigorous thought; the system that comprehends the whole.
+HGloss: Absolute spirit in the form of the concept, the thinking cognition of the content of art and religion; the unity of both.
+
+N:
+  philosophy; wisdom, speculation, metaphysics, ontology, epistemology, logic, ethics, thought thinking itself
+  intellect, understanding, rationality
+  sapience, depth, profundity
+  system of knowledge, body of knowledge, science, pansophy†, theory, doctrine
+  thought, intellection, reflection, cogitation, meditation
+  love of wisdom, the science of the absolute, the science of truth, the thinking consideration of things, conceptual knowledge, comprehending cognition, its own time apprehended in thoughts, the owl of Minerva, grey in grey, the highest knowledge, first philosophy, world-wisdom†, lore, speculative thought, speculative science, the concept, the idea thinking itself, absolute knowing, the system, the system of science, the encyclopaedia, contemplation, ratiocination, natural philosophy, moral philosophy, dialectic, aesthetics
+  philosopher, sage, thinker, metaphysician, lover of wisdom, wise man, savant, philosophe
+  philosophizing
+
+V:
+  philosophize, speculate, reason, reflect, think, contemplate
+  cogitate, consider, meditate, ponder
+  comprehend, conceive, grasp, apprehend in thought, think through, theorize, ratiocinate, excogitate, deliberate, muse, ruminate, inquire, investigate, systematize, conceptualize, wonder, know, metaphysicize
+
+Adj:
+  philosophical, speculative, metaphysical, theoretical, contemplative, sapiential
+  thinking, thoughtful, meditative, reflective
+  philosophic, wise, sapient, sagacious, profound, deep, rational, reasoned, rigorous, systematic, scientific, conceptual, comprehending, dialectical, ratiocinative, cogitative, noetic, intellectual, abstract, erudite, learned
+
+Adv:
+  philosophically, speculatively
+  wisely, sagely, profoundly, rationally, rigorously, systematically, conceptually, theoretically, reflectively, thoughtfully, metaphysically, in thought, in the concept
+
+F:
+  German: Weltweisheit [archaic, worldly wisdom], Wissenschaft, begreifendes Denken, Weltanschauung
+  Latin: sapientia, amor sapientiae, scientia, philosophia prima, sapere aude
+  Greek: philosophia [love of wisdom], sophia, theōria, epistēmē, noēsis
+  Arabic: falsafa [philosophy], ḥikma [wisdom]
+  Sanskrit: darśana [viewpoint, philosophy], ānvīkṣikī [inquiry]
+  Korean: cheolhak [philosophy]
+
+Phr:
+  the owl of Minerva spreads its wings only with the falling of the dusk [Hegel]
+  philosophy is its own time comprehended in thought [Hegel]
+  to recognize reason as the rose in the cross of the present [Hegel]
+  Hic Rhodus, hic salta [Lat.]
+  here is the rose, dance here [Hegel]
+  wonder is the beginning of philosophy [Plato]
+  the love of wisdom
+
+# ---- Hegel ----
+Def: Philosophy is the unity of art and religion: the intuition of art and the representing totality of religion are held together, gathered into simple spiritual intuition and raised to self-conscious thinking. It is the concept of art and religion thinkingly known, in which the diversity of the content is cognized as necessary and this necessity as free. It shares its content with religion and differs from it in the form of thought.
+Texts:
+  The Philosophy of Mind
+    §389
+    §562
+    §§572–577
+  Aesthetics
+    Werke 13, S. 143–144
+  Lectures on the History of Philosophy
+    Werke 20, S. 64
+  The Encyclopaedia Logic
+    §61
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 187
+  Berlin Writings
+    Werke 11, S. 355
+  The Phenomenology of Spirit
+    ¶67
+Citations:
+  This knowledge is thus the thinkingly cognized concept of art and religion, in which the diversity in the content is cognized as necessary, and this necessity is cognized as free.
+    — Encyclopedia §572 (tr. Wallace and Miller, rev. Inwood)
+    DE: Dies Wissen ist damit der denkend erkannte Begriff der Kunst und Religion, in welchem das in dem Inhalte Verschiedene als notwendig und dies Notwendige als frei erkannt ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §572, Werke 10, S. 378
+  Only on the basis of this cognition of the forms can the genuine conviction that was in question be won, that the content of philosophy and of religion is the same
+    — Encyclopedia §573, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Nur auf dem Grund dieser Erkenntnis der Formen läßt sich die wahrhafte Überzeugung, um die es sich handelte, gewinnen, daß der Inhalt der Philosophie und der Religion derselbe ist …
+    — Enzyklopädie III: Die Philosophie des Geistes, §573 Anmerkung, Werke 10, S. 379
+  In this way the two sides, art and religion, are united in philosophy: the objectivity of art, which here has indeed lost its external sensuousness but therefore has exchanged it for the highest form of the objective, the form of thought, and the subjectivity of religion which has been purified into the subjectivity of thinking.
+    — Aesthetics (tr. Knox)
+    DE: In solcher Weise sind in der Philosophie die beiden Seiten der Kunst und Religion vereinigt: die Objektivität der Kunst, welche hier zwar die äußere Sinnlichkeit verloren, aber deshalb mit der höchsten Form des Objektiven, mit der Form des Gedankens vertauscht hat, und die Subjektivität der Religion, welche zur Subjektivität des Denkens gereinigt ist.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 143–144
+  Thinking separates itself from theology, j ust as in Greek culture too it separated itself from the mythology of the folk religion and only at the end, in the Alexandrian philosophy, did it again seek out this form for thinking and reconcile the mythological representations with it. 2 Here too, therefore, we leave behind the unity of theology with philosophy.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Das Denken ist damit freier, und so verlassen wir jetzt seine Einheit mit der Theologie; es trennt sich von derselben, wie es auch bei den Griechen sich separiert hat von der Mythologie, der Volksreligion und erst am Ende, zur Zeit der Alexandriner, diese Formen wieder aufgesucht und die mythologischen Vorstellungen erfüllt hat mit der Form des Gedankens.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 64
+  Philosophy [is] the highest flowering; it [is] the concept of spirit's entire shape, the consciousness and the spiritual essence of the entire condition, the spirit of the age as it thinks itself, spirit as present.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Philosophy is spirit's innermost self-its own proper foundation, the authentic being that comes to consciousness in philosophy, indeed in the purest and most universal way, namely, in the form of thought.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Philosophie ist ebenso denkende Vernunft, nur daß bei ihr dies Tun, welches Religion ist, in der Form des Denkens erscheint, während die Religion, als sozusagen unbefangen denkende Vernunft, in der Weise der Vorstellung stehenbleibt.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 187
+  Das eine, was die Philosophie, und zwar als Wissenschaft, zu leisten hat, ist, die Form des Denkens aufzusuchen und in dieser den Gehalt der Wahrheit zu erkennen; aber die Wahrheit ist auch für sich in dem frommen Glauben des Christentums längst in seiner eigenen Gestalt vorhanden, und dieser macht in seiner göttlichen Zuversicht die Forderung an die Ergebnisse des Denkens, daß »sie sich mit ihm übereinstimmend zeigen«.
+    — Berliner Schriften, Werke 11, S. 355
+  Philosophy I has as its object the thinking of what exists, the comprehension of it in the form of thought.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Philosophy is quite often held to be a kind of formal knowledge, devoid of all content, but what is severely lacking in such a view is the insight that according to the content of any kind of knowledge and science, what counts as truth can only deserve the name of truth when philosophy has had a hand in its production.
+    — The Phenomenology of Spirit ¶67 (tr. Pinkard)
+    DE: Sie wird häufig für ein formelles inhaltleeres Wissen gehalten, und es fehlt sehr an der Einsicht, daß, was auch dem Inhalte nach in irgendeiner Kenntnis und Wissenschaft Wahrheit ist, diesen Namen allein dann verdienen kann, wenn es von der Philosophie erzeugt worden; daß die anderen Wissenschaften, sie mögen es mit Räsonieren ohne die Philosophie versuchen, soviel sie wollen, ohne sie nicht Leben, Geist, Wahrheit in ihnen zu haben vermögen.
+    — Phänomenologie des Geistes, Werke 3, S. 63

@@ -1,0 +1,49 @@
+# 1038 Romantic Subject-Matter
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 2. Particular Characteristics of Painting
+G: Romantischer Inhalt
+Gloss: The content proper to painting as an art of the inner life.
+HGloss: The romantic content of painting, the religious love of the Madonna, and the everyday life of the world.
+
+N:
+  romantic subject-matter; religious subjects, the Madonna and Child, the Passion, saints, landscape, genre, everyday life, portrait, history painting
+  the content of painting, the inner life as subject, inwardness, depth of feeling, the soul, religious love, maternal love, the Holy Family, the Nativity, the Crucifixion, the martyrs, the Magdalene, devotion, bliss, repentance, the human heart, nature, still life, particularity
+  bambocciata
+
+V:
+  depict, portray, choose
+  represent, delineate
+  express, render, picture, paint, show, treat
+
+Adj:
+  religious, devotional, domestic, intimate
+  romantic, inward, soulful, heartfelt, spiritual, Christian, sacred, human, everyday, particular, subjective
+
+Adv:
+  devotionally
+  inwardly, soulfully, lovingly, from the heart
+
+F:
+  Korean: pungsokhwa [genre painting]
+  Italian: veduta [view painting]
+  Spanish: costumbrismo, bodegón [still life]
+
+Phr:
+  the Madonna and Child
+  scenes of everyday life
+
+# ---- Hegel ----
+Def: The romantic subject matter of painting is the concentration of spirit in itself, the full range of deep feeling expressed in the external, which sculpture must renounce and music cannot show. Its centre is religious love without desire, reconciled and blessed, above all the Madonna's love for her child, and it reaches to deep oneness with everyday surroundings and the joy of independent existence.
+Texts:
+  Aesthetics
+    Painting › Particular Characteristics of Painting › The Romantic Subject-matter
+Citations:
+  Whereas painting can link both sides together; in the external itself it can express the full range of deep feeling
+    — Aesthetics, Particular Characteristics of Painting › The Romantic Subject-matter (tr. Knox)
+  Here we may specify the Holy Family, and above all the Madonna’s love for her child, as the absolutely suitable ideal subject for this sphere.
+    — Aesthetics, Particular Characteristics of Painting › The Romantic Subject-matter (tr. Knox)
+    DE: Hiernach können wir die Heilige Familie und vornehmlich die Liebe der Madonna zum Kinde als den schlechthin gemäßen idealen Inhalt dieses Kreises bezeichnen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 45
+  [I]t is a deep sense of oneness with what is immediately present, with our everyday surroundings, with the commonest and tiniest details, that becomes the subjectmatter of painting.
+    — Aesthetics, Particular Characteristics of Painting › The Romantic Subject-matter (tr. Knox)
+    DE: Auf unserer Stufe nun ist es die Innigkeit im unmittelbar Gegenwärtigen selbst, in den alltäglichen Umgebungen, in dem Gewöhnlichsten und Kleinsten, was zum Inhalte wird. …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 60

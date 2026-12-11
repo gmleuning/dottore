@@ -1,0 +1,47 @@
+# 826 Greece in History (the Persian Wars to the Macedonian Empire)
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State › c. World History › ii. Greek World (Beautiful Ethical Life)
+G: Griechenland in der Geschichte
+Gloss: The course of Greek history.
+HGloss: Greece in history: the Persian wars, the rivalry of Athens and Sparta, and the Macedonian empire.
+
+N:
+  Greece in history; the Persian Wars, Marathon, Thermopylae, Salamis, the Peloponnesian War, Athens and Sparta, decline of the polis, Socrates, the Macedonian Empire, Philip, Alexander the Great, Hellenism
+  Greek history, the history of Greece, the Trojan War, Pericles, Alexander, the fall of Greece
+
+V:
+  defeat, conquer, decline, spread, Hellenize
+  arise, flourish, war, fall
+
+Adj:
+  Hellenistic, Macedonian, Peloponnesian, Athenian, Spartan
+  historical, Hellenic, Periclean
+
+Adv:
+  from Marathon to Alexander
+  in Greek history, from Troy to Alexander
+
+F:
+  Arabic: Iskandar [Alexander]
+  Persian: Sikandar
+
+Phr:
+  go tell the Spartans [Simonides]
+  molōn labe [Gr.] [come and take them] [Leonidas, attrib.]
+  at Marathon
+
+# ---- Hegel ----
+Def: The period in which Greece enters world history by its contact with the Persians and shows itself at its most glorious, free individuality in small states withstanding the united power of Oriental despotism. There follow the antagonism of Athens and Sparta, the Peloponnesian war, and the Macedonian empire, in which Alexander leads Greece into Asia and spreads its culture over the East.
+Texts:
+  The Philosophy of History
+    The Greek World › The Wars with the Persians
+Citations:
+  In the case before us, the interest of the World's History hung trembling in the balance. Oriental despotism—a world united under one lord and sovereign—on the one side, and separate states— insignificant in extent and resources, but animated by free individuality—on the other side, stood front to front in array of battle.
+    — The Philosophy of History, The Greek World › The Wars with the Persians (tr. Sibree)
+    DE: Das Interesse der Weltgeschichte hat hier auf der Waagschale gelegen. Es standen gegeneinander der orientalische Despotismus, also eine unter einem Herrn vereinigte Welt, und auf der andern Seite geteilte und an Umfang und Mitteln geringe Staaten, welche aber von freier Individualität belebt waren.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 315
+  It was Alexander's aim to avenge Greece for all that Asia had inflicted upon it for so many years, and to fight out at last the ancient feud and contest between the East and the West.
+    — The Philosophy of History, The Greek World › The Wars with the Persians (tr. Sibree)
+    DE: Alexanders Zweck war es, Griechenland für alles, was ihm von Asien seit langer Zeit angetan worden war, zu rächen und den alten Zwiespalt und Kampf zwischen dem Osten und Westen endlich auszukämpfen.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 332
+  Die dritte Periode der griechischen Geschichte enthält aber weiter noch die Berührung mit dem Volke, welches nach den Griechen das welthistorische sein sollte, und der Haupttitel dieser Berührung war wie früher die Befreiung Griechenlands.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 337–338

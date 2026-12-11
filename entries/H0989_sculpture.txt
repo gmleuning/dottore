@@ -1,0 +1,91 @@
+# 989 Sculpture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts
+G: Skulptur
+Gloss: The art of shaping mind in bodily form in three dimensions.
+HGloss: The art that shapes spirit in its own bodily form, in three dimensions; the art of the classical ideal.
+
+N:
+  sculpture; statuary, carving, plastic art, glyptic art, modelling, casting, the chisel, the statue
+  statue, cast &c H0101, glyptotheca†
+  figure, figurine, bust, statuette, mammet
+  marble, bronze, papier-mache, ceramic ware, pottery, porcelain, china, earthenware, cloisonne, enamel, faience, Laocoon, satsuma
+  high relief, low relief, relief, bassorilievo†, altorilievo†, mezzorilievo†, intaglio, anaglyph, medal, medallion, cameo, mezzorilevo†
+  image
+  the sculptor's art, stonecutting, glyptics, plastics
+  inscription, lettering, epigraphy
+
+V:
+  sculpt, sculpture, carve, chisel, model, cast, hew, mould
+  cut, mold
+  rough hew, rough cast, block out, hammer out
+  engrave &c H1032
+  inscribe, incise
+
+Adj:
+  sculptural, sculptured, sculpturesque, statuesque, plastic, glyptic
+  anaglyptic†, ceroplastic†, ceramic, parian, xanthian†
+  three-dimensional
+  inscribed, engraved, incised
+
+Adv:
+  sculpturally, in the round
+  plastically
+
+F:
+  German: Bildhauerei
+  Latin: sculptura
+  French: bas relief
+  Spanish: terra cotta
+  Italian: terribilità [awesome power] [Michelangelo]
+
+Phr:
+  I saw the angel in the marble and carved until I set him free [attrib. Michelangelo]
+  carved in stone
+  the art of the body
+
+# ---- Hegel ----
+Def: Sculpture is the art in which spirit itself enters as content, withdrawing from the inorganic matter that architecture could only make reflect it. Spirit here grasps itself by expressing itself in bodily form and shapes spiritual individuality in solid matter, stone, wood, metal or clay, in all three spatial dimensions, in the shape appropriate to spirit, which is its own body.
+Texts:
+  Aesthetics
+    Sculpture
+Citations:
+  It is along this road of spirit’s return into itself out of matter and mass that we encounter sculpture.
+    — Aesthetics, Sculpture (tr. Knox)
+    DE: Auf diesem "Wege der Rückkehr des Geistes in sich aus dem Massenhaften und Materiellen ist es, daß wir der Skulptur begegnen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 351
+  [B]ut the shape appropriate to spirit is, as we have seen, its own body through which sculpture actualizes the spirit in all the spatial dimensions.
+    — Aesthetics, Sculpture (tr. Knox)
+    DE: … als sie das Sinnliche als solches, das Materielle seiner materiellen räumlichen Form nach gestaltet; sie unterscheidet sich jedoch ebensosehr von der Architektur dadurch …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 352
+  Just as the material of sculpture is too poor to make possible the portrayal of the richer phenomena which it is painting’s business to call to life, so now harmonious sounds and expression in melody cannot give full reality to the poet’s imaginative creations.
+    — Aesthetics (tr. Knox)
+    DE: Wie das Material der Skulptur zu arm ist, um die volleren Erscheinungen, welche die Malerei ins Leben zu rufen die Aufgabe hat, in sich darstellen zu können, so sind jetzt auch die Tonverhältnisse und der melodische Ausdruck nicht mehr imstande, die dichterischen Phantasiegebilde vollständig zu realisieren.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 227
+  In classical sculpture it was objective, substantial, and human individuality that was central, and the human form as such was given such a lofty position that it was maintained abstractly as pure beauty of form and reserved for representing the Divine.
+    — Aesthetics (tr. Knox)
+    DE: In der klassischen Skulptur war es die objektive substantielle Individualität als menschliche, welche den Mittelpunkt abgab und die menschliche Gestalt als solche so hoch stellte, daß sie dieselbe abstrakt als bloße Schönheit der Gestalt festhielt und für das Göttliche aufbewahrte.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 460–461
+  Sculpture has as its aim the entirety of the external form over which it must disperse the soul, and it must present it in this variety, and therefore it is not allowed to bring back this variety to one simple soulful point and the momentary glance of the eye.
+    — Aesthetics (tr. Knox)
+    DE: Die Skulptur hat die Totalität der äußerlichen Gestalt zum Zweck, in welche sie die Seele auseinanderschlagen und sie durch diese Mannigfaltigkeit darstellen muß, so daß ihr die Zurückführung auf den einen einfachen Seelenpunkt und die Augenblicklichkeit des Blicks nicht erlaubt ist.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 389–390
+  For sculpture is always concerned solely with the abstraction of form and must therefore on the one hand abandon what is strictly natural in the body, i.e. what hints at merely natural functions, while on the other hand it may not proceed to particularize the most external details; for example, the treatment and presentation of hair must be confined to the more general element in the forms.
+    — Aesthetics (tr. Knox)
+    DE: Denn die Skulptur hat es immer nur mit der Abstraktion der Form zu tun und muß deshalb einerseits das vom Leiblichen fortlassen, was das eigentlich Natürliche darin ist, d. h. was auf die bloßen Naturfunktionen hindeutet; andererseits darf sie nicht zu der äußersten Partikularisation fortgehen, sondern, wie z. B. beim Haar, nur das Allgemeinere der Formen auffassen und darstellen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 383
+  In sculpture and architecture the shapes are made visible by light from without.
+    — Aesthetics (tr. Knox)
+    DE: In der Skulptur und Baukunst werden die Gestalten durch das äußerliche Licht sichtbar.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 260
+  The beautiful mean between these extremes of architecture and poetry is occupied by sculpture, painting, and music, because each of these arts works the spiritual content entirely into a natural medium and makes it intelligible alike to sense and spirit.
+    — Aesthetics (tr. Knox)
+    DE: Die schöne Mitte zwischen diesen Extremen der Baukunst und Poesie halten die Skulptur, Malerei und Musik, indem jede dieser Künste den geistigen Gehalt noch ganz in ein natürliches Element hineinarbeitet und gleichmäßig den Sinnen wie dem Geiste erfaßbar macht.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 235
+  The ideal figures of the gods in sculpture do pass over into one another, as has been noticed already, but although they are not without the content and range of original and immediate individuality, this individuality does still remain the essential form of their sculptural portrayal.
+    — Aesthetics (tr. Knox)
+    DE: Schon die Götterideale der Skulptur gehen, wie bemerkt worden, ineinander über; indem sie aber dem Inhalt und dem Kreise der ersten, unmittelbaren Individualität nicht entnommen sind, so bleibt diese Individualität dennoch die wesentliche Form der Darstellung.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 44
+  Architecture and sculpture do display national differences, and sculpture especially makes us aware of a more detailed individuality of schools and single masters.
+    — Aesthetics (tr. Knox)
+    DE: Die Baukunst und Skulptur zeigt zwar auch nationale Unterschiede, und besonders in der Skulptur läßt sich bereits eine nähere Individualität von Schulen und einzelnen Meistern erkennen; in der Malerei aber dehnt sich diese Verschiedenheit und Subjektivität der Darstellungsweise ganz ebenso ins Weite und Unberechenbare aus, als die Gegenstände, welche sie ergreifen darf, nicht im voraus können begrenzt werden.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 37

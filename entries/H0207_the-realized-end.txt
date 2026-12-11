@@ -27,7 +27,7 @@ V:
   fail, be unsuccessful, not succeed, make vain efforts, do in vain, labor in vain, toil in vain, flunk, lose one's labor, take nothing by one's motion, bring to naught, make nothing of, wash a blackamoor white &c H0142, roll the stones of Sisyphus &c H0206, do by halves, lose ground &c H0238, fall short of &c H0026
   miss, miss one's aim, miss the mark, miss one's footing, miss stays, make a slip
   blunder &c H0214, make a mess of, make a botch of, bitch it†, miscarry, abort, go up like a rocket and come down like the stick, come down in flames, get shot down, reckon without one's host, get the wrong pig by the tail, get the wrong sow by the ear, )mismanage) 699
-  limp, halt, hobble, titubate, tumble, lose one's balance, fall between two stools, flounder, falter, stick in the mud, run aground, split upon a rock, beat one's head against a stone wall, run one's head against a stone wall, knock one's head against a stone wall, dash one's head against a stone wall, break one's back, break down, sink, drown, founder, have the ground cut from under one, get into trouble, get into a mess, get into a scrape, come to grief &c H0725, go to the wall, go to the dogs, go to pot, lick the dust, bite the dust, be defeated, have the worst of it, lose the day, come off second best, lose, fall a prey to, succumb &c H0790, not have a leg to stand on
+  limp, halt, hobble, titubate, tumble, lose one's balance, fall between two stools, flounder, falter, stick in the mud, run aground, split upon a rock, beat one's head against a stone wall, run one's head against a stone wall, knock one's head against a stone wall, dash one's head against a stone wall, break one's back, break down, sink, drown, founder, have the ground cut from under one, get into trouble, get into a mess, get into a scrape, come to grief &c H0725, go to the wall, go to the dogs, go to pot, lick the dust, bite the dust, be defeated, have the worst of it, lose the day, come off second best, lose, fall a prey to, succumb &c H0792, not have a leg to stand on
   come to nothing, end in smoke, flat out, fall to the ground, fall through, fall dead, fall stillborn, fall flat, slip through one's fingers, hang fire, miss fire, flash in the pan, topple down &c H0238, go to wrack and ruin &c H0124
   go amiss, go wrong, go cross, go hard with, go on a wrong tack, go on ill, come off ill, turn out ill, work ill, take a wrong term, take an ugly term, take an ugly turn, take a turn for the worse
   be all over with, be all up with, explode, dash one's hopes &c H0672, defeat the purpose, sow the wind and reap the whirlwind, jump out of the frying pan into the fire, go from the frying pan into the fire
@@ -100,9 +100,9 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › Teleology › The realized purpose
   Lectures on the Philosophy of Religion
-    Werke 17, S. 35
+    Werke 17, S. 35–36
   Aesthetics
-    Werke 13, S. 84
+    Werke 13, S. 87
   The Encyclopaedia Logic
     §212
   The Phenomenology of Spirit
@@ -120,11 +120,11 @@ Citations:
   Thus the universal idea is the purpose-oriented power, and it is the universal power that realizes itself according to purpose; in other words, insofar as there is a purpose, an end for itself, and inorganic nature outside it, this inorganic realm in fact belongs to the purpose-oriented power, so that the existent beings that appear immediately exist only for purpose.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Die allgemeine Idee ist darin die Macht, die nach Zwecken mächtig ist, die allgemeine Macht. Insofern Selbstzweck ist und außer ihm unorganische Natur, so ist diese in der Tat der Macht angehörig, die nach Zwecken mächtig ist, so daß die unmittelbar erscheinenden Existenzen nur für den Zweck existieren.
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 35
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 35–36
   In finite purposiveness, end and means remain external to one another, since the end stands in no inner essential relation to the material of its realization.z In this case the idea of the end is explicitly distinguished from the object in which the end appears as realized.
     — Aesthetics (tr. Knox)
     DE: In der endlichen Zweckmäßigkeit bleiben Zweck und Mittel einander äußerlich, indem der Zweck zum Material seiner Ausführung in keiner wesentlichen inneren Beziehung steht. In diesem Falle unterscheidet sich die Vorstellung des Zwecks für sich von dem Gegenstande, in welchem der Zweck als realisiert erscheint.
-    — Vorlesungen über die Ästhetik I, Werke 13, S. 84
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 87
   Thus in the Realized End what effects the result has just as much come out of itself and passed over into its opposite as it has also returned into itself from its mediating activity · and in its Other-being has found only itself.
     — The Philosophical Propaedeutic (tr. Miller)
   Der ausgeführte Zweck ist auch Mittel, und umgekehrt ist die Wahrheit des Mittels ebenso dies, realer Zweck selbst zu sein, und das erste Aufheben der Objektivität ist schon auch das zweite, - wie sich das zweite zeigte, auch das erste zu enthalten.
@@ -136,4 +136,4 @@ Citations:
   This last, as we remarked, is in the realized purpose again the production of only a means; the subjectivity of the finite concept, by contemptuously rejecting the means, has attained nothing better in its goal.
     — The Science of Logic (tr. di Giovanni)
     DE: Letzteres ist, wie bemerkt worden, wieder im ausgeführten Zwecke die Hervorbringung nur eines Mittels; indem die Subjektivität des endlichen Begriffs das Mittel verächtlich wegwirft, hat sie in ihrem Ziel nichts Besseres erreicht.
-    — Wissenschaft der Logik II, Werke 6, S. 460
+    — Wissenschaft der Logik II, Werke 6, S. 461

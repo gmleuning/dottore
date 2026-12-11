@@ -6,8 +6,8 @@ HGloss: The struggle of pure insight against faith, in which insight misundersta
 
 N:
   the struggle of enlightenment with superstition; superstition &c H0667, credulity, priestcraft, fanaticism, obscurantism, bigotry &c H0679, mumbo jumbo, the infection of insight, silent spread, the idol falls
-  credulousness, cullibility†, gullibility, gross credulity, self delusion, self deception, one's blind side, hyperorthodoxy† &c H1191, misjudgment &c H0669
-  iconoclasm, precisianism†, bibliolatry†, sabbatarianism†, puritanism, anthropomorphism, idolatry &c H1166, dissent &c H0667, Christianism
+  credulousness, cullibility†, gullibility, gross credulity, self delusion, self deception, one's blind side, hyperorthodoxy† &c H1193, misjudgment &c H0669
+  iconoclasm, precisianism†, bibliolatry†, sabbatarianism†, puritanism, anthropomorphism, idolatry &c H1168, dissent &c H0667, Christianism
   intolerance, dogmatism, zealotry
   bias, partiality, infatuation
   the battle of Enlightenment, the war on superstition, the critique of faith, the unmasking of priests, misrepresentation of faith
@@ -19,7 +19,7 @@ V:
 
 Adj:
   superstitious &c H0667, credulous &c H0667, obscurantist, priest-ridden, fanatical, bigoted; critical, polemical, debunking
-  idolatrous &c H1166, visionary &c H0656
+  idolatrous &c H1168, visionary &c H0656
   narrow-minded, illiberal, intolerant, infatuated, narrow-souled, opiniative†
   gullible, easily deceived &c H0710, simple, green, soft, childish, silly, stupid, easily convinced, over-credulous, over confident, over trustful, confiding &c H0667
   unsuspecting, suspectless
@@ -51,7 +51,7 @@ Texts:
   The Phenomenology of Spirit
     ¶¶541–573
   Jena Writings
-    Werke 2, S. 287
+    Werke 2, S. 288
 Citations:
   As they come on the scene confronting each other, all content corresponds to faith, for in its element of motionless thinking, every moment gains stable existence.
     — The Phenomenology of Spirit ¶541 (tr. Pinkard)
@@ -62,4 +62,4 @@ Citations:
     DE: Der Glaube ist in der Tat hiermit dasselbe geworden, was die Aufklärung, nämlich das Bewußtsein der Beziehung des an sich seienden Endlichen auf das prädikatlose …
     — Phänomenologie des Geistes, Werke 3, S. 423
   Der glorreiche Sieg, welchen die aufklärende Vernunft über das, was sie nach dem geringen Maße ihres religiösen Begreifens als Glauben sich entgegengesetzt betrachtete, davongetragen hat, ist beim Lichte besehen kein anderer, als daß weder das Positive, mit dem sie sich zu kämpfen machte, Religion, noch daß sie, die gesiegt hat, Vernunft blieb und die Geburt, welche auf diesen Leichnamen triumphierend als das gemeinschaftliche, beide vereinigende Kind des Friedens schwebt …
-    — Jenaer Schriften, Werke 2, S. 287
+    — Jenaer Schriften, Werke 2, S. 288

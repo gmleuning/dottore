@@ -1,0 +1,46 @@
+# 853 The Determinacy of the Ideal
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal
+G: Die Bestimmtheit des Ideals
+Gloss: The ideal given definite content, in particular figures, characters and actions.
+HGloss: The ideal drawn into particular determinacy, entering into difference, situation and action.
+
+N:
+  the determinacy of the ideal; particularization, specification, the ideal made definite, concreteness
+  description, character
+  determinateness, definiteness, individuation, the determinate ideal, differentiation
+
+V:
+  specify, particularize, concretize
+  individualize, realize, specialize, designate, determine
+  define
+
+Adj:
+  determinate, particular, concrete, definite
+  special, individual, specific, especial
+  clear, unequivocal, categorical, decided
+  exact, precise, well-defined
+
+Adv:
+  concretely
+  determinately, definitely, in particular
+
+Phr:
+  the ideal in particular form
+  given form
+
+# ---- Hegel ----
+Def: The determinacy of the ideal arises because artistic beauty, as idea, cannot stop at its universal concept but must go out into particularity, externality and finitude, and still maintain itself there. This determinacy is considered first as such; then as it develops into difference and its resolution, which is action; and finally in its external setting.
+Texts:
+  Aesthetics
+    The Beauty of Art or the Ideal › The Determinacy of the Ideal
+Citations:
+  But the beauty of art, by being Idea, cannot stop at its purely general Concept; even in virtue of this Concept it has determinacy and particularity in itself and therefore must advance out of itself into actual determinacy.
+    — Aesthetics, The Beauty of Art or the Ideal › The Determinacy of the Ideal (tr. Knox)
+    DE: Indem nun aber das Kunstschöne, insofern es Idee ist, nicht bei seinem bloß allgemeinen Begriffe stehenzubleiben vermag, sondern schon diesem Begriffe nach Bestimmtheit und Besonderheit in sich hat und deshalb auch aus sich heraus in die wirkliche Bestimmtheit hinübertreten muß …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 229–230
+  Consequently, from this point of view, the question arises in what way, despite exit into externality and finitude and therefore the non-Ideal, the Ideal can still maintain itself, and, conversely, in what way finite existence can assume the Ideality of artistic beauty.
+    — Aesthetics, The Beauty of Art or the Ideal › The Determinacy of the Ideal (tr. Knox)
+    DE: … so kommt von dieser Seite her die Frage in Anregung, in welcher Weise - dem Herausgehen in die Äußerlichkeit und Endlichkeit und somit in das Nicht-Ideale zum Trotz - das Ideale sich dennoch zu erhalten sowie umgekehrt das endliche Dasein die Idealität des Kunstschönen in sich aufzunehmen imstande sei.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 230
+  Im Ideal aber soll gerade die besondere Individualität mit dem Substantiellen in trennungslosem Zusammenklange bleiben, und insoweit dem Ideal Freiheit und Selbständigkeit bestimmten Art, in welcher die Willensbestimmungen, die Begriffe des Sittlichen, Gesetzlichen, überhaupt dessen zur Tätigkeit gelangen, was wir im allgemeinen die Gerechtigkeit nennen können.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 235

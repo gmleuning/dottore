@@ -1,0 +1,27 @@
+# 1097 Rhymed Accentual Verse
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › iii. Unification of Verse and Rhyme
+G: Der gereimte akzentuierende Vers
+Gloss: Modern verse that unites accentual rhythm with rhyme.
+HGloss: The rhymed accentual verse of the modern languages, which joins the rhythm of stressed syllables with the echo of rhyme.
+
+N:
+  rhymed accentual verse; iambic pentameter, heroic couplet, tetrameter couplet
+  rhymed iambics, the alexandrine, the stanza, rhymed verse
+
+Adj:
+  accentual-syllabic
+
+# ---- Hegel ----
+Def: Rhymed accentual verse combines rhythm and rhyme to a restricted extent. Word accent alone does not occupy the ear enough, so that sounding syllables are needed as supplement, and against rhyme's strength the metre must offer a counterweight, making the beat prominent, as in German rhymed iambics and trochees; rhyme suits only simple metres, not imitated classical stanzas.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Unification of Rhythmical Versification and Rhyme
+Citations:
+  For the dominant distinction between longs and shorts by the word-accent is not throughout a sufficient material principle; and on the sensuous side it does not occupy the ear to an extent that would make it unnecessary for poetry, where the spiritual side predominates, to have recourse to a supplement in the sounding and resounding of syllables and words.
+    — Aesthetics, Versification › Unification of Rhythmical Versification and Rhyme (tr. Knox)
+    DE: … zu gestatten, aa) Denn die vorwaltende Unterscheidung der Langen und Kürzen durch den Wortakzent ist nicht durchweg ein genugsam materielles Prinzip und beschäftigt das Ohr von der sinnlichen Seite her nicht überall in dem Maße, daß es nicht bei dem Überwiegen der geistigen Seite der Poesie nötig würde, das Klingen und Widerklingen von Silben und Wortern als Ergänzung herbeizurufen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 317
+  But rhyme in general has to be combined only with such metres as, taken in themselves in rhythmically treated modem languages, cannot shape the sensuous element strongly enough, because of their simple alternation of longs and shorts and the firm repetition of similar feet.
+    — Aesthetics, Versification › Unification of Rhythmical Versification and Rhyme (tr. Knox)
+    DE: YV) Wenn sich nun aber der Reim im allgemeinen schon nur mit solchen Versmaßen zu verbinden hat, welche ihrer einfachen Abwechslung der Längen und Kürzen und der steten Wiederkehr gleichartiger Versfüße wegen für sich genommen in den rhythmisch behandelten neueren Sprachen das sinnliche Element nicht stark genug ausgestalten …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 317–318

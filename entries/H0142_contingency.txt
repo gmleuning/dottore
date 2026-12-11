@@ -87,11 +87,12 @@ Phr:
   nam tua res agitur paries dum proximus ardet [Lat.]
 
 # ---- Hegel ----
-Def: Contingency belongs to formal actuality, actuality that is only immediate and unreflected. What is actual is possible, and possibility is actuality reflected into itself, the empty form of self-identity: everything is possible that does not contradict itself, yet every manifold content also contains opposition and so is equally impossible. An actuality that is only possible, that is but could just as well not be, is contingent; it both has a ground and has none.
+Def: Contingency belongs to formal actuality, actuality that is only immediate and unreflected. What is actual is possible, and possibility is actuality reflected into itself, the empty form of self-identity: everything is possible that does not contradict itself, yet every manifold content also contains opposition and so is equally impossible. An actuality that is only possible, that is but could just as well not be, is contingent; it both has a ground and has none. Contingency is not simply shut out by necessity: necessity has its negation, contingency, within it, and this contingency is in the end itself absolute necessity. As a form of the Idea it deserves its due in the world of objects: in nature, on whose surface it has free rein and must be recognized as such, without pretending to find there something that could only be so and not otherwise; and in spirit, where the will contains it as freedom of choice, though only as a sublated moment.
 Texts:
   The Science of Logic
     The Doctrine of Essence › Actuality › Actuality › Contingency
   The Encyclopaedia Logic
+    §145, Addition
     §146
   Lectures on the Philosophy of Religion
     Werke 17, S. 456
@@ -107,11 +108,11 @@ Citations:
   Actuality is formal inasmuch as, as a first actuality, it is only immediate, unreflected actuality, and hence is only in this form determination but not as the totality of form. And so it is nothing more than a being, or concrete existence in general. But because by essence it is not mere concrete existence but is the form-unity of the in-itselfness or inwardness and externality, it immediately contains in-itselfness or possibility. What is actual is possible.
     — The Science of Logic, Actuality › Contingency (tr. di Giovanni)
     DE: … möglichkeit und notwendigkeit i. Die Wirklichkeit ist formell, insofern sie als erste Wirklichkeit nur unmittelbare, unreflektierte Wirklichkeit, somit nur in dieser Formbestimmung, aber nicht als Totalität der Form ist. Sie ist so weiter nichts als ein Sein oder Existenz überhaupt. Aber weil sie wesentlich nicht bloße unmittelbare Existenz, sondern als Formeinheit des Ansichseins oder der Innerlichkeit und der Äußerlichkeit ist, so enthält sie unmittelbar das Ansichsein oder die Möglichkeit. Was wirklich ist, ist möglich.
-    — Wissenschaft der Logik II, Werke 6, S. 203
+    — Wissenschaft der Logik II, Werke 6, S. 202
   In this formal sense of possibility, everything is possible that does not contract itself; the realm of possibility is therefore limitless manifoldness.
     — The Science of Logic, Actuality › Contingency (tr. di Giovanni)
     DE: Im Sinne dieser formellen Möglichkeit ist alles möglich, was sich nicht widerspricht; das Reich der Möglichkeit ist daher die grenzenlose Mannigfaltigkeit.
-    — Wissenschaft der Logik II, Werke 6, S. 204
+    — Wissenschaft der Logik II, Werke 6, S. 203
   More precisely, this externality of actuality implies that contingency (as immediate actuality) is essentially what is identical with itself only as positedness; but this positedness is equally sublated, it is an externality that is there.
     — Encyclopedia §146 (tr. Geraets, Suchting and Harris)
     DE: Jene Äußerlichkeit der Wirklichkeit enthält näher dies, daß die Zufälligkeit als unmittelbare Wirklichkeit das mit sich Identische wesentlich ist nur als Gesetztsein, das aber ebenso aufgehoben, eine daseiende Äußerlichkeit ist.
@@ -121,14 +122,18 @@ Citations:
   But this contingency is rather absolute necessity; it is the essence of those free, inherently necessary actualities.
     — The Science of Logic (tr. di Giovanni)
     DE: Aber diese Zufälligkeit ist vielmehr die absolute Notwendigkeit; sie ist das Wesen jener freien, an sich notwendigen Wirklichkeiten.
-    — Wissenschaft der Logik II, Werke 6, S. 217
+    — Wissenschaft der Logik II, Werke 6, S. 216
   Contingency certainly has its place, too, but only in unessentials.
     — Encyclopedia (tr. Miller)
   Second, because in contingency the actual as well as the possible are a positedness, because they have retained their determination, real actuality now arises, and with it also real possibility and relative necessity.
     — The Science of Logic (tr. di Giovanni)
     DE: Damit nun, daß in der Zufälligkeit das Wirkliche wie das Mögliche das Gesetztsein ist, haben sie die Bestimmung an ihnen erhalten; es wird dadurch zweitens die reale Wirklichkeit, womit ebenso reale Möglichkeit und die relative Notwendigkeit hervorgeht.
-    — Wissenschaft der Logik II, Werke 6, S. 203
+    — Wissenschaft der Logik II, Werke 6, S. 202
   Die Momente der Zufälligkeit sind zunächst Andere gegeneinander, und jedes ist so darin gesetzt als vermittelt mit einem Anderen seiner.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 485
   Aber es ist nicht die Zufälligkeit Cäsars, welche die Republik gestürzt hat, sondern die Notwendigkeit.
     — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 378
+  Although it follows from discussion so far that contingency is only a one-sided moment of actuality, and must therefore not be confused with it, still as a form of the Idea as a whole it does deserve its due in the world of objects. This holds first for nature, on the surface of which contingency has free rein, so to speak. This free play should be recognised as such, without the pretension (sometimes erroneously ascribed to philosophy) of finding something in it that could only be so and not otherwise.
+    — Encyclopedia §145, Addition (tr. Geraets, Suchting and Harris)
+    DE: Ob nun schon die Zufälligkeit, der bisherigen Erörterung zufolge, nur ein einseitiges Moment der Wirklichkeit und deshalb mit dieser selbst nicht zu verwechseln ist, so gebührt derselben doch, als einer Form der Idee überhaupt, auch in der gegenständlichen Welt ihr Recht. Dies gilt zunächst von der Natur, auf deren Oberfläche sozusagen die Zufälligkeit ihr freies Ergehen hat, welches dann auch als solches anzuerkennen ist, …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §145 Zusatz, Werke 8, S. 286

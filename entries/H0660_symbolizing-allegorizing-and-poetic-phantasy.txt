@@ -5,16 +5,16 @@ Gloss: Imagination that creates symbols, allegories and poetry.
 HGloss: Phantasy that symbolizes and allegorizes, and poetic phantasy, which is the source of art.
 
 N:
-  symbolizing, allegorizing, and poetic phantasy; symbolism, allegory &c H0906, metaphor, trope, figure, emblem, parable, simile, allusion &c H0662, imagery, poetic invention, myth-making, mythopoeia
+  symbolizing, allegorizing, and poetic phantasy; symbolism, allegory &c H0908, metaphor, trope, figure, emblem, parable, simile, allusion &c H0662, imagery, poetic invention, myth-making, mythopoeia
   metonymy [Gramm.], synecdoche [Sem.], figurativeness, image, personification
-  type, cipher, device, representation &c H0834, epigraph, motto, posy
+  type, cipher, device, representation &c H0836, epigraph, motto, posy
   similitude
-  implication, suggestion &c H0662, figure of speech &c H0906
+  implication, suggestion &c H0662, figure of speech &c H0908
   symbolization, semiology, semiotics, semeiology†, semeiotics†
   symbolizing imagination, allegorizing fancy, poetic fancy, symbol-making, figuration
 
 V:
-  symbolize, allegorize, figure, emblematize, typify &c H1164, personify, poeticize, mythologize
+  symbolize, allegorize, figure, emblematize, typify &c H1166, personify, poeticize, mythologize
   represent, stand for
   employ a metaphor, adumbrate, shadow forth, apply, allude to
   impersonate
@@ -46,7 +46,7 @@ Texts:
   The Philosophy of Mind
     §457
   Nuremberg and Heidelberg Writings
-    Werke 4, S. 51
+    Werke 4, S. 50
 Citations:
   This activity of intelligence, which is in this way still conditioned, only relatively free, we call symbolizing fantasy.
     — Encyclopedia §457, Addition (tr. Wallace and Miller, rev. Inwood)
@@ -55,4 +55,4 @@ Citations:
   Thus, for example, the strength of Jupiter is displayed by the eagle because this is regarded as being strong.-Allegory expresses the subjective element more by an ensemble of individual details.
     — Encyclopedia §457, Addition (tr. Wallace and Miller, rev. Inwood)
   Die höhere Einbildungskraft, die dichtende Phantasie, steht nicht im Dienst zufälliger Zustände und Bestimmungen des Gemüts, sondern im Dienst der Ideen und der Wahrheit des Geistes überhaupt.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 51
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 50
