@@ -98,3 +98,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Denn der Unterschied überhaupt, der zunächst gleichgültige Verschiedenheit ist, ist ebenso wesentlich Entgegensetzung.
     — Wissenschaft der Logik II, Werke 6, S. 360
+
+# ---- Secondary ----
+Secondary:
+  la dialectique hégélienne approfondit l'altérité dans l'opposition, et l'opposition dans la contradiction.
+    — Jean Hyppolite, Logique et existence (1953), p. 146
+    Tr: Hegelian dialectic deepens otherness into opposition, and opposition into contradiction.

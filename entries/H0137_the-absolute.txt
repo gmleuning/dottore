@@ -103,3 +103,9 @@ Citations:
   Das Absolute soll fürs Bewußtsein konstruiert werden, [das] ist die Aufgabe der Philosophie; da aber das Produzieren sowie die Produkte der Reflexion nur Beschränkungen sind, so ist dies ein Widerspruch.
     — Jenaer Schriften, Werke 2, S. 25
     Tr: The absolute is to be constructed for consciousness: that is the task of philosophy; but since the producing as well as the products of reflection are only limitations, this is a contradiction.
+
+# ---- Secondary ----
+Secondary:
+  C'est comme médiation qu'il faut penser l'Absolu, mais cette médiation est aussi l'immédiat, elle n'est pas un moyen de penser l'Absolu, c'est l'Absolu lui-même qui est médiation. … La substance spinoziste manquait encore de ce principe de réflexion sur soi.
+    — Jean Hyppolite, Logique et existence (1953), p. 195
+    Tr: The absolute must be thought as mediation, but this mediation is also the immediate: it is not a means of thinking the absolute; the absolute itself is mediation. … Spinoza's substance still lacked this principle of reflection into itself.

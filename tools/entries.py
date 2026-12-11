@@ -44,6 +44,16 @@ the original and opens the translation on a click. The Citations header is writt
         — Enzyklopädie §384, Werke 10, S. 29
         Tr: The absolute is spirit ...
 
+Secondary (after the Hegel slide, under its own comment line) holds quotations from commentators, in the same form as
+Citations (quotation, '— source', optionally 'DE: ...' or 'Tr: ...'). The page shows them below Hegel's passages, set
+apart: they clarify Hegel's text and never replace it, so Def stays Hegel's own view.
+
+    # ---- Secondary ----
+    Secondary:
+      La Logique hégélienne part d'une identification de la pensée et de la chose pensée.
+        — Jean Hyppolite, Logique et existence (1953), p. 3
+        Tr: Hegel's Logic starts from an identification of thought and the thing thought.
+
 Inside the tools an entry is a dict of field strings in the old one-line form ({'N': 'a, b. c, d.', 'F': 'German: x;
 Latin: y.', ...}), so the merge code (raid_merge, apply_review) works on it unchanged.
 
@@ -56,9 +66,9 @@ sys.path.insert(0, HERE)
 from convert import split_paragraphs
 
 DIR = os.path.join(ROOT, 'entries')
-FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst', 'F', 'Phr', 'Def', 'Texts', 'Citations']
+FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst', 'F', 'Phr', 'Def', 'Texts', 'Citations', 'Secondary']
 SINGLE = {'G', 'Gloss', 'HGloss', 'Def'}
-LINES = {'Texts', 'Citations'}   # kept line by line (joined with newlines inside the tools)
+LINES = {'Texts', 'Citations', 'Secondary'}   # kept line by line (joined with newlines inside the tools)
 CITE = '— '    # in Citations, a line starting with this is the source of the quote (or of the German) above it
 DE = 'DE: '    # in Citations, the German original of the quote above
 TR = 'Tr: '    # in Citations, an unsourced translation of the original-language quote above
@@ -166,6 +176,9 @@ def render(nid, entry, N):
         out.append('Citations:')
         if entry.get('Citations'):
             out += [('    ' if l.startswith((CITE, DE, TR)) else '  ') + l for l in to_lines('Citations', entry['Citations'])]
+    if entry.get('Secondary'):
+        out += ['', '# ---- Secondary ----', 'Secondary:']
+        out += [('    ' if l.startswith((CITE, DE, TR)) else '  ') + l for l in to_lines('Secondary', entry['Secondary'])]
     return '\n'.join(out) + '\n'
 
 
