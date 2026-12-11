@@ -17,7 +17,7 @@ MULTI = {'Gr., Lat.': ('Greek', 'Latin'), 'It., Sp.': ('Italian', 'Spanish'),
 OVERRIDE = {
     'H0425': 'Empfindsamkeit',
     'H1206': 'Nyāya und Vaiśeṣika (Gotama und Kaṇāda)',
-    'H1272': 'Descartes',
+    'H1289': 'Descartes',
     'H0555': 'Beobachtung des Selbstbewusstseins in seiner Reinheit und seiner Beziehung auf äußere Wirklichkeit; logische und psychologische Gesetze',
 }
 ORDER = ['German', 'Latin', 'Greek', 'French', 'Italian', 'Spanish', 'Portuguese', 'Occitan',

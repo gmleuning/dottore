@@ -1,0 +1,33 @@
+# 1308 French Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period
+G: Französische Philosophie
+Gloss: The French philosophy of the eighteenth century (Voltaire, Montesquieu, Rousseau, d'Alembert, Diderot, Holbach) and its German echo in the Enlightenment.
+HGloss: French philosophy: the absolute concept turned against the whole realm of established representations and fixed thoughts, destroying everything fixed and giving itself the consciousness of pure freedom.
+
+N:
+  French philosophy; the philosophes, the Encyclopedists, materialism, naturalism, atheism
+  abolition of the lay estate; pure freedom, wit, esprit
+  Voltaire, Montesquieu, Rousseau, d'Alembert, Diderot, Holbach, Robinet, Helvetius, La Mettrie
+
+Adj:
+  French, witty, enlightened, materialist, naturalist
+
+F:
+  German: das Geistreiche, Laienstand
+  French: philosophes, esprit, le grand tout de la nature
+
+# ---- Hegel ----
+Def: French philosophy, in relation to metaphysics, abolishes the lay estate, political, religious and philosophical: no one is to remain a layman with respect to what he must respect. Livelier and more spirited than the English idealism, it is the spirited itself: the absolute concept that turns against the whole realm of established representations and fixed thoughts, destroys everything fixed and gives itself the consciousness of pure freedom, certain that nothing counts as in itself outside self-consciousness. Its reasoning against religion went on to materialism, atheism and naturalism, on the whole a Spinozism with matter or nature as the one. Hegel distinguishes three sides of it: the negative direction, the positive side, and the philosophical, metaphysical side, the idea of a concrete universal unity; its paler German form is the Enlightenment.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 287–314
+Citations:
+  Lebhafter, bewegter, geistreicher ist die französische Philosophie; oder vielmehr sie ist das Geistreiche selbst.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 287
+    Tr: Livelier, more mobile, more spirited is French philosophy; or rather it is the spirited itself.
+  Sie ist der absolute Begriff, welcher sich gegen das ganze Reich der bestehenden Vorstellungen und fixierten Gedanken kehrt, alles Fixe zerstört und sich das Bewußtsein der reinen Freiheit gibt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 287
+    Tr: It is the absolute concept, which turns against the whole realm of established representations and fixed thoughts, destroys everything fixed and gives itself the consciousness of pure freedom.
+  daran können wir drei Seiten unterscheiden: i. ihre negative Seite, welche ihr am meisten übelgenommen wurde; z. die positive; 3. die philosophische, metaphysische.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 294
+    Tr: in it we can distinguish three sides: 1. its negative side, which was held most against it; 2. the positive; 3. the philosophical, metaphysical.

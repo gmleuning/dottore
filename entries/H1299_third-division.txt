@@ -1,0 +1,31 @@
+# 1299 Third Division
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics
+G: Dritte Abteilung
+Gloss: The third group of modern metaphysicians: Leibniz, Wolff and the popular philosophy that grew out of them.
+HGloss: The third division of the period of metaphysics: the Leibnizian-Wolffian philosophy, which sets thought and the individual against Locke's experience and Spinoza's one substance.
+
+N:
+  third division of metaphysics; Leibnizian-Wolffian philosophy, school philosophy, monadology
+  Leibniz, Wolff, popular philosophy; Baumgarten, Crusius, Mendelssohn
+
+Adj:
+  Leibnizian, Wolffian, scholastic, systematic
+
+F:
+  German: Leibnizisch-Wolffische Philosophie, Schulphilosophie
+
+# ---- Hegel ----
+Def: The third is the Leibnizian and Wolffian philosophy. Leibniz opposes Newton in one respect and, in philosophy, Locke with his experience and also Spinoza: he maintains thinking against English perceiving and the thought against sensuous being as the essence of truth. Where Spinoza has the one universal substance and Locke the finite determinations, Leibniz's basic principle is the individual, being-for-self as the monad, but thought, not as the I or the absolute concept. The opposed principles are thrown apart, yet complete one another. Wolff then systematizes Leibniz and makes thought in the form of thought common property in Germany, at the price of the speculative; with its stiff form shaken off, the same content becomes popular philosophy, which rules until Kant. What all these metaphysics share is that the contradictions of thought (thought and extension, God and the world, good and evil, freedom and foreknowledge) are resolved in God, but God is named rather than comprehended, so the resolution remains a beyond.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 233–266
+Citations:
+  Das Dritte ist die Leibnizische und Wolffische Philosophie. Leibniz macht, wie einen Gegensatz in anderer Rücksicht gegen Newton, so bestimmt in philosophischer gegen Locke und seine Empirie, und auch gegen Spinoza.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 233
+    Tr: The third is the Leibnizian and Wolffian philosophy. Leibniz forms an opposition to Newton in another respect, and definitely, in philosophy, to Locke and his empiricism, and also to Spinoza.
+  Die entgegengesetzten Prinzipien sind auseinandergeworfen, aber vervollständigen sich aneinander.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 233
+    Tr: The opposed principles are thrown apart, but complete one another.
+  Wenn auch Gott anerkannt wird als alle Widersprüche auflösend, so ist dann Gott und die Auflösung jener Widersprüche mehr genannt als gefaßt und begriffen worden.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 265
+    Tr: Even if God is acknowledged as resolving all contradictions, God and the resolution of those contradictions have then been named rather than grasped and comprehended.
