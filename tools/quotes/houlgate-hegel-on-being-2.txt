@@ -1,0 +1,97 @@
+# Stephen Houlgate, Hegel on Being, vol. 2: Quantity and Measure in Hegel's Science of Logic (London: Bloomsbury, 2022)
+# Commentary, so it goes to each entry's Secondary field, below Hegel's own passages: it clarifies Hegel, never
+# replaces him, and no Def was changed for it (the definitions were already checked against this volume and Werke 5
+# earlier on 2026-12-11). Only Houlgate's own sentences are taken, not his quotations of Hegel.
+# The text is kept out of the repository (in copyright; the repository is public): restore it to work/txt/ from the
+# project files (sources/houlgate/) before running the check. Pages were cut at the scan's page breaks and numbered
+# from the running heads and, on a chapter's first page, the footer; pp. 243-244 (a part title) are blank.
+# A leading footnote number from the previous sentence sometimes sits in the text before a quotation ("1 Quantity is");
+# the check ignores it.
+
+Title: Hegel on Being, vol. 2
+Section: Secondary
+Orig: EN
+EN-file: work/txt/Houlgate, Stephen. 2022 Hegel on Being vol 2.md
+EN-cite: Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. {page}
+
+## H0047 Magnitude
+Page: 207
+EN: Quantity is first made necessary by quality in the form of being-for-self and the one: it is the continuity of the one or the unit, outside itself in other units.
+
+## H0048 Quantity
+Page: 3
+EN: Quantity is initially simple, self-relating being or “self-identical immediacy”; yet it also contains a multiplicity of discrete ones; it is thus self-relating being that continues through the many ones within it.
+
+## H0050 Continuous and Discrete Magnitude
+Page: 364
+EN: Continuity is thus already in itself the continuity of the discrete, and discreteness is in itself continuous discreteness, so neither has an identity that is immediately its own.
+
+## H0054 Quantum
+Page: 10
+EN: A quantum is thus an exclusive one that is internally differentiated into, and encloses, a multiplicity of ones.
+
+## H0055 Number
+Page: 11
+EN: When a quantum is thought, not just as a limited unit of quantity, but as a unit that has its explicit limit and determinacy in the plurality or manifold it contains, it is conceived as a number (Zahl).
+
+## H0059 Identity of Extensive and Intensive Magnitude
+Page: 149
+EN: The quantum is thus in truth a single self-relating unity or unit that is both intensive and extensive and so has an ordinal and a cardinal number.
+
+## H0060 Alteration of Quantum
+Page: 154
+EN: Such a quantum is not just subject to possible alteration by external factors, but it changes, and must change, of its own accord.
+
+## H0064 The Infinity of Quantum
+Page: 165
+EN: The quality of being-for-self exhibited by the quantum is its true infinity; this infinity arises, however, only when the quantum is no longer simply a finite unit of quantity.
+
+## H0066 Direct Ratio
+Page: 183
+EN: The direct ratio is thus not merely a fixed, unchanging relation between quanta, but one that remains fixed as those quanta themselves undergo change.
+
+## H0065 Quantitative Ratio
+Page: 207
+EN: Implicit in the thought of this quantum, therefore, is the following further thought: that if the quantum is to be truly qualitative in being quantitative, it must become wholly self-relating or for itself.
+Note: Said of the quantum in the ratio of powers, summing up why ratio leads to measure.
+
+## H0069 Measure
+Page: 277
+EN: Measure is the unity of quantity and quality; more precisely, it is quantity that constitutes, or is specific to, quality in some way.
+
+## H0071 The Specific Quantum
+Page: 247
+EN: Conceived as a measure, the quantum is thus no longer a limit to which a thing is indifferent
+Note: Houlgate's sentence ends with a reference to SL 288 / LS 371.
+
+## H0074 Specifying Measure Proper
+Page: 286
+EN: When a quantum is added to such a “specifying” measure, therefore, what the latter takes up is not just the quantum that is added but one that has been qualified and altered by the measure itself
+
+## H0082 Nodal Line of Measure Relations
+Page: 325
+EN: Such a change in quality in the nodal line thus interrupts gradual change with an immediate and sudden switch from this quality (and measure) to that.
+
+## H0082 Nodal Line of Measure Relations
+Page: 331
+EN: It is important to stress that the continuity of quality exhibited in the nodal line is inseparable from the transition of quality and quantity into one another, and does not constitute a “bad infinite” beyond the latter.
+
+## H0083 The Measureless
+Page: 329
+EN: As such, of course, the nodal line constitutes the bad infinite, or infinite progress, in the sphere of measure: a series of measures that extends indefinitely into a measureless beyond.
+
+## H0085 Absolute Indifference
+Page: 357
+EN: Indifference is thus not mere indeterminate being, but being that is indifferent to its differences – being that is in-difference.
+
+## H0087 Transition into Essence
+Page: 361
+EN: Essence is thus not something quite other than indifference, but the form of being that arises when thought renders explicit, or “posits”, the negativity that indifference “in fact is”.
+
+## H0084 The Becoming of Essence
+Page: 366
+EN: Essence is thus the sphere of non-immediacy that is made necessary by the whole logical development of being, and in that sense it can be understood as the “truth of being”.
+
+## H0088 Doctrine of Essence (Mediation)
+Page: 366
+EN: Note, however, that essence is not what being is from the start, but what being eventually, finally, proves to be.
