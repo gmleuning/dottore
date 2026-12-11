@@ -98,3 +98,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Die reale Wirklichkeit ah solche ist zunächst das Ding von vielen Eigenschaften, die existierende Welt; aber sie ist nicht die Existenz, welche sich in Erscheinung auflöst, sondern als Wirklichkeit ist sie zugleich Ansichsein und Reflexion-insich; sie erhält sich in der Mannigfaltigkeit der bloßen Existenz; ihre Äußerlichkeit ist innerliches Verhalten nur zu sich selbst.
     — Wissenschaft der Logik II, Werke 6, S. 208
+
+# ---- Secondary ----
+Secondary:
+  la réalité effective (Wirklichkeit), cette catégorie de la Logique qui désigne l'unité concrète de l'essence et de l'apparence, cette manifestation qui ne manifeste qu'elle-même et éprouve sa nécessité non dans une intelligibilité séparée, mais dans son propre mouvement et développement.
+    — Jean Hyppolite, Logique et existence (1953), p. 4
+    Tr: actuality (Wirklichkeit), the category of the Logic that names the concrete unity of essence and appearance, the manifestation that manifests only itself and proves its necessity not in a separate intelligibility but in its own movement and development.

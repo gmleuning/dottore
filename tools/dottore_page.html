@@ -162,7 +162,7 @@ body.wk #wk, body.set #set, body.hg #hg{display:flex}
 .side a:hover{text-decoration:underline}
 #wk .wkf{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px}
 #wk .wkm{color:var(--muted);margin:16px 0}
-/* the Hegel slide: definition, texts, citations */
+/* the Hegel slide: definition, texts, citations, then secondary (commentators') citations */
 .hgb{font:12px var(--ui);background:none;border:1px solid var(--rule);border-radius:10px;color:var(--muted);padding:0 8px;cursor:pointer;align-self:center}
 .hgb:hover,.hgb.on{color:var(--accent);border-color:var(--accent)}
 #hg .sb{font:16px/1.6 var(--body)}
@@ -179,6 +179,8 @@ body.wk #wk, body.set #set, body.hg #hg{display:flex}
 #hg .qdb{font:12px var(--ui);color:var(--link);background:none;border:0;padding:0 0 0 6px;cursor:pointer}
 #hg .qd{margin:8px 0 0;padding:0 0 0 10px;border-left:1px solid var(--rule);color:var(--soft);font-size:15px;font-style:italic;hyphens:auto}
 #hg .qd cite{font-style:normal}
+#hg .sec blockquote{border-left-color:var(--rule)}
+#hg .sec .qt{font-size:15px}
 #hg .tx{margin:0 0 12px;font:14px/1.55 var(--ui)}
 #hg .tx b{display:block;color:var(--ink)}
 #hg .tx div{color:var(--soft)}
@@ -674,8 +676,12 @@ function hegel(id){
   if(H.t.length) h+='<h3>Texts</h3>'+H.t.map(([w,ls])=>`<div class="tx"><b>${esc(w)}</b>${ls.map(l=>`<div>${esc(l)}</div>`).join('')}</div>`).join('');
   // a quotation with its German: click the English (or "Deutsch") to open the original beneath it.
   // A quotation in the original alone, with an unsourced translation t: the original shows, the translation opens beneath.
-  const tq=(q,c,t)=>`<blockquote><div class="qt hd${q.length>600?' long':''}" lang="de" title="Click for an English translation">${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}<button class="qdb" type="button" aria-expanded="false" data-l="English">English ▾</button></cite><div class="qd qtr" lang="en" hidden>${esc(t)}<cite>unsourced translation</cite></div></blockquote>`;
-  h+='<h3>Citations</h3>'+H.q.map(([q,c,d,dc,t])=>t?tq(q,c,t):`<blockquote><div class="qt${q.length>600?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?'<button class="qdb" type="button" aria-expanded="false">Deutsch ▾</button>':''}</cite>${d?`<div class="qd" lang="de" hidden>${esc(d)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`).join('');
+  const tq=(q,c,t,lg='de')=>`<blockquote><div class="qt hd${q.length>600?' long':''}"${lg?` lang="${lg}"`:''} title="Click for an English translation">${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}<button class="qdb" type="button" aria-expanded="false" data-l="English">English ▾</button></cite><div class="qd qtr" lang="en" hidden>${esc(t)}<cite>unsourced translation</cite></div></blockquote>`;
+  const bq=([q,c,d,dc,t],lg)=>t?tq(q,c,t,lg):`<blockquote><div class="qt${q.length>600?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?'<button class="qdb" type="button" aria-expanded="false">Deutsch ▾</button>':''}</cite>${d?`<div class="qd" lang="de" hidden>${esc(d)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`;
+  if(H.q.length) h+='<h3>Citations</h3>'+H.q.map(x=>bq(x,'de')).join('');
+  // commentators, below Hegel's own passages and set apart: they clarify his text, never replace it.
+  // Their originals are in several languages (Hyppolite in French), so they carry no lang of their own.
+  if(H.s) h+='<div class="sec"><h3>Secondary</h3>'+H.s.map(x=>bq(x,'')).join('')+'</div>';
   $('#hgb').innerHTML=h; $('#hgb').scrollTop=0;
 }
 $('#hgx').addEventListener('click',closeSides);

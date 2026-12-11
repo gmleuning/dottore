@@ -96,3 +96,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: So wird die wesentliche Bestimmung der Identität in dem Satze ausgesprochen: Alles ist sich selbst gleich; A = A. Oder negativ: A kann nicht zugleich A und nicht A sein.
     — Wissenschaft der Logik II, Werke 6, S. 36
+
+# ---- Secondary ----
+Secondary:
+  La forme est bien l'identité de l'être ou du soi, cette identité que les rationalistes classiques plaçaient au faîte de l'ontologie, mais cette identité est aussi contradiction, scission; elle est synthétique et pas seulement analytique.
+    — Jean Hyppolite, Logique et existence (1953), p. 115–116
+    Tr: Form is indeed the identity of being or of the self, the identity that the classical rationalists placed at the summit of ontology; but this identity is also contradiction, division: it is synthetic and not only analytic.

@@ -102,3 +102,9 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Notwendigkeit, ein System der Philosophie ganz zu studieren. Das Prinzip enthält alles eingehüllt, aber auch nur eingehüllt, latent, den leeren formalen Begriff, nicht die Sache selbst. Wie ein Geiziger im Beutel alle Genüsse als Möglichkeit behält und sich die Wirklichkeit, die Beschwerlichkeit des Genusses selbst erspart.
     — Jenaer Schriften, Werke 2, S. 547
+
+# ---- Secondary ----
+Secondary:
+  La totalité est toujours immanente, le début annonce la fin, la fin seule permet de comprendre rétrospectivement le début.
+    — Jean Hyppolite, Logique et existence (1953), p. 209
+    Tr: The totality is always immanent: the beginning announces the end, and only the end makes it possible to understand the beginning retrospectively.
