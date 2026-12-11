@@ -37,6 +37,7 @@ F:
 Phr:
   beauty is the splendour of truth [attrib. Plato, scholastic]
   the beautiful and the true
+  Wahrheit und Güte nur in der Schönheit verschwistert [Ger.] [Hegel, System Programme]
 
 # ---- Hegel ----
 Def: The idea of the beautiful is the idea so far as it is the true present immediately to consciousness in its external existence, the concept remaining in unity with its outward appearance. Beauty and truth are in one way the same, yet the true as grasped in thought is the universal idea, whereas beauty is the pure appearance of the idea to sense, in which the sensuous and objective keep no independence of their own.
@@ -45,6 +46,8 @@ Texts:
     Concept of the Beautiful as Such › The Idea of the Beautiful
   Lectures on the History of Philosophy
     Werke 19, S. 75
+  Early Writings
+    Werke 1, S. 235
 Citations:
   Now when truth in this its external existence is present to consciousness immediately, and when the Concept remains immediately in unity with its external appearance, the Idea is not only true but beautiful.
     — Aesthetics, Concept of the Beautiful as Such › The Idea of the Beautiful (tr. Knox)
@@ -58,3 +61,5 @@ Citations:
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Daß die Idee des Göttlichen, Ewigen, Schönen das Anundfürsichseiende ist, ist der Anfang der Erhebung des Bewußtseins ins Geistige und in das Bewußtsein, daß das Allgemeine wahrhaft ist.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 75
+  Zuletzt die Idee, die alle vereinigt, die Idee der Schönheit, das Wort in höherem platonischen Sinne genommen. Ich bin nun überzeugt, daß der höchste Akt der Vernunft, der, in dem sie alle Ideen umfaßt, ein ästhetischer Akt ist und daß Wahrheit und Güte nur in der Schönheit verschwistert sind.
+    — Frühe Schriften, Werke 1, S. 235

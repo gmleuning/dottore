@@ -54,6 +54,7 @@ Phr:
   what art thou, thou idol ceremony? [Henry V]
   ne vile fano [It.]
   there's nothing ill can dwell in such a temple [Tempest]
+  reading the morning newspaper is the realist's morning prayer [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: The cultus is the practical relationship of religion. In knowing, I am immersed in God; in worship I stand over against God and must bring about my own union with God, knowing myself within God and God within me. It presupposes that the reconciliation of God and humanity is already accomplished. Its first form is devotion, and its most genuine form is ethical life.
@@ -66,6 +67,11 @@ Texts:
     ¶721
   Berlin Writings
     Werke 11, S. 56–57
+  Aphorisms from the Wastebook
+    Werke 2, S. 547
+    Werke 2, S. 563
+  Early Writings
+    Werke 1, S. 425
 Citations:
   In the cultus, on the contrary, God is on one side, I am on the other, and the determination is the including, within my own self, of myself with God, the knowing of myself within God and of God within me.
     — Lectures on the Philosophy of Religion, The Concept of Religion (1827) › The Cultus (tr. Brown, Hodgson and Stewart)
@@ -93,3 +99,11 @@ Citations:
     — Phänomenologie des Geistes, Werke 3, S. 525
   Aber solche Ausdehnung zu einem Kultus wie zu einem Umfange von Glaubenslehren verträgt sich nicht mehr mit der Form des Gefühls; vielmehr ist die Religiosität in der hier betrachteten Gestalt aus der Entwicklung und Objektivität zum Gefühle geflohen und hat dieses polemisch für die ausschließende und überwiegende Form erklärt.
     — Berliner Schriften, Werke 11, S. 56–57
+  Reading the morning newspaper is the realist's morning prayer. One orients one's attitude towards the world either by God or by what the world is. The former gives as much security as the latter, in that one knows how one stands.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Das Zeitungslesen des Morgens früh ist eine Art von realistischem Morgensegen. Man orientiert seine Haltung gegen die Welt an Gott oder an dem, was die Welt ist. Jenes gibt dieselbe Sicherheit wie hier, daß man wisse, wie man daran sei.
+    — Jenaer Schriften, Werke 2, S. 547
+  Diese Freude braucht nur als Ernst genommen zu werden, so ist sie ein Gottesdienst. Aber sie wird nicht so genommen. Der Mensch, in der Religion des Schmerzes, verachtet seine Freude, verwirft das Bewußtsein von ihr. - Anders bei den Griechen, die selbst das Essen zu einem Gottesdienst machten, d. h. mit Bewußtsein und Willen genossen.
+    — Jenaer Schriften, Werke 2, S. 563
+  daß es das Wesen des Gottesdienstes ist, die beschauende oder denkende Betrachtung des objektiven Gottes aufzuheben oder vielmehr mit Subjektivität Lebendiger in Freude zu verschmelzen
+    — Frühe Schriften, Werke 1, S. 425

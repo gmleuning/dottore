@@ -52,6 +52,7 @@ Phr:
   the demigod Authority [Lat.Tran] [Measure for Measure]
   the right divine of kings to govern wrong [Pope]
   uneasy lies the head that wears a crown [Henry IV]
+  Deutschland ist kein Staat mehr [Ger.] [Hegel, German Constitution]
 
 # ---- Hegel ----
 Def: The state is the actuality of the ethical Idea: ethical spirit as the substantial will, knowing and thinking itself and accomplishing what it knows. It is rational in and for itself, the actuality of concrete freedom, in which freedom attains its supreme right; it comprises constitutional law, international law, and world history.
@@ -70,6 +71,9 @@ Texts:
     §536
   Lectures on the History of Philosophy
     Werke 20, S. 307
+  Early Writings
+    Werke 1, S. 234
+    Werke 1, S. 461
 Citations:
   The state is the actuality of the ethical Idea. It is ethical spirit as the substantial will manifest and clear to itself, knowing and thinking itself, accomplishing what it knows and insofar as it knows it.
     — The Philosophy of Right §257 (tr. Knox, rev. Houlgate)
@@ -105,3 +109,7 @@ Citations:
     — The Philosophy of Right §269, Addition (tr. Nisbet)
     DE: Der Staat ist der entwickelte Geist und stellt seine Momente an den Tag des Bewußtseins heraus; dadurch, daß das, was in der Idee liegt, heraus in die Gegenständlichkeit tritt, erscheint der Staat als ein Endliches, und so zeigt sich derselbe als ein Gebiet der Weltlichkeit, während die Religion sich als ein Gebiet der Unendlichkeit darstellt.
     — Grundlinien der Philosophie des Rechts, §269 Zusatz, Werke 7, S. 429
+  Die Idee der Menschheit voran, will ich zeigen, daß es keine Idee vom Staat gibt, weil der Staat etwas Mechanisches ist, so wenig als es eine Idee von einer Maschine gibt. Nur was Gegenstand der Freiheit ist, heißt Idee. Wir müssen also über den Staat hinaus!
+    — Frühe Schriften, Werke 1, S. 234
+  Deutschland ist kein Staat mehr. … Was nicht mehr begriffen werden kann, ist nicht mehr.
+    — Frühe Schriften, Werke 1, S. 461

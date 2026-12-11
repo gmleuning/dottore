@@ -45,6 +45,7 @@ Phr:
   I see what you mean
   to get the picture
   to make sense of
+  genuine common sense is not boorish crudeness [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: Understanding, the formally identical intellect, is the first moment of thinking, working up recollected representations into genera, species, laws, forces and the categories generally, so that the material has the truth of its being only in these thought-forms. Its activity is abstraction, which separates the contingent from the essential; for it the object falls apart into form and content. It is a necessary moment of rational thinking, without which there is no firmness of character.
@@ -63,6 +64,8 @@ Texts:
     §122
     §214
   Lectures on the Philosophy of Religion
+  Aphorisms from the Wastebook
+    Werke 2, S. 543
 Citations:
   In this content, thinking is (1) formally identical intellect, which works up the recollected representations into genera, species, laws, forces, etc., in general into the categories, in the sense that the material only has the truth of its being in these thought-forms.
     — Encyclopedia §467 (tr. Wallace and Miller, rev. Inwood)
@@ -96,3 +99,7 @@ Citations:
     — Encyclopedia §122, Addition (tr. Geraets, Suchting and Harris)
     DE: Der reflektierende Verstand macht es sich zum Geschäft, diese allseitigen Beziehungen zu ermitteln und zu verfolgen; allein die Frage nach einem Endzweck bleibt dabei unbeantwortet, und das Bedürfnis der begreifenden Vernunft schreitet deshalb mit der weiteren Entwicklung der logischen Idee über diesen Standpunkt der bloßen Relativität hinaus.
     — Enzyklopädie I: Die Wissenschaft der Logik, §122 Zusatz, Werke 8, S. 254
+  In Germany common sense is always protected against the so-called presumptions of philosophy. Vain effort: for even if philosophy concedes everything to them, it does them no good, for — they have none. Genuine common sense is not boorish crudeness but, in the cultivated sphere, dealing freely and forcefully with the determinacies of culture in accordance with the truth.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
+    DE: In Deutschland wird immer der gesunde Menschenverstand in Schutz genommen gegen die sogenannten Anmaßungen der Philosophie. Eitle Mühe, denn wenn ihnen die Philosophie auch alles einräumt, so nützt es sie doch nichts, denn — sie haben keinen. Der echte gesunde Menschenverstand ist nicht bäurische Roheit, sondern in der gebildeten Sphäre mit den Bestimmtheiten der Bildung frei und gewaltsam umgehend nach der Wahrheit
+    — Jenaer Schriften, Werke 2, S. 543

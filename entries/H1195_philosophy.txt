@@ -44,6 +44,8 @@ Phr:
   here is the rose, dance here [Hegel]
   wonder is the beginning of philosophy [Plato]
   the love of wisdom
+  the questions philosophy does not answer are answered in that they should not be so posed [Hegel, Wastebook]
+  die Welt der Philosophie eine verkehrte Welt [Ger.] [Hegel, Critical Journal]
 
 # ---- Hegel ----
 Def: Philosophy is the unity of art and religion: the intuition of art and the representing totality of religion are held together, gathered into simple spiritual intuition and raised to self-conscious thinking. It is the concept of art and religion thinkingly known, in which the diversity of the content is cognized as necessary and this necessity as free. It shares its content with religion and differs from it in the form of thought.
@@ -64,6 +66,15 @@ Texts:
     Werke 11, S. 355
   The Phenomenology of Spirit
     ¶67
+  Aphorisms from the Wastebook
+    Werke 2, S. 547
+    Werke 2, S. 557
+    Werke 2, S. 558
+  Early Writings
+    Werke 1, S. 422–423
+  Jena Writings
+    Werke 2, S. 22
+    Werke 2, S. 182
 Citations:
   This knowledge is thus the thinkingly cognized concept of art and religion, in which the diversity in the content is cognized as necessary, and this necessity is cognized as free.
     — Encyclopedia §572 (tr. Wallace and Miller, rev. Inwood)
@@ -95,3 +106,21 @@ Citations:
     — The Phenomenology of Spirit ¶67 (tr. Pinkard)
     DE: Sie wird häufig für ein formelles inhaltleeres Wissen gehalten, und es fehlt sehr an der Einsicht, daß, was auch dem Inhalte nach in irgendeiner Kenntnis und Wissenschaft Wahrheit ist, diesen Namen allein dann verdienen kann, wenn es von der Philosophie erzeugt worden; daß die anderen Wissenschaften, sie mögen es mit Räsonieren ohne die Philosophie versuchen, soviel sie wollen, ohne sie nicht Leben, Geist, Wahrheit in ihnen zu haben vermögen.
     — Phänomenologie des Geistes, Werke 3, S. 63
+  The questions which philosophy does not answer are answered in that they should not be so posed.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Die Fragen, welche die Philosophie nicht beantwortet, sind so beantwortet, daß sie nicht so gemacht werden sollen.
+    — Jenaer Schriften, Werke 2, S. 547
+  To the public, philosophy deals with religion, which has been lost, and not with science. Concern for this only comes later.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Es ist dem Publikum bei der Philosophie um die Religion, die verlorene, zu tun; nicht um Wissenschaft; um diese erst hinterher.
+    — Jenaer Schriften, Werke 2, S. 557
+  It is demanded of philosophy, since religion is lost, that it devote itself to edification and replace the priests.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Man fordert von der Philosophie, da die Religion verloren, daß sie sich aufs Erbauen lege und den Pfarrer vertrete.
+    — Jenaer Schriften, Werke 2, S. 558
+  Die Philosophie muß eben darum mit der Religion aufhören, weil jene ein Denken ist, also einen Gegensatz teils des Nichtdenkens hat, teils des Denkenden und des Gedachten
+    — Frühe Schriften, Werke 1, S. 422–423
+  Wenn die Macht der Vereinigung aus dem Leben der Menschen verschwindet und die Gegensätze ihre lebendige Beziehung und Wechselwirkung verloren haben und Selbständigkeit gewinnen, entsteht das Bedürfnis der Philosophie.
+    — Jenaer Schriften, Werke 2, S. 22
+  Die Philosophie ist ihrer Natur nach etwas Esoterisches, für sich weder für den Pöbel gemacht noch einer Zubereitung für den Pöbel fähig … im Verhältnis zu diesem ist an und für sich die Welt der Philosophie eine verkehrte Welt.
+    — Jenaer Schriften, Werke 2, S. 182

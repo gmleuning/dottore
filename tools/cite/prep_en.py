@@ -27,7 +27,7 @@ TEXTS = {
     'hb3': (HERE + '/pdf/Hegel, GWF. 1825-26 Lectures on the History of Philosophy 1825-26 Vol. III Medieval and Modern Philosophy.txt', 'Lectures on the History of Philosophy 1825–6', 'Brown', [19, 20], True),
     'esp': (HERE + '/pdf/Hegel, GWF. 1797 Earliest Systematic Programme of German Idealism.txt', 'The Earliest System-Programme of German Idealism', 'Harris', [1], True),
     'poem': (HERE + '/pdf/Hegel, GWF. 1796-1800 Four Early Poems.txt', 'Eleusis', 'Harris', [1], True),
-    'waste': (HERE + '/pdf/Hegel, GWF. 1803-06 Aphorisms from the Wastebook.txt', 'Aphorisms from the Wastebook', 'Kainz', [2], True),
+    'waste': (HERE + '/pdf/Hegel, GWF. 1803-06 Aphorisms from the Wastebook.txt', 'Aphorisms from the Wastebook', 'Klein, Roochnik and Tucker', [2], True),
     'diff': (HERE + '/pdf/Difference (Harris and Cerf).txt', 'The Difference Between Fichte\'s and Schelling\'s System of Philosophy', 'Harris and Cerf', [2], True),
 }
 

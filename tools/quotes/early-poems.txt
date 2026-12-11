@@ -1,0 +1,46 @@
+# Hegel, four Frankfurt poems (1798–1800)
+# German: Rosenkranz, Georg Wilhelm Friedrich Hegel's Leben (Berlin 1844), S. 83–85, the first printing (the
+# manuscripts are lost): the dog distichs whole, the opening lines of the other three. Transcribed by hand from the
+# Google scan (archive.org, bub_gb_M4bJobiE2rcC, leaves 126–127) into data/txt; check it against the scan.
+# English: Michael H. Hoffheimer, "Four Early Poems by Hegel", Clio 13:4 (1984), 401–405, literal prose renderings.
+# Hoffheimer dates the dog distichs December 19, 1798; Rosenkranz has 10 December, two days before the ode of the 12th.
+
+Title: Four Early Poems
+Translator: Hoffheimer
+EN-file: data/txt/Hegel, GWF. 1796-1800 Four Early Poems.pdf
+DE-file: data/txt/Rosenkranz, Karl. 1844 Hegels Leben (S. 83-84, Hegel's Frankfurt poems).md
+DE-cite: Rosenkranz, Hegels Leben (1844), S. {page}
+DE-location: Rosenkranz, Hegels Leben (1844), S. {page}
+Order: same
+
+## H0524 Coercion
+Title: Distichs on a Pet Dog (poem, 1798)
+Page: 83
+EN: Here! The word tears him loose from instinct and compels him to return to his master. … Do you still not see what "Must" means? Now you see it. He can not help it. You cry at the blows: Obey the commands of the master.
+Shown: Here! The word tears him loose from instinct and compels him to return to his master. … Have you never yet seen what "must" means? Here you see it. He cannot do otherwise. You cry out at the blows: obey the calling word of the master.
+DE: Hieher! Das Wort reißt ihn los vom Instinct und nöthigt ihn zum Herrn. … Habt Ihr noch nie gesehen, was es heißt: Müssen? Hier seh't Ihr's. Er kann nicht anders. Du schreist der Schläge: gehorche dem rufenden Worte des Herrn.
+Note: a judgment call. Rosenkranz calls the poem an "accurate description of the necessity of the poodle"; the necessity is the master's compulsion of a will against its instinct, so Coercion rather than Necessity. Revised: "Habt Ihr noch nie gesehen" is "have you never seen", "Er kann nicht anders" "he cannot do otherwise", and the last line keeps "the calling word".
+
+## H0306 History of the Earth
+Title: Ode (poem, 1798)
+Page: 83
+EN: Your friends mourn, O Nature! Thousand-formed Proteus Has abandoned you his power to change. And a lifeless bellow Lies the aged earth hide Whose pores once spat out wind and soul.
+Shown: Your friends mourn, O Nature! / You, thousand-formed Proteus, / Your power of change has abandoned, / And a lifeless bellows / Lies the aged earth's hide, / Whose pores once played with air and soul.
+DE: Deine Freunde trauern, o Natur! / Dich tausend gestalteten Proteus / Hat seine Wechselkraft verlassen, / Und ein entseelter Balg / Liegt der gealterten Erde Haut, / Aus deren Poren sonst Luft und Seele spielte.
+Note: the earth as a life now past, lying spent. Revised: "Dich … Proteus" is the object, Nature addressed as Proteus, and "seine Wechselkraft" the subject (Hoffheimer makes Proteus abandon Nature); "spielte" is "played", not "spat out".
+
+## H0629 Cult
+Title: Moonshinebath (poem, 1800)
+Page: 84
+EN: Down to us and our fields, trees, She flatteringly sends her beams, For the immortals, becoming not poorer, Nor baser, give themselves to the earth and live with her.
+DE: Herab zu uns und unsern Flächen, Bäumen, / Legt sie schmeichelnd ihre Strahlen an, / Denn die Unsterblichen, nicht ärmer werdend, / Noch niedriger, geben sich der Erde und leben mit ihr
+Note: "she" is the moon (Rosenkranz has Luna; Hoffheimer's "Diana"). The god descending to mortals without loss, the movement of the cult. Hoffheimer's commas are full stops in the scan's OCR; restored without revision.
+
+## H0631 The Mysteries
+Title: Spring (poem, 1800)
+Page: 84
+EN: Well should spirit unite itself with nature, But not too hastily nor unconsecrated. Thus is severed by your severity, High Priestess, what was to be bound.
+Shown: Well should spirit unite itself with nature, / But not too hastily nor unconsecrated; / So your severity, High Priestess, / Still parts those who think themselves already joined.
+DE: Wohl soll der Geist mit der Natur sich einen, / Doch nicht zu rasch noch ungeweiht, / So trennt sie, die sich schon verbunden meinen, / Noch, hohe Priestrin, deine Strengigkeit.
+Phr: well should spirit unite itself with nature, but not too hastily nor unconsecrated [Hegel, Spring (poem)]
+Note: the poem is interwoven with the myth of Ceres (Rosenkranz: "den Cerealischen Mythos"); the priestess of the initiation. Revised: "die sich schon verbunden meinen" is those who believe themselves already joined.

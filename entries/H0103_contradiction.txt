@@ -48,6 +48,7 @@ Phr:
   to fly in the face of
   asinus ad lyram [Lat.]
   misfortune is what fortune leans on, fortune is where misfortune hides, huo xi fu suo yi, fu xi huo suo fu [Chin.] [Laozi]
+  contradictio est regula veri, non contradictio falsi [Lat.] [Hegel, Habilitation theses]
 
 # ---- Hegel ----
 Def: Contradiction arises because each side of opposition is self-subsisting only by containing the other and excluding it in the same respect, so that in its very self-subsistence it excludes its own self-subsistence. Difference is already implicitly this, and the positive and negative are contradiction posited. It resolves itself: the opposites ceaselessly pass over into each other and vanish, yet the result is not only nothing. In sublating its own positedness, opposition goes to ground, and what emerges is essence as a unity with itself. Hence Hegel says that all things are in themselves contradictory, and that this expresses their truth and essence: contradiction is the root of all movement and vitality, and only in so far as something has a contradiction within it does it move, have urge and activity.
@@ -67,6 +68,7 @@ Texts:
     §359
   Jena Writings
     Werke 2, S. 230
+    Werke 2, S. 533
 Citations:
   Since the self-subsisting determination of reflection excludes the other in the same respect as it contains it and is self-subsisting for precisely this reason, in its self-subsistence the determination excludes its own self-subsistence from itself.
     — The Science of Logic, The determinations of reflection › Contradiction (tr. di Giovanni)
@@ -102,3 +104,5 @@ Citations:
     — Encyclopedia (tr. Wallace and Miller, rev. Inwood)
   This contradiction is present in the very fact that the infinite remains over against the finite, with the result that there are two determinacies.
     — The Science of Logic (tr. di Giovanni)
+  Contradictio est regula veri, non contradictio falsi.
+    — Jenaer Schriften, Werke 2, S. 533
