@@ -2,13 +2,13 @@
 # German: Werke 2 (Jenaer Schriften), S. 540–567, "Aphorismen aus Hegels Wastebook", from Rosenkranz's printing of 1842.
 # English: tr. Susanne Klein, David L. Roochnik and George Elliott Tucker, The Independent Journal of Philosophy 3 (1979),
 # pp. 1–6, a selection made from the same Werke text. Aphorisms it omits are cited in German alone.
-# Check and apply with tools/add_quotes.py (see docs/making.md, "Minor works").
+# Check and apply with tools/add_quotes.py (see docs/making.md, "Adding quotations from a text by hand").
 
 Title: Aphorisms from the Wastebook
 Translator: Klein, Roochnik and Tucker
 EN-file: data/txt/Hegel, GWF. 1803-06 Aphorisms from the Wastebook.pdf
-DE-title: Aphorismen aus Hegels Wastebook
-DE-volume: 2
+DE-cite: Jenaer Schriften, Werke 2, S. {page}
+DE-location: Werke 2, S. {page}
 DE-file: data/txt/Hegel, GWF. Werke 02 Jenaer Schriften.md
 Order: same
 
@@ -39,6 +39,14 @@ Note: the peasant woman's world (her cow Liese, her boy Märten) is set out in t
 Page: 543
 DE: Wenn das Absolute ausgleitet und aus dem Boden, wo es herumspaziert, ins Wasser fällt, so wird es ein Fisch, ein Organisches, Lebendiges. Wenn es nun ebenso ausgleitet und ins reine Denken fällt - denn auch das reine Denken soll nicht sein Boden sein -, so soll es, dahineinplumpend, etwas Schlechtes, Endliches werden, von dem man sich eigentlich schämen muß zu sprechen, wenn's nicht amtshalber geschähe und weil einmal nicht zu leugnen ist, daß eine Logik da sei. … Soll denn das Denken ein viel schlechteres Element sein?
 Note: not in the translation. Aimed at the Naturphilosophen who held logic to be finite, the Absolute at home in nature but not in thought.
+
+## H0668 Understanding
+Page: 543
+EN: In Germany common sense is always protected against the so-called presumptions of philosophy. This is an effort in vain, for even if philosophy should concede everything to the common people, it would do them no good, for the common people have no common sense. Genuine common sense is not boorish crudeness, but in the sphere of culture consists in being, within the formal determination of education, free and forcefully conversant with the truth.
+Shown: In Germany common sense is always protected against the so-called presumptions of philosophy. Vain effort: for even if philosophy concedes everything to them, it does them no good, for — they have none. Genuine common sense is not boorish crudeness but, in the cultivated sphere, dealing freely and forcefully with the determinacies of culture in accordance with the truth.
+DE: In Deutschland wird immer der gesunde Menschenverstand in Schutz genommen gegen die sogenannten Anmaßungen der Philosophie. Eitle Mühe, denn wenn ihnen die Philosophie auch alles einräumt, so nützt es sie doch nichts, denn — sie haben keinen. Der echte gesunde Menschenverstand ist nicht bäurische Roheit, sondern in der gebildeten Sphäre mit den Bestimmtheiten der Bildung frei und gewaltsam umgehend nach der Wahrheit
+Phr: genuine common sense is not boorish crudeness [Hegel, Wastebook]
+Note: revised: "ihnen" and "sie haben keinen" are the defenders of common sense, who have none; the translators' "the common people have no common sense" inverts the joke. "Bestimmtheiten der Bildung" are the determinacies of culture (the translators' own note gives "die Bestimmtheiten"). Common sense lives in this entry's words (N: common sense). Runs onto S. 544.
 
 ## H0538 Reason
 Page: 544

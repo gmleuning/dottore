@@ -1,15 +1,14 @@
 # Hegel, four Frankfurt poems (1798–1800)
-# German: not in the Werke (Werke 1 prints only "Eleusis"). Rosenkranz quotes them in Georg Wilhelm Friedrich Hegel's
-# Leben (Berlin 1844), S. 83–85: the dog distichs whole, the opening lines of the other three. Transcribed by hand for
-# this sheet from the Google scan (archive.org, bub_gb_M4bJobiE2rcC, leaves 126–127) into
-# minor-works/texts/Rosenkranz 1844, Hegels Leben, S. 83-84.md; check the transcription against the scan, not OCR.
+# German: Rosenkranz, Georg Wilhelm Friedrich Hegel's Leben (Berlin 1844), S. 83–85, the first printing (the
+# manuscripts are lost): the dog distichs whole, the opening lines of the other three. Transcribed by hand from the
+# Google scan (archive.org, bub_gb_M4bJobiE2rcC, leaves 126–127) into data/txt; check it against the scan.
 # English: Michael H. Hoffheimer, "Four Early Poems by Hegel", Clio 13:4 (1984), 401–405, literal prose renderings.
 # Hoffheimer dates the dog distichs December 19, 1798; Rosenkranz has 10 December, two days before the ode of the 12th.
 
 Title: Four Early Poems
 Translator: Hoffheimer
 EN-file: data/txt/Hegel, GWF. 1796-1800 Four Early Poems.pdf
-DE-file: minor-works/texts/Rosenkranz 1844, Hegels Leben, S. 83-84.md
+DE-file: data/txt/Rosenkranz, Karl. 1844 Hegels Leben (S. 83-84, Hegel's Frankfurt poems).md
 DE-cite: Rosenkranz, Hegels Leben (1844), S. {page}
 DE-location: Rosenkranz, Hegels Leben (1844), S. {page}
 Order: same
