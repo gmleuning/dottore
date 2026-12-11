@@ -5,7 +5,7 @@ Gloss: Change at its most basic: the passing of being into nothing and of nothin
 HGloss: The truth of being and nothing: the movement in which each has already passed over into the other, their immediate vanishing in one another.
 
 N:
-  becoming; flux, flow, flowing, fluxion†, process, passage, transition, transit, passing; change, alteration, mutation, mutability, variation, vicissitude &c (alteration of quantum) H0060; transformation, metamorphosis, transmutation; movement, motion, restlessness, unrest; evolution, development, growth, emergence, unfolding
+  becoming; flux, flow, flowing, fluxion†, process, passage, transition, transit, passing; change, alteration, mutation, mutability, variation, vicissitude, alteration &c (something and other) H0019; transformation, metamorphosis, transmutation; movement, motion, restlessness, unrest; evolution, development, growth, emergence, unfolding
   impermanence, transience, transiency; the river of Heraclitus
   dialectic, dialectical movement; unity of opposites
   permutation, modification, modulation, inflexion, mood, qualification, innovation, metastasis, deviation, turn, revolution, diversion, break
@@ -48,7 +48,6 @@ Phr:
   all things flow
   a change came o'er the spirit of my dream [Byron]
   nous avons change tout cela [Moliere]
-  tempora mutantur nos et mutamur in illis [Lat.]
   non sum qualis eram [Lat.] [Horace]
   casaque tourner [Fr.]
   corpora lente augescent cito extinguuntur [Tacitus]
@@ -60,7 +59,7 @@ Phr:
   varium et mutabile semper femina [Lat.] [Virgil]
 
 # ---- Hegel ----
-Def: Becoming is the truth of pure being and pure nothing. They are the same, and yet absolutely distinct; neither stays what it is, for being has already passed over into nothing and nothing into being. Their truth is the movement in which each immediately vanishes into its opposite: a movement in which the two are distinguished, but by a distinction that dissolves itself as soon as it is made. Becoming is the first concrete thought of the Logic, in which being and nothing have their being only as vanishing. Against the one-sided abstraction of the Eleatics, Hegel credits the profound Heraclitus with the higher, total concept of becoming: being is no more than nothing, and everything flows.
+Def: Becoming is the truth of pure being and pure nothing. They are the same, and yet absolutely distinct; neither stays what it is, for being has already passed over into nothing and nothing into being. Their truth is the movement in which each immediately vanishes into its opposite: a movement in which the two are distinguished, but by a distinction that dissolves itself as soon as it is made. Becoming is the first concrete thought of the Logic, in which being and nothing have their being only as vanishing. Against the one-sided abstraction of the Eleatics, Hegel credits the profound Heraclitus with the higher, total concept of becoming: being is no more than nothing, and everything flows. Becoming here is not yet in time: time is the later, intuited becoming of nature.
 Texts:
   The Science of Logic
     The Doctrine of Being › Being › Becoming
