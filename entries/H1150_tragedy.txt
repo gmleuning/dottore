@@ -30,6 +30,7 @@ F:
 Phr:
   the collision of two rights [Hegel on Antigone]
   the rest is silence [Hamlet]
+  die Tragödie im Sittlichen [Ger.] [Hegel, Natural Law essay]
 
 # ---- Hegel ----
 Def: Tragedy's proper theme is the divine as it enters the world as concrete ethical order. Its powers, differentiated in action, collide: each side is justified yet can carry out its aim only by violating the other, and so incurs guilt. Eternal justice resolves the conflict by restoring ethical unity through the downfall or surrender of the one-sided individual, giving a sense of reconciliation.
@@ -42,6 +43,8 @@ Texts:
     ¶733
   Early Writings
     Werke 1, S. 618
+  Jena Writings
+    Werke 2, S. 495
 Citations:
   The original essence of tragedy consists then in the fact that within such a conflict each of the opposed sides, if taken by itself, has justification; while each can establish the true and positive content of its own aim and character only by denying and infringing the equally justified power of the other.
     — Aesthetics, The Genres of Dramatic Poetry › The Principle of Tragedy, Comedy, and Drama (tr. Knox)
@@ -73,3 +76,5 @@ Citations:
     — Vorlesungen über die Ästhetik III, Werke 15, S. 539
   Der unmittelbare Eindruck nach der Lesung Wallensteins ist trauriges Verstummen über den Fall eines mächtigen Menschen unter einem schweigenden und tauben, toten Schicksal. Wenn das Stück endigt, so ist alles aus, das Reich des Nichts, des Todes hat den Sieg behalten; es endigt nicht als eine Theodizee.
     — Frühe Schriften, Werke 1, S. 618
+  Es ist dies nichts anderes als die Aufführung der Tragödie im Sittlichen, welche das Absolute ewig mit sich selbst spielt, - daß es sich ewig in die Objektivität gebiert, in dieser seiner Gestalt hiermit sich dem Leiden und dem Tode übergibt und sich aus seiner Asche in die Herrlichkeit erhebt.
+    — Jenaer Schriften, Werke 2, S. 495

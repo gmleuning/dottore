@@ -1,0 +1,133 @@
+# Hegel, Jenaer Schriften (Werke 2), 1801–1807: the Differenzschrift, the Erlangen reviews, the Critical Journal
+# essays (Skepticism, Faith and Knowledge, Natural Law), the Habilitation theses, "Wer denkt abstrakt?"
+# The Wastebook aphorisms in this volume have their own sheet (wastebook.txt), with English.
+# German-only citations: the Differenzschrift translation in data/txt (Harris and Cerf) is an image scan with no text
+# layer, and no English of the other essays is there. Title "Jena Writings" is the heading the Werke 2 citations
+# already in entries/ use for German-only quotations.
+
+Title: Jena Writings
+DE-file: data/txt/Hegel, GWF. Werke 02 Jenaer Schriften.md
+DE-cite: Jenaer Schriften, Werke 2, S. {page}
+DE-location: Werke 2, S. {page}
+
+## H1200 History of Philosophy
+Page: 19
+DE: Jede Philosophie ist in sich vollendet und hat, wie ein echtes Kunstwerk, die Totalität in sich.
+Note: Differenzschrift (1801). Against reading earlier philosophies as preliminary exercises.
+
+## H0597 Culture and Its Realm of Actuality
+Page: 20
+DE: Entzweiung ist der Quell des Bedürfnisses der Philosophie und als Bildung des Zeitalters die unfreie gegebene Seite der Gestalt. In der Bildung hat sich das, was Erscheinung des Absoluten ist, vom Absoluten isoliert und als ein Selbständiges fixiert.
+Phr: Entzweiung ist der Quell des Bedürfnisses der Philosophie [Ger.] [Hegel, Differenzschrift]
+Note: Differenzschrift (1801). Bildung as the age's diremption, the ancestor of the Phenomenology's self-alienated world of culture.
+
+## H1195 Philosophy
+Page: 22
+DE: Wenn die Macht der Vereinigung aus dem Leben der Menschen verschwindet und die Gegensätze ihre lebendige Beziehung und Wechselwirkung verloren haben und Selbständigkeit gewinnen, entsteht das Bedürfnis der Philosophie.
+Note: Differenzschrift (1801).
+
+## H0137 The Absolute
+Page: 25
+DE: Das Absolute soll fürs Bewußtsein konstruiert werden, [das] ist die Aufgabe der Philosophie; da aber das Produzieren sowie die Produkte der Reflexion nur Beschränkungen sind, so ist dies ein Widerspruch.
+Note: Differenzschrift (1801). The entry already cites the next sentence but one.
+
+## H1195 Philosophy
+Page: 182
+DE: Die Philosophie ist ihrer Natur nach etwas Esoterisches, für sich weder für den Pöbel gemacht noch einer Zubereitung für den Pöbel fähig … im Verhältnis zu diesem ist an und für sich die Welt der Philosophie eine verkehrte Welt.
+Phr: die Welt der Philosophie eine verkehrte Welt [Ger.] [Hegel, Critical Journal]
+Note: On the Essence of Philosophical Criticism (1802). "Diesem" is common sense.
+
+## H0225 Nature
+Page: 194
+DE: Herr Krug kann sich nicht enthalten, die Sache wie der gemeinste Plebs zu verstehen und zu fordern, es solle jeder Hund und Katze, ja sogar Herrn Krugs Schreibfeder deduziert werden
+Phr: Herrn Krugs Schreibfeder [Ger.] [Hegel, Krug review]
+Note: How the Ordinary Understanding Takes Philosophy (1802). The demand the Encyclopaedia (§250 Remark) answers with the contingency of nature. The Werke text has the OCR slip "duduziert".
+
+## H1244 Skepticism
+Page: 227
+DE: Ohne die Bestimmung des wahren Verhältnisses des Skeptizismus zur Philosophie und ohne die Einsicht, daß mit jeder wahren Philosophie der Skeptizismus selbst aufs innigste eins ist und daß es also eine Philosophie gibt, die weder Skeptizismus noch Dogmatismus und also beides zugleich ist, können alle die Geschichten und Erzählungen und neuen Auflagen des Skeptizismus zu nichts führen.
+Note: Relation of Skepticism to Philosophy (1802). Skepticism as the negative side of every true philosophy (cf. Encyclopaedia §81 Remark).
+
+## H0606 Faith and Pure Insight
+Page: 287
+DE: Daß die Vernunft eine Magd des Glaubens sei, wie man sich in älteren Zeiten ausdrückte und wogegen die Philosophie unüberwindlich ihre absolute Autonomie behauptete, diese Vorstellungen oder Ausdrücke sind verschwunden
+Note: Faith and Knowledge (1802), opening. The old opposition of faith and reason moved inside philosophy itself.
+
+## H1280 Kant
+Page: 296
+DE: Die Kantische Philosophie stellt die objektive Seite dieser ganzen Sphäre auf: der absolute Begriff, schlechthin für sich seiend als praktische Vernunft, ist die höchste Objektivität im Endlichen, absolut als die Idealität an und für sich postuliert.
+Note: Faith and Knowledge (1802). The three reflective philosophies of subjectivity, placed against each other.
+
+## H1279 Critical Philosophy
+Page: 296
+DE: Die Jacobische Philosophie ist die subjektive Seite: sie verlegt den Gegensatz und das absolut postulierte Identischsein in die Subjektivität des Gefühls als einer unendlichen Sehnsucht und eines unheilbaren Schmerzes.
+Note: Faith and Knowledge (1802). Jacobi has no entry of his own; Critical Philosophy is where the Lectures on the History of Philosophy treat him. The one Jacobi quotation already in entries/ sits under Empiricism.
+
+## H1281 Fichte
+Page: 296
+DE: Die Fichtesche Philosophie ist die Synthese beider; sie fordert die Form der Objektivität und der Grundsätze wie Kant, aber setzt den Widerstreit dieser reinen Objektivität gegen die Subjektivität zugleich als ein Sehnen und eine subjektive Identität.
+Note: Faith and Knowledge (1802).
+
+## H1189 Death of Christ
+Page: 432
+DE: das Gefühl: Gott selbst ist tot … der Philosophie die Idee der absoluten Freiheit und damit das absolute Leiden oder den spekulativen Karfreitag, der sonst historisch war, und ihn selbst in der ganzen Wahrheit und Härte seiner Gottlosigkeit wiederherstellen
+Phr: der spekulative Karfreitag [Ger.] [Hegel, Faith and Knowledge]
+Note: Faith and Knowledge (1802), close. The infinite pain on which the religion of modern times rests, taken up as a moment of the highest idea.
+
+## H0739 Ethical Life
+Page: 481
+DE: so setzen wir das Positive voraus, daß die absolute sittliche Totalität nichts anderes als ein Volk ist
+Note: Natural Law essay (1802/03).
+
+## H1150 Tragedy
+Page: 495
+DE: Es ist dies nichts anderes als die Aufführung der Tragödie im Sittlichen, welche das Absolute ewig mit sich selbst spielt, - daß es sich ewig in die Objektivität gebiert, in dieser seiner Gestalt hiermit sich dem Leiden und dem Tode übergibt und sich aus seiner Asche in die Herrlichkeit erhebt.
+Phr: die Tragödie im Sittlichen [Ger.] [Hegel, Natural Law essay]
+Note: Natural Law essay (1802/03). Tragedy as the shape of absolute ethical life, with the Eumenides as Hegel's example.
+
+## H0103 Contradiction
+Page: 533
+DE: Contradictio est regula veri, non contradictio falsi.
+Phr: contradictio est regula veri, non contradictio falsi [Lat.] [Hegel, Habilitation theses]
+Note: Habilitation theses (1801), thesis 1. Latin, not German.
+
+## H0208 Idea
+Page: 533
+DE: Idea est synthesis infiniti et finiti et philosophia omnis est in ideis.
+Note: Habilitation theses (1801), thesis 6. The Werke text has the OCR slip "fimti".
+
+## H1288 Understanding (the Abstract Side)
+Page: 577
+DE: Wer denkt abstrakt? Der ungebildete Mensch, nicht der gebildete.
+Phr: Wer denkt abstrakt? [Ger.] [Hegel, 1807 essay]
+Note: Who Thinks Abstractly? (1807).
+
+## H1288 Understanding (the Abstract Side)
+Page: 578
+DE: Dies heißt abstrakt gedacht, in dem Mörder nichts als dies Abstrakte, daß er ein Mörder ist, zu sehen und durch diese einfache Qualität alles übrige menschliche Wesen an ihm [zu] vertilgen.
+Note: Who Thinks Abstractly? (1807).
+
+## H1189 Death of Christ
+Page: 579
+DE: Das Kreuz ist der längst geheiligte Galgen und Rad. Es hat seine einseitige Bedeutung, das Werkzeug entehrender Strafe zu sein, verloren und kennt im Gegenteil die Vorstellung des höchsten Schmerzes und der tiefsten Verwerfung, zusammen mit der freudigsten Wonne und göttlicher Ehre.
+Note: Who Thinks Abstractly? (1807). The cross against the Leipzig wreath-laying, the reconciliation that does not soften.
+
+## H1281 Fichte
+Page: 11
+DE: Das reine Denken seiner selbst, die Identität des Subjekts und des Objekts, in der Form Ich = Ich ist Prinzip des Fichteschen Systems
+Note: Differenzschrift (1801), preface. The sentence goes on: held to alone, it is the genuine principle of speculation.
+
+## H1282 Schelling
+Page: 107
+DE: Wenn das Prinzip der einen das subjektive Subjekt-Objekt, das andere das objektive Subjekt-Objekt ist, so ist ja im System der Subjektivität zugleich das Objektive, im System der Objektivität zugleich das Subjektive, - die Natur so gut eine immanente Idealität als die Intelligenz eine immanente Realität.
+Note: Differenzschrift (1801). Schelling's two sciences, transcendental philosophy and philosophy of nature, against Fichte's one-sided subjective subject-object.
+
+## H1279 Critical Philosophy
+Page: 114
+DE: Das absolute Prinzip, der einzige Realgrund und feste Standpunkt der Philosophie ist sowohl in Fichtes als in Schellings Philosophie die intellektuelle Anschauung, - für die Reflexion ausgedrückt: Identität des Subjekts und Objekts.
+Note: Differenzschrift (1801).
+
+## H1280 Kant
+Page: 326
+DE: aber indem er selbst einen intuitiven Verstand denkt, auf ihn als absolut notwendige Idee geführt wird, stellt er selbst die entgegengesetzte Erfahrung von dem Denken eines nicht diskursiven Verstandes auf und erweist, daß sein Erkenntnisvermögen erkennt, nicht nur die Erscheinung und die Trennung des Möglichen und Wirklichen in derselben, sondern die Vernunft und das Ansich.
+Note: Faith and Knowledge (1802), on the Critique of Judgment §77: in thinking an intuitive understanding Kant goes beyond his own limit.

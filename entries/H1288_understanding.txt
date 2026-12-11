@@ -30,6 +30,7 @@ Phr:
   without the understanding there is no fixity or determinacy [Hegel]
   we murder to dissect [Wordsworth]
   reason without understanding is nothing, but the understanding is still something without reason [Hegel, Wastebook]
+  Wer denkt abstrakt? [Ger.] [Hegel, 1807 essay]
 
 # ---- Hegel ----
 Def: The understanding is the first of the three sides that every logical content has. These are not three parts of the logic but moments of every concept and of everything true, and the understanding can hold all three apart under itself, though then they are not seen in their truth. Thinking as understanding stops at fixed determinacy and its distinctness from other determinacies, and takes such a restricted abstraction as subsisting on its own and simply being. It must be conceded its right and merit: without it there is no fixity or determinacy, in theory or in practice, and cognition begins by grasping given objects in their determinate distinctions. Its limit is that it keeps its abstractions apart, in the abstract either-or, so that its finite determinations pass over, by their own dialectic, into their opposites.
@@ -39,6 +40,9 @@ Texts:
     §80
   Aphorisms from the Wastebook
     Werke 2, S. 551
+  Jena Writings
+    Werke 2, S. 577
+    Werke 2, S. 578
 Citations:
   With regard to its form, the logical has three sides: (a) the side of abstraction or of the understanding, (β) the dialectical or negatively rational side, [and] (γ) the speculative or positively rational one.
     — Encyclopedia §79 (tr. Geraets, Suchting and Harris)
@@ -56,3 +60,7 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
     DE: Der Barbar verwundert sich, wenn er hört, daß das Quadrat der Hypotenuse gleich sei der Summe des Quadrats beider Katheten. Er meint, es könne auch anders sein, fürchtet sich vorzüglich vor dem Verstande und bleibt in der Anschauung. Die Vernunft ohne Verstand ist nichts, der Verstand doch etwas ohne Vernunft. Der Verstand kann nicht geschenkt werden.
     — Jenaer Schriften, Werke 2, S. 551
+  Wer denkt abstrakt? Der ungebildete Mensch, nicht der gebildete.
+    — Jenaer Schriften, Werke 2, S. 577
+  Dies heißt abstrakt gedacht, in dem Mörder nichts als dies Abstrakte, daß er ein Mörder ist, zu sehen und durch diese einfache Qualität alles übrige menschliche Wesen an ihm [zu] vertilgen.
+    — Jenaer Schriften, Werke 2, S. 578
