@@ -71,9 +71,57 @@ reason to keep it so, at least for the Doctrine of Essence.
 - **Proposal:** keep the Science of Logic's order in the Logic. Leave this item open only in case the Encyclopaedia's
   order is wanted for the Logic too.
 
+### 4. The mathematical infinite has no entry (proposed: a new entry after 64)
+
+Hegel's three Remarks on the mathematical infinite and the calculus (Werke 5, S. 279–372) are the longest stretch of
+the Doctrine of Being, and nothing in the tree stands for them. Their vocabulary (*infinitesimal*, *infinitesimal
+calculus*, *infinitely small*) is scattered over 61, 62, 64 and 65.
+
+- **Hegel:** the mathematical infinite matters to philosophy "weil ihm in der Tat der Begriff des wahrhaften
+  Unendlichen zugrunde liegt" (S. 280). In the differential, "dx, dy sind keine Quanta mehr, noch sollen sie solche
+  bedeuten, sondern haben allein in ihrer Beziehung eine Bedeutung" (S. 295); the infinitely small has "den bestimmten
+  Sinn der qualitativen Bestimmtheit des Quantitativen, eines Verhältnismoments" (S. 313).
+- **Houlgate (*Hegel on Being* II, ch. 10):** reads the Remarks as Hegel's proof that dy/dx is the true quantitative
+  infinite, a qualitative relation of moments that are neither infinitesimals nor finite increments. He also finds
+  one place where Hegel is wrong: no coefficient after the first in the series expansion is the derivative of its
+  predecessor (p. 234). That is a point about the mathematics in a Remark, not about any definition here.
+- **Proposal:** a new entry, *The Mathematical Infinite* (G: *Das mathematische Unendliche*), as iv. under
+  Quantitative Infinity (61), after The Infinity of Quantum (64). It would collect the calculus vocabulary
+  (infinitesimal, differential, derivative, fluxion, limit, vanishing quantity, ultimate ratio) from 61, 62, 64 and 65.
+  Inserting it renumbers every entry after 64.
+
+### 5. Extensive and intensive quantum: four sub-entries where Hegel has three
+
+Hegel divides B. Extensives und intensives Quantum into a. Unterschied derselben, b. Identität der extensiven und
+intensiven Größe, c. Die Veränderung des Quantums (S. 250–260). The tree has four: Extensive Quantum (57),
+Intensive Quantum (58), Identity (59), Alteration of Quantum (60). It splits Hegel's a. in two.
+
+- **Proposal:** keep it. Extensive magnitude and degree are distinct heads with distinct words, and the split
+  changes no definition. Leave this item open only if the tree should copy Hegel's divisions exactly.
+
+### 6. Words filed against Hegel's own placement
+
+- **Centripetal and centrifugal forces (86).** The Remark to Indifference as Inverse Ratio (S. 451 ff.) brings them
+  up only as a false application of the inverse ratio of factors to planetary motion, and Houlgate notes that Hegel
+  gives no positive example of that structure at all (pp. 349–50). Hegel's own place for the pair is with attraction
+  and repulsion: "Denselben Gegensatz, als Attraktiv- und Repulsivkraft, machen in weiterer Bestimmung Zentripetal-
+  und Zentrifugalkraft" (S. 207). 43 already has them. **Proposal:** drop them from 86.
+- **Sorites, heap paradox (63).** Hegel discusses the bald head and the heap under the Specific Quantum, as the case
+  where "eine als bloß quantitativ erscheinende Veränderung auch in eine qualitative umschlägt" (S. 397), and
+  Houlgate reads them the same way (pp. 250–1). They are not examples of the infinite progress. **Proposal:** move
+  them from 63 to 71.
+
+### 7. Alteration of Quantum (60): where Hegel's derivation is thin
+
+Houlgate (pp. 152–7) argues that Hegel moves too quickly from the degree, which has its determinacy in other quanta,
+to the claim that quantum must alter, and grounds the alteration instead in the quantum that is both extensive and
+intensive. He admits Hegel's text does not say this. The definition of 60 follows Hegel's own sentence ("Ein Quantum
+ist also seiner Qualität nach in absoluter Kontinuität mit seiner Äußerlichkeit", S. 259) and should stay as it is.
+Recorded so that nobody imports Houlgate's reconstruction as Hegel's.
+
 ## Citations
 
-### 4. Werke page numbers that could not be settled
+### 8. Werke page numbers that could not be settled
 
 `tools/cite/check_pages.py` checks the Werke page of every German quotation against the Werke text, and corrects
 it where the printed page numbers are legible. The first run corrected 1,394 pages. The cause was
