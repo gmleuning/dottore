@@ -26,7 +26,7 @@ Adv:
   not at all
 
 F:
-  German: Nichts, Nichtsein, Abgrund
+  German: Nichts, das bloße Nicht, Nichtsein [contains reference to being], Abgrund
   Latin: nihil, nihil purum, tabula rasa, in vacuo
   Greek: to mē on, ouk on, mē on
   Spanish: nada
@@ -49,7 +49,7 @@ Phr:
   an ocean of dreams without a sound [Shelley]
 
 # ---- Hegel ----
-Def: Pure nothing is simple equality with itself, complete emptiness, the complete absence of determination and content, without any distinction within it. It is not mere absence in the loose sense: it makes a difference whether something or nothing is intuited or thought, so nothing is in our intuiting and thinking, as the empty intuiting and thinking itself. It thus has the same determination, or rather lack of determination, as pure being, and is altogether the same as what pure being is.
+Def: Pure nothing is simple equality with itself, complete emptiness, the complete absence of determination and content, without any distinction within it. It is not mere absence in the loose sense: it makes a difference whether something or nothing is intuited or thought, so nothing is in our intuiting and thinking, as the empty intuiting and thinking itself. It thus has the same determination, or rather lack of determination, as pure being, and is altogether the same as what pure being is. Nothing is to be taken here in its indeterminate simplicity: not nothing opposed to something, but the abstract, immediate negation, nothing purely for itself, negation devoid of relation, what could also be expressed by the mere "not". One may set non-being (Nichtsein) against being instead, and the result is unaffected; but non-being already contains a reference to being.
 Texts:
   The Science of Logic
     The Doctrine of Being › Being › Nothing
