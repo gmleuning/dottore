@@ -1,0 +1,233 @@
+# Jean Hyppolite, Logique et existence. Essai sur la logique de Hegel (Paris: PUF, 1953)
+# Commentary, so it goes to each entry's Secondary field, below Hegel's own passages: it clarifies Hegel, never
+# replaces him, and no Def was changed for it. Only Hyppolite's own sentences are taken, never his French renderings
+# of Hegel (those are Hegel, and the entries quote him from the Werke).
+# The French text is an OCR of the 1953 edition. It is kept out of the repository (the repository is public and the
+# book is in copyright): restore it to work/txt/ from the project files (sources/hyppolite/) before running the check.
+# Its pages were cut at the scan's page breaks and checked against the running heads and the table of contents.
+# Page numbers are those of the 1953 edition. The English translation (Logic and Existence, tr. Leonard Lawlor and
+# Amit Sen, SUNY Press, 1997) is not in data/txt, so every Tr: here is an unsourced translation; the SUNY edition
+# prints the French pagination in its margins, so the page numbers serve either.
+# Hyppolite's word "sens" (sense, meaning) for what Hegel calls the concept is his own interpretive key, not Hegel's
+# term; the quotations that use it are filed where Hegel's term is, and the Note says so.
+
+Title: Logique et existence
+Section: Secondary
+Orig: FR
+FR-file: work/txt/Hyppolite, Jean. 1953 Logique et existence.md
+FR-cite: Jean Hyppolite, Logique et existence (1953), p. {page}
+
+## H0001 Logic
+Page: 3
+FR: La Logique hégélienne part d'une identification de la pensée et de la chose pensée. La chose, l'être, n'est pas au delà de la pensée, et la pensée n'est pas une réflexion subjective qui serait étrangère à l'être.
+Tr: Hegel's Logic starts from an identification of thought and the thing thought. The thing, being, is not beyond thought, and thought is not a subjective reflection that would be foreign to being.
+Note: The book's first sentences: its thesis in brief. Matches Hegel's own claim (Enc. §24, SL Introduction) that logic coincides with metaphysics.
+
+## H0001 Logic
+Page: 70
+FR: Hegel ne revient pas au dogmatisme antérieur, il prolonge la logique transcendentale en logique spéculative. Les catégories deviennent les catégories mêmes de l'Absolu.
+Tr: Hegel does not go back to the earlier dogmatism; he extends transcendental logic into speculative logic. The categories become the categories of the absolute itself.
+Note: Places the Logic between Kant and the old metaphysics, as Hegel does in the Preliminary Conception of the Encyclopaedia.
+
+## H0001 Logic
+Page: 209
+FR: C'est toujours le Tout qui se développe, qui se reproduit sous une forme plus profonde et plus explicite. Le cercle de l'Essence reprend celui de l'Être, et le cercle du Concept celui de l'Essence.
+Tr: It is always the whole that develops, that reproduces itself in a deeper and more explicit form. The circle of essence takes up that of being, and the circle of the concept that of essence.
+Note: On the organisation of the three books.
+
+## H0002 Doctrine of Being (Immediacy, In Itself)
+Page: 223
+FR: L'opposition de l'être et du néant, puis la première synthèse concrète, le devenir, constituent la base de toute la logique.
+Tr: The opposition of being and nothing, then the first concrete synthesis, becoming, form the basis of the whole logic.
+
+## H0003 Determinateness (Quality)
+Page: 223
+FR: La qualité est la détermination immédiate qui ne fait qu'un avec l'être, la quantité marque un retour à l'indétermination première.
+Tr: Quality is the immediate determination that is one with being; quantity marks a return to the first indeterminacy.
+Note: The first half restates Hegel (Enc. §85, §90); "return to the first indeterminacy" is Hyppolite's reading of quantity as determinateness indifferent to being.
+
+## H0007 Becoming
+Page: 223
+FR: On peut dire encore que c'est l'être qui se divise en être et néant, et se montre alors comme devenir. La logique hégélienne ne part pas de deux termes étrangers qu'elle combinerait, mais de la médiation.
+Tr: One can also say that it is being that divides itself into being and nothing, and so shows itself as becoming. Hegel's logic does not start from two foreign terms that it would combine, but from mediation.
+
+## H0013 Determinate Being
+Page: 223
+FR: Le devenir instable réinstaure une positivité. L'être-là est l'être devenu.
+Tr: Unstable becoming re-establishes a positivity. Determinate being is being that has become.
+Note: Restates Hegel: "Aus dem Werden geht das Dasein hervor" (Werke 5, S. 116).
+
+## H0016 Quality
+Page: 135
+FR: d'une part elle approfondit le thème de Spinoza « qui est d'une importance infinie » : la détermination est négation, elle appréhende dans ce qui s'offre comme positif le manque ou l'insuffisance
+Tr: on the one hand it deepens Spinoza's theme, "which is of infinite importance": determination is negation; it grasps in what offers itself as positive the lack or the insufficiency
+Note: "It" is Hegel's philosophy. The quoted phrase is Hegel's own remark on omnis determinatio est negatio, which this entry already cites.
+
+## H0023 Limit
+Page: 125
+FR: Toute position est négation, mais elle est une négation interne, une négation de soi par soi; tel est le sens de la catégorie spéculative de limitation.
+Tr: Every position is negation, but an internal negation, a negation of self by self: such is the sense of the speculative category of limitation.
+Note: Said in the course of reading the Jena Logic (ed. Lasson), whose first category is Beziehung/Grenze; filed here, under the mature category.
+
+## H0033 Affirmative Infinity
+Page: 125
+FR: On pourrait traduire en disant que l'infinité n'est pas la transcendance, mais l'acte de transcender, la médiation comme mouvement du passage d'un des termes dans l'autre, leur réflexion mutuelle.
+Tr: One might translate this by saying that infinity is not transcendence but the act of transcending, mediation as the movement of passing from one of the terms into the other, their mutual reflection.
+Note: A gloss on the Jena Logic's infinity ("the indivisible movement of sublating the opposition"); agrees with the SL's true infinite as process.
+
+## H0069 Measure
+Page: 223
+FR: Qualité et quantité sont les deux catégories fondamentales de cet être-là … Leur synthèse, la mesure, est la transition de l'être à l'essence.
+Tr: Quality and quantity are the two fundamental categories of this determinate being … Their synthesis, measure, is the transition from being to essence.
+
+## H0088 Doctrine of Essence (Mediation)
+Page: 113
+FR: L'essence serait comme le secret de l'apparence, mais ce secret n'est lui-même qu'une apparence.
+Tr: Essence would be like the secret of shine, but this secret is itself only a shine.
+Note: Hyppolite's "apparence" renders Hegel's Schein (he quotes "l'apparence est la même chose que la réflexion"), so it is translated "shine", as the entry for Schein has it.
+
+## H0088 Doctrine of Essence (Mediation)
+Page: 225
+FR: Toute la logique de l'essence est la logique de l'apparaître, l'être est devenu tout entier apparaître
+Tr: The whole logic of essence is the logic of appearing; being has become wholly appearing
+
+## H0090 Shine
+Page: 113
+FR: Il faut donc prendre l'apparence en elle-même, et non pas comme l'apparence d'un être caché
+Tr: Shine must therefore be taken in itself, and not as the shine of a hidden being
+Note: "apparence" for Schein, as on the entry for the Doctrine of Essence.
+
+## H0091 The Essential and the Unessential
+Page: 225
+FR: La distinction de l'essentiel et de l'inessentiel n'est au niveau de l'essence qu'une reminiscence de l'immédiat, car il n'y a pas deux êtres; d'ailleurs cette distinction est arbitraire, elle dépend d'un 3e terme, et est relative à une réflexion extérieure
+Tr: The distinction between the essential and the unessential is, at the level of essence, only a reminiscence of the immediate, for there are not two beings; moreover this distinction is arbitrary: it depends on a third term and is relative to an external reflection
+Note: Agrees with Hegel's text (the distinction falls back into the sphere of existence and rests on an external standpoint).
+
+## H0093 Reflection
+Page: 112
+FR: Le passage de cette réflexion subjective à la réflexion objective, comme de la réflexion externe à la réflexion interne, est la découverte de l'hégélianisme. C'est l'être lui-même qui se critique dans ses propres déterminations, dans ses propres positions de soi.
+Tr: The passage from this subjective reflection to objective reflection, as from external to internal reflection, is the discovery of Hegelianism. It is being itself that criticizes itself in its own determinations, in its own positings of itself.
+
+## H0093 Reflection
+Page: 106
+FR: elle saisit le contenu lui-même comme réflexion; c'est l'être qui se connaît par l'homme, et non l'homme qui réfléchit sur l'être.
+Tr: it grasps the content itself as reflection; it is being that knows itself through man, and not man who reflects on being.
+Note: "It" is speculative (absolute) reflection, as against Kant's reflection, which stays human.
+
+## H0095 External Reflection
+Page: 112
+FR: La réflexion interne explique donc la réflexion externe, la réflexion subjective, mais non l'inverse. En partant de la réflexion externe qui compare, abstrait, subsume, on ne peut vraiment rejoindre la réflexion de l'être, comme réflexion absolue.
+Tr: Internal reflection therefore explains external, subjective reflection, but not the reverse. Starting from external reflection, which compares, abstracts and subsumes, one cannot really reach the reflection of being as absolute reflection.
+
+## H0098 Identity
+Page: 115–116
+FR: La forme est bien l'identité de l'être ou du soi, cette identité que les rationalistes classiques plaçaient au faîte de l'ontologie, mais cette identité est aussi contradiction, scission; elle est synthétique et pas seulement analytique.
+Tr: Form is indeed the identity of being or of the self, the identity that the classical rationalists placed at the summit of ontology; but this identity is also contradiction, division: it is synthetic and not only analytic.
+
+## H0099 Difference
+Page: 146
+FR: la dialectique hégélienne approfondit l'altérité dans l'opposition, et l'opposition dans la contradiction.
+Tr: Hegelian dialectic deepens otherness into opposition, and opposition into contradiction.
+Note: Contrasting Plato's otherness (the Sophist) with Hegel's difference.
+
+## H0101 Diversity
+Page: 146
+FR: La pensée empirique connaît pourtant la différence aussi bien que l'identité, mais elle ne connaît pas encore la différence intérieure ou essentielle, pas plus que l'identité concrète. La différence devient donc pour elle la diversité indifférente des choses.
+Tr: Empirical thought does know difference as well as identity, but it does not yet know inner or essential difference, any more than concrete identity. For it, therefore, difference becomes the indifferent diversity of things.
+
+## H0102 Opposition
+Page: 153
+FR: La réflexion subjective et la réflexion objective se confondent alors, car la différence est devenue la différence interne ou la différence de l'essence. Elle apparaît comme l'opposition du positif et du négatif.
+Tr: Subjective and objective reflection then merge, for difference has become internal difference, the difference of essence. It appears as the opposition of the positive and the negative.
+
+## H0103 Contradiction
+Page: 116–117
+FR: La contradiction était à éviter absolument, mais il n'en est plus de même de la contradiction spéculative. Elle est inévitable si la connaissance de l'être est en même temps connaissance de soi. Cette contradiction ne provient plus alors d'un écart de la connaissance positive, elle n'est pas une illusion, mais un moment nécessaire.
+Tr: Contradiction was to be avoided absolutely, but the same no longer holds of speculative contradiction. It is inevitable if knowledge of being is at the same time knowledge of self. This contradiction then no longer comes from a lapse in positive knowledge; it is not an illusion but a necessary moment.
+Note: The first sentence describes empirical thought ("in empirical thought contradiction ... was to be avoided").
+
+## H0136 Actuality
+Page: 4
+FR: la réalité effective (Wirklichkeit), cette catégorie de la Logique qui désigne l'unité concrète de l'essence et de l'apparence, cette manifestation qui ne manifeste qu'elle-même et éprouve sa nécessité non dans une intelligibilité séparée, mais dans son propre mouvement et développement.
+Tr: actuality (Wirklichkeit), the category of the Logic that names the concrete unity of essence and appearance, the manifestation that manifests only itself and proves its necessity not in a separate intelligibility but in its own movement and development.
+Note: Agrees with Enc. §142 (actuality as the immediate unity of essence and existence, of inner and outer).
+
+## H0137 The Absolute
+Page: 195
+FR: C'est comme médiation qu'il faut penser l'Absolu, mais cette médiation est aussi l'immédiat, elle n'est pas un moyen de penser l'Absolu, c'est l'Absolu lui-même qui est médiation. … La substance spinoziste manquait encore de ce principe de réflexion sur soi.
+Tr: The absolute must be thought as mediation, but this mediation is also the immediate: it is not a means of thinking the absolute; the absolute itself is mediation. … Spinoza's substance still lacked this principle of reflection into itself.
+Note: Filed here because Hegel's chapter on the absolute is his critique of Spinoza's substance.
+
+## H0152 Doctrine of the Concept (In and For Itself)
+Page: 228
+FR: Hegel dit de cette logique du concept ou du sens qu'elle est la logique subjective, mais il s'agit du sujet ou du soi qui est immanent à tout objet, et non d'une subjectivité distincte de l'être.
+Tr: Hegel calls this logic of the concept, or of sense, the subjective logic, but the subject in question is the self immanent in every object, not a subjectivity distinct from being.
+Note: "Sense" (sens) is Hyppolite's word for the concept.
+
+## H0153 Subjectivity
+Page: 168
+FR: Les formes du jugement, comme du concept et du raisonnement, ne sont pas des formes vides. La pensée est toujours intuitive en même temps que discursive. Ces formes sont donc signifiantes par elles-mêmes; elles disent l'être autant que la pensée
+Tr: The forms of judgment, like those of the concept and the syllogism, are not empty forms. Thought is always intuitive as well as discursive. These forms are therefore meaningful in themselves; they say being as much as thought
+Note: Against Kant's use of formal logic as a mere clue to the categories; cf. Hegel's preface to the Subjective Logic on the "dead bones" of the traditional forms.
+
+## H0154 The Concept as Such
+Page: 228
+FR: Ce n'est pas l'être qui apparaît, c'est lui-même qui s'apparaît, et donc se reconnaît. Le mouvement de sa position de soi, voilà ce que Hegel nomme le concept que nous pourrions traduire par le sens.
+Tr: It is not being that appears; it is being itself that appears to itself, and so recognizes itself. The movement of its self-positing: that is what Hegel calls the concept, which we might translate as sense.
+Note: Hyppolite's own interpretive key (concept as "sens"), flagged as his by "we might translate".
+
+## H0158 Judgment
+Page: 130
+FR: Le Jugement (Urteil) énonce la division originaire, il est l'identité relative, la médiation encore immédiate.
+Tr: Judgment (Urteil) states the original division; it is relative identity, mediation that is still immediate.
+Note: Restates Hegel's own Ur-teil reading (Enc. §166 Remark).
+
+## H0175 Syllogism
+Page: 130
+FR: C'est seulement le raisonnement, la médiation, qui développe le caractère dialectique de ce est, en montrant à la fois l'opposition des termes, leur contradiction, et leur identité.
+Tr: Only the syllogism, mediation, develops the dialectical character of this "is", by showing at once the opposition of the terms, their contradiction and their identity.
+Note: "This is" is the copula of the judgment; Hyppolite's "raisonnement" renders Schluss.
+
+## H0221 The Absolute Idea
+Page: 229
+FR: La médiation est l'objet même, et l'objet est médiation. Cette unité est ce que Hegel nomme l'Idée absolue, le sens qui est, et l'être qui est sens.
+Tr: Mediation is the object itself, and the object is mediation. This unity is what Hegel calls the absolute idea: sense that is, and being that is sense.
+Note: "Sense" again for the concept.
+
+## H0222 Beginning
+Page: 209
+FR: La totalité est toujours immanente, le début annonce la fin, la fin seule permet de comprendre rétrospectivement le début.
+Tr: The totality is always immanent: the beginning announces the end, and only the end makes it possible to understand the beginning retrospectively.
+
+## H0223 Advance
+Page: 219
+FR: Ce deuxième terme est la plaque tournante du mouvement dialectique, il est doublement négatif. Il est d'abord l'autre, la négation du premier; mais pris à part, il réinstaure le premier.
+Tr: This second term is the turning point of the dialectical movement; it is doubly negative. It is first the other, the negation of the first; but taken on its own, it re-establishes the first.
+Note: Hegel calls the second, negative moment the "Wendungspunkt" of the method (Werke 6, S. 563); "plaque tournante" renders it.
+
+## H1288 Understanding (the Abstract Side)
+Page: 86
+FR: Le premier est celui de la détermination distincte que l'entendement saisit et abstrait, il est une position qui s'ignore comme négation
+Tr: The first is the moment of the distinct determination that the understanding grasps and abstracts; it is a positing that does not know itself as negation
+Note: The three sides of the logical (Enc. §79), read by Hyppolite.
+
+## H1289 Dialectic (the Negatively Rational Side)
+Page: 86
+FR: le second est celui de l'anéantissement des déterminations, il saisit le premier moment comme négation et comme négation seulement.
+Tr: the second is the moment of the annihilation of the determinations; it grasps the first moment as negation, and as negation only.
+
+## H1289 Dialectic (the Negatively Rational Side)
+Page: 219
+FR: C'est la chose même qui est dialectique dans ses déterminations, ou, si l'on veut, c'est le mouvement dialectique des déterminations qui constitue la chose même.
+Tr: It is the thing itself that is dialectical in its determinations, or, if you like, it is the dialectical movement of the determinations that constitutes the thing itself.
+
+## H1290 The Speculative (the Positively Rational Side)
+Page: 87
+FR: c'est pourquoi le troisième moment révèle la positivité de la dialectique; elle est la seule affirmation absolue, parce qu'elle est la négation de la négation et saisit l'être dans le néant
+Tr: that is why the third moment reveals the positivity of dialectic; it is the only absolute affirmation, because it is the negation of the negation and grasps being in nothing
+
+## H1290 The Speculative (the Positively Rational Side)
+Page: 193
+FR: Il faut que le prédicat se montre lui-même comme sujet et il ne le peut que par son développement dialectique. C'est pourquoi une seule proposition ne saurait énoncer explicitement le spéculatif.
+Tr: The predicate must show itself as subject, and it can do so only through its dialectical development. That is why a single proposition cannot state the speculative explicitly.
+Note: From the chapter on the speculative proposition (Phenomenology, Preface).

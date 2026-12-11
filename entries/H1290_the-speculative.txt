@@ -58,3 +58,12 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
     DE: Es wird der Philosophie nicht so gut, einen Satz zu haben und sagen zu können: das ist oder ist nichts.
     — Jenaer Schriften, Werke 2, S. 559
+
+# ---- Secondary ----
+Secondary:
+  c'est pourquoi le troisième moment révèle la positivité de la dialectique; elle est la seule affirmation absolue, parce qu'elle est la négation de la négation et saisit l'être dans le néant
+    — Jean Hyppolite, Logique et existence (1953), p. 87
+    Tr: that is why the third moment reveals the positivity of dialectic; it is the only absolute affirmation, because it is the negation of the negation and grasps being in nothing
+  Il faut que le prédicat se montre lui-même comme sujet et il ne le peut que par son développement dialectique. C'est pourquoi une seule proposition ne saurait énoncer explicitement le spéculatif.
+    — Jean Hyppolite, Logique et existence (1953), p. 193
+    Tr: The predicate must show itself as subject, and it can do so only through its dialectical development. That is why a single proposition cannot state the speculative explicitly.

@@ -60,3 +60,9 @@ Citations:
     — Encyclopedia §83 (tr. Geraets, Suchting and Harris)
     DE: Die Logik zerfällt in drei Teile: I. Die Lehre von dem Sein. II. Die Lehre von dem Wesen. III. Die Lehre von dem Begriffe und der Idee. Nämlich in die Lehre von dem Gedanken: I. In seiner Unmittelbarkeit, - dem Begriffe an sich. II. In seiner Reflexion und Vermittlung, - dem Fürsichsein und Schein des Begriffes. III. In seinem Zurückgekehrtsein in sich selbst und seinem entwickelten Beisichsein, - dem Begriffe an und für sich.
     — Enzyklopädie I: Die Wissenschaft der Logik, §83, Werke 8, S. 179
+
+# ---- Secondary ----
+Secondary:
+  L'opposition de l'être et du néant, puis la première synthèse concrète, le devenir, constituent la base de toute la logique.
+    — Jean Hyppolite, Logique et existence (1953), p. 223
+    Tr: The opposition of being and nothing, then the first concrete synthesis, becoming, form the basis of the whole logic.

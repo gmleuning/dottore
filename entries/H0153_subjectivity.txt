@@ -76,3 +76,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: In jener Subjektivität ist die Bestimmtheit oder der Unterschied des Begriffes ein Schein, der unmittelbar aufgehoben und in das Fürsichsein oder die negative Einheit zurückgegangen ist, inhärierendes Prädikat.
     — Wissenschaft der Logik II, Werke 6, S. 466
+
+# ---- Secondary ----
+Secondary:
+  Les formes du jugement, comme du concept et du raisonnement, ne sont pas des formes vides. La pensée est toujours intuitive en même temps que discursive. Ces formes sont donc signifiantes par elles-mêmes; elles disent l'être autant que la pensée
+    — Jean Hyppolite, Logique et existence (1953), p. 168
+    Tr: The forms of judgment, like those of the concept and the syllogism, are not empty forms. Thought is always intuitive as well as discursive. These forms are therefore meaningful in themselves; they say being as much as thought

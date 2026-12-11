@@ -84,3 +84,9 @@ Citations:
     — Encyclopedia §202, Addition (tr. Geraets, Suchting and Harris)
     DE: Der Begriff als solcher ist nur erst das Innere dieses Prozesses und kommt hier noch nicht in seinem Fürsichsein zur Existenz.
     — Enzyklopädie I: Die Wissenschaft der Logik, §202 Zusatz, Werke 8, S. 358
+
+# ---- Secondary ----
+Secondary:
+  Ce n'est pas l'être qui apparaît, c'est lui-même qui s'apparaît, et donc se reconnaît. Le mouvement de sa position de soi, voilà ce que Hegel nomme le concept que nous pourrions traduire par le sens.
+    — Jean Hyppolite, Logique et existence (1953), p. 228
+    Tr: It is not being that appears; it is being itself that appears to itself, and so recognizes itself. The movement of its self-positing: that is what Hegel calls the concept, which we might translate as sense.

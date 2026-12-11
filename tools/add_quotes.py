@@ -22,6 +22,8 @@ A sheet is a header followed by one block per quotation (format in docs/making.m
     Note: (optional) why the quotation is filed here; not written to the entry
     Title: (optional) the piece within the work, when the sheet covers several (each poem of a group, say)
 
+    Tr: (optional) an unsourced translation of a quotation that stands in the original alone (no EN)
+
 A block without EN is a German-only citation, and a sheet with no EN-file or Translator has only such blocks (no current translation covers it). " … " separates the parts of a cut
 quotation; each part must be found in the text, in order. The check:
   * every EN part occurs in the translation, every DE part on the given page (or the next), allowing for OCR
@@ -29,6 +31,20 @@ quotation; each part must be found in the text, in order. The check:
   * with Order: same, the quotations come in the same order in both texts, so an English sentence paired with the
     German of another aphorism shows up as out of order;
   * the entry exists, and a quotation or phrase it already has is skipped.
+
+A sheet of commentary (Hyppolite, say) goes to the entries' Secondary field, below Hegel's passages, instead of
+Citations and Texts. Its header says so and names the original's language, which then replaces DE in the field names:
+
+    Title: Logique et existence
+    Section: Secondary
+    Orig: FR                                     blocks give the quotation as FR:, the header FR-file and FR-cite
+    FR-file: work/txt/Hyppolite, Jean. 1953 Logique et existence.md
+    FR-cite: Jean Hyppolite, Logique et existence (1953), p. {page}
+
+    ## H0001 Logic
+    Page: 3
+    FR: La Logique hégélienne part d'une identification de la pensée et de la chose pensée.
+    Tr: Hegel's Logic starts from an identification of thought and the thing thought.
 """
 import difflib, os, re, subprocess, sys, unicodedata
 
@@ -133,20 +149,31 @@ def locate(quote, text):
     return first, diffs
 
 
+def orig(head):
+    """the field name of the original-language quotation: DE, or what the header's Orig names (FR for Hyppolite)"""
+    return head.get('Orig', 'DE').upper()
+
+
 def check(head, blocks):
     N = E.nodes()
+    O = orig(head)
     en_text = norm(english(head['EN-file'])) if head.get('EN-file') else ''
-    pages = werke_pages(head['DE-file'])
+    if not os.path.exists(os.path.join(ROOT, head[f'{O}-file'])):
+        raise SystemExit(f"{head[f'{O}-file']} is missing (a text kept out of the repository: see the sheet's header)")
+    pages = werke_pages(head[f'{O}-file'])
+    secondary = head.get('Section') == 'Secondary'
     errors, notes, order = [], [], []
     for b in blocks:
         where = f"block at line {b['line']} ({b['node']})"
         if b['node'] not in N: errors.append(f'{where}: no such entry'); continue
-        if 'DE' not in b or 'Page' not in b: errors.append(f'{where}: needs Page and DE'); continue
+        if O not in b or 'Page' not in b: errors.append(f'{where}: needs Page and {O}'); continue
+        if secondary and b.get('EN'): errors.append(f'{where}: a Secondary sheet takes Tr, not EN'); continue
+        if b.get('Tr') and b.get('EN'): errors.append(f'{where}: Tr is for a quotation with no EN'); continue
         page = int(re.match(r'\d+', b['Page']).group())      # '422–423' for a quotation across a page break
         de_text = norm(' '.join(pages.get(p, '') for p in (page, page + 1)))
-        hit = locate(b['DE'], de_text)
-        if not hit: errors.append(f'{where}: German not found on page {page} of {head["DE-file"]}'); continue
-        if hit[1]: notes.append(f'{where}: German differs from the source text: ' + ', '.join(hit[1])[:300])
+        hit = locate(b[O], de_text)
+        if not hit: errors.append(f'{where}: {O} not found on page {page} of {head[f"{O}-file"]}'); continue
+        if hit[1]: notes.append(f'{where}: {O} differs from the source text: ' + ', '.join(hit[1])[:300])
         de_pos = page * 10 ** 6 + hit[0]
         if b.get('EN'):
             eh = locate(b['EN'], en_text)
@@ -161,6 +188,7 @@ def check(head, blocks):
 
 
 def apply(head, blocks):
+    if head.get('Section') == 'Secondary': return apply_secondary(head, blocks)
     entries, changed = E.load(), set()
     title, tr = head['Title'], head.get('Translator')
     de_src = lambda p: head['DE-cite'].format(page=p)       # noqa: E731
@@ -176,7 +204,7 @@ def apply(head, blocks):
                 rev = ', rev.' if b.get('Shown') else ''
                 cites += [b.get('Shown') or b['EN'], f'{E.CITE}{title} (tr. {tr}{rev})', E.DE + b['DE'], E.CITE + de_src(b['Page'])]
             else:
-                cites += [b['DE'], E.CITE + de_src(b['Page'])]
+                cites += [b['DE'], E.CITE + de_src(b['Page'])] + ([E.TR + b['Tr']] if b.get('Tr') else [])
             e['Citations'] = '\n'.join(cites); added_c += 1; changed.add(nid)
             texts = e.get('Texts', '').split('\n') if e.get('Texts') else []
             loc = E.SUB + de_loc(b['Page'])
@@ -195,6 +223,21 @@ def apply(head, blocks):
             e['Phr'] = E.from_lines('Phr', phr)
     n = E.save(entries, only=changed)
     print(f'{added_c} citations and {added_p} phrases added; {n} entry files rewritten')
+
+
+def apply_secondary(head, blocks):
+    """commentary: the original, its source line and an unsourced translation, into the entry's Secondary field"""
+    entries, changed, O = E.load(), set(), orig(head)
+    added = 0
+    for b in blocks:
+        e, nid = entries[b['node']], b['node']
+        lines = e['Secondary'].split('\n') if e.get('Secondary') else []
+        have = {norm(l) for l in lines if not l.startswith((E.CITE, E.TR, E.DE))}
+        if norm(b[O]) in have: continue
+        lines += [b[O], E.CITE + head[f'{O}-cite'].format(page=b['Page'])] + ([E.TR + b['Tr']] if b.get('Tr') else [])
+        e['Secondary'] = '\n'.join(lines); added += 1; changed.add(nid)
+    n = E.save(entries, only=changed)
+    print(f'{added} secondary citations added; {n} entry files rewritten')
 
 
 if __name__ == '__main__':

@@ -108,3 +108,9 @@ Citations:
   Contradictio est regula veri, non contradictio falsi.
     — Jenaer Schriften, Werke 2, S. 533
     Tr: Contradiction is the rule of the true, non-contradiction of the false.
+
+# ---- Secondary ----
+Secondary:
+  La contradiction était à éviter absolument, mais il n'en est plus de même de la contradiction spéculative. Elle est inévitable si la connaissance de l'être est en même temps connaissance de soi. Cette contradiction ne provient plus alors d'un écart de la connaissance positive, elle n'est pas une illusion, mais un moment nécessaire.
+    — Jean Hyppolite, Logique et existence (1953), p. 116–117
+    Tr: Contradiction was to be avoided absolutely, but the same no longer holds of speculative contradiction. It is inevitable if knowledge of being is at the same time knowledge of self. This contradiction then no longer comes from a lapse in positive knowledge; it is not an illusion but a necessary moment.
