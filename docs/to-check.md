@@ -71,9 +71,17 @@ reason to keep it so, at least for the Doctrine of Essence.
 - **Proposal:** keep the Science of Logic's order in the Logic. Leave this item open only in case the Encyclopaedia's
   order is wanted for the Logic too.
 
+### 4. Alteration of Quantum (60): where Hegel's derivation is thin
+
+Houlgate (pp. 152–7) argues that Hegel moves too quickly from the degree, which has its determinacy in other quanta,
+to the claim that quantum must alter, and grounds the alteration instead in the quantum that is both extensive and
+intensive. He admits Hegel's text does not say this. The definition of 60 follows Hegel's own sentence ("Ein Quantum
+ist also seiner Qualität nach in absoluter Kontinuität mit seiner Äußerlichkeit", S. 259) and should stay as it is.
+Recorded so that nobody imports Houlgate's reconstruction as Hegel's.
+
 ## Citations
 
-### 4. Werke page numbers that could not be settled
+### 5. Werke page numbers that could not be settled
 
 `tools/cite/check_pages.py` checks the Werke page of every German quotation against the Werke text, and corrects
 it where the printed page numbers are legible. The first run corrected 1,394 pages. The cause was
