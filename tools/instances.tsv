@@ -13,13 +13,13 @@ H0803	kylie	27
 H0803	military group	67
 H0802	GI	16
 H0802	allies	26
-H0759	cheese	32
-H0759	coloring	101
-H0759	baked goods	42
-H0759	coffee	18
-H0759	cooking	28
-H0759	cigar	20
-H0759	street drug	55
+H0760	cheese	32
+H0760	coloring	101
+H0760	baked goods	42
+H0760	coffee	18
+H0760	cooking	28
+H0428	cigar	20
+H0428	street drug	55
 H0393	chemotherapy	48
 H0393	medical care	59
 H0393	healthcare	31
@@ -79,8 +79,8 @@ H0262	weather condition	58
 H0344	shoulder bone	49
 H0357	face	16
 H0357	external body part	32
-H0757	sent	19
-H0757	appropriation	21
+H0765	sent	19
+H0765	appropriation	21
 H0757	income	54
 H0740	mother	31
 H0740	mummy	31
@@ -105,3 +105,4 @@ H0782	rails	5
 H0793	politics	50
 H0803	captain	12
 H0803	cavalry	13
+H0386	horse	41
