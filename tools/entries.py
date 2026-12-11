@@ -28,7 +28,7 @@ The Hegel slide comes last: Def (Hegel's definition of the concept, one paragrap
 work's title, then its locations indented deeper, one per line), Citations (quotations, one per line, each followed by a
 deeper-indented line '— source'; a quotation may then have its German original on a line 'DE: ...', followed by the
 German's own '— source' line). A quotation that stands in the original alone (German, Latin) and has no published
-translation may carry an unsourced translation, made by Claude, on a line 'Tr: ...' after its source; the page shows
+translation may carry an unsourced translation on a line 'Tr: ...' after its source; the page shows
 the original and opens the translation on a click. The Citations header is written even when there are none yet:
 
     Def: The feeling soul is ...
@@ -61,7 +61,7 @@ SINGLE = {'G', 'Gloss', 'HGloss', 'Def'}
 LINES = {'Texts', 'Citations'}   # kept line by line (joined with newlines inside the tools)
 CITE = '— '    # in Citations, a line starting with this is the source of the quote (or of the German) above it
 DE = 'DE: '    # in Citations, the German original of the quote above
-TR = 'Tr: '    # in Citations, an unsourced (Claude) translation of the original-language quote above
+TR = 'Tr: '    # in Citations, an unsourced translation of the original-language quote above
 SUB = '· '     # inside the tools, marks a location in Texts (in the file: a line indented deeper than its work's title)
 GROUPED = {'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst'}
 END = ('.', '!', '?')
