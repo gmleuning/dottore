@@ -29,6 +29,7 @@ Phr:
   the abstract either-or [Hegel]
   without the understanding there is no fixity or determinacy [Hegel]
   we murder to dissect [Wordsworth]
+  reason without understanding is nothing, but the understanding is still something without reason [Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: The understanding is the first of the three sides that every logical content has. These are not three parts of the logic but moments of every concept and of everything true, and the understanding can hold all three apart under itself, though then they are not seen in their truth. Thinking as understanding stops at fixed determinacy and its distinctness from other determinacies, and takes such a restricted abstraction as subsisting on its own and simply being. It must be conceded its right and merit: without it there is no fixity or determinacy, in theory or in practice, and cognition begins by grasping given objects in their determinate distinctions. Its limit is that it keeps its abstractions apart, in the abstract either-or, so that its finite determinations pass over, by their own dialectic, into their opposites.
@@ -36,6 +37,8 @@ Texts:
   The Encyclopaedia Logic
     §79
     §80
+  Aphorisms from the Wastebook
+    Werke 2, S. 551
 Citations:
   With regard to its form, the logical has three sides: (a) the side of abstraction or of the understanding, (β) the dialectical or negatively rational side, [and] (γ) the speculative or positively rational one.
     — Encyclopedia §79 (tr. Geraets, Suchting and Harris)
@@ -49,3 +52,7 @@ Citations:
     — Encyclopedia §80, Addition (tr. Geraets, Suchting and Harris)
     DE: Das Weitere ist dann aber, daß vor allen Dingen auch dem bloß verständigen Denken sein Recht und sein Verdienst zugestanden werden muß, welches überhaupt darin besteht, daß sowohl auf dem theoretischen als auch auf dem praktischen Gebiet es ohne Verstand zu keiner Festigkeit und Bestimmtheit kommt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §80 Zusatz, Werke 8, S. 169
+  The barbarian is amazed when he hears that the square of the hypotenuse is equal to the sum of the squares of the other two sides. He thinks it could also be otherwise, is in a perfect fright before the understanding and cannot go beyond intuition. Reason without understanding is nothing, but the understanding is still something without reason. Understanding cannot be given as a gift.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
+    DE: Der Barbar verwundert sich, wenn er hört, daß das Quadrat der Hypotenuse gleich sei der Summe des Quadrats beider Katheten. Er meint, es könne auch anders sein, fürchtet sich vorzüglich vor dem Verstande und bleibt in der Anschauung. Die Vernunft ohne Verstand ist nichts, der Verstand doch etwas ohne Vernunft. Der Verstand kann nicht geschenkt werden.
+    — Aphorismen aus Hegels Wastebook, Werke 2, S. 551

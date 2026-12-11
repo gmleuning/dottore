@@ -28,6 +28,7 @@ Phr:
   la Révolution dévore ses enfants [Fr.] [the revolution devours its children]
   the Reign of Terror
   verdächtig zu sein tritt an die Stelle oder hat die Bedeutung und Wirkung, schuldig zu sein [Ger.] [Hegel, Phenomenology]
+  la mort [Fr.] [Robespierre's answer to everything, Hegel, Wastebook]
 
 # ---- Hegel ----
 Def: Terror is what absolute freedom does when only negative doing remains to it. To act at all, the universal will must gather itself into one individual at the head, excluding all others from the deed, so that it is no deed of universal self-consciousness. Its sole work is a death with no inner extent or fulfilment, the negation of the empty point of the free self, the coldest and emptiest of deaths. In this meaningless negativity the terror turns suddenly into the positive knowledge of universal will.
@@ -37,6 +38,8 @@ Texts:
     ¶592
   The Philosophy of History
     Werke 12, S. 533
+  Aphorisms from the Wastebook
+    Werke 2, S. 546
 Citations:
   Universal freedom can thus produce neither a positive work nor a positive deed, and there remains for it only the negative doing. It is only the fury of disappearing.
     — The Phenomenology of Spirit ¶589 (tr. Pinkard)
@@ -52,3 +55,5 @@ Citations:
     — Phänomenologie des Geistes, Werke 3, S. 437
   Es herrschen jetzt die Tugend und der Schrecken; denn die subjektive Tugend, die bloß von der Gesinnung aus regiert, bringt die fürchterlichste Tyrannei mit sich.
     — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 533
+  Die Antwort, die Robespierre auf alles gab - hier hatte einer dies gedacht, jenes getan, dies gewollt oder jenes gesagt -, war: la mort! Ihre Einförmigkeit ist höchst langweilig, aber sie paßt auf alles. … Ich kann alles töten, von allem abstrahieren. So ist der Eigensinn unüberwindlich und kann an ihm selbst alles überwinden. Aber das Höchste, was zu überwinden wäre, wäre gerade diese Freiheit, dieser Tod selbst.
+    — Aphorismen aus Hegels Wastebook, Werke 2, S. 546

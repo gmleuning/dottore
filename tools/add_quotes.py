@@ -1,0 +1,189 @@
+"""Add quotations and phrases from one of Hegel's minor works, kept in a source sheet in minor-works/.
+
+    python tools/add_quotes.py minor-works/wastebook.txt            # check the sheet against the texts in data/txt
+    python tools/add_quotes.py minor-works/wastebook.txt --apply    # check, then write into entries/
+
+A sheet is a header followed by one block per quotation (format in docs/making.md, "Minor works"):
+
+    Title: Aphorisms from the Wastebook          the work as Texts and the English source line name it
+    Translator: Klein, Roochnik and Tucker
+    EN-file: data/txt/....pdf                    the translation (pdf or txt)
+    DE-title: Aphorismen aus Hegels Wastebook
+    DE-volume: 2
+    DE-file: data/txt/Hegel, GWF. Werke 02 Jenaer Schriften.md
+    Order: same                                  the translation keeps the German order (lets the check catch mispairings)
+
+    ## H0609 The Truth of Enlightenment
+    Page: 540
+    EN: A party may be said to exist when it falls apart internally. … For in falling apart ...
+    Shown: (optional) the English as the page shows it, when the translation is revised; the source line then says "rev."
+    DE: Eine Partei ist dann, wenn sie in sich zerfällt. … Denn im Zerfallen ...
+    Phr: (optional, repeatable) a phrase for the entry's Phr row, with its attribution in brackets
+    Note: (optional) why the quotation is filed here; not written to the entry
+
+A block without EN is a German-only citation (no current translation covers it). " … " separates the parts of a cut
+quotation; each part must be found in the text, in order. The check:
+  * every EN part occurs in the translation, every DE part on the given Werke page (or the next), allowing for OCR
+    slips and footnotes in the source (95% of the characters must match; corrections are listed);
+  * with Order: same, the quotations come in the same order in both texts, so an English sentence paired with the
+    German of another aphorism shows up as out of order;
+  * the entry exists, and a quotation or phrase it already has is skipped.
+"""
+import difflib, os, re, subprocess, sys, unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import entries as E  # noqa: E402
+
+CUT = ' … '
+
+
+def norm(s):
+    """letters and digits only, lower case, accents kept apart from their letters removed"""
+    s = unicodedata.normalize('NFKC', s).replace('ß', 'ss').replace('ſ', 's')
+    s = re.sub(r'(\w)- (?=[a-zäöü])', r'\1', s)                  # a word broken across a line: "anneh- men"
+    s = unicodedata.normalize('NFKD', s.lower())
+    return ''.join(c for c in s if c.isalnum() and not unicodedata.combining(c))
+
+
+def read_sheet(path):
+    head, blocks, cur = {}, [], None
+    for n, line in enumerate(open(path, encoding='utf-8'), 1):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('#') and not line.startswith('## '): continue
+        if line.startswith('## '):
+            cur = {'node': line[3:].split()[0], 'line': n, 'Phr': []}; blocks.append(cur); continue
+        m = re.match(r'([A-Za-z-]+):\s*(.*)$', line)
+        if not m: raise SystemExit(f'{path}:{n}: not a field: {line[:60]!r}')
+        k, v = m.groups()
+        if cur is None: head[k] = v
+        elif k == 'Phr': cur['Phr'].append(v)
+        else: cur[k] = v
+    return head, blocks
+
+
+def english(path):
+    path = os.path.join(ROOT, path)
+    if path.endswith('.pdf'):
+        return subprocess.run(['pdftotext', path, '-'], capture_output=True, text=True, check=True).stdout
+    return open(path, encoding='utf-8').read()
+
+
+def werke_pages(path):
+    """page number -> text, from a Werke file with one printed page per line ending in its number.
+    OCR spoils some numbers ('55°', '$66'); they are counted on from the last good one."""
+    lines = [l.strip() for l in open(os.path.join(ROOT, path), encoding='utf-8') if l.strip()]
+    raw = [int(m.group(1)) if (m := re.search(r'(\d+)\s*$', l)) else None for l in lines]
+    nums = list(raw)
+    for i in range(1, len(raw)):
+        prev = nums[i - 1]
+        if prev is None or nums[i] == prev + 1: continue
+        j = next((j for j in range(i + 1, min(i + 4, len(raw))) if raw[j] is not None), None)
+        if j is not None and raw[j] == prev + (j - i + 1):
+            nums[i] = prev + 1                      # a spoilt or missing number between good ones
+    return {n: l for n, l in zip(nums, lines) if n is not None}
+
+
+def find(part, text, start=0):
+    """position of part in text (both normalized) from start, allowing 5% damage. -> (pos, end, diffs) or None;
+    diffs lists what differs (quotation -> source), empty when the part occurs as it is"""
+    p, t = norm(part), text
+    i = t.find(p, start)
+    if i >= 0: return i, i + len(p), []
+    k = min(24, max(8, len(p) // 4))
+    for off in sorted({0, len(p) // 3, 2 * len(p) // 3, max(0, len(p) - k)}):
+        for a in re.finditer(re.escape(p[off:off + k]), t[start:]):
+            i = max(start, start + a.start() - off - 40)
+            window = t[i:i + int(len(p) * 1.5) + 400]
+            sm = difflib.SequenceMatcher(None, p, window, autojunk=False)
+            blocks = [b for b in sm.get_matching_blocks() if b.size >= 3]
+            if sum(b.size for b in blocks) >= 0.95 * len(p):
+                b0, b1 = blocks[0], blocks[-1]
+                sm = difflib.SequenceMatcher(None, p, window[b0.b - b0.a:b1.b + b1.size + (len(p) - b1.a - b1.size)], autojunk=False)
+                diffs = [f'{p[i1:i2]!r}->{sm.b[j1:j2]!r}' for op, i1, i2, j1, j2 in sm.get_opcodes() if op != 'equal']
+                return i + b0.b - b0.a, i + b1.b + b1.size, diffs
+    return None
+
+
+def locate(quote, text):
+    """every part of a cut quotation, in order. -> (first pos, all exact) or None"""
+    pos, first, diffs = 0, None, []
+    for part in quote.split(CUT):
+        hit = find(part.strip(' …'), text, pos)
+        if not hit: return None
+        first = hit[0] if first is None else first
+        pos = hit[1]; diffs += hit[2]
+    return first, diffs
+
+
+def check(head, blocks):
+    N = E.nodes()
+    en_text = norm(english(head['EN-file']))
+    pages = werke_pages(head['DE-file'])
+    errors, notes, order = [], [], []
+    for b in blocks:
+        where = f"block at line {b['line']} ({b['node']})"
+        if b['node'] not in N: errors.append(f'{where}: no such entry'); continue
+        if 'DE' not in b or 'Page' not in b: errors.append(f'{where}: needs Page and DE'); continue
+        page = int(b['Page'])
+        de_text = norm(' '.join(pages.get(p, '') for p in (page, page + 1)))
+        hit = locate(b['DE'], de_text)
+        if not hit: errors.append(f'{where}: German not found on Werke {head["DE-volume"]}, S. {page}'); continue
+        if hit[1]: notes.append(f'{where}: German differs from the Werke text: ' + ', '.join(hit[1])[:300])
+        de_pos = page * 10 ** 6 + hit[0]
+        if b.get('EN'):
+            eh = locate(b['EN'], en_text)
+            if not eh: errors.append(f'{where}: English not found in the translation'); continue
+            if eh[1]: notes.append(f'{where}: English differs from the translation: ' + ', '.join(eh[1])[:300])
+            order.append((de_pos, eh[0], where))
+    if head.get('Order') == 'same':
+        order.sort()
+        for (d1, e1, w1), (d2, e2, w2) in zip(order, order[1:]):
+            if e2 < e1: errors.append(f'{w2}: comes after {w1} in the German but before it in the English: check the pairing')
+    return errors, notes
+
+
+def apply(head, blocks):
+    entries, changed = E.load(), set()
+    title, tr = head['Title'], head['Translator']
+    de_src = lambda p: f"{head['DE-title']}, Werke {head['DE-volume']}, S. {p}"   # noqa: E731
+    added_c = added_p = 0
+    for b in blocks:
+        e, nid = entries[b['node']], b['node']
+        cites = e.get('Citations', '').split('\n') if e.get('Citations') else []
+        have = {norm(l[len(E.DE):] if l.startswith(E.DE) else l) for l in cites if not l.startswith(E.CITE)}
+        if norm(b['DE']) not in have and norm(b.get('Shown') or b.get('EN') or '') not in have:
+            if b.get('EN'):
+                rev = ', rev.' if b.get('Shown') else ''
+                cites += [b.get('Shown') or b['EN'], f'{E.CITE}{title} (tr. {tr}{rev})', E.DE + b['DE'], E.CITE + de_src(b['Page'])]
+            else:
+                cites += [b['DE'], E.CITE + de_src(b['Page'])]
+            e['Citations'] = '\n'.join(cites); added_c += 1; changed.add(nid)
+            texts = e.get('Texts', '').split('\n') if e.get('Texts') else []
+            loc = E.SUB + f"Werke {head['DE-volume']}, S. {b['Page']}"
+            if title not in texts: texts += [title, loc]
+            else:
+                i = texts.index(title) + 1
+                while i < len(texts) and texts[i].startswith(E.SUB): i += 1
+                if loc not in texts[texts.index(title):i]: texts.insert(i, loc)
+            e['Texts'] = '\n'.join(texts)
+        if b['Phr']:
+            phr = E.to_lines('Phr', e['Phr']) if e.get('Phr') else []
+            for p in b['Phr']:
+                if '; ' in p: raise SystemExit(f'{nid}: a phrase cannot contain "; ": {p}')
+                if norm(p) not in {norm(x) for x in phr}:
+                    phr.append(p); added_p += 1; changed.add(nid)
+            e['Phr'] = E.from_lines('Phr', phr)
+    n = E.save(entries, only=changed)
+    print(f'{added_c} citations and {added_p} phrases added; {n} entry files rewritten')
+
+
+if __name__ == '__main__':
+    if len(sys.argv) < 2: raise SystemExit(__doc__)
+    head, blocks = read_sheet(sys.argv[1])
+    errors, notes = check(head, blocks)
+    for x in notes: print('note:', x)
+    for x in errors: print('ERROR:', x)
+    print(f'{len(blocks)} blocks checked, {len(errors)} errors')
+    if errors: sys.exit(1)
+    if '--apply' in sys.argv: apply(head, blocks)
