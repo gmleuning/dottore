@@ -1,0 +1,43 @@
+# 979 General Character of Roman Architecture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 3. Styles of Classical Architecture
+G: Allgemeiner Charakter der römischen Architektur
+Gloss: The general nature of Roman building: grand, practical and civic.
+HGloss: Roman building, grand, practical and magnificent, serving the purposes of the state and of luxury.
+
+N:
+  general character of Roman architecture; Roman engineering, grandeur, utility, magnificence, amphitheatre, Colosseum, basilica, baths, forum, aqueducts, roads
+  Roman building, Roman grandeur, practicality, engineering, the aqueduct, the triumphal arch, the villa, the road, the Pantheon
+
+V:
+  engineer, aggrandize, span, pave
+  vault, construct
+
+Adj:
+  Roman, magnificent, utilitarian, imperial, monumental
+  grand, grandiose, practical, civic, engineered
+
+Adv:
+  magnificently
+  grandly, practically, on a grand scale, for use
+
+F:
+  Latin: thermae
+
+Phr:
+  all roads lead to Rome
+  bread and circuses
+
+# ---- Hegel ----
+Def: Roman architecture generally differs wholly in range and character from the Greek: the Romans were skilful in the mechanics of building and made richer, more magnificent works with less nobility and grace. New purposes arose, theatres, amphitheatres and the luxurious villas and baths of private life, whereas the Greeks lavished beauty only on public buildings. It later served Italians and French as a model.
+Texts:
+  Aesthetics
+    Architecture › Classical Architecture › The Different Styles in Classical Architecture › General Character of Roman Architecture
+Citations:
+  Whereas the Romans are skilful in the mechanics of building, and although their buildings are richer and more magnificent, they have less nobility and grace.
+    — Aesthetics, The Different Styles in Classical Architecture › General Character of Roman Architecture (tr. Knox)
+    DE: … der Einfachheit sowie in der leichten Zierlichkeit ihrer Zieraten aus; die Römer dagegen sind künstlich zwar im Mechanischen, doch reicher, prunkender und von geringerem Adel und Anmutigkeit.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 329
+  For, as I said at the beginning, the Greeks devoted the splendour and beauty of art only to public buildings; their private houses remained insignificant.
+    — Aesthetics, The Different Styles in Classical Architecture › General Character of Roman Architecture (tr. Knox)
+    DE: Denn wie ich schon anfangs sagte, verwendeten die Griechen die Pracht und Schönheit der Kunst nur für das öffentliche; ihre Privat Wohnungen blieben unbedeutend.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 329

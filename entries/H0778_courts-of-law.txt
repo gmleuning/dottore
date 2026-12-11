@@ -1,0 +1,114 @@
+# 778 Courts of Law
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › b. Administration of Justice
+G: Gericht
+Gloss: The tribunals in which the law is applied.
+HGloss: The courts, where the law is applied to the particular case.
+
+N:
+  courts of law; court, tribunal, bench, bar, judge, jury, trial, hearing, proceedings, litigation, verdict &c H0669, judgment, sentence, forum
+  appeal, appeal motion, writ of error
+  board, judicatory†, court of justice, court of law, court of arbitration, administrative court, inquisition, guild
+  decision, determination, finding, decree, findings of fact, findings of law
+  condemnation, conviction, penalty, proscription, damnation, death warrant
+  justice, justiciar, justiciary, chancellor, justice of assize, judge of assize, recorder, common sergeant, puisne judge, assistant judge, county court judge, conservator of the peace, justice of the peace, J.P, magistrate, police magistrate, beak [Slang], his worship, his honor, his lordship
+  justice seat, judgment seat, mercy seat, woolsack, bar of justice, dock, hustings, bureau, drumhead, jury box, witness box, cutcherry†
+  municipality, corporation, bailiwick, shrievalty, lord lieutenant, sheriff, shire reeve, shrieve†, constable, selectman, police, police force, the fuzz [Sarc.], constabulary, bumbledom†
+  accusation, charge, imputation, inculpation, exprobration†, delation, crimination, incrimination, accrimination†, recrimination, invective, denunciation, denouncement, libel, citation, arraignment, impeachment, appeachment†, indictment, bill of indictment, true bill, lawsuit
+  gravamen of a charge, head and front of one's offending, scandal &c H0604
+  accuser, prosecutor, plaintiff, relator, informer, appellant
+  accused, defendant, prisoner, perpetrator, panel, respondent, litigant
+  publicity of trials
+  legal eagle, ambulance chaser, shyster, mouthpiece [Slang], brief [Slang], solicitor, DA, the defence, plea bargain, rap [Slang], beef [Slang], kangaroo court, show trial
+  attorney, lawyer, counsel, tubman†
+  barrister
+  trial attorney, defense attorney, trial lawyer, defense lawyer, divorce lawyer, public defender, law agent
+  minutes, blame, transactions, complainant, responder, discommendation†
+  detective, investigator, investigation, prosecution, defence attorney, settlement, testimony, witness, evidence, alibi, acquittal, parole, probation, bail, testification†
+  judicature, assizes
+  attainture†, attaintment†
+  trier, hearing officer, hearing examiner, chief justice, trial judge, public prosecutor, prosecuting officer, prosecuting attorney, state attorney, district attorney, state's attorney, vakil
+
+V:
+  try, hear, adjudicate &c H0669, judge, sentence, acquit, convict, rule, sue
+  settle, pass an opinion, give an opinion, decide, pronounce, pass judgment, pass sentence, find, give judgment, deliver judgment, adjudge, arbitrate, award, report, bring in a verdict, make absolute, set a question at rest, confirm &c H0667
+  hear a cause, sit in judgment
+  condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint†, confiscate, proscribe, sequestrate, nonsuit
+  accuse, tax, impute, twit, taunt with, reproach
+  brand with reproach, stigmatize, slur, cast a stone at, cast a slur on, incriminate, criminate, inculpate, implicate, call to account &c H0535, take to blame, take to task, put in the black book, betongue†
+  inform against, indict, denounce, arraign, impeach, appeach†, have up, show up, pull up, challenge, cite, lodge a complaint, prosecute, bring an action against, blow upon
+  charge with, saddle with, lay to one's door, lay charge, lay the blame on, cast in one's teeth, throw in one's teeth, cast the first stone at
+  have a rod in pickle for, keep a rod in pickle for, have a crow to pluck with
+  trump up a charge
+  refer
+  implead†
+
+Adj:
+  judicial, forensic, curial, juridical, tribunal
+  executive, administrative, municipal, inquisitorial, causidical†, judiciary
+  learned in the law, at the bar, esquire, esquired
+  accusing, accusatory, accusative, imputative, denunciatory, recriminatory, criminatory†
+  suspected, under suspicion, under a cloud, under surveillance, in custody, in detention, in the lockup, in the watch house, in the house of detention
+  accusable, imputable, indefensible, inexcusable, unpardonable, unjustifiable, vicious &c H0838, irremissible†
+  Int, look at home
+  answering, appellate, incriminating, unforgivable
+
+Adv:
+  in court, before the bench
+  judicially
+
+F:
+  Latin: curia, sub judice, certiorari, res judicata, tu quoque argument, argumentum ad hominem, scandalum magnatum, tu quoque &c H0716
+  Greek: dikastērion
+  French: gendarmerie, procès-verbal, mise en demeure [formal notice], fin de non-recevoir [plea of inadmissibility]
+  Arabic: qāḍī [judge]
+
+Phr:
+  audi alteram partem [Lat.] [hear the other side]
+  trial by jury
+  to have one's day in court
+  order in court
+  dictum de dicto [Lat.]
+  mise en evidence [Fr.]
+  honi sot qui mal y pense
+  good wine needs no bush
+  the breath of accusation kills an innocent name [Shelley]
+  thou can'st not say I did it [Macbeth]
+  die Weltgeschichte ist das Weltgericht [Ger.]
+  a Daniel come to judgment [Merchant of Venice]
+  banco regis [Lat.]
+  adhuc sub judice lis est [Lat.]
+  accedas ad curiam [Lat.]
+  transeat in exemplum [Lat.]
+  nemo bis punitur pro codem delicto [Lat.]
+  mutato nomine de te fabula narratur [Lat.]
+  unrespited, unpitied, unreprieved [Paradise Lost]
+
+# ---- Hegel ----
+Def: The courts of law are the public authority that knows and actualizes what is right in particular cases, without the subjective feeling of particular interest. By taking the form of law, right steps into existence and must assert itself as universal against particular willing and opinion; this is the work of the court.
+Texts:
+  The Philosophy of Right
+    §102
+    §§219–229
+    §224 Zusatz
+  Aesthetics
+    Werke 13, S. 242
+    Werke 14, S. 65
+Citations:
+  By taking the form of law, right steps into existence [Dasein]. It is then something on its own account [für sich], and in contrast with particular willing and opinion about what is right, it is self-subsistent and has to assert itself as something universal.
+    — The Philosophy of Right §219 (tr. Knox, rev. Houlgate)
+    DE: … in welcher er zunächst ist und diese als Gestalt am abstrakten Rechte hat, aufzuheben (§ 21), - somit sich zunächst in dem Gegensatze des allgemeinen an sich und des einzelnen für sich seienden Willens zu setzen und dann durch das Aufheben dieses Gegensatzes, die Negation der Negation, sich als Wille in seinem Dasein …
+    — Grundlinien der Philosophie des Rechts, §219, Werke 7, S. 198
+  Legal punishment makes the universal and established law prevail against crime, and it operates according to universal norms through the organs of the public authority, through courts and judges who, as persons, are only incidental.
+    — Aesthetics (tr. Knox)
+    DE: Die gesetzliche Strafe macht das allgemeine festgesetzte Recht gegen das Verbrechen geltend und übt sich durch ihre Organe der öffentlichen Gewalt, durch Gericht und Richter, welche als Person das Akzidentelle sind, nach allgemeinen Normen aus.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 242
+  It is true that the members of a tribunal are also persons, but their will is the universal will of the law, and they do not seek to include in the punishment anything but what is naturally present in the matter [Sache] in hand.
+    — The Philosophy of Right §102 (tr. Nisbet)
+    DE: Die Personen des Gerichts sind zwar auch Personen, aber ihr Wille ist der allgemeine des Gesetzes, und sie wollen nichts in die Strafe hineinlegen, was nicht in der Natur der Sache sich vorfindet.
+    — Grundlinien der Philosophie des Rechts, §102, Werke 7, S. 197
+  A court, human on the whole, at the head of which stands Athene herself as the concrete spirit of the people, is to resolve the conflict.
+    — Aesthetics (tr. Knox)
+    DE: Ein menschliches Gericht als Ganzes, an dessen Spitze Athene als der konkrete Volksgeist selber steht, soll die Kollision zur Lösung bringen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 65
+  Daß nun solche empirische Wahrheit einer Begebenheit zu erkennen in der eigentlich juristischen Bestimmung eines Gerichts, daß in dieser eine eigentümliche Qualität hierfür und damit ein ausschließendes Recht an sich und Notwendigkeit liege, dies aufzuzeigen machte einen Hauptgesichtspunkt bei der Frage aus, inwiefern den förmlichen juristischen Gerichtshöfen das Urteil über das Faktum wie über die Rechtsfrage zuzuschreiben sei.
+    — Grundlinien der Philosophie des Rechts, §224 Zusatz, Werke 7, S. 379

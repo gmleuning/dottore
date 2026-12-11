@@ -1,0 +1,35 @@
+# 1129 Folk Song
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › b. Lyric Poetry › ii. Particular Aspects of Lyric › xxx. Kinds of Lyric Proper › c. Song › i. Song Proper
+G: Volkslied
+Gloss: The songs of a people.
+HGloss: The folk song, in which a people's feeling finds its voice anonymously.
+
+N:
+  folk song; Volkslied, folk ballad, the song of the people, work song
+  ballad, lullaby, roundelay
+
+Adj:
+  balladic
+
+# ---- Hegel ----
+Def: Folk songs, because of their immediacy, generally remain at the level of song and usually demand a tune. Their subject is national deeds and events in which a nation feels its very life and which live in its memory, or else the feelings and situations of the classes, sympathy with nature and intimate human relations, in every note of joy and grief.
+Texts:
+  Aesthetics
+    Poetry › Lyric Poetry › Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper
+Citations:
+  Their subject-matter consists of national deeds and events in which the nation has a sense of its very own life and which are alive in its memory.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: Sie erhalten teils die nationalen Taten und Begebnisse, in welchen das Volk sein eigenstes Leben empfindet, in der Erinnerung wach …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 458
+  Alternatively they directly express the feelings and situations of the different classes, sympathy with nature, and the most intimate human relationships, and they strike most various notes of joy or of grief and melancholy.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: … teils sprechen sie die Empfindungen und Situationen der verschiedenen Stände, das Mitleben mit der Natur und den nächsten menschlichen Verhältnissen unmittelbar aus und stimmen die verschiedenartigsten Tone der Lustigkeit oder Trauer und Wehmut an.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 458
+  Yet, within poetry, folk-song is in the highest degree national and tied up with the natural side of a people's life, and on this account folk-song belongs to periods of lesser spiritual development and preserves to the maximum the simplicity of a natural existence.
+    — Aesthetics (tr. Knox)
+    DE: Innerhalb der Poesie ist wiederum das Volkslied am meisten nationell und an Seiten der Natürlichkeit geknüpft, weshalb das Volkslied auch den Zeiten geringer geistiger Ausbildung angehört und am meisten die Unbefangenheit des Natürlichen bewahrt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 368
+  Folk-song is sung from the heart as if spontaneously, like nature’s song; but free art is conscious of itself, it desires to know and intend what it is producing; culture is needed for this knowledge, and perfection demands a practised virtuosity in production.
+    — Aesthetics (tr. Knox)
+    DE: Das Volkslied singt sich gleichsam unmittelbar wie ein Naturlaut aus dem Herzen heraus; die freie Kunst aber ist sich ihrer selbst bewußt, sie verlangt ein Wissen und Wollen dessen, was sie produziert, und bedarf einer Bildung zu diesem Wissen sowie einer zur Vollendung durchgeübten Virtuosität des Hervorbringens.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 435

@@ -1,0 +1,42 @@
+# 1025 Historical Stages in the Development of Sculpture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture
+G: Geschichtliche Entwicklungsstufen der Skulptur
+Gloss: The historical course of sculpture.
+HGloss: The historical course of sculpture, from Egypt through Greece and Rome to Christian art.
+
+N:
+  historical stages in the development of sculpture; Egyptian, archaic Greek, classical, Hellenistic, Roman, Christian sculpture
+  the history of sculpture, the stages of sculpture, the course of sculpture, epochs, periods, Egyptian Greek and Christian sculpture, the severe style, the ideal style, the pleasing style
+  archaism
+
+V:
+  develop, evolve
+  unfold, progress, advance, mature, decline
+
+Adj:
+  historical, archaic, classical, Hellenistic
+  developmental, successive, progressive
+
+Adv:
+  historically
+  by stages, successively, in the course of time
+
+Phr:
+  from the archaic smile to Laocoön
+  from Egypt to Rome
+  the rise and fall of the ideal
+
+# ---- Hegel ----
+Def: Historical stages of sculpture arise because the ideal has behind it the symbolic mode it must surmount and ahead the romantic that supersedes it, and both use the human form. So the history includes Egyptian sculpture as preamble, Greek sculpture with the Roman as its proper development, and Christian sculpture with its own principle.
+Texts:
+  Aesthetics
+    Sculpture › Historical Stages in the Development of Sculpture
+Citations:
+  Both the symbolic and the romantic forms of art likewise take the human form as the medium of their portrayals; they cling to its spatial outline and therefore display it visibly in the manner of sculpture.
+    — Aesthetics, Sculpture › Historical Stages in the Development of Sculpture (tr. Knox)
+    DE: Beide Kunstformen, die symbolische wie die romantische, ergreifen nun gleichfalls als Element ihrer Darstellung die menschliche Gestalt, deren räumliche Form sie festhalten und deshalb in Weise der Skulptur sichtbar herausstellen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 448
+  Consequently when our business is with the historical development of sculpture we have to discuss not merely Greek and Roman sculpture, but oriental and Christian sculpture as well.
+    — Aesthetics, Sculpture › Historical Stages in the Development of Sculpture (tr. Knox)
+    DE: Wir haben deshalb, wenn es darauf ankommt, auch der historischen Entwicklung Erwähnung zu tun, nicht nur von griechischer und römischer, sondern ebenso auch von orientalischer und christlicher Skulptur zu sprechen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 448

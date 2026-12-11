@@ -1,0 +1,53 @@
+# 1146 Actor's Art
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › c. Dramatic Poetry › ii. External Execution of a Dramatic Work of Art
+G: Die Schauspielkunst
+Gloss: The art of the actor.
+HGloss: The actor's art, which gives the poet's figures living presence.
+
+N:
+  the actor's art; acting, performance, impersonation &c H0836, histrionics, thespianism, the actor, player, thespian, mime, the mask
+  actor, stage player, strolling player, performer, comedian, tragedian, tragedienne, Roscius, troupe
+  representation, gesture &c H0661, stage business
+  stagecraft, role-playing, characterization, delivery, declamation, elocution, mimicry, mimesis, pantomime, dumb-show, bearing, mien, role, part, persona
+  mummer, guiser†, guisard†, gysart†
+
+V:
+  act, perform, impersonate, play &c H1139, portray, mime
+  personate &c H0836, personify, assume a character, mimic &c H0101, hold the mirror up to nature
+  put on the stage, enact, play a part, act a part, rehearse
+  characterize, embody, render, deliver, declaim, tread the boards
+
+Adj:
+  histrionic, thespian, theatrical, dramatic
+  scenic
+  mimetic, actorly, stagy, declamatory, pantomimic
+
+Adv:
+  in character, on stage
+  histrionically, theatrically, in the part
+
+F:
+  Latin: histrio
+  Greek: hypokritēs, prosōpon
+  French: mise en scene, acteur, personnage, comédien
+  German: Verfremdungseffekt [estrangement effect] [Brecht], Schauplatz, Schauspieler, Akteur, Person
+  Italian: attore, comico, maschera
+
+Phr:
+  all the world's a stage, and all the men and women merely players [As You Like It]
+  strut and fret his hour upon the stage
+
+# ---- Hegel ----
+Def: The actor's art, fully developed only in modern times, calls on gesture, declamation, music, dance and scenery while giving overwhelming weight to speech and its poetry, which sink to means once the others become independent. In Greece the masked actor came on as a solid objective statue brought to life, assimilating and voicing the poetry.
+Texts:
+  Aesthetics
+    Poetry › Dramatic Poetry › The External Execution of a Dramatic Work of Art › The Actor's Art
+Citations:
+  In principle it consists in calling on the aid of gestures, action, declamation, music, dancing, and scenery, but in giving overwhelming preponderance to speech and its poetic expression.
+    — Aesthetics, The External Execution of a Dramatic Work of Art › The Actor's Art (tr. Knox)
+    DE: Ihr Prinzip besteht darin, daß sie zwar Gebärde, Aktion, Deklamation, Musik, Tanz und Szenerie herbeiruft, die Rede aber und deren poetischen Ausdruck als die überwiegende Macht bestehen läßt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 510
+  Here the art of speech is bound up with sculpture: the actor comes on the stage as a totally solid objective statue.
+    — Aesthetics, The External Execution of a Dramatic Work of Art › The Actor's Art (tr. Knox)
+    DE: Hier verbindet sich einerseits die redende Kunst mit der Skulptur; das handelnde Individuum tritt als objektives Bild in totaler Körperlichkeit heraus.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 510

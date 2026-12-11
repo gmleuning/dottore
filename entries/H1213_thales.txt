@@ -1,0 +1,35 @@
+# 1213 Thales
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle › 1. Presocratics
+G: Thales
+Gloss: The first Greek philosopher, of Miletus, who held that all things come from water.
+HGloss: Thales, with whom philosophy begins: water as the principle, the one universal essence grasped as a sensuous element.
+
+N:
+  Thales
+  water
+  Thales of Miletus, the first philosopher, water as the principle, the Seven Sages
+
+Adj:
+  Milesian
+
+Phr:
+  all things are full of gods
+
+# ---- Hegel ----
+Def: With Thales the history of philosophy proper begins. His proposition that water is the absolute, the principle, is philosophical because it brings to consciousness that the One is the essence of everything, what alone has being in and for itself, and so steps back from immediate sense perception. Its defect is that the universal is expressed in a particular shape and lacks activity.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › The Seven Sages and the Milesians
+  The Science of Logic
+    Werke 5, S. 172
+Citations:
+  It is with him that the history of philosophy proper begins for us.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Seven Sages and the Milesians (tr. Brown)
+  [B]ecause they usher in the consciousness that the One is the essence of everything; it is what is true, or what alone has being in and for itself.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Seven Sages and the Milesians (tr. Brown)
+    DE: Denn es müsse eine Natur oder mehr als eine sein, woraus alles andere wird, indem sie sich erhält« (besteht, εξ ών γίγνεται τδλλα σωζόμενης εκείνης); das heißt …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 198 (Parallelstelle)
+  Not even the “water” of Thales is that, for, although also empirical water, it is besides that the in-itself or essence of all other things, and these things do not stand on their own, self-grounded, but are posited on the basis of an other, of “water,” that is, they are idealized.
+    — The Science of Logic (tr. di Giovanni)
+    DE: … Ideelle, nicht Dinge, wie sie sich unmittelbar vorfinden, d. i. in sinnlicher Einzelheit, selbst jenes Thaietische Wasser nicht; denn obgleich auch das empirische Wasser, ist es außerdem zugleich das Ansich oder Wesen aller anderen Dinge, und diese sind nicht selbständige, in sich gegründete, sondern aus einem Anderen, dem Wasser …
+    — Wissenschaft der Logik I, Werke 5, S. 172

@@ -12,6 +12,7 @@ N:
   excitability, impetuosity, boisterousness, turbulence, impatience, intolerance, nonendurance†, irritability &c H0404, itching &c H0676, wincing, disquiet, disquietude, restlessness, fidgets, fidgetiness, agitation &c H0238
   single-mindedness
   crush, a thing for, fandom, superfan, nerd, geek, buff, nut, freak
+  will to dominate, will to power, lust for power, love of power, ambition, libido dominandi
 
 V:
   be passionate, burn, be consumed, throw oneself into, devote oneself
@@ -40,14 +41,14 @@ Slang:
   stoked, amped, psyched, pumped
 
 F:
-  Latin: passio, affectus, emotio, morbus, perturbatio
+  Latin: passio, affectus, emotio, morbus, perturbatio, libido dominandi [Augustine]
   Greek: pathos, epithymia, orexis, pathēma, thymos
   French: empressement, coup de foudre, émotion
   Italian: con amore, con fuoco, emozione, passione, sentimento
   Arabic: hawā [passion, whim], ʿishq [passionate love]
   Sanskrit: rāga [passion, attachment]
   Korean: jeongnyeol [passion]
-  German: Affekt, Begierde, Hang
+  German: Affekt, Begierde, Hang, Herrschsucht, Wille zur Macht [Nietzsche]
 
 Phr:
   nothing great in the world has been accomplished without passion [Hegel]
@@ -74,6 +75,8 @@ Phr:
   beware the fury of a patient man [Dryden]
   quem Jupiter vult perdere dementat prius [Lat.]
   What, drunk with choler? [Henry IV]
+  libido dominandi [Lat.] [Augustine]
+  the thirst of reign and sweetness of a crown [Marlowe]
 
 # ---- Hegel ----
 Def: Passion is the will in which the totality of practical mind places itself into a single restricted determination, the whole subjectivity of the individual immersed in it, with all vital interest of mind, talent, character and enjoyment in one content. Being a form, it is neither good nor evil. Nothing great has been accomplished without it, and only a lifeless or hypocritical morality attacks the form itself.
@@ -107,3 +110,7 @@ Citations:
     — Enzyklopädie III: Die Philosophie des Geistes, §475, Werke 10, S. 298
   Leidenschaft wird als etwas angesehen, das nicht recht ist, das mehr oder weniger schlecht ist: der Mensch soll keine Leidenschaften haben.
     — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 40
+  Besides, although this psychological-pragmatic approach to the motives that underlie great deeds would still leave the historian the choice between the substantial interests of the fatherland, of justice, of religious truth, etc., on the one hand, and the subjective and formal interests of vanity, ambition, avarice, etc., on the other, the latter are considered the "real" moving forces.
+    — Encyclopedia §140 (tr. Geraets, Suchting and Harris)
+    DE: Während übrigens bei diesem psychologisch-pragmatischen Verfahren in Beziehung auf die großen Taten zugrunde liegenden Motive für den Historiker doch zunächst die Wahl bleiben würde zwischen den substantiellen Interessen des Vaterlandes, der Gerechtigkeit, der religiösen Wahrheit usw. einerseits und den subjektiven und formellen Interessen der Eitelkeit, Herrschsucht, Habsucht usw. andererseits, …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §140, Werke 8, S. 278

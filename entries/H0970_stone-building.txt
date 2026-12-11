@@ -1,0 +1,37 @@
+# 970 Stone Building
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › a. Form: Wood and Stone Buildings
+G: Der Steinbau
+Gloss: Building in stone, which keeps the forms of timber building in lasting material.
+HGloss: Der Steinbau: building in stone, the temple column recalling the tree trunk, freed from wood into the solidity of stone.
+
+N:
+  stone building
+  masonry, stonework, column, pillar, architrave, frieze, cornice, ashlar, petrification
+  coping stone, capital, epistyle†, pediment, entablature, tympanum, zoophorus†
+  post, shaft, pilaster, pedestal, plinth, buttress, jamb, mullion, abutment, baluster, socle, zocle†
+
+V:
+  hew, lay, joint, mason, carve, chisel
+
+Adj:
+  stone, lithic, hewn
+
+Adv:
+  in stone
+
+Phr:
+  the stone remembers the wood
+  timber turned to stone
+
+# ---- Hegel ----
+Def: Building in stone starts from a shapeless mass that must be split and worked before pieces can be piled and joined, and huge blocks invite excavation, serving symbolic and romantic architecture. Classical architecture nonetheless builds in stone when it becomes beautiful, preserving the original principle of timber in its forms while introducing characteristics that wood does not contain.
+Texts:
+  Aesthetics
+    Architecture › Classical Architecture › The Particular Determinants of the Architectural Forms › Building in Wood and Stone
+Citations:
+  On the other hand, stone does not have from the start such a firmly specific shape, but, compared with a tree, is a formless mass which, for some purpose, must be split and worked on before the separate stones can be brought together and piled on one another, and before they can be built together into a unity again.
+    — Aesthetics, The Particular Determinants of the Architectural Forms › Building in Wood and Stone (tr. Knox)
+    DE: Der Stein dagegen hat von Hause aus keine so fest bestimmte Gestalt, sondern ist mit dem Baum verglichen eine formlose Masse, die erst, zweckmäßig vereinzelt, bearbeitet sein muß, um nebeneinander- und aufeinandergebracht und wieder zusammengefügt werden zu können.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 308
+  From this point of view, building in stone is especially predominant in independent architecture
+    — Aesthetics, The Particular Determinants of the Architectural Forms › Building in Wood and Stone (tr. Knox)

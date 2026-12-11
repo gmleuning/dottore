@@ -1,0 +1,65 @@
+# 906 Riddle
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › a. Symbolic Art › iii. Conscious Symbolism of the Comparative Art-Form › 2. Comparisons Starting from the Meaning
+G: Rätsel
+Gloss: A question or statement that hides its meaning.
+HGloss: The riddle, a meaning concealed in features whose solution is outside them.
+
+N:
+  riddle; enigma, puzzle &c H0662, conundrum, rebus, charade, brain-teaser, mystery
+  nut to crack, logogriph†, Sphinx
+  paradox, sealed book
+  poser, dark saying
+
+V:
+  riddle, puzzle &c H0667, perplex, mystify, pose, solve, guess
+  confound, bewilder
+  propound, unriddle
+
+Adj:
+  enigmatic, riddling, puzzling, cryptic, mysterious, sphinxlike
+  enigmatical, dark
+
+Adv:
+  enigmatically, in riddles
+  darkly
+
+F:
+  Latin: aenigma
+  Greek: ainigma, griphos
+  Korean: susukkekki [riddle]
+
+Phr:
+  the riddle of the Sphinx
+  a riddle wrapped in a mystery inside an enigma [Churchill]
+  to speak in riddles
+
+# ---- Hegel ----
+Def: A riddle belongs to conscious symbolism: its inventor knows the meaning completely and deliberately chooses a veiling shape through which it is to be guessed. Unlike the symbol proper, which stays an unsolved problem, it is wholly soluble. It joins scattered traits in a striking and apparently senseless way that points to a unity, the solving word, putting ingenuity to the test, and belongs especially to the art of speech.
+Texts:
+  Aesthetics
+    The Symbolic Form of Art › Conscious Symbolism of the Comparative Art-Form › Comparisons which Start from the Meaning › Riddle
+  The Phenomenology of Spirit
+    ¶697
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 440
+Citations:
+  But the riddle belongs to conscious symbolism and it is distinguished at once from the symbol, strictly so-called, by reason of the fact that the meaning is clearly and completely known to the inventor of the riddle; and the shape that veils it, through which the meaning is to be guessed, is therefore chosen deliberately for this semiveiling.
+    — Aesthetics, Comparisons which Start from the Meaning › Riddle (tr. Knox)
+    DE: Das Rätsel aber gehört der bewußten Symbolik an und unterscheidet sich von dem eigentlichen Symbol sogleich dadurch, daß die Bedeutung von dem Erfinder des Rätsels klar und vollständig gewußt und die verhüllende Gestalt, durch welche sie erraten werden soll, daher absichtlich zu dieser halben Verhüllung auserwählt ist.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 509
+  Symbols in the strict sense are, both before and after, unsolved problems, while the riddle is absolutely solved
+    — Aesthetics, Comparisons which Start from the Meaning › Riddle (tr. Knox)
+    DE: Die eigentlichen Symbole sind vor- und nachher unaufgelöste Aufgaben, das Rätsel dagegen ist an und für sich gelöst …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 509
+  These ambiguous essences are riddles to themselves, are the conscious wrestling with the unconscious, the simple inner with the multiply shaped outer, the darkness of thought paired with the clarity of expression.
+    — The Phenomenology of Spirit ¶697 (tr. Pinkard)
+  The riddle in this respect is the conscious wit of symbolism which puts to the test the wit of ingenuity and the flexibility in combining things, and its mode of representation is self-destructive because it leads to the guessing of the riddle.
+    — Aesthetics (tr. Knox)
+    DE: Das Rätsel in dieser Beziehung ist der bewußte Witz der Symbolik, welcher den Witz des Scharfsinns und die Beweglichkeit der Kombination auf die Probe stellt und seine Darstellungsweise, indem sie zum Erraten des Rätselhaften führt, sich durch sich selber zerstören läßt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 510
+  The riddle still conceals the explicitly known meaning, and the chief thing was still clothing the meaning in related though heterogeneous and far-fetched ways.
+    — Aesthetics (tr. Knox)
+    DE: Das Rätsel verhüllt noch die für sich gewußte Bedeutung, und die Einkleidung in verwandte, obschon heterogene und fernabliegende Charakterzüge war noch die Hauptsache.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 516
+  Es ist darin symbolisiert und in der Überschrift ihres Tempels (»Ich bin, was war, ist und sein wird; meinen Schleier hat noch kein Sterblicher gehoben«) ausdrücklich ausgesprochen, daß die Natur ein in sich Unterschiedenes sei, nämlich ein Anderes gegen ihre unmittelbar sich darbietende Erscheinung, ein Rätsel; sie habe ein Inneres, Verborgenes.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 440

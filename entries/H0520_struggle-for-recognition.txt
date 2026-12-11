@@ -6,7 +6,7 @@ HGloss: The struggle of two self-consciousnesses, each risking its life to be re
 
 N:
   struggle for recognition; life-and-death struggle, duel, contest of wills, battle of wills, rivalry, combat, single combat, trial of strength, showdown, honour duel, vendetta
-  monomachy†, satisfaction, passage of arms, affair of honor, triangular duel, hostile meeting, digladiation†, deeds of arms, feats of arms, appeal to arms &c H0801
+  monomachy†, satisfaction, passage of arms, affair of honor, triangular duel, hostile meeting, digladiation†, deeds of arms, feats of arms, appeal to arms &c H0802
   conflict, skirmish, rencounter†, rencontre†, collision, affair, brush, battle, battle royal, action, engagement, joust, tournament, tilting [Mediev.], tournay, list, pitched battle
   controversy, polemics, debate &c H0670, war of words, logomachy†, litigation, paper war, high words, sparring, disceptation†, tracasserie†, towrow†, brabble†
   competition, corrivalry†, corrivalship†, agonism, concours, match, sham fight
@@ -21,15 +21,15 @@ N:
   class struggle
 
 V:
-  struggle, fight &c H0801, contend, clash, duel, risk one's life, stake one's life, challenge, defy
+  struggle, fight &c H0802, contend, clash, duel, risk one's life, stake one's life, challenge, defy
   contest, strive, scramble, wrestle, spar, square, exchange blows, exchange fisticuffs, fib, justle†, tussle, tilt, box, stave, fence, pickeer†, wrangle
-  stem, breast, encounter, stem the tide, breast the tide, stem the current, stem the flood, buffet the waves, beat up against, make head against, grapple with, kick against the pricks &c H0801, do battle with &c H0801, do battle against
-  dare, beard, brave &c H0802, bid defiance to, set at defiance, set at naught, hurl defiance at, dance the war dance, beat the war drums, snap the fingers at, laugh to scorn, disobey &c H0791
+  stem, breast, encounter, stem the tide, breast the tide, stem the current, stem the flood, buffet the waves, beat up against, make head against, grapple with, kick against the pricks &c H0802, do battle with &c H0802, do battle against
+  dare, beard, brave &c H0803, bid defiance to, set at defiance, set at naught, hurl defiance at, dance the war dance, beat the war drums, snap the fingers at, laugh to scorn, disobey &c H0792
   be discordant, disagree, come amiss &c H0103, jar, jostle, pull different ways, have no measures with, misunderstand one another, live like cat and dog, differ, dissent &c H0667, have a bone to pick, have a crow to pluck with
 
 Adj:
   agonistic, combative, rivalrous, mortal, life-and-death, contentious
-  competitive, rival, belligerent, bellicose, unpeaceful†, warlike &c H0801, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†
+  competitive, rival, belligerent, bellicose, unpeaceful†, warlike &c H0802, quarrelsome &c H0404, pugnacious, pugilistic, gladiatorial, palestric, palestrical†
   discordant, disagreeing, out of tune, ajar, on bad terms, dissentient &c H0667, unreconciled, unpacified
   struggling
 

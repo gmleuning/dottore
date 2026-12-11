@@ -1,0 +1,94 @@
+# 926 Fate
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › b. Classical Art › iii. The Dissolution of Classical Art
+G: Schicksal
+Gloss: The necessity that stands over gods and men.
+HGloss: Fate, the necessity above the gods, the cold unity they cannot reach.
+
+N:
+  fate &c H0144; necessity, the Fates, destiny &c H0144, doom, lot, Nemesis; kismet
+  destination, fatality, election, foreordination, fatalism, inevitableness
+  necessitation, obligation, compulsion &c H0712, subjection &c H0527, stern necessity, hard necessity, dire necessity, imperious necessity, inexorable necessity, iron necessity, adverse necessity, what must be
+  predestination, preordination, predetermination
+  ananke, heimarmene, the Norns, blind necessity, weird
+
+V:
+  fate, destine, doom, foreordain, decree
+  impend, hang over, await, preordain, have in store for
+  foredoom, devote, predestine, cast a spell &c H1166, necessitate, compel &c H0712
+  be doomed, be destined, have no choice, have no alternative, befated†
+  ordain, overrule
+
+Adj:
+  fated, fateful, destined, doomed, inexorable, ineluctable
+  elect, uncontrollable, irresistible, irrevocable, resistless
+  impending, in store
+  inevitable, unavoidable, avoidless†
+  inescapable, blind
+
+Adv:
+  fatefully, inexorably, as fate would have it
+  by fate, ineluctably, inevitably
+
+F:
+  Latin: fatum, Parcae, providentia [providence, as against fatum] [Boethius]
+  Greek: anankē, moira, Moirai, heimarmenē, kēr [the death-fate allotted to each]
+  Arabic: qadar
+  Turkish: qismet
+  Sanskrit: niyati
+  Korean: unmyeong [fate], palja [one's lot, destiny]
+  German: Geschick [the sending of being] [Heidegger]
+  French: destin, fatalité, sort, nécessité, fortune
+  Italian: fortuna, fato, destino
+  Dutch: schicksel
+
+Phr:
+  even the gods do not fight against necessity [Simonides]
+  fata viam invenient [Lat.] [the fates will find a way] [Virgil]
+  it is written
+  the threads of fate
+
+# ---- Hegel ----
+Def: Fate is the abstract and shapeless necessity that stands higher than the plural gods, overpowering gods and men while remaining incomprehensible. Thought dissolves the gods' plurality into one divinity under whose might they strive. The tranquil mourning that marks the sculpted god in blessed repose already constitutes its fate, showing that something higher stands above and that a passage to universal unity is needed.
+Texts:
+  Aesthetics
+    The Classical Form of Art › The Dissolution of the Classical Form of Art › Fate
+  The Phenomenology of Spirit
+    ¶315
+    ¶741
+  The Encyclopaedia Logic
+    §146
+  Lectures on the History of Philosophy
+    Werke 19, S. 87
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 172
+Citations:
+  It is this mourning which already constitutes their fate because it shows that something higher stands above them, and that a transition is necessary from their existence as particulars to their universal unity.
+    — Aesthetics, The Dissolution of the Classical Form of Art › Fate (tr. Knox)
+    DE: Diese Trauer schon ist es, welche ihr Schicksal ausmacht, indem sie anzeigt, daß etwas Höheres über ihnen steht und der Übergang von den Besonderheiten zu ihrer allgemeinen Einheit notwendig ist.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 107
+  But, looking around for the manner and shape of this higher unity, we find it, contrasted with the individuality and relative determinacy of the gods, in what is inherently abstract and shapeless, namely necessity, the fate which, in this abstraction, is just the higher in general that overpowers gods and men but remains in itself incomprehensible and inconceivable.
+    — Aesthetics, The Dissolution of the Classical Form of Art › Fate (tr. Knox)
+    DE: Sehen wir uns aber nach der Art und Gestalt dieser höheren Einheit um, so ist sie, der Individualität und relativen Bestimmtheit der Götter gegenüber, das in sich Abstrakte und Gestaltlose, die Notwendigkeit, das Schicksal, welches in dieser Abstraktion nur das Höhere überhaupt ist, das Götter und Menschen bezwingt, für sich aber unverstanden und begrifflos bleibt.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 108
+  This fate completes the de population of heaven, of that intermingling of individuality and essence which is devoid of thought – an intermingling through which this essence’s doing appears as inconsistent, contingent, and unworthy of itself.
+    — The Phenomenology of Spirit ¶741 (tr. Pinkard)
+    DE: Dieses Schicksal vollendet die Entvölkerung des Himmels, der gedankenlosen Vermischung der Individualität und des Wesens - einer Vermischung, wodurch das Tun des Wesens als ein inkonsequentes, zufälliges, seiner unwürdiges erscheint; denn dem Wesen nur oberflächlich anhängend …
+    — Phänomenologie des Geistes, Werke 3, S. 540
+  Of course, as we remarked before, this attitude to destiny is without any consolation; but a disposition of this kind was never in need of consolation either, just because subjectivity had here not yet attained its infinite significance.
+    — Encyclopedia §146, Addition (tr. Geraets, Suchting and Harris)
+    DE: Dies Verhalten zum Schicksal ist nun zwar, wie vorher bemerkt wurde, allerdings trostlos, allein solche Gesinnung bedarf auch des Trostes nicht, und zwar um deswillen, weil hier die Subjektivität noch nicht zu ihrer unendlichen Bedeutung gelangt ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §146 Zusatz, Werke 8, S. 290
+  Fate determines what is to happen and what happens, and just as the individuals are clay in its hands, so too are the results, his success and failure, his life and his death.
+    — Aesthetics (tr. Knox)
+    DE: Das Schicksal bestimmt, was geschehen soll und geschieht, und wie die Individuen selber plastisch sind, so auch die Erfolge, Gelingen und Mißlingen, Leben und Tod.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 364
+  Fate is not yet an absolute independent end and therefore at the same time a subjective, personal, divine decree, but only the one universal power which surpasses the particular character of the individual gods and therefore cannot itself be represented over again as an individual because otherwise it would only appear as one amongst many individuals and would descendto their level.
+    — Aesthetics (tr. Knox)
+    DE: Das Schicksal ist noch nicht absoluter für sich seiender Zweck und dadurch zugleich subjektiver, persönlicher göttlicher Ratschluß, sondern nur die eine, allgemeine Macht, welche die Besonderheit der einzelnen Götter überragt und deshalb nicht selber wieder sich als Individuum darstellen kann, weil es sonst nur als eine unter den vielen Individualitäten auftreten, nicht aber über ihnen stehen würde.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 108
+  Bei den Älteren dagegen ist die Nemesis, Dike, das Schicksal, der Neid die einzige Bestimmung der Götter, daß sie das Große herabsetzen, kleinmachen, das Würdige, Erhabene nicht leiden können.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 87
+  Within this universal power the destiny of these particular specializations exalted to divine status is necessarily to be dismissed in this abstract universality, to perish just like the living individual divine spirits; their destiny is to succumb to the yoke of this one abstract lordship.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: In dieser Allgemeinheit ist das Schicksal der göttlichen Besonderung die Notwendigkeit, daß die besonderen göttlichen Mächte in dieser abstrakten Allgemeinheit abmittiert werden, untergehen, so wie auch die individuellen göttlichen Volksgeister erdrückt werden unter der einen abstrakten Herrschaft.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 172

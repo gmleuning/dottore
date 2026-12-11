@@ -1,0 +1,23 @@
+# 1096 Classical Metres in Modern Languages
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › iii. Unification of Verse and Rhyme
+G: Antike Versmaße in neueren Sprachen
+Gloss: The imitation of ancient metres in modern languages, such as the German hexameter.
+HGloss: The attempt to carry the classical metres into the modern languages, as in Klopstock's odes and Voss's Homer, where the accent of meaning resists quantity.
+
+N:
+  classical metres in modern languages; accentual hexameter, German hexameter, English hexameter, English Sapphics, imitation of classical metres, Klopstock's odes, Voss's Homer
+
+# ---- Hegel ----
+Def: Classical metres in modern languages were attempted by Klopstock, who largely forsook rhyme to imitate the ancients, and by Voss, while Goethe doubted whether their wide folds suit us. Modern languages lack natural quantity, since verbal accent given by meaning makes lengths uncertain, so that ancient plasticity cannot be achieved and imitation succeeds only in the more strongly marked rhythms.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Unification of Rhythmical Versification and Rhyme
+Citations:
+  If we keep to German, for example, I need only refer, in connection with the first of these, to Klopstock who wanted little to do with rhyme and instead imitated the classics in both epic and lyric with deep seriousness and untiring industry.
+    — Aesthetics, Versification › Unification of Rhythmical Versification and Rhyme (tr. Knox)
+    DE: … bei unserer eigenen Muttersprache stehen, so brauche ich in ersterer Rücksicht nur an Klopstock zu erinnern, der vom Reim wenig wissen wollte und sich dagegen sowohl in der epischen als auch in der lyrischen Poesie den Alten mit großem Ernst und unermüdlichem Fleiße nachbildete.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 314
+  Modern languages, on the other hand, lack a natural measure like this because in them the verbal accent, given by the meaning, may itself make a syllable long in contrast to others which are without this significance.
+    — Aesthetics, Versification › Unification of Rhythmical Versification and Rhyme (tr. Knox)
+    DE: Solch ein Naturmaß dagegen entbehren die neueren Sprachen, indem in ihnen erst der Wortakzent der Bedeutung eine Silbe den anderen gegenüber, denen diese Bedeutsamkeit abgeht, lang machen kann.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 315

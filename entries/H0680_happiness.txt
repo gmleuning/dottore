@@ -6,13 +6,13 @@ HGloss: The will's indeterminate universality of satisfaction, a contradictory a
 
 N:
   happiness; felicity, well-being, flourishing, contentment, satisfaction of all drives, welfare, bliss, joy, fortune, prosperity
-  affluence &c H0764, success &c H0207, thrift, roaring trade, good fortune, smiles of fortune, blessings, godsend
-  beatitude, enchantment, transport, rapture, ravishment, ecstasy, paradise, elysium &c H1190, third heaven†, seventh heaven, cloud nine, unalloyed happiness, hedonics†, hedonism
+  affluence &c H0765, success &c H0207, thrift, roaring trade, good fortune, smiles of fortune, blessings, godsend
+  beatitude, enchantment, transport, rapture, ravishment, ecstasy, paradise, elysium &c H1191, third heaven†, seventh heaven, cloud nine, unalloyed happiness, hedonics†, hedonism
   contentedness, complacency, satisfaction, entire satisfaction, ease, heart's ease, peace of mind, serenity &c H0677, cheerfulness &c H0404, ray of comfort, comfort &c H0672
-  rejoicing, exultation, triumph, jubilation, heyday, flush, revelling, merrymaking &c H0672, jubilee &c H1162, paean, congratulation &c H0478, gratulation†
+  rejoicing, exultation, triumph, jubilation, heyday, flush, revelling, merrymaking &c H0672, jubilee &c H1163, paean, congratulation &c H0478, gratulation†
   smile, simper, smirk, grin, broad grin, sardonic grin
   laughter &c H0672
-  risibility, derision &c H0943
+  risibility, derision &c H0944
   Momus, Democritus the Abderite†, rollicker†
   eudaemonia
   good times, the high life, the life of Riley, living the dream, the good life
@@ -22,7 +22,7 @@ V:
   be happy, flourish, prosper, thrive, rejoice, content oneself
   be prosperous, drive a roaring trade, do a booming business, go on well, go on smoothly, go on swimmingly, sail before the wind, swim with the tide, run smooth, run smoothly, run on all fours
   render content, set at ease, comfort, set one's heart at ease, set one's mind at ease, set one's heart at rest, set one's mind at rest, speak peace, conciliate, reconcile, win over, propitiate, disarm, beguile, satisfy, gratify &c H0672
-  thank one's stars, bless one's stars, congratulate oneself, hug oneself, rub one's hands, clap one's hands, smack the lips, fling up one's cap, dance, skip, sing, carol, chirrup, chirp, cry for joy, jump for joy, leap with joy, exult &c H0451, hold jubilee &c H1162, make merry &c H0672
+  thank one's stars, bless one's stars, congratulate oneself, hug oneself, rub one's hands, clap one's hands, smack the lips, fling up one's cap, dance, skip, sing, carol, chirrup, chirp, cry for joy, jump for joy, leap with joy, exult &c H0451, hold jubilee &c H1163, make merry &c H0672
   laugh, raise laughter &c H0672
 
 Adj:
@@ -32,7 +32,7 @@ Adj:
   lucky
   jubilant, exultant, triumphant, flushed, elated, pleased, delighted, tickled pink
   amused &c H0672
-  laughable &c H1150
+  laughable &c H1151
   Int, hurrah, Huzza, aha!†, hail, tolderolloll!†, Heaven be praised, io triumphe!†, so much the better
   eudaemonic
   happy as Larry, over the moon, on cloud nine, stoked [Slang], chuffed, made up [Slang], buzzing [Slang]
@@ -43,7 +43,7 @@ Adv:
   contentedly, contently
 
 F:
-  Latin: beatitudo, summum bonum, ter quaterque beatus, sine cura, Te Deum &c H1162, felicitas
+  Latin: beatitudo, summum bonum, ter quaterque beatus, sine cura, Te Deum &c H1163, felicitas
   Greek: eudaimonia, eutychia, makariotēs
   French: sans souci, tant mieux, bon vivant, douceur de vivre, bonheur, félicité, béatitude, chance, prospérité
   Arabic: saʿāda [happiness, felicity]

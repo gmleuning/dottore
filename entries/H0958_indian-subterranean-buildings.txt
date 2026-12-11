@@ -1,0 +1,34 @@
+# 958 Indian Subterranean Buildings
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › i. Symbolic Architecture › 3. Transition to Classical Architecture › a. Indian and Egyptian Subterranean Buildings
+G: Indische unterirdische Bauten
+Gloss: The temples cut into living rock in India, at Ellora, Elephanta and Ajanta.
+HGloss: The Indian cave temples, huge halls hewn out of the rock with columns and sculptured walls, the earth hollowed out rather than built upon.
+
+N:
+  Indian subterranean buildings
+  cave temples, rock-cut temples, Ellora, Elephanta, Ajanta, rock-cut building, cave temple, rock temple, grotto, cavern, the Mithras caves
+  chaitya hall, vihara, rock-cut sanctuary
+
+V:
+  hew, carve out, hew out, scoop out
+
+Adj:
+  rock-cut, cavernous, rock-hewn, troglodytic
+
+Adv:
+  in the rock
+
+# ---- Hegel ----
+Def: The Indian subterranean buildings, as at Salsette and Ellora, are marvellous excavations that surpass anything built on the surface. Constructed for religious wonder and assembly, they have colonnades, elephants and colossal idols hewn out of the rock and left growing from the unworked mass, as the columns were left standing; some open entirely at the front, others are dim and torchlit.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture › Transition from Independent to Classical Architecture › Indian and Egyptian Subterranean Buildings
+Citations:
+  [A]nd are constructions built for religious wonder and spiritual assembly, with arrangements and indications of a symbolical kind, colonnades, sphinxes, Memnons, elephants, colossal idols, hewn from the rock and left growing out of the unworked mass of the stone
+    — Aesthetics, Transition from Independent to Classical Architecture › Indian and Egyptian Subterranean Buildings (tr. Knox)
+    DE: Einesteils dienten sie zu Versammlungsplätzen, unterirdischen Domen und sind Konstruktionen zum Zweck des religiösen Staunens und der Sammlung des Geistes, mit Anlagen» Andeutungen symbolischer Art, Säulengängen, Sphinxen, Memnonen, Elefanten, kolossalen Götzenbildern, die, aus dem Felsen gehauen …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 288
+  At the front of the wall of rock these buildings were entirely opened here and there, others were partly dark and lit only by torches, partly perhaps with an opening above.
+    — Aesthetics, Transition from Independent to Classical Architecture › Indian and Egyptian Subterranean Buildings (tr. Knox)
+    DE: Vorn an der Felsenwandung waren diese Bauten hin und wieder ganz geöffnet, andere zum Teil ganz finster und nur durch Fackeln erleuchtbar, zum Teil etwa oben offen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 289

@@ -16,7 +16,7 @@ It is one web page, `dottore.html` (with its logos beside it), online at **<http
 
 - Search whole words first. If nothing comes back, tick **partial words**, which matches inside words (*laugh* then finds *laughingstock*). Partial searches are slower, so they run when you press Enter.
 - Accents don't matter: *naive* finds *naïve*, *Komodie* finds *Komödie*.
-- Type a number to open that entry (*1150* is Comedy), then step through its neighbours with the arrows at the top and bottom. The neighbours are the next concepts in Hegel's order, which is often the most useful way to read.
+- Type a number to open that entry (*1151* is Comedy), then step through its neighbours with the arrows at the top and bottom. The neighbours are the next concepts in Hegel's order, which is often the most useful way to read.
 - By default only the matching lines of each entry show. Click **show full entry** under an entry, or tick **show full entries**, to see everything.
 - **Alt**+click any word or phrase in an entry to search for it.
 - Underlined numbers (*&c 816*) are cross-references to other entries, and can be clicked.
@@ -77,7 +77,7 @@ The *Phenomenology* of 1807 is folded into Subjective Spirit, where the *Encyclo
 
 - **The History of Philosophy is cut down.** Hegel's lectures run from Thales to Schelling through hundreds of figures. To keep with the formal triadic and tetradic modeling of the system, they have been converted to four, Oriental, Greek, Medieval and Modern philosophy, with the Greeks in three stages and the moderns in scholastic triads of Rationalism (Descartes, Spinoza, Leibniz), Empiricism (Locke, Berkeley, Hume) and Critical Philosophy (Kant, Fichte, Schelling). 
 - **Philosophy opens with the three syllogisms** with which the *Encyclopaedia* ends, Logic–Nature–Spirit and its two rotations, so the concept of philosophy is the circle of the system.
-- **Hegel's working terms are placed where he places them.** Immediacy, mediation, the in-itself and the in-and-for-itself are not categories with chapters of their own, so they sit where the *Encyclopaedia* (§83) puts them: on the three doctrines of the Logic, thought in its immediacy (the concept in itself), in its reflection and mediation, and returned into itself (the concept in and for itself). The understanding, dialectic and the speculative, which Hegel calls the three sides of every logical content (§§79–82), are entries 1287–1289, under the *Encyclopaedia*'s Logic.
+- **Hegel's working terms are placed where he places them.** Immediacy, mediation, the in-itself and the in-and-for-itself are not categories with chapters of their own, so they sit where the *Encyclopaedia* (§83) puts them: on the three doctrines of the Logic, thought in its immediacy (the concept in itself), in its reflection and mediation, and returned into itself (the concept in and for itself). The understanding, dialectic and the speculative, which Hegel calls the three sides of every logical content (§§79–82), are entries 1288–1290, under the *Encyclopaedia*'s Logic.
 - **Hegel is the last entry.** Supposing the implicit terminus of his system, Hegel's own books are the telos of Philosophy, with his own triad of the *Phenomenology*, the *Logic*, and the *Encyclopaedia*, and the *Encyclopaedia* ending with its own recapitulation of Logic, Nature, and Spirit.
 
 ## Word sources

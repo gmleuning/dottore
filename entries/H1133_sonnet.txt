@@ -1,0 +1,29 @@
+# 1133 Sonnet
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › b. Lyric Poetry › ii. Particular Aspects of Lyric › xxx. Kinds of Lyric Proper › c. Song › ii. Sonnet, Sestina, Elegy, Epistle
+G: Das Sonett
+Gloss: The fourteen-line poem, in which a feeling is turned over in reflection within a strict form.
+HGloss: Das Sonett: a form in which reflection enters the song, the feeling worked out with art and turned toward a thought, as in Petrarch.
+
+N:
+  sonnet
+  Petrarchan sonnet, Shakespearean sonnet, octave and sestet, quatorzain, sonnet sequence, Petrarch
+
+V:
+  sonnetize
+
+F:
+  Italian: sonetto
+
+Phr:
+  scorn not the sonnet [Wordsworth]
+
+# ---- Hegel ----
+Def: The sonnet, of which the Italians gave brilliant examples, shows an exquisitely reflective sensibility that does not express its mood or perception directly and in deeply felt concentration, but takes many detours, looks widely into mythology, history, past and present, and yet returns into itself and remains coherent and self-restrained.
+Texts:
+  Aesthetics
+    Poetry › Lyric Poetry › Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper
+Citations:
+  For example, the Italians especially have given us in their sonnets and sestinas a brilliant example of an exquisitely reflective sensibility which in any given situation does not directly express with deeply felt concentration the mere moods of longing, grief, desire, etc., or perceptions of external objects, but allows itself many detours, looks far afield and circumspectly into mythology, history, the past and the present, and yet always returns into itself and remains coherent and self-restricted.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: Besonders die Italiener z. B. haben in ihren Sonetten und Sestinen ein glänzendes Beispiel einer feinsinnig reflektierenden Empfindung gegeben, die in einer Situation nicht bloß die Stimmungen der Sehnsucht, des Schmerzes, Verlangens usf. oder die Anschauungen von äußeren Gegenständen mit inniger Konzentration unmittelbar ausdrückt, sondern sich vielfach herumwindet, mit Besonnenheit weit in Mythologie, Geschichte, Vergangenheit und Gegenwart umherblickt und doch immer in sich wiederkehrt und sich beschränkt und zusammenhält.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 460

@@ -1,0 +1,51 @@
+# 1203 Chinese Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › a. Oriental Philosophy
+G: Chinesische Philosophie
+Gloss: Thought centred on moral and civic order and on the balance of opposites, as in Confucian teaching and the Book of Changes.
+HGloss: Chinese thought, the moral precepts of Confucius and the abstract categories of the Yi Jing.
+
+N:
+  Chinese philosophy; Confucius, Mencius, Laozi, Zhuangzi, the Analects, Confucianism, Daoism, Mohism, Legalism, Neo-Confucianism, Zhu Xi, the five phases
+  Chinese thought, the Hundred Schools, the Warring States philosophers, the Confucians, the Literati, the school of the scholars, the Daoists, the Mohists, the Legalists, the School of Names, the Yin-Yang school, Mengzi, Xunzi, Mozi, Han Feizi, Wang Yangming, Fohi, the Daodejing, the Book of Changes, the trigrams, the hexagrams, the Five Classics, the Four Books, the Doctrine of the Mean, the Great Learning, Chan Buddhism
+  the Way, virtue, humaneness, benevolence, righteousness, ritual, propriety, filial piety, the gentleman, the superior man, the sage-king, the Mandate of Heaven, Heaven, yin and yang, principle and vital force, the Great Ultimate, non-action, the mean, harmony, moral cultivation, statecraft, practical morality
+  trigram, hexagram
+
+V:
+  cultivate oneself, rectify names, harmonize
+  moralize, order, regulate, govern, rule by virtue, follow the Way, revere, observe the rites, honour parents, balance, keep the mean, divine, consult the oracle, learn, study, teach
+
+Adj:
+  Chinese, Confucian, Daoist, Mencian, Mohist, Legalist
+  Sinic, Sinitic, Taoist, Neo-Confucian, moral, civic, practical, filial, harmonious, balanced, correlative, patriarchal, ceremonial, sagely, mandarin
+
+Adv:
+  in the Chinese manner
+  according to the Way, in harmony, harmoniously, filially, ceremonially, virtuously, by ritual, by the mean
+
+F:
+  Chinese: Kongzi, the Yijing [Book of Changes], Lunyu, li and qi [principle and material force], ren [humaneness], yin-yang, wuxing, dao, de, yi, zhi, xiao, tian, tianming, junzi, taiji, wuwei, zhengming, zhongyong, rujia, daojia, mojia, fajia, bagua, ziran, zhenren [the true person] [Zhuangzi]
+  Japanese: jugaku [Confucian studies]
+  Korean: seongnihak [Neo-Confucian learning], sadanchiljeong [the Four-Seven debate]
+
+Phr:
+  the rectification of names, zhengming [Chin.] [Confucius]
+  the journey of a thousand li begins with a single step [Laozi]
+
+# ---- Hegel ----
+Def: Of Chinese thought two things are to be noted. Confucius gave moral instruction that became the absolute authority for the Chinese, though Hegel finds its lessons conventional. The Yi Jing shows that pure thoughts were also brought to consciousness, in diagrams of lines whose meanings are the most abstract categories of the understanding, passing to the concrete only by way of ordinary representation.
+Texts:
+  Lectures on the History of Philosophy
+    Oriental Philosophy › Chinese Philosophy
+  The Philosophy of History
+    Werke 12, S. 90
+Citations:
+  A second point to note is that the Chinese were also occupied with abstract thoughts, with pure categories, for they have an ancient Y-jing or Yi-jing, which passes for the oldest book of its kind.
+    — Lectures on the History of Philosophy 1825–6, Oriental Philosophy › Chinese Philosophy (tr. Brown)
+    DE: Ein zweiter Umstand, der zu bemerken, ist, daß die Chinesen sich auch mit abstrakten Gedanken beschäftigt haben, mit reinen Kategorien.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 144 (Parallelstelle)
+  These meanings are quite abstract categories, the most abstract, and consequently the most superficial, categories of the understanding.
+    — Lectures on the History of Philosophy 1825–6, Oriental Philosophy › Chinese Philosophy (tr. Brown)
+    DE: Diese Bedeutungen sind ganz abstrakte Kategorien, die abstraktesten und mithin die oberflächlichsten Verstandesbestimmungen.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 144
+  In ähnlichem Sinne ist chinesische Philosophie, insofern sie das Eine zugrunde legt, für dasselbe ausgegeben worden, was später als eleatische Philosophie und als spinozistisches System erschienen sei; weil sie sich auch in abstrakten Zahlen und Linien ausdrückt, hat man Pythagoreisches und Christliches in ihr gesehen.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 90

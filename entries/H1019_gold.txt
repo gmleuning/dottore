@@ -1,0 +1,34 @@
+# 1019 Gold
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 2. Materials for Sculpture › b. Ivory, Gold, Bronze, Marble
+G: Gold
+Gloss: Gold used for the drapery and ornament of cult statues.
+HGloss: Gold, laid over the ivory figure as robe and ornament, its splendour serving the god's majesty.
+
+N:
+  gold
+  goldwork
+  gilding, gold leaf, goldsmith's work
+
+V:
+  gild
+
+Adj:
+  gilded, golden, flavous†
+
+Adv:
+  in gold
+
+# ---- Hegel ----
+Def: Gold, joined with ivory, clothed the colossal statues of Phidias, whose robes and mantle were gold plates that could be removed. The costliness of their divine images mattered greatly to the Athenians, and the statue of Athene at Plataea was only superficially gilded while that at Athens bore solid plates of gold.
+Texts:
+  Aesthetics
+    Sculpture › The Different Kinds of Portrayal and Material › Materials for Sculpture › Ivory, Gold, Bronze, and Marble
+Citations:
+  The nude parts of the body were made of laminated ivory, her robe and mantle of gold-plates which could be removed.
+    — Aesthetics, Materials for Sculpture › Ivory, Gold, Bronze, and Marble (tr. Knox)
+    DE: Die nackten Teile des Körpers waren aus Elfenbeinplatten, Gewand und Mantel aus Goldblech gemacht, das abgenommen werden konnte.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 441
+  The Athene at Plataea was only superficially gilt, but the one at Athens had solid plates of gold.
+    — Aesthetics, Materials for Sculpture › Ivory, Gold, Bronze, and Marble (tr. Knox)
+    DE: Die Pallas zu Platää hatte nur einen Überzug von Gold, die zu Athen aber gediegenes Metall.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 442

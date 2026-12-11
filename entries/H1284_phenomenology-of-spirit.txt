@@ -1,0 +1,56 @@
+# 1284 Phenomenology of Spirit (1807)
+# Spirit › 3. Absolute Spirit › III. Philosophy › γ. The Hegelian System
+G: Phänomenologie des Geistes
+Gloss: The account of the mind's journey through its forms of awareness, from bare sense-certainty to complete self-knowledge; the introduction to the system.
+HGloss: The Phenomenology of Spirit, the science of the experience of consciousness, the ladder to the standpoint of science.
+
+N:
+  Phenomenology of Spirit; the voyage of discovery, the ladder to science, the science of the experience of consciousness, the Bildungsroman of spirit, the Preface, the Jena book written as Napoleon passed, the world-soul on horseback
+  the Phenomenology, the way of despair, the pathway of doubt, the path of natural consciousness, the shapes of consciousness, gallery of images, the Calvary of absolute spirit, the coming-to-be of science, the first part of the system, the introduction to the system
+
+V:
+  ascend, educate, experience
+  journey, traverse, pass through, undergo, progress, climb, learn, recollect
+
+Adj:
+  phenomenological, educative, propaedeutic
+  introductory, preparatory, experiential, formative, developmental, initiatory, pedagogic
+
+Adv:
+  step by step
+  by stages, stage by stage, shape by shape, by degrees, experientially, progressively
+
+F:
+  German: Vorrede
+  Korean: Jeongsinhyeonsanghak [Phenomenology of Spirit]
+
+Phr:
+  the world-soul on horseback [Hegel on Napoleon]
+  the true is the bacchanalian revel [Hegel]
+  the highway of despair
+  the substance as subject
+
+# ---- Hegel ----
+Def: The Phenomenology of Spirit of 1807, announced as the first part of the system of science, presents the coming-to-be of science, or of knowing. It leads consciousness from immediate, sensuous certainty along a long path to the element of science, supplying the individual with the ladder to that standpoint. The dialectical movement consciousness practises on itself, out of which each new object arises, is experience, so that the work is a science of the experience of consciousness.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶1–808
+  The Encyclopaedia Logic
+    §23
+Citations:
+  This coming-to-be of science itself, or, of knowing, is what is presented in this phenomenology of spirit as the first part of the system of science.
+    — The Phenomenology of Spirit ¶27 (tr. Pinkard)
+    DE: Dies Werden der Wissenschaft überhaupt oder des Wissens ist es, was diese Phänomenologie des Geistes darstellt.
+    — Phänomenologie des Geistes, Werke 3, S. 31
+  Conversely, the individual has the right to demand that science provide him at least with the ladder to reach this standpoint.
+    — The Phenomenology of Spirit ¶26 (tr. Pinkard)
+    DE: Umgekehrt hat das Individuum das Recht zu fordern, daß die Wissenschaft ihm die Leiter wenigstens zu diesem Standpunkte reiche, ihm in ihm selbst denselben aufzeige.
+    — Phänomenologie des Geistes, Werke 3, S. 29
+  This dialectical movement which consciousness practices in its own self (as well as in its knowing and in its object), insofar as, for consciousness, the new, true object arises out of this movement, is properly what is called experience.
+    — The Phenomenology of Spirit ¶86 (tr. Pinkard)
+    DE: Diese dialektische Bewegung, welche das Bewußtsein an ihm selbst, sowohl an seinem Wissen als an seinem Gegenstande ausübt, insofern ihm der neue wahre Gegenstand daraus entspringt, ist eigentlich dasjenige, was Erfahrung genannt wird.
+    — Phänomenologie des Geistes, Werke 3, S. 78
+  In my Phenomenology of Spirit, 19 which was for this reason described, when it was published, as the first part of the system of science, the procedure adopted was to begin from the first and simplest appearance of the spirit, from immediate consciousness, and to develop its dialectic right up to the standpoint of philosophical science, the necessity of which is shown by the progression.
+    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    DE: In meiner Phänomenologie des Geistes, welche deswegen bei ihrer Herausgabe als der erste Teil des Systems der Wissenschaft bezeichnet worden, ist der Gang genommen, von der ersten, einfachsten Erscheinung des Geistes, dem unmittelbaren Bewußtsein, anzufangen und die Dialektik desselben bis zum Standpunkte der philosophischen Wissenschaft zu entwickeln, dessen Notwendigkeit durch diesen Fortgang aufgezeigt wird.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §23, Werke 8, S. 91

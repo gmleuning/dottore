@@ -5,7 +5,7 @@ Gloss: An experience kept in the mind, detached from its original place and time
 HGloss: The intuition freed from its immediacy and placed in the mind's own space and time.
 
 N:
-  image &c H0835; mental image, picture, impression, likeness, afterimage, memory image, mental picture, icon
+  image &c H0836; mental image, picture, impression, likeness, afterimage, memory image, mental picture, icon
   similitude, semblance, representation, resemblance
   idea
   copy, counterpart, effigy

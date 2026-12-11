@@ -1,0 +1,49 @@
+# 1039 Characterization of the Sensuous Material of Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 2. Particular Characteristics of Painting
+G: Nähere Bestimmung des sinnlichen Materials
+Gloss: The specific nature of painting's material.
+HGloss: Painting's material in its particularity: linear perspective, drawing, and colour, chiaroscuro and its magic.
+
+N:
+  characterization of the sensuous material of painting; linear perspective, aerial perspective, drawing, colour, tone, glaze, carnation [flesh tint], magic of colour
+  local color, coloring, keeping, value
+  painting, depicting, design, perspective, chiaroscuro &c H0251, composition, treatment
+  color, hue, tint, tinge, tincture, coloration, key
+  the surface, the plane, light and shade, shadow, modelling, outline, contour, line, palette, pigment, oil, tempera, fresco, colour harmony, flesh-colour, atmosphere, the play of colour, shimmer, lustre, nuance, gradation
+  highlighting
+  foreshortening, disegno, colorito
+
+V:
+  draw, shade, model, glaze, blend, highlight
+  foreshorten, grade, harmonize, illumine, lay on
+
+Adj:
+  perspectival, chiaroscuro, tonal, luminous, glazed
+  coloured, chromatic, coloristic, painterly, linear, atmospheric, shaded, modelled, graded, flat, two-dimensional
+
+Adv:
+  in perspective, in chiaroscuro
+  in colour, in light and shade, tonally, on the flat
+
+F:
+  Italian: chiaroscuro, sfumato, incarnato
+
+Phr:
+  the magic of colour
+  the vanishing point
+  drawing and colour
+
+# ---- Hegel ----
+Def: The sensuous material of painting in its particularity includes linear perspective, which on a single surface renders distance by foreground, background and diminishing size; drawing, which gives objects distance and shape, its sculptural element; and above all colour, which makes a painter a painter, in chiaroscuro, where Leonardo and Correggio excelled, and in a play of reflections passing toward music.
+Texts:
+  Aesthetics
+    Painting › Particular Characteristics of Painting › More Detailed Characterization of the Sensuous Material of Painting
+Citations:
+  Consequently, it is colour, colouring, which makes a painter a painter.
+    — Aesthetics, Particular Characteristics of Painting › More Detailed Characterization of the Sensuous Material of Painting (tr. Knox)
+    DE: … y) Es ist deshalb die Farbe, das Kolorit, was den Maler zum Maler macht.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 66
+  What is relevant here, in connection with modelling, is mastery of chiaroscuro where, amongst the Italians, Leonardo da Vinci and, above all, Correggio, were supreme.
+    — Aesthetics, Particular Characteristics of Painting › More Detailed Characterization of the Sensuous Material of Painting (tr. Knox)
+    DE: Nach Seiten der Modellierung gehört die Meisterschaft des Helldunkels hierher, worin schon unter den Italienern Leonardo da Vinci und vor allem Correggio Meister waren.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 79

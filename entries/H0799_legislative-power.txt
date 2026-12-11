@@ -1,0 +1,97 @@
+# 799 Legislative Power
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State › a. Constitutional Law › i. Internal Constitution
+G: Gesetzgebende Gewalt
+Gloss: The power that makes the laws.
+HGloss: The legislative power, the power to determine the universal.
+
+N:
+  legislative power; the legislature, parliament, assembly, chamber, diet, estates, congress, senate, house, lawmaking, xenodochium†
+  chamber of deputies, directory, rigsdag, storthing†, witenagemote†, junta, divan, musnud†, sanhedrim, classis, Amphictyonic council†, duma [Rus.], legislative assembly, legislative council, riksdag, witan, caput, consistory, chapter, syndicate, court of appeal &c H0778, board of control, board of works, vestry, county council, local board, gemote†
+  cabinet council, privy council, cockpit, convocation, synod, convention, states-general
+  caucus, conclave, clique, conventicle, meeting, sitting, seance, conference, exhibition, session, palaver, pourparler, durbar, quorum, council fire, powwow, primary, referment†, Areopagus
+  council, committee, subcommittee, court, cabinet, board, bench, staff
+  election, poll, ballot, referendum, recall, initiative, voice, suffrage, plumper, cumulative vote, plebiscite, vox populi, electioneering, voting, elective franchise, straight ticket, opinion poll, popularity poll
+  house of representatives
+  member, senator, member of parliament, M.P, councilor, representative of the people, assemblyman, congressman, councilman, councilwoman, alderman, freeholder
+  news, information &c H0662, budget of news, budget of information, intelligence, tidings
+  word, advice, message, dispatch, despatch, telegram, cable, marconigram†, wire, communication, errand, embassy
+  report, rumor, hearsay, flying rumor, news stirring, cry, buzz, bruit, fame, talk, scandal, eavesdropping, town tattle, table talk, tittle tattle, canard, topic of the day, idea afloat, teatable talk†
+  bulletin, fresh news, stirring news, glad tidings, flash, news just in, on-the-spot coverage, live coverage
+  old story, old news, stale news, stale story, chestnut [Slang]
+  narrator &c H0662, newsmonger, scandalmonger, talebearer, telltale, gossip, tattler, babblement†, tripotage†, prittle-prattle†, conversationist†, dialogist†
+  journalism
+  media, news media, the press, the information industry, newspaper, magazine, tract, journal, gazette, publication &c H0662, radio, television, ticker (electronic information transmission)
+  United Press International, UPI, Associated Press, AP, The Dow Jones News Service, DJ, The New York Times News Service, NYT, Reuters, TASS [Rus.]
+  newscaster, newsman, newswoman, reporter, journalist, correspondent, foreign correspondent, special correspondent, war correspondent, news team, news department, anchorman, anchorwoman, sportscaster, weatherman
+  press secretary, public relations department, public relations man
+  the lawmaking power, legislation, the Estates assembly
+  broadcast
+  columnist, telecast, photojournalist, newscast
+  mass medium, school paper, sports writer, school newspaper, radio broadcast, broadcast medium, broadcast journalist, sob sister, radio news, cable radio, newspaper columnist, agony uncle, agony aunt, gossip columnist
+  broadcasting, rumour
+  Whig, Tory
+  elected official, city father, lame duck
+
+V:
+  legislate, enact, deliberate, vote, pass, debate
+  legalize, ordain, decree &c H0794, pass a law, enact a regulation, codify, formulate, regulate
+  hold a council, convoke, convocate†, hold a meeting, whip in
+  transpire &c H0662, rumor &c H0662
+  make law
+  televise
+
+Adj:
+  legislative, parliamentary, deliberative, representative, bicameral
+  senatorial, curule, congressional, law-making, regulatory
+  statutory, legislatorial†
+  many-tongued, rumored, publicly rumored, currently rumored, currently reported, rife, current, floating, afloat, going about, in circulation, in every one's mouth, all over the town
+  in progress, live, on the spot, in person
+  viral, trending, mainstream, newsworthy, sensational, clickbaity [Slang], famous, celebrated, infamous
+
+Adv:
+  by vote, by act of parliament
+  as the story goes, as the story runs, as they say, it is said, by telegraph, by wireless
+  legislatively, by statute
+
+Inst:
+  video, footage, documentary, coverage, interview, audio, viewers, audience, ratings, publicity, billboard, advertisement, ad, advert, advertising, commercial, promo, hype, spin, trend, influencer, followers, following, social media, the media, mainstream media, fake news, clickbait, viral video, censorship, paparazzi, celebrity, celeb, spotlight, tabloid, headline, anchor, pundit, affiche
+
+F:
+  German: Landtag, reichsrath, volksraad
+  Latin: senatus, comitia, plebiscitum
+  French: piece of news, on dit, oui dire, libéral, conservateur
+  Spanish: cortes, aviso
+  Arabic: majlis [assembly]
+  Sanskrit: samiti [assembly]
+
+Phr:
+  the mother of parliaments
+  to pass a law
+  the house in session
+  airy tongues that syllable men's names [Milton]
+  what's up?
+  what's the latest?
+  what's new?
+  what's the latest poop?
+  Money is the mother's milk of politics [Tip O'Neill]
+
+# ---- Hegel ----
+Def: The legislative power is concerned with the laws as such, so far as they need further determination, and with internal affairs whose content is wholly universal. It is itself part of the constitution, which it presupposes. Through the Estates it brings the universal interest into existence for itself, as public consciousness.
+Texts:
+  The Philosophy of Right
+    §§298–320
+  The Philosophy of Mind
+    §544
+Citations:
+  The legislative power is concerned (a) with the laws as such in so far as they require fresh and extended determination; and (b) with those internal affairs whose content is wholly universal.
+    — The Philosophy of Right §298 (tr. Knox, rev. Houlgate)
+    DE: Die gesetzgebende Gewalt betrifft die Gesetze als solche, insofern sie weiterer Fortbestimmung bedürfen, und die ihrem Inhalte nach ganz allgemeinen inneren Angelegenheiten.
+    — Grundlinien der Philosophie des Rechts, §298, Werke 7, S. 465
+  The Estates have the function of bringing the universal interest into existence not only in itself [an sich], but also for itself [für sich], i.e. of bringing into existence the moment of subjective formal freedom, public consciousness as the empirical universality of the thoughts and opinions of the many.
+    — The Philosophy of Right §301 (tr. Knox, rev. Houlgate)
+    DE: Das ständische Element hat die Bestimmung, daß die allgemeine Angelegenheit nicht nur an sich, sondern auch für sich, d. i. daß das Moment der subjektiven formellen Freiheit, das öffentliche Bewußtsein als empirische Allgemeinheit der Ansichten und Gedanken der Vielen, darin zur Existenz komme.
+    — Grundlinien der Philosophie des Rechts, §301, Werke 7, S. 468
+  Die Ständeversammlungen sind schon mit Unrecht als die gesetzgebende Gewalt in der Rücksicht bezeichnet worden, als sie nur einen Zweig dieser Gewalt ausmachen, an dem die besonderen Regierungsbehörden wesentlichen Anteil [haben] und die fürstliche Gewalt den absoluten der schließlichen Entscheidung hat.
+    — Enzyklopädie III: Die Philosophie des Geistes, §544, Werke 10, S. 343
+  The legislative power has to do with the laws as such, in so far as they are in need of new and further determination, and with those internal concerns of the state whose content is wholly universal.
+    — The Philosophy of Right (tr. Nisbet)

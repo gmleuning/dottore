@@ -1,0 +1,56 @@
+# 768 Agriculture
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › a. The System of Needs › iii. Division of the General Resources › 2. The Substantial (Agricultural) Estate
+G: Ackerbau
+Gloss: Tilling the soil and raising stock; the farmer's work, which follows the seasons.
+HGloss: The work of the substantial estate, bound to the seasons and to nature, in which trust in nature counts for more than one's own reflection (§203).
+
+N:
+  agriculture; farming, husbandry, tillage, cultivation, horticulture, stock raising, animal husbandry, the farmer's year, seedtime and harvest
+  husbandman, horticulturist, gardener, florist, agricultor†, agriculturist, yeoman, farmer, cultivator, tiller of the soil, woodcutter, backwoodsman, granger, vigneron, viticulturist, Triptolemus
+  breeder, rancher, grower, stockman, roundup, remuda, atajo†, mulada
+  tree farmer, stock farmer, small farmer, dairy farmer, tenant farmer, plantation owner, stock raiser, beef man, cow man, stock breeder, fruit grower
+  ranch, dairy, crops, rural life, geoponics†, arboriculture
+  ingathering, gatherer, sheaf, shock, stook, hattock†, haycock, rick, stack, gavel, wisp, truss
+  garden, botanic garden, winter garden, ornamental garden, flower garden, kitchen garden, market garden, hop garden, nursery, green house, hot house, conservatory, bed, border, seed plot, grassplot†, grassplat†, lawn, parterre, shrubbery, plantation, arboretum, pinery, pinetum, orchard, vineyard, vinery, orangery
+
+V:
+  till the soil, sow, plant, reap, mow, cut, manure, dress the ground, dig, delve, dibble, hoe, plow, harrow, rake, weed, lop and top, backset
+
+Adj:
+  agricultural, agrarian, horticultural, georgic, pastoral, bucolic
+
+Adv:
+  by tillage, in the field
+
+Phr:
+  o fortunatos nimium, sua si bona norint, agricolas [Lat.] [Virgil]
+  tibi seris tibi metis [Lat.]
+
+# ---- Hegel ----
+Def: Agriculture is the work of the substantial estate. Bound to fixed times of the year and dependent on the variability of natural processes, it provides for the future in a way that keeps the character of a livelihood little mediated by reflection and one's own will, and its disposition is an immediate ethical life of trust.
+Texts:
+  The Philosophy of Right
+    §203
+  Aesthetics
+    Werke 14, S. 88
+    Werke 13, S. 426
+  The Philosophy of History
+    Werke 12, S. 500
+    Werke 12, S. 117
+Citations:
+  In face of the connection of [agricultural] work and its fruits with separate and fixed times of the year, and the dependence of harvests on the variability of natural processes, the aim of need in this estate turns into provision for the future; but owing to the conditions here, the agricultural mode of subsistence remains one which owes comparatively little to reflection and one’s own will, and this mode of life is in general such that this estate has the substantial disposition of an ethical life which is immediate, resting on the family relationship and trust.
+    — The Philosophy of Right §203 (tr. Knox, rev. Houlgate)
+    DE: Gegen die Anknüpfung der Arbeit und des Erwerbs an einzelne feste Naturepochen und die Abhängigkeit des Ertrags von der veränderlichen Beschaffenheit des Naturprozesses macht sich der Zweck des Bedürfnisses zu einer Vorsorge auf die Zukunft, behält aber durch ihre Bedingungen die Weise einer weniger durch die Reflexion und eigenen Willen vermittelten Subsistenz und darin überhaupt die substantielle Gesinnung einer unmittelbaren, auf dem Familienverhältnisse und dem Zutrauen beruhenden Sittlichkeit.
+    — Grundlinien der Philosophie des Rechts, §203, Werke 7, S. 355
+  In Juno the ethical bond of wedlock is a principal characteristic; Ceres has taught and propagated agriculture and therefore endowed man with both the aspects inherent in agriculture: first, provision for the growth of the natural products which satisfy man's most immediate needs, but, secondly, the spiritual element in property, wedlock, law, the beginnings of civilization and an ethical order.
+    — Aesthetics (tr. Knox)
+    DE: In Juno ist das sittliche Band der Ehe eine Hauptbestimmung; Ceres hat den Ackerbau gelehrt und verbreitet und damit dem Menschen die beiden Seiten geschenkt, die im Ackerbau liegen: die Sorge für das Gedeihen der Naturprodukte, welche die unmittelbarsten Bedürfnisse befriedigen, dann aber das geistige Element des Eigentums, der Ehe, des Rechts, der Anfänge der Zivilisation und sittlichen Ordnung.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 88
+  Agriculture is still no explicitly spiritual activity, but neither is it something purely natural; instead it is a universal work of man, proceeding from deliberation, intelligence, and experience, and …
+    — Aesthetics (tr. Knox)
+    DE: Der Ackerbau ist noch keine für sich geistige Tätigkeit, ebensowenig aber auch nur ein rein Natürliches, sondern eine aus Überlegung, Verstand und Erfahrung herkommende allgemeine Arbeit des Menschen, welche durch alle seine Lebensbezüge hindurchreicht.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 426
+  Beim Ackerbau ist das Treiben der Natur überwiegend; menschliche Betriebsamkeit und subjektive Aktivität findet im ganzen bei dieser Arbeit weniger statt.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 500
+  Denn der Ackerbau, der hier als erstes Prinzip der Subsistenz der Individuen vorwaltet, ist an die Regelmäßigkeit der Jahreszeit, an die demgemäß geordneten Geschäfte gewiesen; es beginnt das Grundeigentum und die sich darauf beziehenden Rechtsverhältnisse, das heißt die Basen und Unterlagen des Staates, der erst in solchen Verhältnissen möglich wird.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 117

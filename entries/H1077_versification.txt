@@ -1,0 +1,61 @@
+# 1077 Versification
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression
+G: Versifikation
+Gloss: The making of verse.
+HGloss: Versification, the musical element of poetry, which raises language above prose.
+
+N:
+  versification; prosody, metre, metrics, scansion, verse, measure, foot, line, stanza, strophe
+  canto, couplet, antistrophe†
+  rhyme, assonance, meter, numbers, rhythm, accentuation &c H0662, dactyl, spondee, trochee, anapest, hexameter, pentameter
+  rhyming, making verses, orthometry†, altimetry
+  verse-making, versifying, verse-craft, poetic form, rhythmics, caesura, enjambment, tercet
+
+V:
+  versify, scan, measure, metrify
+  poetize, make verses
+  compose, turn a verse, rhythmize, indite
+
+Adj:
+  metrical, prosodic, versified, scanned
+  rhythmic, rhythmical, measured, stanzaic, strophic, rhymed
+
+Adv:
+  metrically, in verse
+  in metre, in measure, rhythmically, in numbers
+
+F:
+  Arabic: ʿarūḍ [prosody]
+  Sanskrit: chandas [metre]
+
+Phr:
+  verse is a measured speech
+  the music of verse
+  scan a line
+
+# ---- Hegel ----
+Def: Versification arises because a poetic idea is not only clothed in words but uttered, passing into the sound of words and syllables. Versified prose makes no poetry, yet metre or rhyme is absolutely necessary to it, as its one sensuous fragrance. It opens a new ground beyond ordinary speech, so that to ban verse as unnatural is superficial.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification
+Citations:
+  [N]evertheless, metre or rhyme is absolutely necessary for poetry, as its one and only sensuous fragrance, and indeed it is even more necessary than the rich imagery of a so-called ‘beautiful’ diction.
+    — Aesthetics, Poetic Expression › Versification (tr. Knox)
+    DE: … sondern nur Verse, wie der bloß poetische Ausdruck bei sonstiger prosaischer Behandlung nur eine poetische Prosa zuwege bringt; dennoch aber ist Metrum oder Reim als der erste und einzige sinnliche Duft für die Dichtung schlechthin erforderlich …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 289
+  For this reason it is only a superficial theory which proposes to ban versification on the ground that it is unnatural.
+    — Aesthetics, Poetic Expression › Versification (tr. Knox)
+    DE: Nur eine ganz oberflächliche Theorie hat deshalb die Versifikation aus dem Grunde, daß sie gegen die Natürlichkeit verstoße, verbannen wollen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 289
+  On the external side, the plasticity of rhythmic versification changes into the music of all iteration, assonance, and the most varied interlacings of rhymes; and these new features are used, on the one hand, extremely simply and unpretentiously, and on the other hand with great skill and the invention of firmly marked forms, while the external delivery develops ever more completely the strictly musical accompaniment of melodic tune [Gero^j and instruments.
+    — Aesthetics (tr. Knox)
+    DE: Im Äußeren verwandelt sich die Plastik der rhythmischen Versifikation zur Musik der Alliteration, Assonanz und mannigfachsten Reimverschlingungen und benutzt diese neuen Elemente einerseits höchst einfach und anspruchslos, andererseits mit vieler Kunst und Erfindung festausgeprägter Formen, während auch der äußere Vortrag die eigentlich musikalische Begleitung des melodischen Gesangs und der Instrumente immer vollständiger ausbildet.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 470
+  In its assembly of feet, verse-accent, caesuras, etc., versification proves in this respect to be just as independent [of the sense] as language itself, which, outside poetry, likewise derives its accentuation from natural longs and shorts and their succession and not from the meaning of the root-syllables.
+    — Aesthetics (tr. Knox)
+    DE: Die Versifikation erweist sich in ihrem Zusammenstellen der Füße, ihrem Versakzent, ihren Zäsuren usf. in dieser Rücksicht ebenso unabhängig als die Sprache selbst, welche auch außerhalb der Poesie schon die Akzentuierung gleichfalls aus den natürlichen Längen und Kürzen und deren Aufeinanderfolge und nicht aus der Bedeutsamkeit der Stammsilbe hernimmt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 308
+  Rhythmical versification reached its most beautiful and richest stage of development in Greek poetry, from which therefore we may draw the chief characteristics of this whole field.
+    — Aesthetics (tr. Knox)
+    DE: Die rhythmische Versifikation hat ihre schönste und reichhaltigste Entwicklungsstufe in der griechischen Poesie erreicht, aus der wir uns daher die vernehmlichsten Kennzeichen dieses ganzen Feldes abstrahieren können.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 307

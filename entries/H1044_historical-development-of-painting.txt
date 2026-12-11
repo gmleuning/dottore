@@ -1,0 +1,44 @@
+# 1044 Historical Development of Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting
+G: Historische Entwicklung der Malerei
+Gloss: The historical course of painting.
+HGloss: The historical course of painting.
+
+N:
+  historical development of painting; Byzantine, Italian, Flemish, German, Dutch painting, schools of painting
+  the history of painting, the course of painting, the stages of painting, the schools, the old masters, periods, epochs, the progress of art
+  iconography, connoisseurship
+
+V:
+  develop, evolve
+  unfold, progress, advance, arise, mature, flourish, decline
+
+Adj:
+  historical
+  developmental, successive, progressive, chronological, national
+
+Adv:
+  historically
+  by stages, successively, by schools, in the course of time
+
+Phr:
+  from icon to genre
+  from icon to landscape
+  the schools of painting
+
+# ---- Hegel ----
+Def: The historical development of painting must be considered because the art rests wholly on individual characters, situations and colouring, and demands sight of the works themselves. Only a historical arrangement orders their medley and shows painting's inner progress: from traditional static types to growing life, expression and individual character, to dramatic action, grouping and the full magic of colour, and the differences of schools.
+Texts:
+  Aesthetics
+    Painting › Historical Development of Painting
+Citations:
+  Painting demands a sight of the individual works of art themselves; in its case especially mere descriptions are inadequate
+    — Aesthetics, Painting › Historical Development of Painting (tr. Knox)
+    DE: Die Malerei fordert die Anschauung der einzelnen Kunstwerke selbst; besonders reichen bei ihr bloße Beschreibungen …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 106
+  It is only such a living spectacle that can give us an idea of painting’s beginning in traditional and static types, of its becoming more living, of its search for expression and individual character
+    — Aesthetics, Painting › Historical Development of Painting (tr. Knox)
+    DE: … dies Suchen eines lebendigen menschlichen Ausdrucks, einer charakteristischen Individualität, dies Hineinsetzen jedes Inhalts in die subjektive Besonderheit und deren bunte Äußerlichkeit macht den Fortschritt der Malerei aus …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 85
+  Was nun die näheren historischen Hauptmomente in der Entwicklung der italienischen Malerei bis zur Stufe ihrer Vollendung anbetrifft, so will ich kurz nur folgende Punkte herausheben, auf welche es bei der Charakterisierung der wesentlichsten Seiten der Malerei und ihrer Ausdrucksweise ankommt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 113

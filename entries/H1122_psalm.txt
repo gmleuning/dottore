@@ -1,0 +1,41 @@
+# 1122 Psalm
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › b. Lyric Poetry › ii. Particular Aspects of Lyric › xxx. Kinds of Lyric Proper › a. Religious Lyric › ii. Dithyramb and Psalm
+G: Der Psalm
+Gloss: The Hebrew song of praise and lament before the one God.
+HGloss: Der Psalm: the Hebrew lyric that exalts the Lord's power and glory and cries out of the depths, the soul raised in longing toward God.
+
+N:
+  psalm
+  the Psalms, psalter, psalmist, psalmody, chant, antiphon
+  the Psalms of David, songs of praise, the penitential psalms
+
+V:
+  chant, praise, lament
+
+Adj:
+  psalmic, psalmodic
+
+Phr:
+  out of the depths have I cried unto thee, O Lord [Bible]
+  the Lord is my shepherd [Bible]
+
+# ---- Hegel ----
+Def: The psalm, in the sublime Old Testament Psalms, is the soul's jubilant flight of praise as it lifts its eyes to heaven and cries to the one God in whom it finds its end and the source of all might and truth. Its ecstasy swells into a vague enthusiasm that cannot put into words what it feels, juxtaposing images in disorder with irregular rhythm.
+Texts:
+  Aesthetics
+    Poetry › Lyric Poetry › Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper
+  The Philosophy of History
+    Werke 12, S. 388
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 79
+Citations:
+  Such an elevation and lyrical sublimity contains ecstasy and therefore there is no such absorption in a concrete subject-matter as enables the imagination, satisfied and at peace, to let things be
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: Solch eine Erhebung und lyrische Erhabenheit enthält ein Außersichsein und wird deshalb weniger zu einem Sichvertiefen in den konkreten Inhalt, so daß die Phantasie in ruhiger Befriedigung die Sache gewähren ließe …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 453
+  Am reinsten und schönsten finden wir die angegebene Bestimmung des jüdischen Volkes in den Davidischen Psalmen und in den Propheten ausgesprochen, wo der Durst der Seele nach Gott, der tiefste Schmerz derselben über ihre Fehler, das Verlangen nach Gerechtigkeit und Frömmigkeit den Inhalt ausmachen.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 388
+  Even so, humanity's inner conflict is everywhere apparent, especially in the Psalms of David; anguish cries aloud from the innermost depths of the soul in the consciousness of its sinfulness, followed by the [W1: most urgent W2: most anguished] plea for [W2: forgiveness and] reconciliation.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Doch erscheint der Kampf des Menschen in sich selbst überall, besonders in den Psalmen Davids; es schreit der Schmerz aus den innersten Tiefen der Seele im Bewußtsein ihrer Sündhaftigkeit, und es folgt die schmerzlichste Bitte um Vergebung und Versöhnung.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 79

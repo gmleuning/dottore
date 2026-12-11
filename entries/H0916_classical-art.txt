@@ -1,0 +1,68 @@
+# 916 Classical Art
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art
+G: Die klassische Kunstform
+Gloss: Art in which meaning and shape are in perfect correspondence; the art of the human form.
+HGloss: Art in which meaning and shape are adequate, the free spiritual individuality in human form: classical art.
+
+N:
+  classical art; classicism, the classical ideal, Greek art, perfect unity of form and content, harmony, idealized human form, antiquity, the Antique, Hellenism
+  the classical form of art, the art of the ideal, the adequacy of form and content, the perfect correspondence, the human figure, plastic art, the beautiful
+
+V:
+  idealize, perfect, harmonize, classicize
+  correspond, embody, fit, humanize
+
+Adj:
+  classical, classic, Hellenic, ideal, harmonious, perfect, serene
+  adequate, plastic, anthropomorphic, Greek
+
+Adv:
+  classically, in the classical manner
+  ideally, adequately, in perfect correspondence
+
+F:
+  French: classique, classicisme, néoclassique, néoclassicisme
+  German: klassik, Klassizismus
+  Italian: classicismo, neoclassico, neoclassicismo
+  Latin: classicus
+
+Phr:
+  Schöneres kann nicht sein und werden [Ger.] [Hegel, Aesthetics, on classical art]
+  noble simplicity and quiet grandeur [Winckelmann]
+  a classic
+  timeless beauty
+
+# ---- Hegel ----
+Def: Classical art is the centre of art: a self-enclosed, free totality uniting content with its wholly adequate shape, the reality coinciding with the concept of beauty that symbolic art strove for in vain. Its inner being is free, independent meaning that signifies itself, that is, spirit, which makes itself its own object and takes an external form identical with its inwardness, in the human shape.
+Texts:
+  Aesthetics
+    The Classical Form of Art
+Citations:
+  The centre of art is a unification, self-enclosed so as to be a free totality, a unification of the content with its entirely adequate shape.
+    — Aesthetics, The Classical Form of Art (tr. Knox)
+    DE: Den Mittelpunkt der Kunst macht die zu freier Totalität in sich abgeschlossene Einigung des Inhalts und der ihm schlechthin angemessenen Gestalt aus.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 2
+  For classical beauty has for its inner being the free independent meaning, i.e. not a meaning of this or that but what means [Bedeutende] itself
+    — Aesthetics, The Classical Form of Art (tr. Knox)
+    DE: Denn die klassische Schönheit hat zu ihrem Inneren die freie, selbständige Bedeutung, d. i. nicht eine Bedeutung von irgend etwas, sondern das sich seihst Bedeutende und damit auch sich selber Deutende.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 10
+  Neither is the classical art-form a purely corporeally and superficially presented personification, since the whole spirit, so far as it is to constitute the content of the work of art, comes out into the bodily form and can identify itself with it perfectly.
+    — Aesthetics (tr. Knox)
+    DE: Ebensowenig ist die klassische Kunstform eine bloß leiblich hingestellte oberflächliche Personifikation, indem der gesamte Geist, soweit er den Inhalt des Kunstwerks ausmachen soll, in die Leiblichkeit heraustritt und mit ihr sich vollendet zu identifizieren vermag.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 19
+  But the human body in its forms counts in classical art no longer as a merely sensuous existent, but only as the existence and natural shape of the spirit, and it must therefore be exempt from all the deficiency of the purely sensuous and from the contingent finitude of the phenomenal world.
+    — Aesthetics (tr. Knox)
+    DE: Der menschliche Körper in seinen Formen gilt nun aber in der klassischen Kunstform nicht mehr bloß als sinnliches Dasein, sondern nur als Dasein und Naturgestalt des Geistes und muß deshalb aller Bedürftigkeit des nur Sinnlichen und der zufälligen Endlichkeit des Erscheinens entnommen sein.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 107
+  In classical art, in other words, the content is determinate and the free shape is determined by the content itself and it belongs to it absolutely, so that the artist seems only to execute what is already cut and dried on its own account in essence.
+    — Aesthetics (tr. Knox)
+    DE: Mit dem Inhalt nämlich ist hier auch die freie Gestalt durch den Inhalt selbst bestimmt und demselben an und für sich angehörig, so daß der Künstler nur zu exekutieren scheint, was schon für sich dem Begriff nach fertig ist. Wenn der symbolische Künstler daher der Bedeutung die Gestalt oder diese jener einzubilden strebt, so bildet der klassische die Bedeutung zur Gestalt um, indem er die schon vorhandenen äußeren Erscheinungen nur gleichsam von ihrem ungehörigen Beiwesen befreit.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 26
+  In classical art the concrete content is implicitly the unity of the divine nature with the human, a unity which, just because it is only immediate and implicit, is adequately manifested also in an immediate and sensuous way.
+    — Aesthetics (tr. Knox)
+    DE: In dieser ist der konkrete Inhalt an sich die Einheit menschlicher und göttlicher Natur, eine Einheit, welche, eben weil sie nur unmittelbar und an sich ist, auch auf unmittelbare und sinnliche Weise zur adäquaten Manifestation kommt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 108
+  Thus the classical art-form is the first to afford the production and vision of the completed I deal and to present it as actualized in fact.
+    — Aesthetics (tr. Knox)
+    DE: Somit gibt erst die klassische Form die Produktion und Anschauung des vollendeten Ideals und stellt dasselbe als verwirklicht hin.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 106
