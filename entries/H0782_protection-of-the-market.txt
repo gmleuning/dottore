@@ -1,0 +1,35 @@
+# 782 Protection of the Market
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › c. Public Authority and Corporation › i. Public Authority (Police) › 2. Common Utility
+G: Das Recht des Publikums, nicht betrogen zu werden
+Gloss: Oversight of the market for the buyer's sake: fixed prices for necessities, inspection of goods, honest weights and measures.
+HGloss: Because goods of everyday use are offered to the public as a whole, the public authority may inspect them and fix the price of the commonest necessities (§236).
+
+N:
+  protection of the market; consumer protection, market inspection, quality control, inspection of goods, food inspection, weights and measures, assize of bread, fixed price, fair price, just price, price fixing, the market police, standards, trading standards
+  market regulation, price control
+
+V:
+  inspect
+  fix prices, assize, test, assay, certify
+
+Adj:
+  inspected, certified, standard, fair-priced
+
+F:
+  German: Taxe [fixed price], Marktpolizei
+  Arabic: ḥisba [market inspection], muḥtasib [market inspector]
+
+Phr:
+  Taxation der Artikel der gemeinsten Lebensbedürfnisse [Ger.] [Hegel, Philosophy of Right §236]
+  caveat emptor [Lat.]
+
+# ---- Hegel ----
+Def: The protection of the market is the public authority's right to control the exchange of goods of everyday use. Because goods in universal daily demand are offered for sale not to an individual but to the public as universal purchaser, the authority may inspect them and fix the prices of the commonest necessaries, defending the public against fraud.
+Texts:
+  The Philosophy of Right
+    §236
+Citations:
+  The right to exercise such control in individual cases (e.g. in the fixing of the prices of the commonest necessaries of life) depends on the fact that, by being publicly offered for sale, goods in quite universal daily demand are offered not so much to an individual as such but rather to a universal purchaser, the public; and thus both the defence of the public’s right not to be defrauded
+    — The Philosophy of Right §236 (tr. Knox, rev. Houlgate)
+    DE: Taxation der Artikel der gemeinsten Lebensbedürfnisse) liegt darin, daß [durch] das öffentliche Ausstellen von Waren, die von ganz allgemeinem, alltäglichem Gebrauche sind, [diese] nicht sowohl einem Individuum als solchem, sondern ihm als Allgemeinem, dem Publikum angeboten werden, dessen Recht, nicht betrogen zu werden, und die Untersuchung der Waren als ein gemeinsames Geschäft von einer öffentlichen Macht vertreten und besorgt werden kann.
+    — Grundlinien der Philosophie des Rechts, §236, Werke 7, S. 384

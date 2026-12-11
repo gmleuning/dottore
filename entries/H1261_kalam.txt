@@ -1,0 +1,33 @@
+# 1261 Kalam
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 2. Arabic Philosophy
+G: Die Philosophie der Medabberim
+Gloss: Islamic dialectical theology, whose speakers defended the faith by reason and held that God creates the world anew at each instant.
+HGloss: Die Philosophie der Medabberim (the Mutakallimūn), reported by Maimonides: atoms and accidents created anew each moment, all necessary connection denied.
+
+N:
+  kalam
+  al-Ghazālī, the Mutakallimūn, Ashʿarites, occasionalism, the Muʿtazilites
+  dialectical theology, atoms of time, continuous creation, the denial of causality
+
+Adj:
+  Ashʿarite, Muʿtazilite
+
+Phr:
+  The Incoherence of the Philosophers, Tahāfut al-Falāsifa [Ar.] [al-Ghazālī]
+
+# ---- Hegel ----
+Def: Maimonides names among the Arabs the school of the medabberim, or speakers. They accepted atoms and the void, and held that no accident endures for two moments, God creating another in its place at every instant. Hegel finds here the complete dissolution of all interdependence and rationality, the Oriental standpoint of the one substance brought to determinate consciousness.
+Texts:
+  Lectures on the History of Philosophy
+    Medieval Philosophy › The Idea of Christianity › Arabic Philosophy
+Citations:
+  They accepted the atoms and the void [as absolute], so that creation is nothing but the joining of atoms and perishing is nothing but their separation.
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › Arabic Philosophy (tr. Brown)
+    DE: Die Erzeugung sei nichts anderes als eine Verbindung von Atomen und das Vergehen nichts anderes als eine Trennung derselben.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 519 (Parallelstelle)
+  [S]ubstance has many accidents but that no accident can endure for two moments
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › Arabic Philosophy (tr. Brown)
+  All we can discern here is the complete dissolution of all interdependence, of everything that pertains to rationality.
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › Arabic Philosophy (tr. Brown)
+    DE: Das ist nun allerdings eine vollkommene Auflösung alles Zusammenhangs (von Ursache und Wirkung usf.), alles dessen, was zur Vernünftigkeit gehört …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 521 (Parallelstelle)

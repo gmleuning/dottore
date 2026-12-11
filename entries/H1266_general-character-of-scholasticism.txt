@@ -1,0 +1,52 @@
+# 1266 General Character of Scholasticism
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 3. Scholastics
+G: Allgemeiner Charakter der Scholastik
+Gloss: The general character of scholasticism: reason working on material given by faith, through fine distinctions and formal disputation.
+HGloss: The general character of scholasticism, reason working within the authority of the church.
+
+N:
+  general character of scholasticism; formalism, hair-splitting, subtlety, method of disputation, authority and reason
+  logic-chopping, quibbling, quodlibet, distinction, casuistry, pedantry, dialectic, syllogizing, argumentation, commentary, the gloss, the principle of authority, faith seeking understanding, dogmatism, the school logic, barbarous Latin, aridity, dryness
+  fideism
+
+V:
+  dispute, split hairs, distinguish
+  discriminate, draw the line, sift
+  syllogize, quibble, cavil, chop logic, subtilize, refine, argue pro and contra, gloss, comment, define, subdivide
+
+Adj:
+  subtle, formal, hair-splitting, dialectical
+  scholastic, disputatious, pedantic, casuistical, syllogistic, over-subtle, finespun, arid, dry, argumentative, authoritative, quodlibetical†, overrefined†
+
+Adv:
+  subtly
+  formally, scholastically, pedantically, syllogistically, pro and con, by distinction, on authority
+
+F:
+  Latin: sic et non [Abelard], distinguo, videtur quod, sed contra, respondeo, ancilla theologiae, suppositio
+  French: supposition
+  German: Denotierung
+  Italian: supposizione
+  Portuguese: suposição
+  Spanish: suposición
+
+Phr:
+  how many angels can dance on the head of a pin
+  reason under authority
+
+# ---- Hegel ----
+Def: In its general character Scholasticism is the philosophy of the European Middle Ages, arising among new peoples who built on the ruins of an older world and received from outside an alien spiritual principle. The age is marked by duality and antithesis, which it must take into itself and overcome, as spirit makes the natural into its presupposition and works upon it.
+Texts:
+  Lectures on the History of Philosophy
+    Medieval Philosophy › The Scholastics › General Character of Scholastic Philosophy
+Citations:
+  It is European philosophy in the European Middle Ages.
+    — Lectures on the History of Philosophy 1825–6, The Scholastics › General Character of Scholastic Philosophy (tr. Brown)
+    DE: … es ist die europäische Philosophie im europäischen Mittelalter.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 530 (Parallelstelle)
+  The primary element of the Middle Ages is this duality, this cleavage.
+    — Lectures on the History of Philosophy 1825–6, The Scholastics › General Character of Scholastic Philosophy (tr. Brown)
+    DE: Das Hauptelement im Mittelalter ist diese Entzweiung, dies Gedoppelte …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 531 (Parallelstelle)
+  Die allgemeine Form der scholastischen Philosophie besteht also darin, daß ein Satz aufgestellt, die Einwände gegen ihn vorgebracht und diese widerlegt wurden durch Gegensyllogismen und Unterscheidungen.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 546

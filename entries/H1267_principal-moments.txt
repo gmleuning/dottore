@@ -1,0 +1,47 @@
+# 1267 Principal Moments
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 3. Scholastics
+G: Hauptmomente
+Gloss: The chief stages of scholasticism, such as the proof of God from the very concept of God, and the dispute over whether general terms name real things.
+HGloss: The chief moments of scholasticism, Anselm's proof, the realists and nominalists, Aquinas.
+
+N:
+  principal moments of scholasticism; the ontological argument, the problem of universals, faith and reason, analogy of being, haecceity, nominalism
+  Anselm's proof, the proof from the concept, the proofs of God's existence, the five ways, realism, conceptualism, the dispute over universals, essence and existence, quiddity, the principle of individuation, the double truth, Ockham's razor
+
+V:
+  argue, prove, distinguish
+  demonstrate, deduce, conclude, dispute, define, universalize, individuate
+
+Adj:
+  ontological, analogical, nominalist
+  Anselmian, realist, conceptualist, demonstrative, a priori, universal, disputed
+
+Adv:
+  in principle
+  by demonstration, from the concept, analogically, nominally, really
+
+F:
+  Latin: analogia entis, universalia ante rem, universalia in re, universalia post rem, flatus vocis, id quo maius cogitari nequit, fides quaerens intellectum, haecceitas
+  Korean: yumyeongnon [nominalism]
+
+Phr:
+  universalia ante rem, in re, post rem [Lat.]
+  that than which nothing greater can be thought
+  Occam's razor
+
+# ---- Hegel ----
+Def: Among the principal moments of Scholasticism, Anselm sought to treat church doctrine philosophically and to give proofs of it, and is famous for the ontological proof of God's existence, which embodies the antithesis of thinking and being. With Peter Lombard, Thomas Aquinas was foremost in making theology philosophical and systematic.
+Texts:
+  Lectures on the History of Philosophy
+    Medieval Philosophy › The Scholastics › Principal Moments of Scholastic Philosophy
+Citations:
+  His chief endeavor was to treat church doctrine in a philosophical manner, to give proofs for it.
+    — Lectures on the History of Philosophy 1825–6, The Scholastics › Principal Moments of Scholastic Philosophy (tr. Brown)
+    DE: Er hat die Lehre der Kirche auf philosophische Weise zu betrachten und zu beweisen gesucht; es wird sogar von ihm gesagt …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 554 (Parallelstelle)
+  The simple content of this proof embodies the antithesis of thinking and being.
+    — Lectures on the History of Philosophy 1825–6, The Scholastics › Principal Moments of Scholastic Philosophy (tr. Brown)
+  The main thing was to make theology philosophical and more systematic; Peter Lombard and Thomas Aquinas are the most renowned in this respect
+    — Lectures on the History of Philosophy 1825–6, The Scholastics › Principal Moments of Scholastic Philosophy (tr. Brown)
+    DE: Die Hauptsache war, die Theologie philosophisch und weiter systematisch zu machen; Petrus Lombardus und Thomas von Aquino sind in dieser Rücksicht die berühmtesten …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 564

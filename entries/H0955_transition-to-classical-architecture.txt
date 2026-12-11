@@ -1,0 +1,43 @@
+# 955 Transition to Classical Architecture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › i. Symbolic Architecture
+G: Übergang zur klassischen Architektur
+Gloss: The passage of symbolic building toward building for a purpose.
+HGloss: The transition of symbolic building to building for a purpose.
+
+N:
+  transition to classical architecture; subterranean buildings, pyramids, architecture of purpose, from symbol to function
+  passage to classical architecture, turning point, the tomb as house, the housing of the dead, purpose emerging, separation of means and meaning
+
+V:
+  transition, enclose, serve
+  pass over, turn, lead to, emerge, separate
+
+Adj:
+  transitional, functional, enclosing
+  intermediate, emergent, passing, preparatory
+
+Adv:
+  in transition
+  on the way, by degrees
+
+Phr:
+  from monument to dwelling
+  from monument to house
+  finding a purpose
+
+# ---- Hegel ----
+Def: The transition from independent to classical architecture appears first in the subterranean building of Indians and Egyptians, more prodigious than their surface works. Excavating removes rather than builds and may precede construction above ground; though symbolic, such caves are no longer independently symbolic, since their purpose is to enclose, with walls and roofs, the more symbolic works set up within.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture › Transition from Independent to Classical Architecture
+Citations:
+  In comparison with the buildings on the surface such excavations seem to be earlier, so that the enormous erections above ground may be regarded as imitations and above-ground blossomings of the subterranean.
+    — Aesthetics, Symbolic Architecture › Transition from Independent to Classical Architecture (tr. Knox)
+    DE: Im Verhältnis zu den Bauten über der Erde erscheinen dergleichen Aushöhlungen als das Ursprünglichere, so daß man die ungeheuren Anlagen über dem Erdboden nur als Nachahmung und überirdische Erblühungen aus dem Unterirdischen ansehen kann.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 289
+  For in excavations there is no question of positive building but rather of the removal of a negative.
+    — Aesthetics, Symbolic Architecture › Transition from Independent to Classical Architecture (tr. Knox)
+    DE: Denn es ist da nicht positiv gebaut, sondern nur negativ weggenommen worden. Sich einzunisten, einzugraben ist natürlicher …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 289
+  Damit hat sie die beiden Prinzipien in sich, deren Einigung die in ihrer Zweckmäßigkeit ebenso schöne Architektur zustande bringt, nur daß diese zwei Seiten im Symbolischen, statt in eins gebildet zu sein, noch auseinanderliegen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 298

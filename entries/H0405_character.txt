@@ -6,7 +6,7 @@ HGloss: The formal energy by which the individual pursues aims and holds firm to
 
 N:
   character; firmness &c H0012, strength of character, backbone, moral fibre, resolve &c H0724, resolution, steadfastness, constancy, determination, integrity, consistency, persistence, tenacity, perseverance, grit, mettle, spine, will, willpower, lastingness†
-  iron will, unconquerable will, will of one's own, clear grit, true grit, sand, strength of mind, strength of will, energy, vigor, resoluteness &c H0801, zeal &c H0404, aplomb, desperation, devotion, devotedness
+  iron will, unconquerable will, will of one's own, clear grit, true grit, sand, strength of mind, strength of will, energy, vigor, resoluteness &c H0802, zeal &c H0404, aplomb, desperation, devotion, devotedness
   steadiness, singleness of purpose, tenacity of purpose, plodding, patience, sedulity &c H0404, pertinacy†, pertinacity, pertinaciousness, iteration &c H0055, bottom, stamina, indefatigability, indefatigableness, bulldog courage, indefatigation†
   manliness, manhood, nerve, pluck, game, heart, heart of grace, spunk, guts, face, virtue, hardihood, fortitude, intestinal fortitude, heart of oak
   inflexibility &c H0270, dogged resolution, obduration†
@@ -20,7 +20,7 @@ V:
   have determination, know one's own mind, be resolved, make up one's mind, determine, decide &c H0669, form a determination, come to a determination, come to a resolution, come to a resolve, conclude, fix, seal, determine once for all, bring to a crisis, drive matters to an extremity, take a decisive step &c H0679, take upon oneself &c H0676
 
 Adj:
-  firm &c H0012, resolute &c H0801, steadfast, constant, determined, strong-willed, unwavering, staunch, stalwart, principled, consistent, tenacious, dogged
+  firm &c H0012, resolute &c H0802, steadfast, constant, determined, strong-willed, unwavering, staunch, stalwart, principled, consistent, tenacious, dogged
   resolved, self-possessed, decided, definitive, peremptory, tranchant†, unhesitating, unshrinking†, iron, gritty, game to the backbone, inexorable, relentless, not to be shaken, not to be put down, inflexible &c H0270, obstinate &c H0679, unblanching†
   persevering, steady, undeviating, unfaltering, unswerving, unflinching, unsleeping, unflagging, undrooping†, steady as time, unrelenting, unintermitting†, unremitting, industrious &c H0404, strenuous &c H0760, pertinacious, persisting, persistent, intransmutable†
   strong-minded, hardy, doughty, indomitable

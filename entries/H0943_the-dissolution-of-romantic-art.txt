@@ -1,0 +1,45 @@
+# 943 The Dissolution of Romantic Art
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › c. Romantic Art › iii. The Formal Independence of Individual Characteristics
+G: Die Auflösung der romantischen Kunstform
+Gloss: The passing away of romantic art into imitation of nature and into humour.
+HGloss: The dissolution of romantic art into the imitation of nature and humour, subjective and objective.
+
+N:
+  the dissolution of romantic art; the end of art, the pastness of art; the free artist
+  the end of romantic art, decay, decline, disintegration
+
+V:
+  dissolve
+  disintegrate, fall apart
+
+Adj:
+  post-romantic
+  dissolving, decadent, late
+
+Adv:
+  in dissolution, at the end, in decline
+
+F:
+  German: Humor, Nachahmung, nachmachen, kopieren, nachbilden
+  Latin: facetiae, canorae nugae, imitatio, similitude
+  French: plaisanterie, mot, mot pour rire, jeu d'esprit, représentation
+  Italian: ben trovato, imitazione, rassimiglianze, rittrare
+  Korean: haehak [folk humour]
+
+Phr:
+  art, considered in its highest vocation, is and remains for us a thing of the past [Hegel]
+
+# ---- Hegel ----
+Def: The dissolution of romantic art makes plain what romanticism already implied: the material art grasps becomes wholly contingent and external, since inwardness withdrawn into itself leaves the outer world free to go its own way. Any matter may then embody the heart, and everything, supreme or trivial, finds a place, until art splits into imitation of prosaic reality on one side and subjective humour on the other.
+Texts:
+  Aesthetics
+    The Romantic Form of Art › The Formal Independence of Individual Characters › Dissolution of the Romantic Form of Art
+Citations:
+  Now here above all there at once comes into consideration the complete contingency and externality of the material which artistic activity grasps and shapes.
+    — Aesthetics, The Formal Independence of Individual Characters › Dissolution of the Romantic Form of Art (tr. Knox)
+    DE: Hier kommt nun vor allem sogleich die vollendete Zufälligkeit und Äußerlichkeit des Stoffs in Betracht, welchen die Kunsttätigkeit ergreift und gestaltet.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 221
+  In the presentations of romantic art, therefore, everything has a place, every sphere of life, all phenomena, the greatest and the least, the supreme and the trivial, the moral, immoral, and evil
+    — Aesthetics, The Formal Independence of Individual Characters › Dissolution of the Romantic Form of Art (tr. Knox)
+    DE: In den Darstellungen der romantischen Kunst hat daher alles Platz, alle Lebenssphären und Erscheinungen, das Größte und Kleinste, Höchste und Geringste, das Sittliche, Unsittliche und Böse; und besonders haust sich die Kunst …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 222

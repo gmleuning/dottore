@@ -1,0 +1,71 @@
+# 1199 History of Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy
+G: Geschichte der Philosophie
+Gloss: The course of philosophy in time, read as a single development in which each system takes up and corrects those before it.
+HGloss: The history of philosophy as the development of the one philosophy, each system a stage of the idea.
+
+N:
+  history of philosophy; the history of philosophy, doxography, the succession of systems, the gallery of heroes of thought
+  philosophical history, history of thought, history of ideas, intellectual history, historiography of philosophy, the philosophical tradition, the tradition, the canon, the perennial philosophy, lives and opinions, the opinions of the philosophers
+  the development of thought, the progress of philosophy, the course of thought, the march of mind, the self-development of the Idea in time, philosophy in time, the series of systems, the sequence of principles, the chain of thinkers, the procession of spirits, the schools, the sects, the systems, the epochs, the periods, the ancients and the moderns
+  refutation, supersession, sublation of principles, inheritance, heirloom, legacy, the owl of Minerva, one philosophy in many, the latest philosophy as the richest
+
+V:
+  trace, recount, survey
+  historicize, chronicle, narrate, relate, record, review, retrace, follow, periodize, expound, take up, inherit, receive, hand down, transmit, supersede, refute, correct, preserve, recapitulate, recollect, develop
+
+Adj:
+  historical, doxographic, perennial
+  historiographical, developmental, successive, sequential, progressive, cumulative, chronological, diachronic, genetic, traditional, inherited, epochal, periodic
+
+Adv:
+  historically
+  in time, in succession, successively, chronologically, in sequence, developmentally, progressively, through the ages, down the ages, from age to age, epoch by epoch, system by system
+
+F:
+  German: Philosophiegeschichte, Galerie der Heroen der denkenden Vernunft
+  Latin: philosophia perennis, placita philosophorum, historia philosophica
+
+Phr:
+  the study of the history of Philosophy is the study of Philosophy itself [Hegel, Lectures on the History of Philosophy, tr. Haldane]
+  a gallery of heroes of thought [Hegel]
+  the one philosophy in many
+  no one can overleap their time: the spirit of their time is also their spirit [Hegel]
+
+# ---- Hegel ----
+Def: The history of philosophy is the history of free thought, of thought engendering itself. There is only one philosophy, so the diverse philosophies are not sheer refutations of one another: where one is refuted, its principle is also preserved, and each shows itself in its relation to the one truth that all of them know.
+Texts:
+  Lectures on the History of Philosophy
+    Introduction
+  The Encyclopaedia Logic
+    §14
+    §83
+    §88
+  The Difference Between Fichte's and Schelling's System of Philosophy
+Citations:
+  So, the first thing to be said is that there is only one philosophy, that philosophy is only one.
+    — Lectures on the History of Philosophy 1825–6, Introduction (tr. Brown)
+    DE: Denn Theologie ist durchaus nur das, was Philosophie ist; denn diese ist eben Denken darüber.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 64 (Parallelstelle)
+  Insofar, then, as the philosophies are shown to be refuted in the history of philosophy, they are also shown to be preserved.
+    — Lectures on the History of Philosophy 1825–6, Introduction (tr. Brown)
+    DE: … daß das Bestreben der Philosophie nichtig sei, wird sogleich aus der allgemeinen oberflächlichen Ansicht der Geschichte der Philosophie geführt …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 36 (Parallelstelle)
+  The same development of thinking that is presented in the history of philosophy is presented in philosophy itself, but freed from that historical outwardness, i. e., purely in the element of thinking.
+    — Encyclopedia §14 (tr. Geraets, Suchting and Harris)
+    DE: Dieselbe Entwicklung des Denkens, welche in der Geschichte der Philosophie dargestellt wird, wird in der Philosophie selbst dargestellt, aber befreit von jener geschichtlichen Äußerlichkeit, rein im Elemente des Denkens.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §14, Werke 8, S. 60
+  Yet true speculation can be found in the most divergent philosophies, in philosophies that de cry one another as sheer dogmatism or as mental aberration."' The history of philosophy only has value and interest if it holds fast to this viewpoint.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+  The history of philosophy, then, is the history of what is universal and substantial in thought.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  The history of philosophy is determined by the concept and presents the system of philosophy in its outward aspect.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Die Geschichte der Philosophie ist das Innerste der Weltgeschichte.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 456
+  The history of philosophy is this same development, for there is but one reason, although in its case this development is presented historically, in the way that these moments or stages have ensued in time.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  The history of philosophy is the development of thinking reason; the coming-to-be of thinking reason has indeed taken place rationally.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+  Was die Geschichte der Philosophie uns darstellt, ist die Reihe der edlen Geister, die Galerie der Heroen der denkenden Vernunft, welche kraft dieser Vernunft in das Wesen der Dinge, der Natur und des Geistes, in das Wesen Gottes eingedrungen sind und uns den höchsten Schatz, den Schatz der Vernunfterkenntnis erarbeitet haben.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 21

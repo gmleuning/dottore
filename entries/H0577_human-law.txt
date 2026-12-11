@@ -6,13 +6,13 @@ HGloss: The law of the community, known and public, the law of government and th
 
 N:
   human law; law of the community, law of the city, law of the land; positive law; civil law; public law; written law; secular law, temporal law; manmade law, the laws of men
-  statute, enactment, edict, decree, ordinance, proclamation, rescript; code, civil code, statute book, black-letter law &c (law) H0774; legislation &c H0797
-  the state &c H0789; city-state; commonwealth, commonweal, body politic; government &c H0581
+  statute, enactment, edict, decree, ordinance, proclamation, rescript; code, civil code, statute book, black-letter law &c (law) H0775; legislation &c H0798
+  the state &c H0790; city-state; commonwealth, commonweal, body politic; government &c H0581
   reason of state
   citizenship, civic duty, civism, public spirit, patriotism; the public sphere
   ethical life; custom, mores
   [Opposed] divine law &c H0578
-  law, constitution, charter, canon &c H0775, institution, bylaw
+  law, constitution, charter, canon &c H0776, institution, bylaw
   mandate, precept, prescript, writ, ordination
   act, regulation
   love of country
@@ -20,7 +20,7 @@ N:
   nationalism
 
 V:
-  legislate, enact, decree &c H0792, ordain, promulgate, proclaim, publish, codify; make law, pass a law, lay down the law; govern, rule, administer
+  legislate, enact, decree &c H0793, ordain, promulgate, proclaim, publish, codify; make law, pass a law, lay down the law; govern, rule, administer
   bind, oblige, obligate, command
   obey the law, keep the law, abide by the law, uphold the law; serve the state; render unto Caesar
   legalize, regulate
@@ -28,7 +28,7 @@ V:
   make public
 
 Adj:
-  civil, civic, political, public, municipal, communal; statutory, legislative, legal, lawful &c H0778, juridical; positive, enacted, promulgated, written, codified; manmade, secular, temporal, worldly, profane; open, manifest, of the daylight; universal, collective; patriotic, public-spirited
+  civil, civic, political, public, municipal, communal; statutory, legislative, legal, lawful &c H0779, juridical; positive, enacted, promulgated, written, codified; manmade, secular, temporal, worldly, profane; open, manifest, of the daylight; universal, collective; patriotic, public-spirited
   legitimate, constitutional, chartered
   lay
   executive, administrative, judicial

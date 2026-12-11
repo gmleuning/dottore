@@ -11,14 +11,14 @@ N:
   temperature, calenture†
   examination, analysis, urinalysis, biopsy, radiology
   nonnaturals†, plague spot, death in the pot, toxicity
-  relapse, lapse, falling back, retrogradation† &c H0238, deterioration &c H0803
+  relapse, lapse, falling back, retrogradation† &c H0238, deterioration &c H0804
   backsliding, recidivation†, recidivism, recidivity†, recrudescence, vicinism†
   bane, curse, evil &c H0732, hurtfulness† &c H0732, painfulness &c H0672, scourge &c H0717, white elephant, peccancy
   sting, fang, thorn, tang, bramble, brier, nettle
   poison, toxin, teratogen, leaven, virus venom, arsenic, antimony, tartar emetic, strychnine, nicotine, azote, sewer gas, pest
   Albany hemp†, arsenious oxide, arsenious acid, bichloride of mercury, carbonic acid, carbonic gas, choke damp, corrosive sublimate†, fire damp, hydrocyanic acid, cyanide, Prussic acid†, hydrogen cyanide, marsh gas, ratsbane†
   hemlock, hellebore, nightshade, belladonna, henbane, aconite, banewort†, bhang, hashish, Upas tree
-  rust, worm, helminth [Med.], moth, moth and rust, fungus, mildew, dry rot, canker, cankerworm, cancer, torpedo, viper &c H0732, demon &c H1164, rubigo†
+  rust, worm, helminth [Med.], moth, moth and rust, fungus, mildew, dry rot, canker, cankerworm, cancer, torpedo, viper &c H0732, demon &c H1165, rubigo†
   toxicology
   the theory of disease
   bug, a dose, sick note
@@ -29,7 +29,7 @@ N:
 V:
   diagnose, classify, identify, sicken, ail, infect, inflame
   be ill, suffer, labor under, be affected with, complain of, have, droop, flag, languish, halt, peak, pine, gasp
-  fall back, slide back, sink back, return, retrograde &c H0238, recidivate, fall off again &c H0803
+  fall back, slide back, sink back, return, retrograde &c H0238, recidivate, fall off again &c H0804
   come down with, catch, pick up, go down with, call in sick
   sully
 

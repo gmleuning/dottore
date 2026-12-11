@@ -1,0 +1,34 @@
+# 878 Subjective Manner
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › iii. The Artist › 3. Manner, Style and Originality
+G: Die subjektive Manier
+Gloss: The artist's merely personal way of doing things, which intrudes on the demands of the subject.
+HGloss: Subjective manner, which as bloße Manier is the particular and contingent peculiarity of the artist, which Hegel calls the worst an artist can give himself up to.
+
+N:
+  subjective manner; mere manner, manner, mannerism &c H0734, the mannered, affectation, artifice, preciosity, schmaltz, kitsch
+  euphuism†, marinism†
+
+V:
+  mannerize
+
+Adj:
+  mannered, artificial, affected, euphuistic†
+
+F:
+  German: Manier, Kitsch
+
+Phr:
+  die Manier das Schlechteste, dem sich der Künstler hingeben kann [Ger.] [Hegel, Aesthetics]
+
+# ---- Hegel ----
+Def: Subjective manner, mere manner or mannerism, must be essentially distinguished from originality: it concerns the particular and accidental idiosyncrasies of the artist, which come forward in place of the topic and its ideal representation. So understood it is the worst thing to which an artist can submit, since in it one indulges only personal, restricted whims, whereas art demands that such accidental peculiarity be extinguished.
+Texts:
+  Aesthetics
+    The Beauty of Art or the Ideal › The Artist › Manner, Style, and Originality
+Citations:
+  Mere manner [i.e. mannerism] must be essentially distinguished from originality.
+    — Aesthetics, The Artist › Manner, Style, and Originality (tr. Knox)
+  Looked at in this way, manner is the worst thing to which the artist can submit because in it he indulges simply in his own restricted and personal whims.
+    — Aesthetics, The Artist › Manner, Style, and Originality (tr. Knox)
+    DE: Von dieser Seite her betrachtet, ist die Manier das Schlechteste, dem sich der Künstler hingeben kann, indem er sich nur in seiner beschränkten Subjektivität als solcher gehenläßt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 377

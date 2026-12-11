@@ -1,0 +1,31 @@
+# 1055 Time, Bar, Rhythm
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 2. Particular Characteristics of Music
+G: Zeitmaß, Takt, Rhythmus
+Gloss: The measuring of music in time: beat, measure and rhythm.
+HGloss: The measurement of tone in time: beat, bar, rhythm.
+
+N:
+  intonation, tone
+  rest
+
+F:
+  Greek: rhythmos
+  Italian: a tempo
+  Sanskrit: tāla [rhythmic cycle]
+  Japanese: ma [interval]
+  Korean: jangdan [rhythmic cycle]
+
+# ---- Hegel ----
+Def: Time, bar and rhythm treat the purely temporal side of musical sound. Music sets bodies vibrating and takes up only the duration of that movement, so that time dominates it; the bar is the mathematically regulated measure of time; and rhythm animates this abstract rule by stressing some beats and subordinating others. The self finds itself again in the ordered flow.
+Texts:
+  Aesthetics
+    Music › Particular Characteristics of Music's Means of Expression › Time, Bar, Rhythm
+Citations:
+  If we take in the first place the purely temporal aspect of musical sound, we have to discuss (a) the necessity of time's being in general the dominant thing in music; (6) the bar as the purely mathematically regulated measure of time; (c) rhythm which begins to animate this abstract rule by emphasizing some specific beats and subordinating others.
+    — Aesthetics, Particular Characteristics of Music's Means of Expression › Time, Bar, Rhythm (tr. Knox)
+    DE: Was nun zunächst die rein zeitliche Seite des musikalischen Tonens betrifft, so haben wir erstens von der Notwendigkeit zu sprechen, daß in der Musik die Zeit überhaupt das Herrschende sei; zweitens vom Takt als dem bloß verständig geregelten Zeitmaß; drittens vom Rhythmus, welcher diese abstrakte Regel zu beleben anfängt, indem er bestimmte Taktteile hervorhebt, andere dagegen zurücktreten läßt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 161
+  [M]usic however does not adopt movement as it occurs in space, and therefore there is left for its configuration only the time in which the vibration of the body occurs.
+    — Aesthetics, Particular Characteristics of Music's Means of Expression › Time, Bar, Rhythm (tr. Knox)
+    DE: … in betreff auf diese Räumlichkeit jedoch nimmt die Musik die Bewegung nicht auf, und ihr bleibt deshalb zur Gestaltung nur die Zeit übrig, in welche das Schwingen des Körpers fällt. …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 161

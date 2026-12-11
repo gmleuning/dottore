@@ -1,0 +1,42 @@
+# 1073 Poetic Expression
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry
+G: Der poetische Ausdruck
+Gloss: The language of poetry.
+HGloss: The language of poetry, which is image and representation rather than the prose of the understanding.
+
+N:
+  poetic expression; poetic language, diction, imagery, versification
+  poetic speech, the poetic word, verbal art, wording, utterance, phrasing, figures of speech, verse, metre, rhyme
+  figuration, tropology
+
+V:
+  express, image
+  utter, voice, word, phrase, versify, clothe in words
+
+Adj:
+  expressive, poetic
+  verbal, linguistic, figurative, metrical, eloquent
+
+Adv:
+  poetically
+  in words, in verse, expressively, figuratively
+
+Phr:
+  winged words
+  the language of the gods
+  image rather than prose
+
+# ---- Hegel ----
+Def: Poetic expression covers the poetic way of imagining, diction and the music of words. Words are neither symbols nor spatial embodiments but signs, which in poetry must be made an end for contemplation. The origin of poetic speech lies not in the choice of words or in sound but in the kind of imagining, though it exists only in words that are spoken.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression
+Citations:
+  But as communications of poetic conceptions, these signs too must, in distinction from the prosaic mode of expression [where they are mere means], be made an end for contemplation and appear shaped accordingly.
+    — Aesthetics, Poetry › Poetic Expression (tr. Knox)
+    DE: Als Mitteilung des poetischen Vorstellens aber muß auch diese Seite im Unterschiede der prosaischen Ausdrucksweise theoretisch zum Zweck gemacht werden und gebildet erscheinen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 274
+  [B]ut the words are only signs of ideas and therefore the real origin of poetic speech lies neither in the choice of single words and the manner of their collocation into sentences and elaborate paragraphs, nor in euphony, rhythm, rhyme, etc., but in the sort and kind of ideas [or of the way of imagining things].
+    — Aesthetics, Poetry › Poetic Expression (tr. Knox)
+    DE: … insofern aber die Worte selbst nur die Zeichen für Vorstellungen sind, so liegt der eigentliche Ursprung der poetischen Sprache weder in der Wahl der einzelnen Wörter und in der Art ihrer Zusammenstellung zu Sätzen und ausgebildeten Perioden noch in dem Wohlklang, Rhythmus, Reim usf., sondern in der Art und Weise der Vorstellung.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 275

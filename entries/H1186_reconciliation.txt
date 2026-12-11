@@ -1,0 +1,86 @@
+# 1186 Reconciliation
+# Spirit › 3. Absolute Spirit › II. Religion › γ. The Consummate Religion › b. Representation and Appearance (the Kingdom of the Son)
+G: Versöhnung
+Gloss: The restoration of unity with God through Christ's life, death and resurrection.
+HGloss: Reconciliation through Christ's presence, death and passage into spirit, the death of God as the death of death.
+
+N:
+  reconciliation &c H0803; atonement, redemption, salvation
+  deliverance, extrication, reprieve, reprieval†, respite, liberation &c H0681, emancipation, riddance, redeemableness†
+  propitiation, mediation, intercession
+  reparation, compensation &c H0697, quittance, expiation, reclamation, redress
+  conciliation, reconcilement
+  absolution
+  restitution &c H0714
+  at-one-ment, the Redeemer, the Saviour, the Mediator, the Lamb of God, satisfaction, justification, sanctification, grace, forgiveness, pardon, remission of sins, peace with God, reunion, restoration, reintegration, the negation of the negation, the speculative Good Friday, the Ascension, Easter, theopathy†
+
+V:
+  reconcile, atone, redeem, save
+  deliver, extricate, rescue, emancipate, ransom, bring off, bring through, snatch from the jaws of death, come to the rescue, rid, retrieve &c H0393, be rid of, get rid of
+  mediate, justify, sanctify
+  atone for, expiate, make amends, make good, reclaim, repair, absolve, purge, shrive, do penance, repent in sackcloth and ashes, wear a hairshirt
+  propitiate, conciliate, heal the breach
+  forgive, remit, restore, reunite, make peace, make one, bring back, pacify, appease, satisfy, intercede, harmonize
+
+Adj:
+  reconciling, redemptive, atoning, salvific
+  saved
+  extricable, redeemable, rescuable
+  conciliatory, propitiatory, expiatory, piacular, mediatorial, soteriological, vicarious, redeeming, saving, forgiving, restorative, reconciled, atoned, forgiven, justified
+
+Adv:
+  redemptively
+  reconcilingly, vicariously, sacrificially, savingly, at one, at peace, through Christ, by grace
+
+F:
+  German: Gottmensch, Erlösung, Menschwerdung, Tod Gottes, Auferstehung, Gott selbst ist tot
+  Latin: reconciliatio, redemptio, felix culpa, agnus Dei, consummatum est
+  Greek: katallagē, kenōsis, sōtēria, apolytrōsis, hilasmos
+  French: tirer d'affaire
+  Korean: hwahae [reconciliation]
+
+# ---- Hegel ----
+Def: Reconciliation is the consciousness that the antithesis between the finite subject and God is nullified, and that unity is attained through its negation. The subject cannot bring this about by its own activity alone: the antithesis must already be implicitly sublated in the eternal divine life. For this to become certain to humanity, the unity of divine and human nature must appear in sensible, external existence, as something seen and experienced.
+Texts:
+  Lectures on the Philosophy of Religion
+    The Consummate Religion (1827) › Representation, Appearance › Reconciliation
+  The Phenomenology of Spirit
+    ¶207
+    ¶740
+    ¶794
+  Aesthetics
+    Werke 14, S. 21
+  The Philosophy of Nature
+    §376
+  Lectures on the History of Philosophy
+    Werke 19, S. 537
+  The Science of Logic
+Citations:
+  Rather, the truth is the attainment of unity through the negation of the antithesis; this is the peace, the reconciliation, that the need demands.
+    — Lectures on the Philosophy of Religion, Representation, Appearance › Reconciliation (tr. Brown, Hodgson and Stewart)
+    DE: Das, wodurch das Bedürfnis befriedigt wird, ist das Bewußtsein der Aussöhnung, des Aufhebens, der Nichtigkeit des Gegensatzes, daß dieser Gegensatz nicht ist die Wahrheit …
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 270
+  [T]his content—the unity of divine and human nature—achieves certainty, obtaining the form of immediate sensible intuition and external existence for humankind
+    — Lectures on the Philosophy of Religion, Representation, Appearance › Reconciliation (tr. Brown, Hodgson and Stewart)
+  However, its true return into itself, or its reconciliation with itself, will exhibit the concept of the spirit that has been brought to life and has entered into existence, because in it, as one undivided consciousness, it is already a doubled consciousness.
+    — The Phenomenology of Spirit ¶207 (tr. Pinkard)
+    DE: Seine wahre Rückkehr aber in sich selbst oder seine Versöhnung mit sich wird den Begriff des lebendig gewordenen und in die Existenz getretenen Geistes darstellen, weil an ihm schon dies ist, daß es als ein ungeteiltes Bewußtsein ein gedoppeltes ist: es selbst ist das Schauen eines Selbstbewußtseins in ein anderes …
+    — Phänomenologie des Geistes, Werke 3, S. 163
+  This moment of separation is that in which God becomes man, because, as an actual individual subject, he enters difference as opposed to both unity and substance as such; in this ordinary spatial and temporal existence he experiences the feeling, consciousness, and grief of disunion in order to come, through this opposition and likewise its dissolution, to infinite reconciliation.
+    — Aesthetics (tr. Knox)
+    DE: In dies Moment der Trennung fällt das Menschwerden Gottes, indem er als wirkliche einzelne Subjektivität in den Unterschied gegen die Einheit und Substanz als solche tritt, in dieser gemeinen Zeitlichkeit und Räumlichkeit die Empfindung, das Bewußtsein, den Schmerz der Entzweiung durchmacht, um durch diesen ebensosehr wieder aufgelösten Gegensatz zur unendlichen Versöhnung zu kommen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 21
+  Thus reconciliation has three real stages: the stage of immediacy [or of the heart], which is more an abstraction than it is reconciliation; the stage in which the church is dominant, a church that is outside itself; and the stage of ethical life.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  Reconciliation is what is demanded by the need of the subject, and this exigency resides in the subject as infinite unity or as self-identity.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Die Versöhnung ist die Forderung des Bedürfnisses des Subjekts, und es liegt in ihm als unendlich Einem, mit sich Identischem.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 270
+  Diese Versöhnung ist nun aber daran geknüpft, daß in Christo die Einheit der göttlichen und menschlichen Natur angeschaut wird, - wie der Geist Gottes im Menschen sein soll.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 537
+  Reconciliation is the recognition that that towards which the negative relating is directed is rather its essence, and this is only in the desisting from the negativity of its being-for-itself rather than in holding fast to it.
+    — The Science of Logic (tr. di Giovanni)
+  Reconciliation has been accomplished by God, and what human beings have to do is to appropriate it, make it their own.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  Die Versöhnung kann nur dadurch sein, daß für dasselbe wird das Aufgehobensein der Trennung, daß das, was sich zu fliehen scheint, dieser Gegensatz nichtig ist, daß die göttliche Wahrheit für dasselbe werde der aufgelöste Widerspruch, worin beide ihre Abstraktion gegeneinander abgelegt haben.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 271

@@ -9,7 +9,7 @@ N:
   distinction, mark, name, figure, repute, reputation, good repute, high repute, note, notability, notoriety, eclat, the bubble reputation, vogue, celebrity, famousness, popularity, approbation &c H0535, credit, prestige, talk of the town, name to conjure with
   valor, resoluteness, boldness, spirit, daring, gallantry, intrepidity, contempt of danger, defiance of danger, derring-do, audacity, rashness &c H0677, dash, defiance &c H0520, confidence, self-reliance
   good nature, good feeling, good wishes, kindness, kindliness, loving-kindness, benignity, brotherly love, charity, humanity, fellow-feeling, sympathy, goodness of heart, warmth of heart, bonhomie, kind-heartedness, amiability, milk of human kindness, tenderness
-  amity, friendliness, brotherhood, fraternity, sodality, confraternity, harmony &c H0535, peace &c H0802
+  amity, friendliness, brotherhood, fraternity, sodality, confraternity, harmony &c H0535, peace &c H0803
   honor, luster &c H0251, illustriousness
   account, regard, respect, reputableness†, respectability &c H0731, good name, good report, fair name
   friend, friend of one's bosom, alter ego, best friend, bosom friend, soulmate, fast friend, persona grata, Arcades ambo†
@@ -26,7 +26,7 @@ N:
   sidekick
 
 V:
-  love, befriend &c H0788, dare, honour, glorify
+  love, befriend &c H0789, dare, honour, glorify
   be friendly, be friends, be acquainted with, know, have the ear of, keep company with, hold communication with, have dealings with, sympathize with, have a leaning to, bear good will &c H0728, make much of, introduce to
   give honor to, do honor to, pay honor to, render honor to, accredit, pay regard to, dignify, sing praises to &c H0535, exalt, aggrandize, elevate
   excel

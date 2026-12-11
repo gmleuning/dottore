@@ -1,0 +1,89 @@
+# 1154 Religion
+# Spirit › 3. Absolute Spirit
+G: Religion
+Gloss: The mind's knowledge of the highest truth in the form of images, stories and feeling; the knowledge and worship of God.
+HGloss: Absolute spirit in the form of representation: the truth for everyone, known in feeling, image and devotion.
+
+N:
+  religion; faith, creed, belief, worship, piety, devotion, the sacred, the holy, spirituality, confession, denomination, tradition, theology
+  theism, religiousness, holiness, reverence &c H0535, veneration
+  theosophy, divinity, monotheism
+  adoration, homage
+  the religious life, the religious consciousness, the knowledge of God, the consciousness of God, the service of God, divine service, godliness, devoutness, piousness, religiosity, sanctity, the church, the cult, the cultus, communion, persuasion, sect, doctrine, dogma, the gospel, revelation, scripture, myth, ritual, rite, prayer, sacrifice, mysticism, pietism, the numinous, the transcendent, the supernatural, the beyond, the truth for all men, the Sunday of life, absolute spirit in the form of representation, picture-thinking, the heart's truth, the people's truth, natural religion, revealed religion, positive religion, world religion, polytheism, pantheism, deism
+
+V:
+  believe, worship, adore, pray, revere &c H0535, venerate, keep the faith
+  pay homage
+  have faith, sanctify, consecrate
+  have religion, profess, confess, practise, observe, hold sacred, hallow, glorify, praise, bless, serve God, fear God, love God, trust in God, bow down, kneel, commune, convert, be converted, preach, evangelize, hold holy
+
+Adj:
+  religious, devout, pious, spiritual, sacred, holy, devotional, theological
+  reverent, godly
+  worshipping
+  hallowed, divine, heavenly
+  God-fearing, faithful, believing, observant, practising, churchgoing, prayerful, saintly, sacral, sacrosanct, numinous, transcendent, supernatural, credal, confessional, denominational, ecclesiastical, sacerdotal, hieratic, orthodox, theistic, representational, pictorial
+
+Adv:
+  religiously, devoutly, piously
+  reverently, faithfully, prayerfully, spiritually, sacredly, in faith, in worship, in spirit and in truth, before God, in the fear of God, in images and stories
+
+F:
+  German: Glaube, Andacht, Frömmigkeit, Vorstellung, Gottesdienst, der Sonntag des Lebens
+  Latin: religio [binding back], pietas, fides, cultus, sacrum, numen, religio revelata
+  Greek: thrēskeia, eusebeia, pistis, latreia, to hieron
+  Hebrew: emunah, dat
+  Arabic: islām
+  Sanskrit: mārga [path], bhakti
+  Chinese: jiao [teaching]
+
+Phr:
+  das Wissen des göttlichen Geistes von sich durch Vermittlung des endlichen Geistes [Ger.] [Hegel, Lectures on the Philosophy of Religion, of religion]
+  the opium of the people [Marx]
+
+# ---- Hegel ----
+Def: Religion is the consciousness of absolute truth in the way that it occurs for all human beings, and therefore primarily in the form of representation. Philosophy has the same content and only transforms representation into concepts. Within religion God is felt, pictured and thought, and in worship the subject joins itself with God. God can be known, for it is God's nature to be revealed.
+Texts:
+  Lectures on the Philosophy of Religion
+    The Concept of Religion (1827)
+  Aesthetics
+    Werke 14, S. 430
+    Werke 13, S. 138
+  The Phenomenology of Spirit
+    ¶683
+    ¶748
+    ¶797
+  The Encyclopaedia Logic
+  The Philosophy of Mind
+    §562
+  Berlin Writings
+    Werke 11, S. 57
+Citations:
+  [R]eligion is the consciousness of absolute truth in the way that it occurs for all human beings. Thus it is found primarily in the form of representation.
+    — Lectures on the Philosophy of Religion, The Concept of Religion (1827) (tr. Brown, Hodgson and Stewart)
+  Philosophy does nothing but transform our representation into concepts. The content remains always the same.
+    — Lectures on the Philosophy of Religion, The Concept of Religion (1827) (tr. Brown, Hodgson and Stewart)
+  A more spiritual religion can be content with inner contemplation and worship so that sculptures count for it as merely a luxury or a superfluity; whereas a religion like the Greek which is so concentrated on contemplating what it sees, must continually go on producing [objects for contemplation], because for it this artistic creation and invention is itself a religious activity and satisfaction, and for the people the sight of such works is not contemplation merely but something itself intrinsic to religion and life.
+    — Aesthetics (tr. Knox)
+    DE: Eine geistigere Religion kann sich mit innerer Betrachtung und Andacht begnügen, so daß für sie Skulpturwerke mehr nur als Luxus und Überfluß gelten; eine so sinnlich anschauende aber wie die griechische muß immer fortproduzieren, indem für sie dies künstlerische Schaffen und Erfinden eine selbst religiöse Tätigkeit und Ersättigung und für das Volk die Anschauung solcher "Werke nicht eine bloße Betrachtung ist, sondern selbst zur Religion und zum Leben gehört.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 430
+  The first actuality of spirit is the concept of religion itself, or religion as immediate and thus as natural religion; within it, spirit knows itself as its object in a natural, or immediate shape.
+    — The Phenomenology of Spirit ¶683 (tr. Pinkard)
+    DE: Die erste Wirklichkeit desselben ist der Begriff der Religion selbst oder sie als unmittelbare und also natürliche Religion] in ihr weiß der Geist sich als seinen Gegenstand in natürlicher oder unmittelbarer Gestalt.
+    — Phänomenologie des Geistes, Werke 3, S. 502
+  It is thinking that first makes the soul-with which the lower animals are endowed too-into spirit; and philosophy is only a consciousness concerning that content, the spirit and its truth; i. e., concerning spirit in the shape and mode of the essentiality that is its own, which distinguishes it from the lower animals, and makes it capable of religion.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    DE: Das Denken macht die Seele, womit auch das Tier begabt ist, erst zum Geiste, und die Philosophie ist nur ein Bewußtsein über jenen Inhalt, den Geist und seine Wahrheit, auch in der Gestalt und Weise jener seiner, ihn vom Tier unterscheidenden und der Religion fähig machenden Wesenheit.
+    — Enzyklopädie I: Die Wissenschaft der Logik, Werke 8, S. 27
+  Religion is for the first time what is revelatory, is manifested, when the concept of religion is for itself, i.e., when religiQn or its concept has become objective to itself-not in limited, finite objectivity, but such that it is objective to itself in accwrd with its concept.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  Religion has pictorial thinking as its form of consciousness, for the Absolute has removed from the objectivity of art into the inwardness of the subject and is now given to pictorial thinking in a subjective way, so that mind and feeling, the inner subjective life in general, becomes the chief factor.
+    — Aesthetics (tr. Knox)
+    DE: Die Religion hat die Vorstellung zur Form ihres Bewußtseins, indem das Absolute aus der Gegenständlichkeit der Kunst in die Innerlichkeit des Subjekts hineinverlegt und nun für die Vorstellung auf subjektive Weise gegeben ist, so daß Herz und Gemüt, überhaupt die innere Subjektivität, ein Hauptmoment werden.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 138
+  Thus religion is the idea of spirit-it is subjective spirit or the knowing that has as its content the entire content of spirit, the truth of spirit, and knows itself to be this content.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  In religion human beings are free in [and through) God, and the various religions differ according to the degree to which this concept of the freedom of spirit has come to consciousness within them.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  Gründet sich die Religion im Menschen nur auf ein Gefühl, so hat solches richtig keine weitere Bestimmung, als das Gefühl seiner Abhängigkeit zu sein, und so wäre der Hund der beste Christ, denn er trägt dieses am stärksten in sich und lebt vornehmlich in diesem Gefühle.
+    — Berliner Schriften, Werke 11, S. 57

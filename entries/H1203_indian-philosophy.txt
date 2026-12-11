@@ -1,0 +1,51 @@
+# 1203 Indian Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › a. Oriental Philosophy
+G: Indische Philosophie
+Gloss: Thought aimed at release from the world of change through union with the one reality.
+HGloss: Indian thought, which seeks the liberation of the soul from the world of change.
+
+N:
+  Indian philosophy; Vedānta, Sāṃkhya, Yoga, Nyāya, Vaiśeṣika, Mīmāṃsā, Buddhist philosophy, Jaina philosophy, Cārvāka, Śaṅkara, Nāgārjuna
+  Hindu philosophy, Indian thought, philosophy of the Hindus, the six systems, the six orthodox schools, the orthodox and heterodox schools, the Vedas, the Upaniṣads, the Bhagavad Gītā, the sūtras, non-dualism, Rāmānuja, Madhva, Patañjali, Kapila, Gautama, Mahāvīra, the Buddha, Vasubandhu, Dignāga, Kumārila, the guru, the sage, the seer, the ascetic
+  Brahman, the Self, the Absolute, the One, abstract unity, intellectual substantiality [Hegel], release, liberation, deliverance, emancipation, extinction, absorption, union, the wheel of rebirth, transmigration, illusion, ignorance, the veil of Māyā
+  meditation, contemplation, concentration, austerity, renunciation
+  moksha, darshana, Vedanta
+
+V:
+  inquire, meditate, discriminate
+  contemplate, renounce, withdraw, concentrate, abstract, practise austerities, seek release, unite, merge, be absorbed, realize the Self, liberate, pierce the veil, yoke, extinguish, transcend
+
+Adj:
+  Indian, Vedantic, Advaitic, Buddhist, Jaina
+  Hindu, Brahmanical, Vedic, Upanishadic, Sāṃkhyan, yogic, non-dualist, monistic, soteriological, contemplative, meditative, ascetic, renunciant, world-denying, liberative, orthodox, heterodox, Sanskritic
+
+Adv:
+  in the darśanas
+  in the Indian manner, by meditation, by renunciation, non-dualistically, contemplatively, ascetically, toward release
+
+F:
+  Sanskrit: darśana [the schools], āstika and nāstika [orthodox and heterodox], Advaita [non-dualism], mokṣa, mukti, nirvāṇa, saṃsāra, karma, māyā, avidyā, jñāna, ātman, tat tvam asi, neti neti, yoga, tapas, dhyāna, samādhi, śūnyatāvāda [the doctrine of emptiness]
+  Korean: haetal [liberation]
+
+Phr:
+  neti neti [Skt.] [not this, not this] [Brihadaranyaka Upanishad]
+  release from rebirth
+
+# ---- Hegel ----
+Def: Indian philosophy, in its various schools, theistic and atheistic, aims at the means of attaining eternal bliss: liberation of the soul from metempsychosis, from immersion in corporeality. This liberation is sought by thinking, by an inward concentration in which the soul, withdrawn from all that changes, becomes one with Brahma.
+Texts:
+  Lectures on the History of Philosophy
+    Oriental Philosophy › Indian Philosophy
+  Berlin Writings
+    Werke 11, S. 148
+Citations:
+  Liberation from this metempsychosis is the essential goal in all of the atheistic and theistic systems.
+    — Lectures on the History of Philosophy 1825–6, Oriental Philosophy › Indian Philosophy (tr. Brown)
+    DE: »Diese Befreiung ist der wesentliche Zweck, der in allen atheistischen und theistischen Systemen vorhanden ist.«
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 151 (Parallelstelle)
+  Achieving bliss by means of thinking is a principal goal of Indian philosophy.
+    — Lectures on the History of Philosophy 1825–6, Oriental Philosophy › Indian Philosophy (tr. Brown)
+    DE: Die Philosophie will die Seligkeit erlangen durch das Denken, die Religion durch die Andacht.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 152 (Parallelstelle)
+  Sogar in den Aphorismen von Ν ja ja, der Philosophie des Gotama, von welcher Colebrooke im zweiten Aufsatze über die indische Philosophie (Transactions of the Royal Asiatic Society, Vol. Ι, Ρ. i) einen ausführlichen Auszug gibt - einer ziemlich trockenen formellen Logik, die der Gegenstand einer unendlichen Menge von Kommentarien in Indien geworden sei -, werde dieselbe Belohnung einer vollkommenen Kenntnis dieser philosophischen Wissenschaft verheißen.
+    — Berliner Schriften, Werke 11, S. 148

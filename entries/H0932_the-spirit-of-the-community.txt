@@ -1,0 +1,40 @@
+# 932 The Spirit of the Community
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › c. Romantic Art › i. The Religious Domain of Romantic Art
+G: Der Geist der Gemeinde
+Gloss: The life of the believing community, with its martyrs, penitents, miracles and legends.
+HGloss: The spirit of the community, its martyrs, repentance and conversion, miracles and legends.
+
+N:
+  the spirit of the community
+  the life of the congregation
+
+F:
+  Latin: Legenda Aurea
+  Greek: martyrion, metanoia
+  Arabic: shahāda [martyrdom, witness], karāmāt [saints' miracles]
+  Sanskrit: prāyaścitta [penance]
+
+# ---- Hegel ----
+Def: The spirit of the community broadens the reconciliation made visible in Christ to the plurality of human beings, since God's true reality is not immediate existence but spirit, existing in knowing and inner life. The individual rises to freedom only by converting natural, finite personality, in three ways: martyrdom repeating the passion bodily, repentance and conversion inwardly, and miracles superseding the course of nature.
+Texts:
+  Aesthetics
+    The Romantic Form of Art › The Religious Domain of Romantic Art › The Spirit of the Community
+  Early Writings
+    Werke 1, S. 408
+  The Phenomenology of Spirit
+    ¶787
+Citations:
+  This absolute existence of God as pure universality, alike ideal and subjective, is therefore not restricted to this individual [Jesus] who in his history has made visible the reconciliation of human and divine personality, but is broadened into the human consciousness which is reconciled with God, in short into mankind which exists as a plurality of individuals.
+    — Aesthetics, The Religious Domain of Romantic Art › The Spirit of the Community (tr. Knox)
+    DE: Dies absolute Dasein Gottes, als schlechthin ebenso ideeller wie subjektiver Allgemeinheit, beschränkt sich deshalb nicht auf diesen Einzelnen, welcher in seiner Geschichte die Versöhnung der menschlichen und göttlichen Subjektivität zur Darstellung gebracht hat, sondern erweitert sich zu dem mit Gott versöhnten menschlichen Bewußtsein, überhaupt zur Menschheit, welche als die vielen Einzelnen existiert.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 160
+  This transcendence of finitude enters here in a threefold way: First, as the external repetition of the Passion story; this becomes actual physical suffering-martyrdom.
+    — Aesthetics, The Religious Domain of Romantic Art › The Spirit of the Community (tr. Knox)
+    DE: Diese Aufhebung der Endlichkeit tritt hier in dreifacher Weise hervor: erstens als die äußerliche Wiederholung der Leidensgeschichte, welche zum wirklichen leiblichen Leiden wird - das Märtyrertum.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 161
+  Aber in dem Auferstandenen und dann gen Himmel Erhobenen fand das Bild wieder Leben und die Liebe die Darstellung ihrer Einigkeit; in dieser Wiedervermählung des Geistes und des Körpers ist der Gegensatz des Lebendigen und des Toten verschwunden und hat sich in einem Gotte vereinigt; das Sehnen der Liebe hat sich selbst als lebendiges Wesen gefunden und kann nun sich selbst genießen, dessen Verehrung nun die Religion der Gemeinde ist …
+    — Frühe Schriften, Werke 1, S. 408
+  The spirit of the religious community is in its immediate consciousness still separated from its religious consciousness, which indeed declares that in itself these two are not supposed to be separated, but that they have become an in-itself which is not realized, or which has not yet become an equally absolute being-for-itself.
+    — The Phenomenology of Spirit ¶787 (tr. Pinkard)
+    DE: Der Geist der Gemeinde ist so in seinem unmittelbaren Bewußtsein getrennt von seinem religiösen, das zwar es ausspricht, daß sie an sieb nicht getrennt seien, aber ein Ansich, das nicht realisiert oder noch nicht ebenso absolutes Fürsichsein geworden.
+    — Phänomenologie des Geistes, Werke 3, S. 574

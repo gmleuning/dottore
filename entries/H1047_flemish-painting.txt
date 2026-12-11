@@ -1,0 +1,33 @@
+# 1047 Flemish Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 3. Historical Development of Painting › c. Flemish and German Painting
+G: Die niederländische Malerei
+Gloss: The painting of the Low Countries, from van Eyck to the Dutch scenes of everyday life.
+HGloss: Die niederländische Malerei: from the van Eycks' religious painting to the Dutch genre painting of burgher life, the Sunday of life.
+
+N:
+  Flemish painting
+  van Eyck, Memling, Rogier van der Weyden, Dutch genre painting, Rembrandt, Vermeer, still life, interior, landscape, the Dutch Golden Age, the Netherlandish school, the Flemish school, the Dutch school, the Flemish primitives, Hubert van Eyck, Rubens, van Dyck, Teniers, Ostade, Steen, Terborch, Ruisdael, tavern scene, kermis, burgher life, domestic scene, cabinet picture
+
+Adj:
+  Flemish, Netherlandish, Dutch, burgherly, bourgeois, domestic, everyday, Rembrandtesque
+
+Adv:
+  in the Dutch manner
+
+Phr:
+  the Sunday of life [Hegel on Dutch painting]
+  Dutch interiors
+  the Ghent altarpiece
+
+# ---- Hegel ----
+Def: Flemish painting begins in the mastery of the van Eyck brothers, inventors or perfecters of oil painting, whose figures delight by innocence and piety though lacking Italian freedom of form. After the Reformation, the Dutch burgher people painted its neat homes, festivals and peasant life with perfect care and the magic of colour; a naive cheerfulness, the Sunday of life, takes away all evil.
+Texts:
+  Aesthetics
+    Painting › Historical Development of Painting › Flemish and German Painting
+Citations:
+  Beginning and perfection confront us, so far as our knowledge goes, simultaneously.
+    — Aesthetics, Historical Development of Painting › Flemish and German Painting (tr. Knox)
+  [I]t is the Sunday of life which equalizes everything and removes all evil; people who are so whole-heartedly cheerful cannot be altogether evil and base.
+    — Aesthetics, Historical Development of Painting › Flemish and German Painting (tr. Knox)
+    DE: … es ist der Sonntag des Lebens, der alles gleichmacht und alle Schlechtigkeit entfernt; Menschen, die so von ganzem Herzen wohlgemut sind, können nicht durch und durch schlecht und niederträchtig sein.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 128

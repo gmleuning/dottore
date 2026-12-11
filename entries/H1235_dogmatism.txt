@@ -1,0 +1,47 @@
+# 1235 Dogmatism
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › ii. Dogmatism and Skepticism
+G: Der Dogmatismus
+Gloss: The schools that set up a criterion of truth and a positive doctrine to give the wise man his footing.
+HGloss: Der Dogmatismus: the Stoics and the Epicureans, who each assert a principle and criterion, thought or sensation, as the ground of the individual's freedom.
+
+N:
+  dogmatism
+  Stoicism, Epicureanism, dogmatic schools, the Stoics, the Epicureans, dogmatist, the criterion, the canon, the test of truth, dogma, tenet, positive doctrine, assertion, affirmation, assent
+
+V:
+  assert, dogmatize, affirm, maintain, lay down, pronounce
+
+Adj:
+  dogmatic, Stoic, Epicurean, assertive, positive, doctrinaire, opinionated
+
+Adv:
+  dogmatically, assertively, positively
+
+# ---- Hegel ----
+Def: Dogmatic philosophy sets up a single determinate principle or criterion. One school makes the principle of universality, thinking, the determinant: Stoicism. The other makes that of singularity, sensation: Epicureanism. Stoicism is Cynicism more clearly elaborated by thought, as Epicureanism shares the Cyrenaic principle of sensation. Skepticism, in contrast, negates every criterion.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › Dogmatic Philosophy
+  The Encyclopaedia Logic
+    §31
+  Jena Writings
+    Werke 2, S. 246
+Citations:
+  Dogmatic philosophy sets up a determinate principle or criterion, and indeed only a single principle of this sort.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Dogmatic Philosophy (tr. Brown)
+    DE: Die dogmatische Philosophie ist die, welche ein bestimmtes Prinzip, Kriterium aufstellt, und nur ein solches Prinzip.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 253
+  [I]n one case, the principle that thinking is the determinant, and, in the second, sensation
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Dogmatic Philosophy (tr. Brown)
+    DE: Das Andere gegen das Denken ist das Bestimmte als solches, das Prinzip der Einzelheit; die Empfindung überhaupt …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 253 (Parallelstelle)
+  Dogmatism has its first antithesis in scepticism. The ancient Sceptics gave the general name of "dogmatism" to any philosophy that sets up definite theses.
+    — Encyclopedia §31, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Dogmatismus hat zunächst seinen Gegensatz am Skeptizismus.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §31 Zusatz, Werke 8, S. 98
+  Gegen den Dogmatismus sind diese Tropen darum vernünftig, weil sie gegen das Endliche des Dogmatismus das Entgegengesetzte, wovon er abstrahierte, auftreten lassen, also die Antinomie herstellen; gegen die Vernunft hingegen gekehrt, behalten sie als ihr Eigentümliches die reine Differenz, von der sie affiziert sind; das Vernünftige derselben ist schon in der Vernunft.
+    — Jenaer Schriften, Werke 2, S. 246
+  Der Dogmatismus, wie die Skeptiker sprechen, der etwas behauptet, ist in der Tat nur ein solcher, der ein Bestimmtes, ζ.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 393
+  Solche systematische Philosophie wird zunächst zum Dogmatismus, und daher tritt ihm gleich der Skeptizismus gegenüber; Dogmatisch nennen die Franzosen systematique (systeme: ein Prinzip konsequent durchgeführt, die Vor- Stellungen müssen aus einer Bestimmung fließen); daher ist systematique gleichbedeutend mit einseitig.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 247

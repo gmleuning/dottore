@@ -17,11 +17,11 @@ N:
   inquietude, vexation of spirit, soreness, worry, concern, malcontent, grumbler, growler, croaker, dissenter, censurer, complainer, fault-finder, murmerer†
   cave of Adullam, indignation meeting, winter of our discontent, with what I most enjoy contented least [Shakespeare]
   wonder, marvel, astonishment, amazement, wonderment, bewilderment, amazedness†, admiration, awe, stupor, stupefaction, stound, fascination, sensation, surprise &c H0646
-  note of admiration†, thaumaturgy &c H1164
-  pity, compassion, commiseration, bowels, of compassion, fellow-feeling, yearning, forbearance, humanity, clemency, leniency &c H0790, charity, ruth, long- suffering
+  note of admiration†, thaumaturgy &c H1165
+  pity, compassion, commiseration, bowels, of compassion, fellow-feeling, yearning, forbearance, humanity, clemency, leniency &c H0791, charity, ruth, long- suffering
   melting mood, quarter, grace, lachrymation†
   sympathizer, advocate, friend, partisan, patron, wellwisher
-  pitilessness, inclemency, severity &c H0790, malevolence &c H0732
+  pitilessness, inclemency, severity &c H0791, malevolence &c H0732
   condolence, sympathy, consolation, languishment†
   the feeling will, the heart, sentiment, affect, moral sentiment
   hedonic tone
@@ -29,7 +29,7 @@ N:
 V:
   feel, approve, disapprove, rue, regret, hope, fear
   deplore, bewail &c H0479, repine, cast a longing lingering look behind, rue the day, repent &c H0733
-  be pleased, feel pleasure, experience pleasure, enjoy oneself, hug oneself, be in clover &c H0416, be in elysium &c H1189, tread on enchanted ground, fall into raptures, go into raptures
+  be pleased, feel pleasure, experience pleasure, enjoy oneself, hug oneself, be in clover &c H0416, be in elysium &c H1190, tread on enchanted ground, fall into raptures, go into raptures
   receive an impression, be impressed with, entertain feeling, harbor feeling, cherish feeling
   respond, catch the flame, catch the infection, enter the spirit of
   stand in awe of, be afraid, have qualms, apprehend, sit upon thorns, eye askance, distrust &c H0532
@@ -70,9 +70,9 @@ Adj:
   monstrous, prodigious, stupendous, marvelous, inconceivable, incredible, inimaginable†, unimaginable, strange &c H0073, passing strange
   striking, overwhelming, wonder-working
   pitying, pitiful, compassionate, sympathetic, touched
-  merciful, clement, ruthful, humane, humanitarian &c H0728, tender, unhardened, lenient &c H0790, exorable†, forbearing, melting, weak
+  merciful, clement, ruthful, humane, humanitarian &c H0728, tender, unhardened, lenient &c H0791, exorable†, forbearing, melting, weak
   for pity's sake, mercy, have mercy, cry you mercy, God help you, poor thing, poor dear, poor fellow, woe betide
-  pitiless, merciless, ruthless, bowelless†, unpitying, unmerciful, inclement, grim-faced, grim-visaged, incompassionate†, uncompassionate, inexorable, harsh &c H0790, unrelenting &c H0716
+  pitiless, merciless, ruthless, bowelless†, unpitying, unmerciful, inclement, grim-faced, grim-visaged, incompassionate†, uncompassionate, inexorable, harsh &c H0791, unrelenting &c H0716
   felt, heartfelt
   sorry, shocked, unacceptable, marvellous, appalled
   aggravable†

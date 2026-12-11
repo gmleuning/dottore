@@ -1,0 +1,42 @@
+# 1020 Marble
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 2. Materials for Sculpture › b. Ivory, Gold, Bronze, Marble
+G: Marmor
+Gloss: Marble carved for statues, whose soft translucence suits the ideal human figure.
+HGloss: Marmor, the material best suited to ideal sculpture, whose gentle translucence and softness answer to the human form.
+
+N:
+  marble
+  Parian marble, Pentelic marble, Carrara marble, marble-carving
+  statuary marble
+
+V:
+  carve, chisel, polish
+
+Adj:
+  marble, marmoreal, unblushlng†
+
+Adv:
+  in marble
+
+# ---- Hegel ----
+Def: Marble, with its soft purity, whiteness, absence of colour and delicate sheen, harmonizes most directly with sculpture's aim, and its grain and gentle infusion of light surpass gypsum. The Greeks used it above all in the age of Praxiteles and Scopas, when art passed into softer grace, since its translucency favours soft outlines and shows fine shadows.
+Texts:
+  Aesthetics
+    Sculpture › The Different Kinds of Portrayal and Material › Materials for Sculpture › Ivory, Gold, Bronze, and Marble
+Citations:
+  [M]arble in its soft purity, whiteness, absence of colour, and the delicacy of its sheen harmonizes in the most direct way with the aim of sculpture
+    — Aesthetics, Materials for Sculpture › Ivory, Gold, Bronze, and Marble (tr. Knox)
+    DE: … am unmittelbarsten aber stimmt der Marmor in seiner weichen Reinheit, Weiße sowie in seiner Farblosigkeit und Milde des Glanzes mit dem Zwecke der Skulptur zusammen und erhält besonders durch das Körnige und das leise Hin durchscheinen des Lichts einen großen Vorzug vor der kreidehaften toten Weiße des Gipses …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 445
+  For marble (Meyer, op. cit., i. 279) because of its translucency encourages softness of outlines, their gentle blending and tender conjunction
+    — Aesthetics, Materials for Sculpture › Ivory, Gold, Bronze, and Marble (tr. Knox)
+    DE: I, S. 279) »befördert vermittels seiner Durchsichtigkeit das Weiche der Umrisse, ihr sanftes Verlaufen und lindes Zusammenstoßen; desgleichen erscheint die zarte …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 445
+  Bei Statuen aus Marmor aber sind in der guten Zeit die Haare lockig und groß bei männlichen Köpfen gehalten, und bei weiblichen, wo die Haare hinaufgestrichen und oben zusammengebunden dargestellt wurden, sieht man sie wenigstens, wie Winckelmann sagt, schlangenweise und mit nachdrücklichen Vertiefungen gezogen, um ihnen Mannigfaltigkeit nebst Licht und Schatten zu geben, was durch niedrige Furchen nicht geschehen kann.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 397
+  On the whole a sculpture is uniformly coloured, hewn from white marble and not from something variously coloured; it also has metals at command as material, this original matter, self-identical, undifferentiated, a so-to-say congealed light without opposition and without the harmony of different colours.
+    — Aesthetics (tr. Knox)
+    DE: Das Skulpturbild ist im ganzen einfarbig, aus weißem Marmor gefertigt, nicht aus vielfarbig buntem; ebenso stehen der Skulptur Metalle als Material zu Gebote, diese Urmaterie, identisch mit sich, in sich undifferenziert, ein sozusagen geronnenes Licht ohne Gegensatz und Harmonie verschiedener Farben.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 358
+  But in marble statues of the great period the hair is curled and, in male heads, kept long.
+    — Aesthetics (tr. Knox)

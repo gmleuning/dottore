@@ -1,0 +1,29 @@
+# 1091 Alliteration
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › ii. Rhyme
+G: Alliteration
+Gloss: The rhyme of initial sounds, as in Germanic verse.
+HGloss: Alliteration (Stabreim), the earliest and most abstract echo, the binding of words by their initial sounds.
+
+N:
+  alliteration; head rhyme, initial rhyme, staves, alliterative verse
+
+V:
+  alliterate
+
+Adj:
+  alliterative
+
+# ---- Hegel ----
+Def: Alliteration, developed most thoroughly in old Scandinavian poetry, repeats a single letter, the initial one, without requiring whole syllables to recur. It is the most imperfect kind of rhyme, so weak that the words must already carry accent on their first syllable and stand close together, and meaningful words are chiefly chosen for it.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhyme
+Citations:
+  The principle of alliteration, or one-letter rhymes, is the most imperfect kind of rhyme because it does not demand the recurrence of whole syllables but only insists on the repetition of one and the same letter, and the initial letter at that.
+    — Aesthetics, Versification › Rhyme (tr. Knox)
+    DE: Das Prinzip des Stabreims, Buchstabenreims ist das unvollständigste Reimen, weil es nicht die Wiederkehr ganzer Silben fordert, sondern nur auf die Wiederholung ein und desselben Buchstabens, und zwar des Anfangsbuchstabens dringt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 311
+  Alliteration we find developed in the greatest thoroughness in the older Scandinavian poetry
+    — Aesthetics, Versification › Rhyme (tr. Knox)
+    DE: … aa) Die Alliteration erstens finden wir am durchgängigsten in der älteren skandinavischen Poesie ausgebildet …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 311

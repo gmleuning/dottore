@@ -1,0 +1,42 @@
+# 960 Architecture of Purpose
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › i. Symbolic Architecture › 3. Transition to Classical Architecture
+G: Architektur des Zwecks
+Gloss: Building that serves an end outside itself.
+HGloss: Building that becomes an enclosure serving a purpose outside itself, the passage from symbolic to classical architecture.
+
+N:
+  architecture of purpose; functional architecture, utilitarian building, form follows function, functionalism, purpose-built
+  purposive architecture, useful building, functional building, utilitarian architecture, building as means, enclosure, dwelling, external end
+  utilitarianism
+
+V:
+  serve, enclose, house, shelter
+  provide
+
+Adj:
+  functional, utilitarian, purposive, practical
+  purposeful, useful, instrumental, serviceable
+  telic
+
+Adv:
+  functionally
+  for a purpose, for use, as a means
+
+Phr:
+  form follows function [Louis Sullivan]
+  built for a purpose
+
+# ---- Hegel ----
+Def: Architecture of purpose is building that serves an end outside itself, the form proper to classical art. It may start from symbolic works or from need: need supplies purely purposeful forms of straight line, right angle and level surface, and above all demands an enclosure for the image of a god, whose surroundings must likewise be produced by art. These useful forms must then rise to beauty.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture › Transition from Independent to Classical Architecture › Transition to Architecture in the Service of some Purpose
+Citations:
+  From this point we can make the transition from independent architecture to architecture proper, the kind that is subservient to some purpose.
+    — Aesthetics, Transition from Independent to Classical Architecture › Transition to Architecture in the Service of some Purpose (tr. Knox)
+    DE: Übergang zur dienenden Baukunst Von hier aus können wir den Übergang aus der selbständigen zu der eigentlichen, dienenden Baukunst machen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 295
+  In particular, the primary need is to frame an enclosure for the image or statue of the gods, or generally for something sacred which is presented on its own account and actually available.
+    — Aesthetics, Transition from Independent to Classical Architecture › Transition to Architecture in the Service of some Purpose (tr. Knox)
+    DE: Besonders ist es das nächste Bedürfnis, für das Bild, die Statue der Götter oder des für sich dargestellten und gegenwärtig vorhandenen Heiligen überhaupt eine Umschließung zu gestalten.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 296
