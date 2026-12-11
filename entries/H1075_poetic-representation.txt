@@ -1,0 +1,52 @@
+# 1075 Poetic Representation
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression
+G: Die poetische Vorstellung
+Gloss: The way poetry represents things inwardly, in images rather than in stone, colour or tone.
+HGloss: Poetic representation (Vorstellung), the inner image that is poetry's own material: originally poetic, set against prose, or won back out of prose.
+
+N:
+  poetic representation; Vorstellung, the poetic idea, poetic imagination, poetic vision, imagery, figuration, the inner image, poetic idea
+  fancy, phantasy, the poetic image, picturing, concreteness, vividness, the pictorial, metaphor, simile, personification, the mind's eye
+  ingenium
+
+V:
+  imagine, envision, figure
+  picture, image, visualize, body forth, conjure up, depict
+
+Adj:
+  imaginative, visionary, imagistic
+  pictorial, figurative, vivid, graphic, concrete, fanciful, picturesque
+
+Adv:
+  imaginatively
+  vividly, graphically, pictorially, in images
+
+F:
+  Italian: meraviglia [wonder, the poet's aim] [Marino]
+
+Phr:
+  to see a world in a grain of sand [Blake]
+  bodying forth the forms of things unknown
+
+# ---- Hegel ----
+Def: Poetic representation (Vorstellung, Knox's "way of imagining things") shapes its subject inwardly, with the imaginative idea itself serving as what stone, colour or tone are to other arts. It holds together the extremes that ordinary consciousness separates, accidental particulars and abstract universals, and is figurative: it brings concrete reality before us so that essence is recognized in and inseparably from outer individuality. Hegel distinguishes the originally poetic representation, the prosaic representation set against it, and the poetic representation that must restore itself out of an established prose.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › The Poetic Way of Imagining Things
+Citations:
+  The power of poetry’s way of putting things consists therefore in the fact that poetry gives shape to a subject-matter within, without proceeding to express it in actual visible shapes or in series of melodies
+    — Aesthetics, Poetic Expression › The Poetic Way of Imagining Things (tr. Knox)
+    DE: Die Kraft des dichterischen Bildens besteht deshalb darin, daß die Poesie sich einen Inhalt innerlich, ohne zu wirklichen Außengestalten und Melodiegängen herauszugehen, gestaltet und damit die äußerliche Objektivität der übrigen Künste zu einer inneren macht …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 276
+  On the contrary, a way of putting things is poetic only when these extremes are kept undivided and mediated with one another
+    — Aesthetics, Poetic Expression › The Poetic Way of Imagining Things (tr. Knox)
+    DE: … teils zu verständigen Beziehungen und Synthesen dieser Abstrakta fortgeht; sondern poetisch ist die Vorstellung nur dadurch …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 276
+  Metaphors, images, similes, etc., belong to this sort of poetical expression.
+    — Aesthetics (tr. Knox)
+    DE: Metaphern, Bilder, Gleichnisse usf. gehören zu dieser Weise der poetischen Vorstellung.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 279
+  Yet ideas, outside art, are already the common est form of consciousness and therefore we must in the first place undertake the task of distinguishing poetic from prosaic ideas.
+    — Aesthetics (tr. Knox)
+    DE: Indem das Vorstellen jedoch auch außerhalb der Kunst bereits die geläufigste Weise des Bewußtseins ist, so müssen wir uns zunächst der Aufgabe unterziehen, die poetische Vorstellung von der prosaischen abzuscheiden.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 236

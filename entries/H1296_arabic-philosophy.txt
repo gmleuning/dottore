@@ -1,0 +1,44 @@
+# 1296 Arabic Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity
+G: Die arabische Philosophie
+Gloss: The philosophy of the Islamic world, which preserved and commented on Aristotle.
+HGloss: The philosophy of the Arabs, which preserved Aristotle and transmitted him to Europe.
+
+N:
+  Arabic philosophy
+  Islamic philosophy, Arabian philosophy, Arabic Aristotelianism, the Arabian Peripatetics, the Arabian commentators, the philosophers, Ibn Khaldūn
+
+V:
+  comment, translate, harmonize, transmit
+  preserve, expound, interpret, annotate, gloss, paraphrase, hand down, reconcile
+
+Adj:
+  Arabic, Islamic
+  Arabian, Muslim, Peripatetic, Aristotelian, Saracenic
+
+Adv:
+  in the Arabic tradition
+  by commentary, in commentary, in Arabic, through the Arabs
+
+F:
+  Arabic: falsafa, the falāsifa, kalām [dialectical theology], Bayt al-Ḥikma, faylasūf, ʿaql, Tahāfut al-Falāsifa, Tahāfut al-Tahāfut
+  Latin: intellectus agens [the agent intellect] [Avicenna, Averroes]
+
+# ---- Hegel ----
+Def: The Arabs soon turned to the sciences and became acquainted with Greek philosophy chiefly through the Syrians. Their philosophy constitutes no proper principle or stage of its own in the development of philosophy; they chiefly translated Aristotle and commented on him. Historically it is important as a main channel through which Aristotle became known in the West.
+Texts:
+  Lectures on the History of Philosophy
+    Medieval Philosophy › The Idea of Christianity › Arabic Philosophy
+Citations:
+  We cannot say that Arabic philosophy involves its own proper principle and stage in the development of philosophy. In the main the Arabs took up and translated Aristotle's logical writings in particular.
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › Arabic Philosophy (tr. Brown)
+    DE: Wir können von den Arabern sagen: Ihre Philosophie macht nicht eine eigentümliche Stufe in der Ausbildung der Philosophie; sie haben das Prinzip der Philosophie nicht weitergebracht.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 517 (Parallelstelle)
+  So translation from Arabic is one of the main channels through which the writings and philosophy of Aristotle became known in the West.
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › Arabic Philosophy (tr. Brown)
+    DE: Der äußerliche Gang ist der, daß syrische Übersetzungen griechischer Werke vorhanden waren und diese nun von den Arabern weiter ins Arabische übersetzt worden sind …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 516 (Parallelstelle)
+  We cannot say that Arabic philosophy involves its own proper principle and stage in the development of philosophy. In the main the Arabs took up and translated Aristotle's logical writings in particular.
+    — Lectures on the History of Philosophy 1825–6, The Idea of Christianity › Arabic Philosophy (tr. Brown)
+    DE: Wir können von den Arabern sagen: Ihre Philosophie macht nicht eine eigentümliche Stufe in der Ausbildung der Philosophie; sie haben das Prinzip der Philosophie nicht weitergebracht.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 517 (Parallelstelle)

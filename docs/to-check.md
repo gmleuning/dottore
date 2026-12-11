@@ -97,7 +97,7 @@ drifted wherever a volume's file skipped or merged a page. The checker leaves tw
   - 916, Werke 13, S. 107 and 108 (S. 110 and 111?)
   - 1047, Werke 15, S. 124 (S. 127?)
   - 1069, Werke 13, S. 120 (S. 123?)
-  - 1232 and 1233, Werke 19, S. 12 (S. 52?)
-  - 1282, Werke 2, S. 115 (S. 111?)
+  - 1267 and 1268, Werke 19, S. 12 (S. 52?)
+  - 1317, Werke 2, S. 115 (S. 111?)
 - **Not found:** 20 quotations could not be found exactly once in the Werke file, either because their wording
   departs from it or because they occur twice. Run the checker to list them.

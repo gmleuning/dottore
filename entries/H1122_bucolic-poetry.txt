@@ -1,0 +1,31 @@
+# 1122 Bucolic Poetry
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xx. Classical Epic of Greece and Rome › a. Homeric Epic
+G: Die bukolische Poesie
+Gloss: Pastoral poetry of herdsmen and the countryside, from Theocritus on.
+HGloss: Bucolic poetry, the narrower circle into which Greek epic turned after Alexander, losing its first fresh animation.
+
+N:
+  bucolic poetry; pastoral, pastoral poetry, the bucolic, the idyll, the eclogue, Theocritus, the Idylls, Bion, Moschus, Virgil's Eclogues, Arcadia
+  shepherd, herdsman, goatherd, the singing contest, the shepherd's pipe, the locus amoenus
+
+Adj:
+  bucolic, pastoral, idyllic, Arcadian, rustic, Theocritean, eclogic
+
+F:
+  Greek: boukolikos [of herdsmen], eidyllion [little picture]
+  Latin: ecloga, carmen bucolicum
+  German: Hirtendichtung, Idylle
+
+Phr:
+  Et in Arcadia ego [Lat.]
+
+# ---- Hegel ----
+Def: After Alexander, Greek epic turns partly to the narrower bucolic circle and partly to learned and artificial epics and didactic poems, all lacking more and more the original fresh animation. Elsewhere Hegel treats the modern idyll as a subordinate side-branch of epic that ignores the deeper interests of spiritual and ethical life.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Classical Epic of Greece and Rome
+Citations:
+  Later epic poetry, after Alexander the Great's time, turns in part to the narrower sphere of bucolic poetry, and in part produced both epics that were not so much really poetic as pedantic and artificial and also didactic poems.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Die spätere epische Poesie nach der Zeit Alexanders endlich wendet sich teils dem engeren bukolischen Kreise zu, teils bringt sie es nur zu mehr gelehrter und künstlichen als eigentlich poetischen Epopöen sowie zu Lehrgedichten
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 401

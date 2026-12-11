@@ -1,0 +1,27 @@
+# 1143 Modern Epic Poetry
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic
+G: Die epische Poesie seit der Wiederherstellung der Wissenschaften
+Gloss: European epic from the Renaissance on, shaped by study of the ancients.
+HGloss: The third group of romantic epic, opened by the study of ancient literature: a purer taste, but often lacking original creation.
+
+N:
+  modern epic poetry; Renaissance epic, the literary epic, the art epic, neoclassical epic, the epic revival, the learned epic, the imitation of the ancients, humanism, the renaissance of learning
+  Orlando Furioso, Don Quixote, Jerusalem Delivered, the Lusiads, Paradise Lost, the Messiah, the Henriade, Hermann and Dorothea
+
+Adj:
+  modern, Renaissance, humanist, neoclassical, learned, artful, made, studied
+
+F:
+  Italian: poema eroico, ottava rima
+  German: Kunstepos
+
+# ---- Hegel ----
+Def: In the third main group the rich study of ancient literature opens the way to a purer taste, yet in its learning, appropriation and fusion one often misses the original creation of the Indians, the Arabs, Homer and the Middle Ages. As life develops in religion, state, morals and society, epic takes up the most varied matter and forms: medieval matter in a new spirit (Ariosto, Cervantes, Tasso, Camoens), the religious epic of the Reformation era (Milton, Klopstock), and finally the idyllic epic and the novel.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  In the third chief group which I still have to discuss, the thorough and pregnant study of classical literature opened the way for the start of the purer artistic taste of a new civilization. But in its learning, its ability to assimilate the old and fuse it with the new, we can frequently miss that original creativity which we may well admire in the Indians and Arabs as well as in Homer and the Middle Ages.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: In einer dritten Hauptgruppe nun, von der ich noch reden will, eröffnet das reichhaltige und nachwirkende Studium der alten Literatur den Ausgangspunkt für den reineren Kunstgeschmack einer neuen Bildung, in deren Lernen, Aneignen und Verschmelzen sich jedoch häufig jenes ursprüngliche Schaffen vermissen läßt, das wir bei den Indern, Arabern sowie bei Homer und im Mittelalter bewundern dürfen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 410
