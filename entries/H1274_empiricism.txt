@@ -1,0 +1,65 @@
+# 1274 Empiricism
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy
+G: Empirismus
+Gloss: Philosophy that takes experience through the senses as the source of knowledge.
+HGloss: Empiricism, which takes experience as the source of knowledge.
+
+N:
+  empiricism; British empiricism, experience as source of knowledge, ideas of sensation and reflection, induction, a posteriori knowledge, sensationalism, primary qualities, secondary qualities
+
+V:
+  observe, induce, derive from experience
+
+Adj:
+  empiricist, empirical, inductive, a posteriori
+
+Adv:
+  empirically
+
+F:
+  Latin: tabula rasa, a posteriori
+
+Phr:
+  nihil est in intellectu quod non prius fuerit in sensu [Lat.]
+  nothing in the intellect that was not first in the senses
+  experience is the teacher
+
+# ---- Hegel ----
+Def: The philosophy that rests knowledge on experience, still that of the English and the French, holds that what is true, what we know, rests upon observation and its analysis according to general characteristics drawn from it. This is a metaphysical empiricism, the procedure of the ordinary sciences, opposed in method to Spinoza, who begins from definitions.
+Texts:
+  Lectures on the History of Philosophy
+    Modern Philosophy › Critique and Second Period of Metaphysics: Locke, Leibniz, and Others
+  The Encyclopaedia Logic
+    §38
+    §38 Zusatz
+  Jena Writings
+    Werke 2, S. 413
+Citations:
+  This is a metaphysical sort of empiricism, and it is the procedure in the ordinary sciences.
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Critique and Second Period of Metaphysics: Locke, Leibniz, and Others (tr. Brown)
+    DE: … es ist metaphysizierender Empirismus, und dies ist der gewöhnliche Weg in den Wissenschaften.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 209
+  For Empiricism, what is true is quite generally what is external, and even if it concedes something super sensible, no cognition of it is supposed to be possible.
+    — Encyclopedia §38, Addition (tr. Geraets, Suchting and Harris)
+    DE: Für den Empirismus ist überhaupt das Äußerliche das Wahre, und wenn dann auch ein Obersinnliches zugegeben wird, so soll doch eine Erkenntnis desselben nicht stattfinden können, sondern man sich lediglich an das der Wahrnehmung Angehörige zu halten haben.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38 Zusatz, Werke 8, S. 110
+  This metaphysical empiricism has on the whole become the foremost mode of treating issues or of cognitive knowing in England and in Europe; and what we in general call the sciences, and in particular the empirical sciences, have this procedure to thank for their origin.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Dieser metaphysizierende Empirismus ist die vorzüglichste Weise der Betrachtung, des Erkennens in England und in Europa überhaupt; und die Wissenschaften im allgemeinen und besonders die empirischen Wissenschaften haben diesem Gange ihren Ursprung zu verdanken.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 223
+  In Empiricism there lies this great principle, that what is true must be in actuality and must be there for our perception.
+    — Encyclopedia §38 (tr. Geraets, Suchting and Harris)
+    DE: Es liegt im Empirismus dies große Prinzip, daß, was wahr ist, in der Wirklichkeit sein und für die Wahrnehmung da sein muß.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38, Werke 8, S. 108
+  Beim Empirismus haben wir dieselbe Endlichkeit der Form, und außerdem ist auch noch der Inhalt endlich.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38 Zusatz, Werke 8, S. 110
+  Empiricism falls into error in analysing ob-jects if it supposes that it leaves them as they are, for, in fact, it transforms what is concrete into something abstract.
+    — Encyclopedia §38, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Empirismus, indem er die Gegenstände analysiert, befindet sich im Irrtum, wenn er meint, er lasse dieselben, wie sie sind, da er doch in der Tat das Konkrete in ein Abstraktes verwandelt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38 Zusatz, Werke 8, S. 109
+  Since for Empiricism this sensible domain is and remains something given, this is a doctrine of un freedom, for freedom consists precisely in my not having any absolute other over against me, but in my being dependent upon a content that is just myself.
+    — Encyclopedia §38, Addition (tr. Geraets, Suchting and Harris)
+    DE: Indem nun dies Sinnliche für den Empirismus ein Gegebenes ist und bleibt, so ist dies eine Lehre der Unfreiheit, denn die Freiheit besteht gerade darin, daß ich kein absolut Anderes gegen mich habe, sondern abhänge von einem Inhalt, der ich selbst bin.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38 Zusatz, Werke 8, S. 111
+  In der Jacobischen Philosophie ist diese Integration unmittelbar durch ihren ursprünglichen Empirismus und die nicht abstrahierte Besonderheit des Subjekts schon vorhanden.
+    — Jenaer Schriften, Werke 2, S. 413

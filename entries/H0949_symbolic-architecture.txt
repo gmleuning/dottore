@@ -1,0 +1,42 @@
+# 949 Symbolic Architecture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture
+G: Symbolische Architektur
+Gloss: Architecture that is a symbol in itself.
+HGloss: Symbolic architecture, building that is meaningful in itself without a further purpose.
+
+N:
+  symbolic architecture; independent architecture, monument, megalith, menhir, the tower of Babel, ziggurat, totem, the colossal
+  self-sufficient architecture, building as symbol, symbolic building, the architecture of the East, meaning in mass
+
+V:
+  raise, erect, pile up
+  set up, rear
+  symbolize, signify, mean, betoken, embody
+
+Adj:
+  symbolic, monumental, megalithic, colossal
+  huge, immense, enormous, mighty, vast, stupendous, mammoth, gigantic
+  symbolical, independent, self-sufficient, significant
+
+Adv:
+  monumentally
+  symbolically, in itself
+
+Phr:
+  let us build us a city and a tower, whose top may reach unto heaven [Bible]
+  a monument to
+
+# ---- Hegel ----
+Def: Independent or symbolic architecture builds works that express a universal idea for no other purpose. Art's primary need is to present a thought produced by spirit as a human work; unable at first to give abstract, indefinite national insights a spiritual shape, it seizes matter with mass and weight, so that meaning and sensuous reality relate only symbolically. The building is a wordless language present for its own sake, meant to stimulate thought.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture
+Citations:
+  On this account the relation between the meaning and the sensuous reality whereby the meaning is to issue from [the artist’s] conception into the spectator’s can be only of a purely symbolical kind.
+    — Aesthetics, Architecture › Symbolic Architecture (tr. Knox)
+    DE: Das Verhältnis des Inhalts und der sinnlichen Realität, durch welche derselbe aus der Vorstellung in die Vorstellung eingehen soll, wird hierdurch bloß symbolischer Art sein können.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 273
+  But at the same time a building which is to reveal a universal idea to spectators is constructed for no other purpose than to express this lofty idea in itself, and therefore it is an independent symbol of an absolutely essential and universally valid thought, or a language, present for its own sake, even if it be wordless, for apprehension by spiritual beings.
+    — Aesthetics, Architecture › Symbolic Architecture (tr. Knox)
+    DE: Zugleich aber steht nun ein Bauwerk, das eine allgemeine Bedeutung für andere kundtun soll, aus keinem anderen Zwecke da, als um dies Höhere in sich auszudrücken, und ist deshalb ein selbständiges Symbol eines schlechthin wesentlichen, allgemeingültigen Gedankens, eine um ihrer selbst willen vorhandene, wenn auch lautlose Sprache für die Geister.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 273

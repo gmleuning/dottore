@@ -1,0 +1,37 @@
+# 1046 Flemish and German Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 3. Historical Development of Painting
+G: Niederländische und deutsche Malerei
+Gloss: The painting of the Low Countries and Germany.
+HGloss: Flemish and German painting, with its fidelity to the everyday and its inwardness.
+
+N:
+  Flemish and German painting
+  seapiece†, view, scene, prospect
+  oil painting
+  oil glaze, vanitas
+
+V:
+  depict, render minutely
+  portray, detail, particularize, paint from life, finish
+
+Adj:
+  minute, intimate, homely
+  naturalistic, realistic, detailed, meticulous, painstaking
+
+Adv:
+  minutely, faithfully, to the life, in detail, realistically
+
+# ---- Hegel ----
+Def: Flemish and German painting neither could nor wished to attain the free ideal forms of the Italians; it expressed depth of feeling and self-sufficient mind, joined to individual characters troubled by worldly cares who thereby won civil virtues. Its final achievement is utter absorption in the world and daily life, which divides painting into the most varied kinds.
+Texts:
+  Aesthetics
+    Painting › Historical Development of Painting › Flemish and German Painting
+Citations:
+  The general difference from the Italians consists here in the fact that the German and the Flemish painters neither could nor wished to attain from their own resources those free ideal forms and modes of expression that corresponded with a transition to spiritual and transfigured beauty.
+    — Aesthetics, Historical Development of Painting › Flemish and German Painting (tr. Knox)
+    DE: Der allgemeine Unterschied gegen die Italiener besteht hier darin, daß weder die Deutschen noch die Niederländer aus sich selbst zu jenen freien idealen Formen und Ausdrucksweisen hingelangen wollen oder können, denen es ganz entspricht, in die geistige verklärte Schönheit übergegangen zu sein.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 121
+  The final achievement of German and Flemish art is its utterly living absorption in the world and its daily life, and consequently the differentiation of painting into the most varied kinds of portrayal which are distinguished from one another, and one-sidedly developed, in respect of both subject-matter and treatment.
+    — Aesthetics, Historical Development of Painting › Flemish and German Painting (tr. Knox)
+    DE: … wozu es die deutsche und niederländische Kunst bringt, ist das gänzliche Sicheinleben ins Weltliche und Tägliche und das damit verbundene Auseinandertreten der Malerei in die verschiedenartigsten Darstellungsarten, welche sich sowohl in Rücksicht des Inhalts als auch in betreif der Behandlung voneinander scheiden und einseitig ausbilden.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 124

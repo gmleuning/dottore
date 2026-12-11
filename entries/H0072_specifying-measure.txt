@@ -5,7 +5,7 @@ Gloss: Measure that applies its own standard to something else, fixing the amoun
 HGloss: Measure as a standard that determines another quantum by itself.
 
 N:
-  specifying measure; standard, rule &c H0775, norm, criterion, gauge, yardstick, benchmark, touchstone, canon, model; regulation, calibration, standardization, normalization; specification, spec, tolerance
+  specifying measure; standard, rule &c H0776, norm, criterion, gauge, yardstick, benchmark, touchstone, canon, model; regulation, calibration, standardization, normalization; specification, spec, tolerance
   measure
   regularity, formula
   pattern

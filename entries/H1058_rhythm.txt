@@ -1,0 +1,45 @@
+# 1058 Rhythm
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 2. Particular Characteristics of Music › a. Time, Bar, Rhythm
+G: Der Rhythmus
+Gloss: Rhythm, the living play of stresses and durations within and against the bar.
+HGloss: Der Rhythmus: the animation of the bar by accents, the free movement that enlivens the abstract rule of the measure.
+
+N:
+  rhythm
+  cadence, syncopation
+  periodicity, alternation, alternity†
+  syncope
+  oscillation, vibration, pulsation
+
+V:
+  pulse, syncopate
+  pulsate
+
+Adj:
+  rhythmic, rhythmical, cadenced, syncopated, pulsing
+  periodic, recurrent
+
+Adv:
+  rhythmically
+
+Phr:
+  in the beginning was rhythm [attrib. Hans von Bülow]
+
+# ---- Hegel ----
+Def: Rhythm alone properly animates time and bar, asserting the essential divisions within abundant variation. Accent laid on certain parts of the bar gives each kind its own rhythm; in accompaniment it must not clash with poetic metre; and the melody's animated rhythm is free from the bar's strict return, its sharpest counter-thrust in syncopation, so that it avoids pedantry and monotony.
+Texts:
+  Aesthetics
+    Music › Particular Characteristics of Music's Means of Expression › Time, Bar, Rhythm
+Citations:
+  This is brought about by means of rhythm which alone brings proper animation to the time and the bar.
+    — Aesthetics, Particular Characteristics of Music's Means of Expression › Time, Bar, Rhythm (tr. Knox)
+    DE: Dies geschieht durch den Rhythmus, welcher zum Zeitmaß und Takt erst die eigentliche Belebung herzubringt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 166
+  What may be demanded in this connection is, in brief, freedom from the pedantry of metre and the barbarism of a uniform rhythm.
+    — Aesthetics, Particular Characteristics of Music's Means of Expression › Time, Bar, Rhythm (tr. Knox)
+    DE: "was in dieser Rücksicht darf gefordert werden, ist, um es kurz zu sagen, die Freiheit von der Pedanterie des Metrums und von der Barbarei eines einförmigen Rhythmus.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 170
+  But the counter-thrust between the rhythm of the bar and that of the melody comes out at its sharpest in what are called syncopations.
+    — Aesthetics (tr. Knox)
+    DE: Am schärfsten aber tritt der Gegenstoß im Rhythmus des Taktes und der Melodie in den sogenannten Synkopen heraus.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 170

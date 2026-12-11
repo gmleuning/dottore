@@ -1,0 +1,82 @@
+# 847 Harmony
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › b. Natural Beauty › ii. External Beauty › 1. Beauty of Abstract Form
+G: Harmonie
+Gloss: The agreement of different parts in a whole.
+HGloss: The unity of qualitatively different elements that belong together, as of colours and tones.
+
+N:
+  harmony &c H0535; concord &c H0535, accord &c H0803, consonance, euphony, attunement, agreement &c H0097, unity in variety, balance, coherence, proportion
+  emmeleia†, unison, unisonance†, homophony, euphonism†, tonality, consent, part
+  concert, understanding, mutual understanding
+  symphony, unity
+  consistency, accordance, conformity &c H0073, connaturality†, connaturalness†
+  concordance
+  congruity, concinnity, consentaneousness†
+
+V:
+  harmonize, attune, accord, blend, reconcile, chime
+  adjust &c H0054
+  symphonize†, tune
+  agree, correspond, tally, chime in with
+  consort
+
+Adj:
+  harmonious, concordant, consonant, euphonious, balanced, attuned
+  harmonical†, in concord, unisonant†, concentual†, symphonizing†, homophonous, assonant, ariose†
+  agreeing, accordant, congruous, correspondent, coherent, consentaneous†
+  in accord, united
+  proportionate
+
+Adv:
+  harmoniously, in harmony, in concert, in tune
+  in keeping
+
+F:
+  Latin: concordia discors [discordant concord]
+  Greek: harmonia
+  Japanese: wa [harmony]
+  Chinese: he er bu tong [harmony without uniformity] [Analects]
+
+Phr:
+  the hidden harmony is better than the obvious [Heraclitus]
+  concordia discors [Lat.] [Horace]
+  in harmony with
+  all of a piece
+  rem acu tetigisti [Lat.]
+  if the shoe fits, wear it
+  the cap fits
+  auxilia humilia firma consensus facit [Lat.] [Syrus]
+  discers concordia [Lat.] [Ovid]
+
+# ---- Hegel ----
+Def: Harmony stands higher than conformity to law: a relation of qualitative differences, a totality of them grounded in the nature of the thing, brought into a congruous unity in which their bare opposition is dissolved, as with the basic colours or the tonic, mediant and dominant. It is the highest stage of abstract form and approaches free subjectivity, yet is not yet soul.
+Texts:
+  Aesthetics
+    The Beauty of Nature › The External Beauty of the Abstract Form › Beauty of Abstract Form › Harmony
+  The Phenomenology of Spirit
+    ¶622
+  The Encyclopaedia Logic
+    §59
+  The Philosophy of Nature
+    §369
+  Lectures on the History of Philosophy
+    Werke 18, S. 327
+Citations:
+  Therefore at this stage harmony stands higher than mere conformity to law, i.e. harmony is a relation of qualitative differences, and indeed of a totality of such differences, a totality grounded in the essence of the thing itself.
+    — Aesthetics, Beauty of Abstract Form › Harmony (tr. Knox)
+    DE: Die Harmonie nämlich ist ein Verhalten qualitativer Unterschiede, und zwar einer Totalität solcher Unterschiede, wie sie im Wesen der Sache selbst ihren Grund findet.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 185
+  Mere harmony does not in general manifest either subjective animation as such or spirituality, although it is the highest stage of abstract form and already approaches free subjectivity.
+    — Aesthetics, Beauty of Abstract Form › Harmony (tr. Knox)
+    DE: Die bloße Harmonie läßt überhaupt weder die subjektive Beseelung als solche noch die Geistigkeit erscheinen, obschon sie von seiten der abstrakten Form her die höchste Stufe ist und schon der freien Subjektivität zugeht.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 186
+  Harmony is not the repetition of one tone, for distinction belongs essentially to harmony.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Das Einfache, die Wiederholung des einen Tones ist keine Harmonie. Zur Harmonie gehört der Unterschied; es muß wesentlich, schlechthin ein Unterschied sein.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 327
+  For the harmony of the Concept with its appearance is a perfect interpenetration.
+    — Aesthetics (tr. Knox)
+  But even harmony as such is not yet free ideal subjectivity and soul. In the latter, unity is not just an association and an accord but the positing of differences negatively, whereby alone their ideal unity is established.
+    — Aesthetics (tr. Knox)
+    DE: Aber auch die Harmonie als solche ist noch nicht die freie ideelle Subjektivität und Seele.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 186

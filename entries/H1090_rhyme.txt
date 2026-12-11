@@ -1,0 +1,55 @@
+# 1090 Rhyme
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification
+G: Reim
+Gloss: The likeness of sound at the ends of lines.
+HGloss: Rhyme, the echo of like sounds at the ends of lines, the inward self hearing itself in modern verse.
+
+N:
+  rhyme; rime, accentual verse
+  verse, crambo†
+  unison, homophony, euphony
+  jingle, tag, echo, return of sound
+
+V:
+  rhyme, chime
+  pair, answer, clink
+
+Adj:
+  rhymed, rhyming, accentual
+  rimed, chiming, jingling, echoing, consonant, homophonous
+
+Adv:
+  in rhyme
+  in couplets, rhymingly
+
+F:
+  German: Stabreim
+  Italian: terza rima
+  Arabic: sajʿ [rhymed prose]
+
+Phr:
+  neither rhyme nor reason
+  the echo at the line's end
+
+# ---- Hegel ----
+Def: Rhyme belongs to romantic poetry, which, growing more inward, withdraws from the natural length of syllables and plays with the sounds of words for their own sake. It is no accidental invention but necessary: the soul's need to apprehend itself is satisfied by returning like sounds, indifferent to regulated time, which bring us back to ourselves and bring verse near to music.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhyme
+Citations:
+  Thus viewed, rhyme is not something accidentally elaborated in romantic poetry alone, but has become necessary in it.
+    — Aesthetics, Versification › Rhyme (tr. Knox)
+    DE: Nach dieser Seite hin hat sich der Reim nicht zufällig nur in der romantischen Poesie ausgebildet, sondern ist ihr notwendig gewesen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 304
+  The need of the soul to apprehend itself is emphasized more fully, and it is satisfied by the assonance of rhyme which is indifferent to the firmly regulated time-measure and has the sole function of bringing us back to ourselves through the return of the same sounds.
+    — Aesthetics, Versification › Rhyme (tr. Knox)
+    DE: Das Bedürfnis der Seele, sich selbst zu vernehmen, hebt sich voller heraus und befriedigt sich in dem Gleichklingen des Reims, das gegen die fest geregelte Zeitmessung gleichgültig macht und nur darauf hinarbeitet, uns durch Wiederkehr der ähnlichen Klänge zu uns selbst zurückzuführen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 304
+  Der Reim ist insofern dem durchgängigen rhythmischen Wohllaut gegenüber ein vereinzelt herausgehobenes ausschließliches Tönen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 310
+  But what belongs more peculiarly to lyric is a more ramified figuration of rhyme which, with the return of the same sounds of letters, syllables, and words, or the alternation of different ones, is developed and completed in variously articulated and interlaced rhyme-strophes.
+    — Aesthetics (tr. Knox)
+    DE: Was nun aber der Lyrik eigentümlicher angehört, ist die verzweigtere Figuration des Reims, die sich in betreff auf die Wiederkehr der gleichen oder die Abwechslung verschiedener Buchstaben-, Silben- und Wortklänge zu mannigfach gegliederten und verschränkten Reimstrophen ausbildet und abrundet.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 449
+  Rhyme has its place at the end of lines, the point at which the rhyming word draws attention to itself by its sound, although it is not at all necessary for it to concentrate in itself on every occasion the importance given to the spiritual meaning.
+    — Aesthetics (tr. Knox)

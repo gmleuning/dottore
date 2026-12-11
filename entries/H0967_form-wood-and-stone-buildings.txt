@@ -1,0 +1,36 @@
+# 967 Form: Wood and Stone Buildings
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture
+G: Holz- und Steinbau
+Gloss: Building in timber and in stone, and the shapes each gives.
+HGloss: Building in wood and in stone, the stone column keeping the memory of the tree trunk and timber beam.
+
+N:
+  form: wood and stone buildings; post and lintel, trabeation
+  material, raw material, bricks and mortar
+  tower, steeple, spire, turret, dome, cupola
+
+V:
+  build
+  shape
+
+Adj:
+  trabeated
+
+# ---- Hegel ----
+Def: The question whether wooden or stone building was original turns on purpose: the tree supplies posts and beams ready formed, rectilinear pieces suited to the severe purposiveness of classical architecture, while stone is a shapeless mass that must be split and worked and invites excavation. Yet classical architecture, developing into beauty, builds in stone while keeping recognizable the principle of timber.
+Texts:
+  Aesthetics
+    Architecture › Classical Architecture › The Particular Determinants of the Architectural Forms › Building in Wood and Stone
+Citations:
+  [W]hereas wood owing to its natural form with rectilinear stems is directly more serviceable for the severer purposiveness and mathematical proportions that are the basis of classical architecture.
+    — Aesthetics, The Particular Determinants of the Architectural Forms › Building in Wood and Stone (tr. Knox)
+    DE: … wodurch sie sich sowohl für die symbolische als auch für die romantische Baukunst und deren phantastischere Formen als gefügiges Material hergeben, während sich das Holz durch seine Naturform geradliniger Stämme für jene strengere Zweckmäßigkeit und Verständigkeit, von der die klassische Architektur ausgeht …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 308
+  But, conversely, classical architecture does not stop at all at building in wood but proceeds on the contrary, where it develops into beauty, to build in stone, with the result that while in its architectural forms the original principle of building in wood is still always recognizable, specific characteristics nevertheless enter which are not inherent in building in wood as such.
+    — Aesthetics, The Particular Determinants of the Architectural Forms › Building in Wood and Stone (tr. Knox)
+    DE: Umgekehrt bleibt aber die klassische Architektur nicht etwa beim Holzbau stehen, sondern führt im Gegenteil, wo sie sich zur Schönheit heraufbildet, ihre Bauwerke in Stein aus, so jedoch, daß einerseits in den architektonischen Formen sich immer noch das ursprüngliche Prinzip des Holzbaues erkennen läßt, wenn auch andererseits Bestimmungen hinzukommen, welche nicht dem Holzbau als solchem angehören.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 309
+  Here too the mere difference between building in wood and in stone will not suffice because it points to the means of de limiting and enclosing a space devoted to particular religious or other human purposes, as is the case with houses, palaces, temples, etc. Such a space can be formed either by hollowing out masses already fixed and solid in themselves or, conversely, by constructing surrounding walls and roofs.
+    — Aesthetics (tr. Knox)
+    DE: Auch hier will der bloße Unterschied des Holz- und Steinbaus nicht ausreichen, insofern derselbe auf Abgrenzung und Umschließung eines zu besonderen religiösen oder sonstigen menschlichen Zwecken bestimmten Raumes hindeutet, wie dies bei Häusern, Palästen, Tempeln usf. der Fall ist.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 269

@@ -1,0 +1,73 @@
+# 856 The Situation
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › ii. The Determinacy of the Ideal › 2. Action
+G: Die Situation
+Gloss: The particular circumstances that call for action.
+HGloss: The situation which, by a collision, provokes the action.
+
+N:
+  the situation; circumstance, setting, occasion, predicament, scene, juncture, complication, collision, conflict
+  circumstances, state of affairs, posture of affairs, the situationless, the determinate situation
+
+V:
+  situate, place, complicate, complexify†
+  prompt, call forth, give rise to
+
+Adj:
+  situational, circumstantial, conflicted
+  occasional, particular, determinate
+
+Adv:
+  circumstantially
+  in the circumstances, in the situation, as occasion arises
+
+F:
+  Latin: in situ
+
+Phr:
+  the situation calls for action
+  to set the scene
+
+# ---- Hegel ----
+Def: The situation is the particular state of affairs that opens the general condition of the world into collisions and complications, giving individuals the chance to show what they are in a determinate shape. The general state of the world is still unmoved and only the possibility of individual configuration; art must go beyond it to pictures of definite characters and actions, where the universal powers still hold sway.
+Texts:
+  Aesthetics
+    The Beauty of Art or the Ideal › The Determinacy of the Ideal › Action › The Situation
+  Berlin Writings
+    Werke 11, S. 561
+Citations:
+  So far as individuals are concerned, the general situation is therefore indeed the stage presented to them, but it opens out into specialized situations, and, with this particularization, into collisions and complications which give the individuals opportunities to show what they are and display themselves as possessed of a determinate shape.
+    — Aesthetics, Action › The Situation (tr. Knox)
+    DE: Von seiten der Individuen aus ist deshalb der allgemeine Zustand wohl der für sie vorhandene Boden, der sich aber zur Spezialität der Zustände und mit dieser Besonderung zu Kollisionen und Verwicklungen aufschließt, welche die Veranlassungen für die Individuen werden, zu äußern, was sie sind, und sich als bestimmte Gestalt zu weisen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 258
+  In this connection, art has thus not at all to sketch only a universal world situation but has to proceed out of this vague idea to pictures of definite characters and actions.
+    — Aesthetics, Action › The Situation (tr. Knox)
+    DE: Die Kunst in dieser Beziehung hat also nicht etwa nur einen allgemeinen Weltzustand zu schildern, sondern aus dieser unbestimmten Vorstellung zu den Bildern der bestimmten Charaktere und Handlungen fortzugehen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 258
+  Alexander ζ. B. in einer Situation ist mehr, als was sich in dieser Situation ausdrückt; das Mehr ist sein Ganzes, und die Situation ist eine darin hervortretende Einzelheit - oder selbst ein Heterogenes, ein Erstaunen, Huld usf. (die Umgebung erklärt dies) -, die sich als ein zugleich Äußerliches und Momentanes auf dem Spiele des Gesichts und [in der] Stellung zeigt, - einem Spiegel, der noch unendlich viel anderes darstellen kann.
+    — Berliner Schriften, Werke 11, S. 561
+  For the situation as such is the middle stage between the universal, inherently unmoved, state of the world and the concrete action, inherently opened out into action and reaction, on which account the situation has to display in itself the character of both extremes and lead us from one to the other.
+    — Aesthetics (tr. Knox)
+    DE: Denn die Situation überhaupt ist die Mittelstufe zwischen dem allgemeinen, in sich unbewegten Weltzustande und der in sich zur Aktion und Reaktion aufgeschlossenen konkreten Handlung, weshalb sie auch den Charakter sowohl des einen als des anderen Extrems in sich darzustellen und uns von dem einen her zu dem anderen hinüberzuleiten hat.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 261
+  For the situation does not in itself constitute what is spiritual, or the artistic form proper; it affects only the external material in which and on which a character and temperament is to be unfolded and represented.
+    — Aesthetics (tr. Knox)
+    DE: Denn die Situation macht nicht das Geistige für sich, nicht die eigentliche Kunstgestalt aus, sondern betrifft nur das äußerliche Material, in welchem und an welchem sich ein Charakter und Gemüt entfalten und darstellen soll.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 281
+  Die Situation und ihr Konflikt sind das überhaupt Erregende; die Bewegung selber aber, die Differenz des Ideals in seiner Tätigkeit kommt erst durch die Reaktion hervor.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 285
+  Through their various and peculiar complications situations arise in which aims and their accomplishment, inner character and external circumstances, are put in contrast with one another comically and then they lead to an equally comic solution.
+    — Aesthetics (tr. Knox)
+    DE: Ein drittes Element zu diesen beiden ersten bildet der Gebrauch der äußeren Zufälle, durch deren mannigfache und sonderbare Verwicklung Situationen hervorkommen, in welchem die Zwecke und deren Ausführung, der innere Charakter und dessen äußere Zustände in komische Kontraste gestellt sind und zu einer ebenso komischen Auflösung führen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 529
+  On the other hand, as we saw, the situation in its specific character is differentiated into oppositions, hindrances, complications, and transgressions, so that the heart, moved by circumstances, feels itself induced to react of necessity against what disturbs it and what is a barrier against its aims and passions.
+    — Aesthetics (tr. Knox)
+    DE: Andererseits, sahen wir, differenziert die Situation sich in ihrer Bestimmtheit zu Gegensätzen, Hindernissen, Verwicklungen und Verletzungen, so daß sich das Gemüt durch die ergriffenen Umstände veranlaßt fühlt, notwendig gegen das Störende und Hemmende, das sich seinen Zwecken und Leidenschaften entgegenstellt, zu agieren.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 282
+  And in fact the depiction and expression of the inner world of different characters in specific situations is still insufficient; what on the contrary has to be conspicuous and to be urged and pressed forward is the collision of their aims.
+    — Aesthetics (tr. Knox)
+    DE: Und in der Tat ist das Ausmalen und Aussprechen der inneren Welt unterschiedener Charaktere in bestimmten Situationen noch nicht genug, sondern ihre Kollision von Zwecken muß hervorstechen und sich vorwärts drängen und treiben.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 500
+  To make them recognizable it is necessary to put these figures into movement and action, or at least to bring them into situations in which they could acquire, in living connection with their external surroundings, the characteristic individuality of a whole and inherently perfect personality.
+    — Aesthetics (tr. Knox)
+    DE: Hier ist im Gegenteil notwendig, diese Figuren in Tätigkeit und Handlung zu setzen oder wenigstens in Situationen zu bringen, durch welche sie in lebendigem Zusammenhange mit ihrer äußeren Umgebung die charakteristische Individualität eines in sich abgeschlossenen Ganzen erlangen könnten.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 84

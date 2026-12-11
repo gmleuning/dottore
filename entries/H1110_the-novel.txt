@@ -1,0 +1,47 @@
+# 1110 The Novel
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic
+G: Der Roman
+Gloss: The modern middle-class epic in prose.
+HGloss: The novel, the modern bourgeois epic, whose usual conflict is between the poetry of the heart and the prose of circumstances that opposes it.
+
+N:
+  the novel; the modern bourgeois epic, prose fiction, the novelist, novel of education, Bildungsroman, picaresque novel, Don Quixote, Wilhelm Meister
+
+V:
+  novelize
+
+Adj:
+  novelistic
+
+F:
+  German: Roman, Bildungsroman
+
+Phr:
+  die moderne bürgerliche Epopöe [Ger.] [Hegel, Aesthetics]
+
+# ---- Hegel ----
+Def: The novel, which Knox calls romance, is the modern popular epic: it has again the wealth of interests, characters and events and the broad background of a world, but lacks the primitive poetic situation of epic proper, presupposing a prosaically ordered world in which it wins back poetry's right. Its typical collision is between the poetry of the heart and the opposing prose of circumstances.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › Particular Characteristics of Epic Proper › The Epic as a Fully Unified Whole
+  Berlin Writings
+    Werke 11, S. 548
+  The Philosophy of History
+    Werke 12, S. 158
+Citations:
+  But it is quite different with romance, the modern popular epic.
+    — Aesthetics, Particular Characteristics of Epic Proper › The Epic as a Fully Unified Whole (tr. Knox)
+    DE: Ganz anders verhält es sich dagegen mit dem Roman, der modernen bürgerlichen Epopöe.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 392
+  Consequently one of the commonest, and, for romance, most appropriate, collisions is the conflict between the poetry of the heart and the opposing prose of circumstances and the accidents of external situations
+    — Aesthetics, Particular Characteristics of Epic Proper › The Epic as a Fully Unified Whole (tr. Knox)
+    DE: Eine der gewöhnlichsten und für den Roman passendsten Kollisionen ist deshalb der Konflikt zwischen der Poesie des Herzens und der entgegenstehenden Prosa der Verhältnisse sowie dem Zufalle äußerer Umstände: ein Zwiespalt …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 393
+  Roman vertritt bei uns die Stelle der Dramen - weil [der Mensch heute den] Zwiespalt der Charaktere in sich selbst abmachen muß. - Die Versöhnung mit sich; - [man ist] fertiger in seiner Art, - Untergang - Charakter kann ebenso als Fertigkeit, Versöhnung, wie als Untergang gefaßt werden.
+    — Berliner Schriften, Werke 11, S. 548
+  In the other spheres of our present national and social life there is opened up in the domain of epic an unlimited field for romances, tales, and novels; yet I am unable here to pursue any further, even in the most general outline, the vast history of their development from their origin up to the present day.
+    — Aesthetics (tr. Knox)
+    DE: Für die sonstigen Kreise des gegenwärtigen nationalen und sozialen Lebens endlich hat sich im Felde der epischen Poesie ein unbeschränkter Raum für den Roman, die Erzählung und Novelle aufgetan, deren breite Entwicklungsgeschichte von ihrem Ursprünge ab bis in unsere Gegenwart hinein ich hier jedoch selbst in den allgemeinsten Umrissen nicht weiter zu verfolgen imstande bin.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 415
+  Man kann dies besonders aus dem von Abel Remusat übersetzten Romane Ju-kiao-li, die beiden Cousinen, ersehen; es wird hier ein junger Mensch vorgeführt, der seine Studien absolviert hat und sich nun anstrengt, um zu hohen "wurden zu gelangen.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 158

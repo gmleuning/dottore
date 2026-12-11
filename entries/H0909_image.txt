@@ -1,0 +1,40 @@
+# 909 Image
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › a. Symbolic Art › iii. Conscious Symbolism of the Comparative Art-Form › 2. Comparisons Starting from the Meaning › c. Metaphor, Image, Simile
+G: Das Bild
+Gloss: A fuller picture drawn from another sphere and set out for itself to show the meaning.
+HGloss: Das Bild: a developed metaphor, in which a whole situation from another sphere is portrayed to express a meaning that is not itself named.
+
+N:
+  image &c H0835
+  imagery
+  parallel, type
+  picture, emblem, poetic image, word-picture, extended metaphor
+
+V:
+  image
+
+Adj:
+  imagistic
+
+# ---- Hegel ----
+Def: An image stands between metaphor and simile, a metaphor extended in which the meaning is not separately set against the object compared. It joins two independent situations so that one supplies the meaning made intelligible by the picture of the other, as Goethe's poem on Mahomet portrays the prophet's rise through a spring swelling into a mighty river, only the title showing the meaning.
+Texts:
+  Aesthetics
+    The Symbolic Form of Art › Conscious Symbolism of the Comparative Art-Form › Comparisons which Start from the Meaning › Metaphor, Image, Simile › Image
+  The Philosophy of Mind
+    §455
+  The Encyclopaedia Logic
+    §3
+Citations:
+  For it has such a close affinity with metaphor that it is strictly only a metaphor in extenso which therefore now acquires in turn a great resemblance to simile, but with this difference, namely that, in the image as such, the meaning is not explicitly separated out and contrasted with the concrete external object expressly compared with it.
+    — Aesthetics, Metaphor, Image, Simile › Image (tr. Knox)
+    DE: Denn es hat mit der Metapher so genaue Verwandtschaft, daß es eigentlich nur eine ausführliche Metapher ist - welche dadurch nun auch wieder mit der Vergleichung große Ähnlichkeit erhält, jedoch mit dem Unterschiede, daß beim Bildlichen als solchem die Bedeutung nicht für sich selbst heraus- und der mit ihr ausdrücklich verglichenen konkreten Äußerlichkeit gegenübergestellt ist.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 523
+  An image occurs especially when two phenomena or situations (more or less independent when taken by themselves) are unified, so that one situation affords the meaning which is to be made intelligible by the image of the other.
+    — Aesthetics, Metaphor, Image, Simile › Image (tr. Knox)
+    DE: Das Bild findet besonders statt, wenn zwei für sich genommen mehr selbständige Erscheinungen oder Zustände in eins gesetzt werden, so daß der eine Zustand die Bedeutung abgibt, welche durch das Bild des anderen faßbar gemacht wird.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 523
+  The universal representation does not unite with the image to form a neutral, so to speak, chemical product.
+    — Encyclopedia §455, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Diese Einheit, die Verbildlichung des Allgemeinen und die Verallgemeinerung des Bildes kommt näher dadurch zustande, daß die allgemeine Vorstellung sich nicht zu einem neutralen, sozusagen chemischen Produkte mit dem Bilde vereinigt, sondern sich als die substantielle Macht über das Bild betätigt und bewährt, dasselbe als ein Akzidenteiles sich unterwirft, sich zu dessen Seele macht, in ihm für sich wird, sich erinnert, sich selber manifestiert.
+    — Enzyklopädie III: Die Philosophie des Geistes, §455 Zusatz, Werke 10, S. 267

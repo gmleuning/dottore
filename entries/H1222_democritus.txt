@@ -1,0 +1,35 @@
+# 1222 Democritus
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle › 1. Presocratics
+G: Demokrit
+Gloss: The philosopher of Abdera who carried atomism into an account of the senses and of the cheerful life.
+HGloss: Democritus, who carries on the atomism of Leucippus, telling what is by convention, sweet and bitter, from what truly is, atoms and void.
+
+N:
+  Democritus
+  the atom
+  Democritus of Abdera, the laughing philosopher, cheerfulness, convention and reality
+
+Adj:
+  Democritean
+
+Phr:
+  by convention sweet, by convention bitter, in reality atoms and void [Democritus]
+
+# ---- Hegel ----
+Def: Democritus, the friend and pupil of Leucippus, is said to have elaborated his teacher's doctrine, though what belongs historically to him cannot be decided. Atomism takes the full and the empty, atom and void, as the principles of all things, what is true and has being in and for itself. As a whole the doctrine remains quite undeveloped.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › Leucippus and Democritus
+Citations:
+  Democritus is said to have elaborated the teaching of Leucippus further, although it is not possible to decide what historically belongs to him in particular.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Leucippus and Democritus (tr. Brown)
+    DE: … er vervollkommnete das, was jener angefangen; aber was ihm hierin eigentümlich angehört, ist schwerer zu unterscheiden, geschichtlich nicht nachzuweisen.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 353 (Parallelstelle)
+  The principle is therefore that the atom and the void are what is true
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Leucippus and Democritus (tr. Brown)
+    DE: Das Prinzip ist also, daß das Atome und das Leere das Wahre …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 356
+  Das Wesen Epikurs, die Wahrheit der Dinge, ist nämlich, wie bei Leukipp und Demokrit, die Atome und das Leere.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 309
+  So viel sehen wir, daß Demokrit den Unterschied der Momente des Ansich- und des Für-Anderes-Seins bestimmter ausgesprochen hat.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 368

@@ -1,0 +1,66 @@
+# 928 Romantic Art
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art
+G: Die romantische Kunstform
+Gloss: Art in which the mind withdraws into its own inwardness, beyond what any outward form can hold.
+HGloss: Art in which spirit withdraws into its own inwardness and the outward shape becomes inadequate: romantic art.
+
+N:
+  romantic art; romanticism, Christian art, inwardness, subjectivity, spiritual depth, the infinite within, longing, the medieval and modern, the soul's inner life
+  aspiration
+  the romantic form of art, the art of inwardness, subjective inwardness, absolute inwardness, the infinite subjectivity, spiritual beauty, the beauty of soul, the art of the heart
+
+V:
+  interiorize, spiritualize, yearn, transcend
+  turn inward, withdraw, internalize, overflow
+
+Adj:
+  romantic, inward, spiritual, Christian, yearning, subjective, soulful
+  intrinsic, inherent
+  mental
+  infinite, medieval
+
+Adv:
+  romantically, inwardly
+  spiritually, beyond form
+
+F:
+  German: Romantik, Innerlichkeit, Sehnsucht, romantisch
+  French: romantique
+
+Phr:
+  [der Geist geht] zur Versöhnung seiner in sich selber zurück [Ger.] [Hegel, Aesthetics, on romantic art]
+  the inward life
+  heart's longing
+
+# ---- Hegel ----
+Def: Romantic art arises because there is something higher than the beautiful appearance of spirit in sensuous shape: spirit is pushed back from reconciliation in the body to reconciliation within itself. The ideal's solid totality falls apart into subjective being and external appearance, so that spirit may reach deeper reconciliation in its own inwardness, where outward shape is no longer adequate, though classical art attained the height of beauty.
+Texts:
+  Aesthetics
+    The Romantic Form of Art
+Citations:
+  Therefore classical art became a conceptually adequate representation of the Ideal, the consummation of the realm of beauty. Nothing can be or become more beautiful.
+    — Aesthetics, The Romantic Form of Art (tr. Knox)
+    DE: Dadurch ward die klassische Kunst die begriffsgemäße Darstellung des Ideals, die Vollendung des Reichs der Schönheit. Schöneres kann nicht sein und werden.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 128
+  Yet there is something higher than the beautiful appearance of spirit in its immediate sensuous shape, even if this shape be created by spirit as adequate to itself. For this unification, which is achieved in the medium of externality and therefore makes sensuous reality into an appropriate existence [of spirit], nevertheless is once more opposed to the true essence of spirit, with the result that spirit is pushed back into itself out of its reconciliation in the corporeal into a reconciliation of itself within itself.
+    — Aesthetics, The Romantic Form of Art (tr. Knox)
+    DE: Dennoch gibt es Höheres als die schöne Erscheinung des Geistes in seiner unmittelbaren, wenn auch vom Geist als ihm adäquat erschaffenen sinnlichen Gestalt. Denn diese Einigung, die sich im Elemente des Äußeren vollbringt und dadurch die sinnliche Realität zum angemessenen Dasein macht, widerstrebt ebensosehr wieder dem wahren Begriff des Geistes und drängt ihn aus seiner Versöhnung im Leiblichen auf sich selbst, zur Versöhnung seiner in sich selber zurück.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 128–129
+  Umgekehrt gibt die romantische Kunstform, in welcher das Innere sich als in sich zurückgezogen nur dem Gemüte offenbart, der besonderen äußeren Realität einen gleichfalls weiteren Spielraum selbständiger Entfaltung, so daß auch hier der Zusammenhang und die Einheit aller Teile zwar vorhanden sein muß, doch so klar und fest nicht kann ausgebildet werden als in den Produkten der klassischen Kunstform.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 256
+  This we take to be the general character of the symbolic, classical, and romantic forms of art, as the three relations of the Idea to its shape in the sphere of art.
+    — Aesthetics (tr. Knox)
+    DE: Dies wäre im allgemeinen der Charakter der symbolischen, klassischen und romantischen Kunstform als der drei Verhältnisse der Idee zu ihrer Gestalt im Gebiete der Kunst.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 111
+  For romantic art, as we saw in Part II, is essentially concerned with the inner life that has withdrawn into itself out of the external world, with spiritual self-related subjective life; this does appear outwardly but it leaves this external manifestation alone in its own particular character without forcing its fusion with the inner and spiritual life, as the ideal of sculpture requires.
+    — Aesthetics (tr. Knox)
+    DE: Denn das Romantische, wie wir im zweiten Teile sahen, hat es wesentlich mit dem aus der Äußerlichkeit in sich gegangenen Inneren, mit der geistigen, auf sich bezogenen Subjektivität zu tun, welche zwar im Äußeren erscheint, dies Äußere aber sich für sich seiner Partikularität nach ergehen läßt, ohne es zu einer Verschmelzung mit dem Inneren und Geistigen zu nötigen, wie das Ideal der Skulptur es fordert.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 460
+  In romantic art, reconciliation with the Absolute is an act of the inner life, an act which does appear externally but does not have the external itself in its real shape for its essential content and aim.
+    — Aesthetics (tr. Knox)
+    DE: Die Versöhnung mit dem Absoluten ist im Romantischen ein Akt des Inneren, welcher zwar im Äußeren erscheint, aber das Äußere selbst in seiner realen Gestalt nicht zum wesentlichen Inhalt und Zweck hat.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 145
+  For romantic art the lyric is as it were the elementary fundamental characteristic, a note which epic and drama strike too and which wafts even round works of visual art as a universal fragrance of soul, because here spirit and heart strive to speak, through every one of their productions, to the spirit and the heart.
+    — Aesthetics (tr. Knox)
+    DE: Das Lyrische ist für die romantische Kunst gleichsam der elementarische Grundzug, ein Ton, den auch Epopöe und Drama anschlagen und der selbst die Werke der bildenden Kunst als ein allgemeiner Duft des Gemüts umhaucht, da hier Geist und Gemüt durch jedes ihrer Gebilde zum Geist und Gemüte sprechen wollen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 142

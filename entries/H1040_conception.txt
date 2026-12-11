@@ -1,0 +1,50 @@
+# 1040 Conception
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting › 2. Particular Characteristics of Painting › c. The Painter's Craft
+G: Auffassung
+Gloss: The painter's grasp of the subject.
+HGloss: The painter's grasp of the subject as one situation, a single moment that holds the whole.
+
+N:
+  conception; idea, design, invention, the first idea, sketch, vision
+  apprehension, grasp, view, treatment, the way of seeing, the painter's vision, imagination, motif, the cartoon, the draft, the study
+  inventio
+
+V:
+  conceive, design, envisage, sketch
+  apprehend, imagine, invent, envision, picture, project, draft, outline
+
+Adj:
+  conceptual, inventive, original
+  imaginative, visionary, envisaged, designed, ideal
+
+Adv:
+  in conception
+  in idea, in design, imaginatively, originally, in the mind's eye
+
+F:
+  Italian: concetto, disegno
+  French: dessein, dessin [design as intention and as drawing]
+  German: Zeichnung
+  Latin: designo
+
+Phr:
+  disegno interno [It.] [inner design]
+  the pregnant moment
+  one situation that holds the whole
+
+# ---- Hegel ----
+Def: Conception, the painter's grasp of a subject, starts close to sculpture and architecture in isolated figures at rest and advances to specific situations. Since painting cannot show a succession of changes and can seize only one moment, that moment must show the whole situation in its bloom, concentrating what preceded and what follows, as in the moment of victory in a battle.
+Texts:
+  Aesthetics
+    Painting › Particular Characteristics of Painting › Conception, Composition, and Characterization
+  The Encyclopaedia Logic
+    §81
+Citations:
+  From this there follows the quite simple reflection that in this one moment the whole of the situation or action must be portrayed in its bloom, and that therefore painting must look for the instant in which what preceded and what followed is concentrated in one point.
+    — Aesthetics, Particular Characteristics of Painting › Conception, Composition, and Characterization (tr. Knox)
+    DE: Hieraus folgt die ganz einfache Reflexion, daß durch diesen einen Moment das Ganze der Situation oder Handlung, die Blüte derselben, dargestellt und deshalb der Augenblick aufgesucht werden muß, in welchem das Vorhergehende und Nachfolgende in einen Punkt zusammengedrängt ist.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 87
+  For example, in the case of a battle this would be the moment of victory: the fighting is still visible, but at the same time the outcome is already certain.
+    — Aesthetics, Particular Characteristics of Painting › Conception, Composition, and Characterization (tr. Knox)
+    DE: Bei einer Schlacht z. B. würde dies der Moment des Sieges sein: das Gefecht ist noch sichtbar, zugleich aber die Entscheidung bereits gewiß.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 87

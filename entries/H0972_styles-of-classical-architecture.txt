@@ -1,0 +1,39 @@
+# 972 Styles of Classical Architecture
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture
+G: Stilarten der klassischen Architektur
+Gloss: The orders and manners of classical building.
+HGloss: The orders and manners of classical building, Greek and Roman.
+
+N:
+  styles of classical architecture; the classical orders, Doric, Ionic, Corinthian, Tuscan, Composite, the arch and vault
+  the orders, the columnar orders, Doric Ionic and Corinthian, manner, mode, style, canon
+  intercolumniation
+
+V:
+  classify, order
+  distinguish, proportion
+
+Adj:
+  classical, ordered, stylistic
+  columnar, canonical
+
+Adv:
+  in the classical orders
+  by order, stylistically, in each order
+
+Phr:
+  the five orders
+  a canon of proportion
+
+# ---- Hegel ----
+Def: The styles of classical architecture differ most strikingly in their columns: the Greek Doric, Ionic and Corinthian orders, than which nothing more beautiful or fitting was found, the Tuscan belonging to simple timber work and the so-called Roman being only richer Corinthian. Rome added the arch and vault and a general character of its own.
+Texts:
+  Aesthetics
+    Architecture › Classical Architecture › The Different Styles in Classical Architecture
+Citations:
+  Primarily noticeable in this connection are those architectural styles whose difference comes out in the most striking way in the columns.
+    — Aesthetics, Classical Architecture › The Different Styles in Classical Architecture (tr. Knox)
+  The most familiar Orders are the Doric, Ionian, and Corinthian. Neither earlier nor later was anything discovered more architecturally beautiful or appropriate to its purpose.
+    — Aesthetics, Classical Architecture › The Different Styles in Classical Architecture (tr. Knox)
+    DE: Die bekanntesten Säulenordnungen sind die dorische, ionische und korinthische, über deren architektonische Schönheit und Zweckmäßigkeit hinaus früher und später nichts mehr erfunden ist.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 321

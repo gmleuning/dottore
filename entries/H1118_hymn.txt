@@ -1,0 +1,40 @@
+# 1118 Hymn
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › b. Lyric Poetry › ii. Particular Aspects of Lyric › xxx. Kinds of Lyric Proper › a. Religious Lyric
+G: Hymnus
+Gloss: The song of praise to God or the gods.
+HGloss: The hymn, in which the self, raised to the divine, sings its praise with self-forgetting objectivity.
+
+N:
+  hymn; hymnody, song of praise, the Homeric hymns
+  paean, anthem, canticle
+
+V:
+  hymn, praise
+
+Adj:
+  hymnic, hymnal, paeanic
+
+# ---- Hegel ----
+Def: The hymn is the religious lyric in which the poet concentrates the sphere of the divine into one objective picture and, having completed it in inner contemplation, sets it before others to praise the power and glory of the god celebrated. The Homeric Hymns give situations and stories of the god, mostly mythological and illustrated solidly as in epic.
+Texts:
+  Aesthetics
+    Poetry › Lyric Poetry › Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper
+  The Phenomenology of Spirit
+    ¶710
+Citations:
+  The poet who rises above the restrictedness of his own inner and outer circumstances and situations and the ideas connected with these, and takes as his subject-matter what appears to him and his nation to be absolute and divine, may (i) concentrate the sphere of the divine into one objective picture, and then this picture, sketched and completed for his inner contemplation, he may place before others to the praise of the power and glory of the god so celebrated.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: … act) Der Dichter, der sich über die Beschränktheit seiner eigenen inneren und äußeren Zustände, Situationen und der damit verknüpften Vorstellungen erhebt und sich dafür dasjenige zum Gegenstande macht, was ihm und seiner Nation als absolut und göttlich erscheint, kann sich das Göttliche erstens zu einem objektiven Bilde abrunden und das für die innere Anschauung entworfene und ausgeführte Bild zum Preise der Macht und Herrlichkeit des besungenen Gottes für andere hinstellen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 451
+  These stories are principally mythological, not treated merely symbolically at all, but given solid illustration, as in epic.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: Sie enthalten vornehmlich mythologische, nicht etwa nur symbolisch aufgefaßte, sondern in episch gediegener Anschaulichkeit ausgestaltete Situationen und Geschichten des Gottes …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 451
+  As thus being at one with itself within its essence, it is pure thinking, or it is the devotion whose inwardness at the same time has existence in the hymn.
+    — The Phenomenology of Spirit ¶710 (tr. Pinkard)
+    DE: Es ist, so in seinem Wesen bei sich selbst seiend, reines Denken oder die Andacht, deren Innerlichkeit in der Hymne zugleich Dasein hat.
+    — Phänomenologie des Geistes, Werke 3, S. 518
+  The hymn contains within itself the singular individuality of self-consciousness, and, in being heard, this singular individuality is there at the same time as universal singular individuality.
+    — The Phenomenology of Spirit ¶710 (tr. Pinkard)
+    DE: Sie behält die Einzelheit des Selbstbewußtseins in ihr, und vernommen ist diese Einzelheit zugleich als allgemeine da; die Andacht, in allen angezündet, ist der geistige Strom, der, in der Vielfachheit des Selbstbewußtseins, seiner als eines gleichen Tuns aller und als einfaches Sein bewußt ist; der Geist hat als dieses allgemeine Selbstbewußtsein aller seine reine Innerlichkeit ebensowohl als das Sein für Andere und das Fürsichsein der Einzelnen in einer Einheit.
+    — Phänomenologie des Geistes, Werke 3, S. 518

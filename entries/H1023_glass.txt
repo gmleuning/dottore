@@ -1,0 +1,34 @@
+# 1023 Glass
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 2. Materials for Sculpture › c. Precious Stones and Glass
+G: Glas
+Gloss: Glass shaped and cut, and glass pastes copying engraved gems.
+HGloss: Glas, the pastes and cast glass that copy engraved stones and carry the glyptic art into a cheaper material.
+
+N:
+  glass
+  glass paste, glassware, the Portland vase
+  cameo glass, cast glass
+
+V:
+  blow
+
+Adj:
+  vitreous, glassy
+
+Adv:
+  in glass
+
+# ---- Hegel ----
+Def: Glass, in the form of pastes, is counted with gems and cameos among the materials in which Greek art repeated in miniature the whole range of sculpture, from the single god through every sort of grouping to cheerful and graceful conceits, in a perfection beyond price. Like the other small works it drew its subjects from myth and tradition.
+Texts:
+  Aesthetics
+    Sculpture › The Different Kinds of Portrayal and Material › Materials for Sculpture › Precious Stones and Glass
+Citations:
+  To these most important sorts of material we have to add, in conclusion, precious stones and glass.
+    — Aesthetics, Materials for Sculpture › Precious Stones and Glass (tr. Knox)
+    DE: Edelsteine und Glas Diesen vornehmlichsten Arten des Materials haben wir zum Schluß noch Edelsteine und Glas beizugesellen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 446
+  [B]ecause, although in the smallest compass, they repeat in supreme perfection the whole range of sculpture from the simple figure of a god, through the most varied kinds of grouping, to all possible conceits
+    — Aesthetics, Materials for Sculpture › Precious Stones and Glass (tr. Knox)
+    DE: … indem sie uns im kleinsten Maßstabe dennoch in höchster Vollendung den ganzen Umkreis der Skulptur von der einfachen Göttergestalt an durch die mannigfaltigsten Arten der Gruppierung hindurch bis zu allen möglichen Einfällen im Heiteren und Artigen hin wiederholen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 446

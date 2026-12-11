@@ -14,7 +14,7 @@ N:
   scholiast, commentator, annotator, metaphrast†, paraphrast†, glossarist†, prolocutor
   spokesman, speaker, mouthpiece
   dragoman, valet de place, cicerone, showman
-  messenger, envoy, emissary, legate, nuncio, internuncio†, ambassador &c H0796
+  messenger, envoy, emissary, legate, nuncio, internuncio†, ambassador &c H0797
   marshal, flag bearer, herald, crier, trumpeter, bellman, pursuivant, apparitor†
   courier, runner, dak, estafette†, Mercury, Iris, Ariel
   errand boy, chore boy, newsboy
@@ -27,7 +27,7 @@ N:
   dialogism†
   platform &c H0752, plank, audience
   see Answer 462
-  printing, block printing, type-printing, plate printing &c H1030 (engraving), the press, composition
+  printing, block printing, type-printing, plate printing &c H1031 (engraving), the press, composition
   print, letterpress, text, context, page, column
   typography, stereotype, electrotype, aprotype†, black letter, font, fount, pi, pie, brevier†, bourgeois, pica boldface, caps, catchword, composing-frame, composing room, composing rule, composing stand, composing stick, italics, justification, linotype, live matter, logotype, lower case, upper case, make-up, matrix, matter, monotype, 4-1/2 point, 5 point, 5-1/2 point, 6 point, 7 point, 8 point, press room, press work, reglet†, roman, running head, running title, scale, serif, shank, sheet work, shoulder, signature, slug, underlay, sublineation†
   folio, copy, impression, pull, proof, revise, author's proof, galley proof, press proof, press revise
@@ -42,7 +42,7 @@ N:
   library, bibliotheca
   press
   definitive work, treatise, comprehensive treatise
-  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1137, poet &c H1067, intelligencer
+  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1138, poet &c H1068, intelligencer
   bookseller, publisher, bibliopole†, bibliopolist†, librarian, bookstore, bookshop, bookseller's shop
   knowledge of books, bibliography, book learning
   compend, compendium, precis, epitome, analysis, pandect†, digest, sum and substance, brief, abridgment, summary, apercu, draft, minute, excerpt, synopsis, textbook, conspectus, outlines, syllabus, contents, heads, prospectus
@@ -75,8 +75,8 @@ V:
 
 Adj:
   linguistic, verbal, oral, spoken, written, scriptural, alphabetic, ideographic, phonetic
-  speaking, not written, unwritten, outspoken, eloquent, elocutionary, oratorical, rhetorical, declamatory, grandiloquent &c H1074, talkative, Ciceronian, nuncupative, Tullian, unbreathed†, untalked of†, unproclaimed†, altiloquent†, linguacious†, multiloquous†, largiloquent†
-  vocal, ejaculatory, distinct, stertorous, euphonious &c H1053
+  speaking, not written, unwritten, outspoken, eloquent, elocutionary, oratorical, rhetorical, declamatory, grandiloquent &c H1075, talkative, Ciceronian, nuncupative, Tullian, unbreathed†, untalked of†, unproclaimed†, altiloquent†, linguacious†, multiloquous†, largiloquent†
+  vocal, ejaculatory, distinct, stertorous, euphonious &c H1054
   in black and white, under one's hand
   lingual, dialectic, current, bilingual, diglot†, hexaglot†, polyglot, literary
   ungrammatical, incorrect, inaccurate, faulty, improper, incongruous, solecistic, solecistical†

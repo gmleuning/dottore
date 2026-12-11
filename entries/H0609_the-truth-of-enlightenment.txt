@@ -6,7 +6,7 @@ HGloss: The truth of the Enlightenment, the useful and an empty supreme being.
 
 N:
   the truth of enlightenment; utility, usefulness &c H0206, the useful, utilitarianism &c H0728, instrumental reason, deism, the supreme being, pure matter, materialism, the empty beyond
-  efficacy, efficiency, adequacy, service, stead, help &c H0788, applicability, subservience &c H0206, function &c H0760, value, worth &c H0728, money's worth, productiveness &c H0304, utilization &c H0686, step in the right direction, ableness†, enablement
+  efficacy, efficiency, adequacy, service, stead, help &c H0789, applicability, subservience &c H0206, function &c H0760, value, worth &c H0728, money's worth, productiveness &c H0304, utilization &c H0686, step in the right direction, ableness†, enablement
   atheism, hylotheism†, positivism, nihilism
   atheist, skeptic, unbeliever, deist, infidel, freethinker, rationalist, giaour, somatist†, theophobist†
   natural philosophy, physical science
@@ -22,7 +22,7 @@ V:
 
 Adj:
   useful &c H0206, utilitarian, instrumental, practical, deistic, materialist
-  of use, serviceable, proficuous†, good for, subservient &c H0206, conducive &c H0403, subsidiary &c H0788
+  of use, serviceable, proficuous†, good for, subservient &c H0206, conducive &c H0403, subsidiary &c H0789
   philanthropic, humanitarian
 
 Adv:

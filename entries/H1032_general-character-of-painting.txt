@@ -1,0 +1,50 @@
+# 1032 General Character of Painting
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › i. Painting
+G: Allgemeiner Charakter der Malerei
+Gloss: The general nature of painting.
+HGloss: The general character of painting, the reduction of three dimensions to the surface, the inner made visible.
+
+N:
+  general character of painting; the plane surface, two dimensions, illusion of depth, inner life made visible, the reflected world
+  the nature of painting, the painterly, pictorial character, semblance, appearance, visibility, inwardness, subjectivity, reduction to the plane, the art of seeming
+  planarity
+
+V:
+  flatten, project, illude
+  appear, seem, show, picture, depict
+
+Adj:
+  planar, two-dimensional, illusionistic
+  painterly, pictorial, visible, apparent, inward, subjective
+
+Adv:
+  on the flat
+  pictorially, in appearance, to the eye, in general
+
+Phr:
+  a window onto the world [Alberti]
+  depth on a flat surface
+  the window on the world
+
+# ---- Hegel ----
+Def: The general character of painting rests on its essential principle, the subjectivity of mind that embraces heaven and earth in feeling, idea and action, which places its centre in romantic and Christian art. The question is which content by its nature matches painting's means. Antiquity painted well but could not bring painting to the development it reached in the Christian Middle Ages and after.
+Texts:
+  Aesthetics
+    Painting › General Character of Painting
+Citations:
+  I have specified as the essential principle of painting the subjectivity of mind which in the life of its feelings, ideas, and actions embraces the whole of heaven and earth and is present in a variety of situations and external modes of appearance in the body
+    — Aesthetics, Painting › General Character of Painting (tr. Knox)
+    DE: Wenn ich als das wesentliche Prinzip der Malerei die innere Subjektivität in ihrer Himmel und Erde umfassenden Lebendigkeit der Empfindung, Vorstellung und Handlung, in der Mannigfaltigkeit der Situationen und äußeren Erscheinungsweisen im Leiblichen angegeben und den Mittelpunkt der Malerei dadurch in die romantische …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 17
+  If, this granted, we ask for a reason why painting has been brought to its own proper height through the content of romantic art alone, the answer is that the spiritual depth of feeling, the bliss and grief of the heart is precisely this deeper content which demands spiritual animation and which has paved the way to the higher artistic perfection of painting and made that necessary.
+    — Aesthetics, Painting › General Character of Painting (tr. Knox)
+    DE: Fragen wir in dieser Rücksicht, weshalb die Malerei erst durch den Inhalt der romantischen Kunstform zu ihrer eigentümlichen Höhe emporgebracht sei, so ist eben die Innigkeit der Empfindung, die Seligkeit und der Schmerz des Gemüts dieser tiefere, eine geistige Beseelung fordernde Gehalt, welcher der höheren malerischen Kunstvollkommenheit den "Weg gebahnt und dieselbe notwendig gemacht hat.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 19
+  In painting, colours and their juxtaposition, regarded as colours simply, are likewise meaningless in themselves and are a sensuous medium wholly independent in face of the spirit; but colour as such does not make a painting, since a figure and its expression must be …
+    — Aesthetics (tr. Knox)
+    DE: In der Malerei ist zwar die Farbe und deren Zusammenstellung, als bloße Farbe genommen, gleichfalls für sich bedeutungslos und ein gegen das Geistige selbständiges sinnliches Element; aber Farbe als solche macht auch noch keine Malerei, sondern Gestalt und deren Ausdruck müssen hinzukommen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 143
+  This backwardness of painting in comparison with sculpture in antiquity is quite naturally to be expected, because the in most heart of the Greek outlook corresponds, more than is the case with any other art, precisely with the principle of what sculpture, and sculpture alone, can achieve.
+    — Aesthetics (tr. Knox)
+    DE: Dies Zurückbleiben der Malerei hinter der Skulptur ist bei den Alten an und für sich zu präsumieren, weil der eigentlichste Kern der griechischen Anschauung mehr als mit jeder anderen Kunst gerade mit dem Prinzip dessen zusammenstimmt, was die Skulptur irgend zu leisten imstande ist.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 18

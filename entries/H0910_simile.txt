@@ -1,0 +1,49 @@
+# 910 Simile
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › a. Symbolic Art › iii. Conscious Symbolism of the Comparative Art-Form › 2. Comparisons Starting from the Meaning › c. Metaphor, Image, Simile
+G: Das Gleichnis
+Gloss: A comparison stated openly with "like" or "as", setting the image beside the meaning.
+HGloss: Das Gleichnis: image and meaning both expressly set out side by side, the poet lingering on the likeness, as in Homer's similes.
+
+N:
+  simile
+  comparison, likeness, similitude, analogy
+  the epic simile, Homeric simile
+
+V:
+  liken, compare
+
+Adj:
+  analogical, similitive
+
+Adv:
+  by way of likeness
+
+Phr:
+  my love is like a red, red rose [Burns]
+
+# ---- Hegel ----
+Def: Simile sets image and meaning entirely apart, each presented by itself and then related through the likeness of their content. It may seem idle repetition and wearisome superfluity, since the meaning is already explicit. Its proper purpose lies in the poet's imagination, which, however clear about the subject, is driven to give it a concrete shape and so displays its own boldness.
+Texts:
+  Aesthetics
+    The Symbolic Form of Art › Conscious Symbolism of the Comparative Art-Form › Comparisons which Start from the Meaning › Metaphor, Image, Simile › Simile
+  Lectures on the History of Philosophy
+    Werke 19, S. 208
+Citations:
+  In simile, on the contrary, both sides, image and meaning, are completely severed
+    — Aesthetics, Metaphor, Image, Simile › Simile (tr. Knox)
+    DE: Im Gleichnis dagegen sind beide Seiten, Bild und Bedeutung - …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 526
+  However clearly he makes himself aware of the subject-matter which he intends to express, however far he has brought this subject home to his mind in its more abstract universality and has expressed it [to himself] in this universality, still he finds himself equally driven to seek a concrete shape for the subject and to make perceptible to himself in a sensuous appearance the meaning already before his mind.
+    — Aesthetics, Metaphor, Image, Simile › Simile (tr. Knox)
+    DE: … daß die subjektive Phantasie des Dichters, wie sehr sie sich auch den Inhalt, den sie aussprechen will, für sich seiner abstrakteren Allgemeinheit nach zum Bewußtsein gebracht hat und ihn in dieser Allgemeinheit ausdrückt, sich dennoch gleichmäßig gedrungen findet, eine konkrete Gestalt dafür aufzusuchen und sich das seiner Bedeutung nach Vorgestellte auch in sinnlicher Erscheinung anschaubar zu machen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 527
+  Many accusations based on this simile have been raised against Aristotle, namely, that the soul is a tabula rasa, that he says the soul is something completely empty and external things only make an imprint, and so forth.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: … alles werde nur in die Seele eingedrückt; sie ist eine tabula rasa, sie ist leer, die äußerlichen Dinge machen nur einen Eindruck, wie die Materie des Siegelringes auf die Materie des Wachses wirkt. Und dann sagt man: dies ist Aristotelische Philosophie.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 208
+  Yet the difference lies in this, that whatever the image presents exclusively in the form of an image (even in its abstraction as a meaning which therefore appears alongside its image and is compared with it) can acquire for itself in the simile an independent mode of expression.
+    — Aesthetics (tr. Knox)
+    DE: Der Unterschied liegt jedoch darin, daß im Gleichnis alles dasjenige, was das Bild ausschließlich in bildlicher Form darstellt, auch in seiner Abstraktion als Bedeutung, welche dadurch neben ihr Bild tritt und mit demselben verglichen wird, für sich eine selbständige Ausdrucksweise erhalten kann.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 526
+  In the simile, that is to say, there must float before our minds both, first, the general idea and then its concrete image.
+    — Aesthetics (tr. Knox)

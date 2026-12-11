@@ -1,0 +1,35 @@
+# 1079 Natural Syllables
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › i. Rhythmic Verse › 1. Tempo
+G: Natürliche Länge und Kürze der Silben
+Gloss: The natural length and shortness of syllables, by vowel or by position.
+HGloss: The natural length and brevity of syllables, given by the sounds themselves or by position, on which ancient rhythm rests.
+
+N:
+  natural syllables; long syllable, short syllable, natural length, vowel length, length by position, quantity by nature, quantity by position, breve, macron
+  syllable-length, longs and shorts† [Slang], mora
+
+V:
+  lengthen, shorten
+
+Adj:
+  syllabic
+
+Phr:
+  long and short
+
+# ---- Hegel ----
+Def: Natural syllables have their length and shortness grounded in the speech sounds themselves, vowels and consonants. Diphthongs and long vowels are long by nature, and in ancient languages position, two or more consonants between vowels, lengthens a short syllable through the longer time needed to articulate it; modern languages use other criteria.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhythmic Versification
+Citations:
+  The basis of their simple difference is provided by the speech-sounds themselves, by the letters to be pronounced, i.e. by consonants and vowels.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: … zu deren einfachem Unterschiede die Sprachlaute selbst, die auszusprechenden Buchstaben, Konsonanten und Vokale, die Elemente abgeben.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 292
+  [I]n order to get over the consonants the tongue requires a longer time for articulation, and a delay is produced which, despite the shortness of the vowel preceding the consonants, makes the syllable rhythmically long even if it is not naturally so.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: … so bilden diese offenbar für das Sprechen einen schwierigeren Übergang; das Organ braucht, um über die Konsonanten wegzukommen, zur Artikulation eine längere Zeit und bringt ein Verweilen hervor, das nun, dem kurzen Vokale zum Trotz, die Silbe, wenn auch nicht gedehnt …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 293
+  Dasselbe gilt für die langen und kurzen Silben; auch sie müssen im allgemeinen mit der Zeitdauer der Töne so zusammenstimmen, daß längere Silben auf längere Noten, kürzere auf kürzere fallen, wenn auch diese Übereinstimmung nicht bis zur letzten Genauigkeit durchzuführen ist, indem der Musik häufig ein größerer Spielraum für die Dauer der Längen sowie für die reichhaltigere Zerteilung derselben darf gestattet werden.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 167
