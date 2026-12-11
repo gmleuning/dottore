@@ -26,15 +26,23 @@ Phr:
   keep pace with
 
 # ---- Hegel ----
-Def: In the relation of the two sides as qualities, the external quantum that was merely specified is shown to be the quantum of a something with its own quality, so that both sides are qualitative existences for themselves, each with its specific magnitude. Their relation is determined by an exponent of measure, and the quantities are so interwoven that the qualities are determined only through them, as indivisible. Measure is here the immanent quantitative relation of two qualities to each other, as of space and time in the motion of bodies.
+Def: In the relation of the two sides as qualities, the external quantum that was merely specified is shown to be the quantum of a something with its own quality, so that both sides are qualitative existences for themselves, each with its specific magnitude. Their relation is determined by an exponent of measure, and the quantities are so interwoven that the qualities are determined only through them, as indivisible. Measure is here the immanent quantitative relation of two qualities to each other, what Hegel says can be called the realized measure. One quality counts as the extensive side, the other as the intensive. Hegel's examples are the forms of motion: velocity, a direct ratio of space traversed to time elapsed; the fall of bodies, where time is the root and space the square; and the absolutely free motion of the heavens, where the period is the square and the distance the cube.
 Texts:
   The Science of Logic
     The Doctrine of Being › Measure › Specific quantity › Specifying measure › Relation of the two sides as qualities
 Citations:
   The two sides thus stand to each other in a qualitative respect, each a qualitative existence for itself
     — The Science of Logic, Specifying measure › Relation of the two sides as qualities (tr. di Giovanni)
-    DE: … jede der Qualitäten verhält in der anderen sich zu sich selbst und ist in jeder der beiden Seiten nur in einem verschiedenen Quantum.
-    — Wissenschaft der Logik I, Werke 5, S. 448
+    DE: … so sind beide Seiten qualitativ gegeneinander und jede für sich ein solches Dasein …
+    — Wissenschaft der Logik I, Werke 5, S. 402
+  This differentiation of quantum into the diverse qualities – the different bodies – yields a further form of measure, one in which the two sides relate to each other as qualitatively determined quanta, and this can be called the realized measure.
+    — The Science of Logic, Specifying measure › Relation of the two sides as qualities (tr. di Giovanni)
+    DE: Diese Unterschiedenheit des Quantums in den verschiedenen Qualitäten - den verschiedenen Körpern - gibt eine weitere, diejenige Form des Maßes, in welcher beide Seiten als qualitativ bestimmte Quanta sich zueinander verhalten, was das realisierte Maß genannt werden kann.
+    — Wissenschaft der Logik I, Werke 5, S. 403
+  But the more important ratio, the one essential to the point at issue here, is the one that holds in free motion – in the first instance in the still conditioned motion of a falling body, where the quantitative values of time and space are reciprocally determined as root and square respectively; and then in the absolutely free motion of the celestial bodies, where the period of revolution and the distance are reciprocally determined, the one as one power lower than the other, as square and cube respectively.
+    — The Science of Logic, Relation of the two sides as qualities, Remark (tr. di Giovanni)
+    DE: Wesentlich aber gehört hierher das wichtigere Verhältnis, daß in der freien Bewegung, zuerst der noch bedingten des Falls, Zeit- und Raumquantität, jene als Wurzel, diese als Quadrat, oder, in der absolutfreien Bewegung der Himmelskörper, die Umlaufszeit und die Entfernung, jene um eine Potenz tiefer als diese, jene als Quadrat, diese als Kubus, gegeneinander bestimmt seien.
+    — Wissenschaft der Logik I, Werke 5, S. 406
   Measure is thus the immanent quantitative relating of two qualities to each other.
     — The Science of Logic, Specifying measure › Relation of the two sides as qualities (tr. di Giovanni)
     DE: Das Maß ist so das immanente quantitative Verhalten zweier Qualitäten zueinander.
