@@ -39,10 +39,16 @@ def sentences(text):
     return parts
 
 def pages_of(path):
+    """Each line's page number, read from its own end where legible, else from its neighbours. The local median over
+    a window of lines (each neighbour's number minus its distance) outvotes a garbled or missing number; a single
+    offset for the whole volume would drift wherever the file skips or merges a page."""
     pages = [l.strip() for l in open(path, encoding='utf-8').read().split('\n') if l.strip()]
     nums = [pnum(p.split()[-1]) for p in pages]
-    off = statistics.median([n - i for i, n in enumerate(nums) if n is not None and n - i > -50] or [0])
-    return pages, [int(i + off) for i in range(len(pages))]
+    out = []
+    for i in range(len(pages)):
+        est = [nums[j] - (j - i) for j in range(max(0, i - 6), min(len(pages), i + 7)) if nums[j] is not None]
+        out.append(int(statistics.median(est)) if est else (out[-1] + 1 if out else 1))
+    return pages, out
 
 def strip_page(p):
     toks = p.split(' ')

@@ -37,7 +37,7 @@ Phr:
   the bare fact
 
 # ---- Hegel ----
-Def: Pure being is the beginning of the Logic: being without any further determination. It is immediacy with nothing indeterminate about it left over to be fixed, equal only to itself and not even unequal to anything else, with no difference inside it or outward. Any content would take away its purity. There is therefore nothing in it to intuit or to think; it is only empty intuiting or empty thinking itself. Precisely as this indeterminate immediacy, being is in fact nothing, neither more nor less.
+Def: Pure being is the beginning of the Logic: being without any further determination. It is immediacy with nothing indeterminate about it left over to be fixed, equal only to itself and not even unequal to anything else, with no difference inside it or outward. Any content would take away its purity. There is therefore nothing in it to intuit or to think; it is only empty intuiting or empty thinking itself. Even the words that name it are borrowed from what comes later: 'simple immediacy' is itself an expression of reflection, referring to the distinction from what is mediated, and its true expression is pure being. Precisely as this indeterminate immediacy, being is in fact nothing, neither more nor less.
 Texts:
   The Science of Logic
     The Doctrine of Being › Being › Being
@@ -55,8 +55,12 @@ Citations:
   What the principle of immediate knowing rightly insists on is not an indeterminate, empty immediacy, abstract being, or pure unity on its own account, but the unity of the Idea with being.
     — Encyclopedia §70 (tr. Geraets, Suchting and Harris)
     DE: Der Satz des unmittelbaren Wissens will mit Recht nicht die unbestimmte, leere Unmittelbarkeit, das abstrakte Sein oder reine Einheit für sich, sondern die Einheit der Idee mit dem Sein.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §70, Werke 8, S. 159
+    — Enzyklopädie I: Die Wissenschaft der Logik, §70, Werke 8, S. 160
   This pure being is the unity into which pure knowledge returns, or if this knowledge, as form, is itself still to be kept distinct from its unity, then pure being is also its content.
     — The Science of Logic (tr. di Giovanni)
     DE: Dies reine Sein ist die Einheit, in die das reine Wissen zurückgeht, oder wenn dieses selbst noch als Form von seiner Einheit unterschieden gehalten werden soll, so ist es auch der Inhalt desselben.
     — Wissenschaft der Logik I, Werke 5, S. 72
+  Simple immediacy is itself an expression of reflection; it refers to the distinction from what is mediated. The true expression of this simple immediacy is therefore pure being.
+    — The Science of Logic, With what must the science begin? (tr. di Giovanni)
+    DE: Die einfache Unmittelbarkeit ist selbst ein Reflexionsausdruck und bezieht sich auf den Unterschied von dem Vermittelten. In ihrem wahren Ausdrucke ist daher diese einfache Unmittelbarkeit das reine Sein.
+    — Wissenschaft der Logik I, Werke 5, S. 68

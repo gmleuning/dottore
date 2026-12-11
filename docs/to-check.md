@@ -49,3 +49,47 @@ This is the weakest block in the Phenomenology.
   - Keep the triads but relabel them as the Berlin lectures' articulation and merge 539 with 540.
   - In either case, decide first where Knowledge, Cognition and Truth belong. The Concept's Idea of Cognition
     (Logic) and Absolute Knowing are the obvious candidates.
+
+## Logic
+
+### 3. The Encyclopaedia's order is not preferred in the Logic of Essence
+
+The preference for the Encyclopaedia's articulation was made for the Philosophy of Spirit. It should
+not be carried over to the Logic without a check. The tree follows the Science of Logic there, and Henrich gives a
+reason to keep it so, at least for the Doctrine of Essence.
+
+- **The difference:** the Science of Logic opens Essence with Shine (*Schein*) and the three reflections: positing,
+  external and determining (entries 90–96). Only then come the determinations of reflection, beginning with
+  identity. The Encyclopaedia (§§112–115) starts straight from identity.
+- **Henrich ("Hegels Logik der Reflexion", *Hegel im Kontext*):** he answers McTaggart's proposal to begin Essence
+  with identity, as the Encyclopaedia does. The Encyclopaedia, he argues, is an outline and only the large Logic
+  argues the transition. Without the reflection chapter, the shift from the immediacy of being to immediacy as the
+  self-relation of negation is never made, and the determinations of reflection have nothing to come from.
+- **His caution about 1831:** he notes that the reflection vocabulary in Being-for-self (entries 34–35) was largely
+  added in the 1831 revision of the Doctrine of Being. Quotations there come from the revised text, so they read
+  Essence back into Being.
+- **Proposal:** keep the Science of Logic's order in the Logic. Leave this item open only in case the Encyclopaedia's
+  order is wanted for the Logic too.
+
+## Citations
+
+### 4. Werke page numbers that could not be settled
+
+`tools/cite/check_pages.py` checks the Werke page of every German quotation against the Werke text, and corrects
+it where the printed page numbers are legible. The first run corrected 1,394 pages. The cause was
+`prep_de.pages_of`, which gave each page as line index plus one median offset for the whole volume, so the numbers
+drifted wherever a volume's file skipped or merged a page. The checker leaves two groups alone:
+
+- **Garbled page numbers:** in each of these, the quotation sits on a stretch of garbled page numbers and the cited
+  page is more than two pages from the estimate. Check each against a printed Werke.
+  - 137, Werke 2, S. 29 (S. 25?)
+  - 768, Werke 14, S. 88 (S. 91?)
+  - 842 and 851, Werke 13, S. 11 (S. 14?)
+  - 847, Werke 13, S. 182 (S. 186?)
+  - 916, Werke 13, S. 107 and 108 (S. 110 and 111?)
+  - 1047, Werke 15, S. 124 (S. 127?)
+  - 1069, Werke 13, S. 120 (S. 123?)
+  - 1232 and 1233, Werke 19, S. 12 (S. 52?)
+  - 1282, Werke 2, S. 115 (S. 111?)
+- **Not found:** 20 quotations could not be found exactly once in the Werke file, either because their wording
+  departs from it or because they occur twice. Run the checker to list them.

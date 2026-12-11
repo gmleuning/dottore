@@ -38,7 +38,7 @@ Phr:
   neither one thing nor the other
 
 # ---- Hegel ----
-Def: The unity of being and nothing says that pure being and pure nothing are the same. This sameness is not a rest in which the difference has disappeared. Being and nothing are absolutely distinct, yet equally unseparated and inseparable. What is true is neither of them taken alone, but that each has passed over into the other. The proposition "being and nothing are the same" is therefore one-sided if it leaves out their difference; what states the matter adequately is their movement into one another, which is becoming.
+Def: The unity of being and nothing says that pure being and pure nothing are the same. This sameness is not a rest in which the difference has disappeared. Being and nothing are absolutely distinct, yet equally unseparated and inseparable. What is true is neither of them taken alone, but that each has passed over into the other. This passing over is immediate and entirely abstract, to be taken without any further determination of reflection: it is not yet a relation, so that neither is the ground, the cause or the condition of the other. The proposition "being and nothing are the same" is therefore one-sided if it leaves out their difference; what states the matter adequately is their movement into one another, which is becoming.
 Texts:
   The Science of Logic
     The Doctrine of Being › Being › Becoming › Unity of being and nothing
@@ -57,3 +57,7 @@ Citations:
     — Encyclopedia §88 (tr. Geraets, Suchting and Harris)
     DE: Werden ist der wahre Ausdruck des Resultats von Sein und Nichts, als die Einheit derselben; es ist nicht nur die Einheit des Seins und Nichts, sondern ist die Unruhe in sich, - die Einheit, die nicht bloß als Beziehung-aufsich bewegungslos, sondern durch die Verschiedenheit des Seins und Nichts, die in ihm ist, in sich gegen sich selbst ist.
     — Enzyklopädie I: Die Wissenschaft der Logik, §88, Werke 8, S. 191
+  Regarding the determination of the transition of being and nothing into each other, the further remark can be made that such a transition is to be taken just as it is without additional reflective determination. It is immediate and entirely abstract … It is therefore improper to apply here more determinate mediations, and to take being and nothing in some relation – their transition is not yet a relation.
+    — The Science of Logic, Becoming › Unity of being and nothing (tr. di Giovanni)
+    DE: Noch kann über die Bestimmung des Übergangs von Sein und Nichts ineinander bemerkt werden, daß derselbe ebenso ohne weitere Reflexionsbestimmung aufzufassen ist. Er ist unmittelbar und ganz abstrakt, … Es ist daher unzulässig, weiters bestimmte Vermittlungen hier anzuwenden und Sein und Nichts in irgendeinem Verhältnisse zu fassen, - jenes Übergehen ist noch kein Verhältnis.
+    — Wissenschaft der Logik I, Werke 5, S. 109
