@@ -1,0 +1,40 @@
+# 1284 Bacon
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Bacon and Böhme
+G: Bacon
+Gloss: Francis Bacon, Lord Verulam, statesman and herald of the experimental method, who set induction against scholastic syllogism.
+HGloss: Bacon, the leader of all philosophy of experience, who turned knowing toward observation and experiment against scholastic reasoning from abstractions.
+
+N:
+  Bacon; Baconian method, induction, experiment, observation, natural history, instauration, the new organon; idols of the mind
+  philosophy of experience, empiricism, experimental philosophy; utility, knowledge is power
+  worldly man, statesman, Lord Chancellor; English philosophy
+
+V:
+  observe, experiment, induce, generalize, collect instances
+
+Adj:
+  Baconian, inductive, experimental, empirical, practical, utilitarian
+
+F:
+  German: Erfahrungsphilosophie, Induktion
+  Latin: Novum Organum, De augmentis scientiarum, Instauratio magna, idola, scientia potentia est, Silva silvarum
+
+Phr:
+  knowledge is power [Bacon]
+  the leader of all philosophy of experience [Hegel on Bacon]
+
+# ---- Hegel ----
+Def: Bacon, Baron Verulam (1561–1626), is still praised as the one who pointed knowing to its true source, experience, and he is in fact the leader and representative of what is called philosophy in England. A man of the world who had handled actual affairs, he turned to the sciences in the same practical way, by utility and concrete experience: he let finite, sensuous appearance count and threw aside the scholastic reasoning from remote abstractions. He did set up a method, demanding observation and experiment and induction against the syllogism; but the opposition is formal, since every induction is also an inference, and he unknowingly drew inferences himself. Hegel adds that Bacon still stood in gross superstition and false magic, giving recipes for making gold.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 74–91
+Citations:
+  Bacon wird immer noch als derjenige gepriesen, der das Erkennen auf seine wahre Quelle, auf die Erfahrung gewiesen; er wird an die Spitze des empirischen Weges des Wissens gestellt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 76
+    Tr: Bacon is still praised as the one who pointed knowing to its true source, to experience; he is placed at the head of the empirical way of knowledge.
+  (Die Induktion setzt er dem Syllogismus entgegen; diese Entgegensetzung ist aber formell, jede Induktion ist auch ein Schließen, was auch Aristoteles bekannt war.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 83
+    Tr: (He sets induction against the syllogism; but this opposition is formal, every induction is also an inference, as Aristotle too knew.
+  Bacon steht noch gar nicht auf dem verständigen Standpunkt der Naturbetrachtung; sondern er steht noch im gröbsten Aberglauben, falscher Magie usf.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 85
+    Tr: Bacon does not yet stand at all at the understanding's standpoint in the consideration of nature; rather he still stands in the grossest superstition, false magic and so on.

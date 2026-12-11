@@ -1,0 +1,28 @@
+# 1302 Popular Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › c. Third Division
+G: Populärphilosophie
+Gloss: The popular philosophy of the German Enlightenment, Wolff's content without his stiff form, measured by ordinary consciousness.
+HGloss: Popular philosophy: the Wolffian philosophy with its stiff form shaken off, which speaks from ordinary consciousness and takes it as the last measure.
+
+N:
+  popular philosophy; philosophy for the world, common-sense philosophy, school philosophy made easy
+  Baumgarten, Crusius, Mendelssohn; Wolffians
+
+Adj:
+  popular, commonsensical, finite, ungrounded
+
+F:
+  German: Populärphilosophie, gesunder Menschenverstand
+
+# ---- Hegel ----
+Def: The Wolffian philosophy needed only to shake off its stiff form for its content to become the later popular philosophy, which speaks from our ordinary consciousness and applies it as the last measure. Spinoza too begins from definitions, but his content is speculative, a totality that grounds itself in thought; a finite content, taken from ordinary consciousness, points beyond itself to a ground it does not have. In content, then, the Wolffian philosophy is already popular philosophy, even where in form it lets thinking count. It ruled until Kant; Baumgarten, Crusius and Mendelssohn worked it over, the last in a more popular and tasteful form.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 263–266
+Citations:
+  Die Wolffische Philosophie hat nichts bedurft, als ihre steife Form abzuschütteln, so ist der Inhalt die spätere Populär-
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 263
+    Tr: The Wolffian philosophy needed nothing but to shake off its stiff form, and then its content is the later popular philosophy.
+  Sie redet unserem gewöhnlichen Bewußtsein zu Munde, legt es als den letzten Maßstab an.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 264
+    Tr: It speaks to suit our ordinary consciousness and applies it as the last measure.

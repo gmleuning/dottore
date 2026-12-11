@@ -139,10 +139,10 @@ H0137,α.,The Absolute,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation)
 H0138,a.,Exposition of the Absolute,H0137,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute › a. Exposition of the Absolute
 H0139,b.,The Absolute Attribute,H0137,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute › b. The Absolute Attribute
 H0140,c.,The Mode of the Absolute,H0137,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › α. The Absolute › c. The Mode of the Absolute
-H0141,β.,Modal Actuality,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality
-H0142,a.,"Contingency (Formal Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality › a. Contingency (Formal Actuality, Possibility, and Necessity)"
-H0143,b.,"Relative Necessity (Real Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality › b. Relative Necessity (Real Actuality, Possibility, and Necessity)"
-H0144,c.,Absolute Necessity,H0141,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Modal Actuality › c. Absolute Necessity
+H0141,β.,Actuality Proper,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Actuality Proper
+H0142,a.,"Contingency (Formal Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Actuality Proper › a. Contingency (Formal Actuality, Possibility, and Necessity)"
+H0143,b.,"Relative Necessity (Real Actuality, Possibility, and Necessity)",H0141,4,"一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Actuality Proper › b. Relative Necessity (Real Actuality, Possibility, and Necessity)"
+H0144,c.,Absolute Necessity,H0141,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › β. Actuality Proper › c. Absolute Necessity
 H0145,γ.,Absolute Relation,H0136,3,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation
 H0146,a.,Relation of Substantiality,H0145,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › a. Relation of Substantiality
 H0147,b.,Relation of Causality,H0145,4,一. Logic › 2. Doctrine of Essence (Mediation) › iii. Actuality › γ. Absolute Relation › b. Relation of Causality
@@ -1268,26 +1268,74 @@ H1266,3.,Scholastics,H1255,6,三. Spirit › 3. Absolute Spirit › iii. Philoso
 H1267,a.,General Character of Scholasticism,H1266,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 3. Scholastics › a. General Character of Scholasticism
 H1268,b.,Principal Moments,H1266,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 3. Scholastics › b. Principal Moments
 H1269,ii.,Renaissance and Reformation,H1254,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation
-H1270,d.,Modern Philosophy,H1200,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy
-H1271,i.,Rationalism,H1270,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Rationalism
-H1272,1.,Descartes,H1271,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Rationalism › 1. Descartes
-H1273,2.,Spinoza,H1271,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Rationalism › 2. Spinoza
-H1274,3.,Leibniz,H1271,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Rationalism › 3. Leibniz
-H1275,ii.,Empiricism,H1270,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Empiricism
-H1276,1.,Locke,H1275,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Empiricism › 1. Locke
-H1277,2.,Berkeley,H1275,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Empiricism › 2. Berkeley
-H1278,3.,Hume,H1275,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Empiricism › 3. Hume
-H1279,iii.,Critical Philosophy (German Idealism),H1270,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Critical Philosophy (German Idealism)
-H1280,1.,Kant,H1279,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Critical Philosophy (German Idealism) › 1. Kant
-H1281,2.,Fichte,H1279,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Critical Philosophy (German Idealism) › 2. Fichte
-H1282,3.,Schelling,H1279,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Critical Philosophy (German Idealism) › 3. Schelling
-H1283,γ.,The Hegelian System,H1195,3,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System
-H1284,a.,Phenomenology of Spirit (1807),H1283,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › a. Phenomenology of Spirit (1807)
-H1285,b.,Science of Logic,H1283,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › b. Science of Logic
-H1286,c.,Encyclopaedia of the Philosophical Sciences,H1283,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences
-H1287,i.,Logic (一),H1286,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一)
-H1288,1.,Understanding (the Abstract Side),H1287,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 1. Understanding (the Abstract Side)
-H1289,2.,Dialectic (the Negatively Rational Side),H1287,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 2. Dialectic (the Negatively Rational Side)
-H1290,3.,The Speculative (the Positively Rational Side),H1287,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 3. The Speculative (the Positively Rational Side)
-H1291,ii.,Nature (二),H1286,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › ii. Nature (二)
-H1292,iii.,Spirit (三),H1286,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › iii. Spirit (三)
+H1270,1.,Study of the Ancients,H1269,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients
+H1271,a.,Pomponazzi,H1270,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients › a. Pomponazzi
+H1272,b.,Ficino,H1270,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients › b. Ficino
+H1273,c.,"Gassendi, Lipsius, Reuchlin",H1270,7,"三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients › c. Gassendi, Lipsius, Reuchlin"
+H1274,d.,Ciceronian Popular Philosophy,H1270,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients › d. Ciceronian Popular Philosophy
+H1275,2.,Original Endeavours in Philosophy,H1269,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy
+H1276,a.,Cardano,H1275,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy › a. Cardano
+H1277,b.,Campanella,H1275,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy › b. Campanella
+H1278,c.,Bruno,H1275,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy › c. Bruno
+H1279,d.,Vanini,H1275,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy › d. Vanini
+H1280,e.,Ramus,H1275,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy › e. Ramus
+H1281,3.,The Reformation,H1269,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 3. The Reformation
+H1282,d.,Modern Philosophy,H1200,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy
+H1283,i.,Bacon and Böhme,H1282,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Bacon and Böhme
+H1284,1.,Bacon,H1283,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Bacon and Böhme › 1. Bacon
+H1285,2.,Böhme,H1283,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Bacon and Böhme › 2. Böhme
+H1286,ii.,Period of the Thinking Understanding,H1282,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding
+H1287,1.,Period of Metaphysics,H1286,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics
+H1288,a.,First Division,H1287,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › a. First Division
+H1289,i.,Descartes,H1288,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › a. First Division › i. Descartes
+H1290,ii.,Spinoza,H1288,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › a. First Division › ii. Spinoza
+H1291,iii.,Malebranche,H1288,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › a. First Division › iii. Malebranche
+H1292,b.,Second Division,H1287,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division
+H1293,i.,Locke,H1292,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division › i. Locke
+H1294,ii.,Grotius,H1292,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division › ii. Grotius
+H1295,iii.,Hobbes,H1292,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division › iii. Hobbes
+H1296,iv.,Cudworth,H1292,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division › iv. Cudworth
+H1297,v.,Pufendorf,H1292,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division › v. Pufendorf
+H1298,vi.,Newton,H1292,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division › vi. Newton
+H1299,c.,Third Division,H1287,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › c. Third Division
+H1300,i.,Leibniz,H1299,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › c. Third Division › i. Leibniz
+H1301,ii.,Wolff,H1299,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › c. Third Division › ii. Wolff
+H1302,iii.,Popular Philosophy,H1299,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › c. Third Division › iii. Popular Philosophy
+H1303,2.,Transitional Period,H1286,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period
+H1304,a.,Idealism and Skepticism,H1303,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › a. Idealism and Skepticism
+H1305,i.,Berkeley,H1304,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › a. Idealism and Skepticism › i. Berkeley
+H1306,ii.,Hume,H1304,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › a. Idealism and Skepticism › ii. Hume
+H1307,b.,Scottish Philosophy,H1303,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › b. Scottish Philosophy
+H1308,c.,French Philosophy,H1303,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy
+H1309,i.,Negative Direction,H1308,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › i. Negative Direction
+H1310,ii.,Positive Side,H1308,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › ii. Positive Side
+H1311,1.,Système de la Nature,H1310,9,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › ii. Positive Side › 1. Système de la Nature
+H1312,2.,Robinet,H1310,9,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › ii. Positive Side › 2. Robinet
+H1313,iii.,Idea of a Concrete Universal Unity,H1308,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › iii. Idea of a Concrete Universal Unity
+H1314,1.,Sentir and Penser,H1313,9,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › iii. Idea of a Concrete Universal Unity › 1. Sentir and Penser
+H1315,2.,Helvetius,H1313,9,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › iii. Idea of a Concrete Universal Unity › 2. Helvetius
+H1316,3.,Rousseau,H1313,9,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › iii. Idea of a Concrete Universal Unity › 3. Rousseau
+H1317,iv.,German Enlightenment,H1308,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › iv. German Enlightenment
+H1318,iii.,Newest German Philosophy,H1282,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy
+H1319,1.,Jacobi,H1318,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 1. Jacobi
+H1320,2.,Kant,H1318,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 2. Kant
+H1321,3.,Fichte,H1318,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte
+H1322,a.,Fichte's Original Philosophy,H1321,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › a. Fichte's Original Philosophy
+H1323,b.,Fichte's Reworked System,H1321,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › b. Fichte's Reworked System
+H1324,c.,Main Forms Connected with Fichte's Philosophy,H1321,7,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › c. Main Forms Connected with Fichte's Philosophy
+H1325,i.,Friedrich von Schlegel,H1324,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › c. Main Forms Connected with Fichte's Philosophy › i. Friedrich von Schlegel
+H1326,ii.,Religious Subjectivity,H1324,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › c. Main Forms Connected with Fichte's Philosophy › ii. Religious Subjectivity
+H1327,iii.,Novalis,H1324,8,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › c. Main Forms Connected with Fichte's Philosophy › iii. Novalis
+H1328,iv.,"Fries, Bouterwek, Krug",H1324,8,"三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › c. Main Forms Connected with Fichte's Philosophy › iv. Fries, Bouterwek, Krug"
+H1329,4.,Schelling,H1318,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 4. Schelling
+H1330,5.,Result,H1318,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 5. Result
+H1331,γ.,The Hegelian System,H1195,3,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System
+H1332,a.,Phenomenology of Spirit (1807),H1331,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › a. Phenomenology of Spirit (1807)
+H1333,b.,Science of Logic,H1331,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › b. Science of Logic
+H1334,c.,Encyclopaedia of the Philosophical Sciences,H1331,4,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences
+H1335,i.,Logic (一),H1334,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一)
+H1336,1.,Understanding (the Abstract Side),H1335,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 1. Understanding (the Abstract Side)
+H1337,2.,Dialectic (the Negatively Rational Side),H1335,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 2. Dialectic (the Negatively Rational Side)
+H1338,3.,The Speculative (the Positively Rational Side),H1335,6,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一) › 3. The Speculative (the Positively Rational Side)
+H1339,ii.,Nature (二),H1334,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › ii. Nature (二)
+H1340,iii.,Spirit (三),H1334,5,三. Spirit › 3. Absolute Spirit › iii. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › iii. Spirit (三)

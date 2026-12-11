@@ -1,0 +1,63 @@
+# 1318 Newest German Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy
+G: Neueste deutsche Philosophie
+Gloss: German philosophy from Jacobi and Kant to Fichte and Schelling: critical philosophy and German idealism.
+HGloss: The newest German philosophy: Jacobi, Kant, Fichte and Schelling, in which the I in its self-consciousness becomes the source of universality and necessity.
+
+N:
+  critical philosophy; German idealism, transcendental philosophy, Kant, Fichte, Schelling, the critique of reason, the Copernican revolution
+  criticism [Kantian], critical idealism, transcendental idealism, the critical turn, the tribunal of reason, the critique of knowledge, epistemology, post-Kantian idealism, classical German philosophy, the transcendental method, the limits of reason
+  transcendentalism
+
+V:
+  critique, ground, deduce, posit, construct
+  criticize, examine, delimit, legitimate, justify, synthesize
+
+Adj:
+  critical, transcendental, idealist, Kantian
+  criticist, post-Kantian, epistemological, reflective, subjective-idealist, a priori
+
+Adv:
+  transcendentally
+  critically, reflectively
+
+F:
+  German: Deutscher Idealismus, Naturphilosophie, Kritizismus, Kritik, Transzendentalphilosophie
+
+Phr:
+  es ist hiemit eben so, als mit den ersten Gedanken des Copernicus bewandt [Ger.] [Kant, Critique of Pure Reason Bxvi]
+  the Copernican turn
+
+# ---- Hegel ----
+Def: The newest German philosophy begins from the thesis that universality and necessity have a source other than perception, the I in its self-consciousness. Kant's philosophy is called critical because its first aim is a critique of knowing: before getting at the truth, we are to examine the instrument, to see whether it can accomplish what is required of it. Hegel treats Jacobi first, as Kant's contemporary who reaches the same result from another starting point, then Kant, Fichte with the forms of subjectivity that came from him, and Schelling, closing with the result, the standpoint of his own philosophy.
+Texts:
+  Lectures on the History of Philosophy
+    Modern Philosophy › Recent Philosophy: Kant, Fichte, Jacobi, Schelling
+  The Science of Logic
+    Werke 5, S. 224
+  The Encyclopaedia Logic
+    §48
+  Jena Writings
+    Werke 2, S. 296
+    Werke 2, S. 114
+Citations:
+  This is the principal thesis of the Kantian philosophy, which is also called critical philosophy because its first aim is to be a critique of knowing.
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Recent Philosophy: Kant, Fichte, Jacobi, Schelling (tr. Brown)
+    DE: Sie wird auch kritische Philosophie genannt, indem ihr Zweck zunächst ist, sagt Kant, eine Kritik des Erkenntnisvermögens zu sein.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 333 (Parallelstelle)
+  [W]e must first investigate the nature or type of the instrument in order to see whether it is capable of accomplishing what is required of it.
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Recent Philosophy: Kant, Fichte, Jacobi, Schelling (tr. Brown)
+  In the remark to the proof of the antithesis, another fundamental thesis of critical philosophy is expressly brought in, namely that we have a concept of bodies only as appearances; as such, however, they necessarily presuppose space, which is the condition of the possibility of all external appearances.
+    — The Science of Logic (tr. di Giovanni)
+    DE: In der Anmerkung zu dem Beweis der Antithesis wird noch ausdrücklich die sonstige Grundvorstellung der kritischen Philosophie herbeigebracht, daß wir von Körpern nur als Erscheinungen einen Begriff haben; als solche aber setzen sie den Raum, als die Bedingung der Möglichkeit aller äußeren Erscheinung, notwendig voraus.
+    — Wissenschaft der Logik I, Werke 5, S. 224
+  Nevertheless, the setting-up of the antinomies remains a very important result of the Critical Philosophy, and one that is worthy of recognition: for what is brought out in this way (even if it is only done in the first instance [i. e., by Kant himself) in a subjective and immediate manner) is the factual unity of the determinations which the understanding clings to in their separation from one another.
+    — Encyclopedia §48, Addition (tr. Geraets, Suchting and Harris)
+    DE: Gleichwohl bleibt die Aufstellung dieser Antinomien insofern immer ein sehr wichtiges und anerkennenswertes Resultat der kritischen Philosophie, als dadurch (wenn auch zunächst nur subjektiv und unmittelbar) die tatsächliche Einheit jener Bestimmungen ausgesprochen ist, welche vom Verstand in ihrer Trennung festgehalten werden.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §48, Werke 8, S. 129
+  Die Jacobische Philosophie ist die subjektive Seite: sie verlegt den Gegensatz und das absolut postulierte Identischsein in die Subjektivität des Gefühls als einer unendlichen Sehnsucht und eines unheilbaren Schmerzes.
+    — Jenaer Schriften, Werke 2, S. 296
+    Tr: Jacobi's philosophy is the subjective side: it places the opposition, and the being-identical that is absolutely postulated, in the subjectivity of feeling, as an infinite longing and an incurable pain.
+  Das absolute Prinzip, der einzige Realgrund und feste Standpunkt der Philosophie ist sowohl in Fichtes als in Schellings Philosophie die intellektuelle Anschauung, - für die Reflexion ausgedrückt: Identität des Subjekts und Objekts.
+    — Jenaer Schriften, Werke 2, S. 114
+    Tr: The absolute principle, the sole real ground and fixed standpoint of philosophy, is, in Fichte's as in Schelling's philosophy, intellectual intuition, expressed for reflection: identity of subject and object.

@@ -1,0 +1,33 @@
+# 1307 Scottish Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period
+G: Schottische Philosophie
+Gloss: The Scottish common-sense philosophy (Reid, Beattie, Oswald, and the moral philosophers) that answered Hume.
+HGloss: Scottish philosophy: an inner, independent source of truth for religion and morals set against Hume, but drawn from common sense and feeling, not from thinking.
+
+N:
+  Scottish philosophy; common-sense philosophy, moral sense, sympathy, benevolent inclinations
+  Reid, Beattie, Oswald; Hutcheson, Ferguson, Adam Smith, Dugald Stewart
+  Edinburgh and Glasgow
+
+Adj:
+  Scottish, commonsensical, moral, popular
+
+F:
+  German: gesunder Menschenverstand, moralischer Sinn
+  English: common sense, moral sense
+
+# ---- Hegel ----
+Def: Hume's first opponents were the Scottish philosophers, philosophy in Britain now being confined to Edinburgh and Glasgow; his other opponent is Kant. Against Humean skepticism they set an inner, independent source of truth for the religious and moral, as Kant set an inner source against external perception, but in a quite different form: not thinking, not reason as such, but a concrete content arising from within that also needs external material and experience. These are concrete, popular principles opposed both to the externality of the source of knowledge and to metaphysics as abstract reasoning. Their principles are moral sense, benevolent inclinations, sympathy: the in-itself of spirit appears as a natural being, inclination and feeling. Reid, Beattie and Oswald make common sense the principle, and speculative philosophy disappears altogether with them; Adam Smith is the best known, Dugald Stewart the last.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 281–287
+Citations:
+  Die Gegner Humes sind zunächst schottische Philosophen. Einen anderen Gegner haben wir in der deutschen Philosophie an Kant zu erkennen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 281
+    Tr: Hume's first opponents are Scottish philosophers. Another opponent we have to recognize in German philosophy, in Kant.
+  Was sich dem Humeschen Skeptizismus entgegensetzte, ist innere unabhängige Quelle der Wahrheit für das Religiöse, Sittliche.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 281
+    Tr: What opposed itself to Humean skepticism is an inner, independent source of truth for the religious and ethical.
+  Das Ansich des Geistes erscheint ihnen in der Form eines natürlichen Seins, nämlich der Neigungen, Gefühle.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 282
+    Tr: The in-itself of spirit appears to them in the form of a natural being, namely of inclinations and feelings.

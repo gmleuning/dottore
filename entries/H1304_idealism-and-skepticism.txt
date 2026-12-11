@@ -1,0 +1,29 @@
+# 1304 Idealism and Skepticism
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period
+G: Idealismus und Skeptizismus
+Gloss: The skeptical idealism of the eighteenth century: Berkeley's subjective idealism and Hume's skepticism.
+HGloss: Idealism and skepticism: thinking grasped as its own negative movement in the form of single self-consciousness, so that skepticism here becomes idealism.
+
+N:
+  idealism and skepticism; subjective idealism, skeptical empiricism
+  Berkeley, Hume; all objects are our representations, custom, instinct
+
+Adj:
+  idealist, skeptical, subjective
+
+F:
+  German: subjektiver Idealismus, Skeptizismus
+  Latin: esse est percipi
+
+# ---- Hegel ----
+Def: Thinking is the simple, universal self-equality, and so essentially the negative movement through which the determinate sublates itself; grasping itself as this movement, thinking is self-consciousness, at first formal, single self-consciousness. This form it has in skepticism, but with the difference that the certainty of reality now lies at the base. Ancient skepticism returns into the single consciousness without making that the truth; in the modern world, which presupposes the unity of the in-itself and self-consciousness, skepticism takes the form of idealism and declares self-consciousness all reality and truth. Its worst form goes no further than saying that all objects are our representations: Berkeley's subjective idealism, and Hume's turn of it.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 269–281
+Citations:
+  so hat hier der Skeptizismus die Form, Idealismus zu sein, das Selbstbewußtsein oder die Gewißheit seiner selbst als alle Realität und Wahrheit auszusprechen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 270
+    Tr: so here skepticism has the form of being idealism, of declaring self-consciousness, or its certainty of itself, to be all reality and truth.
+  Die schlechteste Form ist, daß das Selbstbewußtsein, als einzelnes oder formal, weiter nicht gehe, als zu sagen: Alle Gegenstände sind unsere Vorstellungen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 270
+    Tr: The worst form is that self-consciousness, as single or formal, goes no further than to say: all objects are our representations.

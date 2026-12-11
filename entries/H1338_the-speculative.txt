@@ -1,0 +1,69 @@
+# 1338 The Speculative (the Positively Rational Side)
+# Spirit › 3. Absolute Spirit › III. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一)
+G: Die spekulative oder positiv-vernünftige Seite
+Gloss: The third side of any concept: grasping opposed concepts in their unity, as the positive outcome of their conflict.
+HGloss: The speculative or positively rational side: the unity of the determinations in their opposition, the affirmative contained in their dissolution and transition.
+
+N:
+  the speculative, speculation, speculative thought, the positively rational; reason &c H0538; unity of opposites, unity in opposition, identity of identity and difference; the positive result, the affirmative in the negation
+  the concrete, concrete thought, concrete universality; the whole, totality; comprehension, comprehending thought, insight
+  the mystical [Hegel's sense], coincidence of opposites
+  speculative philosophy, speculative logic &c H0001
+
+V:
+  comprehend, grasp, hold together, unite, reunite, reconcile, integrate, gather up; see the unity in, see the whole
+
+Adj:
+  speculative, positively rational, rational, concrete, reconciling, unifying, comprehensive, mystical
+
+Adv:
+  speculatively, rationally, concretely, in unity, as a whole
+
+F:
+  German: das Spekulative, Spekulation, spekulativ, positiv-vernünftig, Vernunft, das Mystische
+  Latin: speculatio, coincidentia oppositorum
+  Greek: theōria, nous
+
+Phr:
+  the true is the whole [Hegel]
+  philosophy has to do only with concrete thoughts [Hegel]
+  coincidentia oppositorum [Lat.] [Nicholas of Cusa]
+
+# ---- Hegel ----
+Def: The speculative or positively rational is the third side of the logical: it grasps the unity of the determinations in their opposition, the affirmative contained in their dissolution and transition. Dialectic has a positive result because it has a determinate content: its result is not empty, abstract nothing but the negation of certain determinations, which are contained in the result just because it is a result and not an immediate nothing. This rational result, though something thought and so abstract, is at the same time concrete, since it is not simple, formal unity but a unity of distinct determinations; so philosophy deals not with mere abstractions or formal thoughts but only with concrete thoughts. The speculative is what used to be called the mystical: mysterious only for the understanding, whose principle is abstract identity, it is the concrete unity of the very determinations that the understanding takes as true only in their separation and opposition.
+Texts:
+  The Encyclopaedia Logic
+    §79
+    §82
+  Aphorisms from the Wastebook
+    Werke 2, S. 559
+Citations:
+  The speculative or positively rational apprehends the unity of the determinations in their opposition, the affirmative that is contained in their dissolution and in their transition.
+    — Encyclopedia §82 (tr. Geraets, Suchting and Harris)
+    DE: Das Spekulative oder Positiv-Vernünftige faßt die Einheit der Bestimmungen in ihrer Entgegensetzung auf, das Affirmative, das in ihrer Auflösung und ihrem Übergehen enthalten ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §82, Werke 8, S. 176
+  The dialectic has a positive result, because it has a determinate content, or because its result is truly not empty, abstract nothing, but the negation of certain determinations, which are contained in the result precisely because it is not an immediate nothing, but a result.
+    — Encyclopedia §82 (tr. Geraets, Suchting and Harris)
+    DE: Die Dialektik hat ein positives Resultat, weil sie einen bestimmten Inhalt hat oder weil ihr Resultat wahrhaft nicht das leere, abstrakte Nichts, sondern die Negation von gewissen Bestimmungen ist, welche im Resultate eben deswegen enthalten sind, weil dies nicht ein unmittelbares Nichts, sondern ein Resultat ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §82, Werke 8, S. 176–177
+  Hence this rational [result], although it is something-thought and something-abstract, is at the same time something-concrete, because it is not simple, formal unity, but a unity of distinct determinations. For this reason philosophy does not deal with mere abstractions or formal thoughts at all, but only with concrete thoughts.
+    — Encyclopedia §82 (tr. Geraets, Suchting and Harris)
+    DE: Dies Vernünftige ist daher, obwohl ein Gedachtes, auch Abstraktes, zugleich ein Konkretes, weil es nicht einfache, formelle Einheit, sondern Einheit unterschiedener Bestimmungen ist. Mit bloßen Abstraktionen oder formellen Gedanken hat es darum überhaupt die Philosophie ganz und gar nicht zu tun, sondern allein mit konkreten Gedanken.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §82, Werke 8, S. 177
+  About this we must remark first that "the mystical" is certainly something mysterious, but only for the understanding, and then only because abstract identity is the principle of the understanding. But when it is regarded as synonymous with the speculative, the mystical is the concrete unity of just those determinations that count as true for the understanding only in their separation and opposition.
+    — Encyclopedia §82, Addition (tr. Geraets, Suchting and Harris)
+    DE: Hierüber ist zunächst zu bemerken, daß das Mystische allerdings ein Geheimnisvolles ist, jedoch nur für den Verstand, und zwar einfach um deswillen, weil die abstrakte Identität das Prinzip des Verstandes, das Mystische aber (als gleichbedeutend mit dem Spekulativen) die konkrete Einheit derjenigen Bestimmungen ist, welche dem Verstand nur in ihrer Trennung und Entgegensetzung für wahr gelten.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §82 Zusatz, Werke 8, S. 178–179
+  It does not go so well with philosophy that it can have a proposition and say: this is or is nothing.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
+    DE: Es wird der Philosophie nicht so gut, einen Satz zu haben und sagen zu können: das ist oder ist nichts.
+    — Jenaer Schriften, Werke 2, S. 559
+
+# ---- Secondary ----
+Secondary:
+  c'est pourquoi le troisième moment révèle la positivité de la dialectique; elle est la seule affirmation absolue, parce qu'elle est la négation de la négation et saisit l'être dans le néant
+    — Jean Hyppolite, Logique et existence (1953), p. 87
+    Tr: that is why the third moment reveals the positivity of dialectic; it is the only absolute affirmation, because it is the negation of the negation and grasps being in nothing
+  Il faut que le prédicat se montre lui-même comme sujet et il ne le peut que par son développement dialectique. C'est pourquoi une seule proposition ne saurait énoncer explicitement le spéculatif.
+    — Jean Hyppolite, Logique et existence (1953), p. 193
+    Tr: The predicate must show itself as subject, and it can do so only through its dialectical development. That is why a single proposition cannot state the speculative explicitly.

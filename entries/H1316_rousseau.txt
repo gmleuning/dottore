@@ -1,0 +1,32 @@
+# 1316 Rousseau
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › iii. Idea of a Concrete Universal Unity
+G: Rousseau
+Gloss: Jean-Jacques Rousseau, who made free will the principle of the state's right and the social contract its form.
+HGloss: Rousseau, who answered the question of the state's absolute justification with free will, and so gave man an infinite strength in himself, though the general will was misread as the sum of single wills.
+
+N:
+  Rousseau; social contract, general will, free will; freedom as man's substance
+  Savoyard vicar, theism
+
+Adj:
+  Rousseauian, contractarian, voluntarist
+
+F:
+  French: Contrat social, volonté générale
+  German: allgemeiner Wille
+
+# ---- Hegel ----
+Def: In the practical sphere pure thinking appears as principle and content, though without the consciousness that this principle is thinking: the innermost of man, his unity with himself, is made the foundation, so that man gains an infinite strength in himself. Rousseau asks after the absolute justification of the state; historically he sees rule resting on force and property, but he makes free will the principle of right: to renounce freedom is to renounce being a man. The basic task is a form of association that protects each person and his property with the whole common power, in which each, joining it, obeys only himself; the solution is the social contract. These principles, so abstractly stated, must be found right, but the ambiguity begins soon: freedom is first constituted in the state, and the general will is not to be taken as composed of single wills but as the rational will in and for itself. Will is free only as thinking; this gives the transition to Kant. His Savoyard vicar's creed is a plain theism.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 294; 306–308
+Citations:
+  Zum Prinzip dieser Berechtigung aber macht er den freien Willen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 306
+    Tr: But he makes free will the principle of this justification.
+  Der allgemeine Wille ist nicht anzusehen als zusammengesetzt von den ausdrücklich einzelnen Willen, so daß diese absolut bleiben.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 307
+    Tr: The general will is not to be regarded as composed of expressly single wills, so that these remain absolute.
+  Dieses gibt den Übergang zur Kantischen Philosophie, welche in theoretischer Hinsicht sich dieses Prinzip zugrunde legte.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 308
+    Tr: This gives the transition to the Kantian philosophy, which in theoretical respect laid this principle at its foundation.

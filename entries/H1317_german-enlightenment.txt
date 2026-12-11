@@ -1,0 +1,28 @@
+# 1317 German Enlightenment
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy
+G: Aufklärung
+Gloss: The German Enlightenment (Nicolai, Mendelssohn, Sulzer, Eberhard), a duller echo of French philosophy on a Wolffian base.
+HGloss: The Enlightenment: German popular philosophy that took up Locke and French utility while keeping Wolff's flat content, until Jacobi and Kant broke in.
+
+N:
+  Enlightenment; German popular philosophy, utility, sound common sense, facts of consciousness
+  Nicolai, Mendelssohn, Sulzer, Eberhard, Tetens; the Spinoza dispute
+
+Adj:
+  enlightened, utilitarian, popular, flat
+
+F:
+  German: Aufklärung, Nützlichkeit, Bestimmung des Menschen
+
+# ---- Hegel ----
+Def: The Germans meanwhile went quietly about in their Leibnizian-Wolffian philosophy, until, breathed on by the foreign spirit, they took up Lockean empiricism, set metaphysical inquiries aside, and threw themselves into enlightenment and the consideration of the utility of all things, a determination taken from the French. Utility as the essence of existing things means they are determined not as in themselves but as for another: a necessary moment, but not the only one. Wanting to put reasons in place of wit, the Germans obtained so empty a content that nothing could be duller than its thorough treatment. The German Enlightenment fought ideas with the earnestness of the understanding and the principle of utility, stripped off the Wolffian method but kept the flatness of its content, until Jacobi unexpectedly recalled Spinoza and Kant gave philosophy a new impulse in Germany. Hume and Rousseau are the two starting points of German philosophy.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 308–314
+Citations:
+  Die Nützlichkeit als das Wesen der seienden Dinge ist, daß sie bestimmt werden als nicht an sich, sondern für Anderes seiend, - ein notwendiges Moment, aber nicht das einzige.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 308
+    Tr: Utility as the essence of existing things means that they are determined as being not in themselves but for another: a necessary moment, but not the only one.
+  Hume und Rousseau sind die beiden Ausgangspunkte der deutschen Philosophie.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 311
+    Tr: Hume and Rousseau are the two starting points of German philosophy.

@@ -1,0 +1,28 @@
+# 1327 Novalis
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte › c. Main Forms Connected with Fichte's Philosophy
+G: Novalis
+Gloss: Novalis (Friedrich von Hardenberg), the poet of Romantic longing.
+HGloss: Novalis, in whose writings the longing of a beautiful soul is presented: subjectivity that lacks the substantial, never reaches it, and glimmers out in itself.
+
+N:
+  Novalis, Hardenberg; longing, the beautiful soul, the blue flower
+  inner life, weaving in itself
+
+Adj:
+  yearning, Romantic, inward
+
+F:
+  German: Sehnsucht, schöne Seele
+
+# ---- Hegel ----
+Def: Subjectivity consists in lack, but with a drive toward something fixed, and so remains longing. This longing of a beautiful soul is presented in Novalis's writings. This subjectivity remains longing, never comes to the substantial, glimmers out in itself and holds fast to this standpoint, a weaving and drawing of lines within itself; it is inner life and the circumstantiality of all truth. The extravagance of subjectivity often becomes madness; if it remains in thought, it is caught in the whirl of the reflecting understanding, which is always negative toward itself.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 418
+Citations:
+  Diese Sehnsucht einer schönen Seele stellt sich in Novalis' Schriften dar.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 418
+    Tr: This longing of a beautiful soul is presented in Novalis's writings.
+  Diese Subjektivität bleibt Sehnsucht, kommt nicht zum Substantiellen, verglimmt in sich
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 418
+    Tr: This subjectivity remains longing, does not come to the substantial, glimmers out in itself.

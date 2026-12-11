@@ -1,0 +1,74 @@
+# 1336 Understanding (the Abstract Side)
+# Spirit › 3. Absolute Spirit › III. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一)
+G: Die abstrakte oder verständige Seite
+Gloss: The first side of any concept: thought that fixes a determination and keeps it apart from every other.
+HGloss: The abstract or understanding side of the logical: thinking that stops at fixed determinacy and its distinctness from others, and takes each restricted abstraction as subsisting on its own.
+
+N:
+  understanding, the understanding side, the abstract side; abstraction, fixity, determinacy, definiteness, distinctness, precision, clarity; analysis, separation, isolation; either-or; abstract identity, A = A &c H0098
+  the intellect, the analytic understanding, formal thinking, reflective thinking; fixed concepts, rigid categories, hard and fast distinctions; the finite determinations of thought
+  understanding &c (faculty) H0668
+
+V:
+  fix, define, determine, distinguish, separate, isolate, abstract, analyse, hold apart, keep apart, hold fast, pin down; draw a line
+  split hairs
+
+Adj:
+  abstract, fixed, definite, determinate, distinct, precise, clear-cut, rigid, one-sided, analytical, formal, finite
+  cut and dried, black and white
+
+Adv:
+  abstractly, in abstraction, one-sidedly, in isolation, taken separately
+
+F:
+  German: Verstand, das Verständige, verständig, Verstandesdenken, Entweder-Oder, abstrakt
+  Latin: intellectus, abstractio
+  Greek: dianoia
+
+Phr:
+  the abstract either-or [Hegel]
+  without the understanding there is no fixity or determinacy [Hegel]
+  we murder to dissect [Wordsworth]
+  reason without understanding is nothing, but the understanding is still something without reason [Hegel, Wastebook]
+  Wer denkt abstrakt? [Ger.] [Hegel, 1807 essay]
+
+# ---- Hegel ----
+Def: The understanding is the first of the three sides that every logical content has. These are not three parts of the logic but moments of every concept and of everything true, and the understanding can hold all three apart under itself, though then they are not seen in their truth. Thinking as understanding stops at fixed determinacy and its distinctness from other determinacies, and takes such a restricted abstraction as subsisting on its own and simply being. It must be conceded its right and merit: without it there is no fixity or determinacy, in theory or in practice, and cognition begins by grasping given objects in their determinate distinctions. Its limit is that it keeps its abstractions apart, in the abstract either-or, so that its finite determinations pass over, by their own dialectic, into their opposites.
+Texts:
+  The Encyclopaedia Logic
+    §79
+    §80
+  Aphorisms from the Wastebook
+    Werke 2, S. 551
+  Jena Writings
+    Werke 2, S. 577
+    Werke 2, S. 578
+Citations:
+  With regard to its form, the logical has three sides: (a) the side of abstraction or of the understanding, (β) the dialectical or negatively rational side, [and] (γ) the speculative or positively rational one.
+    — Encyclopedia §79 (tr. Geraets, Suchting and Harris)
+    DE: Das Logische hat der Form nach drei Seiten: a) die abstrakte oder verständige, β) die dialektische oder negativ-vernünftige, γ) die spekulative oder positiv-vernünftige.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §79, Werke 8, S. 168
+  Thinking as understanding stops short at the fixed determinacy and its distinctness vis-à-vis other determinacies; such a restricted abstraction counts for the understanding as one that subsists on its own account, and [simply] is.
+    — Encyclopedia §80 (tr. Geraets, Suchting and Harris)
+    DE: Das Denken als Verstand bleibt bei der festen Bestimmtheit und der Unterschiedenheit derselben gegen andere stehen; ein solches beschränktes Abstraktes gilt ihm als für sich bestehend und seiend.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §80, Werke 8, S. 169
+  But it should be added that even the thinking of the understanding must unquestionably be conceded its right and merit, which generally consists in the fact that without the understanding there is no fixity or determinacy in the domains either of theory or of practice.
+    — Encyclopedia §80, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Weitere ist dann aber, daß vor allen Dingen auch dem bloß verständigen Denken sein Recht und sein Verdienst zugestanden werden muß, welches überhaupt darin besteht, daß sowohl auf dem theoretischen als auch auf dem praktischen Gebiet es ohne Verstand zu keiner Festigkeit und Bestimmtheit kommt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §80 Zusatz, Werke 8, S. 169
+  The barbarian is amazed when he hears that the square of the hypotenuse is equal to the sum of the squares of the other two sides. He thinks it could also be otherwise, is in a perfect fright before the understanding and cannot go beyond intuition. Reason without understanding is nothing, but the understanding is still something without reason. Understanding cannot be given as a gift.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
+    DE: Der Barbar verwundert sich, wenn er hört, daß das Quadrat der Hypotenuse gleich sei der Summe des Quadrats beider Katheten. Er meint, es könne auch anders sein, fürchtet sich vorzüglich vor dem Verstande und bleibt in der Anschauung. Die Vernunft ohne Verstand ist nichts, der Verstand doch etwas ohne Vernunft. Der Verstand kann nicht geschenkt werden.
+    — Jenaer Schriften, Werke 2, S. 551
+  Wer denkt abstrakt? Der ungebildete Mensch, nicht der gebildete.
+    — Jenaer Schriften, Werke 2, S. 577
+    Tr: Who thinks abstractly? The uneducated person, not the educated one.
+  Dies heißt abstrakt gedacht, in dem Mörder nichts als dies Abstrakte, daß er ein Mörder ist, zu sehen und durch diese einfache Qualität alles übrige menschliche Wesen an ihm [zu] vertilgen.
+    — Jenaer Schriften, Werke 2, S. 578
+    Tr: This is what it means to think abstractly: to see in the murderer nothing but this abstraction, that he is a murderer, and by this simple quality to wipe out all the rest of his human being.
+
+# ---- Secondary ----
+Secondary:
+  Le premier est celui de la détermination distincte que l'entendement saisit et abstrait, il est une position qui s'ignore comme négation
+    — Jean Hyppolite, Logique et existence (1953), p. 86
+    Tr: The first is the moment of the distinct determination that the understanding grasps and abstracts; it is a positing that does not know itself as negation

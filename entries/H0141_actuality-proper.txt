@@ -1,0 +1,58 @@
+# 141 Actuality Proper
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality
+G: Die eigentliche Wirklichkeit
+Gloss: Actuality in the strict sense, considered in terms of possibility, chance and necessity.
+HGloss: Actuality as the unity of the actual and the possible, unfolding through contingency to necessity.
+
+N:
+  actuality proper, modal actuality; modality, modalities, modes of being, the modal categories, possibility, actuality and necessity, contingency; modal logic; alethic modality; the possible, the actual, the necessary
+  liability
+  possibility actuality and necessity, formal actuality
+
+V:
+  be possible, be actual, be necessary; could be, must be, may be
+  happen to be
+
+Adj:
+  modal, alethic, possible, actual, necessary, contingent
+  conditional, provisional
+  extrinsic, adventitious
+  incidental
+  casual, fortuitous, accidental, random
+
+Adv:
+  possibly, actually, necessarily, contingently; may, might, must, could
+  by possibility, perhaps, perchance, peradventure†, maybe, haply†, mayhap†
+  modally
+
+F:
+  German: Möglichkeit, Wirklichkeit, Notwendigkeit
+  Arabic: jiha [modality]
+
+Phr:
+  what can be, may be
+  what must be, will be
+  as it may be
+
+# ---- Hegel ----
+Def: Actuality proper ("die eigentliche Wirklichkeit") is the second of the three moments of Actuality, between the absolute and the absolute relation: the reflection of the absolute, whose formal moments are actuality, possibility and necessity. Actuality is the absolute as manifestation that has no content save to manifest itself, absolute form. It stands higher than being, which is not yet actual, and higher than concrete existence, which is not yet the posited unity of reflection and immediacy. Its moments are developed first formally, as contingency, then really, as relative necessity, and finally as absolute necessity.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › Actuality
+Citations:
+  Second, it is actuality proper. Actuality, possibility, and necessity constitute the formal moments of the absolute, or its reflection.
+    — The Science of Logic, Actuality (tr. di Giovanni)
+    DE: Zweitens: die eigentliche Wirklichkeit. Wirklichkeit, Möglichkeit und Notwendigkeit machen die formellen Momente des Absoluten oder die Reflexion desselben aus.
+    — Wissenschaft der Logik II, Werke 6, S. 186
+  So, as the manifestation that it is nothing, that it has no content, save to be the manifestation of itself, the absolute is absolute form.
+    — The Science of Logic, Actuality › Actuality (tr. di Giovanni)
+    DE: So als die Manifestation, daß es sonst nichts ist und keinen Inhalt hat, als die Manifestation seiner zu sein, ist das Absolute die absolute Form.
+    — Wissenschaft der Logik II, Werke 6, S. 201
+  Being is not yet actual; it is the first immediacy
+    — The Science of Logic, Actuality › Actuality (tr. di Giovanni)
+    DE: Das Sein ist noch nicht wirklich: es ist die erste Unmittelbarkeit …
+    — Wissenschaft der Logik II, Werke 6, S. 201
+  Actuality also stands higher than concrete existence.
+    — The Science of Logic, Actuality › Actuality (tr. di Giovanni)
+    DE: Die Wirklichkeit steht auch höher als die Existenz.
+    — Wissenschaft der Logik II, Werke 6, S. 201

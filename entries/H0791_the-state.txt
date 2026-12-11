@@ -55,13 +55,15 @@ Phr:
   Deutschland ist kein Staat mehr [Ger.] [Hegel, German Constitution]
 
 # ---- Hegel ----
-Def: The state is the actuality of the ethical Idea: ethical spirit as the substantial will, knowing and thinking itself and accomplishing what it knows. It is rational in and for itself, the actuality of concrete freedom, in which freedom attains its supreme right; it comprises constitutional law, international law, and world history.
+Def: The state is the actuality of the ethical Idea: ethical spirit as the substantial will, knowing and thinking itself and accomplishing what it knows. It is rational in and for itself, the actuality of concrete freedom, in which freedom attains its supreme right; it comprises constitutional law, international law, and world history. Like the solar system, the state is a system of three syllogisms, in which the single person, the particularity of needs and civil society, and the universal of law and government each mediate the other two.
 Texts:
   The Philosophy of Right
     §75
     §256
     §§257–360
     §269
+  The Encyclopaedia Logic
+    §198 Remark
   Lectures on the Philosophy of Religion
     Werke 17, S. 332
     Werke 16, S. 81–82
@@ -75,6 +77,10 @@ Texts:
     Werke 1, S. 234
     Werke 1, S. 461
 Citations:
+  In the practical sphere, for instance, the State is a system of three syllogisms just like the solar system.
+    — Encyclopedia §198, Remark (tr. Geraets, Suchting and Harris)
+    DE: Wie das Sonnensystem, so ist z. B. im Praktischen der Staat ein System von drei Schlüssen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §198 Anmerkung, Werke 8, S. 356
   The state is the actuality of the ethical Idea. It is ethical spirit as the substantial will manifest and clear to itself, knowing and thinking itself, accomplishing what it knows and insofar as it knows it.
     — The Philosophy of Right §257 (tr. Knox, rev. Houlgate)
     DE: Der Staat ist die Wirklichkeit der sittlichen Idee - der sittliche Geist, als der offenbare, sich selbst deutliche, substantielle Wille, der sich denkt und weiß und das, was er weiß und insofern er es weiß, vollführt.

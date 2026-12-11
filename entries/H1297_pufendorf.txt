@@ -1,0 +1,28 @@
+# 1297 Pufendorf
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division
+G: Pufendorf
+Gloss: Samuel von Pufendorf, the German natural lawyer who grounded the state in the drive to sociability.
+HGloss: Pufendorf, who made the human drive to sociability the principle of private and public right.
+
+N:
+  Pufendorf; natural law, law of nature and of nations, sociability, the social drive; duties of man and citizen
+  peace and security; inner duties turned into outer coercive duties
+
+Adj:
+  Pufendorfian, jusnaturalist
+
+F:
+  Latin: De iure naturae et gentium, De officio hominis et civis, socialitas
+
+# ---- Hegel ----
+Def: In the struggle to fix legal relations in the state, reflective thought asserted itself. With Pufendorf (1632–1694), as with Grotius, the human drives, instinct, the social drive, were made the principle, and these drives and needs were taken as the inner foundation of private and public right, from which duties were derived for governments and rulers too, so that human freedom might be part of it. The foundation of the state is the drive to sociability; its highest end is the peace and security of social life, through turning inner duties of conscience into outer coercive duties.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 230
+Citations:
+  Und wie bei Hugo Grotius, so ist es ebenso auch bei Pufendorf geschehen, daß der menschliche Kunsttrieb, Instinkt, Geselligkeitstrieb usf. zum Prinzip gemacht worden ist.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 230
+    Tr: And as with Hugo Grotius, so too with Pufendorf it happened that the human artistic drive, instinct, the drive to sociability and so on were made the principle.
+  Das Fundament des Staats ist der Trieb zur Geselligkeit, - der höchste Zweck des Staats Friede und Sicherheit des geselligen Lebens durch Verwandlung der inneren Gewissenspflichten in äußere Zwangspflichten.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 230
+    Tr: The foundation of the state is the drive to sociability; the highest end of the state is the peace and security of social life through turning inner duties of conscience into outer coercive duties.
