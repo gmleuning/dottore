@@ -176,7 +176,7 @@ The system's structure (names, numbering, which entry sits under which) stays in
 
 ## Adding quotations from a text by hand
 
-Quotations chosen by hand from a text (the Wastebook aphorisms, the Frankfurt poems, the early writings of *Werke* 1)
+Quotations chosen by hand from a text (the Wastebook aphorisms, the Frankfurt poems, *Werke* 1 and 2)
 are written as a quotation sheet in `tools/quotes/`, one per text, checked against `data/txt`, and then applied to
 `entries/`. The sheet records what was taken and why it was filed where it is; `entries/` stays the book.
 
@@ -189,11 +189,11 @@ A sheet starts with a header naming the text (`Title`, as `Texts` and the Englis
 the translation's file, the German file in `data/txt`, `DE-cite` and `DE-location` (the German source line and the
 `Texts` location, with `{page}` for the page: `Jenaer Schriften, Werke 2, S. {page}`, or `Rosenkranz, Hegels Leben
 (1844), S. {page}` for German printed there), and `Order: same` when the translation keeps the German order. Then one
-block per quotation, headed `## H0123 Entry name`, with `Page` (where the German starts), `EN` (the translation, word
+block per quotation, headed `## H0123 Entry name`, with `Page` (where the German starts, or a range such as `422–423` for the source line), `EN` (the translation, word
 for word), `DE`, and optionally `Title` (the piece, when a sheet covers several), `Shown` (the English as the page
 shows it, when the translation is revised: the source line then reads `tr. …, rev.`), any number of `Phr` lines
 (phrases for the entry's Phr row, with their attribution in brackets) and a `Note` (why it is filed here, what was
-revised; never written to the entry). A block without `EN` is a German-only citation. ` … ` marks a cut; each part is
+revised; never written to the entry). A block without `EN` is a German-only citation; a sheet of only such blocks leaves out the translator and translation file. ` … ` marks a cut; each part is
 looked for in order. A German file other than the *Werke* is kept in `data/txt` in the same one-page-per-line form.
 
 The check finds every part of the English in the translation and of the German on its page or the next, listing what

@@ -45,6 +45,7 @@ Phr:
   wonder is the beginning of philosophy [Plato]
   the love of wisdom
   the questions philosophy does not answer are answered in that they should not be so posed [Hegel, Wastebook]
+  die Welt der Philosophie eine verkehrte Welt [Ger.] [Hegel, Critical Journal]
 
 # ---- Hegel ----
 Def: Philosophy is the unity of art and religion: the intuition of art and the representing totality of religion are held together, gathered into simple spiritual intuition and raised to self-conscious thinking. It is the concept of art and religion thinkingly known, in which the diversity of the content is cognized as necessary and this necessity as free. It shares its content with religion and differs from it in the form of thought.
@@ -71,6 +72,9 @@ Texts:
     Werke 2, S. 558
   Early Writings
     Werke 1, S. 422–423
+  Jena Writings
+    Werke 2, S. 22
+    Werke 2, S. 182
 Citations:
   This knowledge is thus the thinkingly cognized concept of art and religion, in which the diversity in the content is cognized as necessary, and this necessity is cognized as free.
     — Encyclopedia §572 (tr. Wallace and Miller, rev. Inwood)
@@ -116,3 +120,7 @@ Citations:
     — Jenaer Schriften, Werke 2, S. 558
   Die Philosophie muß eben darum mit der Religion aufhören, weil jene ein Denken ist, also einen Gegensatz teils des Nichtdenkens hat, teils des Denkenden und des Gedachten
     — Frühe Schriften, Werke 1, S. 422–423
+  Wenn die Macht der Vereinigung aus dem Leben der Menschen verschwindet und die Gegensätze ihre lebendige Beziehung und Wechselwirkung verloren haben und Selbständigkeit gewinnen, entsteht das Bedürfnis der Philosophie.
+    — Jenaer Schriften, Werke 2, S. 22
+  Die Philosophie ist ihrer Natur nach etwas Esoterisches, für sich weder für den Pöbel gemacht noch einer Zubereitung für den Pöbel fähig … im Verhältnis zu diesem ist an und für sich die Welt der Philosophie eine verkehrte Welt.
+    — Jenaer Schriften, Werke 2, S. 182
