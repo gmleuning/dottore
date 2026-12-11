@@ -1,0 +1,58 @@
+# 1016 Wood
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › b. Sculpture › iii. Different Kinds of Sculpture › 2. Materials for Sculpture
+G: Holz
+Gloss: Carving in wood.
+HGloss: Carving in wood, the earliest material of sculpture.
+
+N:
+  wood; woodcarving, timber, linden wood, carved wood, wooden idol
+  wood-carving, woodwork, wooden image, carved figure, limewood, oak, cedar, the carver, whittling
+  xylography
+
+V:
+  carve, whittle, hew
+  cut, incise, saw, cleave, split, splinter, chip
+  chisel
+  fashion, shape, gouge
+
+Adj:
+  wooden, ligneous, carved
+  sylvan, arboreous, woody
+  hewn, whittled, xyloid
+
+Adv:
+  in wood
+  from the block
+
+F:
+  Greek: xoanon [wooden cult image]
+
+Phr:
+  the oldest images were of wood
+  carved from the tree
+  the first idols
+
+# ---- Hegel ----
+Def: Wood is one of the oldest materials for images of the gods, which began as a post with a head set on it, and it was still used in the time of Phidias, gilded or joined with marble. On the whole, unless gilded or overlaid, its grain makes it unsuited to grand works and better for small ones, as in the Middle Ages.
+Texts:
+  Aesthetics
+    Sculpture › The Different Kinds of Portrayal and Material › Materials for Sculpture › Wood
+  The Phenomenology of Spirit
+    ¶553
+Citations:
+  A stick, a post on the top of which a head was placed—that was the beginning. Many of the earliest temple images are wooden but even in the time of Phidias this material was still used.
+    — Aesthetics, Materials for Sculpture › Wood (tr. Knox)
+    DE: Ein Stock, ein Pfosten, auf den oben ein Kopf aufgesetzt wurde, machte den Anfang. Von den frühesten Tempelbildern sind viele aus Holz, doch auch zu Phidias' Zeit blieb dies Material noch in Gebrauch.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 439
+  But on the whole, unless wood is gilded or otherwise overlaid, it seems on account of its own grain, and the way the grain runs, to be unsuited for grand works and more adapted to smaller ones
+    — Aesthetics, Materials for Sculpture › Wood (tr. Knox)
+    DE: Im ganzen aber scheint das Holz, wenn es nicht mit Gold oder sonst in anderer Weise überzogen wird, der eigenen Fasern sowie des Zuges dieser Fasern wegen gegen das Großartige zu sein und sich mehr zu kleineren Arbeiten zu eignen …
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 439
+  The oldest sculptures are painted wood, like the Egyptian idols, and the same is true even in the case of the Greeks.
+    — Aesthetics (tr. Knox)
+    DE: Die ältesten Skulpturwerke sind bemaltes Holz, wie die ägyptischen Idole, und ähnliches gibt es auch bei den Griechen.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 358
+  What faith reveres is, to faith, without question neither stone nor wood, nor bread-dough, nor any other sort of temporal, sensuous thing.
+    — The Phenomenology of Spirit ¶553 (tr. Pinkard)
+    DE: Was er verehrt, ist ihm durchaus weder Stein oder Holz oder Brotteig noch sonst ein zeitliches sinnliches Ding.
+    — Phänomenologie des Geistes, Werke 3, S. 409

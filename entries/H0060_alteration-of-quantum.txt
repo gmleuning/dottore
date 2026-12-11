@@ -8,7 +8,7 @@ N:
   alteration of quantum; increase, increment, augmentation, accretion, accrual, accumulation, growth, gain, rise, upturn, uptick, upswing, escalation, inflation, amplification, multiplication; decrease, decrement, diminution, reduction, abatement, decline, drop, fall, downturn, downtick, deflation, contraction, shrinkage, attrition, erosion, loss; fluctuation, variation, oscillation, swing, flux; more and less, plus and minus; difference, delta, Δ, margin, differential, eduction, sufflation†, insufflation, perflation†, afflation†, contango, tare and tret†
   enlargement, extension, dilatation &c H0228, accession, development, aggravation, ascent &c H0238, exaggeration exacerbation, spread &c H0042, flood tide, produce, product, profit, saturity†
   expansion, increase of size, ampliation†, aggrandizement, pullulation, dilation, rarefaction, turgescence†, turgidness, turgidity, dispansion†, obesity &c H0228, hydrocephalus, dropsy†, tumefaction, intumescence, tumor, diastole, distension, puffing, puffiness, pandiculation†, patefaction†, altiloquence†, superaltation†
-  subsidence, descent &c H0243, reflux, depreciation, deterioration &c H0803, anticlimax, mitigation &c H0131
+  subsidence, descent &c H0243, reflux, depreciation, deterioration &c H0805, anticlimax, mitigation &c H0131
   lessening, subtraction, declension, shrinking &c H0228, coarctation, abridgment &c H0230, extenuation, angustation†
   compaction, attenuation, tabes, tabefaction†, marasmus
   increase and decrease, variation of amount, change of size
@@ -16,7 +16,7 @@ N:
 
 V:
   increase, augment, grow, swell, rise, mount, wax, add, accrue, accumulate, escalate, inflate, amplify, multiply, enlarge, magnify, boost, step up, ratchet up; decrease, diminish, lessen, reduce &c H0228, decline, drop, fall, wane, ebb, shrink &c H0228, contract, deflate, abate, attenuate, taper, dwindle, erode, whittle down, ratchet down; fluctuate, vary, oscillate, coarctate†, upgrow†
-  abridge &c H0230, drop off, fall off, tail off, fall away, waste, wear, descend &c H0243, subside, melt away, die away, retire into the shade, hide its diminished head, fall to a low ebb, run low, languish, decay &c H0803, crumble
+  abridge &c H0230, drop off, fall off, tail off, fall away, waste, wear, descend &c H0243, subside, melt away, die away, retire into the shade, hide its diminished head, fall to a low ebb, run low, languish, decay &c H0805, crumble
   become small, become smaller, grow less, narrow, shrivel, collapse, wither, lose flesh, wizen
   add to, dilate &c H0228, get ahead
   become larger &c H0228, expand, widen, incrassate†, gather, fill out, deploy, take open order, stretch, mantle, grow up, spring up, bud, shoot, sprout, germinate, put forth, vegetate, pullulate, open, burst forth, gain flesh, gather flesh, outgrow, spread like wildfire, overrun, inspissate†

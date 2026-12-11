@@ -18,7 +18,7 @@ N:
 V:
   conjecture, surmise, guess, speculate, suppose, suspect, wonder, hazard, venture, hedge, presurmise†, wis†
   divine, presume
-  be probable, give color to, lend color to, point to, imply &c H0776, bid fair &c H1164, stand fair for, stand a good chance, run a good chance
+  be probable, give color to, lend color to, point to, imply &c H0778, bid fair &c H1166, stand fair for, stand a good chance, run a good chance
   think likely, dare say, flatter oneself, expect &c H0646, count upon &c H0667
   be improbable, have a small chance
   question
@@ -59,7 +59,7 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › Judgment › The judgment of the concept › The problematic judgment
   Nuremberg and Heidelberg Writings
-    Werke 4, S. 137
+    Werke 4, S. 136
 Citations:
   The problematic judgment is the assertoric judgment in so far as the latter must be taken positively as well as negatively.
     — The Science of Logic, The judgment of the concept › The problematic judgment (tr. di Giovanni)
@@ -70,7 +70,7 @@ Citations:
     DE: Somit ist das Subjekt selbst in seine Allgemeinheit oder objektive Natur, sein Sollen, und in die besondere Beschaffenheit des Daseins unterschieden.
     — Wissenschaft der Logik II, Werke 6, S. 348
   Insofern dadurch nur die Möglichkeit vorhanden ist, daß dem Subjekt das eine oder das entgegengesetzte Prädikat zukomme, so ist das Urteil problematisch.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 137
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 136
   In the problematic judgment as such, however, this positing is more immanent than it is in these others, for in it the content of the predicate is the connection of the subject to the concept – here, therefore, the determination of the immediate as something contingent is itself present.
     — The Science of Logic (tr. di Giovanni)
     DE: Im problematischen Urteile als solchem ist aber dies Setzen immanenter als in den erwähnten Urteilen, weil in jenem der Inhalt des Prädikats die Beziehung des Subjekts auf den Begriff ist, hier hiermit die Bestimmung des Unmittelbaren als eines Zufälligen selbst vorhanden ist.

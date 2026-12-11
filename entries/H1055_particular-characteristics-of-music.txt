@@ -1,0 +1,58 @@
+# 1055 Particular Characteristics of Music
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music
+G: Besondere Bestimmungen der musikalischen Ausdrucksmittel
+Gloss: The particular features of music.
+HGloss: The particular means by which music shapes tones: measure, harmony, melody.
+
+N:
+  particular characteristics of music; time, harmony, melody
+  rhythm, measure, timbre, intonation, tone
+  harmonics, thorough-bass, fundamental-bass, counterpoint, faburden
+  concord, emmeleia†, unison, unisonance†, homophony, euphony, euphonism†, tonality, consonance, consent, part
+  music, concert, strain, tune, air, aria, arietta, work, number, opus, sonata, rondo, pastorale, cavatina, roulade, fantasia, concerto, overture, symphony, variations, cadenza, cadence, fugue, canon, quodlibet, serenade, dithyramb, opera, operetta, oratorio, composition, movement, stave, toccata
+  composer, harmonist†, contrapuntist &c H1065
+  tonic, key note, leading note, fundamental note, supertonic, mediant, dominant, submediant†, subdominant, octave, tetrachord, major key, minor key, major scale, minor scale, major mode, minor mode, passage, phrase
+  breve, semibreve [Mus.], minim, crotchet, quaver, semiquaver, demisemiquaver, hemidemisemiquaver, sustained note, drone, burden
+  the means of musical expression, the elements of music
+
+V:
+  specify
+  be harmonious, harmonize, chime, symphonize†, transpose, put in tune, accord, string
+  particularize, detail, distinguish, modulate
+
+Adj:
+  particular
+  melodious, musical, melic, tuneful, tunable, sweet, dulcet, canorous†, mellow, mellifluous, soft, clear, clear as a bell, silvery, euphonious, euphonic, euphonical†, symphonious, enchanting &c H0672, fine-toned, full-toned, silver-toned, numerose†
+  measured, rhythmical, diatonic, chromatic, enharmonic
+  harmonious, harmonical†, in concord, in tune, in concert, unisonant†, concentual†, symphonizing†, homophonous, assonant, ariose†, consonant
+  special, specific, rhythmic, harmonic, melodic, tonal
+
+Adv:
+  in particular
+  harmoniously, in harmony, as one
+  specifically, in detail, severally
+
+F:
+  German: Vorspiel
+  French: piece of music, rondeau, piece of music &c H1050
+  Italian: notturno, passamezzo
+
+Phr:
+  rhythm, harmony, melody
+  time, harmony and melody
+  the hidden soul of harmony [Milton]
+
+# ---- Hegel ----
+Def: The particular characteristics of music concern the means by which notes become not a natural shriek of feeling but its developed artistic expression. A single note is independent and complete, gaining its own definiteness only through relation to others, a relation external to it, made by a composer for a hearer. These means are the measure of time, harmony and melody.
+Texts:
+  Aesthetics
+    Music › Particular Characteristics of Music's Means of Expression
+Citations:
+  [T]he next question is about the means that make it possible and necessary for the notes not to be a purely natural shriek of feeling
+    — Aesthetics, Music › Particular Characteristics of Music's Means of Expression (tr. Knox)
+    DE: … daß sie den Ton zum Tonen der subjektiven Innerlichkeit gestalten und beseelen müsse, fragt es sich jetzt weiter, wodurch es möglich und notwendig werde …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 157
+  Bringing different notes together in specific relations is therefore something, if not contradicting the essence of the note, still only artificial and not otherwise already present naturally.
+    — Aesthetics, Music › Particular Characteristics of Music's Means of Expression (tr. Knox)
+    DE: Die Zusammenstellung verschiedener Tone zu bestimmten Verhältnissen ist daher etwas, wenn auch nicht dem Wesen des Tons Widerstrebendes, doch aber erst Gemachtes und nicht sonst schon in der Natur Vorhandenes.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 160

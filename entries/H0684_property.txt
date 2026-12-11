@@ -9,8 +9,8 @@ N:
   personal property, personal estate, personal effects, movables, stock, stock in trade, things, traps, rattletraps, paraphernalia, equipage &c H0206
   seizin [Law], seisin [Law], occupancy, tenure, tenancy, dependency
   interest, stake, right, claim, demand, vested interest, contingent interest, beneficial interest, equitable interest, use, trust, benefit, legal estate, equitable estate
-  means, resources, circumstances, wealth &c H0763, money &c H0757, what one is worth, what one will cut up for, estate and effects
-  lordship, seignority†, empire &c H0792
+  means, resources, circumstances, wealth &c H0765, money &c H0765, what one is worth, what one will cut up for, estate and effects
+  lordship, seignority†, empire &c H0794
   landed property, land, lands, tenements, hereditaments, corporeal hereditaments, incorporeal hereditaments, acres, ground &c H0320, acquest†, messuage, toft
   dower, dowry, jointure, appanage, inheritance, heritage, alimony, legacy &c H0693, Falcidian law, paternal estate, thirds
   possessor, holder, occupant, occupier, tenant, person in possession, man in possession, renter, lodger, lessee, underlessee†, zemindar†, ryot, tenant on sufferance, tenant at will, tenant from year to year, tenant for years, tenant for life, indweller†, commorant†, oppidan, cottier, backsettler†
@@ -69,7 +69,7 @@ Texts:
     ¶429
     ¶436
   The Philosophical Propaedeutic
-    Werke 4, S. 238
+    Werke 4, S. 237
   The Encyclopaedia Logic
     §120
   Lectures on the History of Philosophy
@@ -92,13 +92,13 @@ Citations:
   Property is the legal side of the Dominium and Possession is only the external side, namely that something is in my power.
     — The Philosophical Propaedeutic (tr. Miller)
     DE: Das Eigentum ist die rechtliche Seite des Dominiums, und der Besitz ist nur die äußerliche Seite, daß etwas überhaupt in meiner Gewalt ist.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 238
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 237
   Eigentum ist ein Besitz, der mir als dieser Person angehört, worin meine Person als solche zur Existenz, zur Realität kommt.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 126
   My inner idea [Vorstellzl1Ig] and will that something should be mine is not enough to constitute property, which is the existence [Dasein] of personality; on the contrary, this requires that I should take possession of it.
     — The Philosophy of Right §49 (tr. Nisbet)
     DE: S yi Zum Eigentum als dem Dasein der Persönlichkeit ist meine innerliche Vorstellung und Wille, daß etwas mein sein solle, nicht hinreichend, sondern es wird dazu die Besitzergreifung erfordert.
-    — Grundlinien der Philosophie des Rechts, §49, Werke 7, S. 114
+    — Grundlinien der Philosophie des Rechts, §49, Werke 7, S. 114–115
   Alle Dinge können Eigentum des Menschen werden, weil dieser freier Wille und als solcher an und für sich ist, das Entgegenstehende aber diese Eigenschaft nicht hat.
     — Grundlinien der Philosophie des Rechts, §44 Zusatz, Werke 7, S. 106
   In property, my will is personal, but the person is a specific entity [eitZ Die ses]; thus, property becomes the personal aspect of this specific will.

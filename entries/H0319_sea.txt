@@ -13,7 +13,7 @@ N:
   sailor, mariner, navigator, seaman, seafarer, seafaring man, dock walloper [Slang], tar [Slang], jack tar, able seaman, A. B, man-of-war's man, bluejacket, galiongee†, galionji†, jolly [Slang], midshipman, middy [Slang], skipper, shipman, boatman, ferryman, waterman, lighterman†, bargeman, longshoreman, bargee, gondolier, oar, oarsman, rower, boatswain, cockswain†, coxswain, steersman
   ship, vessel, craft, bottom
   navy, fleet, flotilla, shipping
-  man of war &c H0801, transport, tender, storeship†, merchant ship, merchantman, packet, liner, whaler, slaver, collier, coaster, lighter, fishing boat, pilot boat, trawler, hulk, yacht, baggala†, floating hotel, floating palace, ocean greyhound
+  man of war &c H0803, transport, tender, storeship†, merchant ship, merchantman, packet, liner, whaler, slaver, collier, coaster, lighter, fishing boat, pilot boat, trawler, hulk, yacht, baggala†, floating hotel, floating palace, ocean greyhound
   bark, barque, brig, snow, hermaphrodite brig, brigantine, barkantine†, schooner, topsail schooner, for and aft schooner, three masted schooner, sloop, cutter, corvette, clipper, foist, yawl, dandy, ketch, smack, lugger, barge, hoy, cat, buss, sailer, sailing vessel, windjammer, steamer, steamboat, steamship, ocean liner, cruiseship, ship of the line, mail steamer, paddle steamer, screw steamer, tug, line of steamers
   destroyer, cruiser, frigate, landing ship, LST, aircraft carrier, carrier, flattop, nuclear powered carrier, submarine, submersible, atomic submarine
   boat, pinnace, launch, life boat, long boat, jolly boat, bum boat, fly boat, cock boat, ferry boat, canal boat, swamp boat, ark, bully, battery, bateau, broadhorn†, dory, droger†, drogher, dugout, durham boat, flatboat, galiot†, shallop†, gig, funny, skiff, dingy, scow, cockleshell, wherry, coble, punt, cog, kedge, lerret†, eight oar, four oar, pair oar, randan†, outrigger, float, raft, pontoon, prame†, iceboat, ice canoe, ice yacht
@@ -65,7 +65,7 @@ Citations:
   But the neutral earth, the sea, is equally the movement of ebb and flow, a composite movement resulting from the changing positions of sun and moon and from the shape of the earth.
     — Encyclopedia §341, Addition (tr. Miller)
     DE: Die neutrale Erde aber, das Meer, ist ebenso die Bewegung der Ebbe und Flut, eine aus der veränderten Stellung von Sonne und Mond sowie aus der Gestalt der Erde zusammengesetzte.
-    — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 362
+    — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 363
   The sea contains within it the principle of life (Lebendigkeit) in a more immanent manner than does the land
     — Encyclopedia §341, Addition (tr. Miller)
     DE: Das Meer enthält insofern die Lebendigkeit immanenter in ihm selbst als das Land, als seine Flüssigkeit der Punktualisierung der Lebendigkeit zum Lebendigen nicht zugibt …

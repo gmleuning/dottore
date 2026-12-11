@@ -5,7 +5,7 @@ Gloss: An experience kept in the mind, detached from its original place and time
 HGloss: The intuition freed from its immediacy and placed in the mind's own space and time.
 
 N:
-  image &c H0834; mental image, picture, impression, likeness, afterimage, memory image, mental picture, icon
+  image &c H0836; mental image, picture, impression, likeness, afterimage, memory image, mental picture, icon
   similitude, semblance, representation, resemblance
   idea
   copy, counterpart, effigy
@@ -53,7 +53,7 @@ Citations:
   The image no longer has the complete determinacy that the intuition has, and is wilful or contingent, in general isolated from the external place, the time, and the immediate context in which the intuition stood.
     — Encyclopedia §452 (tr. Wallace and Miller, rev. Inwood)
     DE: Das Bild hat nicht mehr die vollständige Bestimmtheit, welche die Anschauung hat, und ist willkürlich oder zufällig, überhaupt isoliert von dem äußerlichen Orte, der Zeit und dem unmittelbaren Zusammenhang, in dem sie stand.
-    — Enzyklopädie III: Die Philosophie des Geistes, §452, Werke 10, S. 258
+    — Enzyklopädie III: Die Philosophie des Geistes, §452, Werke 10, S. 258–259
   However, what is represented gains this immortality only at the cost of the clarity and freshness of the immediate individuality, the all round determinacy, of what is intuited; the intuition is obscured and blurred, when it becomes an image.
     — Encyclopedia §452, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Das Vorgestellte gewinnt jedoch jene Unvergänglichkeit nur auf Kosten der Klarheit und Frische der unmittelbaren, nach allen Seiten fest bestimmten Einzelheit des Angeschauten; die Anschauung verdunkelt und verwischt sich, indem sie zum Bilde wird.
@@ -61,7 +61,7 @@ Citations:
   Hence feeling, intuition, image, etc., are the forms of this content, a content that remains one and the same, whether it be felt, intuited, represented, or willed, and whether it be only felt, or felt, intuited, etc., with an ad mixture of thought, or whether it is thought quite without any ad mixture. In any one of these forms or in a mixture of several of them, the content is ob-ject of our consciousness.
     — Encyclopedia §3 (tr. Geraets, Suchting and Harris)
     DE: Gefühl, Anschauung, Bild usf. sind insofern die Formen solchen Inhalts, welcher ein und derselbe bleibt, ob er gefühlt, angeschaut, vorgestellt, gewollt und ob er nur gefühlt oder aber mit Vermischung von Gedanken gefühlt, angeschaut usf. oder ganz unvermischt gedacht wird.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §3, Werke 8, S. 45
+    — Enzyklopädie I: Die Wissenschaft der Logik, §3, Werke 8, S. 44
   So an image takes form from sensation; 'image' is sensation in a universal mode.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
   Images are already more universal than intuitions; they still have, however, a sensory-concrete content whose relation to another such content is I myself.
@@ -71,4 +71,4 @@ Citations:
   The content of the images has, on account of irs immediacy or sensoriness, the form ofJinitude, of relation to an Other.
     — Encyclopedia §455 (tr. Wallace and Miller, rev. Inwood)
     DE: Der Inhalt der Bilder hat, wegen seiner Unmittelbarkeit oder Sinnlichkeit, die Form der Endlichkeit, der Beziehung auf Anderes.
-    — Enzyklopädie III: Die Philosophie des Geistes, §455, Werke 10, S. 264
+    — Enzyklopädie III: Die Philosophie des Geistes, §455, Werke 10, S. 265

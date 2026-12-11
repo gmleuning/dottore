@@ -89,6 +89,10 @@ Slang:
   juiced
   tripping, wired, cracked out, strung out
 
+Inst:
+  cigar, tequila, margarita, martini, vape, bootleg, downer, sedative, methamphetamine, hock, liqueur, bock, bennie, homebrew, bitters, rickey, diazepam
+  street drug, alcoholic drink, alcoholic beverage, strong drink, hard drink, proof spirit, soft drug, mixed drink, rice beer, neutral spirits, hard liquor, gateway drug, home brew, pep pill [Slang], hard cider, sedative drug, ethyl alcohol, white wine, table wine, rose wine, red wine, pink wine, smoking mixture, generic wine, dessert wine, altar wine, sparkling wine, blush wine, fortified wine, spruce beer, rowan vodka, rowan berry vodka, jug wine, ardent spirits, sedative-hypnotic drug, sedative-hypnotic, amphetamine sulfate, creme de cacao, walnut liqueur, vanilla liqueur, sweet cherry liqueur, raspberry liqueur, quince liqueur, plum liqueur, peach liqueur, orange liqueur, mulberry liqueur, cranberry liqueur, coffee liqueur, blueberry liqueur, blackberry liqueur, apricot liqueur, aqua vitae, methamphetamine hydrochloride, draft beer
+
 F:
   German: Gemüt [heart, disposition], Ahnung [presentiment], Rausch, Trunkenheit, Kater [hangover], Betäubung [stupor], unbewusst, Unbewusste, Unbewusstheit, Unbewusstsein
   Latin: ebrietas, temulentia, crapula
@@ -122,7 +126,7 @@ Texts:
   The Philosophy of Mind
     §§405–406
   Berlin Writings
-    Werke 11, S. 546
+    Werke 11, S. 548
 Citations:
   Initially the feeling individuality is indeed a monadic individual, but, being immediate, it is not yet Itself, not a subject reflected into itself, and is therefore passive.
     — Encyclopedia §405 (tr. Wallace and Miller, rev. Inwood)
@@ -131,6 +135,6 @@ Citations:
   A magical force is one whose effect is not determined by the interconnection, the conditions and mediations of objective relationships
     — Encyclopedia §405, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Eine magische Gewalt ist diejenige, deren Wirkung nicht nach dem Zusammenhange, den Bedingungen und Vermittlungen der objektiven Verhältnisse bestimmt ist …
-    — Enzyklopädie III: Die Philosophie des Geistes, §405 Zusatz, Werke 10, S. 127
+    — Enzyklopädie III: Die Philosophie des Geistes, §405 Zusatz, Werke 10, S. 127–128
   Aber nicht frei und mächtig ihrer selbst ist die Seele, insofern ihr noch unabgeschiedene, unmittelbar ihr immanente Bestimmungen zukommen, insofern sie somit überhaupt noch auf unmittelbare, natürliche Weise existiert. Es ist gerade um der noch unmittelbaren Einheit der erst empfindenden Individualität mit sich [willen], daß die Seele in dieser Form als subjektive Seele zu bestimmen ist, - zum Unterschiede von der Objektivität des Bewußtseins und dann des Verstandes.
-    — Berliner Schriften, Werke 11, S. 546
+    — Berliner Schriften, Werke 11, S. 548

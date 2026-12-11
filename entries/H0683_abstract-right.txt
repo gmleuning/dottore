@@ -15,15 +15,15 @@ N:
 V:
   entitle, own, claim, assert one's right, be a person
   demand, call upon for, come upon for, appeal to for, revendicate†, reclaim, exact, insist on, insist upon, challenge, take one's stand, make a point of, require, lay claim to, assume, arrogate, make good, substantiate, vindicate a claim, vindicate a right, fit for, qualify for, make out a case
-  give a right, confer a right, authorize &c H0778, sanctify, legalize, ordain, prescribe, allot
+  give a right, confer a right, authorize &c H0780, sanctify, legalize, ordain, prescribe, allot
   use a right, assert, enforce, put in force
   have right to, have title to, have claim to, be entitled to, have a claim upon, belong to &c H0684
   respect others as persons
 
 Adj:
   legal, juridical, formal, abstract, proprietary, rightful
-  legitimate, justifiable, as it should be, as it ought to be, lawful &c H0778
-  allowable &c H0778, licit, legalized &c H0774, unforbid†, unforbidden†
+  legitimate, justifiable, as it should be, as it ought to be, lawful &c H0780
+  allowable &c H0780, licit, legalized &c H0776, unforbid†, unforbidden†
   square, unexceptionable, equitable, fit, fitting, correct, proper, meet, befitting, becoming, seemly, decorous, creditable, up to the mark, right as a trivet, just the thing, quite the thing
   having a right to, entitled to, claiming, deserving, meriting, worthy of
   personal
@@ -67,7 +67,7 @@ Citations:
   In relation to action in the concrete and to moral and ethical relations, abstract right is, in contrast with the further content which these involve, only a possibility, and to have a right is therefore to have only a permission or a warrant.
     — The Philosophy of Right §38 (tr. Knox, rev. Houlgate)
     DE: In Beziehung auf die konkrete Handlung und moralische und sittliche Verhältnisse ist gegen deren weiteren Inhalt das abstrakte Recht nur eine Möglichkeit, die rechtliche Bestimmung daher nur eine Erlaubnis oder Befugnis.
-    — Grundlinien der Philosophie des Rechts, §38, Werke 7, S. 96
+    — Grundlinien der Philosophie des Rechts, §38, Werke 7, S. 96–97
   In abstract right, I have the right and someone else has the corresponding duty; and in morality, it is merely an obligation that the right of my own knowledge and volition, and of my welfare, should be united with my duties and exist objectively.
     — The Philosophy of Right §155 (tr. Nisbet)
     DE: Im abstrakten Rechte habe Ich das Recht und ein anderer die Pflicht gegen dasselbe, - im Moralischen soll nur das Recht meines eigenen Wissens und Wollens sowie meines Wohls mit den Pflichten geeint und objektiv sein. ►[zu §155] Pflichten sind bindende Beziehungen, Verhältnisse zur substantiellen Sittlichkeit - aber diese ist mein Wesen, hat durch mich selbst Dasein - Ihr Dasein, d. i. ihr Recht, daß ich sie, ihr Dasein, respektiere, meine Pflicht, - ist auch mein Recht, es ist das Dasein meiner Freiheit.

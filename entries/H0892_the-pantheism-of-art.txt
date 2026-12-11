@@ -1,0 +1,48 @@
+# 892 The Pantheism of Art
+# Spirit › 3. Absolute Spirit › I. Art › β. The Forms of Art › a. Symbolic Art › ii. The Symbolism of the Sublime
+G: Der Pantheismus der Kunst
+Gloss: Art that sees the one divine in all things.
+HGloss: The affirmative sublime, the pantheism of Indian and Persian poetry and of Christian mysticism.
+
+N:
+  the pantheism of art; the One in all things
+  artistic pantheism, pantheistic poetry, the all-one, the divine in all, the immanence of the One
+
+V:
+  merge, dissolve, unite, love mystically
+  pervade, immerse, lose oneself, see God in all
+
+Adj:
+  pantheistic, mystical, devotional
+  immanent, all-pervading, God-intoxicated
+
+Adv:
+  mystically, in all things
+  pantheistically
+
+F:
+  Arabic: waḥdat al-wujūd [unity of being], fanāʾ [annihilation in God], ʿishq [divine love]
+  Persian: Ḥāfiẓ
+  Sanskrit: the Bhagavad Gītā, tat tvam asi
+  German: Entbildung [the stripping away of images] [Eckhart], Gelassenheit [releasement] [Eckhart, Heidegger]
+
+Phr:
+  God in all things
+  a world in a grain of sand
+
+# ---- Hegel ----
+Def: The pantheism of art is not the crude belief that every single thing is God, which no religion or philosophy holds, but the intuition of the all as one substance immanent in individuals, which vanish before it. Belonging primarily to the East, it sees the divine in the most excellent of things while passing beyond each, so that the substance rises sublime above them. Only poetry can express it, not visual art.
+Texts:
+  Aesthetics
+    The Symbolic Form of Art › Symbolism of the Sublime › The Pantheism of Art
+Citations:
+  The 'everything' in what has been called 'Pantheism' is therefore not this or that individual thing, but rather is 'everything' in the sense of the All, i.e. of the one substance which indeed is immanent in individuals
+    — Aesthetics, Symbolism of the Sublime › The Pantheism of Art (tr. Knox)
+    DE: … was man Pantheismus genannt hat, ist daher nicht dieses oder jenes Einzelne, sondern vielmehr das Alles im Sinne des All, d. h. des einen Substantiellen, das zwar immanent ist in den Einzelheiten, aber mit Abstraktion von der Einzelheit und deren empirischer Realität …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 470
+  Such a way of looking at things can, on this account, be expressed artistically only in poetry, not in the visual arts
+    — Aesthetics, Symbolism of the Sublime › The Pantheism of Art (tr. Knox)
+  As the first example of such pantheistic poetry we may once again cite the Indian which alongside its fantasticalness has brilliantly developed this aspect also.
+    — Aesthetics (tr. Knox)
+    DE: Wo der Pantheismus rein ist, gibt es keine bildende Kunst für die Darstellungsweise desselben. /. Indische Poesie Als erstes Beispiel solcher pantheistischen Poesie können wir wiederum die indische anführen, welche neben ihrer Phantastik auch diese Seite glänzend ausgebildet hat.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 471

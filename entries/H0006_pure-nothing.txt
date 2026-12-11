@@ -49,7 +49,7 @@ Phr:
   an ocean of dreams without a sound [Shelley]
 
 # ---- Hegel ----
-Def: Pure nothing is simple equality with itself, complete emptiness, the complete absence of determination and content, without any distinction within it. It is not mere absence in the loose sense: it makes a difference whether something or nothing is intuited or thought, so nothing is in our intuiting and thinking, as the empty intuiting and thinking itself. It thus has the same determination, or rather lack of determination, as pure being, and is altogether the same as what pure being is.
+Def: Pure nothing is simple equality with itself, complete emptiness, the complete absence of determination and content, without any distinction within it. It is not the nothing that is usually opposed to something: since something is already a determinate existent, the nothing opposed to it is the nothing of a certain something, a determinate nothing. Here nothing is taken in its indeterminate simplicity. It is not mere absence in the loose sense: it makes a difference whether something or nothing is intuited or thought, so nothing is in our intuiting and thinking, as the empty intuiting and thinking itself. It thus has the same determination, or rather lack of determination, as pure being, and is altogether the same as what pure being is.
 Texts:
   The Science of Logic
     The Doctrine of Being › Being › Nothing
@@ -68,3 +68,7 @@ Citations:
     — Encyclopedia §87 (tr. Geraets, Suchting and Harris)
     DE: Nur in und um dieser reinen Unbestimmtheit willen ist es Nichts, - ein Unsagbares', sein Unterschied von dem Nichts ist eine bloße Meinung.
     — Enzyklopädie I: Die Wissenschaft der Logik, §87, Werke 8, S. 186
+  It is customary to oppose nothing to something. Something is however already a determinate existent that distinguishes itself from another something; consequently, the nothing which is being opposed to something is also the nothing of a certain something, a determinate nothing. Here, however, the nothing is to be taken in its indeterminate simplicity.
+    — The Science of Logic, Becoming › Unity of being and nothing (tr. di Giovanni)
+    DE: Nichts pflegt dem Etwas entgegengesetzt zu werden; Etwas aber ist schon ein bestimmtes Seiendes, das sich von anderem Etwas unterscheidet; so ist also auch das dem Etwas entgegengesetzte Nichts, das Nichts von irgend Etwas, ein bestimmtes Nichts. Hier aber ist das Nichts in seiner unbestimmten Einfachheit zu nehmen.
+    — Wissenschaft der Logik I, Werke 5, S. 84

@@ -19,7 +19,7 @@ V:
   be responsible, answer for, be liable, bear the blame, own up
   incur, lay oneself open to
   be innocent
-  acquit &c H0776, exculpate &c H0776
+  acquit &c H0778, exculpate &c H0778
   impute, attribute, hold liable
 
 Adj:
@@ -28,7 +28,7 @@ Adj:
   subject
   blameworthy, reprehensible, worthy of blame, uncommendable, exceptionable, not to be thought of, bad &c H0732, vicious &c H0732
   not guilty, unguilty†, guiltless, faultless, sinless, stainless, bloodless, spotless, clear, immaculate, unspotted, unblemished, unerring, undefiled &c H0731, unhardened, Saturnian, Arcadian &c H0731, indefective†, indeficient†, scathless†
-  inculpable, unculpable†, unblamed, unblamable†, blameless, unfallen, inerrable†, above suspicion, irreproachable, irreprovable†, irreprehensible†, unexceptionable, unobjectionable, unimpeachable, salvable, venial &c H0776, inobjectionable†, veniable†
+  inculpable, unculpable†, unblamed, unblamable†, blameless, unfallen, inerrable†, above suspicion, irreproachable, irreprovable†, irreprehensible†, unexceptionable, unobjectionable, unimpeachable, salvable, venial &c H0778, inobjectionable†, veniable†
   harmless, inoffensive, innoxious†, innocuous, dove-like, lamb-like, pure, harmless as doves, innocent as a lamb, innocent as the babe unborn, more sinned against than sinning [Lear], hurtless, unobnoxious†
   virtuous &c H0728, unreproved†, unimpeached, unreproached†
   imputable
@@ -60,7 +60,7 @@ Texts:
     Werke 13, S. 246
     Werke 15, S. 526
   Lectures on the Philosophy of Religion
-    Werke 17, S. 252
+    Werke 17, S. 253
     Werke 17, S. 295
 Citations:
   The finitude of the subjective will in the immediacy of acting consists immediately in the fact that its action presupposes an external object in manifold circumstances.
@@ -74,7 +74,7 @@ Citations:
   Humanity ought not to be innocent [in this sense], it ought not to be brutish; insofar as human being is good, it ought not to be so in the sense that a natural thing is good.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Der Mensch soll schuldig sein; insofern er gut ist, soll er nicht sein, wie ein natürliches Ding gut ist, sondern es soll seine Schuld, sein Wille sein, es soll ihm imputabel sein.
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 252
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 253
   Es muß jeder für sich selbst aus seiner eigenen Subjektivität und Schuld das sein und leisten, was er sein soll; was er aber so für sich ist, darf nicht als etwas Zufälliges, als seine Willkür, sondern muß etwas Wahrhaftes sein.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 295
   Such miseries may be fall a man, without his contributing to them and without his fault, merely as a result of the conjuncture of external accidents and natural circumstances, as a result of illness, loss of property, death, etc., and the only interest in them by which we should properly be gripped is our eagerness to rush to the man’s help.

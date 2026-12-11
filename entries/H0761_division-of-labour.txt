@@ -1,0 +1,85 @@
+# 761 Division of Labour
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › a. The System of Needs › ii. Abstraction of Needs and Means
+G: Teilung der Arbeit
+Gloss: The kinds of labour and their division.
+HGloss: The mediation that prepares and acquires means for the particularized needs: labour, which becomes divided and mechanical.
+
+N:
+  division of labour; labour, work &c H0719, toil, specialization, abstraction of labour, trade &c H0698, occupation, industry
+  office, place, post, chargeship†, incumbency, living, situation, berth, employ, service &c H0527, engagement, undertaking, vocation, calling, profession, cloth, faculty, art, industrial arts, mystery, advowson
+  labor, travail, manual labor, sweat of one's brow, swink†, drudgery, slavery, fagging, hammering, industriousness, operoseness†, operosity†
+  business, employment, pursuit &c H0676, what one is doing, what one is about, affair, concern, matter, case
+  exercise, avocation, press of business &c H0404
+  matter in hand, irons in the fire, thing to do, agendum, task, job, chore, errand, commission, mission, charge, care, duty &c H0730
+  production
+  construction, fabrication
+  workhouse, workplace, shop, place of business, cabinet, studio, branch office bureau
+  hive, hive of industry, nursery, hothouse, hotbed, kitchen, mint, loom, dock, dockyard, alveary†, armory, laboratory, lab, research institute, power plant, beauty parlor, beehive, forcing pit, slip, yard, wharf, furnace, vineyard, crucible, alembic, caldron†, matrix, stillroom†
+  the mode of labour
+  gig, day job, side hustle [Slang], nine-to-five, the daily grind, rat race, donkey work, scut work, grunt work, shift, overtime, hustle culture, burnout, gig economy, temp, wage slave, workaholic
+  stove, kiln, oven, cracker, focus, combustion chamber, athanor†, hypocaust, reverberatory, volcano, fiery furnace, limekiln, Dutch oven, tuyere, brasier, salamander, heater, warming pan, boiler, seething caldron†, pot, urn, kettle, chafing-dish, retort, still, waffle irons, muffle furnace, induction furnace, electric heater, electric furnace, electric resistance heat
+  open-hearth furnace
+  runner, courier
+  rider, horseman, equestrian, cavalier, jockey, roughrider, trainer
+  driver, coachman, whip, Jehu, charioteer, postilion, postboy†, carter, wagoner, drayman, cabman, cabdriver, voiturier†, vetturino†, engine driver, stoker, fireman, guard, chauffeur, engineer, gharry-wallah†, gari-wala†, hackman, syce†, truckman†
+  carrier, porter, bearer, tranter†, conveyer, cargador†, express, expressman, stevedore, conductor, pavior, navvy, chokra†, hamal
+  shovel, spool, spatula, ladle, hod, hoe, spade, spaddle†, loy, spud, pitchfork, post hole digger
+
+V:
+  work, labour, toil, specialize, manufacture, produce
+  moil, sweat, fag, drudge, slave, drag a lengthened chain, wade through, strive, stretch a long arm, pull, tug, ply, ply the oar, tug at the oar, do the work, take the laboring oar, bestir oneself &c H0404, take trouble, trouble oneself
+  make, construct, fabricate
+  divide
+  graft, slog, grind, hustle, work one's butt off, work one's arse off [Vulg.], bust one's ass [Vulg.], put in the hours, clock in, clock out, punch the clock, moonlight
+
+Adj:
+  industrial, specialized, laborious, productive
+  laboring
+  operose†, elaborate, strained, toilsome, troublesome, wearisome, uphill, herculean, gymnastic, palestric
+  instrumental &c H0206
+  at work, at the office, at the shop, working
+  overworked, slammed [Slang], swamped, snowed under
+
+Adv:
+  industriously, by the division of labour
+  by labour, by division of labour
+
+Inst:
+  services, career, guide, teaching, assistant, editor, employee, lesson, worker, hire, coaching, chef, servant, fisher, clerk, sailing, spinning, critic, recruit, maid, booking, mechanic, sailor, technician, costing, salesman, catering, tracker, practitioner, waiter, breaker, attendant, ayudante†, coaid†, coadjutrix†
+  librarian, miner, waitress, bartender, fisherman, helper, collier, gunner, unionist, housekeeper, receptionist, packer, electrician, mover, paramedic, undertaker, valet, hairdresser, digger, rower, staffer, postman, lifeguard, mariner, freelancer, bookkeeping, huntsman, docker, clinician, aviator, workman, trapper, labourer, earner, waterman, welder, facilitator, sweeper, laborer, mailman, airman, lackey, harvester, handyman, salesperson, menial, itinerant, wiper, falconer, scab, trimmer, barman, paralegal, machinist, excavator, breadwinner, typist, prospector, stewardess, crewman, wrecker, winemaking, serviceman, huntress, seafaring, caddie, artilleryman, matross†, footboy†, ostler, gillie, counterjumper† [Slang], khansamah†, khansaman†, khitmutgar†, agentship†
+  professional person, trained worker, skilled worker, working girl, union member, crew member, military personnel, temporary worker, power-station worker, power worker, oil worker, hard worker, self-employed person, funeral director, bread maker, bill poster, lens maker, seasonal worker, free-lance, free lance†, unpaid worker, bill sticker, part-timer, lobster worker, charcoal burner, trade unionist, funeral undertaker, skilled workman, company person, public service, working person, public office, military woman, military man, office boy, water dog, staff member, career woman, career man, career girl, sea dog, professional life, air force officer, girl Friday, boy Friday, organization man, fashion model, wine making, chief assistant, domestic help, paper route, serving girl, copy editor, art editor
+  cook, miller, server, butler, cox, wheeler, fowler, registrar, commando, reaper, loader, roper, oiler, registrary, camarista†, potwalloper†, bedmaker†
+
+F:
+  Latin: limae labor, opus
+  French: métier, œuvre
+  Sanskrit: karman [work, action]
+  German: Werk
+  Greek: ponos, ergon
+
+Phr:
+  the pin factory [Adam Smith]
+  all in a day's work
+  a business with an income at its heels [Cowper]
+  amoto quaeramus seria ludo [Lat.] [Horace]
+  par negotiis neque supra [Lat.] [Tacitus]
+  aide-toi le ciel t'aidera [Fr.]
+  and still be doing, never done [Butler]
+  buen principio la mitad es hecha [Sp.]
+  cosa ben fatta e' fatta due volie [It.]
+  it is better to wear out than to rust out [Bp. Hornel]
+  labor omnia vincit [Lat.] [Virgil]
+  labor, wide as the earth, has its summit in Heaven [Carlyle]
+  le travail du corps delivre des peines de l'esprit [Fr.]
+  manu forti [Lat.]
+
+# ---- Hegel ----
+Def: The division of labour is the universal and objective side of work, brought about by the abstraction that subdivides needs and means. The individual's work becomes simpler, their skill and output greater, and people become dependent on one another for the satisfaction of their other needs.
+Texts:
+  The Philosophy of Right
+    §198
+Citations:
+  The universal and objective element in work, on the other hand, lies in the process of abstraction which effects the subdivision of needs and means and thereby eo ipso subdivides production and brings about the division of labour. By this division, the work of the individual becomes less complex, and consequently his skill at his abstract work increases, as does the volume of his output.
+    — The Philosophy of Right §198 (tr. Knox, rev. Houlgate)
+    DE: Das Allgemeine und Objektive in der Arbeit liegt aber in der Abstraktion, welche die Spezifizierung der Mittel und Bedürfnisse bewirkt, damit ebenso die Produktion spezifiziert und die Teilung der Arbeiten hervorbringt. Das Arbeiten des Einzelnen wird durch die Teilung einfacher und hierdurch die Geschicklichkeit in seiner abstrakten Arbeit sowie die Menge seiner Produktionen größer.
+    — Grundlinien der Philosophie des Rechts, §198, Werke 7, S. 352

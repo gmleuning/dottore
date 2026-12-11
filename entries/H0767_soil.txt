@@ -1,0 +1,34 @@
+# 767 Soil
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › a. The System of Needs › iii. Division of the General Resources › 2. The Substantial (Agricultural) Estate
+G: Die Naturprodukte eines Bodens
+Gloss: The land itself, the resource on which the agricultural estate lives.
+HGloss: The soil, the substantial estate's resource, a gift of nature it trusts; as the earth is the condition of family life, so the sea is that of industry (§247).
+
+N:
+  soil; land, the land, earth, ground, the soil, arable land, acreage, tilth, loam, clod, sod, turf, pasture, glebe land, the native soil, the fatherland
+  field, meadow, farmland, countryside, the country, village, hamlet, thorp†, dorp
+  metabolic rift
+
+Adj:
+  arable, predial†, rural, rustic
+
+Adv:
+  on the land, from the land
+
+F:
+  Latin: ager, solum
+  German: Grund und Boden, Erdscholle
+
+Phr:
+  wie für das Prinzip des Familienlebens die Erde, fester Grund und Boden, Bedingung ist [Ger.] [Hegel, Philosophy of Right §247]
+
+# ---- Hegel ----
+Def: The soil is the resource of the substantial estate: land capable of exclusively private ownership, which demands to be formed in an objective way and not merely exploited. Its cultivation brings with it fixed property and settled life, so that agriculture, with marriage, is the foundation of states.
+Texts:
+  The Philosophy of Right
+    §203
+Citations:
+  [S]oil which is capable of exclusively private ownership and which demands formation in an objective way and not mere haphazard exploitation.
+    — The Philosophy of Right §203 (tr. Knox, rev. Houlgate)
+  [B]ecause the principle of agriculture brings with it the formation of the land and in consequence exclusively private property
+    — The Philosophy of Right §203, Remark (tr. Knox, rev. Houlgate)

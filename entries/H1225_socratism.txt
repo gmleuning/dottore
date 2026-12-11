@@ -1,0 +1,46 @@
+# 1225 Socratism
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle
+G: Das Sokratische
+Gloss: The turn of philosophy from nature to the human being and its inner judgment.
+HGloss: The turn to subjectivity: the Sophists and Socrates.
+
+N:
+  Socratism; the turn to the subject, ethical reflection, the examined life, dialectic of question and answer, the Socratic method
+  the Socratic turn, the Socratic principle, the anthropological turn, the turn to man, the turn inward, the principle of subjectivity, inwardness, subjective reflection, moral consciousness, self-knowledge, self-examination, conscience, the inner oracle, the inner judge, moral philosophy, ethics, the search for definitions, the universal, the concept, conviction, insight, humanism, morality over custom, the Good as end, philosophy brought down from heaven [Cicero]
+  subjectivism
+
+V:
+  question, examine, refute
+  turn inward, reflect, know oneself, examine oneself, define, seek the universal, moralize, humanize, judge for oneself, call to account, interrogate, deliberate
+
+Adj:
+  Socratic, elenctic, dialectical, ethical
+  anthropological, humanistic, moral, reflective, inward, subjective, self-examining, introspective, conscientious, questioning, maieutic, ironic
+
+Adv:
+  Socratically
+  inwardly, reflectively, ethically, morally, from within, from conviction, by self-examination, by question and answer
+
+F:
+  Greek: elenchos
+
+Phr:
+  the unexamined life is not worth living [Plato, Apology]
+  man the measure
+
+# ---- Hegel ----
+Def: In the second division come the Sophists, Socrates, and the Socratics, with the principle of subjectivity. Beyond the object that thought has before it there is now the thinking subject that has these thoughts. This subjectivity of thinking is an essential feature, the self-relating, determining form, and the question becomes what content the universal receives through it.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › The Sophists, Socrates, and the Socratic Schools
+Citations:
+  Previously one had before oneself only objects, a content—the absolute, God. But this is not the whole of what is present here, and the second factor is the thinking subject that has these thoughts.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Sophists, Socrates, and the Socratic Schools (tr. Brown)
+    DE: Das Subjekt, wenn es über Gott, über das Absolute reflektiert, produziert Gedanken, hat diesen Inhalt vor sich; aber das Weitere ist, daß dies nicht das Ganze ist, was hier vorhanden ist, - das Zweite ist das denkende Subjekt …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 405
+  Hierher gehören nun die Sophisten, Sokrates und die Sokratiker, insofern diese den Inhalt, wie er sich in Sokrates bestimmt hat, näher aufgefaßt haben, aber in unmittelbarem Zusammenhange mit ihm.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 406
+  Dieses Sokratische Prinzip ist dies, was in anderer Gestalt dem griechischen Leben den Untergang brachte; Alkibiades und Kritias sind die größten Lieblinge des Sokrates gewesen: Kritias der wirksamste der dreißig Tyrannen und Alkibiades dieses Genie des Leichtsinns, der mit dem athenischen Volke gespielt hat.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 515
+  Nach dem Sokratischen Prinzip gilt dem Menschen nichts, hat nichts Wahrheit für ihn, wo nicht der Geist das Zeugnis gibt.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 471

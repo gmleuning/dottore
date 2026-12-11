@@ -1,0 +1,66 @@
+# 862 Imagination (Phantasie)
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › iii. The Artist › 1. Imagination, Genius and Inspiration
+G: Phantasie
+Gloss: The artist's power to grasp the actual world and give an inner content an outward, concrete shape.
+HGloss: Phantasie, productive imagination as opposed to passive fancy: it grasps reality and gives its rational content a consciousness of itself not in general thoughts but in concrete, individual shape.
+
+N:
+  imagination; Phantasie, productive imagination, creative imagination, image-making, the shaping power, the inward eye, fancy
+  phantasy, creative power
+  idealist, romanticist, romancer, dreamer, rhapsodist &c H0455, fanciful projector
+
+V:
+  fancy, idealize, realize, dream, dream of, dream up, give to airy nothing a local habitation and a name
+
+Adj:
+  imaginary, fanciful, imagining
+
+Adv:
+  imaginatively
+
+Phr:
+  aus der Leichtfertigkeit der Phantasie geht kein gediegenes Werk hervor [Ger.] [Hegel, Aesthetics]
+
+# ---- Hegel ----
+Def: Imagination (Phantasie, which Knox renders "fancy") is the most prominent artistic ability and must not be confused with the merely passive imagination, for it is creative. It does not stop at assimilating outer and inner reality but brings to outward appearance the truth and rationality of the actual world, not in general propositions and ideas but in concrete configuration and individual reality.
+Texts:
+  Aesthetics
+    The Beauty of Art or the Ideal › The Artist › Imagination (Phantasie), Genius, and Inspiration
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 118
+    Werke 16, S. 333
+  The Philosophy of Mind
+    §457
+  The Philosophy of History
+    Werke 12, S. 194
+  Lectures on the History of Philosophy
+    Werke 18, S. 60
+Citations:
+  Yet in that case we must immediately take care not to confuse fancy with the purely passive imagination (Einbildungskraft). Fancy is creative.
+    — Aesthetics, The Artist › Imagination (Phantasie), Genius, and Inspiration (tr. Knox)
+    DE: … die Phantasie als diese hervorstechend künstlerische Fähigkeit zu bezeichnen. Dann muß man sich jedoch sogleich hüten, die Phantasie mit der bloß passiven Einbildungskraft zu verwechseln.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 363
+  But secondly imagination does not stop at this mere assimilation of external and internal reality, because what the ideal work of art properly provides is not only the appearance of the inner spirit in the reality of external forms; on the contrary, it is the absolute truth and rationality of the actual world which should attain external appearance.
+    — Aesthetics, The Artist › Imagination (Phantasie), Genius, and Inspiration (tr. Knox)
+    DE: … ß) Zweitens aber bleibt die Phantasie nicht bei diesem bloßen Aufnehmen der äußeren und inneren Wirklichkeit stehen, denn zum idealen Kunstwerk gehört nicht nur das Erscheinen des inneren Geistes in der Realität äußerer Gestalten, sondern die an und für sich seiende Wahrheit und Vernünftigkeit des Wirklichen ist es, welche zur äußeren Erscheinung gelangen soll.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 364
+  Die Phantasie ist nun das Organ, mit dem das Selbstbewußtsein das innerlich Abstrakte oder das Äußerliche, das erst ein unmittelbar Seiendes ist, gestaltet und als Konkretes setzt.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 118
+  Das von der Phantasie produzierte Bild ist nur subjektiv anschaulich; im Zeichen fügt sie eigentliche Anschaulichkeit hinzu; im mechanischen Gedächtnis vollendet sie diese Form des Seins an ihr.
+    — Enzyklopädie III: Die Philosophie des Geistes, §457, Werke 10, S. 268
+  Fancy is creative.z (ex) Now in the first place this creative activity involves the gift and the sense for grasping reality and its configurations which, attentively heard or seen, impress on the spirit the greatest multiplicity of pictures of what is there; this activity also presupposes a retentive memory of the variegated world of these manifold pictures.
+    — Aesthetics (tr. Knox)
+    DE: Die Phantasie ist schaffend. a) Zu dieser schöpferischen Tätigkeit gehört nun zunächst die Gabe und der Sinn für das Auffassen der Wirklichkeit und ihrer Gestalten, welche durch das aufmerksame Hören und Sehen die mannigfaltigsten Bilder des Vorhandenen dem Geiste einprägen, sowie das aufbewahrende Gedächtnis für die bunte Welt dieser vielgestaltigen Bilder.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 363
+  Die indische Mythologie ist daher nur eine wilde Ausschweifung der Phantasie, in der sich nichts fest gestaltet, in der vom Gemeinsten zum Höchsten, vom Erhabensten bis zum Scheußlichsten und Trivialsten übergegangen wird.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 194
+  Wir haben also das abstrakte Eine und die Wildheit der ausgelassenen Phantasie, welche zwar wieder gewußt wird als identisch bleibend mit dem Ersten, aber nicht zur konkreten Einheit des Geistigen erweitert wird.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 333
+  In der Phantasie und Vorstellung hatten die griechischen Götter wohl Persönlichkeit, wie der eine Gott in der jüdischen Religion; aber es ist ein ganz anderes, was Vorstellung der Phantasie oder was Erfassen des reinen Gedankens und des Begriffs ist.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 60
+  In the imagination of Pantheism, however, as in sublimity, the proper content, i.e. the universal substance of all things, could not become explicitly visualized without being related to created existence, even if that created existence were inadequate to its own essence.
+    — Aesthetics (tr. Knox)
+    DE: In der Phantasie des Pantheismus aber wie in der Erhabenheit konnte der eigentliche Inhalt, die eine allgemeine Substanz aller Dinge, nicht für sich ohne Beziehung auf das - wenn auch seinem Wesen nicht adäquate - erschaffene Dasein zur Anschauung kommen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 486
+  Einesteils nämlich kann es die Phantasie sein, welche über sich selbst hinaus den Bewegungen des Denkens entgegenstrebt, ohne doch zur Klarheit und festen Gemessenheit philosophischer Expositionen hindurchzudringen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 437

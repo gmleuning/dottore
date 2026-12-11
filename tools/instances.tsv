@@ -8,11 +8,11 @@ H0232	March	50
 H0232	bedtime	19
 H0232	time unit	52
 H0232	week	21
-H0801	officer	19
-H0801	kylie	27
-H0801	military group	67
-H0800	GI	16
-H0800	allies	26
+H0803	officer	19
+H0803	kylie	27
+H0803	military group	67
+H0802	GI	16
+H0802	allies	26
 H0759	cheese	32
 H0759	coloring	101
 H0759	baked goods	42
@@ -23,27 +23,27 @@ H0759	street drug	55
 H0393	chemotherapy	48
 H0393	medical care	59
 H0393	healthcare	31
-H0760	services	42
-H0760	librarian	76
-H0760	professional person	54
-H0760	cook	23
+H0761	services	42
+H0761	librarian	76
+H0761	professional person	54
+H0761	cook	23
 H0206	cup	39
 H0206	scissors	82
 H0206	hand tool	60
 H0206	umbrella	54
-H1000	felt	43
-H1000	waterproof	176
-H1000	hand-me-down	55
-H1000	jersey	17
-H1000	shoes	68
+H1002	felt	43
+H1002	waterproof	176
+H1002	hand-me-down	55
+H1002	jersey	17
+H1002	shoes	68
 H0713	gangster	32
 H0713	law-breaking	57
 H0713	murder	38
-H0964	room	37
-H0964	dorm	82
-H0964	dwelling house	57
-H0964	booth	19
-H0964	apartment	53
+H0966	room	37
+H0966	dorm	82
+H0966	dwelling house	57
+H0966	booth	19
+H0966	apartment	53
 H0309	sea	29
 H0309	seaside	62
 H0309	geological formation	49
@@ -52,9 +52,9 @@ H0451	fetish	46
 H0451	emotional state	29
 H0285	spectral colour	58
 H0319	weather ship	52
-H0780	trolley	28
-H0780	passenger vehicle	37
-H0780	street	44
+H0782	trolley	28
+H0782	passenger vehicle	37
+H0782	street	44
 H0367	produce	20
 H0367	citrus	30
 H0367	solid food	16
@@ -68,7 +68,7 @@ H0632	meet	52
 H0632	winger	76
 H0632	football player	45
 H0632	win	48
-H0797	video	39
+H0799	video	39
 H0752	educational institution	33
 H0752	university	45
 H0387	porn	20
@@ -85,8 +85,8 @@ H0757	income	54
 H0740	mother	31
 H0740	mummy	31
 H0740	better half	46
-H1066	vibes	26
-H1066	musical instrument	55
+H1068	vibes	26
+H1068	musical instrument	55
 H0699	business line	55
 # Second pass (December 2026): assortments in entries of any length, lines of five words or more
 H0201	oxygen	23
@@ -100,8 +100,8 @@ H0393	doc	6
 H0408	toys	25
 H0632	swimming	11
 H0740	bride	6
-H0768	city	59
-H0780	rails	5
-H0791	politics	50
-H0801	captain	12
-H0801	cavalry	13
+H0770	city	59
+H0782	rails	5
+H0793	politics	50
+H0803	captain	12
+H0803	cavalry	13

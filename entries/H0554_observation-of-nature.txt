@@ -20,7 +20,7 @@ N:
   epidemiological survey [Med.], retrospective analysis, retrospective survey, prospective survey, prospective analysis, statistical analysis
   literature search, library research
   tryout, audition
-  discovery &c H0669, measurement &c H0069, evidence &c H0776
+  discovery &c H0669, measurement &c H0069, evidence &c H0778
   deduction, induction, abduction
   description, classification, the search for laws, the distinguishing marks, the organic and the inorganic
   taxonomy, systematics
@@ -58,7 +58,7 @@ Phr:
   chi non s'arrischia non guadagna [Fr.]
 
 # ---- Hegel ----
-Def: The observation of nature is reason's search for itself among natural things. It is not mere tasting, smelling and seeing, for what it observes must at least have the meaning of a universal. It begins by describing, passes to marks, genera and laws, and in organic life looks for the law relating inner and outer. Where organic universality descends at once into singularity without genuine mediation, observation gets no further than suppositions, interesting connections and a great influence of environment, which are no knowledge of necessity.
+Def: The observation of nature is reason's search for itself among natural things. It is not mere tasting, smelling and seeing, for what it observes must at least have the meaning of a universal. It begins by describing, passes to marks, genera and laws, and in experiment frees the predicates of things from their subjects, as matters that are neither bodies nor properties. In organic life it meets purpose as the thing's own concept, but splits it into inner and outer and looks for laws relating them, among sensibility, irritability and reproduction, which it cannot find. Where organic universality descends at once into singularity without genuine mediation, observation gets no further than suppositions, interesting connections and a great influence of environment, which are no knowledge of necessity.
 Texts:
   The Phenomenology of Spirit
     ¶¶244–297

@@ -11,24 +11,35 @@ N:
   bidding, behest, hukm†, hest†
   domination and servitude, subjection
   master–slave dialectic
+  domineeringness, high-handedness, overbearingness, lordliness, peremptoriness
+  masterfulness
 
 V:
-  master &c H0207, rule, command, dominate; serve &c H0528, obey &c H0790, labour, toil
+  master &c H0207, rule, command, dominate; serve &c H0528, obey &c H0792, labour, toil
   subjugate, reduce to subjection, reduce to slavery, enthrall, enslave
   have the upper hand, rule the roost, lord it over, keep under
-  submit &c H0790, do one's bidding, serve faithfully
+  submit &c H0792, do one's bidding, serve faithfully
   kneel to, bow to, pay homage to
   play second fiddle
   work
+  domineer, dominate, lord it over, browbeat, boss, command, dictate, demand
+  bully, hector, exact, snub, huff, beard, fly in the face of, put to the blush, bear down, beat down, intimidate, trample down, tread down, trample under foot, dragoon, ride roughshod over
+  have the upper hand, get the upper hand, have the whip, get the whip, gain a hold upon, preponderate, rule the roost, override, overrule, overawe, hold in hand, keep under, make a puppet of, lead by the nose, turn round one's little finger, bend to one's will, hold one's own, wear the breeches, have the ball at one's feet, have it all one's own way, have the game in one's own hand, have on the hip, have under one's thumb, be master of the situation, take the lead, play first fiddle, set the fashion, give the law to, carry with a high hand, lay down the law, ride in the whirlwind and direct the storm [Addison], rule with a rod of iron
+  overbear, lord it
 
 Adj:
   masterly, lordly, dominant; servile, subservient, bonded, enslaved, subordinate
   subject, dependent, in subjection to, under control, subjected
   paramount, supreme, predominant
+  imperious, domineering, overbearing, high-handed, peremptory, lordly, masterful, autocratic, precisian†
+  severe, strict, harsh, stern, rigorous, uncompromising, exacting, exigeant†
+  bossy
 
 Adv:
   in bondage, in servitude, at the master's bidding
   as master and servant
+  imperiously, peremptorily, high-handedly
+  domineeringly
 
 F:
   German: Herr und Knecht
@@ -45,14 +56,19 @@ Phr:
   as you wish
   no sooner said than done
   kto? kogo? [Rus.] [who? whom?] [Lenin, 1921]
+  my way or the highway
+  to lord it over
+  ogni debole ha sempre il suo tiranno [It.]
 
 # ---- Hegel ----
 Def: Mastery and servitude is the unequal recognition that results from the struggle: one consciousness, the master, is for itself and only recognized; the other, the servant, has life or being for another as its essence and only recognizes. The master relates to the thing through the servant and merely enjoys it. But because the recognition is one-sided, the master's truth turns out to be the servile consciousness, and servitude, forced back into itself, becomes through fear, service and work the opposite of what it immediately is.
 Texts:
   The Phenomenology of Spirit
-    ¶¶178–196
+    ¶¶189–196
+  The Philosophy of Mind
+    §435
   Nuremberg and Heidelberg Writings
-    Werke 4, S. 120
+    Werke 4, S. 119
 Citations:
   One is self-sufficient; for it, its essence is being-for-itself. The other is non-self-sufficient; for it, life, or being for an other, is the essence. The former is the master, the latter is the servant.
     — The Phenomenology of Spirit ¶189 (tr. Pinkard)
@@ -67,4 +83,12 @@ Citations:
     DE: Die Wahrheit des selbständigen Bewußtseins ist demnach das knechtische Bewußtsein.
     — Phänomenologie des Geistes, Werke 3, S. 152
   Der Begriff des Selbstbewußtseins als eines Subjekts, das zugleich objektiv ist, gibt das Verhältnis, daß für das Selbstbewußtsein ein anderes Selbstbewußtsein ist.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 120
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 119
+  Secondly, in line with the distinction between them, the master has in the bondsman and his service the intuition of the validity of his individual being-for-self; and he has it by means of the sublation of immediate being-for-self, a sublation, however, which occurs in another.
+    — Encyclopedia §435 (tr. Wallace and Miller, rev. Inwood)
+    DE: Zweitens nach dem Unterschiede hat der Herr in dem Knechte und dessen Dienste die Anschauung des Gehens seines einzelnen Fürsichseins; und zwar vermittels der Aufhebung des unmittelbaren Fürsichseins, welche aber in einen anderen fällt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §435, Werke 10, S. 224
+  Accordingly, the bondsman rises above the selfish individuality of his natural will, and to that extent stands higher, as regards his worth, than the master who, caught up in his egotism, beholds in the bondsman only his immediate will and is recognized by an unfree consciousness in a formal way.
+    — Encyclopedia §435, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Demnach erhebt sich der Knecht über die selbstische Einzelheit seines natürlichen Willens und steht insofern, seinem Werte nach, höher als der in seiner Selbstsucht befangene, im Knechte nur seinen unmittelbaren Willen anschauende, von einem unfreien Bewußtsein auf formelle Weise anerkannte Herr.
+    — Enzyklopädie III: Die Philosophie des Geistes, §435 Zusatz, Werke 10, S. 224–225

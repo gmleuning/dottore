@@ -1,0 +1,52 @@
+# 867 Talent
+# Spirit › 3. Absolute Spirit › I. Art › α. The Idea of Artistic Beauty › c. The Beauty of Art, or the Ideal › iii. The Artist › 1. Imagination, Genius and Inspiration › b. Genius
+G: Talent
+Gloss: A particular aptitude for one art or skill, as distinct from genius.
+HGloss: Talent, the specific capacity for a particular art, which reaches full life only with genius; one may have talent and not genius.
+
+N:
+  talent &c H0474; aptitude, knack, bent, turn, specific gift, special ability, an ear, an eye, a feel for
+  gift, ability, faculty, endowment, forte
+
+Adj:
+  talented, endowed
+
+Phr:
+  a good horse is hard to mount, but it carries you far, liang ma nan cheng, ran ke yi ren zhong zhi yuan [Chin.] [Mozi]
+
+# ---- Hegel ----
+Def: Talent is the particular capacity that a particular art demands, such as for violin playing or singing. It is not immediately identical with genius, though perfect creation requires their identity: mere talent can excel only in one separate side of art and still needs the general capacity and inspiration that genius alone confers. Talent without genius gets little beyond external skill.
+Texts:
+  Aesthetics
+    The Beauty of Art or the Ideal › The Artist › Imagination (Phantasie), Genius, and Inspiration
+  Berlin Writings
+    Werke 11, S. 75
+  The Philosophy of Mind
+    §395
+  The Science of Logic
+    Werke 6, S. 557–558
+Citations:
+  But a mere talent can only attain to excellence in one such entirely separate side of art, and, if it is to be perfect in itself, it still requires always over again the capacity for art in general, and the inspiration, which genius alone confers.
+    — Aesthetics, The Artist › Imagination (Phantasie), Genius, and Inspiration (tr. Knox)
+    DE: Ein bloßes Talent aber kann es nur in einer so ganz vereinzelten Seite der Kunst zu etwas Tüchtigem bringen und fordert, um in sich selber vollendet zu sein, dennoch immer wieder die allgemeine Kunstbefähigung und Beseelung, welche der Genius allein verleiht.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 367
+  Talent without genius therefore does not get far beyond an external skill.
+    — Aesthetics, The Artist › Imagination (Phantasie), Genius, and Inspiration (tr. Knox)
+    DE: Talent ohne Genie daher kommt nicht weit über die äußere Fertigkeit hinaus.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 367
+  Nur Mangel des Talents ist unverbesserlich; aber auch ein solches, das Erfreuliches zu leisten imstande wäre, wird von einer schiefen, verderblichen Richtung schwer abzubringen sein, wenn es in selbstgemachte Sublimitäten einer Kunsttheorie festgerannt ist und sich jene durch diese rechtfertigt. - Alanghu, das zwei Tage nach den Bekehrten gegeben wurde, zu sehen, hatte mir das letztere Stück Lust gemacht.
+    — Berliner Schriften, Werke 11, S. 75
+  Mere talent is, therefore, not to be valued more highly than reason which by its own activity has come to knowledge of its concept, -than absolutely free thinking and willing.
+    — Encyclopedia §395, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Das bloße Talent ist daher auch nicht höher zu schätzen als die durch ihre eigene Tätigkeit zur Erkenntnis ihres Begriffs gekommene Vernunft, - als das absolut freie Denken und Wollen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395 Zusatz, Werke 10, S. 71
+  In a way, rightly, since talent is specific and genius universal capability, which man has not the power to give to himself purely and simply through his own self-conscious activity.
+    — Aesthetics (tr. Knox)
+    DE: Denn Talent ist spezifische, Genie allgemeine Befähigung, welche der Mensch sich nicht nur durch eigene selbstbewußte Tätigkeit zu geben die Macht hat; wovon noch später ausführlicher zu sprechen ist.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 45–46
+  All that is essential is to state the view that, even if the talent and genius of the artist has in it a natural element, yet this element essentially requires development by thought, reflection on the mode of its productivity, and practice and skill in producing.
+    — Aesthetics (tr. Knox)
+    DE: Als wesentlich ist nur die Ansicht festzustellen, daß, wenn auch Talent und Genius des Künstlers ein natürliches Moment in sich hat, dasselbe dennoch wesentlich der Bildung durch den Gedanken, der Reflexion auf die "weise seiner Hervorbringung sowie der Übung und Fertigkeit im Produzieren bedarf.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 46
+  Man hat die Dialektik oft als eine Kunst betrachtet, als ob sie auf einem subjektiven Talente beruhe und nicht der Objektivität des Begriffes angehöre.
+    — Wissenschaft der Logik II, Werke 6, S. 557–558

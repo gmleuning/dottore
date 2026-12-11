@@ -1,0 +1,27 @@
+# 1079 Tempo
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › i. Rhythmic Verse
+G: Das Zeitmaß
+Gloss: The time-measure of verse: the length of syllables, their grouping into feet, and the beat that orders them.
+HGloss: Das Zeitmaß, the first element of rhythmic verse: the fixed measure of long and short syllables in time.
+
+N:
+  tempo; time-measure, quantity, duration, length, pace, movement
+
+# ---- Hegel ----
+Def: Tempo is the fixed time of syllables in their difference of long and short. Since words of many syllables and monosyllables yield an accidental mixture without measure, poetry, as music fixes the duration of notes by tempo, lays down particular combinations of longs and shorts as the law governing the temporal duration of the succession of syllables.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhythmic Versification
+Citations:
+  First, the fixed tempo of the syllables in their simple difference between long and short and the numerous ways of fitting them together in specific relations and metres.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: … erstens das feste Zeitmaß der Silben in dem einfachen Unterschiede der Längen oder Kürzen sowie deren mannigfaltige Zusammenstellung zu bestimmten Verhältnissen und Versmaßen …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 293
+  To regulate this accidental character is just as much the duty of poetry as it was the task of music to determine with precision, by means of the unity of tempo, the unordered duration of single notes.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: Diese Zufälligkeit zu regeln ist nun ganz ebenso die Pflicht der Poesie, als es die Aufgabe der Musik war, die ordnungslose Dauer der einzelnen Tone durch die Einheit des Zeitmaßes genau zu bestimmen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 294
+  But however far music and poetry satisfy similar needs by their time-measures, we must not fail to mention the difference between the two.
+    — Aesthetics (tr. Knox)
+    DE: Wie sehr nun aber in betreff auf das Zeitmaß Musik und Poesie die ähnlichen Bedürfnisse befriedigen, so dürfen wir doch die Unterschiedenheit beider nicht unerwähnt lassen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 296

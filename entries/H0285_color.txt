@@ -7,7 +7,7 @@ HGloss: The union of light and darkness, the darkening of light by a turbid medi
 N:
   colour, color; hue, tint, tinge, shade, tone, cast, coloration, colouring, complexion, pigment, dye, stain, wash, saturation, chroma, brightness, value, spectrum, rainbow, iris; light and darkness, the turbid medium; Goethe's theory of colours
   tincture, livery, glow, flush, key
-  coloring matter, distemper, medium, mordant, oil paint &c H1030
+  coloring matter, distemper, medium, mordant, oil paint &c H1032
   tulip, peacock, chameleon, butterfly, tortoise shell, mackerel, mackerel sky, zebra, leopard, cheetah, nacre, ocelot, ophite†, mother-of-pearl, opal, marble
   blackness, darkness, swartliness†, lividity, dark color, chiaroscuro, nigrification†, infuscation†
   local color, coloring, keeping, aerial perspective
@@ -27,7 +27,7 @@ N:
   chromatism†, chromatography, chromatology†, albification†, lactescence†, verditer†, verdine, orpiment, aureolin†, xanthin†, zaofulvin†
 
 V:
-  colour, tint, tinge, dye, stain, paint &c H1030, wash, shade, tone, hue, pigment, saturate, bleach, fade
+  colour, tint, tinge, dye, stain, paint &c H1032, wash, shade, tone, hue, pigment, saturate, bleach, fade
   tinct, ingrain, grain, illuminate, emblazon, bedizen, imbue
   lose color, fly, go, become colorless, turn pale
   deprive of color, decolorize, tarnish, achromatize, blanch, wash out, tone down, smutch†
@@ -87,12 +87,12 @@ Texts:
   The Science of Logic
     Werke 6, S. 343
   Aesthetics
-    Werke 15, S. 31
+    Werke 15, S. 33
 Citations:
   Thus the dark element and the bright element, each separately existent, are at the same time posited through the intermediation of transparency in a concrete and individualized unity—the manifestation of colour.
     — Encyclopedia §320 (tr. Miller)
     DE: So gibt dann ein auch für sich existierendes Finsteres und für sich vorhandenes Helles, vermittels der Durchsichtigkeit zugleich in konkrete und individualisierte Einheit gesetzt, die Erscheinung der Farbe.
-    — Enzyklopädie II: Die Naturphilosophie, §320, Werke 9, S. 241
+    — Enzyklopädie II: Die Naturphilosophie, §320, Werke 9, S. 242
   One cannot express oneself too strongly, first, regarding the conceptual barbarism which applies the category of composition, the worst form of reflection, even to light
     — Encyclopedia §320, Remark (tr. Miller)
     DE: … denn genau weiß dies die Theorie selbst nicht. - Über die Barbarei fürs erste der Vorstellung, daß auch beim Lichte nach der schlechtesten Reflexionsform, der Zusammensetzung …
@@ -120,4 +120,4 @@ Citations:
   Colour, which in contrast to light is something relatively dark, entails something different from light, a murkiness with which the principle of light is united, and it is therefore a bad and false idea to suppose that light is compounded out of different colours, i.e. out of different darkenings.
     — Aesthetics (tr. Knox)
     DE: Das Licht als solches bleibt farblos, die reine Unbestimmtheit der Identität mit sich; zur Farbe, die gegen das Licht schon etwas relativ Dunkles ist, gehört das vom Licht Unterschiedene, eine Trübung, mit der sich das Prinzip des Lichts in eins setzt, und es ist deshalb eine schlechte und falsche Vorstellung, sich das Licht als aus den verschiedenen Farben, d. h. aus verschiedenen Verdunklungen zusammengesetzt zu denken.
-    — Vorlesungen über die Ästhetik III, Werke 15, S. 31
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 33

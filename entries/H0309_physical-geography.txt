@@ -8,7 +8,7 @@ N:
   physical geography; geography, topography, physiography, geomorphology, relief, landforms, continents, oceans, mountains, ranges, plains, plateaus, valleys, rivers, watersheds, coasts, islands, peninsulas, archipelagos, deserts, steppes, tundra, chorography
   gazetteer
   land covered with water, gulf, gulph†, bay, inlet, bight, estuary, arm of the sea, bayou, fiord, armlet, frith, firth, ostiary†, mouth, lagune, lagoon, indraught, cove, creek, natural harbor, roads, strait, narrows, Euripus, sound, belt, gut, kyles, continental slope, continental shelf, abra, barranca, barranco
-  lake, loch, lough, mere, tarn, plash, broad, pond, pool, lin, puddle, slab, well, artesian well, standing water, dead water, sheet of water, fish pond, mill pond, ditch, dike, dyke, dam, reservoir &c H0763, alberca†, barachois†, hog wallow, linn, ghyll, aljibar†
+  lake, loch, lough, mere, tarn, plash, broad, pond, pool, lin, puddle, slab, well, artesian well, standing water, dead water, sheet of water, fish pond, mill pond, ditch, dike, dyke, dam, reservoir &c H0764, alberca†, barachois†, hog wallow, linn, ghyll, aljibar†
   plain, table-land, face of the country, open country, champaign country†, basin, downs, waste, weary waste, desert, wild, steppe, pampas, savanna, prairie, heath, common, wold†, veldt, moor, moorland, bush, plateau &c H0231, campagna, alkali flat, llano, mesa, mesilla, playa, shaking prairie, trembling prairie
   meadow, mead, haugh, pasturage, park, field, lawn, green, plat, plot, grassplat†, greensward, sward, turf, sod, heather, lea, ley, lay, grounds, maidan, agostadero†
   stream &c H0262

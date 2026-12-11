@@ -13,7 +13,7 @@ N:
   scrupulousness, scrupulosity, qualms of conscience, twinge of conscience, delicacy, qualm, shrinking, hesitation &c H0405, fastidiousness &c H0672
   averseness† &c H0672, dissent &c H0667, refusal &c H0689
   irresolution, infirmity of purpose, indecision, indetermination, undetermination†, unsettlement, uncertainty &c H0667, suspense, hesitating, hesitancy, vacillation, changeableness &c H0007, fluctuation, alternation &c H0238, caprice, diaporesis†
-  fickleness, levity, pliancy &c H0270, weakness, timidity &c H0672, cowardice &c H0801, half measures
+  fickleness, levity, pliancy &c H0270, weakness, timidity &c H0672, cowardice &c H0803, half measures
   waverer, ass between two bundles of hay, shuttlecock, butterfly, wimp [Slang], doughface
   rejection, repudiation, exclusion, declination
   arbitrariness, free choice
@@ -38,7 +38,7 @@ Adj:
   unwilling, not in the vein, loth, loath, shy of, disinclined, indisposed, averse, reluctant, not content, adverse &c H0520, laggard, backward, remiss, slack, slow to, indifferent &c H0473, scrupulous, squeamish &c H0672, repugnant &c H0672, restiff†, restive, demurring, unconsenting &c H0689, involuntary &c H0144, resty†, crossgrained†
   irresolute, infirm of purpose, double-minded, half-hearted, undecided, unresolved, undetermined, shilly-shally, fidgety, tremulous, off one's balance, at a loss &c H0667
   vacillating, unsteady &c H0007, unsteadfast†, fickle, without ballast, capricious, volatile, frothy, light, lightsome, light-minded, giddy, fast and loose, unstaid†
-  weak, feeble-minded, frail, timid, wimpish, wimpy &c H0672, cowardly &c H0801, dough-faced, facile, pliant &c H0270, unable to say 'no', easy-going revocable, reversible
+  weak, feeble-minded, frail, timid, wimpish, wimpy &c H0672, cowardly &c H0803, dough-faced, facile, pliant &c H0270, unable to say 'no', easy-going revocable, reversible
   rejected, rejectaneous†, rejectious†, not chosen, to be thought of, out of the question
   arbitrary
   hesitant, itchy
@@ -80,7 +80,7 @@ Texts:
   The Philosophy of Mind
     §§476–478
   Aesthetics
-    Werke 15, S. 545
+    Werke 15, S. 545–546
 Citations:
   The will is at the standpoint of choosing between inclinations, and is wilfulness.
     — Encyclopedia §477 (tr. Wallace and Miller, rev. Inwood)
@@ -91,4 +91,4 @@ Citations:
   On the presupposition that a man is only guilty if alternatives are open to him and he decides arbitrarily on what he does, the Greek plastic figures are innocent: they act out of this character of theirs, on this ‘pathos’, because this character, this ‘pathos’ is precisely what they are: their act is not preceded by either hesitation or choice.
     — Aesthetics (tr. Knox)
     DE: Gilt die Vorstellung, der Mensch sei schuldig nur in dem Falle, daß ihm eine Wahl offenstand und er sich mit Willkür zu dem entschloß, was er ausführt, so sind die alten plastischen Figuren unschuldig; sie handeln aus diesem Charakter, diesem Pathos, weil sie gerade dieser Charakter, dieses Pathos sind; da ist keine Unentschlossenheit und keine Wahl.
-    — Vorlesungen über die Ästhetik III, Werke 15, S. 545
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 545–546

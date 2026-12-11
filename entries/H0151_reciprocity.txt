@@ -5,7 +5,7 @@ Gloss: Mutual action; the relation in which two things are each the cause and ef
 HGloss: The infinite reciprocal causality of substances, in which necessity unveils itself as freedom and passes into the concept.
 
 N:
-  reciprocity; reciprocal action, interaction, mutual causation, interdependence, mutuality, mutual determination, codetermination, give and take, exchange, interchange, back-and-forth, feedback loop, circular causality, community; symbiosis, synergy &c H0788, complementarity, correlation; dependent co-arising; Indra's net
+  reciprocity; reciprocal action, interaction, mutual causation, interdependence, mutuality, mutual determination, codetermination, give and take, exchange, interchange, back-and-forth, feedback loop, circular causality, community; symbiosis, synergy &c H0790, complementarity, correlation; dependent co-arising; Indra's net
   reciprocalness†, reciprocation, interrelation, connection, link, association
   commutation, permutation, intermutation, transposition, rearrangement, alternation, castling (at chess)
   concurrence, cooperation, coagency†, consilience, concert
@@ -49,29 +49,29 @@ Texts:
   The Science of Logic
     The Doctrine of Essence › Actuality › The absolute relation › Reciprocity of action
   Jena Writings
-    Werke 2, S. 84
+    Werke 2, S. 80
   The Encyclopaedia Logic
     §155
     §156
   Nuremberg and Heidelberg Writings
-    Werke 4, S. 184
+    Werke 4, S. 183
 Citations:
   Since the two are thus passive and active at once, their difference is thereby already sublated; it is a totally transparent reflective shine; they are substances only in being the identity of the active and the passive.
     — The Science of Logic, The absolute relation › Reciprocity of action (tr. di Giovanni)
     DE: Indem beide hiermit sowohl passiv als aktiv sind, so hat sich bereits jeder Unterschied derselben aufgehoben; er ist ein völlig durchsichtiger Schein; sie sind Substanzen nur darin, daß sie die Identität des Aktiven und Passiven sind.
-    — Wissenschaft der Logik II, Werke 6, S. 239
+    — Wissenschaft der Logik II, Werke 6, S. 238
   Causality is conditioned and conditioning. As conditioning, it is passive; but it is equally so as conditioned.
     — The Science of Logic, The absolute relation › Reciprocity of action (tr. di Giovanni)
     DE: Die Kausalität ist bedingt und bedingend; das Bedingende ist das Passive, aber ebensosehr ist das Bedingte passiv.
-    — Wissenschaft der Logik II, Werke 6, S. 239
+    — Wissenschaft der Logik II, Werke 6, S. 238
   Der Begriff der Wechselwirkung mindert die völlige Entgegensetzung des bloß Ursächlichen und des bloß Bewirkten wenig; die Materie wird dadurch mannigfaltig gegenseitig modifikabel; aber selbst die Kraft zu dieser dürftigen Verbindung liegt außer ihr.
-    — Jenaer Schriften, Werke 2, S. 84
+    — Jenaer Schriften, Werke 2, S. 80
   Die Wechselwirkung aber ist ein gegenseitiges in sich zurückkehrendes, unbedingtes Bestimmen.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 184
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 183
   Reciprocity of action is, therefore, only causality itself; the cause does not just have an effect but, in the effect, refers as cause back to itself.
     — The Science of Logic (tr. di Giovanni)
     DE: Die Wechselwirkung ist daher nur die Kausalität selbst; die Ursache hat nicht nur eine Wirkung, sondern in der Wirkung steht sie als Ursache mit sich selbst in Beziehung.
-    — Wissenschaft der Logik II, Werke 6, S. 239
+    — Wissenschaft der Logik II, Werke 6, S. 238
   Hence this reciprocal action is appearance that again sublates itself – the revelation that the reflective shine of causality, in which the cause is as cause, is just that, that it is reflective shine.
     — The Science of Logic (tr. di Giovanni)
     DE: Diese Wechselwirkung ist hiermit die sich wieder aufhebende Erscheinung; die Offenbarung des Scheins der Kausalität, worin die Ursache als Ursache ist, daß er Schein ist.
@@ -79,4 +79,4 @@ Citations:
   The reciprocity of action is itself, therefore, only a still empty way and manner, and all that is still needed is merely the external bringing together of what is already there, both in itself and as posited.
     — The Science of Logic (tr. di Giovanni)
     DE: Die Wechselwirkung selbst ist daher nur noch leere Art und Weise, und es bedarf bloß noch eines äußeren Zusammenfassens dessen, was bereits sowohl an sich als gesetzt ist.
-    — Wissenschaft der Logik II, Werke 6, S. 239
+    — Wissenschaft der Logik II, Werke 6, S. 238

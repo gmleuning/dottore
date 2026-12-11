@@ -29,20 +29,15 @@ V:
   assimilate, nourish
   scarf, scarf down, wolf down, gobble, chow down, inhale, demolish, polish off, stuff one's face, stuff one's gob, graze
   ready
-  pickle, lard, refrigerate
-  freeze-dry
-  cook, bake, fry, stir-fry, boil, microwave, barbecue, order in, eat out, dine
-  marinate, roast, grill
 
 Adj:
   digestive, peptic, gastric, digestible
-  eatable, edible, esculent†, comestible, alimentary, cereal, cibarious, dietetic, culinary, nutritive, nutritious, succulent, potable, potulent†, bibulous
+  eatable, edible, esculent†, comestible, alimentary, cereal, cibarious, dietetic, nutritive, nutritious, succulent, potable, potulent†, bibulous
   gluttonous, greedy, gormandizing, edacious†, omnivorous, crapulent†, swinish
   avaricious &c H0677, selfish &c H0619
   pampered, overfed, overgorged†
   peckish, starving, starved, famished, ravenous, stuffed, full, fit to burst, scrumptious, scrummy, moreish
   vegan, vegetarian
-  tasty, yummy, delicious, roasted, grilled, smoked, fried, baked, homemade, spicy, hot, mild, sweet, savoury, savory, crunchy, crispy, greasy, cheesy
 
 Adv:
   in digestion
@@ -62,16 +57,10 @@ Inst:
   rice, berry, trout, strawberry, lobster, pea, barley, herring, partridge, quail, savoy, whiting, yolk, eggplant, chou, lentil
   shrimp, prawn, garlic, peanut, water, dairy, organic, calorie
 
-F:
-  French: dejeuner, table d'hote, dejeuner a la fourchette, batterie de cuisine
-  Spanish: sobremesa [lingering at table after the meal]
-
 Phr:
   one man's meat is another man's poison
   food for thought
   to stomach something
-  across the walnuts and the wine [Tennyson]
-  blessed hour of our dinners! [O. Meredith]
   now good digestion wait on appetite, and health on both! [Macbeth]
   who can cloy the hungry edge of appetite? [Richard II],
   jejunus raro stomachus vulgaria temnit [Lat.] [Horace]
@@ -83,17 +72,17 @@ Texts:
     §361
     §§363–365
   Aesthetics
-    Werke 13, S. 179
+    Werke 13, S. 183
 Citations:
   The process begins with the mechanical seizure of the external object; assimilation itself is the conversion of the externality into the self-like unity.
     — Encyclopedia §363 (tr. Miller)
     DE: Die mechanische Bemächtigung des äußeren Objekts ist der Anfang; die Assimilation selbst ist das Umschlagen der Äußerlichkeit in die selbstische Einheit.
-    — Enzyklopädie II: Die Naturphilosophie, §363, Werke 9, S. 478
+    — Enzyklopädie II: Die Naturphilosophie, §363, Werke 9, S. 479
   Since the animal is subject, unitary negativity, the nature of assimilation can be neither mechanical nor chemical, for in these processes both the material substances and the conditions and activity remain external to each other and lack living, absolute unity.
     — Encyclopedia §363 (tr. Miller)
     DE: Da das Tier Subjekt, einfache Negativität, ist, kann diese Assimilation weder mechanischer noch chemischer Natur sein, da in diesen Prozessen sowohl die Stoffe als die Bedingungen und die Tätigkeit äußerliche gegeneinander bleiben und der lebendigen absoluten Einheit entbehren.
-    — Enzyklopädie II: Die Naturphilosophie, §363, Werke 9, S. 478
+    — Enzyklopädie II: Die Naturphilosophie, §363, Werke 9, S. 479
   On the whole, however inner its digestive process, however active its assimilation of nourishment, however far it is self-determining through its Concept which is becoming free and is active in matter, still in its whole existence and process of life it remains continually caught in externality without subjective independence and unity, and its self-preservation is being incessantly externalized.
     — Aesthetics (tr. Knox)
     DE: Überhaupt ist sie ihrer ganzen Existenz und ihrem Lebensprozesse nach, wie sehr sie auch nach innen verdaut, die Nahrung sich tätig assimiliert und sich aus sich durch ihren freiwerdenden, im Materiellen tätigen Begriff bestimmt, dennoch stets in der Äußerlichkeit ohne subjektive Selbständigkeit und Einheit befangen, und ihre Selbsterhaltung entäußert sich fortwährend.
-    — Vorlesungen über die Ästhetik I, Werke 13, S. 179
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 183

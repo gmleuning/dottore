@@ -1,0 +1,62 @@
+# 777 The Existence of the Law
+# Spirit › 2. Objective Spirit › III. Ethical Life › β. Civil Society › b. Administration of Justice
+G: Das Dasein des Gesetzes
+Gloss: The law as publicly known and in force.
+HGloss: Law as existing, public and known, binding on all.
+
+N:
+  the existence of the law; promulgation, publication of the law, public law, written law, code, statute book, accessible law, legal certainty; the tyrant who hangs laws too high to read [Dionysius, Hegel's image]
+  rule, canon, act, statute, rubric, stage direction, regulation, form, formula, formulary, technicality, canon law, norm
+  publication, public announcement &c H0662, propagation, proclamation, circulation, indiction, edition, hue and cry
+  legislature, law, constitution, pandect†, charter, enactment, ordinance, institution, bylaw, byelaw, decree &c H0794, ordonnance, standing order, plebiscite &c H0679
+  publication of the laws, the legal code, the statute-book, legal formalities
+
+V:
+  promulgate, publish &c H0662, proclaim, make known &c H0662
+  make public, speak of, talk of, broach, utter, put forward, circulate, propagate, spread, spread abroad, rumor, diffuse, disseminate, evulugate, put forth, give forth, send forth, emit, edit, get out, issue, bring before the public, lay before the public, drag before the public, give out, give to the world, put about, bandy about, hawk about, buzz about, whisper about, bruit about, blaze about, drag into the open day, voice
+  notify
+  herald, blazon, blaze abroad, noise abroad, sound a trumpet, trumpet forth, thunder forth, give tongue, announce with beat of drum, announce with flourish of trumpets, proclaim from the housetops, proclaim at Charing Cross
+  codify
+
+Adj:
+  public, published &c H0662, promulgated, written, known
+  current &c H0662, in circulation, notorious, flagrant, arrant, open &c H0662, trumpet-tongued, encyclical, encyclic†, promulgatory†, exoteric
+  in writing
+  recognized, received
+  in force
+  publicized
+
+Adv:
+  publicly, in black and white
+  in open court, with open doors
+  by promulgation
+
+F:
+  Latin: corpus juris, lex scripta
+  Italian: pronunziamento
+
+Phr:
+  to hang the laws so high that no citizen could read them [Hegel on Dionysius]
+  on the books
+  notice is hereby given
+  this is to give, these are to give notice
+  nomina stultorum parietibus haerent [Lat.]
+  semel emissum volat irrevocabile verbum [Lat.]
+
+# ---- Hegel ----
+Def: The existence of the law is its being universally known and publicly codified. By the right of self-consciousness, laws binding on all must be made known; a public legal code requires simple universal determinations, yet the finite material to which law applies demands further determinations without end.
+Texts:
+  The Philosophy of Right
+    §§215–218
+    §349
+Citations:
+  If laws are to have a binding force, it follows that, in view of the right of self-consciousness (see § 132 and the Remark thereto) they must be made universally known.
+    — The Philosophy of Right §215 (tr. Knox, rev. Houlgate)
+    DE: Die Verbindlichkeit gegen das Gesetz schließt von den Seiten des Rechts des Selbstbewußtseins (§ 132 mit der Anm.) die Notwendigkeit ein, daß die Gesetze allgemein bekannt gemacht seien.
+    — Grundlinien der Philosophie des Rechts, §215, Werke 7, S. 368
+  For a public legal code, simple universal determinations are required, and yet the nature of the finite material to which law is applied leads to further determinations ad infinitum.
+    — The Philosophy of Right §216 (tr. Knox, rev. Houlgate)
+    DE: Für das öffentliche Gesetzbuch sind einerseits einfache, allgemeine Bestimmungen zu fordern, andererseits führt die Natur des endlichen Stoffs auf endlose Fortbestimmung.
+    — Grundlinien der Philosophie des Rechts, §216, Werke 7, S. 368
+  Ohne diese Form ermangelt es als sittliche Substanz, die es an sich ist, der Objektivität, in Gesetzen, als gedachten Bestimmungen, ein allgemeines und allgemeingültiges Dasein für sich und für die anderen zu haben, und wird daher nicht anerkannt; seine Selbständigkeit, als ohne objektive Gesetzlichkeit und für sich feste Vernünftigkeit nur formell, ist nicht Souveränität.
+    — Grundlinien der Philosophie des Rechts, §349, Werke 7, S. 507

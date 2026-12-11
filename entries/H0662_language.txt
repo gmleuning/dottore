@@ -14,7 +14,7 @@ N:
   scholiast, commentator, annotator, metaphrast†, paraphrast†, glossarist†, prolocutor
   spokesman, speaker, mouthpiece
   dragoman, valet de place, cicerone, showman
-  messenger, envoy, emissary, legate, nuncio, internuncio†, ambassador &c H0796
+  messenger, envoy, emissary, legate, nuncio, internuncio†, ambassador &c H0798
   marshal, flag bearer, herald, crier, trumpeter, bellman, pursuivant, apparitor†
   courier, runner, dak, estafette†, Mercury, Iris, Ariel
   errand boy, chore boy, newsboy
@@ -27,7 +27,7 @@ N:
   dialogism†
   platform &c H0752, plank, audience
   see Answer 462
-  printing, block printing, type-printing, plate printing &c H1030 (engraving), the press, composition
+  printing, block printing, type-printing, plate printing &c H1032 (engraving), the press, composition
   print, letterpress, text, context, page, column
   typography, stereotype, electrotype, aprotype†, black letter, font, fount, pi, pie, brevier†, bourgeois, pica boldface, caps, catchword, composing-frame, composing room, composing rule, composing stand, composing stick, italics, justification, linotype, live matter, logotype, lower case, upper case, make-up, matrix, matter, monotype, 4-1/2 point, 5 point, 5-1/2 point, 6 point, 7 point, 8 point, press room, press work, reglet†, roman, running head, running title, scale, serif, shank, sheet work, shoulder, signature, slug, underlay, sublineation†
   folio, copy, impression, pull, proof, revise, author's proof, galley proof, press proof, press revise
@@ -42,7 +42,7 @@ N:
   library, bibliotheca
   press
   definitive work, treatise, comprehensive treatise
-  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1137, poet &c H1067, intelligencer
+  writer, author, essayist, journalism, pen, scribbler, the scribbling race, literary hack, Grub-street writer, writer for the press, adjective jerker†, diaskeaust†, ghost, hack writer, ink slinger [Slang], publicist, reporter, penny a liner, editor, subeditor, playwright &c H1139, poet &c H1069, intelligencer
   bookseller, publisher, bibliopole†, bibliopolist†, librarian, bookstore, bookshop, bookseller's shop
   knowledge of books, bibliography, book learning
   compend, compendium, precis, epitome, analysis, pandect†, digest, sum and substance, brief, abridgment, summary, apercu, draft, minute, excerpt, synopsis, textbook, conspectus, outlines, syllabus, contents, heads, prospectus
@@ -75,8 +75,8 @@ V:
 
 Adj:
   linguistic, verbal, oral, spoken, written, scriptural, alphabetic, ideographic, phonetic
-  speaking, not written, unwritten, outspoken, eloquent, elocutionary, oratorical, rhetorical, declamatory, grandiloquent &c H1074, talkative, Ciceronian, nuncupative, Tullian, unbreathed†, untalked of†, unproclaimed†, altiloquent†, linguacious†, multiloquous†, largiloquent†
-  vocal, ejaculatory, distinct, stertorous, euphonious &c H1053
+  speaking, not written, unwritten, outspoken, eloquent, elocutionary, oratorical, rhetorical, declamatory, grandiloquent &c H1076, talkative, Ciceronian, nuncupative, Tullian, unbreathed†, untalked of†, unproclaimed†, altiloquent†, linguacious†, multiloquous†, largiloquent†
+  vocal, ejaculatory, distinct, stertorous, euphonious &c H1055
   in black and white, under one's hand
   lingual, dialectic, current, bilingual, diglot†, hexaglot†, polyglot, literary
   ungrammatical, incorrect, inaccurate, faulty, improper, incongruous, solecistic, solecistical†
@@ -228,7 +228,7 @@ Citations:
   Language is the self severing itself from itself, the self which, as the I = I, becomes objective to itself, in this objectivity likewise sustaining itself as this self, coalescing with others, and which is their self-consciousness.
     — The Phenomenology of Spirit ¶652 (tr. Pinkard)
     DE: Sie ist das sich von sich selbst abtrennende Selbst, das als reines Ich = Ich sich gegenständlich wird, in dieser Gegenständlichkeit sich ebenso als dieses Selbst erhält, wie es unmittelbar mit den anderen zusammenfließt und ihr Selbstbewußtsein ist; es vernimmt ebenso sich, als es von den anderen vernommen wird, und das Vernehmen ist eben das zum Selbst gewordene Dasein.
-    — Phänomenologie des Geistes, Werke 3, S. 478
+    — Phänomenologie des Geistes, Werke 3, S. 478–479
   Language and labor are expressions in which the individual on his own no longer retains and possesses himself; rather, he lets the inner move wholly outside of him and he thus abandons it to the other.
     — The Phenomenology of Spirit ¶312 (tr. Pinkard)
     DE: Sprache und Arbeit sind Äußerungen, worin das Individuum nicht mehr an ihm selbst sich behält und besitzt, sondern das Innere ganz außer sich kommen läßt und dasselbe Anderem preisgibt.

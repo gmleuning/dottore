@@ -1,0 +1,49 @@
+# 1051 General Character of Music
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music
+G: Allgemeiner Charakter der Musik
+Gloss: The general nature of music.
+HGloss: Music as the art of the inward, which cancels spatial objectivity and has its element in the vibrating, vanishing tone.
+
+N:
+  general character of music; inwardness, temporality, sound, the abolition of space, pure feeling
+  the nature of music, subjective inwardness, interiority, the inner life, feeling, tone, the note, vibration, the vanishing of the tone, transience, evanescence, objectless inwardness
+
+V:
+  sound, resonate
+  vibrate, ring, die away, fade, vanish, express, echo, move
+
+Adj:
+  temporal, inward, sonorous
+  inner, subjective, tonal, evanescent, transient, fleeting, objectless, non-spatial, audible
+  ineffable
+
+Adv:
+  in time
+  inwardly, in sound, in tones, fleetingly, successively
+
+Phr:
+  sound vanishes as it arises
+  sound that vanishes as it sounds
+
+# ---- Hegel ----
+Def: The general character of music is set out by comparing it with the visual arts and poetry, then showing how it grasps and portrays content, and finally explaining its special effect on the mind. As a romantic art it dissolves the classical identity of inner life and external existence, being able to express only feeling and accompanying articulated ideas with its sounds.
+Texts:
+  Aesthetics
+    Music › General Character of Music
+Citations:
+  (c) In the light of this manner of treatment we can explain more specifically the special effect which music, in distinction from the other arts, produces on our minds.
+    — Aesthetics, Music › General Character of Music (tr. Knox)
+    DE: Drittens können wir uns aus dieser Behandlungsart bestimmter die eigentümliche Wirkung erklären, welche die Musik im Unterschiede der übrigen Künste auf das Gemüt ausübt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 135
+  [B]ut music remains capable rather of expressing only the element of feeling
+    — Aesthetics, Music › General Character of Music (tr. Knox)
+  Für die Instrumente aber fällt dieser Grund eines begleitenden Textes fort, so daß hier die Herrschaft der sich auf ihren eigensten Kreis beschränkenden Musik anfangen darf.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 216
+  Consequently the chief task of music consists in making re sound, not the objective world itself, but, on the contrary, the manner in which the in most self is moved to the depths of its personality and conscious soul. 3.
+    — Aesthetics (tr. Knox)
+    DE: Die Hauptaufgabe der Musik wird deshalb darin bestehen, nicht die Gegenständlichkeit selbst, sondern im Gegenteil die Art und Weise widerklingen zu lassen, in welcher das innerste Selbst seiner Subjektivität und ideellen Seele nach in sich bewegt ist.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 135
+  In music the note is a fading sound without support which imperatively requires a stability like that introduced by the beat; but speech does not need this support, for it has this already in the idea that it expresses, and, furthermore, it does not enter completely and without qualification into the external sphere of sounding and fading but retains precisely the inner idea as its essential artistic medium.
+    — Aesthetics (tr. Knox)
+    DE: In der Musik ist der Ton das Verklingende, Haltlose, das einer Festigkeit, wie der Takt sie hereinbringt, schlechthin bedarf; die Rede aber braucht dies Feste nicht, weil sie einerseits in der Vorstellung selbst ihren Anhalt hat und andererseits sich überhaupt nicht vollständig in das Äußerliche des Klingens und Verklingens hineinlegt, sondern gerade die innere Vorstellung zu ihrem wesentlichen Kunstelemente behält.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 296

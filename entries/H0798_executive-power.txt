@@ -1,0 +1,83 @@
+# 798 Executive Power
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State › a. Constitutional Law › i. Internal Constitution
+G: Regierungsgewalt
+Gloss: The power that carries out the laws and decisions of the state; government, administration.
+HGloss: The executive, which subsumes the particular under the universal.
+
+N:
+  executive power; the executive, government, administration, ministry, cabinet, civil service, officialdom, magistracy &c H0794, bureaucracy, pashalic†, magistrature
+  ministration, stewardship, proctorship†, agency, subministration†
+  direction, management, managery, gubernation†, legislation, regulation, guidance, bossism, legislature, steerage, pilotage, reins, reins of government, helm, rudder, needle, compass, guiding star, load star, lode star, pole star, cynosure
+  regime, directorship
+  director, manager, governor, rector, comptroller
+  superintendent, supervisor, straw boss, intendant, overseer, overlooker†, supercargo, husband, inspector, visitor, ranger, surveyor, aedile, moderator, monitor, taskmaster, master &c H0794, leader, ringleader, demagogue, corypheus, conductor, fugleman†, precentor, bellwether, agitator, caporal, choregus†, collector, file leader, flugelman†, linkboy†
+  adviser &c H0794, guide &c H0662, helmsman, steersman, steermate†, wire-puller
+  driver, whip, Jehu, charioteer, coachman, carman†, cabman, postilion, vetturino†, muleteer, arriero†, teamster, whipper in
+  head, head man, head center, principal, president, speaker, chair, chairman, chairwoman, chairperson, captain &c H0794, superior, mayor &c H0794, vice president, prime minister, grand vizier, eparch†
+  officer, minister, red-tapist†, bureaucrat, man in office, Jack in office, office bearer, person in authority, statesman, strategist, legislator, lawgiver, politician, statist, statemonger†, Minos, Draco, arbiter &c H0778, political dictator, schemist, schematist, aga, sircar, sirkar†
+  board &c H0799
+  secretary, secretary of state, Reis Effendi, vicar, steward, foreman, clerk of works, landreeve†, factotum, major-domo, seneschal, housekeeper, shepherd, croupier, procurator
+  consignee, trustee, nominee, committee
+  agent, delegate, commissary, commissioner, emissary, envoy, messenger &c H0662, woon†
+  diplomatist, diplomat, diplomate, embassy, ambassador, embassador†, representative, resident, consul, legate, nuncio, internuncio†, attache
+  vicegerent, plenipotentiary
+  functionary, placeman†, curator, treasurer, factor, bailiff, clerk, attorney, advocate, solicitor, proctor, broker, underwriter, commission agent, auctioneer, one's man of business, caretaker, dalal, dubash†, garnishee, gomashta†
+  negotiator, go-between, middleman, under agent, employe, servant &c H0528, referee, arbitrator &c H0778, makepeace
+  newspaper correspondent, own correspondent, special correspondent
+  deputy, substitute, proxy, locum tenens, badli†, next friend, surrogate, secondary
+  regent, viceregent†, vizier, premier, chancellor, prefect, provost, warden, lieutenant, archon, proconsul, viceroy &c H0794, Tsung-li Yamen, Wai Wu Pu, alter ego, exarch, hospodar, beglerbeg†, three-tailed bashaw†, bashaw, dey, scherif†, subahdar, burgrave, alcalde, alcaid†, corregidor, dewan
+  team, eight, eleven, champion
+  the governmental power
+  super, presidency, pol, mediator, politico, lawmaker, presidentship†
+  envoy extraordinary, charge d'affaires, minister plenipotentiary, diplomatic minister, high commissioner, lieutenant governor
+
+V:
+  execute, administer, implement, carry out, govern
+  transact, despatch, dispatch, proceed with, discharge, carry on, carry through, carry into effect, put into effect, work out, go through, get through, enact, put into practice, do &c H0719, officiate &c H0761
+  superintend, supervise, overlook, control, keep in order, look after, see to, legislate for, ministrate†, matronize†, have the care of, have the charge of, be in charge of, have charge of, take the direction, boss, boss one around, pull the strings, pull the wires, rule &c H0794, have the direction, hold office, hold the portfolio, preside, preside at the board, take the chair, occupy the chair, be in the chair, pull the stroke oar
+  direct, manage, conduct, order, prescribe, cut out work for, bead, lead, lead the way, show the way, take the lead, lead on, regulate, guide, steer, pilot, tackle, take the helm, be at the helm, have the reins, handle the reins, hold the reins, take the reins, drive, tool
+  perform
+  be deputy, stand for, appear for, hold a brief for, answer for, represent, stand in the shoes of, walk in the shoes of, stand in the stead of
+  ablegate†, accredit
+
+Adj:
+  executive, administrative, ministerial, governmental, bureaucratic
+  gubernatorial, official, departmental, ex officio, hegemonical†
+  acting, vice, vice regal, accredited to
+
+Adv:
+  executively, administratively
+  in behalf of
+  officially
+
+F:
+  French: commissionaire, corps diplomatique, charge d'affaires, commis-voyageur
+
+Phr:
+  the business of government
+  to carry out orders
+  the powers that be
+
+# ---- Hegel ----
+Def: The executive power is the task of subsuming particulars under the universal: executing and applying the sovereign's decisions, and maintaining existing laws, regulations and organizations for common ends. It includes the judiciary and police, and is carried out by civil servants, who form the greater part of the middle class.
+Texts:
+  The Philosophy of Right
+    §§287–297
+    §289
+  The Philosophy of Mind
+    §540
+  Berlin Writings
+    Werke 11, S. 118
+Citations:
+  This task of subsumption in general is comprised in the executive power, which also includes the powers of the judiciary
+    — The Philosophy of Right §287 (tr. Knox, rev. Houlgate)
+  With respect to the government, the legislature is as much particular as universal, simply one function among others needing unification by the government.
+    — Encyclopedia §540 (tr. Wallace and Miller, rev. Inwood)
+    DE: Nur durch die Regierungsgewalt und dadurch, daß sie die besonderen Geschäfte, wozu auch das selbst besondere, für sich abstrakte Gesetzgebungsgeschäft gehört, in sich begreift, ist der Staat Einer. - So wesentlich wie überall und allein wahr ist das vernünftige Verhältnis des Logischen gegen das äußere Verhältnis des Verstandes, der nur zum Subsumieren des Einzelnen und Besonderen unter das Allgemeine kommt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §540, Werke 10, S. 338
+  The executive power is concerned with the transition from the universal to the particular and individual, and its functions must be divided in accordance with its different branches.
+    — The Philosophy of Right §289, Addition (tr. Nisbet)
+    DE: Der hauptsächliche Punkt, worauf es bei der Regierungsgewalt ankommt, ist die Teilung der Geschäfte: sie hat es mit dem Übergang vom Allgemeinen ins Besondere und Einzelne zu tun, und ihre Geschäfte sind nach den verschiedenen Zweigen zu trennen.
+    — Grundlinien der Philosophie des Rechts, §289 Zusatz, Werke 7, S. 460
+  Eine Beziehung auf die im Parlament liegende Regierungsgewalt hat zunächst das, was die Gegner der Reformbill zugunsten der Burgflecken, durch deren Besitz viele Parlamentssitze von einzelnen Individuen oder Familien abhängen, anführen, daß nämlich vermittels dieses Umstandes die ausgezeichnetsten Staatsmänner Englands den Weg in das Parlament und von da in das Ministerium gefunden haben.
+    — Berliner Schriften, Werke 11, S. 118

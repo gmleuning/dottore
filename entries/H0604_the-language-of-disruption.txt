@@ -5,7 +5,7 @@ Gloss: Witty, cynical speech that tears apart all fixed values; the voice of a c
 HGloss: The language of disruption, the witty, torn consciousness that inverts all values and is the truth of culture.
 
 N:
-  the language of disruption; disrupted consciousness, torn consciousness, witty cynicism, scintillating wit, Rameau's nephew, persiflage, irony &c H0942, sarcasm, cynicism, iconoclasm, the cutting remark, inversion of all values, transvaluation; the honest soul vs. the disrupted one
+  the language of disruption; disrupted consciousness, torn consciousness, witty cynicism, scintillating wit, Rameau's nephew, persiflage, irony &c H0944, sarcasm, cynicism, iconoclasm, the cutting remark, inversion of all values, transvaluation; the honest soul vs. the disrupted one
   criticism &c H0535, invective &c H0535, envenomed tongue
   ridicule, derision, sardonic smile, sardonic grin, irrision†, scoffing &c H0535, quiz, banter, raillery, quizzing, asteism†
   contumely, scurrility, mockery, vilipendency†, exprobation†, obtrectation†
@@ -15,7 +15,7 @@ N:
 
 V:
   disrupt, invert, mock, satirize, deride, scoff, lampoon, quip
-  have in derision, hold in derision†, barrack, sneer, laugh at, niggle, gird, turn into ridicule, burlesque &c H0942, laugh to scorn &c H0535, smoke, fool, make game of, make a fool of, make an April fool of†, play a practical joke, lead one a dance, run the rig upon, have a fling at, scout, mob
+  have in derision, hold in derision†, barrack, sneer, laugh at, niggle, gird, turn into ridicule, burlesque &c H0944, laugh to scorn &c H0535, smoke, fool, make game of, make a fool of, make an April fool of†, play a practical joke, lead one a dance, run the rig upon, have a fling at, scout, mob
   scoff at, point at, twit, taunt &c H0535, sneer at &c H0230, defame, find fault with, criticize, cut up, pull to pieces, pick to pieces, take exception, cavil, peck at, nibble at, carp at, be censorious, pick holes, pick a hole, make a fuss about
   detract, derogate, decry, deprecate, depreciate, disparage, run down, cry down, backcap, belittle, pick a hole in one's coat, asperse, cast aspersions, blow upon, bespatter, blacken, vilify, vilipend†, avile†, give a dog a bad name, brand, malign, muckrake, backbite, traduce, slander, calumniate, bear false witness against, speak ill of behind one's back, discommend†, exprobate†, clapperclaw†
   snigger, laugh in one's sleeve, tease, badinage, rally, chaff, joke, roast, haze, tehee†, fleer†, show up
@@ -51,15 +51,15 @@ Phr:
   virtue itself 'scapes not calumnious strokes [Hamlet]
 
 # ---- Hegel ----
-Def: The language of disruption is the speech of the spirit for which every fixed moment inverts into its opposite: power into powerlessness, good into bad, noble into base. It is witty, destructive judgement, which dissolves all that should count as essence, like the speech of the musician who jumbles every kind of air. Deceiving itself and others, it is for that reason the greatest truth in the shameless statement of the deceit, as against the honest consciousness that holds each moment fixed.
+Def: The language of disruption begins where state power has passed over into wealth. The noble consciousness now receives its very self from the arbitrary will of a patron, so that its gratitude is the deepest abjectness and at once the deepest indignation, while wealth, in its arrogance, fancies that with a meal it has bought another's inmost self. Noble and base have become the same. It is the speech of the spirit for which every fixed moment inverts into its opposite: power into powerlessness, good into bad, noble into base. It is witty, destructive judgement, which dissolves all that should count as essence, like the speech of the musician who jumbles every kind of air. Deceiving itself and others, it is for that reason the greatest truth in the shameless statement of the deceit, as against the honest consciousness that holds each moment fixed.
 Texts:
   The Phenomenology of Spirit
-    ¶¶519–523
+    ¶¶513–523
 Citations:
   The content of spirit’s speech about itself and its speech concerning itself thus inverts all concepts and realities. It is thus the universal deception of itself and others, and, for that very reason, the greatest truth is the shamelessness in stating this deceit.
     — The Phenomenology of Spirit ¶521 (tr. Pinkard)
     DE: Der Inhalt der Rede des Geistes von und über sich selbst ist also die Verkehrung aller Begriffe und Realitäten, der allgemeine Betrug seiner selbst und der anderen; und die Schamlosigkeit, diesen Betrug zu sagen, ist eben darum die größte Wahrheit.
-    — Phänomenologie des Geistes, Werke 3, S. 386
+    — Phänomenologie des Geistes, Werke 3, S. 386–387
   The honest consciousness takes each moment to be a lasting essentiality and is the uncultured thoughtlessness which does not know that it is just as much the inverse.
     — The Phenomenology of Spirit ¶520 (tr. Pinkard)
     DE: … als daß es unbefangen den Knochen, wie er sich als sinnliches Ding findet, das seine Gegenständlichkeit für das Bewußtsein nicht zugleich verliert, für die Wirklichkeit des Selbstbewußtseins aussagt.

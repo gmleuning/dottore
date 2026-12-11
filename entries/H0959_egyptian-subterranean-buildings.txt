@@ -1,0 +1,39 @@
+# 959 Egyptian Subterranean Buildings
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › i. Symbolic Architecture › 3. Transition to Classical Architecture › a. Indian and Egyptian Subterranean Buildings
+G: Ägyptische unterirdische Bauten
+Gloss: The underground tombs and chambers of Egypt, built as houses for the dead.
+HGloss: The Egyptian subterranean buildings, rock-tombs and the labyrinth, dwellings for the dead in which the invisible is first given a house.
+
+N:
+  Egyptian subterranean buildings
+  catacombs, crypts, tombs, necropolis, Valley of the Kings, excavation, catacomb, crypt, vault, labyrinth
+  rock tombs, the tombs of the kings, the dwelling of the dead
+
+V:
+  excavate, tunnel, entomb, hollow, dig, delve, mine, burrow
+
+Adj:
+  sepulchral, buried, hypogeal, excavated
+
+Adv:
+  below ground, beneath the earth
+
+Phr:
+  the house of the dead
+
+# ---- Hegel ----
+Def: The Egyptian subterranean buildings, with those of India, are excavations in upper Egypt and Nubia that rival and surpass surface works. Because excavation starts from what is already there and leaves the main mass alone, it lacks the freedom of building above ground, so that the enormous erections on the surface may be regarded as imitations and blossomings of the subterranean.
+Texts:
+  Aesthetics
+    Architecture › Symbolic Architecture › Transition from Independent to Classical Architecture › Indian and Egyptian Subterranean Buildings
+  The Philosophy of History
+    Werke 12, S. 254–255
+Citations:
+  Therefore subterranean building begins rather with what is present already, and, since it leaves the main mass alone as it is, is not erected yet with the freedom inherent in construction above ground.
+    — Aesthetics, Transition from Independent to Classical Architecture › Indian and Egyptian Subterranean Buildings (tr. Knox)
+    DE: Das unterirdische Bauen fängt deshalb mehr von dem Vorhandenen an und erhebt sich, insofern es die Hauptmasse läßt, wie sie ist, noch nicht so frei als das Gestalten über dem Boden.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 289
+  In this matter we may picture caves as arising earlier than huts.
+    — Aesthetics, Transition from Independent to Classical Architecture › Indian and Egyptian Subterranean Buildings (tr. Knox)
+  Wir haben die Verständigkeit der Ägypter besonders in der Mechanik zu bewundern; die mächtigen Bauten, wie sie kein anderes Volk aufzuweisen hat und die alles an Festigkeit und an Größe übertreffen, beweisen hinlänglich ihre Kunstfertigkeit, der sie sich überhaupt hingeben konnten, weil die unteren Kasten sich um Politik nicht bekümmerten.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 254–255

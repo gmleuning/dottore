@@ -1,0 +1,56 @@
+# 835 Absolute Spirit
+# Spirit
+G: Absoluter Geist
+Gloss: The mind's knowledge of the highest truth, in the forms of art, religion and philosophy.
+HGloss: Spirit knowing itself as absolute: art, religion and philosophy.
+
+N:
+  absolute spirit; art, religion, and philosophy, the absolute knowing itself, the highest life of mind, self-knowing spirit, the divine in human knowing, culture in its highest sense, the spiritual realm, the sacred
+  the absolute mind, spirit knowing itself, the self-knowledge of spirit, art religion and philosophy, the highest sphere, the realm of truth, intuition representation and thought, the divine
+
+V:
+  contemplate, behold, worship, comprehend, know oneself
+  know itself, intuit, represent, think, reconcile
+
+Adj:
+  absolute, highest, ultimate, spiritual, infinite, sacred
+  self-knowing, divine, final
+
+Adv:
+  absolutely, in the highest sense
+  in and for itself, in the highest form
+
+F:
+  Sanskrit: paramātman [supreme self], brahman
+  Korean: jeoldaejeok jeongsin [absolute spirit]
+
+Phr:
+  spirit knowing itself as absolute [Hegel]
+  the true is the whole [Hegel]
+  the highest things
+
+# ---- Hegel ----
+Def: Absolute spirit is mind in which the subjective and objective are one: an identity eternally within itself and returning into itself, the single universal substance as spiritual, and a knowing for which that substance is as such. Its reality is knowledge of the absolute idea, and its sphere, generally called religion, issues from the subject and equally from absolute spirit in its community. It unfolds as art, revealed religion and philosophy.
+Texts:
+  The Philosophy of Mind
+    §§553–577
+  The Phenomenology of Spirit
+    ¶759
+    ¶772
+Citations:
+  The absolute mind is identity, both an identity that is eternally within itself and an identity that returns and has returned into itself: the one and universal substance as spiritual, the judgement discerning itself into itself and an awareness, an awareness for which the substance is as such.
+    — Encyclopedia §554 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der absolute Geist ist ebenso ewig in sich seiende als in sich zurückkehrende und zurückgekehrte Identität; die eine und allgemeine Substanz als geistige, das Urteil in sich und in ein Wissen, für welches sie als solche ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §554, Werke 10, S. 366
+  That this reality be knowledge of the absolute Idea and thus in identity with the concept, involves the necessary aspect that the implicitly free intelligence be in its actuality liberated to its concept, in order to be the shape worthy of the concept.
+    — Encyclopedia §553 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Begriff des Geistes hat seine Realität im Geiste, Daß diese in der Identität mit jenem als das Wissen der absoluten Idee sei, hierin ist die notwendige Seite, daß die an sich freie Intelligenz in ihrer Wirklichkeit zu ihrem Begriffe befreit sei, um die dessen würdige Gestalt zu sein.
+    — Enzyklopädie III: Die Philosophie des Geistes, §553, Werke 10, S. 366
+  In absolute religion, the essence is known as spirit, or religion is the essence’s consciousness of itself as being spirit, for spirit is knowing itself in its self-relinquishing; spirit is the essence which is the movement of maintaining the equality with itself in its otherness.
+    — The Phenomenology of Spirit ¶759 (tr. Pinkard)
+    DE: … ist der einfache Inhalt der absoluten Religion. In ihr wird das Wesen als Geist gewußt, oder sie ist sein Bewußtsein über sich, Geist zu sein. Denn der Geist ist das Wissen seiner selbst in seiner Entäußerung; das Wesen, das die Bewegung ist, in seinem Anderssein die Gleichheit mit sich selbst zu behalten.
+    — Phänomenologie des Geistes, Werke 3, S. 552
+  Absolute spirit, represented in the pure essence, is indeed not the abstract pure essence.
+    — The Phenomenology of Spirit ¶772 (tr. Pinkard)
+    DE: Der absolute Geist, im reinen Wesen vorgestellt, ist zwar nicht das abstrakte reine Wesen, sondern dieses ist vielmehr eben dadurch, daß es im Geiste nur Moment ist, zum Elemente herabgesunken.
+    — Phänomenologie des Geistes, Werke 3, S. 560

@@ -1,0 +1,53 @@
+# 792 Constitutional Law
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State
+G: Inneres Staatsrecht
+Gloss: The law governing the organization of the state.
+HGloss: The state's inner constitution as an organism, the separation and unity of powers.
+
+N:
+  constitutional law; constitution &c H0776, fundamental law, charter, organic law, constitutionalism, the frame of government, separation of powers
+  sanction
+  law, code, statute
+  internal public law, public law, state law, the law of the constitution, the rights of the state
+
+V:
+  constitute, frame, charter, ordain, establish
+  organize, order
+
+Adj:
+  constitutional, fundamental, organic, chartered
+  sanctioned, authorized
+  legal, legitimate
+  public, political
+  approved, authorised, ratified
+  unobeyed†, unresisted†
+
+Adv:
+  constitutionally
+  by the constitution
+
+F:
+  German: Verfassung, Grundgesetz, das innere Staatsrecht
+  Latin: jus publicum
+
+Phr:
+  a constitution is not made, it grows
+  the law of the land
+  the separation of powers
+
+# ---- Hegel ----
+Def: Constitutional law is the state's relation to itself, its internal constitution and its sovereignty against other states. The state is the end immanent in family and civil society, and its strength lies in the unity of its universal end with the particular interest of individuals, who have duties to it insofar as they also have rights.
+Texts:
+  The Philosophy of Right
+    §§260–329
+  The Philosophical Propaedeutic
+    Werke 4, S. 250
+Citations:
+  In contrast with the spheres of private right and private welfare (the family and civil society), the state is from one point of view an external necessity and their higher authority; its nature is such that their laws and interests are subordinate to it and dependent on it.
+    — The Philosophy of Right §261 (tr. Knox, rev. Houlgate)
+    DE: Gegen die Sphären des Privatrechts und Privatwohls, der Familie und der bürgerlichen Gesellschaft ist der Staat einerseits eine äußerliche Notwendigkeit und ihre höhere Macht, deren Natur ihre Gesetze sowie ihre Interessen untergeordnet und davon abhängig sind …
+    — Grundlinien der Philosophie des Rechts, §261, Werke 7, S. 407
+  The constitution of the State defined as the Internal Political Law is the relationship of the particular powers not only to the central administration, their highest unity, but to each other, as well as the relation of the citizens to them or their participation therein.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die Staatsverfassung bestimmt als inneres Staatsrecht das Verhältnis der besonderen Gewalten sowohl zur Regierung, ihrer obersten Vereinigung, als zueinander sowie das Verhältnis der Bürger dazu oder ihren Anteil daran.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 250
