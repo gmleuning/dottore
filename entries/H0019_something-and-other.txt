@@ -6,6 +6,7 @@ HGloss: Something and its other, each equally a something and an other, so that 
 
 N:
   something and other; the other, otherness, alterity; difference &c H0099; the alien, the foreign, the stranger, the outsider; the not-self, non-ego; counterpart, opposite number, complement, foil; relativity, perspective, point of view, standpoint; being-for-other; being-in-itself; self and other, us and them, this and that, ego and alter; being-in-itself and being-for-other, the in-itself &c H0002
+  alteration, change, othering, the other of itself, the other of the other
   the something
   alius
 
@@ -24,7 +25,7 @@ Adv:
   otherwise, else, differently; on the other hand, conversely; relatively, from another point of view
 
 F:
-  German: das Andere, Anderssein, Sein-für-Anderes, Ansichsein
+  German: das Andere, Anderssein, Sein-für-Anderes, Ansichsein, Veränderung, das Andere seiner selbst, an ihm
   Latin: alteritas, alter ego, per contra, vice versa
   Greek: heterotēs, to heteron
   Sanskrit: anātman

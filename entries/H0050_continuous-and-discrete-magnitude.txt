@@ -6,6 +6,13 @@ HGloss: Quantity posited as continuity, an unbroken self-equality, and as discre
 
 N:
   continuous and discrete magnitude; the digital and the analogue; the continuous and the discontinuous
+  continuity and discreteness, the continuum and the discrete, line and heap, flow and count, measure and number, analog and digital
+
+V:
+  continue and divide, run on and break off
+
+Adj:
+  continuous or discrete, analog or digital
 
 F:
   German: Kontinuität, Diskretion
