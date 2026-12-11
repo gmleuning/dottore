@@ -1,0 +1,63 @@
+# Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (Garden City, NY: Doubleday, 1965)
+# Commentary, so it goes to each entry's Secondary field, below Hegel's own passages: it clarifies and checks Hegel,
+# never replaces him, and no Def was changed for it. Only Kaufmann's own sentences are taken, not his quotations of
+# Hegel. Several are critical of Hegel (the theodicy of history, "not actual"); they are kept as checks on him.
+# The scan supplied is partial (pp. 107-167, 190-198, 256-288 and parts of the letters and the Preface translation),
+# with nothing on the Aesthetics. Its text is kept out of the repository (in copyright; the repository is public):
+# restore it to work/txt/ from the project files (sources/kaufmann/) before running the check. Pages missing from the
+# scan stand as "[not in scan] N" lines so the numbering stays continuous. The OCR clips some line ends; only
+# sentences that came through whole were taken.
+
+Title: Hegel: Reinterpretation, Texts, and Commentary
+Section: Secondary
+Orig: EN
+EN-file: work/txt/Kaufmann, Walter. 1965 Hegel.md
+EN-cite: Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. {page}
+
+## H1230 Philosophy
+Page: 107
+EN: For Hegel, too, philosophy was a kind of therapy—but in the tradition of Spinoza and the Stoics.
+
+## H1185 Tragedy
+Page: 148
+EN: That is Hegel’s criticism of almost all the positions that pass in review: they are one-sided, and if they are not pushed to a tragic conclusion, like Antigone’s in its collision with another, equally one-sided position, they are maintained—and this is the rule—in a half-hearted way
+
+## H1324 Dialectic (the Negatively Rational Side)
+Page: 168
+EN: Fichte introduced into German philosophy the three-step … antithesis, and synthesis, using these three terms. … Hegel did not. He never once used the terms together to designate three stages in an argument or in any of his books.
+
+## H0012 Sublation
+Page: 192
+EN: As this passage on Hegel’s most “dialectical” term suggests, his dialectic, even in the Logic, is not meant to flout the law of contradiction; it is not even intended to be counterintuitive.
+
+## H1323 Understanding (the Abstract Side)
+Page: 193
+EN: Kant thought that antinomies arise only when the categories of the understanding are applied to the world as a whole, to what lies beyond all possible experience; it did not occur to him that anything might be wrong with the categories themselves.
+
+## H0001 Logic
+Page: 195
+EN: The image of the realm of shadows seems superior, but what both metaphors have in common is the abstraction from the world and from concreteness.
+
+## H0001 Logic
+Page: 195
+EN: With Hegel, metaphysics ceases to be speculation about the nature of ultimate reality.
+
+## H0805 World History
+Page: 258
+EN: It would not go too far to call his vision of history tragic.
+
+## H0805 World History
+Page: 261
+EN: In these lectures “God” comes to his lips easily and frequently, and philosophy is invoked frankly to offer more than comfort, to reconcile us to the horrors of life and history, and to transfigure the actual—by what looks like a verbal trick.
+
+## H0136 Actuality
+Page: 262
+EN: While it makes perfectly good sense to say of a badly drawn circle that it is not actually a circle, seeing that the definition of a circle is generally and precisely understood, it would involve stretching a point, more often than not, to say that a poorly instituted state is not actually a state. But to go still further and say that it is not actual is surely utterly misleading.
+
+## H1235 History of Philosophy
+Page: 284
+EN: Hegel takes more seriously than any major philosopher before him the problem posed by the disagreement among the great philosophers.
+
+## H1324 Dialectic (the Negatively Rational Side)
+Page: 287
+EN: As a matter of fact, Hegel’s dialectic never was the rigorous method that Marx and his followers sought to make of it

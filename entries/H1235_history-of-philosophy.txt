@@ -92,3 +92,8 @@ Citations:
   Jede Philosophie ist in sich vollendet und hat, wie ein echtes Kunstwerk, die Totalität in sich.
     — Jenaer Schriften, Werke 2, S. 19
     Tr: Every philosophy is complete within itself and, like a genuine work of art, has the totality within it.
+
+# ---- Secondary ----
+Secondary:
+  Hegel takes more seriously than any major philosopher before him the problem posed by the disagreement among the great philosophers.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 284
