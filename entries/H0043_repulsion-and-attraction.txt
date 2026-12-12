@@ -58,7 +58,7 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 196
   But in so doing he postulated the forces of attraction and repulsion, determinations of the reflective Understanding, as fixed mutual opposites, and whereas he should have made matter result from them he presupposed it as something ready-made, so that what is to be attracted and repelled is already matter.
     — Encyclopedia §262 (tr. Miller)
-    DE: Er hat aber dabei die Reflexionsbestimmungen von Attraktivkraft und Repulsiv* kraft als gegeneinander feste angenommen und wieder, indem aus ihnen die Materie hervorgehen sollte, diese als ein Fertiges vorausgesetzt, so daß es schon Materie ist, was attrahiert und repelliert werden soll.
+    DE: Er hat aber dabei die Reflexionsbestimmungen von Attraktivkraft und Repulsivkraft als gegeneinander feste angenommen und wieder, indem aus ihnen die Materie hervorgehen sollte, diese als ein Fertiges vorausgesetzt, so daß es schon Materie ist, was attrahiert und repelliert werden soll.
     — Enzyklopädie II: Die Naturphilosophie, §262, Werke 9, S. 61
   We can say that matter is impossible, because it is the unity of repulsion and attraction.
     — Encyclopedia §143, Addition (tr. Geraets, Suchting and Harris)
@@ -68,3 +68,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Erst die Attraktion selbst ist das Setzen eines von den anderen unterschiedenen Eins; sie sind nur die unmittelbaren durch die Repulsion sich erhalten sollenden Eins; durch ihre gesetzte Negation aber geht das Eins der Attraktion hervor, das daher als das Vermittelte, das als Eins gesetzte Eins, bestimmt ist.
     — Wissenschaft der Logik I, Werke 5, S. 194–195
+
+# ---- Secondary ----
+Secondary:
+  Repulsion is the relation through which there are many ones; but attraction is the relation between these many through which there is one one: it is the coming together of the many ones to form the new "one of attraction".
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 277

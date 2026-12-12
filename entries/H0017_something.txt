@@ -61,7 +61,7 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 123
   As something, the negative of the negative is only the beginning of the subject – its in-itselfness is still quite indeterminate. It determines itself further on, at first as existent-for-itself and so on, until it finally obtains in the concept the intensity of the subject.
     — The Science of Logic, Existence as such › Something (tr. di Giovanni)
-    DE: Es bestimmt sich fernerhin zunächst als Fürsichseiendes und so fort, bis es erst im Begriff die konkrete Intensität des Subjekts erhält.
+    DE: Das Negative des Negativen ist als Etwas nur der Anfang des Subjekts; – das Insichsein nur erst ganz unbestimmt. Es bestimmt sich fernerhin zunächst als Fürsichseiendes und so fort, bis es erst im Begriff die konkrete Intensität des Subjekts erhält.
     — Wissenschaft der Logik I, Werke 5, S. 123
   Whether something is like or unlike something else is not the concern of either the like of the unlike; each refers only to itself, each is in and for itself what it is; identity or non-identity, in the sense of …
     — The Science of Logic (tr. di Giovanni)
@@ -84,7 +84,7 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 136
   Something, as an immediate existence, is therefore the limit with respect to another something; but it has this limit in it and is something through the mediation of that limit, which is just as much its non-being.
     — The Science of Logic (tr. di Giovanni)
-    DE: Indem Etwas begrenzend ist, wird es zwar dazu herabgesetzt, selbst begrenzt zu sein; aber seine Grenze ist, als Aufhören des Anderen an ihm, zugleich selbst nur das Sein des Etwas; dieses ist durch sie das, was es ist, hat in ihr seine Qualität. - Dies Verhältnis ist die äußere Erscheinung dessen, daß die Grenze einfache Negation oder die erste Negation, das Andere aber zugleich die Negation der Negation, das Insichsein des Etwas ist. Etwas ist also als unmittelbares Dasein die Grenze gegen anderes Etwas, aber es hat sie an ihm selbst und ist Etwas durch die Vermittlung derselben, die ebensosehr sein Nichtsein ist.
+    DE: Etwas ist also als unmittelbares Dasein die Grenze gegen anderes Etwas, aber es hat sie an ihm selbst und ist Etwas durch die Vermittlung derselben, die ebensosehr sein Nichtsein ist.
     — Wissenschaft der Logik I, Werke 5, S. 136
   Something is sublated only in so far as it has entered into unity with its opposite; in this closer determination as something reflected, it may fittingly be called a moment.
     — The Science of Logic (tr. di Giovanni)
@@ -94,3 +94,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Etwas ist also lebendig, nur insofern es den Widerspruch in sich enthält, und zwar diese Kraft ist, den Widerspruch in sich zu fassen und auszuhalten.
     — Wissenschaft der Logik II, Werke 6, S. 76
+
+# ---- Secondary ----
+Secondary:
+  In Hegel's view, therefore, there cannot just be being, nothing, becoming or determinate being, but there must at least be something.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 172

@@ -62,6 +62,7 @@ Texts:
   Lectures on the Philosophy of Religion
     Werke 17, S. 74
   The Philosophy of Mind
+    §382
     §423
     §426
   The Philosophy of Nature
@@ -85,7 +86,7 @@ Citations:
   What is correct in this assertion is just that contradiction is not all there is to it, and that contradiction sublates itself by its own doing.
     — Encyclopedia §118, Addition (tr. Geraets, Suchting and Harris)
     DE: Das Richtige in dieser Behauptung ist nur dies, daß es beim Widerspruch nicht sein Bewenden haben kann und daß derselbe sich durch sich selbst aufhebt.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §118, Werke 8, S. 247
+    — Enzyklopädie I: Die Wissenschaft der Logik, §118 Zusatz, Werke 8, S. 247
   It is this natural phase of the will which comes into existence [Existenz] as self-contradiction, as incompatible with itself in this opposition, and thus it is this particularity of the will itself which further determines itself as evil.
     — The Philosophy of Right §139 (tr. Nisbet)
     DE: Es ist diese Natürlichkeit des Willens, welche als der Widerspruch seiner selbst und mit sich unverträglich in jenem Gegensatz zur Existenz kommt, und es ist so diese Besonderheit des Willens selbst, welche sich weiter als das Böse bestimmt.
@@ -93,7 +94,7 @@ Citations:
   This antithesis is a difficult point, for it constitutes the contradiction; good is not contradictory by virtue of itself, it is only through evil that the contradiction enters in, it pertains solely to evil.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Dieser Gegensatz ist ein schwieriger Punkt, denn er macht den Widerspruch aus; das Gute ist durch sich selbst nicht widersprechend, sondern erst durch das Böse kommt der Widerspruch herein, er fällt allein ins Böse.
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 74
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 74 (Parallelstelle)
   Den Satz des Widerspruchs für formell anerkennen heißt also, ihn zugleich für falsch erkennen. - Da jede echte Philosophie diese negative Seite hat oder den Satz des Widerspruchs ewig aufhebt, so kann, wer Lust hat, unmittelbar diese negative Seite herausheben und sich aus jeder einen Skeptizismus darstellen.
     — Jenaer Schriften, Werke 2, S. 230
     Tr: To recognize the principle of contradiction as formal thus means at the same time to recognize it as false. Since every genuine philosophy has this negative side, or eternally sublates the principle of contradiction, anyone who has a mind to can lift out this negative side straightaway and make himself a skepticism out of any of them.
@@ -102,9 +103,13 @@ Citations:
     DE: Der Widerspruch wird gewöhnlich fürs erste von den Dingen, von dem Seienden und Wahren überhaupt, entfernt; es wird behauptet, daß es nichts Widersprechendes gehe.
     — Wissenschaft der Logik II, Werke 6, S. 75
   But contradiction is endured by mind, because mind contains no determination that it does not recognize as a determination posited by itself and consequently as a determination that it can also sublate again.
-    — Encyclopedia (tr. Wallace and Miller, rev. Inwood)
+    — Encyclopedia §382, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Widerspruch wird aber vom Geiste ertragen, weil dieser keine Bestimmung in sich hat, die er nicht als eine von ihm gesetzte und folglich als eine solche wüßte, die er auch wieder aufheben kann.
+    — Enzyklopädie III: Die Philosophie des Geistes, §382 Zusatz, Werke 10, S. 27
   This contradiction is present in the very fact that the infinite remains over against the finite, with the result that there are two determinacies.
     — The Science of Logic (tr. di Giovanni)
+    DE: Dieser Widerspruch ist sogleich darin vorhanden, daß dem Unendlichen das Endliche als Dasein gegenüberbleibt; es sind damit zwei Bestimmtheiten …
+    — Wissenschaft der Logik I, Werke 5, S. 152
   Contradictio est regula veri, non contradictio falsi.
     — Jenaer Schriften, Werke 2, S. 533
     Tr: Contradiction is the rule of the true, non-contradiction of the false.
@@ -114,3 +119,18 @@ Secondary:
   La contradiction était à éviter absolument, mais il n'en est plus de même de la contradiction spéculative. Elle est inévitable si la connaissance de l'être est en même temps connaissance de soi. Cette contradiction ne provient plus alors d'un écart de la connaissance positive, elle n'est pas une illusion, mais un moment nécessaire.
     — Jean Hyppolite, Logique et existence (1953), p. 116–117
     Tr: Contradiction was to be avoided absolutely, but the same no longer holds of speculative contradiction. It is inevitable if knowledge of being is at the same time knowledge of self. This contradiction then no longer comes from a lapse in positive knowledge; it is not an illusion but a necessary moment.
+  Der Widerspruch ist das Nichtidentische unter dem Aspekt der Identität; der Primat des Widerspruchsprinzips in der Dialektik mißt das Heterogene am Einheitsdenken.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 15
+    Tr: Contradiction is the nonidentical under the aspect of identity; the primacy of the principle of contradiction in dialectic measures the heterogeneous by the thinking of unity.
+  Truth is what has no identity other than from a difference; hence the being of all things is the process of its division into two.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 60
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Solcher Widerspruch ist kein subjektiver Denkfehler; objektive Widersprüchlichkeit das Erbitternde an Dialektik, zumal für die heute wie zu Hegels Zeiten vorherrschende Reflexionsphilosophie.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 152
+    Tr: Such contradiction is no subjective error of thought; objective contradictoriness is what is exasperating about dialectic, above all for the philosophy of reflection that prevails today as in Hegel's time.
+  But the negation of a statement (of a formula) has absolutely nothing to do with the dialectic, which poses the being of things as the process of its scission.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 62
+  The foundation for this philosophy is a dynamic concept of things: Being—as a constant evolution from the interaction of two contradictory opposites.
+    — Sergei Eisenstein, „A Dialectic Approach to Film Form“ (1929), in Film Form, tr. Jay Leyda (1949), p. 45

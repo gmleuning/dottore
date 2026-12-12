@@ -125,7 +125,7 @@ Texts:
 Citations:
   The first or immediate determination of Nature is Space: the abstract universality of Nature's self-externality, self-externality's mediationless indifference.
     — Encyclopedia §254 (tr. Miller)
-    DE: Die erste oder unmittelbare Bestimmung der Natur ist die abstrakte Allgemeinheit ihres Au β er sich s eins, - dessen vermittlungslose Gleichgültigkeit, der Raum.
+    DE: Die erste oder unmittelbare Bestimmung der Natur ist die abstrakte Allgemeinheit ihres Außersichseins, - dessen vermittlungslose Gleichgültigkeit, der Raum.
     — Enzyklopädie II: Die Naturphilosophie, §254, Werke 9, S. 41
   Space is simply pure Quantity, only no longer as a logical determination, but as existing immediately and externally.
     — Encyclopedia §254, Remark (tr. Miller)
@@ -135,14 +135,14 @@ Citations:
     — The Phenomenology of Spirit ¶45 (tr. Pinkard)
     DE: Der Raum ist das Dasein, worein der Begriff seine Unterschiede einschreibt als in ein leeres, totes Element, worin sie ebenso unbewegt und leblos sind.
     — Phänomenologie des Geistes, Werke 3, S. 44
-  Raum und Zeit sind nichts Einzelnes, sondern Allgemeines, Abstraktes, - dies die Natur des Raums und der Zeit, - aber ein Begriff, sobald man einen Begriff davon hat. >4- Der Raum ist eine unendliche Menge, nicht Begriff, der wohl unter sich, aber nicht in sich eine unendliche Menge von Vorstellungen enthält.
+  Raum und Zeit sind nichts Einzelnes, sondern Allgemeines, Abstraktes, - dies die Natur des Raums und der Zeit, - aber ein Begriff, sobald man einen Begriff davon hat. Der Raum ist eine unendliche Menge, nicht Begriff, der wohl unter sich, aber nicht in sich eine unendliche Menge von Vorstellungen enthält.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 342
     Tr: Space and time are nothing singular but something universal, abstract (this is the nature of space and time), but a concept as soon as one has a concept of them. Space is an infinite multitude, not a concept, which contains an infinite multitude of representations under itself but not within itself.
   Space is this absolute being outside-itself that is equally absolutely unbroken, a being-other over and over again which is self-identical; time is an absolute coming-out-of-itself, the generation of a one, of a point in time, a now which is immediately its coming-to-nothing and, again, the continuous coming-to-nothing of this vanishing; so that this self-generation of non-being is just as much simple equality and identity with itself.
     — The Science of Logic (tr. di Giovanni)
     DE: Der Raum ist dies absolute Außersichsein, das ebensosehr schlechthin ununterbrochen, ein Anders- und Wieder-Anderssein, das identisch mit sich ist, - die Zeit ein absolutes Außersichkommen, ein Erzeugen des Eins, Zeitpunktes, des Jetzt, das unmittelbar das Zunichtewerden desselben und stetig wieder das Zunichtewerden dieses Vergehens ist; so daß dies Sicherzeugen des Nichtseins ebensosehr einfache Gleichheit und Identität mit sich ist.
     — Wissenschaft der Logik I, Werke 5, S. 215
-  Der Raum [ist] die reine Form als allgemeine ruhige Gleichgültigkeit des Außersichseins überhaupt; die Zeit die reine Form als außersichseiendes reines Insichsein oder negative Einheit.'1 …
+  Der Raum [ist] die reine Form als allgemeine ruhige Gleichgültigkeit des Außersichseins überhaupt; die Zeit die reine Form als außersichseiendes reines Insichsein oder negative Einheit. …
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 292
     Tr: Space is pure form as the universal, calm indifference of being-outside-itself in general; time is pure form as the pure being-within-itself that is outside itself, or negative unity. …
   Space does not conform to its Notion [Concept]; it is therefore the Notion of Space itself which gives itself existence in Matter.
@@ -151,6 +151,8 @@ Citations:
     — Enzyklopädie II: Die Naturphilosophie, §261 Zusatz, Werke 9, S. 60
   Space and time are the primary abstractions in the sphere of mutual exclusion, but the concrete physical element in its universality is light as the good.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Raum und Zeit sind diese ersten Abstraktionen des Außereinanderseins; das konkrete Physikalische in seiner Allgemeinheit ist aber das Licht.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 399 (Parallelstelle)
   Space, time, matter, and so on, are continuous magnitudes in that they are repulsions from themselves, each a flowing forth out of itself which is not, however, a going over, or a relating, to a qualitatively other.
     — The Science of Logic (tr. di Giovanni)
     DE: Raum, Zeit, Materie usf. sind stetige Größen, indem sie Repulsionen von sich selbst, ein strömendes Außersichkommen sind, das zugleich nicht ein Übergehen oder Verhalten zu einem qualitativ Anderen ist.

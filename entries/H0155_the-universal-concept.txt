@@ -51,7 +51,7 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 274
   The universal is, on the contrary, a simple that is at the same time all the richer in itself, for it is the concept.
     — The Science of Logic, The concept › The universal concept (tr. di Giovanni)
-    DE: Das Allgemeine dagegen ist das Einfache, welches ebensosehr das Reichste in sich seihst ist, weil es der Begriff ist.
+    DE: Das Allgemeine dagegen ist das Einfache, welches ebensosehr das Reichste in sich selbst ist, weil es der Begriff ist.
     — Wissenschaft der Logik II, Werke 6, S. 275
   Only the Concept itself is free, and what is truly universal; in the Idea, therefore, its determinacy is at the same time only itself: an objectivity in which the Concept, as the universal, sets itself forth, and in which it has only the determinacy that is its own, [i. e., ] the total determinacy.
     — Encyclopedia §214 (tr. Geraets, Suchting and Harris)
@@ -61,3 +61,12 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Der reine oder allgemeine Begriff ist aber auch nur ein bestimmter oder besonderer Begriff, der sich auf die Seite neben die anderen stellt.
     — Wissenschaft der Logik II, Werke 6, S. 273
+
+# ---- Secondary ----
+Secondary:
+  Soviel wäre Hegel einzuräumen, daß nicht bloß Besonderheit sondern Besonderes selbst zu denken ohne das Moment des Allgemeinen unmöglich sei, welches das Besondere unterscheidet, prägt, in gewissem Sinn zum Besonderen erst macht.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 320
+    Tr: This much must be granted to Hegel: that not only particularity but the particular itself cannot be thought without the moment of the universal, which distinguishes the particular, shapes it and in a sense first makes it particular.
+  Man muß also nicht mehr sagen, wie auf dem Standpunkt der Substanz: die Birne ist „die Frucht“, der Apfel ist „die Frucht“, die Mandel ist „die Frucht“, sondern vielmehr: „die Frucht“ setzt sich als Birne, „die Frucht“ setzt sich als Apfel, „die Frucht“ setzt sich als Mandel, und die Unterschiede, welche Apfel, Birne, Mandel voneinander trennen, sind eben die Selbstunterscheidungen „der Frucht“.
+    — Karl Marx, Die heilige Familie (1845), Kap. V.2, „Das Geheimnis der spekulativen Konstruktion“
+    Tr: So one must no longer say, as from the standpoint of substance: the pear is "the fruit", the apple is "the fruit", the almond is "the fruit"; but rather: "the fruit" posits itself as pear, "the fruit" posits itself as apple, "the fruit" posits itself as almond, and the differences that separate apple, pear and almond from one another are precisely the self-differentiations of "the fruit".

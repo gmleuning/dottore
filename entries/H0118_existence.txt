@@ -64,10 +64,10 @@ Citations:
     — The Science of Logic, Concrete existence (tr. di Giovanni)
     DE: Denn die Existenz ist die aus dem Aufheben der durch Grund und Bedingung beziehenden Vermittlung hervorgegangene Unmittelbarkeit, die im Hervorgehen eben dies Hervorgehen selbst aufhebt.
     — Wissenschaft der Logik II, Werke 6, S. 125
-  The truth of the contingent existence is necessity; this is a determinate being that is mediated with itself through its non existence.
+  The truth of the contingent existence is necessity; this is a determinate being that is mediated with itself through its non-existence.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Die Wahrheit der Zufälligkeit ist die Notwendigkeit; dies ist ein Dasein, vermittelt durch sein Nichtsein mit sich selbst.
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 25
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 25 (Parallelstelle)
   Wesen ohne Existenz ist eine bloße Abstraktion; die Wesenhaftigkeit, der Begriff muß existierend gedacht werden: es gehört also die Realisation auch zur Wesenhaftigkeit, aber die Form der Realisation ist noch die sinnliche Existenz, die sinnliche Unmittelbarkeit.
     — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 388
     Tr: Essence without existence is a mere abstraction; essentiality, the concept, must be thought as existing: realization therefore belongs to essentiality too, but the form of the realization is still sensuous existence, sensuous immediacy.
@@ -84,10 +84,12 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 161
   But existence still has only the meaning of positedness and essentially presupposes a ground, in the sense that it does not really posit a ground; that the positing is a sublating of itself; that it is rather the immediate that is posited, and the ground the non-posited.
     — The Science of Logic (tr. di Giovanni)
-    DE: Aber das Dasein hat nur noch die Bedeutung des Gesetztseins und setzt wesentlich einen Grund voraus, - in dem Sinne, daß es ihn vielmehr nicht setzt, daß dies Setzen ein Aufheben seiner selbst, das Unmittelbare vielmehr das Gesetzte und der Grund das Nichtgesetzte ist. Wie es sich ergeben hat, ist dies Voraussetzen das auf das Setzende rückschlagende Setzen; der Grund ist als das aufgehobene Bestimmtsein nicht das Unbestimmte, sondern das durch sich selbst bestimmte Wesen, aber als unbestimmt oder als aufgehobenes Gesetztsein Bestimmtes.
+    DE: Aber das Dasein hat nur noch die Bedeutung des Gesetztseins und setzt wesentlich einen Grund voraus, - in dem Sinne, daß es ihn vielmehr nicht setzt, daß dies Setzen ein Aufheben seiner selbst, das Unmittelbare vielmehr das Gesetzte und der Grund das Nichtgesetzte ist.
     — Wissenschaft der Logik II, Werke 6, S. 84
   Existence is an immediate, but immediacy is essentially something mediated, namely through the self-sublating ground.
     — The Science of Logic (tr. di Giovanni)
+    DE: Das Dasein ist ein Unmittelbares, aber die Unmittelbarkeit ist wesentlich das Vermittelte, nämlich durch den sich selbst aufhebenden Grund.
+    — Wissenschaft der Logik II, Werke 6, S. 116
   Existence as such is an immediate, bare of references; or, it is in the determination of being.
     — The Science of Logic (tr. di Giovanni)
     DE: Dasein als solches ist Unmittelbares, Beziehungsloses; oder es ist in der Bestimmung des Seins.

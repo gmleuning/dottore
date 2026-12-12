@@ -49,18 +49,19 @@ Texts:
   The Phenomenology of Spirit
     ¶519
   The Philosophy of Mind
-    §383
+    §384
     §409
     §411
   The Philosophy of Nature
     §268
   The Encyclopaedia Logic
     §23 Zusatz
+    §24
     §95
   Aesthetics
     Werke 13, S. 191
   Lectures on the History of Philosophy
-    Werke 18, S. 357
+    Werke 18, S. 356–357
 Citations:
   In being-for-itself, qualitative being is brought to completion; it is infinite being
     — The Science of Logic, Being-for-itself (tr. di Giovanni)
@@ -74,13 +75,13 @@ Citations:
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 15
     Tr: Being-for-itself is, first, difference, but only from itself, or relation, not to an other but to itself.
   But this first being-for-self of mind is itself still an immediate, abstract, not an absolute being-for-self; the self-externality of mind is not absolutely sublated by it.
-    — Encyclopedia §383, Addition (tr. Wallace and Miller, rev. Inwood)
+    — Encyclopedia §384, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Aber dies erste Fürsichsein des Geistes ist selbst noch ein unmittelbares, abstraktes, nicht absolutes; durch dasselbe wird das Außersichselbstsein des Geistes nicht absolut aufgehoben.
-    — Enzyklopädie III: Die Philosophie des Geistes, §383 Zusatz, Werke 10, S. 30
+    — Enzyklopädie III: Die Philosophie des Geistes, §384 Zusatz, Werke 10, S. 30
   I" is pure being-for-itself, in which everything particular is negated and sublated--consciousness as ultimate, simple, and pure.
-    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §24, Addition 1 (tr. Geraets, Suchting and Harris)
     DE: Ich ist das reine Fürsichsein, worin alles Besondere negiert und aufgehoben ist, dieses Letzte, Einfache und Reine des Bewußtseins.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §23 Zusatz, Werke 8, S. 83
+    — Enzyklopädie I: Die Wissenschaft der Logik, §24 Zusatz 1, Werke 8, S. 83
   Dieses Fürsichsein, diese Subjektivität ist der Punkt, den wir deshalb wesentlich festzuhalten haben.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 191
     Tr: This being-for-itself, this subjectivity, is the point that we must therefore essentially hold fast.
@@ -88,10 +89,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Das Fürsichsein des Eins ist jedoch wesentlich die Idealität des Daseins und des Anderen; es bezieht sich nicht als auf ein Anderes, sondern nur auf sich.
     — Wissenschaft der Logik I, Werke 5, S. 186–187
-  Negation of other-being is negation of negation, that is, the absolute negativity. I am for myself-for I negate other-being, the negative, and this negation of negation is affirmation.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: So ist das Fürsichsein Negation der Negation, und diese ist, wie ich es nenne, die absolute Negativität.
-    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 357
+  Es ist die Negation des Andersseins, - dieses ist Negation gegen mich. So ist das Fürsichsein Negation der Negation, und diese ist, wie ich es nenne, die absolute Negativität. Ich bin für mich, da negiere ich das Anderssein, das Negative; und diese Negation der Negation ist also Affirmation.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 356–357
+    Tr: It is the negation of otherness, which is negation directed against me. Being-for-itself is thus negation of negation, and this is what I call absolute negativity. I am for myself: here I negate otherness, the negative; and this negation of negation is therefore affirmation.
   Dieses abstrakte Fürsichsein der Seele in ihrer Leiblichkeit ist noch nicht Ich, nicht die Existenz des für das Allgemeine seienden Allgemeinen.
     — Enzyklopädie III: Die Philosophie des Geistes, §409, Werke 10, S. 183
     Tr: This abstract being-for-itself of the soul in its bodiliness is not yet the I, not yet the existence of the universal that is for the universal.
@@ -99,3 +99,8 @@ Citations:
     — Encyclopedia §95 (tr. Geraets, Suchting and Harris)
     DE: Im Fürsichsein ist die: Bestimmung der Idealität eingetreten.
     — Enzyklopädie I: Die Wissenschaft der Logik, §95, Werke 8, S. 202–203
+
+# ---- Secondary ----
+Secondary:
+  Being-for-self, however, is not related – like something – to an other but is wholly self-relating, so determinate being, as a moment of being-for-self, cannot be other than the latter (just as the finite as a moment of the true infinite is not other than it).
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 252

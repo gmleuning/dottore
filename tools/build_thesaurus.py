@@ -22,7 +22,7 @@ with open(os.path.join(HERE, '..', 'data', 'dottore.csv'), 'w', encoding='utf-8'
     w.writeheader()
     for nid in sorted(E):
         w.writerow({'node_id': nid, 'Head': nodes[nid]['name'], 'Path': nodes[nid]['path'],
-                    **{KEYS[k]: v for k, v in E[nid].items()}})
+                    **{KEYS[k]: v for k, v in E[nid].items() if k in KEYS}})   # Reserve stays out of the page
 
 print(f'{len(E)} of {len(nodes)} nodes have entries' + (f'; no file for {missing[:10]}' if missing else ''))
 if bad_refs:

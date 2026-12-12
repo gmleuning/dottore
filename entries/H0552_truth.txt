@@ -55,7 +55,7 @@ Texts:
   The Phenomenology of Spirit
     ¶239
   Lectures on the Philosophy of Religion
-    Werke 17, S. 322
+    Werke 17, S. 321
   Aesthetics
     Werke 13, S. 138
   The Encyclopaedia Logic
@@ -63,19 +63,19 @@ Texts:
     §172
   The Philosophy of Mind
     §387
+    §440
     §577
   The Philosophy of Nature
-    §247
+    §246
   Nuremberg and Heidelberg Writings
     Werke 4, S. 114
   The Science of Logic
 Citations:
   In self-consciousness we saw the beginning of freedom, but spirit is concretely free
     — The Berlin Phenomenology §439 (tr. Petry)
-  Spirit is not merely formally free, as is self-consciousness, but enters into all truth, and since it is implicitly reason, and the certainty that there is nothing but reason, it seeks nothing but truth.
-    — The Berlin Phenomenology §439 (tr. Petry)
-    DE: Das Wissen der Wahrheit hat jedoch zunächst selber nicht die Form der Wahrheit, denn dasselbe ist auf der jetzt erreichten Entwicklungsstufe noch etwas Abstraktes, - die formelle Identität des Subjektiven und Objektiven.
-    — Enzyklopädie III: Die Philosophie des Geistes, §439, Werke 10, S. 231
+  Das Wissen der Wahrheit hat jedoch zunächst selber nicht die Form der Wahrheit, denn dasselbe ist auf der jetzt erreichten Entwicklungsstufe noch etwas Abstraktes, - die formelle Identität des Subjektiven und Objektiven.
+    — Enzyklopädie III: Die Philosophie des Geistes, §440 Zusatz, Werke 10, S. 231
+    Tr: The knowing of truth, however, does not at first itself have the form of truth, for at the stage of development now reached it is still something abstract: the formal identity of the subjective and the objective.
   Rather, as only the certainty of being all reality, it is aware within this concept that, as certainty, as the I, it is not yet reality in truth, and it is thus driven to raise its certainty into truth, and to fulfill the empty mine.
     — The Phenomenology of Spirit ¶239 (tr. Pinkard)
     DE: Dieser Idealismus ist in diesem Widerspruche, weil er den abstrakten Begriff der Vernunft als das Wahre behauptet; daher ihm unmittelbar ebensosehr die Realität als eine solche entsteht, welche vielmehr nicht die Realität der Vernunft ist, wahrend die Vernunft zugleich alle Realität sein sollte …
@@ -83,7 +83,7 @@ Citations:
   It is the absolute capability of the subject, both within itself and objectively, to share in the truth, to come to the truth, to abide in the truth, to attain to the consciousness of truth.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Diese absolute Befähigung des Subjekts ist es, sowohl in ihm selbst als objektiv Anteil zu nehmen an der Wahrheit, zur Wahrheit zu kommen, in der Wahrheit zu sein, zum Bewußtsein derselben zu gelangen.
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 322
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 321 (Parallelstelle)
   Absolute truth proves that neither freedom by itself, as subjective, sundered from necessity, is absolutely a true thing nor, by parity of reasoning, is truthfulness to be ascribed to necessity isolated and taken by itself.
     — Aesthetics (tr. Knox)
     DE: Durch sie erweist sich, daß weder die Freiheit für sich als subjektive, abgesondert von der Notwendigkeit, absolut ein "wahres sei, noch ebenso der Notwendigkeit, für sich isoliert, Wahrhaftigkeit dürfe zugeschrieben werden.
@@ -93,9 +93,9 @@ Citations:
     DE: Richtigkeit und Wahrheit werden im gemeinen Leben sehr häufig als gleichbedeutend betrachtet, und demgemäß wird oft von der Wahrheit eines Inhalts gesprochen, wo es sich um die bloße Richtigkeit handelt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §172 Zusatz, Werke 8, S. 323
   Truth in its subjective meaning is the agreement of thought with the object: in its objective meaning, truth is the agreement of the object with its own self, the correspondence of its reality with its Notion [Concept].
-    — Encyclopedia §247, Addition (tr. Miller)
+    — Encyclopedia §246, Addition (tr. Miller)
     DE: Wenn die Wahrheit im subjektiven Sinn die Übereinstimmung der Vorstellung mit dem Gegenstande ist, so heißt das Wahre im objektiven Sinne die Übereinstimmung des Objekts, der Sache mit sich selbst, daß ihre Realität ihrem Begriffe angemessen ist.
-    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 23
+    — Enzyklopädie II: Die Naturphilosophie, §246 Zusatz, Werke 9, S. 23
   This truth of necessity is thereby freedom, and the truth of substance is the Concept, i. e., the independence, that is the repulsion of itself from itself into distinct independent [terms], [but] which, as this repulsion, is identical with itself, and which is this movement of exchange with itself alone that remains at home with itself.
     — Encyclopedia §158 (tr. Geraets, Suchting and Harris)
     DE: Diese Wahrheit der Notwendigkeit ist somit die Freiheit, und die Wahrheit der Substanz ist der Begriff, - die Selbständigkeit, welche das sich von sich Abstoßen in unterschiedene Selbständige, als dies Abstoßen identisch mit sich, und diese bei sich selbst bleibende Wechselbewegung nur mit sich ist.
@@ -105,3 +105,5 @@ Citations:
     Tr: What is truly present, then, is not the abstract sensuous determinacy but the universal.
   Truth is the agreement of thought with the subject matter, and in order to produce this agreement – for it is not there on its own account – thought is expected to be subservient and responsive to the subject matter.
     — The Science of Logic (tr. di Giovanni)
+    DE: Wahrheit ist die Übereinstimmung des Denkens mit dem Gegenstande, und es soll, um diese Übereinstimmung hervorzubringen - denn sie ist nicht an und für sich vorhanden -, das Denken nach dem Gegenstande sich fügen und bequemen.
+    — Wissenschaft der Logik I, Werke 5, S. 37

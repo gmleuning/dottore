@@ -36,7 +36,7 @@ Texts:
     The Doctrine of the Concept › Objectivity
   The Encyclopaedia Logic
     §40
-    §206
+    §207
     §212
   Aesthetics
     Werke 13, S. 154
@@ -50,17 +50,17 @@ Citations:
     — The Science of Logic, Objectivity (tr. di Giovanni)
     DE: … diese wesentliche Einheit der Objekte ist eben damit als unterschieden von ihrer Selbständigkeit gesetzt, sie ist der subjektive Begriff, aber gesetzt als an und für sich selbst bezogen auf die Objektivität, als Zweck, - die Teleologie.
     — Wissenschaft der Logik II, Werke 6, S. 409
-  For it determines that the subjectivity of the Concept, presupposed as confronting the objectivity, is something-deficient, in comparison with the totality that is con-eluded within itself; and it thereby turns itself outwards at once.
-    — Encyclopedia §206, Addition (tr. Geraets, Suchting and Harris)
-    DE: … - und an ihr selbst zugleich die Rückkehr in sich ist, indem sie die gegen die Objektivität vorausgesetzte Subjektivität des Begriffes in Vergleichung mit der in sich zusammengeschlossenen Totalität als ein Mangelhaftes bestimmt und sich damit zugleich nach außen kehrt.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §206, Werke 8, S. 364
+  For it determines that the subjectivity of the Concept, presupposed as confronting the objectivity, is something-deficient, in comparison with the totality that is con-cluded within itself; and it thereby turns itself outwards at once.
+    — Encyclopedia §207 (tr. Geraets, Suchting and Harris)
+    DE: … und an ihr selbst zugleich die Rückkehr in sich ist, indem sie die gegen die Objektivität vorausgesetzte Subjektivität des Begriffes in Vergleichung mit der in sich zusammengeschlossenen Totalität als ein Mangelhaftes bestimmt und sich damit zugleich nach außen kehrt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §207, Werke 8, S. 364
   For objectivity as such just is, without any awareness of its Concept as subjective unity and universality within itself.
     — Aesthetics (tr. Knox)
-    DE: Im Theoretischen ist seine Selbständigkeit, obschon sie vorausgesetzt wird, nur eine scheinbare Freiheit. Denn die Objektivität als solche ist nur, ohne daß ihr Begriff als subjektive Einheit und Allgemeinheit innerhalb ihrer für sie wäre.
+    DE: Denn die Objektivität als solche ist nur, ohne daß ihr Begriff als subjektive Einheit und Allgemeinheit innerhalb ihrer für sie wäre.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 154
-  Der Begriff in seiner Objektivität ist die anundfür sich seiende Sache selbst.
+  Der Begriff in seiner Objektivität ist die an und für sich seiende Sache selbst.
     — Wissenschaft der Logik II, Werke 6, S. 271
-    Tr: The concept in its objectivity is the matter itself, being in and for itself.
+    Tr: The concept in its objectivity is the fact (Sache) itself that is in and for itself.
   Die Objektivität nämlich ist eben dies selbständige Auseinandertreten der Unterschiede des Begriffs.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 158
     Tr: Objectivity, namely, is just this independent stepping-apart of the differences of the concept.
@@ -72,6 +72,7 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Ebenso ist ferner die Objektivität der aus seiner Bestimmtheit in die Identität mit sich zusammengegangene, totale Begriff.
     — Wissenschaft der Logik II, Werke 6, S. 466
-  Jene Objektivität ist daher das Unmittelbare selbst auf unmittelbare Weise.
+  That earlier objectivity is therefore the immediate itself in immediate mode.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Jene Objektivität ist daher das Unmittelbare selbst auf unmittelbare Weise.
     — Wissenschaft der Logik II, Werke 6, S. 474
-    Tr: That objectivity is therefore the immediate itself in an immediate way.

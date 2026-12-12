@@ -102,6 +102,7 @@ Texts:
   The Philosophy of Right
     §211
   The Philosophy of Nature
+    §339
   The Philosophy of History
     Werke 12, S. 378
 Citations:
@@ -125,7 +126,9 @@ Citations:
     DE: Aber diese Zufälligkeit ist vielmehr die absolute Notwendigkeit; sie ist das Wesen jener freien, an sich notwendigen Wirklichkeiten.
     — Wissenschaft der Logik II, Werke 6, S. 216
   Contingency certainly has its place, too, but only in unessentials.
-    — Encyclopedia (tr. Miller)
+    — Encyclopedia §339, Addition (tr. Miller)
+    DE: Die Zufälligkeit hat wohl auch ihre Sphäre, aber nur im Unwesentlichen.
+    — Enzyklopädie II: Die Naturphilosophie, §339 Zusatz, Werke 9, S. 350
   Second, because in contingency the actual as well as the possible are a positedness, because they have retained their determination, real actuality now arises, and with it also real possibility and relative necessity.
     — The Science of Logic (tr. di Giovanni)
     DE: Damit nun, daß in der Zufälligkeit das Wirkliche wie das Mögliche das Gesetztsein ist, haben sie die Bestimmung an ihnen erhalten; es wird dadurch zweitens die reale Wirklichkeit, womit ebenso reale Möglichkeit und die relative Notwendigkeit hervorgeht.
@@ -141,3 +144,9 @@ Citations:
     — Encyclopedia §145, Addition (tr. Geraets, Suchting and Harris)
     DE: Ob nun schon die Zufälligkeit, der bisherigen Erörterung zufolge, nur ein einseitiges Moment der Wirklichkeit und deshalb mit dieser selbst nicht zu verwechseln ist, so gebührt derselben doch, als einer Form der Idee überhaupt, auch in der gegenständlichen Welt ihr Recht. Dies gilt zunächst von der Natur, auf deren Oberfläche sozusagen die Zufälligkeit ihr freies Ergehen hat, welches dann auch als solches anzuerkennen ist, …
     — Enzyklopädie I: Die Wissenschaft der Logik, §145 Zusatz, Werke 8, S. 286
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Als zufällig wird der unidentische Rest seinerseits wiederum so abstrakt, daß er der Gesetzlichkeit der Identifikation sich anpaßt. Das ist die triste Wahrheit der bei Hegel positiv vorgetragenen Lehre von der Einheit von Zufall und Notwendigkeit.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 338
+    Tr: As contingent, the nonidentical remainder becomes in its turn so abstract that it fits the lawfulness of identification. That is the dismal truth of the doctrine, presented positively in Hegel, of the unity of chance and necessity.

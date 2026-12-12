@@ -46,16 +46,23 @@ Texts:
     §95
 Citations:
   The finite is thus in itself the contradiction of itself; it sublates itself, it goes away and ceases to be.
-    — The Science of Logic, Finitude › Transition of the finite into the infinite, Remark (tr. di Giovanni)
+    — The Science of Logic, Finitude › Transition of the finite into the infinite (tr. di Giovanni)
+    DE: Das Endliche ist so der Widerspruch seiner in sich; es hebt sich auf, vergeht.
+    — Wissenschaft der Logik I, Werke 5, S. 148
   [I]n its going-away and ceasing-to-be, in this negation of itself, the finite has attained its being-in-itself; in it, it has rejoined itself.
-    — The Science of Logic, Finitude › Transition of the finite into the infinite, Remark (tr. di Giovanni)
+    — The Science of Logic, Finitude › Transition of the finite into the infinite (tr. di Giovanni)
     DE: … näher dies Resultat betrachtet, so hat das Endliche in seinem Vergehen, dieser Negation seiner selbst, sein Ansichsein erreicht, es ist darin mit sich selbst zusammengegangen.
     — Wissenschaft der Logik I, Werke 5, S. 148
   This identity with itself, the negation of negation, is affirmative being, is thus the other of the finite which is supposed to have the first negation for its determinateness; this other is the infinite.
-    — The Science of Logic, Finitude › Transition of the finite into the infinite, Remark (tr. di Giovanni)
+    — The Science of Logic, Finitude › Transition of the finite into the infinite (tr. di Giovanni)
     DE: Diese Identität mit sich, die Negation der Negation, ist affirmatives Sein, so das Andere des Endlichen, als welches die erste Negation zu seiner Bestimmtheit haben soll; - jenes Andere ist das Unendliche.
     — Wissenschaft der Logik I, Werke 5, S. 148–149
   In this relationship, where one is situated here, and the other over there, the finite in this world and the infinite in the other world, an equal dignity of subsistence and independence is attributed to the finite and to the infinite; the being of the finite is made into an absolute being; in this Dualism it stands solidly on its own feet.
     — Encyclopedia §95 (tr. Geraets, Suchting and Harris)
     DE: In solchem Verhältnisse, wo das Endliche hüben, das Unendliche drüben, das erste diesseits, das andere jenseits gestellt ist, wird dem Endlichen die gleiche Würde des Bestehens und der Selbständigkeit mit dem Unendlichen zugeschrieben; das Sein des Endlichen wird zu einem absoluten Sein gemacht; es steht in solchem Dualismus fest für sich.
     — Enzyklopädie I: Die Wissenschaft der Logik, §95, Werke 8, S. 201
+
+# ---- Secondary ----
+Secondary:
+  To take finitude seriously is not to hold on to it and to keep it free of infinity, as some post-Hegelians try to do, but to let it be what it is, to let it cease being mere finitude and become through its own inherent logic affirmative, infinite being.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 216

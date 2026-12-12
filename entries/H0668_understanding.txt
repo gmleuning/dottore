@@ -65,7 +65,7 @@ Texts:
     §214
   Lectures on the Philosophy of Religion
   Aphorisms from the Wastebook
-    Werke 2, S. 543
+    Werke 2, S. 543–544
 Citations:
   In this content, thinking is (1) formally identical intellect, which works up the recollected representations into genera, species, laws, forces, etc., in general into the categories, in the sense that the material only has the truth of its being in these thought-forms.
     — Encyclopedia §467 (tr. Wallace and Miller, rev. Inwood)
@@ -73,10 +73,12 @@ Citations:
     — Enzyklopädie III: Die Philosophie des Geistes, §467, Werke 10, S. 285
   Without intellect no firmness of character is possible either, for this requires someone to hold firmly to their individual essentiality.
     — Encyclopedia §467, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Ohne Verstand ist auch keine Charakterfestigkeit möglich, da zu dieser gehört, daß der Mensch an seiner individuellen Wesenheit festhält.
+    — Enzyklopädie III: Die Philosophie des Geistes, §467 Zusatz, Werke 10, S. 286
   Of course natural consciousness has the concrete as its object, but understanding is what causes the cleavage; understanding is the reflection that holds fast to finite categories of thought, and the difficulty is to grasp the unity and hold on to it firmly.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Das natürliche Bewußtsein hat allerdings das Konkrete zum Gegenstand, aber der Verstand entzweit, unterscheidet, hält an den endlichen Gedankenbestimmungen fest; und die Schwierigkeit ist, die Einheit zu fassen und festzuhalten.
-    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 429
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 429 (Parallelstelle)
   The understanding, however sharp, makes the mistake of holding such thought-fictions, such abstractions as an infinite aggregate of parts, to be a thing, something true and actual; but this sensuous consciousness will not let itself be brought, beyond empirical content, to thoughts.
     — The Science of Logic (tr. di Giovanni)
     DE: … Argumentationen des Zeno zu widerlegen; jener Verstand ist in dem Irrtume, solche Gedankendinge, Abstraktionen wie unendliche Menge von Teilen, für Etwas, für ein Wahres und Wirkliches zu halten; dieses sinnliche Bewußtsein aber läßt sich nicht über das Empirische hinaus zu Gedanken bringen.
@@ -89,12 +91,10 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Der Verstand ist auf diese Weise eine für sich leere Form, welche teils nur durch jenen gegebenen Inhalt Realität erhalt, teils von ihm abstrahiert, nämlich ihn als etwas, aber nur für den Begriff Unbrauchbares wegläßt.
     — Wissenschaft der Logik II, Werke 6, S. 258
-  Understanding is thinking within finite relationships, whereas reason-according to Kantis thinking that has the unconditioned or the infinite as its object, and this unconditioned he calls 'idea', an expression he borrows from Plato.
+  Understanding is thinking within finite relationships, whereas reason-according to Kant—is thinking that has the unconditioned or the infinite as its object, and this unconditioned he calls 'idea', an expression he borrows from Plato.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-  The understanding is especially resistant to what is concrete and wants to render it superficially, for reflection by the understanding introduces vacuity and clings to it, whereas sound human reason calls for what is concrete.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-  The understanding has the right to exhibit contradictions through making distinctions and reflecting them within itself; but it is God, spirit itself, that eternally posits and sublates this contradiction.
-    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Verstand ist das Denken in endlichen Verhältnissen, - Vernunft, nach Kant, das Denken, was das Unbedingte, Unendliche zum Gegenstand hat; und dies Unbedingte nennt er Idee, ein Ausdruck von Platon.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 352 (Parallelstelle)
   The reflective understanding makes it its business to discover and to pursue these all-sided relations; but this leaves the question of a final purpose unanswered, and, with the further development of the logical Idea, the reason that is in need of comprehension therefore strikes out beyond this standpoint of mere relativity.
     — Encyclopedia §122, Addition (tr. Geraets, Suchting and Harris)
     DE: Der reflektierende Verstand macht es sich zum Geschäft, diese allseitigen Beziehungen zu ermitteln und zu verfolgen; allein die Frage nach einem Endzweck bleibt dabei unbeantwortet, und das Bedürfnis der begreifenden Vernunft schreitet deshalb mit der weiteren Entwicklung der logischen Idee über diesen Standpunkt der bloßen Relativität hinaus.
@@ -102,4 +102,4 @@ Citations:
   In Germany common sense is always protected against the so-called presumptions of philosophy. Vain effort: for even if philosophy concedes everything to them, it does them no good, for — they have none. Genuine common sense is not boorish crudeness but, in the cultivated sphere, dealing freely and forcefully with the determinacies of culture in accordance with the truth.
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
     DE: In Deutschland wird immer der gesunde Menschenverstand in Schutz genommen gegen die sogenannten Anmaßungen der Philosophie. Eitle Mühe, denn wenn ihnen die Philosophie auch alles einräumt, so nützt es sie doch nichts, denn — sie haben keinen. Der echte gesunde Menschenverstand ist nicht bäurische Roheit, sondern in der gebildeten Sphäre mit den Bestimmtheiten der Bildung frei und gewaltsam umgehend nach der Wahrheit
-    — Jenaer Schriften, Werke 2, S. 543
+    — Jenaer Schriften, Werke 2, S. 543–544

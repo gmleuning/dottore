@@ -39,7 +39,7 @@ Texts:
     ¶653
     ¶682
   The Philosophy of Mind
-    §439
+    §440
   Lectures on the Philosophy of Religion
     Werke 17, S. 44
   The Difference Between Fichte's and Schelling's System of Philosophy
@@ -47,7 +47,7 @@ Texts:
   Nuremberg and Heidelberg Writings
     Werke 4, S. 117
   The Philosophy of Nature
-    §274
+    §275
   The Philosophical Propaedeutic
   The Science of Logic
     Werke 5, S. 175
@@ -65,13 +65,13 @@ Citations:
     DE: Es ist ein Selbstbewußtsein für ein Selbstbewußtsein.
     — Phänomenologie des Geistes, Werke 3, S. 144
   Accordingly, whereas the soul was the truth only as an immediate unconscious totality, and whereas in consciousness, by contrast, this totality was divided into the I and the object external to it, so that there knowledge still had no truth, the free mind is to be cognized as the self-knowing truth.
-    — Encyclopedia §439 (tr. Wallace and Miller, rev. Inwood)
+    — Encyclopedia §440, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Das Wissen der Wahrheit hat jedoch zunächst selber nicht die Form der Wahrheit, denn dasselbe ist auf der jetzt erreichten Entwicklungsstufe noch etwas Abstraktes, - die formelle Identität des Subjektiven und Objektiven. Erst wenn diese Identität zum wirklichen Unterschiede fortentwickelt ist und sich zur Identität ihrer selbst und ihres Unterschiedes gemacht hat …
-    — Enzyklopädie III: Die Philosophie des Geistes, §439, Werke 10, S. 231
-  Along with consciousness there is posited distinction, initially vis-a-vis the self; determinacy is here posited as the distinction that properly belongs to the self, in other words it is the self's relationship to I itself, i.e., it is self-consciousness.
+    — Enzyklopädie III: Die Philosophie des Geistes, §440 Zusatz, Werke 10, S. 231
+  Along with consciousness there is posited distinction, initially vis-a-vis the self; determinacy is here posited as the distinction that properly belongs to the self, in other words it is the self's relationship to itself, i.e., it is self-consciousness.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
-    DE: Mit dem Bewußtsein ist der Unterschied gesetzt, zuerst gegen das Selbst; er ist hier gesetzt als der eigene Unterschied des Selbst. Es ist das Verhältnis zu sich selbst, und das Bewußtsein ist so Selbstbewußtsein. Gott ist insofern als Selbstbewußtsein gesetzt …
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 44
+    DE: Mit dem Bewußtsein ist der Unterschied gesetzt, zuerst gegen das Selbst; er ist hier gesetzt als der eigene Unterschied des Selbst. Es ist das Verhältnis zu sich selbst, und das Bewußtsein ist so Selbstbewußtsein.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 44 (Parallelstelle)
   For him, the right and the necessity reside in self-consciousness; for only self consciousness is a self-positing, a Subject-Object, and it does not first have to be connected with the Absolute as something higher; rather self-consciousness is itself the Absolute, that is, it is absolute identity.
     — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
     DE: Fichte hat nur eins der Entgegengesetzten ins Absolute oder es als das Absolute gesetzt; das Recht und die Notwendigkeit liegt ihm im Selbstbewußtsein, denn nur dies ist ein Sich-selbst-Setzen, ein Subjekt = Objekt, und dies* Selbstbewußtsein wird nicht erst auf das Absolute als ein Höheres bezogen, sondern es ist selbst das Absolute …
@@ -80,11 +80,13 @@ Citations:
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 117
     Tr: Self-consciousness has in its formation or movement three stages: 1. desire, insofar as it is directed to other things; 2. the relation of mastery and servitude, insofar as it is directed to another self-consciousness unequal to it; 3. universal self-consciousness, which recognizes itself in other self-consciousnesses, and indeed as equal to them, as they are equal to it.
   But self-consciousness exists only as consciousness: this latter posits determinations within itself, and self-consciousness is the pure reflection of the Ego of consciousness into itself, in so far as it is object to itself.
-    — Encyclopedia §274, Addition (tr. Miller)
+    — Encyclopedia §275, Addition (tr. Miller)
     DE: Aber das Selbstbewußtsein ist nur als Bewußtsein; dieses setzt Bestimmungen in sich, und das Selbstbewußtsein ist die reine Reflexion des Ichs des Bewußtseins in sich, insofern es Objekt seiner selbst ist.
-    — Enzyklopädie II: Die Naturphilosophie, §274 Zusatz, Werke 9, S. 113
+    — Enzyklopädie II: Die Naturphilosophie, §275 Zusatz, Werke 9, S. 113
   Self-Consciousness is, according to this its essential universality, only real to itself in so far as it knows its reflection in others.
     — The Philosophical Propaedeutic (tr. Miller)
+    DE: Das Selbstbewußtsein ist sich nach dieser seiner wesentlichen Allgemeinheit nur real, insofern es seinen Widerschein in anderen weiß …
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 122
   Self-consciousness is thus the nearest example of the presence of infinity – granted, of a still abstract infinity, but one which is of a totally different, concrete determination than the being-for-itself in general, whose infinity still has only qualitative determinateness.
     — The Science of Logic (tr. di Giovanni)
     DE: Das Selbstbewußtsein ist so das nächste Beispiel der Präsenz der Unendlichkeit, - einer freilich immer abstrakten Unendlichkeit, die jedoch zugleich von ganz anders konkreter Bestimmung ist als das Fürsichsein überhaupt, dessen Unendlichkeit noch ganz nur qualitative Bestimmtheit hat.

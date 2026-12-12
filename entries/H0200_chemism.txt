@@ -38,12 +38,12 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › Chemism
   The Encyclopaedia Logic
-    §193
+    §194
     §200
     §202
     §203
   Nuremberg and Heidelberg Writings
-    Werke 4, S. 32
+    Werke 4, S. 31
   The Philosophy of Nature
     §322
   The Philosophical Propaedeutic
@@ -59,16 +59,18 @@ Citations:
   But mechanism and chemism are also very definitely distinct from one another; specifically, this is because in the mode of mechanism the object is, initially, only indifferent relation to itself, whereas the chemical object proves to be strictly a. an der Gesellschaft
     — Encyclopedia §200, Addition (tr. Geraets, Suchting and Harris)
     DE: Weiter sind nun aber auch der Mechanismus und der Chemismus sehr bestimmt voneinander unterschieden, und zwar in der Art, daß das Objekt, in der Form des Mechanismus, zunächst nur gleichgültige Beziehung auf sich ist, wohingegen das chemische Objekt sich als schlechthin auf anderes bezogen erweist.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §200, Werke 8, S. 357
+    — Enzyklopädie I: Die Wissenschaft der Logik, §200 Zusatz, Werke 8, S. 357
   Im Chemismus sind die sich zueinander verhaltenden Materien zwar durch ihren Begriff aufeinander bezogen (chemische Verwandtschaft) und enthalten somit an sich ihr Produkt, welches nicht schon durch das vorher Vorhandene, ihm Gleiche sich erzeugt.
-    — Nürnberger und Heidelberger Schriften, Werke 4, S. 32
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 31
     Tr: In chemism the materials that relate to each other are indeed related through their concept (chemical affinity) and so contain their product in themselves, which is not produced merely by what was already there and equal to it.
   In chemism, by contrast, the object proves to be essentially differentiated, so that the objects are what they are only through their relation to one another, and their difference constitutes their quality.
-    — Encyclopedia §193, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §194, Addition 2 (tr. Geraets, Suchting and Harris)
     DE: Dasselbe enthält zwar den Unterschied, allein die Verschiedenen verhalten sich als gleichgültig gegeneinander, und ihre Verbindung ist ihnen nur äußerlich. Im Chemismus erweist sich das Objekt dagegen als wesentlich different, dergestalt, daß die Objekte das, was sie sind, nur durch ihre Beziehung aufeinander sind und die Differenz ihre Qualität ausmacht.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §193 Zusatz, Werke 8, S. 352
-  In Chemism two related materials are indeed oppositionally expressed [aufeinander bezogen] through their Concept (chemical affinity) and therefore contain in princip I e [an sich ] their Product which is not already produced by what is previously to hand and equivalent to' it.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §194 Zusatz 2, Werke 8, S. 352
+  In Chemism two related materials are indeed oppositionally expressed [aufeinander bezogen] through their Concept (chemical affinity) and therefore contain in principle [an sich] their Product which is not already produced by what is previously to hand and equivalent to it.
     — The Philosophical Propaedeutic (tr. Miller)
+    DE: Im Chemismus sind die sich zueinander verhaltenden Materien zwar durch ihren Begriff aufeinander bezogen (chemische Verwandtschaft) und enthalten somit an sich ihr Produkt, welches nicht schon durch das vorher Vorhandene, ihm Gleiche sich erzeugt.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 31
   The passage from chemism to the teleological relationship is contained in the fact that the two forms of the chemical process sublate one another reciprocally.
     — Encyclopedia §203, Addition (tr. Geraets, Suchting and Harris)
     DE: Der Übergang vom Chemismus zum teleologischen Verhältnis ist darin enthalten, daß die beiden Formen des chemischen Prozesses einander gegenseitig aufheben.
@@ -78,4 +80,6 @@ Citations:
     DE: Der Chemismus selbst ist die erste Negation der gleichgültigen Objektivität und der Äußerlichkeit der Bestimmtheit; er ist also noch mit der unmittelbaren Selbständigkeit des Objekts und mit der Äußerlichkeit behaftet.
     — Wissenschaft der Logik II, Werke 6, S. 434
   Chemism is a category of objectivity which as a rule is not particularly emphasised.
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §200, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der Chemismus ist eine Kategorie der Objektivität, welche in der Regel nicht besonders hervorgehoben … zu werden pflegt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §200 Zusatz, Werke 8, S. 357

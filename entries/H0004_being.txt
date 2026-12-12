@@ -55,7 +55,7 @@ Texts:
   The Phenomenology of Spirit
     ¶129
   Lectures on the Philosophy of Religion
-    Werke 16, S. 312
+    Werke 16, S. 314
     Werke 17, S. 326
 Citations:
   The Eleatics were the first to give voice to the simple thought of pure being – notable among them Parmenides, who declared it to be the absolute and sole truth.
@@ -80,14 +80,18 @@ Citations:
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 338
     Tr: This immediate being is not true being; true being is absolute mediation, being as thought, the thought, and being here receives the form of unity.
   Das Sein des Endlichen ist nicht sein eigenes, sondern das des Anderen, das des Unendlichen; nicht durch das Sein des Endlichen geht das Unendliche hervor, sondern aus dem Nichtsein des Endlichen: dies ist das Sein des Unendlichen.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 312
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 314
     Tr: The being of the finite is not its own but that of the other, that of the infinite; the infinite does not issue from the being of the finite but from the non-being of the finite: this is the being of the infinite.
   Das erste Sein, das Selbstsein, ist an sich der Begriff, an sich der Geist, und das was aufzuheben ist, ist die Form seiner Unmittelbarkeit, seines vereinzelten, partikularen Fürsichseins.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 326
     Tr: The first being, being-a-self, is in itself the concept, in itself spirit, and what is to be sublated is the form of its immediacy, of its singularized, particular being-for-itself.
-  Being, becoming, and one are thoughts; they are nothing sensuous, nor are they representations created by human imagination, like the gods, with a content taken from the sensuous domain. 'Being' and the others are just thoughts in some definite form or other.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
   Being and nothing are the same and, precisely because they are the same, they no longer are being and nothing but possess a different determination; in becoming they were coming-to-be and ceasing-to-be; in existence, which is another determinate unity, they are again moments but differently determined.
     — The Science of Logic (tr. di Giovanni)
     DE: Sein und Nichts sind dasselbe; darum weil sie dasselbe sind, sind sie nicht mehr Sein und Nichts und haben eine verschiedene Bestimmung; im Werden waren sie Entstehen und Vergehen; im Dasein als einer anders bestimmten Einheit sind sie wieder anders bestimmte Momente. Diese Einheit bleibt nun ihre Grundlage, aus der sie nicht mehr zur abstrakten Bedeutung von Sein und Nichts heraustreten.
     — Wissenschaft der Logik I, Werke 5, S. 115
+
+# ---- Secondary ----
+Secondary:
+  Begriffe wie der des Seins am Anfang der Hegelschen Logik bedeuten zunächst emphatisch Nichtbegriffliches; sie meinen, mit Lasks Ausdruck, über sich hinaus.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 21
+    Tr: Concepts like that of being at the beginning of Hegel's logic mean, first of all and emphatically, something nonconceptual; in Lask's phrase, they mean beyond themselves.

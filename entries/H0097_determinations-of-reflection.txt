@@ -46,14 +46,15 @@ Citations:
   Reflection is the shining of essence within itself.
     — The Science of Logic, The determinations of reflection (tr. di Giovanni)
     DE: Die Reflexion ist das Scheinen des Wesens in sich selbst.
-    — Wissenschaft der Logik II, Werke 6, S. 36
+    — Wissenschaft der Logik II, Werke 6, S. 35
   First, essence is simple self-reference, pure identity. This is its determination, one by which it is rather the absence of determination. Second, the specifying determination is difference – difference which is either external or indefinite, diversity in general, or opposed diversity or opposition. Third, as contradiction this opposition is reflected into itself and returns to its foundation.
     — The Science of Logic, The determinations of reflection (tr. di Giovanni)
     DE: Das Wesen ist zuerst einfache Beziehung auf sich selbst, reine Identität. Dies ist seine Bestimmung, nach der es vielmehr Bestimmungslosigkeit ist. Zweitens: die eigentliche Bestimmung ist der Unterschied, und zwar teils als äußerlicher oder gleichgültiger Unterschied, die Verschiedenheit überhaupt, teils aber als entgegengesetzte Verschiedenheit oder als Gegensatz. Drittens: als Widerspruch reflektiert sich der Gegensatz in sich selbst und geht in seinen Grund zurück.
-    — Wissenschaft der Logik II, Werke 6, S. 36
-  Das Wesen scheint in sich oder ist reine Reflexion, so ist es nur Beziehung auf sich, nicht als unmittelbare, sondern als reflektierte, - Identität mit sich.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §114, Werke 8, S. 236
-    Tr: Essence shines within itself, or is pure reflection; so it is only relation to itself, not as immediate but as reflected: identity with itself.
+    — Wissenschaft der Logik II, Werke 6, S. 35
+  Essence shines within itself or is pure reflection. In this way it is only relation to self (though not as immediate but as reflected relation): identity with itself.
+    — Encyclopedia §115 (tr. Geraets, Suchting and Harris)
+    DE: Das Wesen scheint in sich oder ist reine Reflexion, so ist es nur Beziehung auf sich, nicht als unmittelbare, sondern als reflektierte, - Identität mit sich.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §115, Werke 8, S. 236
   If we look at the two self-subsisting determinations of reflection on their own, the positive is positedness as reflected into likeness with itself – positedness which is not reference to another, hence subsistence inasmuch as the positedness is sublated and excluded.
     — The Science of Logic (tr. di Giovanni)
     DE: Die beiden selbständigen Reflexionsbestimmungen für sich betrachtet, so ist das Positive das Gesetztsein als in die Gleichheit mit sich reflektiert, das Gesetztsein, das nicht Beziehung auf ein Anderes ist, das Bestehen also, insofern das Gesetztsein aufgehoben und ausgeschlossen ist.
@@ -65,3 +66,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Den Reflexionsbestimmungen dagegen als in sich reflektiertem Gesetztsein liegt die Form des Satzes selbst nahe. - Allein indem sie als allgemeine Denkgesetze ausgesprochen werden, so bedürfen sie noch eines Subjekts ihrer Beziehung, und dies Subjekt ist Alles, oder ein A, was ebensoviel als Alles und Jedes Sein bedeutet.
     — Wissenschaft der Logik II, Werke 6, S. 37
+
+# ---- Secondary ----
+Secondary:
+  Es ist mit solchen Reflexionsbestimmungen überhaupt ein eignes Ding. Dieser Mensch ist z.B. nur König, weil sich andre Menschen als Unterthanen zu ihm verhalten. Sie glauben umgekehrt Unterthanen zu sein, weil er König ist.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), Anm. 21, MEGA II/6, S. 89
+    Tr: Determinations of reflection like this are a peculiar thing altogether. This man, for example, is king only because other men relate to him as subjects. They, conversely, believe they are subjects because he is king.

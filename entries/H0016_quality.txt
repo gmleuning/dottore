@@ -72,17 +72,19 @@ Citations:
   Of course, quantity is likewise [a] determinacy of being, though it is a determinacy that is not immediately identical with being, but rather one that is indifferent with respect to being and external to it.-Something is what it is by virtue of its quality, and if it loses its quality it ceases to be what it is.
     — Encyclopedia §90, Addition (tr. Geraets, Suchting and Harris)
     DE: … im Unterschied von der demnächst zu betrachtenden Quantität, welche zwar gleichfalls Bestimmtheit des Seins, jedoch nicht mehr mit demselben unmittelbar identische, sondern gegen das Sein gleichgültige, demselben äußerliche Bestimmtheit ist. - Etwas ist durch seine Qualität das, was es ist, und indem es seine Qualität verliert, so hört es damit auf, das zu sein, was es ist.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §90, Werke 8, S. 195
+    — Enzyklopädie I: Die Wissenschaft der Logik, §90 Zusatz, Werke 8, S. 195
   For the characteristic which is posited externally and is not purely immanent, is a quantitative one, whereas quality makes a specific thing what it is, so that with the alteration of its qualitative character it becomes a totally different thing.
     — Aesthetics (tr. Knox)
     DE: Denn die als äußerlich gesetzte, nicht schlechthin immanente Bestimmtheit ist überhaupt die quantitative, wogegen die Qualität eine bestimmte Sache zu dem macht, was sie ist, so daß sie mit der Änderung ihrer qualitativen Bestimmtheit eine ganz andere Sache wird.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 181
   Quality is equally to be posited in the determination of nothing, and the result is that the immediate or existent determinateness is posited as distinct, reflected, and the nothing, as thus the determinate element of determinateness, will equally be something reflected, a negation.
     — The Science of Logic (tr. di Giovanni)
-    DE: Sie ist ebensosehr in der Bestimmung des Nichts zu setzen, womit dann die unmittelbare oder die seiende Bestimmtheit als eine unterschiedene, reflektierte gesetzt wird; das Nichts so als das Bestimmte einer Bestimmtheit ist ebenso ein Reflektiertes, eine Verneinung. Die Qualität, so daß sie unterschieden als seiende gelte, ist die Realität; sie als mit einer Verneinung behaftet, Negation überhaupt, [ist] gleichfalls eine Qualität, aber die für einen Mangel gilt, sich weiterhin als Grenze, Schranke bestimmt.
+    DE: Sie ist ebensosehr in der Bestimmung des Nichts zu setzen, womit dann die unmittelbare oder die seiende Bestimmtheit als eine unterschiedene, reflektierte gesetzt wird; das Nichts so als das Bestimmte einer Bestimmtheit ist ebenso ein Reflektiertes, eine Verneinung.
     — Wissenschaft der Logik I, Werke 5, S. 118
   Quality is, in general, the determinacy that is immediate, identical with being, as distinct from quantity (which will be considered next).
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §90, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Qualität ist überhaupt die mit dem Sein identische, unmittelbare Bestimmtheit, im Unterschied von der demnächst zu betrachtenden Quantität …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §90 Zusatz, Werke 8, S. 195
   Diese Qualität ist endlich, ist wesentlich eine Grenze, eine Negation.
     — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 311
     Tr: This quality is finite; it is essentially a limit, a negation.
@@ -104,3 +106,5 @@ Secondary:
   d'une part elle approfondit le thème de Spinoza « qui est d'une importance infinie » : la détermination est négation, elle appréhende dans ce qui s'offre comme positif le manque ou l'insuffisance
     — Jean Hyppolite, Logique et existence (1953), p. 135
     Tr: on the one hand it deepens Spinoza's theme, "which is of infinite importance": determination is negation; it grasps in what offers itself as positive the lack or the insufficiency
+  All quality is negation, therefore, either overtly or covertly: it consists in being this, not that.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 174

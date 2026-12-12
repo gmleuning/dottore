@@ -53,7 +53,7 @@ Texts:
     §379
     §439
   The Encyclopaedia Logic
-    §114
+    §115
   Lectures on the History of Philosophy
     Werke 19, S. 201
 Citations:
@@ -82,9 +82,9 @@ Citations:
     DE: Aber diese Identität hat so sehr die Bestimmung der Negativität; sie ist die Negation oder Bestimmtheit, welche sich auf sich bezieht; so ist der Begriff Einzelnes. Jedes von ihnen ist die Totalität, jedes enthält die Bestimmung des Anderen in sich, und darum sind diese Totalitäten ebenso schlechthin nur eine, als diese Einheit die Diremtion ihrer selbst in den freien Schein dieser Zweiheit ist - einer Zweiheit, welche in dem Unterschied des Einzelnen und Allgemeinen als vollkommener Gegensatz erscheint, der aber so sehr Schein ist, daß, indem das eine begriffen und ausgesprochen wird, darin das andere unmittelbar begriffen und ausgesprochen ist.
     — Wissenschaft der Logik II, Werke 6, S. 252
   Thus the principle of identity reads: "Everything is identical with itself, A = PI.'; and negatively: "A cannot be both A and non-A at the same time."-Instead of being a true law of thinking, this principle is nothing but the law of the abstract understanding.
-    — Encyclopedia §114 (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §115, Remark (tr. Geraets, Suchting and Harris)
     DE: Der Satz der Identität lautet demnach: »Alles ist mit sich identisch-, A = A«; und negativ: »A kann nicht zugleich A und nicht A sein«. - Dieser Satz, statt ein wahres Denkgesetz zu sein, ist nichts als das Gesetz des abstrakten Verstandes.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §114, Werke 8, S. 237
+    — Enzyklopädie I: Die Wissenschaft der Logik, §115 Anmerkung, Werke 8, S. 237
   Identität ist eine ganz abstrakte, daher oberflächliche und leere Bestimmung; »das wesentliche Sein aber ist die Wirksamkeit (Entelechie)«.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 201
     Tr: Identity is a wholly abstract, and therefore superficial and empty, determination; "but essential being is efficacy (entelechy)."
@@ -102,3 +102,14 @@ Secondary:
   La forme est bien l'identité de l'être ou du soi, cette identité que les rationalistes classiques plaçaient au faîte de l'ontologie, mais cette identité est aussi contradiction, scission; elle est synthétique et pas seulement analytique.
     — Jean Hyppolite, Logique et existence (1953), p. 115–116
     Tr: Form is indeed the identity of being or of the self, the identity that the classical rationalists placed at the summit of ontology; but this identity is also contradiction, division: it is synthetic and not only analytic.
+  Dialektik ist das konsequente Bewußtsein von Nichtidentität.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 15
+    Tr: Dialectic is the consistent consciousness of nonidentity.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Indem Hegel, folgerecht, das Nichtidentische in die reine Identität auflöst, wird der Begriff Garant des nicht Begrifflichen, Transzendenz von der Immanenz des Geistes eingefangen und zu seiner Totalität sowohl wie abgeschafft.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 392
+    Tr: When Hegel, consistently, dissolves the nonidentical into pure identity, the concept becomes the guarantor of the nonconceptual, and transcendence is captured by the immanence of spirit, made into its totality and abolished at once.
+  Everyone knows that identity would have no meaning by itself if self-sameness and differentness were not implied in it. Identity without difference would be absolutely nothing.
+    — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 80

@@ -52,7 +52,8 @@ Texts:
   The Encyclopaedia Logic
     §214
     §215
-    §233
+    §223
+    §236
   Aesthetics
     Werke 13, S. 151
   The Difference Between Fichte's and Schelling's System of Philosophy
@@ -76,9 +77,9 @@ Citations:
     DE: Indem nun der Ausdruck Idee für den objektiven oder realen Begriff zurückbehalten und von dem Begriff selbst, noch mehr aber von der bloßen Vorstellung unterschieden wird, so ist ferner noch mehr diejenige Schätzung der Idee zu verwerfen, nach welcher sie für etwas nur Unwirkliches genommen und von wahren Gedanken gesagt wird, es seien nur Ideen.
     — Wissenschaft der Logik II, Werke 6, S. 463
   As unity of the subjective and the objective Idea, the Idea is the Concept of the Idea, for which the Idea as such is the ob-ject, and for which the object is itself-an object in which all determinations have come together.
-    — Encyclopedia §233, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §236 (tr. Geraets, Suchting and Harris)
     DE: Die Idee als Einheit der subjektiven und der objektiven Idee ist der Begriff der Idee, dem die Idee als solche der Gegenstand, dem das Objekt sie ist; - ein Objekt, in welches alle Bestimmungen zusammengegangen sind.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §233, Werke 8, S. 388
+    — Enzyklopädie I: Die Wissenschaft der Logik, §236, Werke 8, S. 388
   That is to say, what is true is the Idea, the Idea as it is in accordance with its inherent character and universal principle, and as it is grasped as such in thought.
     — Aesthetics (tr. Knox)
     DE: Wahr nämlich ist die Idee, wie sie als Idee ihrem Ansich und allgemeinen Prinzip nach ist und als solches gedacht wird.
@@ -99,9 +100,13 @@ Citations:
     DE: Diese Idee hat sich aber durch die eigene Notwendigkeit des Begriffes herbeigeführt; die Idee, das an und für sich Wahre, ist wesentlich Gegenstand der Logik; da sie zuerst in ihrer Unmittelbarkeit zu betrachten ist, so ist sie in dieser Bestimmtheit, in welcher sie Leben ist, aufzufassen und zu erkennen, damit ihre Betrachtung nicht etwas Leeres und Bestimmungsloses sei.
     — Wissenschaft der Logik II, Werke 6, S. 470
   The Idea exists freely for-itself, inasmuch as it has universality as the element of its existence, or inasmuch as objectivity itself is as the Concept; [i. e., ] inasmuch as the Idea has itself as its ob-ject.
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §223 (tr. Geraets, Suchting and Harris)
+    DE: Die Idee existiert frei für sich, insofern sie die Allgemeinheit zum Elemente ihrer Existenz hat oder die Objektivität selbst als der Begriff ist, die Idee sich zum Gegenstande hat.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §223, Werke 8, S. 377
   The Idea is not an actuality which corresponds to some external notion or other but one which corresponds to its own Concept; which, therefore, is in such a form as it ought to be in-and-for-itself and contains this its Concept.
     — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die Idee ist diejenige Wirklichkeit, die nicht irgendeiner außer ihr vorhandenen Vorstellung oder Begriff, sondern ihrem eigenen Begriff entspricht, welche daher so ist, wie sie an und für sich sein soll und diesen ihren Begriff selbst enthält.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 157
   Idea est synthesis infiniti et finiti et philosophia omnis est in ideis.
     — Jenaer Schriften, Werke 2, S. 533
     Tr: The idea is the synthesis of the infinite and the finite, and all philosophy is in ideas.

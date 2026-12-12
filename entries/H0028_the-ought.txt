@@ -45,7 +45,7 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 143
   What ought to be is, and at the same time is not. If it were, it would not be what merely ought to be. The ought has therefore a restriction essentially.
     — The Science of Logic, Finitude › Restriction and the ought (tr. di Giovanni)
-    DE: Was sein soll, ist und ist zugleich nicht. Wenn es wäre, so sollte es nicht bloß sein.
+    DE: Was sein soll, ist und ist zugleich nicht. Wenn es wäre, so sollte es nicht bloß sein. Also das Sollen hat wesentlich eine Schranke.
     — Wissenschaft der Logik I, Werke 5, S. 143
   Such an infinite, which is just one particular, beside the finite, so that it has precisely its restriction, its limit, in the latter, is not what it ought to be.
     — Encyclopedia §95 (tr. Geraets, Suchting and Harris)
@@ -72,3 +72,8 @@ Citations:
   Das Sollen andererseits ist das Hinausgehen über die Schranke, aber ein selbst nur endliches Hinausgehen.
     — Wissenschaft der Logik I, Werke 5, S. 147
     Tr: The ought, on the other hand, is the going beyond the restriction, but a going beyond that is itself only finite.
+
+# ---- Secondary ----
+Secondary:
+  This "should" or "ought" (Sollen) is not a moral ought, such as governs human action, but rather an ontological ought.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 222

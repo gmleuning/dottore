@@ -49,14 +49,16 @@ Texts:
   The Philosophy of Right
     §301
   The Philosophy of Mind
+    §440
+    §445
   The Philosophy of Nature
-    §247
+    §246
   The Encyclopaedia Logic
+    §28
 Citations:
-  Spirit wants to know, to think, is certain that in that it concerns itself with things, it gets to know them. It does this through the stages of intuition, presentation and thought, by concerning itself with them.
-    — The Berlin Phenomenology §439 (tr. Petry)
-    DE: Der Inhalt, der zu Anschauungen erhoben wird, sind seine Empfindungen, wie seine Anschauungen [es sind], welche in Vorstellungen, und so fort Vorstellungen, die in Gedanken verändert werden usw. Zusatz.
-    — Enzyklopädie III: Die Philosophie des Geistes, §439, Werke 10, S. 230
+  Der Inhalt, der zu Anschauungen erhoben wird, sind seine Empfindungen, wie seine Anschauungen [es sind], welche in Vorstellungen, und so fort Vorstellungen, die in Gedanken verändert werden usw.
+    — Enzyklopädie III: Die Philosophie des Geistes, §440 Anmerkung, Werke 10, S. 230
+    Tr: The content that is raised to intuitions is its sensations, just as it is its intuitions that are changed into representations, and representations in turn into thoughts, and so on.
   It proceeds from the certainty of reason, the certainty that things as they are implicitly are not able to resist it, that they are implicitly what it knows them to be, and in this way it reaches truth.
     — The Berlin Phenomenology §439 (tr. Petry)
   Since this cognition does not deduce the content of its definitions and of the principles of division, it seems that it might also spare itself the proof of the relations expressed by the theorem and be satisfied here too just with perception.
@@ -67,23 +69,27 @@ Citations:
     — The Phenomenology of Spirit ¶73 (tr. Pinkard)
     DE: Diese Besorgnis muß sich wohl sogar in die Überzeugung verwandeln, daß das ganze Beginnen, dasjenige, was an sich ist, durch das Erkennen dem Bewußtsein zu erwerben, in seinem Begriffe widersinnig sei, und zwischen das Erkennen und das Absolute eine sie schlechthin scheidende Grenze falle.
     — Phänomenologie des Geistes, Werke 3, S. 68
-  The second attitude is negative toward the first; it is the critique of metaphysics, and it attempts to consider cognitive knowing on its own account, so that its determinations are deduced from cognition itself I and dealt with as determinations that develop out of cognition itself.
+  The second attitude is negative toward the first; it is the critique of metaphysics, and it attempts to consider cognitive knowing on its own account, so that its determinations are deduced from cognition itself and dealt with as determinations that develop out of cognition itself.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Das Andere ist die Kritik, Negation dieser Metaphysik und der Versuch, das Erkennen für sich selbst zu betrachten, daß die Bestimmungen aus dem Erkennen selbst abgeleitet werden, - betrachtet wird, welche Bestimmungen sich aus ihm entwickeln.
-    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 122
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 122 (Parallelstelle)
   To know what one wills, and even more, to know what the will which has being in and for itself—i.e. reason - wills, is the fruit of profound cognition and insight, and this is the very thing [Sache] which 'the people' lack. - It can be seen with a little reflection that the guarantee which the Estates provide for universal welfare and public freedom does not lie in any particular insight they may possess.
-    — The Philosophy of Right §301 (tr. Nisbet)
-    DE: Die Gewährleistung, die für das allgemeine Beste und die öffentliche Freiheit in den Ständen liegt, findet sich bei einigem Nachdenken nicht in der besonderen Einsicht derselben - denn die höchsten Staatsbeamten haben notwendig tiefere und umfassendere Einsicht in die Natur der Einrichtungen und Bedürfnisse des Staats sowie die größere Geschicklichkeit und Gewohnheit dieser Geschäfte und können ohne Stande das Beste tun …
-    — Grundlinien der Philosophie des Rechts, §301, Werke 7, S. 469–470
-  Cognition is genuine, just in so far as the intelligence actualizes it, i.e. posits the concept of cognition for itself This formal determination has its concrete sense in the same thing as cognition does.
-    — Encyclopedia (tr. Wallace and Miller, rev. Inwood)
-  But cognition is itself the concept which is a purpose unto itself and, therefore, through its realization fulfills itself, and precisely in this fulfill ment sublates its subjectivity and the presupposed being-in-itself. – We must examine cognition, therefore, in its positive activity within it.
+    — The Philosophy of Right §301, Remark (tr. Nisbet)
+    DE: Zu wissen, was man will, und noch mehr, was der an und für sich seiende Wille, die Vernunft, will, ist die Frucht tiefer Erkenntnis und Einsicht, welche eben nicht die Sache des Volks ist. - Die Gewährleistung, die für das allgemeine Beste und die öffentliche Freiheit in den Ständen liegt, findet sich bei einigem Nachdenken nicht in der besonderen Einsicht derselben …
+    — Grundlinien der Philosophie des Rechts, §301 Anmerkung, Werke 7, S. 469
+  Cognition is genuine, just in so far as the intelligence actualizes it, i.e. posits the concept of cognition for itself. This formal determination has its concrete sense in the same thing as cognition does.
+    — Encyclopedia §445, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Wahrhaft aber ist das Erkennen, eben insofern sie es verwirklicht, d. i. den Begriff desselben für sich setzt. Diese formelle Bestimmung hat ihren konkreten Sinn in demselben, worin das Erkennen ihn hat.
+    — Enzyklopädie III: Die Philosophie des Geistes, §445 Anmerkung, Werke 10, S. 242
+  But cognition is itself the concept which is a purpose unto itself and, therefore, through its realization fulfills itself, and precisely in this fulfillment sublates its subjectivity and the presupposed being-in-itself. – We must examine cognition, therefore, in its positive activity within it.
     — The Science of Logic (tr. di Giovanni)
     DE: In dem Zusammenfallen dieses Widerspruchs fällt sein Inhalt, das subjektive Erkennen und das Ding-an-sich zusammen, d. h. erweist sich als ein Unwahres. Aber das Erkennen hat durch seinen eigenen Gang seine Endlichkeit und damit seinen Widerspruch aufzulösen; jene Betrachtung, welche wir über dasselbe machen, ist eine äußerliche Reflexion; es ist aber selbst der Begriff, der sich Zweck ist, der also durch seine Realisierung sich ausführt und eben in dieser Ausführung seine Subjektivität und das vorausgesetzte Ansichsein aufhebt. - Es ist daher an ihm selbst in seiner positiven Tätigkeit zu betrachten.
     — Wissenschaft der Logik II, Werke 6, S. 500
   The cognition which comprehends is thus the unity of the theoretical and practical approaches: the negation of individuality is, as negation of the negative, the affirmative universality which gives permanence to its determinations; for the true individuality is at the same time within itself a universality.
-    — Encyclopedia §247, Addition (tr. Miller)
+    — Encyclopedia §246, Addition (tr. Miller)
     DE: Das begreifende Erkennen ist so die Einheit des theoretischen und praktischen Verhaltens: die Negation der Einzelheit ist als Negation des Negativen die affirmative Allgemeinheit, die den Bestimmungen Bestehen gibt; denn die wahrhafte Einzelheit ist zugleich Allgemeinheit in sich selbst.
-    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 22
+    — Enzyklopädie II: Die Naturphilosophie, §246 Zusatz, Werke 9, S. 22
   Genuine cognition of an ob-ject, on the other hand, has to be such that the ob-ject determines itself from within itself, and does not acquire its predicates in this external way.
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §28, Addition (tr. Geraets, Suchting and Harris)
+    DE: Dahingegen muß die wahrhafte Erkenntnis eines Gegenstandes von der Art sein, daß derselbe sich aus sich selbst bestimmt und seine Prädikate nicht äußerlich erhält.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §28 Zusatz, Werke 8, S. 96

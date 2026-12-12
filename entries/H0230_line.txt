@@ -58,7 +58,6 @@ Phr:
 Def: The line is the point's first other-being, its spatial being, arising because the negation of space is itself spatial and the point sublates itself. It does not consist of points but is the point existing outside itself and relating to space. Taken from space as positive element, it is the second negation, which in its truth returns to the point.
 Texts:
   The Philosophy of Nature
-    §255
     §256
     §264
     §312
@@ -70,7 +69,7 @@ Texts:
 Citations:
   The point, as essentially this relation, i.e. as sublating itself, is the line, the first other-being, i.e. spatial being, of the point.
     — Encyclopedia §256 (tr. Miller)
-    DE: … sie ist selbst räumlich; der Punkt als wesentlich diese Beziehung, d. i. als sich aufhebend, ist die Linie, das erste Anders-, d. i. R'iumlidisein des Punktes …
+    DE: … sie ist selbst räumlich; der Punkt als wesentlich diese Beziehung, d. i. als sich aufhebend, ist die Linie, das erste Anders-, d. i. Räumlichsein des Punktes …
     — Enzyklopädie II: Die Naturphilosophie, §256, Werke 9, S. 44
   [B]ut as the second negation of space the line is, in its truth, the negation which relates self to self, the point.
     — Encyclopedia §256, Remark (tr. Miller)
@@ -84,13 +83,13 @@ Citations:
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 257
     Tr: The concept of the line is the pure relation of the point; the point is the pure one, one as pure activity, pure relation: line.
   The first determination of spatiality is only the straight line, curved lines being in themselves at once in two dimensions.
-    — Encyclopedia §255, Addition (tr. Miller)
-    DE: Nur die gerade Linie ist die erste Bestimmung der Räumlichkeit, an sich sind die krummen Linien sogleich in zwei Dimensionen; beim Kreise haben wir die Linie in der zweiten Potenz.
-    — Enzyklopädie II: Die Naturphilosophie, §255 Zusatz, Werke 9, S. 46
+    — Encyclopedia §256, Addition (tr. Miller)
+    DE: Nur die gerade Linie ist die erste Bestimmung der Räumlichkeit, an sich sind die krummen Linien sogleich in zwei Dimensionen …
+    — Enzyklopädie II: Die Naturphilosophie, §256 Zusatz, Werke 9, S. 46
   But the straight line is the natural line-so to speak, the line as such; for with the curved line we already have a second determination and that would at once involve the positing of the plane.
-    — Encyclopedia §312 (tr. Miller)
+    — Encyclopedia §312, Addition (tr. Miller)
     DE: Die gerade Linie ist aber die natürliche - sozusagen die Linie als solche; denn bei der krummen Linie haben wir schon eine zweite Determination, so daß sogleich Fläche damit gesetzt wäre.
-    — Enzyklopädie II: Die Naturphilosophie, §312, Werke 9, S. 204
+    — Enzyklopädie II: Die Naturphilosophie, §312 Zusatz, Werke 9, S. 204
   As spatial, the line is quantity in general; when said of the quantum, the simplest means the least, and when said of line, it means the shortest.
     — The Science of Logic (tr. di Giovanni)
     DE: Die Linie ist als räumlich Quantität überhaupt; das Einfachste, vom Quantum gesagt, ist das Wenigste, und dies von einer Linie gesagt, ist das Kürzeste.

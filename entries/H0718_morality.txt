@@ -31,7 +31,6 @@ Def: Morality is the standpoint of the will that is infinite not only in itself 
 Texts:
   The Philosophy of Right
     §§105–141
-    §106
     §273
   The Phenomenology of Spirit
     ¶603
@@ -54,6 +53,8 @@ Citations:
     — Grundlinien der Philosophie des Rechts, §105, Werke 7, S. 203
   This reflection of the will into itself and its identity for itself, in contrast to its being-in-itself and immediacy and the determinate characteristics developed therein, makes the person into the subject.
     — The Philosophy of Right §105 (tr. Knox, rev. Houlgate)
+    DE: Diese Reflexion des Willens in sich und seine für sich seiende Identität gegen das Ansichsein und die Unmittelbarkeit und die darin sich entwickelnden Bestimmtheiten bestimmt die Person zum Subjekte.
+    — Grundlinien der Philosophie des Rechts, §105, Werke 7, S. 203
   Morality is here supposed to be in and for itself – for itself, i.e., it is supposed to be the morality of a consciousness; and in itself, which is to say, it is supposed to have existence and actuality. – In the former, initially incomplete consciousness, morality was not put into practice; in such a case, morality is the in-itself in the sense that it is a thought-thing, for it is associated with nature and sensibility, and with the actuality of being and of consciousness.
     — The Phenomenology of Spirit ¶630 (tr. Pinkard)
     DE: Aber diese Realität heißt nichts anderes, als daß die Moralität hier an und für sich sei, - für sich, d. h. Moralität eines Bewußtseins sei, an sich, d. h. Dasein und Wirklichkeit habe. - In jenem ersten unvollendeten Bewußtsein ist die Moralität nicht ausgeführt; sie ist darin das Ansich im Sinne eines Gedankendinges; denn sie ist mit Natur und Sinnlichkeit, mit der Wirklichkeit des Seins und des Bewußtseins vergesellschaftet, die ihren Inhalt ausmacht, und Natur und Sinnlichkeit ist das moralisch Nichtige. - In dem zweiten ist die Moralität als vollendet und nicht als ein unausgeführtes Gedankending vorhanden.
@@ -61,23 +62,25 @@ Citations:
   The philosophies of his predecessors were only philosophies of nature. 'Morality' means that the subject is free, and that it has to posit the definition of the good and the true out of itself; in positing this definition from itself it also sublates the determination of positing-from-out-of-itself in such a way that there is something eternal, something subsisting in-and-for-itself.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: … Absicht; die subjektive Seite, meine Meinung von dem Guten ist hier das Überwiegende. Moral heißt, daß das Subjekt aus sich in seiner Freiheit die Bestimmungen des Guten, Sittlichen, Rechtlichen setzt und, indem es diese Bestimmungen aus sich setzt, diese Bestimmung des Aussichsetzens auch aufhebt, so daß sie ewig, an und für sich seiend sind. Die Sittlichkeit als solche besteht mehr in dem, daß das an und für sich Gute gewußt und getan wurde.
-    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 444–445
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 445 (Parallelstelle)
   Morality is the in-itself; for morality to come about, the final end of the world cannot be realized, but rather, moral consciousness must be for itself, and it must find that it confronts a nature which is opposed to it.
     — The Phenomenology of Spirit ¶622 (tr. Pinkard)
     DE: Die Moralität ist das Ansich; daß sie statthabe, kann der Endzweck der Welt nicht ausgeführt sein, sondern das moralische Bewußtsein muß für sich sein und eine ihm entgegengesetzte Natur vorfinden. Aber es an ihm selbst muß vollendet sein.
-    — Phänomenologie des Geistes, Werke 3, S. 456–457
+    — Phänomenologie des Geistes, Werke 3, S. 457
   In morality, it is the distinctive interest of the human being which comes into question, and the high value of this interest consists precisely in the fact that the human being knows himself as absolute and determines himself.
-    — The Philosophy of Right §106, Addition (tr. Nisbet)
+    — The Philosophy of Right §107, Addition (tr. Nisbet)
     DE: In der Moralität ist es das eigentümliche Interesse des Menschen, das in Frage kommt, und dies ist eben der hohe Wert desselben, daß dieser sich selbst als absolut weiß und sich bestimmt.
-    — Grundlinien der Philosophie des Rechts, §106 Zusatz, Werke 7, S. 206
+    — Grundlinien der Philosophie des Rechts, §107 Zusatz, Werke 7, S. 206
   Morality has, also, the particular existence or well-being of man for its object and demands not only that man be left in his abstract freedom but that his happiness be promoted.
     — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die Moral hat den Menschen auch nach seinem besonderen Dasein oder nach seinem Wohl zum Gegenstande und fordert nicht nur, daß der Mensch in seiner abstrakten Freiheit gelassen, sondern auch, daß sein Wohl befördert werde.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 231
   Die Moralität hat den Menschen in seiner Besonderheit zum Gegenstande.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 257
     Tr: Morality has the human being in his particularity as its object.
   Within natural consciousness, morality is affected and conditioned by sensibility and thus is not in and for itself.
     — The Phenomenology of Spirit ¶627 (tr. Pinkard)
-    DE: Die Moralität ist in ihm von der Sinnlichkeit affiziert und bedingt, also nicht an und für sich, sondern eine Zufälligkeit des freien Willens, in ihm aber als reinem Willen eine Zufälligkeit des Wissens; an und für sich ist die Moralität daher in einem anderen Wesen.
+    DE: Die Moralität ist in ihm von der Sinnlichkeit affiziert und bedingt, also nicht an und für sich …
     — Phänomenologie des Geistes, Werke 3, S. 461
   This is so because morality is only moral consciousness as the negative essence for which sensibility is only of negative significance, is only not in accordance with pure duty.
     — The Phenomenology of Spirit ¶603 (tr. Pinkard)

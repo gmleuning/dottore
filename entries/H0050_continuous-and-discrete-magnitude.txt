@@ -25,20 +25,27 @@ Texts:
   The Science of Logic
     The Doctrine of Being › Quantity › Continuous and discrete magnitude
   The Encyclopaedia Logic
-    §102
+    §103
 Citations:
   It is to be posited in both, in each as its determination.
     — The Science of Logic, Quantity › Continuous and discrete magnitude (tr. di Giovanni)
+    DE: Sie ist in beiden als ihren Bestimmungen zu setzen.
+    — Wissenschaft der Logik I, Werke 5, S. 228
   These are to be taken, therefore, also as distinct, without however resolving them again into attraction and repulsion but, rather, as they truly are, each remaining in its unity with the other, that is, remaining the whole.
     — The Science of Logic, Quantity › Continuous and discrete magnitude (tr. di Giovanni)
     DE: Diese sind daher auch als unterschieden zu nehmen, jedoch nicht in Attraktion und Repulsion wieder aufzulösen, sondern nach ihrer Wahrheit jede in ihrer Einheit mit der anderen, d. h. das Ganze bleibend.
     — Wissenschaft der Logik I, Werke 5, S. 228
   Hence, the distinction between continuous and discrete magnitude and extensive and intensive magnitude consists in this: that the former concerns quantity in general, whereas the latter concerns the limit or determinacy of quantity as such.-Like continuous and discrete magnitude, extensive and intensive magnitude are not two species (each of which would contain a determinacy that would be lacking in the other); whatever has extensive magnitude has intensive magnitude as well, and vice versa.
-    — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §103, Remark (tr. Geraets, Suchting and Harris)
     DE: Der Unterschied der kontinuierlichen und diskreten Größen von den extensiven und intensiven besteht darin, daß die ersteren auf die Quantität überhaupt gehen, diese aber auf die Grenze oder Bestimmtheit derselben als solcher. - Gleichfalls sind die extensive und intensive Größe auch nicht zwei Arten, deren jede eine Bestimmtheit enthielte, welche die andere nicht hätte; was extensive Größe ist, ist ebensosehr als intensive, und umgekehrt.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 216
+    — Enzyklopädie I: Die Wissenschaft der Logik, §103 Anmerkung, Werke 8, S. 216
 
 # ---- Secondary ----
 Secondary:
   Continuity is thus already in itself the continuity of the discrete, and discreteness is in itself continuous discreteness, so neither has an identity that is immediately its own.
     — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 364
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Hegel conceives of quantity as the unity of continuity and discreteness, because the logic of quality, and in particular of the one, repulsion and attraction, makes this conception necessary.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 304
