@@ -1,0 +1,45 @@
+# 1180 Reading Dramas and Reciting Them
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › c. Dramatic Poetry › ii. External Execution of a Dramatic Work of Art
+G: Lesen und Vorlesen dramatischer Werke
+Gloss: The reading and recitation of plays.
+HGloss: Drama read or recited, which needs the stage for its full reality.
+
+N:
+  reading dramas and reciting them; closet drama, recitation, play-reading, declamation
+  reading, reading aloud, recital, lection, elocution, delivery, rhapsody, staged reading, book drama
+  viva
+
+V:
+  read, recite, declaim
+  read aloud, read out, rehearse, intone, deliver, rhapsodize
+
+Adj:
+  closet, recited, declamatory
+  unstaged, unacted, oral, elocutionary
+
+Adv:
+  aloud
+  by reading, in recitation, from the page, viva voce
+
+F:
+  German: Lesedrama
+  Korean: pansori [sung storytelling]
+
+Phr:
+  drama for the study
+  a closet drama
+
+# ---- Hegel ----
+Def: Reading and reciting dramas runs against drama's basic character, since its material is the whole acting person, not the voice and word alone. It is a common error to treat arrangement for the stage as superfluous: a drama's inner dramatic worth comes only from a treatment that makes it excellent on stage, as the Greek tragedies written purely for it prove.
+Texts:
+  Aesthetics
+    Poetry › Dramatic Poetry › The External Execution of a Dramatic Work of Art › Reading Dramas and Reciting them
+Citations:
+  True, it should not be maintained that a drama cannot be satisfying poetically on the score of its inner value alone, but this inner dramatic value is only to be provided by a treatment which makes a drama excellent on the stage.
+    — Aesthetics, The External Execution of a Dramatic Work of Art › Reading Dramas and Reciting them (tr. Knox)
+    DE: Nun darf freilich nicht behauptet werden, daß ein dramatisches Produkt nicht schon durch seinen inneren Wert poetisch genügen könne, aber diesen inneren dramatischen Wert gibt wesentlich erst eine Behandlung, durch welche ein Drama vortrefflich für die Aufführung wird.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 506–507
+  Indeed, after all, most of our recent dramas never see the stage for the simple reason that they are undramatic.
+    — Aesthetics, The External Execution of a Dramatic Work of Art › Reading Dramas and Reciting them (tr. Knox)
+    DE: So kriegt denn auch die größte Anzahl unserer neueren Dramen nie eine Bühne aus dem ganz einfachen Grunde zu sehen, weil sie undramatisch sind.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 506

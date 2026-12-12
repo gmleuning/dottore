@@ -1,0 +1,28 @@
+# 1346 Système de la Nature
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 2. Transitional Period › c. French Philosophy › ii. Positive Side
+G: Système de la Nature
+Gloss: Holbach's Système de la Nature, the main book of French materialism.
+HGloss: The Système de la Nature: the universe as nothing but matter and motion, whose sum, the great whole, is called nature.
+
+N:
+  Système de la Nature; Holbach, Mirabaud; materialism, atheism, naturalism
+  matter and motion, chain of causes and effects, the great whole; attraction and repulsion
+
+Adj:
+  materialist, mechanical, naturalist, atheist
+
+F:
+  French: Système de la Nature, le grand tout, essences
+
+# ---- Hegel ----
+Def: The Système de la Nature, the main book, was written in Paris by a German, Baron von Holbach (published under the name Mirabaud), the centre of the philosophes' circle. It soon becomes boring, since it throws itself about in general representations and lacks French liveliness. The universe shows nothing but an immense collection of matter and motion, an unbroken chain of causes and effects; the properties and combinations of matter make up the essences of things, whose total sum, the great whole, is what we call nature. Everything is motion, matter moves itself; spirit, the incorporeal, contradicts motion. Hegel likens this to what Aristotle says of Xenophanes, that he looked into the blue: being. Its thoughts are very superficial and its presentation flat.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 294; 300–301
+Citations:
+  Das Systeme de la Nature wird man bald langweilig finden, weil es sich in allgemeinen Vorstellungen herumwirft; es ist kein französisches Buch, die Lebhaftigkeit fehlt
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 300
+    Tr: One soon finds the Système de la Nature boring, because it tosses itself about in general representations; it is not a French book, the liveliness is missing.
+  Die Gedanken sind sehr oberflächlich, le grand tout de la nature ist das Letzte; das ganze wiederholt sich auf allgemeine Weise, die Darstellung ist matt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 294
+    Tr: The thoughts are very superficial, le grand tout de la nature is the last; the whole repeats itself in a general way, the presentation is flat.

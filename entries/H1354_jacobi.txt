@@ -1,0 +1,35 @@
+# 1354 Jacobi
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy
+G: Jacobi
+Gloss: Friedrich Heinrich Jacobi, philosopher of faith and immediate knowledge, who revived the question of Spinoza in the dispute with Mendelssohn.
+HGloss: Jacobi, contemporary with Kant and reaching the same result by another road: knowing proceeds by conditioned conditions and cannot grasp the unconditioned, so God is known only immediately, in faith.
+
+N:
+  Jacobi; immediate knowledge, faith, feeling, revelation; the unconditioned
+  letters on Spinoza, the Spinoza dispute, Lessing's Spinozism, Mendelssohn
+  conditioned conditions; demonstration leads to fatalism
+
+Adj:
+  fideist, intuitionist, immediate
+
+F:
+  German: unmittelbares Wissen, Glauben, Briefe über die Lehre des Spinoza, Pantheismusstreit
+
+# ---- Hegel ----
+Def: Jacobi's philosophy is contemporary with Kant's and its result is on the whole the same, though the starting point and course differ: Jacobi was stirred by French philosophy and German metaphysics, Kant began from Hume's skepticism. Jacobi looked at the content of knowing and declared it incapable of knowing the absolute; Kant took knowing as subjective. For Kant the categories are worthless because subjective; for Jacobi, because they are conditions and conditioned conditions, and to comprehend means to connect things through such conditions, so that a derived absolute would be no absolute. Hence the supernatural can be stated only as a fact, and this immediate knowledge of God Jacobi calls faith: as certain as I am, so certain is God. Kant's faith is a postulate of reason; Jacobi's is immediate knowledge, on which all later talk of immediate knowledge by philosophers like Fries and by theologians rests. His letters on Spinoza (1785), occasioned by the dispute with Mendelssohn over Lessing's Spinozism, showed how far Spinoza had been forgotten.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 310–311; 315–329
+Citations:
+  die Jacobische Philosophie ist mit der Kantischen Philosophie gleichzeitig. Das Resultat ist dasselbe im ganzen, nur ist teils der Ausgangspunkt, teils der Gang ein anderer.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 315
+    Tr: The Jacobian philosophy is contemporary with the Kantian. The result is on the whole the same, only the starting point and the course are partly different.
+  Das unmittelbare Wissen hat nun Jacobi Glauben genannt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 322
+    Tr: This immediate knowledge Jacobi called faith.
+  Die Gewißheit, daß es ist, ist identisch mit seinem Selbstbewußtsein; so gewiß ich bin, so gewiß ist Gott.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 322
+    Tr: The certainty that it is, is identical with his self-consciousness; as certain as I am, so certain is God.
+  Bei Kant ist es ein Postulat der Vernunft, die Forderung der Auflösung des Widerspruchs der Welt und des Guten; bei Jacobi ist es unmittelbares Wissen für sich und ist so vorgestellt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 323
+    Tr: With Kant it is a postulate of reason, the demand that the contradiction between the world and the good be resolved; with Jacobi it is immediate knowledge for itself and is represented as such.

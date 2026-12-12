@@ -1,0 +1,30 @@
+# 1076 The Originally Poetic Representation
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › a. Poetic Representation
+G: Die ursprünglich poetische Vorstellung
+Gloss: Imagery in poetry before prose has been set apart from it.
+HGloss: The originally poetic way of representing, which keeps accidental particular and abstract universal undivided and so holds the middle between ordinary seeing and thinking.
+
+N:
+  originally poetic representation; original poetry, primitive poetry, the poetic way of seeing, figurative representation, the image, the concrete appearance, the epithet, the Homeric epithet, periphrasis, the literal image, the metaphorical image
+  rosy-fingered dawn, swift-footed Achilles
+
+Adj:
+  original, primitive, figurative, pictorial, concrete, vivid, epithetic, imaginative
+
+F:
+  German: Bildlichkeit, das Bildliche, Veranschaulichung
+  Greek: rhododaktylos Ēōs [rosy-fingered dawn]
+
+Phr:
+  When in the dawn Aurora rises with rosy fingers [Homer, quoted by Hegel]
+
+# ---- Hegel ----
+Def: Original poetic representation does not split into the extremes of ordinary consciousness, which either brings everything forward as immediate and accidental particulars or abstracts it into universals and relates them by the understanding. It keeps these extremes undivided and so stays in the solid middle between ordinary seeing and thinking. It is figurative: instead of the abstract essence it shows its concrete reality, an appearance in which we recognize the substance directly through and inseparably from the outward thing.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › The Poetic Way of Imagining Things
+Citations:
+  On the contrary, a way of putting things is poetic only when these extremes are kept undivided and mediated with one another
+    — Aesthetics, Poetry › Poetic Expression › The Poetic Way of Imagining Things (tr. Knox)
+    DE: sondern poetisch ist die Vorstellung nur dadurch, daß sie diese Extreme noch in unzerschiedener Vermittlung hält und dadurch in der gediegenen Mitte zwischen der gewöhnlichen Anschauung und dem Denken stehenzubleiben vermag.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 276

@@ -1,0 +1,33 @@
+# 1314 Vanini
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 2. Original Endeavours in Philosophy
+G: Vanini
+Gloss: Lucilio (Giulio Cesare) Vanini, the Italian naturalist burned at Toulouse in 1619 for impiety.
+HGloss: Vanini, a martyr of philosophy, in whom reasoning turns against theology while professing to submit to the church.
+
+N:
+  Vanini; naturalism, libertinism, impiety, atheism charged; the straw that proves God
+  reason against faith, submission to the church, Bayle's turn; Galileo's recantation
+  martyr of philosophy, the stake at Toulouse
+
+V:
+  submit, recant, profess, reason against
+
+Adj:
+  libertine, naturalist, impious, heterodox
+
+F:
+  Latin: De admirandis naturae reginae deaeque mortalium arcanis, Amphitheatrum aeternae providentiae
+  Italian: Giulio Cesare Vanini
+
+# ---- Hegel ----
+Def: Vanini resembles Bruno and was likewise a martyr of philosophy, burned at Toulouse in 1619, more from personal enmity than a clear trial; before his judges he picked up a straw and said that it alone would convince him of God's existence. In him reasoning, philosophizing, turns against theology, whereas scholastic philosophy had served to confirm it. He brought every reason against the dogmas and then declared that the Christian must submit to the faith, a turn that rules Bayle's dictionary too. The church fell into contradiction: by burning him for finding its doctrines contrary to reason while submitting to them, it implied that its teaching could not contradict reason.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 39–45
+Citations:
+  In ihm sehen wir eine Wendung des Vernünftigen, des Philosophierens gegen die Theologie, während die scholastische Philosophie der Theologie gemäß war und diese dadurch bestätigt werden sollte.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 40
+    Tr: In him we see a turning of the rational, of philosophizing, against theology, whereas scholastic philosophy accorded with theology and was meant to confirm it.
+  Die Kirche verfiel in den sonderbaren Gegensatz, daß sie Vanini darum verdammte, weil er ihre Lehren nicht der Vernunft gemäß gefunden, aber ihnen doch sich unterwarf
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 43
+    Tr: The church fell into the strange opposition of condemning Vanini because he had found its doctrines not in accordance with reason and yet submitted to them.

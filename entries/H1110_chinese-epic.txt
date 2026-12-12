@@ -1,0 +1,32 @@
+# 1110 Chinese Epic
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › x. Oriental Epic
+G: Das chinesische Epos (das fehlende)
+Gloss: The epic poetry of China, which Hegel says does not exist.
+HGloss: The Chinese have no national epic: a prosaic outlook and an unartistic religion bar it, and tales and long novels take its place.
+
+N:
+  Chinese epic; the absent epic, the missing national epic, epiclessness
+  Chinese fiction, the Chinese novel, the classic novels, Chinese tales, the novella, chuanqi, xiaoshuo, vernacular fiction, the Dream of the Red Chamber, Romance of the Three Kingdoms, Water Margin, Journey to the West
+  the annals, the chronicles, the Spring and Autumn Annals, the Records of the Grand Historian, prosaic history
+
+Adj:
+  unepic, prosaic, matter-of-fact, annalistic, historiographical
+  novelistic, finely drawn, delicate, tender
+
+F:
+  Chinese: xiaoshuo [fiction], chuanqi [tale of the marvellous], zhanghui xiaoshuo [chaptered novel], shishi [epic]
+
+# ---- Hegel ----
+Def: The Chinese have no national epic. Their fundamentally prosaic outlook gives even the earliest beginnings of history the sober form of a prosaically ordered historical reality, and their religious ideas are inaccessible to artistic shaping. In its place they have richly developed later short tales and long novels, astonishing in their clear vividness, their exact account of private and public life, and the delicacy of their characters, especially the female ones.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Oriental Epic
+Citations:
+  The Chinese, on the contrary, have no national epic. For insuperable obstacles are put in the way of the highest class of epic from the very start by the fundamentally prosaic outlook of the Chinese, which gives to the earliest beginnings of history the matter-of-fact form of a prosaically ordered historical life, as well as religious ideas incompatible with any really artistic formulation.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Die Chinesen dagegen besitzen kein nationales Epos. Denn der prosaische Grundzug ihrer Anschauung, welche selbst den frühesten Anfängen der Geschichte die nüchterne Form einer prosaisch geregelten historischen Wirklichkeit gibt, sowie die für eigentliche Kunstgestaltung unzugänglichen religiösen Vorstellungen setzen sich dieser höchsten epischen Gattung von Hause aus als unübersteigbares Hindernis in den Weg.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 396
+  What in substitution we find elaborated in plenty are later tiny stories and long spun-out novels which must astonish us by their vivid illustration of all sorts of situations, by their precise revelation of private and public affairs, by the variety, delicacy, often indeed the attractive tenderness, of characters, especially female ones, as well as by the whole art of these finished works.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Was wir aber als Ersatz reichlich ausgebildet finden, sind spätere kleine Erzählungen und weitausgesponnene Romane, welche uns durch die klare Anschaulichkeit aller Situationen und genaue Darlegung privater und öffentlicher Verhältnisse, durch die Mannigfaltigkeit, Feinheit, ja häufig durch die reizende Zartheit besonders der weiblichen Charaktere sowie durch die ganze Kunst dieser in sich abgerundeten Werke in Erstaunen bringen müssen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 396

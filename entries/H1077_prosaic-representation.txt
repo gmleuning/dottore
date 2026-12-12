@@ -1,0 +1,28 @@
+# 1077 Prosaic Representation
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › a. Poetic Representation
+G: Die prosaische Vorstellung
+Gloss: The literal, exact way of representing things in prose.
+HGloss: Prosaic representation, for which the meaning alone counts and the image is a mere means; its law is correctness, definiteness and clear intelligibility.
+
+N:
+  prosaic representation; prose, the prosaic, literal statement, literalness, plain speech, plain prose, the literal sense, exactness, accuracy, correctness, definiteness, clarity, intelligibility, the meaning as such
+  paraphrase, prose summary, the commentator's gloss
+
+Adj:
+  prosaic, literal, plain, matter-of-fact, exact, accurate, correct, unfigurative, unadorned, clear
+
+F:
+  German: Prosa, das Prosaische, Richtigkeit
+  Latin: oratio soluta [unbound speech]
+  French: prose
+
+# ---- Hegel ----
+Def: Prosaic representation is concerned not with the image but with the meaning as such, so that representing becomes a mere means of bringing the content to consciousness. It needs neither to set its objects' reality before our eyes nor, like metaphor, to call up another idea. Its law is correctness on one side and clear definiteness and intelligibility on the other; the metaphorical and figurative are always relatively unclear and inexact.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › The Poetic Way of Imagining Things
+Citations:
+  Therefore we may prescribe, as a general rule for prose, literal accuracy, unmistakable definiteness, and clear intelligibility, while what is metaphorical and figurative is always relatively unclear and inaccurate.
+    — Aesthetics, Poetry › Poetic Expression › The Poetic Way of Imagining Things (tr. Knox)
+    DE: Im allgemeinen können wir deshalb als Gesetz für die prosaische Vorstellung einerseits die Richtigkeit, andererseits die deutliche Bestimmtheit und klare Verständlichkeit aufstellen, wahrend das Metaphorische und Bildliche überhaupt relativ immer undeutlich und unrichtig ist.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 280

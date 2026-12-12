@@ -45,6 +45,8 @@ Citations and Texts. Its header says so and names the original's language, which
     Page: 3
     FR: La Logique hégélienne part d'une identification de la pensée et de la chose pensée.
     Tr: Hegel's Logic starts from an identification of thought and the thing thought.
+
+An English commentary takes `Orig: EN` (blocks give EN:, the header EN-file and EN-cite) and needs no Tr.
 """
 import difflib, os, re, subprocess, sys, unicodedata
 
@@ -167,7 +169,7 @@ def check(head, blocks):
         where = f"block at line {b['line']} ({b['node']})"
         if b['node'] not in N: errors.append(f'{where}: no such entry'); continue
         if O not in b or 'Page' not in b: errors.append(f'{where}: needs Page and {O}'); continue
-        if secondary and b.get('EN'): errors.append(f'{where}: a Secondary sheet takes Tr, not EN'); continue
+        if secondary and O != 'EN' and b.get('EN'): errors.append(f'{where}: a Secondary sheet takes Tr, not EN'); continue
         if b.get('Tr') and b.get('EN'): errors.append(f'{where}: Tr is for a quotation with no EN'); continue
         page = int(re.match(r'\d+', b['Page']).group())      # '422–423' for a quotation across a page break
         de_text = norm(' '.join(pages.get(p, '') for p in (page, page + 1)))
@@ -175,7 +177,7 @@ def check(head, blocks):
         if not hit: errors.append(f'{where}: {O} not found on page {page} of {head[f"{O}-file"]}'); continue
         if hit[1]: notes.append(f'{where}: {O} differs from the source text: ' + ', '.join(hit[1])[:300])
         de_pos = page * 10 ** 6 + hit[0]
-        if b.get('EN'):
+        if b.get('EN') and O != 'EN':
             eh = locate(b['EN'], en_text)
             if not eh: errors.append(f'{where}: English not found in the translation'); continue
             if eh[1]: notes.append(f'{where}: English differs from the translation: ' + ', '.join(eh[1])[:300])

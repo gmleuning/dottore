@@ -1,0 +1,27 @@
+# 1078 Poetic Representation Restored from Prose
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › a. Poetic Representation
+G: Die sich aus der Prosa herstellende poetische Vorstellung
+Gloss: Poetic imagery won back in an age whose norm is prose.
+HGloss: Poetry in a prosaic age, which needs a more deliberate energy to work its way out of habitual abstraction into concrete life.
+
+N:
+  poetic representation restored from prose; modern poetry, the poetry of a prosaic age, re-enchantment, defamiliarization, the revival of imagery, artificiality, the made image, the far-fetched metaphor, the conceit, preciosity, mannerism
+  the split of feeling and understanding, the reconciliation of image and thought
+
+Adj:
+  deliberate, studied, self-conscious, reflective, artificial, far-fetched, recovered, renewed
+
+F:
+  German: Wiederherstellung, das Gemachte
+  Russian: ostranenie [making strange]
+
+# ---- Hegel ----
+Def: When the mere correctness of prosaic representation has become the norm, poetry has a harder position. Consciousness then separates feeling and intuition from the understanding, which treats them as stimulus or as material. Poetry needs a more deliberate energy to work out of habitual abstraction into concrete life; if it succeeds, it frees intuition and feeling from servitude and leads them to reconciliation with the universal. But where poetic and prosaic ways of seeing live in one consciousness they can hinder each other, a quarrel that takes the highest genius to settle.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › The Poetic Way of Imagining Things
+Citations:
+  If these poetic requirements become prominent at a time when the mere accuracy of the prosaic way of putting things has already become the ordinary rule, then poetry has a more difficult position even in respect of its figurativeness.
+    — Aesthetics, Poetry › Poetic Expression › The Poetic Way of Imagining Things (tr. Knox)
+    DE: Tun sich diese poetischen Forderungen nun in einer Zeit hervor, in welcher die bloße Richtigkeit der prosaischen Vorstellung schon zur gewohnten Norm geworden ist, so hat die Poesie, auch in betreff auf ihre Bildlichkeit, eine schwierigere Stellung.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 281

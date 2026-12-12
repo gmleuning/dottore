@@ -1,0 +1,87 @@
+# 1220 Evil
+# Spirit › 3. Absolute Spirit › II. Religion › γ. The Consummate Religion › b. Representation and Appearance (the Kingdom of the Son) › ii. Evil and Estrangement
+G: Das Böse
+Gloss: Evil, the will that sets itself apart in its own particularity, told in the story of the Fall.
+HGloss: Das Böse: the being-for-self of the natural will set against the universal, the knowledge of good and evil in which man is fallen and yet raised above the animal.
+
+N:
+  evil
+  the Fall, original sin, sin &c H0732, the tree of knowledge, Eden, the serpent
+  the tempter, the evil one, the evil spirit, the Adversary, the archenemy, the author of evil, the wicked one, the old Serpent, the Prince of darkness, the Prince of this world, the Prince of the power of the air, the foul fiend, the arch fiend, the devil incarnate, the common enemy, the angel of the bottomless pit, Apollyon
+  vice, evil-doing, evil courses, wrongdoing, wickedness, viciousness, iniquity, peccability†, demerit, Adam, old Adam, offending Adam†
+  hell &c H1221
+  fallen angels, unclean spirits, devils, the rulers, the powers of darkness, inhabitants of Pandemonium, demon &c H1201
+  impiety, irreverence, profaneness, blasphemy, desecration, sacrilege, misdevotion†
+  devilism†, devilship†, diabolology†
+
+V:
+  fall, sin, transgress
+  err, lapse, trespass
+
+Adj:
+  fallen, sinful, lapsarian, postlapsarian
+  sinning, wicked, iniquitous
+  fiendlike†, hellborn†, diabolical, fiendish
+
+Adv:
+  after the Fall
+
+Phr:
+  ye shall be as gods, knowing good and evil [Bible]
+  the Fall is therefore the eternal Mythus of Man [Hegel, Philosophy of History, tr. Sibree]
+
+# ---- Hegel ----
+Def: Evil belongs to the natural human being, for natural being without consciousness and will of its own is what ought not to be, so that even so-called innocence is declared evil before the pure unity known as absolute truth. Evil taken by itself is an abstraction: it exists only in contrast with the good. It becomes infinite only where the good is known as the one, purely spiritual God.
+Texts:
+  Lectures on the Philosophy of Religion
+    The Consummate Religion (1827) › Representation, Appearance › Knowledge, Estrangement, and Evil
+  The Encyclopaedia Logic
+    §35
+  The Phenomenology of Spirit
+    ¶777
+  The Philosophy of Right
+    §139
+    §140
+  The Science of Logic
+    Werke 6, S. 73
+  The Philosophy of Mind
+    §508
+  The Philosophical Propaedeutic
+Citations:
+  Evil merely on its own account is an abstraction; it is only in antithesis to the good, and since it is present in the unity of the subject, the latter is split, and this cleavage is infinite anguish.
+    — Lectures on the Philosophy of Religion, Representation, Appearance › Knowledge, Estrangement, and Evil (tr. Brown, Hodgson and Stewart)
+    DE: Das Böse bloß für sich ist eine Abstraktion; es ist nur im Gegensatz gegen das Gute, und indem es in der Einheit des Subjekts ist, ist der Gegensatz gegen diese Entzweiung der unendliche Schmerz.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 262
+  Evil and anguish can be infinite only when the good or God is known as one God, as a pure, spiritual God.
+    — Lectures on the Philosophy of Religion, Representation, Appearance › Knowledge, Estrangement, and Evil (tr. Brown, Hodgson and Stewart)
+    DE: Das Böse und dieser Schmerz kann nur unendlich sein, indem das Gute, Gott gewußt wird als ein Gott, als reiner, geistiger Gott …
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 262
+  This lack of correspondence is characterized as what ought not to be.
+    — Lectures on the Philosophy of Religion, Representation, Appearance › Knowledge, Estrangement, and Evil (tr. Brown, Hodgson and Stewart)
+    DE: Dies ist, daß an sich dieser Gegensatz nicht vorhanden ist.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 271 (Parallelstelle)
+  If it refers to the nature of God, then no one will want evil to be located there; that substantial unity is the good itself; evil is only the splitting in two.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    DE: Heißt es die Natur Gottes, so wird doch nicht verlangt werden, daß in dieselbe das Böse verlegt werde; jene substantielle Einheit ist das Gute selbst; das Böse ist nur Entzweiung …
+    — Enzyklopädie I: Die Wissenschaft der Logik, Werke 8, S. 21
+  According to these moments, it therefore happens that just as evil is nothing but the inward-turn of the natural existence of spirit, so conversely the good enters into actuality and appears as an existing self-consciousness. – What in the purely conceived spirit is only intimated as the coming-to-be-the-other of the divine essence here comes closer to its realization for representational thinking.
+    — The Phenomenology of Spirit ¶777 (tr. Pinkard)
+    DE: Was im rein gedachten Geiste als das Anderswerden des göttlichen Wesens überhaupt nur angedeutet ist, tritt hier seiner Realisierung für das Vorstellen näher; sie besteht ihm in der Selbsterniedrigung des göttlichen Wesens, das auf seine Abstraktion und Unwirklichkeit Verzicht tut.
+    — Phänomenologie des Geistes, Werke 3, S. 564
+  Evil consists in maintaining one’s own ground as against the good; it is positive negativity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Böse besteht in dem Beruhen auf sich gegen das Gute; es ist die positive Negativität.
+    — Wissenschaft der Logik II, Werke 6, S. 73
+  Das Böse aber ist dieses selbe Wissen seiner Einzelheit als des Entscheidenden, insofern sie nicht in dieser Abstraktion bleibt, sondern gegen das Gute sich den Inhalt eines subjektiven Interesses gibt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §508, Werke 10, S. 317
+    Tr: Evil, however, is this same knowledge of one's singularity as what decides, insofar as it does not remain in this abstraction but, against the good, gives itself the content of a subjective interest.
+  The antithesis (or evil) is the natural state of human being and willing; it is human immediacy, which is precisely the modality of natural life.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Der Gegensatz, das Böse ist die Natürlichkeit des menschlichen Seins und Wollens, die Unmittelbarkeit; das ist eben die "Weise der Natürlichkeit.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 272
+  Thus, evil as well as good has its origin in the will, and the will in its concept is both good and evil.
+    — The Philosophy of Right §139 (tr. Nisbet)
+    DE: Das Böse hat also, wie das Gute, im Willen seinen Ursprung, und der Wille ist in seinem Begriffe sowohl gut als böse.
+    — Grundlinien der Philosophie des Rechts, §139, Werke 7, S. 264
+  Evil is alienation from God in so far as the individual, in his freedom, separates himself from the universal and strives by excluding himself from it to become absolute for himself.
+    — The Philosophical Propaedeutic (tr. Miller)

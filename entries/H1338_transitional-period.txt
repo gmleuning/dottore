@@ -1,0 +1,33 @@
+# 1338 Transitional Period
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding
+G: Übergangsperiode
+Gloss: The eighteenth-century period between the metaphysicians and Kant: Hume's skepticism, Scottish common sense, French philosophy and the German Enlightenment.
+HGloss: The transitional period, the decline of thinking down to Kant: a reflecting empiricism that sets fixed principles in the human breast against the metaphysics of the beyond.
+
+N:
+  transitional period; eighteenth-century philosophy, reflecting empiricism, popular philosophy, Enlightenment
+  decline of thinking; fixed principles, sound common sense, this-worldly reconciliation
+  Hume, Scottish philosophy, French philosophy, German Enlightenment
+
+Adj:
+  transitional, reflecting, empirical, enlightened, this-worldly
+
+F:
+  German: Übergangsperiode, Verkommen des Denkens, Aufklärung
+  French: philosophes
+
+# ---- Hegel ----
+Def: The second chapter of the period of the thinking understanding, headed the decline of thinking down to the Kantian philosophy. Against the metaphysics there arose what can be called general popular philosophy, reflecting philosophy, an empiricism that reflects and itself becomes more or less metaphysics, just as that metaphysics, spreading into particular sciences, becomes empiricism. Against the contradictions resolved only in a God beyond, it maintained fixed principles immanent in spirit, in the human breast: a this-worldly reconciliation. Its three sides are Hume, Scottish philosophy and French philosophy, with the German Enlightenment as a paler appendix; all are further developments of reflecting empiricism. Locke grounds content on experience; Hume negates everything universal; the Scots set up universal truths, but not through thinking; the French find the universal in actuality, as nature and matter, not as the content of thought.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 267–314
+Citations:
+  Gegen diese Metaphysik hat sich denn jetzt erhoben, was allgemeine Populärphilosophie, reflektierende Philosophie, Empirismus, der reflektiert, genannt werden kann
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 267
+    Tr: Against this metaphysics there now arose what can be called general popular philosophy, reflecting philosophy, an empiricism that reflects.
+  Hume ist Skeptiker. Die schottische Philosophie macht einen Gegensatz zum Humeschen Skeptizismus. Die französische Philosophie ist das dritte; ein Anhängsel, eine mattere Form ist die deutsche Aufklärung.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 269
+    Tr: Hume is a skeptic. Scottish philosophy forms an opposition to Humean skepticism. French philosophy is the third; an appendix, a paler form, is the German Enlightenment.
+  Alles dies ist Fortbildung des reflektierenden Empirismus.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 269
+    Tr: All this is the further development of reflecting empiricism.

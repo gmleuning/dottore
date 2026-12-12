@@ -1,0 +1,27 @@
+# 1128 The Edda
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › i. Pre-Christian Germanic Poetry
+G: Die Heldenlieder der älteren Edda
+Gloss: The Old Norse heroic and mythological poems of the Poetic Edda.
+HGloss: The heroic songs of the older Edda, more famous than the Celtic bard songs, beside which stand the Norse myths of the gods.
+
+N:
+  the Edda; the Poetic Edda, the Elder Edda, the Codex Regius, the Prose Edda, Snorri Sturluson, the Völsunga saga, Sigurd, Brynhild, Gudrun, Atli, the Lay of Hamdir, the heroic lays
+  eddic poetry, fornyrðislag, skaldic poetry, the saga
+
+Adj:
+  eddic, Old Norse, Icelandic, Norse, skaldic, heroic
+
+F:
+  Old Norse: Edda, Völuspá, Hávamál, kviða [lay], fornyrðislag [old-story metre]
+  Icelandic: Eddukvæði [eddic poems]
+
+# ---- Hegel ----
+Def: More famous than the Celtic bardic songs are the heroic songs of the older Edda and, beside them, the myths in which, for the first time in this circle, we meet with stories of the origin, deeds and downfall of the gods as well as human fates.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  More famous than these poems are (i) the songs of the heroes in the older Edda, (ii) the myths with which, for the first time in this sphere, we encounter, along with the narrative of the fates of human beings, all sorts of stories about the origin, deeds, and downfall of the gods.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Berühmter als diese Gedichte endlich sind einesteils die Heldenlieder der älteren Edda, anderenteils die Mythen, mit welchen wir zum erstenmal in diesem Kreise neben der Erzählung menschlicher Schicksale auch mannigfache Geschichten von der Entstehung, den Taten und dem Untergang der Götter antreffen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 404

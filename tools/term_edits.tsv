@@ -10,8 +10,8 @@ H0099	Adj	drop	polyglot		many-languaged, not different
 H0099	F	drop	differ longo intervallo		Latin, mislabelled Italian, and English verb
 H0303	N	drop	ebullioscope | circumcision | sublimination		an instrument; a rite; not a word
 H0303	Adj	drop	palmiped | crossbarred | far between		web-footed; barred across; rare, not separated
-H1202	N	drop	suicide		self-annihilation of the individual read as killing oneself
-H1202	Adj	drop	underwater		'submerged' read literally
+H1237	N	drop	suicide		self-annihilation of the individual read as killing oneself
+H1237	Adj	drop	underwater		'submerged' read literally
 H0973	Adj	drop	ordinal		ordinal numbers, not the orders of columns
 H0690	N	replace	pi ce justificative	pièce justificative	lost accent
 H0690	N	drop	hand writing		duplicate of handwriting sense, split
@@ -43,7 +43,7 @@ H0761	N	drop	router | teaser | workload | couture | vigilante | biz | hanger | s
 H0803	N	drop	banger | fresh fish		a sausage; a recruit in slang
 H0966	N	drop	bed | chair | desk | cabinet | settle | couch | sofa | console | wheelchair | cab | grill | locker | men's | furniture | toilet | cockpit | mantleshelf | teapoy | stool | cradle | pew | dresser | armchair | bookcase | chaise | confessional | repertorium | baby bed | wall unit | wash-hand stand		furniture and vehicles, not buildings
 H1064	N	drop	religious song | folk song | gospel singing | folk ballad | scat singing | musical drama | rock opera | grand opera | comic opera | rap music		music with a text: the opposite of music alone
-H1147	N	drop	skin flick | rodeo rider | corner man		not theatre
+H1182	N	drop	skin flick | rodeo rider | corner man		not theatre
 # Whole-project wrong-sense pass (December 2026): every word not found in Roget 1911 read by hand, entry by entry
 H0006	N	drop	Cluricaune | dwerger | ouphe | pigwidgeon | nixie		fairies and a water sprite, not nothing
 H0029	N	drop	jailbreak		a prison escape
@@ -478,26 +478,26 @@ H1069	Adj	drop	a catalectin		garbled
 H1071	Adj	drop	debile		
 H1071	Adv	drop	gravely		
 H1073	N	drop	polemic | e		
-H1139	N	drop	film the film		garbled
-H1142	N	drop	amourette		
-H1151	N	drop	bayadere | skirtdance | galop | galopade | strathspey | gavot | vibratiuncle | dynamitard | nonsuch | figurante		dances; a bomber
-H1157	N	drop	dinarchy | duarchy | heterarchy		rule by two
-H1157	Adj	drop	strick		
-H1160	N	drop	accubation | supination | resupination		lying postures
-H1161	N	drop	Aristides | noble liver		
-H1163	N	drop	zarabanda		a dance
-H1164	N	drop	Lyking		
-H1164	Adj	drop	sylphic		
-H1166	N	drop	electrobiology | inexpression | merfolk | smoothie | smoothy		
-H1166	V	drop	imparadise		
-H1168	N	drop	ecclesiolatry | felo de se		suicide
-H1172	Adv	drop	midships		
-H1181	Adj	drop	preglacial		
-H1185	N	drop	sabbatism | sacerdotalism		
-H1187	Adj	drop	subdititious		
-H1192	V	drop	bringword		garbled
-H1193	N	drop	babu | schnorrer | ruralist | podesta | cadi | kadi | Rhadamanthus		judges and beggars
-H1193	Adj	drop	panharmonic		
-H1200	N	drop	folkland		
-H1226	N	drop	moodishness		
-H1231	Adv	drop	honestly		
+H1174	N	drop	film the film		garbled
+H1177	N	drop	amourette		
+H1186	N	drop	bayadere | skirtdance | galop | galopade | strathspey | gavot | vibratiuncle | dynamitard | nonsuch | figurante		dances; a bomber
+H1192	N	drop	dinarchy | duarchy | heterarchy		rule by two
+H1192	Adj	drop	strick		
+H1195	N	drop	accubation | supination | resupination		lying postures
+H1196	N	drop	Aristides | noble liver		
+H1198	N	drop	zarabanda		a dance
+H1199	N	drop	Lyking		
+H1199	Adj	drop	sylphic		
+H1201	N	drop	electrobiology | inexpression | merfolk | smoothie | smoothy		
+H1201	V	drop	imparadise		
+H1203	N	drop	ecclesiolatry | felo de se		suicide
+H1207	Adv	drop	midships		
+H1216	Adj	drop	preglacial		
+H1220	N	drop	sabbatism | sacerdotalism		
+H1222	Adj	drop	subdititious		
+H1227	V	drop	bringword		garbled
+H1228	N	drop	babu | schnorrer | ruralist | podesta | cadi | kadi | Rhadamanthus		judges and beggars
+H1228	Adj	drop	panharmonic		
+H1235	N	drop	folkland		
+H1261	N	drop	moodishness		
+H1266	Adv	drop	honestly		

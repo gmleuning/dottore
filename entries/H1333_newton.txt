@@ -1,0 +1,36 @@
+# 1333 Newton
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › b. Second Division
+G: Newton
+Gloss: Isaac Newton, whose mathematics and physics spread the English way of philosophizing into all the natural sciences.
+HGloss: Newton, who raised physics to the standpoint of reflection with laws of forces, yet was a barbarian in concepts who never knew he had them.
+
+N:
+  Newton; Newtonianism, laws of forces, gravitation, mechanics, optics; the calculus
+  physics, beware of metaphysics; experimental philosophy; reflection-determinations
+
+V:
+  calculate, measure, observe, posit forces
+
+Adj:
+  Newtonian, experimental, mechanical, physical
+
+F:
+  Latin: Philosophiae naturalis principia mathematica, hypotheses non fingo
+  English: Opticks
+
+Phr:
+  physics, beware of metaphysics [Newton's motto, as Hegel gives it]
+  hypotheses non fingo [Newton]
+
+# ---- Hegel ----
+Def: Newton (1642–1727), famous for his mathematical discoveries and physical determinations, did most to spread the Lockean or English manner of philosophizing and apply it to all the physical sciences. His motto, physics beware of metaphysics, means: science, beware of thinking; yet physics can do nothing without thinking, and has its categories and laws only through it. Newton chiefly introduced the reflection-determinations of forces, raising science to the standpoint of reflection and setting up laws of forces in place of laws of phenomena. But he was so complete a barbarian in concepts that he never learned he had concepts at all, the extreme opposite of Böhme.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 231–232
+Citations:
+  Physik, hüte dich vor Metaphysik, war sein Wahlspruch
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 231
+    Tr: Physics, beware of metaphysics, was his motto.
+  Newton hat aber vorzüglich dazu beigetragen, die Reflexionsbestimmungen von Kräften in sie einzuführen; er hat die Wissenschaft auf den Standpunkt der Reflexion gehoben, statt der Gesetze der Phänomene die Gesetze der Kräfte aufgestellt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 231
+    Tr: Newton chiefly helped to introduce the reflection-determinations of forces into it; he raised science to the standpoint of reflection, setting up the laws of forces instead of the laws of phenomena.

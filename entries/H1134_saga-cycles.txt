@@ -1,0 +1,27 @@
+# 1134 Saga-Cycles
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › ii. Medieval Epic Poetry › cc. Chivalric Epic
+G: Die Sagenkreise der Ritterepopöen
+Gloss: The great story-cycles around which chivalric epics gather.
+HGloss: The larger circles of matter in which the chivalric epics move: Charlemagne and his peers, Arthur and the Round Table, Amadis.
+
+N:
+  saga-cycles; the matter of France, the matter of Britain, the matter of Rome, story-cycle, legend-cycle, romance cycle, the Carolingian cycle, the Arthurian cycle, the Amadis cycle
+  saga centre, cyclic romance, continuation, sequel
+
+Adj:
+  cyclic, legendary, chivalric, Carolingian, Arthurian
+
+F:
+  French: matière de France, matière de Bretagne, cycle
+  German: Sagenkreis
+
+# ---- Hegel ----
+Def: Rather than judge single works, Hegel names the larger circles of matter in which the most important chivalric epics move. Chivalric fantasy does not invent its heroes wholly outside reality but ties their deeds to great legendary centres, eminent historical persons and decisive struggles of the time, and so gains at least a general epic basis, which it then draws back into the fantastic.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  Nevertheless the imagination is not content to invent chivalric hero-figures and adventures altogether apart from the rest of the real world, but links their deeds to great saga-centres, outstanding historical persons, and decisive battles of the period, and in this way acquires, in the most general way at least, some basis, as is indispensable for epic.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Dennoch aber begnügt sich die Phantasie nicht damit, ganz außerhalb der sonstigen Wirklichkeit sich ritterliche Heldenfiguren und Abenteuer zu erfinden, sondern knüpft die Taten derselben an große sagenhafte Mittelpunkte, hervorragende historische Personen, durchgreifende Kämpfe der Zeit und erhält hiermit im allgemeinsten wenigstens eine Basis, wie sie für das Epos unentbehrlich ist.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 408

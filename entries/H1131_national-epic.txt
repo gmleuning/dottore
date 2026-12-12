@@ -1,0 +1,36 @@
+# 1131 National Epic
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › ii. Medieval Epic Poetry
+G: Das mittelalterliche Nationalepos (Cid, Nibelungenlied)
+Gloss: Medieval epics of a nation's own heroes, such as the Cid and the Nibelungenlied.
+HGloss: The genuinely epic medieval material of national interests and heroes: the Cid, set beside the finest of antiquity, and the Nibelungenlied, more tragic than epic.
+
+N:
+  national epic; the Cid, the Poema de mio Cid, the Cantar de mio Cid, the romances of the Cid, the Romancero, Rodrigo Díaz de Vivar, the Reconquista
+  the Nibelungenlied, Siegfried, Kriemhild, Brunhild, Hagen, Gunther, the Burgundians, Etzel, the fall of the Nibelungs
+  heroic epic, folk epic, national hero
+
+Adj:
+  national, heroic, Spanish, Castilian, German, Germanic, feudal, harsh, grim
+
+F:
+  Spanish: cantar de gesta, romancero, romance [ballad]
+  Middle High German: Nibelungenlied, mære
+  German: Heldenepos, Volksepos
+
+Phr:
+  a string of pearls [Hegel, Aesthetics, on the romances of the Cid]
+
+# ---- Hegel ----
+Def: The first element of medieval epic is the genuinely epic matter of purely national medieval interests, deeds and characters. Above all stands the Cid, in the Poema and the later romances: a string of pearls, each picture rounded yet fitting the others, chivalrous and Spanish, which moderns may set beside the finest of antiquity. The Nibelungenlied cannot be set beside the Iliad and Odyssey or even the Cid: for all its national substance its collision is more tragic-dramatic than epic, it often turns harsh and cruel, and its characters resemble rough wooden carvings beside Homer's.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  It is a string of pearls, each single picture is a rounded whole in itself, and yet each is so fitted in to the other that they are ranged together into a single whole—throughout in the sense and spirit of chivalry but at the same time of Spanish nationality
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Es ist eine Schnur von Perlen, jedes einzelne Gemälde fest in sich gerundet und doch alle so zueinander passend, daß sie sich zu einem Ganzen zusammenreihen; durchaus im Sinne und Geist des Rittertums, aber zugleich national spanisch
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 405
+  still, despite all epic breadth, the whole collision is rather tragic and dramatic than completely epic
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: so ist doch die ganze Kollision, aller epischen Breite zum Trotz, eher dramatisch-tragischer als vollständig epischer Art
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 406
