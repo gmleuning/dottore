@@ -1,0 +1,34 @@
+# 1326 Malebranche
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › a. First Division
+G: Malebranche
+Gloss: Nicolas Malebranche, the Oratorian Cartesian who taught that we see all things in God.
+HGloss: Malebranche, Spinozism in another, pious, theological form: we see all things in God.
+
+N:
+  Malebranche; occasionalism, occasional causes, vision in God; Cartesianism, the Oratory
+  the search after truth
+
+V:
+  see in God, occasion
+
+Adj:
+  Malebranchian, occasionalist, Cartesian, devout
+
+F:
+  French: De la recherche de la vérité, voir toutes choses en Dieu, causes occasionnelles
+
+Phr:
+  we see all things in God [Malebranche]
+
+# ---- Hegel ----
+Def: Malebranche (born 1638) presents a form that stands beside Spinozism and is likewise a completed development of the Cartesian philosophy: Spinozism in another, pious, theological form. Because of this form his philosophy met none of the opposition Spinoza met, and he was never accused of atheism. Its result is that we know all external things only in God: we see all things in God, who is the connection between us and them, the unity of things and of thought.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 197–203
+Citations:
+  Eine Form, die dem Spinozismus an der Seite steht und auch eine vollendete Entwicklung der Cartesianischen Philosophie ist, ist die Form, in der Malebranche diese Philosophie vorgestellt hat; es ist Spinozismus in anderer, frommer, theologischer Form.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 197
+    Tr: A form that stands beside Spinozism and is also a completed development of the Cartesian philosophy is the form in which Malebranche presented this philosophy; it is Spinozism in another, pious, theological form.
+  Das Resultat ist dann aber, daß wir alle äußerlichen Dinge nur in Gott erkennen: »Daß wir alle Dinge in Gott sehen«, - Gott selber der Zusammenhang zwischen uns und ihnen ist; er ist Einheit der Dinge und des Denkens.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 198
+    Tr: The result, however, is that we know all external things only in God: "that we see all things in God"; God himself is the connection between us and them; he is the unity of things and of thought.

@@ -1,0 +1,32 @@
+# 1357 Fichte's Original Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte
+G: Ursprüngliche Philosophie Fichtes
+Gloss: Fichte's first philosophy, the Wissenschaftslehre of 1794, which makes the I the absolute principle from which all content is to be derived.
+HGloss: Fichte's original philosophy: the absolute form, absolute negativity, grasped as the I, removing Kant's thoughtless inconsistency, but in a principle subjective from the start.
+
+N:
+  Wissenschaftslehre, doctrine of science; I = I, I and not-I, positing, check, striving
+  absolute form, being-for-self, absolute negativity; consistent Kantianism
+  Fichte's natural right, freedom of the single individual
+
+Adj:
+  Fichtean, subjective, consistent, systematic
+
+F:
+  German: Wissenschaftslehre, Ich, Nicht-Ich, Anstoß, Tathandlung
+
+# ---- Hegel ----
+Def: Fichte removed Kant's thoughtless inconsistency, through which the whole system lacked speculative unity. He seized the absolute form, which is absolute being-for-self, absolute negativity: not individuality but the concept of individuality, and with it the concept of actuality. His philosophy is the development of form in itself and chiefly a more consistent presentation of Kant's, not going beyond its basic content; he took it himself for nothing but a consistent and systematic completion of Kant, with the I as absolute principle, from which, as the immediate certainty of itself, all content of the universe was to be shown as product. But he placed this principle one-sidedly on one side: it is subjective from the start, burdened with an opposition, and its realization is a continual going on in finitude. In natural right he makes freedom the principle, but, as with Rousseau, the freedom of the single individual, so that the state becomes a prison of mutual limitation rather than the realization of freedom. His later popular writings, however edifying, do not belong to the history of philosophy.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 387–413
+Citations:
+  Diesen Mangel, die Kantische gedankenlose Inkonsequenz, durch die es dem ganzen System an spekulativer Einheit fehlt, hat Fichte aufgehoben.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 388
+    Tr: This defect, the Kantian thoughtless inconsistency by which the whole system lacks speculative unity, Fichte removed.
+  Die absolute Form ist es, die Fichte ergriffen, oder die absolute Form ist eben das absolute Fürsichsein, die absolute Negativität, nicht die Einzelheit, sondern der Begriff der Einzelheit und damit der Begriff der Wirklichkeit.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 388
+    Tr: It is the absolute form that Fichte seized; or the absolute form is just absolute being-for-self, absolute negativity, not individuality but the concept of individuality and thereby the concept of actuality.
+  Das Gefängnis, die Bande werden immer größer, statt daß der Staat als Realisierung der Freiheit gefaßt werde.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 413
+    Tr: The prison, the bonds, become ever larger, instead of the state being grasped as the realization of freedom.

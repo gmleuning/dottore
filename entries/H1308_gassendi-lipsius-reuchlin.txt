@@ -1,0 +1,34 @@
+# 1308 Gassendi, Lipsius, Reuchlin
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients
+G: Gassendi, Lipsius, Reuchlin
+Gloss: The revivers of Epicurean atomism (Gassendi), Stoicism (Lipsius) and Kabbalistic and Pythagorean lore (Reuchlin).
+HGloss: Gassendi, Lipsius and Reuchlin, who revived the Epicurean, Stoic and Kabbalistic philosophies beside church faith.
+
+N:
+  Gassendi; revived atomism, Epicureanism, molecules
+  Lipsius; neo-Stoicism, Christian Stoicism, constancy
+  Reuchlin; Christian Kabbalah, Pythagorean revival, Hebrew studies; Helmont
+  a vast literature of forgotten names
+
+V:
+  revive, reawaken
+
+Adj:
+  atomistic, Epicurean, Stoic, neo-Stoic, Kabbalistic, cabalistic
+
+F:
+  Latin: De constantia; Capnio [Reuchlin]
+  French: Pierre Gassendi
+
+# ---- Hegel ----
+Def: Later the Epicurean philosophy, atomism, was revived, especially by Gassendi against Descartes; the doctrine of molecules in physics still comes from it. The Stoic revival through Lipsius was weaker. In Reuchlin the Kabbalistic philosophy found a friend: he sought to restore the true Pythagorean philosophy, and earned merit by preventing the destruction of all Hebrew books in Germany. All these philosophies were pursued beside church faith, not in the spirit of the ancients: a great literature with a mass of names, now past, without the freshness of higher principles, and so not true philosophy.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 15
+Citations:
+  Später wurde die epikureische Philosophie (Atomistik) wiedererweckt, insbesondere von Gassendi gegen Cartesius; und aus ihr hat sich in der Physik noch immer die Lehre von den molecules erhalten.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 15
+    Tr: Later the Epicurean philosophy (atomism) was reawakened, especially by Gassendi against Descartes; and from it the doctrine of molecules has persisted in physics to this day.
+  Alle diese Philosophien wurden neben dem kirchlichen Glauben und ihm unbeschadet, nicht im Sinne der Alten, getrieben: eine große Literatur, die eine Menge Namen von Philosophen in sich faßt, aber vergangen ist, nicht die Frischheit der Eigentümlichkeit höherer Prinzipien hat, - sie ist eigentlich nicht wahrhafte Philosophie.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 15
+    Tr: All these philosophies were pursued beside church faith and without harm to it, not in the spirit of the ancients: a great literature, which contains a mass of names of philosophers but has passed away, lacking the freshness and originality of higher principles; it is not really true philosophy.

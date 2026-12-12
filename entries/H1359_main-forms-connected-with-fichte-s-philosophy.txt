@@ -1,0 +1,25 @@
+# 1359 Main Forms Connected with Fichte's Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte
+G: Hauptformen, die mit der Fichteschen Philosophie zusammenhängen
+Gloss: The Romantic and subjective outgrowths of Fichte's philosophy: Schlegel's irony, religious subjectivity, Novalis, and the philosophy of facts of consciousness.
+HGloss: The main forms connected with Fichte's philosophy: the I posited as essence, carried out in non-philosophical forms of feeling that strive beyond subjectivity but cannot get beyond it.
+
+N:
+  forms of subjectivity; Romanticism, irony, longing, the beautiful soul, religious feeling, facts of consciousness
+  Friedrich Schlegel, Novalis, Fries, Bouterwek, Krug; Eschenmayer
+
+Adj:
+  Romantic, subjective, ironic, yearning
+
+F:
+  German: Sehnsucht, schöne Seele, Tatsachen des Bewußtseins
+
+# ---- Hegel ----
+Def: The content Fichte's I gains is so spiritless, wooden and silly that one could not stop there. Yet in it the self-conscious I was posited as the essence, a name that all are and that echoes in everyone's actuality. The Fichtean standpoint of subjectivity kept its non-philosophically executed turn and found completion in forms that belong to feeling, partly as the effort to go beyond subjectivity, which they were incapable of. The immediate unity of the self-conscious I and its content, spirit intuiting its self-conscious life and knowing it immediately as the truth, expressed itself in poetic, prophetic and yearning tendencies: Schlegel's irony, religious subjectivity, Novalis's longing, and the arbitrary subjectivity of Fries, Bouterwek and Krug.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 414–420
+Citations:
+  Andererseits war aber darin das Selbstbewußtsein, Ich, als das Wesen gesetzt, nicht ein fremdes, anderes Selbstbewußtsein, sondern Ich, - eine Bezeichnung, die alle sind und in der Wirklichkeit aller widerklingt.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 415
+    Tr: On the other hand, self-consciousness, the I, was posited in it as the essence, not an alien, other self-consciousness but I, a designation that all are and that echoes in the actuality of all.
