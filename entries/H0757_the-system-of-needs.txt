@@ -63,3 +63,8 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Die Unmittelbarkeit des Daseins ist von dieser Seite her ein System notwendiger Verhältnisse zwischen scheinbar selbständigen Individuen und Mächten, in welchem jedes Einzelne in dem Dienste ihm fremder Zwecke als Mittel gebraucht wird oder des ihm Äußerlichen selbst als Mittels bedarf.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 196
+
+# ---- Secondary ----
+Secondary:
+  The problem which reveals the striking parallel between Hegel's thought and the classical English economists is the problem of work as the central mode of human activity, as the chief method by which the identity of the subject-object (to use Hegel's terminology at this time) can be achieved, as the activity which annuls the deadness of objectivity, as the driving force of the process which turns mankind into the product of its own activity.
+    — Georg Lukács, The Young Hegel (1948), tr. Rodney Livingstone (1975), p. 172

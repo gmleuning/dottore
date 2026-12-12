@@ -92,3 +92,9 @@ Citations:
     — Encyclopedia §268, Addition (tr. Miller)
     DE: Der Mangel des Gesetzes des Falls liegt sogleich darin, daß wir in dieser Bewegung den Raum erst in der ersten Potenz auf abstrakte Weise als Linie gesetzt sehen; das kommt daher, weil die Bewegung des Falls auch eine bedingte Bewegung ist, wie sie eine freie ist (s. vorh.
     — Enzyklopädie II: Die Naturphilosophie, §268 Zusatz, Werke 9, S. 80
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Gassendi lobt schon den Epikur, daß er, rein durch Vernunft geleitet, die Erfahrung anticipirt habe, wonach alle Körper, obgleich an Gewicht und Last höchst verschieden, dennoch gleich schnell sind, wenn sie von oben nach unten fallen.
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Teil II, Zweites Kapitel „Die Qualitäten des Atoms“, MEGA I/1, S. 43
+    Tr: Gassendi already praises Epicurus for having, guided purely by reason, anticipated the experience according to which all bodies, though vastly different in weight and load, are nonetheless equally fast when they fall from above to below.

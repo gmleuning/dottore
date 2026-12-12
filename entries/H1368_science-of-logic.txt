@@ -58,3 +58,9 @@ Citations:
   Die Wissenschaft der Logik aber ist das Wissen von dem Denken in seiner Wahrheit.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 162
     Tr: The science of logic, however, is the knowledge of thinking in its truth.
+
+# ---- Secondary ----
+Secondary:
+  Der Hegelschen Logik wird dafür die Rechnung präsentiert in ihrem überaus formalen Charakter. Während sie dem eigenen Begriff nach inhaltlich sein müßte, scheidet sie im Bestreben, alles zugleich zu sein, Metaphysik und Kategorienlehre, das bestimmte Seiende aus sich aus, an dem ihr Ansatz erst sich legitimieren könnte; darin gar nicht so weit weg von Kant und Fichte, die als Sprecher abstrakter Subjektivität zu verurteilen Hegel nicht müde wird.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 47
+    Tr: Hegel's Logic is presented with the bill for this in its exceedingly formal character. Though by its own concept it ought to have content, in striving to be everything at once, metaphysics and doctrine of categories, it expels from itself the determinate existent on which its approach could first legitimate itself; in this not so far from Kant and Fichte, whom Hegel never tires of condemning as spokesmen of abstract subjectivity.

@@ -69,3 +69,9 @@ Citations:
     — Encyclopedia §270, Addition (tr. Miller)
     DE: Das Ausschweifende ist aber ebenso unselbständig; das eine ist abstraktes Gehorchen, Sichrichten nach einem Anderen, das andere ist vermeinte Freiheit.
     — Enzyklopädie II: Die Naturphilosophie, §270 Zusatz, Werke 9, S. 103
+
+# ---- Secondary ----
+Secondary:
+  Der geistreiche, vielsinnige, vielsagende Gegenstand der Liebe sagt der Ruhe des Erkennens nur das kategorische Schema: "dieses äußere Objekt der Gemütsaffektion", wie etwa der Komet dem spekulativen Naturphilosophen nichts sagt als die "Negativität".
+    — Karl Marx, Die heilige Familie (1845), Kap. IV.3, „Die Liebe“
+    Tr: The spirited, many-sided, eloquent object of love tells the tranquillity of knowledge only the categorial schema “this external object of emotional affection”, just as the comet, say, tells the speculative philosopher of nature nothing but “negativity”.

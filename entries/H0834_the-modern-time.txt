@@ -74,3 +74,9 @@ Citations:
     — The Philosophy of History (tr. Sibree)
     DE: Wir sind nunmehr zur dritten Periode des germanischen Reiches gekommen und treten hiermit in die Periode des Geistes, der sich als freier weiß, indem er das Wahrhafte, Ewige, an und für sich Allgemeine will.
     — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 491
+
+# ---- Secondary ----
+Secondary:
+  Kaum war die Hegelsche Geschichtsphilosophie unabhängig davon, daß in ihr, bereits sich entfernend, der Stundenschlag einer Epoche nachhallte, in der die Verwirklichung der bürgerlichen Freiheit ein solcher Atem bewegte, daß sie über sich hinausschoß und die Perspektive einer Versöhnung des Ganzen eröffnete, in der dessen Gewalt zerginge.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 299
+    Tr: Hegel’s philosophy of history was scarcely independent of the fact that there echoed in it, already receding, the striking of the hour of an epoch in which the realization of bourgeois freedom was moved by such a breath that it overshot itself and opened the prospect of a reconciliation of the whole in which its violence would dissolve.

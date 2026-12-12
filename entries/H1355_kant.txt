@@ -96,3 +96,23 @@ Citations:
   aber indem er selbst einen intuitiven Verstand denkt, auf ihn als absolut notwendige Idee geführt wird, stellt er selbst die entgegengesetzte Erfahrung von dem Denken eines nicht diskursiven Verstandes auf und erweist, daß sein Erkenntnisvermögen erkennt, nicht nur die Erscheinung und die Trennung des Möglichen und Wirklichen in derselben, sondern die Vernunft und das Ansich.
     — Jenaer Schriften, Werke 2, S. 326
     Tr: but in that he himself thinks an intuitive understanding and is led to it as an absolutely necessary idea, he himself sets up the opposite experience, the thinking of a non-discursive understanding, and proves that his faculty of cognition knows not only appearance and the separation of the possible and the actual in it, but reason and the in-itself.
+
+# ---- Secondary ----
+Secondary:
+  Der Kantische Block, die Theorie von den Grenzen möglicher positiver Erkenntnis, leitet, auch nach Hegels Kritik, vom Form-Inhalt-Dualismus sich her. Das menschliche Bewußtsein sei, wird anthropologisch argumentiert, gleichsam zu ewiger Haft in den ihm nun einmal gegebenen Formen der Erkenntnis verurteilt.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 376
+    Tr: The Kantian block, the theory of the limits of possible positive knowledge, derives, even after Hegel's critique, from the dualism of form and content. Human consciousness, so the anthropological argument runs, is condemned as it were to lifelong imprisonment in the forms of knowledge that happen to be given to it.
+  Hegel associates the point with Kant. He sees the axis around which Kant’s thought revolves as being the idea that what distinguishes the judgments and actions of sapient creatures from those of less capable animals is that they are acts that subjects are in a distinctive sense responsible for.
+    — Robert Brandom, „Georg Hegel’s Phenomenology of Spirit“, Topoi 27 (2008), p. 161
+  Am klarsten tritt diese Problematik in der merkwürdigen, vieldeutig schillernden Bedeutung, die der für das System dennoch unentbehrliche Begriff des Dinges an sich bei Kant hat, zu Tage. Es ist vielfach versucht worden, nachzuweisen, daß das Ding an sich voneinander durchaus verschiedene Funktionen im System Kants ausfüllt. Das Gemeinsame dieser verschiedenen Funktionen ist darin auffindbar, daß jede je eine Grenze oder Schranke des abstrakten, formal-rationalistischen »menschlichen« Erkenntnisvermögens darstellt.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, II: „Die Antinomien des bürgerlichen Denkens“
+    Tr: This problem comes to light most clearly in the strange, ambiguously shimmering meaning that Kant's concept of the thing in itself, indispensable to the system all the same, carries. Many attempts have been made to show that the thing in itself fills quite different functions in Kant's system. What these functions have in common can be found in this: each represents a limit or barrier of the abstract, formal-rationalist "human" faculty of knowledge.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Der Kantische Block projiziert auf Wahrheit die Selbstverstümmelung der Vernunft, die sie sich als Initiationsritus ihrer Wissenschaftlichkeit zufügte.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 379
+    Tr: The Kantian block projects onto truth the self-mutilation of reason, which reason inflicted on itself as the initiation rite of its scientific standing.
+  Die starr dualistische Grundstruktur von Kants vernunftkritischem Modell verdoppelt die eines Produktionsverhältnisses, in dem die Waren aus den Maschinen herausfallen wie seine Phänomene aus dem cognitiven Mechanismus; wo das Material und seine eigene Bestimmtheit, gegenüber dem Profit, so gleichgültig ist wie bei Kant, der es stanzen läßt.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 377 f.
+    Tr: The rigidly dualistic basic structure of Kant's model of the critique of reason duplicates that of a relation of production in which the commodities drop out of the machines as his phenomena drop out of the cognitive mechanism; where the material and its own determinacy are as indifferent to profit as they are to Kant, who has it stamped out.

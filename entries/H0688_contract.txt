@@ -87,3 +87,9 @@ Citations:
   Dieser Erwerb geschieht nur durch den Vertrag, die gegenseitige Einwilligung zweier Personen, sich eines Eigentums zu entäußern, es dem anderen zu überlassen, und die Einwilligung, es anzunehmen.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 60
     Tr: This acquisition takes place only through contract, the mutual consent of two persons, of the one to alienate a property and leave it to the other, and of the other to accept it.
+
+# ---- Secondary ----
+Secondary:
+  Sie müssen sich daher wechselseitig als Privateigenthümer anerkennen. Dieß Rechtsverhältniß, dessen Form der Vertrag ist, ob nun legal entwickelt oder nicht, ist ein Willensverhältniß, worin sich das ökonomische Verhältniß wiederspiegelt.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 114
+    Tr: They must therefore recognize one another as private owners. This legal relation, whose form is the contract, whether legally developed or not, is a relation of wills in which the economic relation is reflected.
