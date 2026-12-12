@@ -146,9 +146,10 @@ Phr:
 Def: Time is negativity posited for itself and indifferent to the inert side-by-side of space. As the negative unity of self-externality it is an abstract ideal being which, in being, is not, and in not being, is: becoming directly intuited, in which differences immediately sublate themselves. It is the truth of space and, like space, a pure form of intuition.
 Texts:
   The Philosophy of Nature
-    §255
-    §§257–259
+    §257
+    §258
     §264
+    §§257–259
   Lectures on the History of Philosophy
     Werke 18, S. 329
   Jena Writings
@@ -156,42 +157,43 @@ Texts:
   The Philosophy of Right
     §4
   The Encyclopaedia Logic
-    §40
+    §42
 Citations:
   Negativity, thus posited for itself, is Time.
     — Encyclopedia §257 (tr. Miller)
-    DE: So für sich gesetzt, ist sie die Zeit. Zusatz.
+    DE: So für sich gesetzt, ist sie die Zeit.
     — Enzyklopädie II: Die Naturphilosophie, §257, Werke 9, S. 48
   It is that being which, inasmuch as it is, is not, and inasmuch as it is not, is: it is Becoming directly intuited
     — Encyclopedia §258 (tr. Miller)
-    DE: … das, indem es ist, nicht ist, und indem es nicht ist, ist; das angeschaute "Werden, d. i. daß die zwar schlechthin momentanen …
+    DE: … das, indem es ist, nicht ist, und indem es nicht ist, ist; das angeschaute Werden …
     — Enzyklopädie II: Die Naturphilosophie, §258, Werke 9, S. 48
-  To be and not to be is what time is-in its being, immediately not to be, and in its non-being, immediately to be-this turning over from being into non-being.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: Nicht, als ob die Zeit ist oder nicht ist, sondern die Zeit ist dies, im Sein unmittelbar nicht zu sein und im Nichtsein unmittelbar zu sein, - dies Umschlagen aus Sein in Nichtsein, dieser abstrakte Begriff, aber auf gegenständliche Weise angeschaut, insofern er für uns ist.
+  Nicht, als ob die Zeit ist oder nicht ist, sondern die Zeit ist dies, im Sein unmittelbar nicht zu sein und im Nichtsein unmittelbar zu sein, - dies Umschlagen aus Sein in Nichtsein, dieser abstrakte Begriff, aber auf gegenständliche Weise angeschaut, insofern er für uns ist.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 329
+    Tr: Not as though time is or is not; rather, time is this: in being, immediately not to be, and in non-being, immediately to be; this turning over from being into non-being, this abstract concept, but intuited in an objective way, insofar as it is for us.
   Wenn damit, daß die Zeit nichts an sich ist und daß sie in der Ewigkeit verlorengeht, die beliebte Tendenz des Erklärens nicht zufrieden ist und Jacobi dem Spinoza zumutet, daß er mit seiner Philosophie eine natürliche Erklärung des Daseins endlicher und sukzessiver Dinge habe zustande bringen wollen, so ergibt sich aus dem obigen, was eigentlich eine Erklärung der Zeit ist, nämlich eine Abstraktion, die in einer ewigen Idee gemacht wird.
     — Jenaer Schriften, Werke 2, S. 348
     Tr: If the favoured tendency of explaining is not satisfied with time being nothing in itself and lost in eternity, and if Jacobi expects of Spinoza that with his philosophy he wanted to produce a natural explanation of the existence of finite and successive things, then it follows from the above what an explanation of time really is: namely an abstraction made within an eternal idea.
   Time is continuous, too, like space, for it is the negativity abstractly relating self to self, and in this abstraction there is as yet no real difference.
-    — Encyclopedia §255, Addition (tr. Miller)
+    — Encyclopedia §258, Remark (tr. Miller)
     DE: Die Zeit ist ebenso kontinuierlich wie der Raum, denn sie ist die abstrakt sich auf sich beziehende Negativität, und in dieser Abstraktion ist noch kein reeller Unterschied.
-    — Enzyklopädie II: Die Naturphilosophie, §255 Zusatz, Werke 9, S. 49
+    — Enzyklopädie II: Die Naturphilosophie, §258 Anmerkung, Werke 9, S. 49
   Time, therefore, has no power over the Notion [Concept], nor is the Notion in time or temporal; on the contrary, it is the power over time, which is this negativity only qua externality.
-    — Encyclopedia (tr. Miller)
-  Time catches up with what is, and so what is will soon be what is not as well.-You could also say that, according to subjective idealism, man is entitled to have a high opinion of h im self.
-    — Encyclopedia §40, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §258, Remark (tr. Miller)
+    DE: … die Zeit daher nicht seine Macht, noch ist er in der Zeit und ein Zeitliches, sondern er ist vielmehr die Macht der Zeit, als welche nur diese Negativität als Äußerlichkeit ist.
+    — Enzyklopädie II: Die Naturphilosophie, §258 Anmerkung, Werke 9, S. 49
+  Time catches up with what is, and so what is will soon be what is not as well. – You could also say that, according to subjective idealism, man is entitled to have a high opinion of himself.
+    — Encyclopedia §42, Addition 3 (tr. Geraets, Suchting and Harris)
     DE: Über das Seiende kommt die Zeit, und wird dasselbe demnächst auch nicht seiend. - Man könnte auch sagen, der Mensch könne nach dem subjektiven Idealismus sich viel auf sich einbilden.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §40 Zusatz, Werke 8, S. 119
+    — Enzyklopädie I: Die Wissenschaft der Logik, §42 Zusatz 3, Werke 8, S. 119
   Time is not, as it were, a receptacle in which everything is placed as in a flowing stream, which sweeps it away and engulfs it.
-    — Encyclopedia §255, Addition (tr. Miller)
+    — Encyclopedia §258, Addition (tr. Miller)
     DE: Die Zeit ist nicht gleichsam ein Behälter, worin alles wie in einen Strom gestellt ist, der fließt und von dem es fortgerissen und hinuntergerissen wird.
-    — Enzyklopädie II: Die Naturphilosophie, §255 Zusatz, Werke 9, S. 50
+    — Enzyklopädie II: Die Naturphilosophie, §258 Zusatz, Werke 9, S. 50
   Now time is precisely the existence of this perpetual self-sublation; in time, therefore, the point has actuality.
-    — Encyclopedia §255, Addition (tr. Miller)
-    DE: Da der Raum also nur diese innere Negation seiner selbst ist, so ist das Sichaufheben seiner Momente seine Wahrheit; die Zeit ist nun eben das Dasein dieses beständigen Sichaufhebens, in der Zeit hat der Punkt also Wirklichkeit.
-    — Enzyklopädie II: Die Naturphilosophie, §255 Zusatz, Werke 9, S. 48
+    — Encyclopedia §257, Addition (tr. Miller)
+    DE: … die Zeit ist nun eben das Dasein dieses beständigen Sichaufhebens, in der Zeit hat der Punkt also Wirklichkeit.
+    — Enzyklopädie II: Die Naturphilosophie, §257 Zusatz, Werke 9, S. 48
   Time is the same principle as the I = I of pure self-consciousness, but this principle, or the simple Notion [Concept], still in its uttermost externality and abstraction-as intuited mere Becoming, pure being-within-self as sheer coming-out-of-self.
-    — Encyclopedia §255, Addition (tr. Miller)
+    — Encyclopedia §258, Remark (tr. Miller)
     DE: Die Zeit ist dasselbe Prinzip als das Ich = Ich des reinen Selbstbewußtseins; aber dasselbe oder der einfache Begriff noch in seiner gänzlichen Äußerlichkeit und Abstraktion, - als das angeschaute bloße Werden, das reine Insichsein als schlechthin ein Außersichkommen.
-    — Enzyklopädie II: Die Naturphilosophie, §255 Zusatz, Werke 9, S. 49
+    — Enzyklopädie II: Die Naturphilosophie, §258 Anmerkung, Werke 9, S. 49

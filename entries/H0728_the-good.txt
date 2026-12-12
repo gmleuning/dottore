@@ -50,7 +50,7 @@ Phr:
   long may such goodness live! [Rogers]
   the luxury of doing good [Goldsmith]
   esse quam videri bonus malebat [Lat.] [Sallust]
-  Schonheit vergeht Tugend besteht [Ger.]
+  Schönheit vergeht Tugend besteht [Ger.]
   virtue the greatest of all monarchies [Swift]
   virtus laudatur et alget [Juvenal]
   virtus vincit invidiam [Lat.]
@@ -60,7 +60,6 @@ Phr:
 Def: The good is freedom realized, the absolute final end of the world. In it welfare has validity only as universal welfare according with freedom, and right only together with welfare: welfare without right is not good, and right without welfare is not the good.
 Texts:
   The Philosophy of Right
-    §128
     §§129–131
     §140
   Lectures on the Philosophy of Religion
@@ -72,27 +71,41 @@ Texts:
 Citations:
   The good is thus freedom realized, the absolute end and aim of the world.
     — The Philosophy of Right §129 (tr. Knox, rev. Houlgate)
+    DE: … die realisierte Freiheit, der absolute Endzweck der Welt.
+    — Grundlinien der Philosophie des Rechts, §129, Werke 7, S. 243
   Welfare without right is not a good. Similarly, right without welfare is not the good; fiat justitia should not be followed by pereat mundus.
     — The Philosophy of Right §130 (tr. Knox, rev. Houlgate)
     DE: Ebenso ist das Recht nicht das Gute ohne das Wohl (fiat iustitia soll nicht pereat mundus zur Folge haben).
     — Grundlinien der Philosophie des Rechts, §130, Werke 7, S. 243
-  It is the world in its manifold I existence; but the important point is that the connection of the good with the concrete world is contained in the good, inasmuch as the good is self determining and this absolute determination lies within the good itself.
+  It is the world in its manifold existence; but the important point is that the connection of the good with the concrete world is contained in the good, inasmuch as the good is self-determining and this absolute determination lies within the good itself.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Es ist also konkretes Leben, die Welt in mannigfachem Dasein; aber das, worauf es ankommt, ist, daß im Guten, als dem Selbstbestimmen, diese absolute Bestimmung liegt, der Zusammenhang des Guten mit der konkreten Welt.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 396 (Parallelstelle)
   It is not the nous of Anaxagoras but the universal that determines itself inwardly, the universal that realizes itself and is supposed to be utterly realized, the universal that is the world's and the individual's end.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Das Gute ist das Allgemeine, es ist nicht mehr so abstrakt, es ist durch das Denken hervorgebracht; es ist nicht der νους des Anaxagoras, sondern das Allgemeine, welches sich selbst in sich selbst bestimmt, sich realisiert und realisiert werden soll, - das Gute als Zweck der Welt, des Individuums.
-    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 467–468
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 467–468 (Parallelstelle)
   The good is therefore the Idea as further determined, the unity of the concept of the will and the particular wil.l It does not belong to abstract right, but has a complete content whose import encompasses both right and welfare.
-    — The Philosophy of Right §128 (tr. Nisbet)
+    — The Philosophy of Right §129, Addition (tr. Nisbet)
     DE: Das Gute ist daher die weiter bestimmte Idee, die Einheit des Begriffs des Willens und des besonderen Willens. Es ist nicht ein abstrakt Rechtliches, sondern ein Inhaltvolles, dessen Gehalt sowohl das Recht als das Wohl ausmacht.
-    — Grundlinien der Philosophie des Rechts, §128, Werke 7, S. 243
+    — Grundlinien der Philosophie des Rechts, §129 Zusatz, Werke 7, S. 243
   The good on the contrary is the universal; in order for the will to attain to the point of willing the good, a mediation is necessary through which it has purified itself from that sort of finite willing.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Das Gute dagegen ist das Allgemeine; daß der Wille dazu komme, das Gute zu wollen, dazu ist die Vermittlung notwendig, daß er sich von solchem endlichen Willen gereinigt habe.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 271 (Parallelstelle)
   The good is for the subjective concept the objective; actuality confronts it in existence as an insuperable restriction only in so far as it still has the determination of immediate existence, not of something objective in the sense that it is being in and for itself; it is rather either the evil or the indifferent, the merely determinable, whose worth does not lie within it.
     — The Science of Logic (tr. di Giovanni)
+    DE: Das Gute ist für den subjektiven Begriff das Objektive; die Wirklichkeit in ihrem Dasein steht ihm nur insofern als die unüberwindliche Schranke gegenüber, als sie noch die Bestimmung unmittelbaren Daseins, nicht eines Objektiven nach dem Sinne des Anundfürsichseins hat; sie ist vielmehr entweder das Böse oder [das] Gleichgültige, nur Bestimmbare, welches seinen Wert nicht in sich selbst hat.
+    — Wissenschaft der Logik II, Werke 6, S. 546
   The good thus remains an ought; it exists in and for itself, but being, as the ultimate abstract immediacy, remains over against it also determined as a non-being.
     — The Science of Logic (tr. di Giovanni)
+    DE: Das Gute bleibt so ein Sollen; es ist an und für sich, aber das Sein als die letzte, abstrakte Unmittelbarkeit bleibt gegen dasselbe auch als ein Nichtsein bestimmt.
+    — Wissenschaft der Logik II, Werke 6, S. 544
   The good is effectual only through subjectivity or only through human activity, and its being something definite means more precisely that it be something actual or, in other words, that in order to become actual the good must be conjoined with the subjectivity of individuals.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-  The good is the absolutely final end; it determines reality in human life and in the external world. 1 This harmony of the good and reality is the absolute demand inherent in reason.
+    DE: Dies ist es nur durch die Subjektivität, durch die Tätigkeit des Menschen. Daß das Gute ein Bestimmtes ist, heißt näher, daß es ein Wirkliches sei, - d. h. daß es verknüpft sei mit der Subjektivität, mit den Individuen …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 473 (Parallelstelle)
+  The good is the absolutely final end; it determines reality in human life and in the external world. This harmony of the good and reality is the absolute demand inherent in reason.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Diese Identität des Guten und der Realität ist die Forderung in der Vernunft …
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 382 (Parallelstelle)

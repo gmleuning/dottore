@@ -49,10 +49,10 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › The absolute idea
   The Encyclopaedia Logic
-    §83
+    §86
     §88
-    §233
     §233 Zusatz
+    §238
   Aesthetics
     Werke 14, S. 266–267
   The Philosophy of Right
@@ -69,9 +69,9 @@ Citations:
     DE: Da sie aber die objektive, immanente Form ist, so muß das Unmittelbare des Anfangs an ihm selbst das Mangelhafte und mit dem Triebe begabt sein, sich weiterzuführen.
     — Wissenschaft der Logik II, Werke 6, S. 555
   Pure being makes the beginning, because it is pure thought as well as the undetermined, simple immediate, [and because] the first beginning cannot be anything mediated and further determined. a. gemeinter Gedanke
-    — Encyclopedia §83, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §86 (tr. Geraets, Suchting and Harris)
     DE: Das reine Sein macht den Anfang, weil es sowohl reiner Gedanke als das unbestimmte, einfache Unmittelbare ist, der erste Anfang aber nichts Vermitteltes und weiter Bestimmtes sein kann.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §83, Werke 8, S. 182–183
+    — Enzyklopädie I: Die Wissenschaft der Logik, §86, Werke 8, S. 182–183
   Consequently, that which constitutes the beginning, the beginning itself, is to be taken as something unanalyzable, taken in its simple, unfilled immediacy; and therefore as being, as complete emptiness.
     — The Science of Logic (tr. di Giovanni)
     DE: Was den Anfang macht, der Anfang selbst, ist daher als ein Nichtanalysierbares, in seiner einfachen unerfüllten Unmittelbarkeit, also als Sein, als das ganz Leere zu nehmen.
@@ -86,6 +86,8 @@ Citations:
     — Wissenschaft der Logik I, Werke 5, S. 68–69
   The beginning is always constituted by what is abstract and indeterminate in its meaning.
     — Aesthetics (tr. Knox)
+    DE: Den Anfang macht immer das seiner Bedeutung nach Abstrakte und Unbestimmte …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 411
   The beginning is not pure nothing but a nothing, rather, from which something is to proceed; also being, therefore, is already contained in the beginning.
     — The Science of Logic (tr. di Giovanni)
     DE: Es ist noch Nichts, und es soll Etwas werden. Der Anfang ist nicht das reine Nichts, sondern ein Nichts, von dem Etwas ausgehen soll; das Sein ist also auch schon im Anfang enthalten.
@@ -95,9 +97,9 @@ Citations:
     DE: So ist der Anfang der Philosophie die in allen folgenden Entwicklungen gegenwärtige und sich erhaltende Grundlage, das seinen weiteren Bestimmungen durchaus immanent Bleibende.
     — Wissenschaft der Logik I, Werke 5, S. 71
   The beginning, in the sense of immediate being, is taken from [sense-] intuition and perception: this is the beginning of the analytical method of finite cognition. And in the sense of universality, being is the beginning of the synthetic method of finite cognition.
-    — Encyclopedia §233, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §238, Remark (tr. Geraets, Suchting and Harris)
     DE: Der Anfang wird im Sinne des unmittelbaren Seins aus der Anschauung und Wahrnehmung genommen, - der Anfang der analytischen Methode des endlichen Erkennens; im Sinn der Allgemeinheit ist er der Anfang der synthetischen Methode desselben.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §233 Zusatz, Werke 8, S. 390
+    — Enzyklopädie I: Die Wissenschaft der Logik, §238 Anmerkung, Werke 8, S. 390
   It is necessary to study a system of philosophy as a whole. The principle of a philosophy contains everything in undeveloped form, but only as undeveloped, latent, as the empty formal concept, not the thing itself. Just like a miser keeps all his enjoyments in his purse as possibility, and spares himself the actuality, the toil of enjoyment itself.
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Notwendigkeit, ein System der Philosophie ganz zu studieren. Das Prinzip enthält alles eingehüllt, aber auch nur eingehüllt, latent, den leeren formalen Begriff, nicht die Sache selbst. Wie ein Geiziger im Beutel alle Genüsse als Möglichkeit behält und sich die Wirklichkeit, die Beschwerlichkeit des Genusses selbst erspart.
@@ -108,3 +110,9 @@ Secondary:
   La totalité est toujours immanente, le début annonce la fin, la fin seule permet de comprendre rétrospectivement le début.
     — Jean Hyppolite, Logique et existence (1953), p. 209
     Tr: The totality is always immanent: the beginning announces the end, and only the end makes it possible to understand the beginning retrospectively.
+  The commencement for Hegel will then be understood as the position of the same term twice.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 51
+  But it still is a beginning only if it begins a development, and thus it is determined as a beginning in reference to that development, which is to say that it is "mediated" by the latter.
+    — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 87
+  Hegel's logic does not start with the Absolute and then proceed to define it in various ways, but it starts with pure being and then shows that such being turns out to be, or turns into, the Absolute.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 57

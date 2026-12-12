@@ -54,6 +54,8 @@ Texts:
 Citations:
   The truth of being is essence. Being is the immediate.
     — The Science of Logic, The Doctrine of Essence (tr. di Giovanni)
+    DE: Die Wahrheit des Seins ist das Wesen. Das Sein ist das Unmittelbare.
+    — Wissenschaft der Logik II, Werke 6, S. 13
   But this course is the movement of being itself. That it is being’s nature to recollect itself, and that it becomes essence by virtue of this interiorizing, this has been displayed in being itself.
     — The Science of Logic, The Doctrine of Essence (tr. di Giovanni)
     DE: Aber dieser Gang ist die Bewegung des Seins selbst. Es zeigte sich an diesem, daß es durch seine Natur sich erinnert, und durch dies Insichgehen zum Wesen wird.
@@ -72,10 +74,24 @@ Secondary:
   L'essence serait comme le secret de l'apparence, mais ce secret n'est lui-même qu'une apparence.
     — Jean Hyppolite, Logique et existence (1953), p. 113
     Tr: Essence would be like the secret of shine, but this secret is itself only a shine.
-  Toute la logique de l'essence est la logique de l'apparaître, l'être est devenu tout entier apparaître
-    — Jean Hyppolite, Logique et existence (1953), p. 225
-    Tr: The whole logic of essence is the logic of appearing; being has become wholly appearing
   Note, however, that essence is not what being is from the start, but what being eventually, finally, proves to be.
     — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 366
   Nothing, in other words, is absolutely immediate (unmittelbar) in the sense that it is in no way mediated; and nothing is mediated (vermittelt) in the absolute sense that it is in no sense immediate.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 201
+  Wesen ist, was nach dem Gesetz des Unwesens selber verdeckt wird; bestreiten, daß ein Wesen sei, heißt sich auf die Seite des Scheins, der totalen Ideologie schlagen, zu der mittlerweile das Dasein wurde.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 169
+    Tr: Essence is what is concealed by the very law of the inessential; to deny that there is an essence is to side with appearance, with the total ideology that existence has meanwhile become.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Toute la logique de l'essence est la logique de l'apparaître, l'être est devenu tout entier apparaître
+    — Jean Hyppolite, Logique et existence (1953), p. 225
+    Tr: The whole logic of essence is the logic of appearing; being has become wholly appearing
+  Vermittlung ist vermittelt durchs Vermittelte.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 104
+    Tr: Mediation is mediated by what is mediated.
+  Hegel’s idiosyncratic terminology for material inferential and incompatibility relations is “mediation” and “determinate negation.” To be conceptually articulated, for him, is to stand in such relations to other such contents.
+    — Robert Brandom, „Georg Hegel’s Phenomenology of Spirit“, Topoi 27 (2008), p. 163
+  Die Kategorie der Vermittlung als methodischer Hebel zur Überwindung der bloßen Unmittelbarkeit der Empirie ist also nichts von außen (subjektiv) in die Gegenstände Hineingetragenes, ist kein Werturteil oder Sollen, das ihrem Sein gegenüberstände, sondern ist das Offenbarwerden ihrer eigentlichen, objektiven, gegenständlichen Struktur selbst.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, III
+    Tr: The category of mediation, as a methodological lever for overcoming the mere immediacy of the empirical, is therefore nothing carried into the objects from outside (subjectively), no value judgment or ought standing over against their being; it is the coming to manifestation of their own proper, objective, objectual structure itself.

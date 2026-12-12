@@ -72,7 +72,7 @@ Citations:
     Tr: The whole is equal to the parts only as their togetherness, that is, as the whole, and the parts are equal to it only as the divided, that is, as parts; or both sides are indifferent to each other, and the activity of the whole as the form has the matter as its condition.
   The relationship of the whole and its parts is untrue inasmuch as its concept and reality do not correspond to one another.
     — Encyclopedia §135, Addition (tr. Geraets, Suchting and Harris)
-    DE: Das Verhältnis des Ganzen und der Teile ist insofern unwahr, als dessen Begriff und Realität einander nidit entsprechen.
+    DE: Das Verhältnis des Ganzen und der Teile ist insofern unwahr, als dessen Begriff und Realität einander nicht entsprechen.
     — Enzyklopädie I: Die Wissenschaft der Logik, §135 Zusatz, Werke 8, S. 267
   But for that reason it is only the external, immediate relation, the relation of whole and parts in which the sides have indifferent subsistence vis-à-vis each other.
     — The Science of Logic (tr. di Giovanni)
@@ -80,5 +80,11 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 183
   The relationship of whole and parts, being relationship in its immediacy, is in any case one that easily recommends itself to the reflective understanding; hence the understanding is frequently content with it where deeper relationships are in fact involved.
     — Encyclopedia §135, Addition (tr. Geraets, Suchting and Harris)
-    DE: Ein schlechter Staat oder ein kranker Leib mögen immerhin existieren; diese Gegenstände sind aber unwahr, denn ihr Begriff und ihre Realität entsprechen einander nicht. - Das Verhältnis des Ganzen und der Teile, als das unmittelbare Verhältnis, ist überhaupt ein solches, welches dem reflektierenden Verstand sehr naheliegt und mit welchem sich derselbe um deswillen häufig auch da begnügt, wo es sich in der Tat um tiefere Verhältnisse handelt.
+    DE: Das Verhältnis des Ganzen und der Teile, als das unmittelbare Verhältnis, ist überhaupt ein solches, welches dem reflektierenden Verstand sehr naheliegt und mit welchem sich derselbe um deswillen häufig auch da begnügt, wo es sich in der Tat um tiefere Verhältnisse handelt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §135 Zusatz, Werke 8, S. 268
+
+# ---- Secondary ----
+Secondary:
+  Die Kategorie der Totalität, die allseitige, bestimmende Herrschaft des Ganzen über die Teile ist das Wesen der Methode, die Marx von Hegel übernommen und originell zur Grundlage einer ganz neuen Wissenschaft umgestaltet hat.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Rosa Luxemburg als Marxist“
+    Tr: The category of totality, the all-round, determining dominance of the whole over the parts, is the essence of the method that Marx took over from Hegel and transformed, in an original way, into the foundation of an entirely new science.

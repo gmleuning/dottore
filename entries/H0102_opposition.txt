@@ -58,6 +58,7 @@ Texts:
     ¶661
     ¶671
   The Philosophy of Nature
+    §270
   Aphorisms from the Wastebook
     Werke 2, S. 561
 Citations:
@@ -80,7 +81,7 @@ Citations:
   The opposition of positive and negative is normally taken in the sense that the former (even though its name conveys positedness) is to be supposed as objective; the latter, instead, as something subjective that only belongs to an external reflection and has nothing to do with what exists objectively in and for itself, even is for the latter nothing at all.
     — The Science of Logic (tr. di Giovanni)
     DE: Vornehmlich wird der Gegensatz vom Positiven und Negativen in dem Sinne genommen, daß jenes (ob es gleich seinem Namen nach das Poniertsein, Gesetztsein ausdrückt) ein Objektives sein soll, dieses aber ein Subjektives, welches nur einer äußeren Reflexion angehöre, das an und für sich seiende Objektive nichts angehe und ganz und gar nicht für dasselbe vorhanden sei.
-    — Wissenschaft der Logik II, Werke 6, S. 72
+    — Wissenschaft der Logik II, Werke 6, S. 71
   In opposition, the determinate reflection, difference, is brought to completion. Opposition is the unity of identity and diversity; its moments are diverse in one identity, and so they are opposites.
     — The Science of Logic, Difference › Opposition (tr. di Giovanni)
     DE: Er ist die Einheit der Identität und der Verschiedenheit; seine Momente sind in einer Identität verschiedene; so sind sie entgegengesetzte.
@@ -91,8 +92,12 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 69
   But in opposition these moments are equally determined within, indifferent to each other and mutually exclusive, self-subsisting determinations of reflection.
     — The Science of Logic (tr. di Giovanni)
+    DE: … aber sie sind ebensosehr bestimmt an ihnen selbst, gleichgültig gegeneinander und sich gegenseitig ausschließend: die selbständigen Reflexionsbestimmungen.
+    — Wissenschaft der Logik II, Werke 6, S. 64
   The opposition is the duality of the immediate otherness, and the sublating of this otherness.
-    — Encyclopedia (tr. Miller)
+    — Encyclopedia §270, Addition (tr. Miller)
+    DE: Der Gegensatz ist das Gedoppelte: das unmittelbare Anderssein und das Aufheben dieses Andersseins selbst.
+    — Enzyklopädie II: Die Naturphilosophie, §270 Zusatz, Werke 9, S. 103
   Einheit und Unterschied klingt arm und dürftig z. B. gegen die Pracht der Sonne, gegen Osten und Westen, daß jedes Ding seinen Osten und Westen in sich habe.
     — Jenaer Schriften, Werke 2, S. 561
     Tr: Unity and difference sound poor and meagre, for instance, against the splendour of the sun, against east and west, the saying that every thing has its east and west within it.
@@ -102,3 +107,15 @@ Secondary:
   La réflexion subjective et la réflexion objective se confondent alors, car la différence est devenue la différence interne ou la différence de l'essence. Elle apparaît comme l'opposition du positif et du négatif.
     — Jean Hyppolite, Logique et existence (1953), p. 153
     Tr: Subjective and objective reflection then merge, for difference has become internal difference, the difference of essence. It appears as the opposition of the positive and the negative.
+  Das Privateigentum als Privateigentum, als Reichtum, ist gezwungen, sich selbst und damit seinen Gegensatz, das Proletariat, im Bestehen zu erhalten. Es ist die positive Seite des Gegensatzes, das in sich selbst befriedigte Privateigentum. Das Proletariat ist umgekehrt als Proletariat gezwungen, sich selbst und damit seinen bedingenden Gegensatz, der es zum Proletariat macht, das Privateigentum, aufzuheben. Es ist die negative Seite des Gegensatzes, seine Unruhe in sich, das aufgelöste und sich auflösende Privateigentum.
+    — Karl Marx, Die heilige Familie (1845), Kap. IV.4
+    Tr: Private property as private property, as wealth, is compelled to maintain itself, and with it its opposite, the proletariat, in existence. It is the positive side of the opposition, private property satisfied in itself. The proletariat, conversely, is compelled as proletariat to sublate itself, and with it the opposite that conditions it and makes it the proletariat: private property. It is the negative side of the opposition, its unrest within itself, private property dissolved and dissolving itself.
+  Wirkliche Extreme können nicht mit einander vermittelt werden, eben weil sie wirkliche Extreme sind. Aber sie bedürfen auch keiner Vermittelung, denn sie sind entgegengesezten Wesens.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 97
+    Tr: Actual extremes cannot be mediated with one another, precisely because they are actual extremes. But neither do they need mediation, for they are of opposed essence.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Der Klassenkampf, auf den wir uns nur als auf das wichtigste Beispiel beziehen, ist dadurch charakterisiert, dass 1. der positive Begriff des Kapitalismus notwendig den negativen Begriff des Proletariats einschließt; 2. die im Begriff des Proletariats implizierte Realisierung der Negation auf ihre Weise, aber mit gleicher Notwendigkeit die Negation der Negation einschließt (weshalb die Revolution sowohl einen negativen als auch einen positiven Sinn besitzt).
+    — Georges Bataille, „Kritik der Grundlagen der Hegel’schen Dialektik“ (with Raymond Queneau, 1932), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: The class struggle, to which we refer only as the most important example, is characterized by this: 1. the positive concept of capitalism necessarily includes the negative concept of the proletariat; 2. the realization of negation implied in the concept of the proletariat includes, in its own way but with equal necessity, the negation of the negation (which is why the revolution has a negative as well as a positive sense).

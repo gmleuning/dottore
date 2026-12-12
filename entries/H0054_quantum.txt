@@ -53,6 +53,7 @@ Texts:
   The Encyclopaedia Logic
     §98
     §102
+    §103
     §108
   Nuremberg and Heidelberg Writings
     Werke 4, S. 16
@@ -66,9 +67,9 @@ Citations:
     DE: Dies Eins ist also das Prinzip des Quantums, aber das Eins als der Quantität.
     — Wissenschaft der Logik I, Werke 5, S. 231
   The limit is identical with the whole of the quantum itself; as multiple within itself it is extensive magnitude, but as determinacy that is simple within itself, it is intensive magnitude or degree.
-    — Encyclopedia §102, Addition (tr. Geraets, Suchting and Harris)
-    DE: Die Grenze ist mit dem Ganzen des Quantums selbst identisch; als in sieb vielfach ist sie die extensive\ aber als in sich einfache Bestimmtheit die intensive Größe oder der Grad.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 216
+    — Encyclopedia §103 (tr. Geraets, Suchting and Harris)
+    DE: Die Grenze ist mit dem Ganzen des Quantums selbst identisch; als in sich vielfach ist sie die extensive; aber als in sich einfache Bestimmtheit die intensive Größe oder der Grad.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §103, Werke 8, S. 216
   For although quantum itself is being indifferent to limit, the positive in itself and the negative in itself do also occur in it.
     — The Science of Logic (tr. di Giovanni)
     DE: Sondern obzwar das Quantum selbst das gleichgültige begrenzte Sein ist, so kommt doch an ihm auch das an sich Positive und das an sich Negative vor.
@@ -93,7 +94,9 @@ Citations:
     DE: Das Quantum ist die gleichgültige, als aufgehoben gesetzte Bestimmtheit, d. h. die Bestimmtheit als Grenze, welche ebensosehr keine ist, in ihr Anderssein sich kontinuiert, m ihm sich also identisch mit sich bleibt; so ist es im Potenzenverhältnis gesetzt, sein Anderssein, Hinausgehen über sich in ein anderes Quantum, als durch es selbst bestimmt.
     — Wissenschaft der Logik I, Werke 5, S. 382–383
   Quantum has its development and perfect determinacy in number, which contains the One within itself as its element.
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §102 (tr. Geraets, Suchting and Harris)
+    DE: Das Quantum hat seine Entwicklung und vollkommene Bestimmtheit in der Zahl, die als ihr Element das Eins … in sich enthält.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §102, Werke 8, S. 214
 
 # ---- Secondary ----
 Secondary:

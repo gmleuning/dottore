@@ -91,17 +91,15 @@ Citations:
     — Encyclopedia §58 (tr. Geraets, Suchting and Harris)
     DE: Wenn nun gleich in solcher Idee das Verstandesverhältnis von Zweck und Mittel, von Subjektivität und Objektivität aufgehoben ist, so wird nun doch wieder im Widerspruch hiermit der Zweck für eine Ursache erklärt, welche nur als Vorstellung, d. h. als ein Subjektives existiere und tätig sei, - hiermit denn auch die Zweckbestimmung nur für ein unserem Verstände angehöriges Prinzip der Beurteilung erklärt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §58, Werke 8, S. 141
-  The purposes that are ends in themselves cannot be realized unless the external means are present, and then only if the means are powerless against what is purpose.
-    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
-    DE: Die Endlichkeit ist zunächst in diesem Verhältnis der Äußerlichkeit das Mittel, das Material; der Zweck kann nicht bestehen ohne diese Mittel und wiederum nicht, ohne daß sie die ohnmächtigen sind gegen den Zweck. …
+  Die Endlichkeit ist zunächst in diesem Verhältnis der Äußerlichkeit das Mittel, das Material; der Zweck kann nicht bestehen ohne diese Mittel und wiederum nicht, ohne daß sie die ohnmächtigen sind gegen den Zweck.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 35
-  Its members are means, but at the same time it is purpose within itself, is its own end [Selbstzweck], is an organic product of its own nature; all of its members are both means and ends at the same time.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: Alle seine Glieder sind Mittel und zugleich Zweck; es ist in sich zugleich Zweck und Mittel, Selbstzweck.
+    Tr: In this relation of externality, finitude is at first the means, the material; the purpose cannot subsist without these means, nor again unless they are powerless against it.
+  Alle seine Glieder sind Mittel und zugleich Zweck; es ist in sich zugleich Zweck und Mittel, Selbstzweck.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 379
+    Tr: All its members are means and at the same time purpose; within itself it is at once purpose and means, an end in itself.
   Mittel ist eine eigene Vorstellung des Zwecks, als Tätigkeit, Beziehung der Möglichkeit auf die Wirklichkeit, - Produkt der reinen Wirklichkeit.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 177
-    Tr: The means is a representation of the end of its own, as activity, the relation of possibility to actuality: the product of pure actuality.
+    Tr: The means is a distinctive notion of purpose: as activity, the relation of possibility to actuality, the product of pure actuality.
   The means is therefore the formal middle term of a formal syllogism; it is something external to the extreme of the subjective purpose as also, therefore, to the extreme of the objective purpose; just as particularity in the formal syllogism is an indifferent medius terminus that can be replaced by others.
     — The Science of Logic (tr. di Giovanni)
     DE: Das Mittel ist daher die formale Mitte eines formalen Schlusses; es ist ein Äußerliches gegen das Extrem des subjektiven Zwecks sowie daher auch gegen das Extrem des objektiven Zwecks; wie die Besonderheit im formalen Schlüsse ein gleichgültiger medius terminus ist, an dessen Stelle auch andere treten können.
@@ -112,9 +110,21 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 450
   But the means is the external middle term of the syllogism which is the realization of purpose; in the means, therefore, the rationality in the purpose manifests itself as such by maintaining itself in this external other, and precisely through this externality.
     — The Science of Logic (tr. di Giovanni)
-    DE: Das Mittel aber ist die äußerliche Mitte des Schlusses, welcher die Ausführung des Zweckes ist; an demselben gibt sich daher die Vernünftigkeit in ihm als solche kund, in diesem äußerlichen Anderen und gerade durch diese Äußerlichkeit sich zu erhalten. Insofern ist das Mittel ein Höheres als die endlichen Zwecke der äußeren Zweckmäßigkeit; - der Pflug ist ehrenvoller, als unmittelbar die Genüsse sind, welche durch ihn bereitet werden und die Zwecke sind.
+    DE: Das Mittel aber ist die äußerliche Mitte des Schlusses, welcher die Ausführung des Zweckes ist; an demselben gibt sich daher die Vernünftigkeit in ihm als solche kund, in diesem äußerlichen Anderen und gerade durch diese Äußerlichkeit sich zu erhalten.
     — Wissenschaft der Logik II, Werke 6, S. 453
   The means is effective and potent against this latter object because its own is linked with the self determining activity, whereas for the other the immediate determinateness that it possesses is an indifferent one.
     — The Science of Logic (tr. di Giovanni)
     DE: Unmittelbar ist sie, weil die Mitte ein äußerliches Objekt an ihr hat und das andere Extrem ein ebensolches ist. Das Mittel ist wirksam und mächtig gegen letzteres, weil sein Objekt mit der selbstbestimmenden Tätigkeit verbunden, diesem aber die unmittelbare Bestimmtheit, welche es hat, eine gleichgültige ist.
     — Wissenschaft der Logik II, Werke 6, S. 451–452
+
+# ---- Secondary ----
+Secondary:
+  Das Arbeitsmittel ist ein Ding oder ein Komplex von Dingen, die der Arbeiter zwischen sich und den Arbeitsgegenstand schiebt und die ihm als Leiter seiner Thätigkeit auf diesen Gegenstand dienen. Er benutzt die mechanischen, physischen, chemischen Eigenschaften der Dinge, um sie als Machtmittel auf andre Dinge, seinem Zweck gemäß, wirken zu lassen.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 193 f.
+    Tr: The instrument of labour is a thing, or a complex of things, that the worker inserts between himself and the object of labour and that serves him as the conductor of his activity onto this object. He uses the mechanical, physical and chemical properties of things to let them act as means of power on other things, in accordance with his end.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Hegel hat die Fiktion des historischen Fürsichseins von Individualität wie die jeglicher unvermittelten Unmittelbarkeit durchschaut und das Individuum, vermöge der auf Kants Geschichtsphilosophie zurückdatierenden Theorie der List der Vernunft, als den Agenten des Allgemeinen eingestuft, als welcher es über die Jahrhunderte sich verdient machte.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 334
+    Tr: Hegel saw through the fiction of individuality's historical being-for-itself, as through that of every unmediated immediacy, and, by the theory of the cunning of reason, which goes back to Kant's philosophy of history, ranked the individual as the agent of the universal, a role in which it has served well over the centuries.

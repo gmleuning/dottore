@@ -66,24 +66,44 @@ Citations:
     — The Science of Logic, Becoming › Sublation of becoming (tr. di Giovanni)
     DE: Dies Resultat ist das Verschwundensein, aber nicht als Nichts; so wäre es nur ein Rückfall in die eine der schon aufgehobenen Bestimmungen, nicht Resultat des Nichts und des Seins. Es ist die zur ruhigen Einfachheit gewordene Einheit des Seins und Nichts.
     — Wissenschaft der Logik I, Werke 5, S. 113
-  Because it is the result, however, the true sense is precisely the sublating of this one-sidedness-the sublating of its form as the result, its being only something mediated-and hence also the sublating of this mediating itself, for it is as much immediate as it is mediated: it is a process that as such is self contained mediation [das Vermitteln in sich].
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: … daß diese Entwicklung, das Resultat, eine Einseitigkeit enthält und daher dies Vermitteln selbst wieder aufzuheben, als unmittelbar zu setzen ist; es ist ein Prozeß, der ebenso das Vermitteln in sich ist. Schelling hat wohl diese Vorstellung im allgemeinen gehabt, hat sie aber nicht auf bestimmte logische Weise durchgeführt; - bei Schelling ist es unmittelbare Wahrheit.
+  Aber zu bemerken ist, daß diese Entwicklung, das Resultat, eine Einseitigkeit enthält und daher dies Vermitteln selbst wieder aufzuheben, als unmittelbar zu setzen ist; es ist ein Prozeß, der ebenso das Vermitteln in sich ist. Schelling hat wohl diese Vorstellung im allgemeinen gehabt, hat sie aber nicht auf bestimmte logische Weise durchgeführt; - bei Schelling ist es unmittelbare Wahrheit.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 435–436
+    Tr: But it is to be noted that this development, the result, contains a one-sidedness, and that this mediating must therefore itself be sublated in turn and posited as immediate; it is a process that is equally the mediating within itself. Schelling did indeed have this idea in general, but did not carry it out in a determinate, logical way; with Schelling it is immediate truth.
   Diese Aufhebung des Natürlichen ist im Geistigen wesentlich so zu fassen, daß sie die Bewegung des Geistes ist, sich in sich zu erfassen, dem Natürlichen abzusterben, daß sie also die Abstraktion vom unmittelbaren Willen und unmittelbaren Bewußtsein ist, sein Sich-in-sich-Versenken, und aus diesem Schachte nur seine Bestimmung, sein wahres Wesen und seine absolute Allgemeinheit sich zu nehmen.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 293
     Tr: This sublation of the natural is essentially to be grasped, in the spiritual, as the movement of spirit to grasp itself within itself, to die to the natural; it is thus the abstraction from the immediate will and the immediate consciousness, spirit's sinking itself into itself, and taking its determination, its true essence and its absolute universality only from this shaft.
-  This sublation is not merely empty negation but rather the negative ofthe two from which I have started.
+  This sublation is not merely empty negation but rather the negative of the two from which I have started.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Die Aufhebung ist nicht nur die leere Negation, sondern das Negative derer, von denen ich ausgegangen bin.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 108
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 108 (Parallelstelle)
   Diese Aufhebung hat im freien Geiste eine andere Form als im Bewußtsein.
     — Enzyklopädie III: Die Philosophie des Geistes, §441 Zusatz, Werke 10, S. 233
     Tr: In free spirit this sublation has a different form than in consciousness.
 
 # ---- Secondary ----
 Secondary:
-  As this passage on Hegel’s most “dialectical” term suggests, his dialectic, even in the Logic, is not meant to flout the law of contradiction; it is not even intended to be counterintuitive.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 192
   he may be said to visualize how something is picked up in order that it may no longer be there just the way it was, although, of course, it is not cancelled altogether but lifted up to be kept on a different level.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 159
+  Die Negation der Negation macht diese nicht rückgängig, sondern erweist, daß sie nicht negativ genug war; sonst bleibt Dialektik zwar, wodurch sie bei Hegel sich integrierte, aber um den Preis ihrer Depotenzierung, am Ende indifferent gegen das zu Beginn Gesetzte. Das Negierte ist negativ, bis es verging.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 160
+    Tr: The negation of the negation does not undo the negation; it shows that the negation was not negative enough. Otherwise dialectic does remain the means by which, in Hegel, it made itself whole, but at the price of losing its force, indifferent in the end to what was posited at the start. What is negated is negative until it has passed away.
+  That Hegel does not make a clear break and does not arrive at conceiving the incompatibility of the two types of sublation again demonstrates his repeated intention to reconcile the two: the articulation of the one and the two under the law of the one.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 55
+  The efficacy of the dialectical logic assumes that the Aufhebung must be itself susceptible to a dual suppression–preservation; it must be itself susceptible to transformation. The Aufhebung evolves, as a term, within the same process which it regulates and measures.
+    — Catherine Malabou, The Future of Hegel (1996), tr. Lisabeth During (2005), p. 145
+  Eine eigenthümliche Rolle spielt daher das Aufheben, worin die Verneinung und die Aufbewahrung, die Bejahung verknüpft sind.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 412
+    Tr: A peculiar role is therefore played by sublation, in which negation and preservation, affirmation, are joined.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  As this passage on Hegel’s most “dialectical” term suggests, his dialectic, even in the Logic, is not meant to flout the law of contradiction; it is not even intended to be counterintuitive.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 192
+  Die Unzulänglichkeit dieses Teils ist umso bedauernswerter, als ohne die »Negation der Negation« die Dialektik ihren praktischen Wert für das soziale Terrain verliert.
+    — Georges Bataille, „Kritik der Grundlagen der Hegel’schen Dialektik“ (with Raymond Queneau, 1932), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: The inadequacy of this part is all the more regrettable since, without the 'negation of the negation', dialectics loses its practical value for the social terrain.
+  The transition from becoming to determinate being provides the first fully developed example of sublation (Aufhebung) in the Logic.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 152
+  Aber indem Hegel die Negation der Negation – der positiven Beziehung nach, die in ihr liegt, als das wahrhaft und einzig Positive – der negativen Beziehung nach, die in ihr liegt, als den einzig wahren Akt und Selbstbethätigungsakt alles Seins – aufgefaßt hat, hat er nur den abstrakten, logischen, spekulativen Ausdruck für die Bewegung der Geschichte gefunden.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 401
+    Tr: But in grasping the negation of the negation, by the positive relation it contains, as the true and only positive, and by the negative relation it contains, as the only true act and self-activating act of all being, Hegel has found only the abstract, logical, speculative expression for the movement of history.

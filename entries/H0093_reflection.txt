@@ -58,21 +58,23 @@ Citations:
   In essence, therefore, the becoming, the reflective movement of essence, is the movement from nothing to nothing and thereby back to itself.
     — The Science of Logic, Shine › Reflection (tr. di Giovanni)
     DE: Das Werden im Wesen, seine reflektierende Bewegung, ist daher die Bewegung von Nichts zu Nichts und dadurch zu sich selbst zurück.
-    — Wissenschaft der Logik II, Werke 6, S. 25
+    — Wissenschaft der Logik II, Werke 6, S. 24
   It is, first, positing reflection. Second, it takes as its starting point the presupposed immediate, and then it is external reflection. Third, it sublates however this presupposition, and because in the sublating of the presupposition it presupposes at the same time, it is determining reflection.
     — The Science of Logic, Shine › Reflection (tr. di Giovanni)
-    DE: Sie.ist erstlich setzende Reflexion; sie macht zweitens den Anfang von dem vorausgesetzten Unmittelbaren und ist so äußerliche Reflexion.
-    — Wissenschaft der Logik II, Werke 6, S. 26
+    DE: Sie ist erstlich setzende Reflexion; sie macht zweitens den Anfang von dem vorausgesetzten Unmittelbaren und ist so äußerliche Reflexion. Drittens aber hebt sie diese Voraussetzung auf, und indem sie in dem Aufheben der Voraussetzung zugleich voraussetzend ist, ist sie bestimmende Reflexion.
+    — Wissenschaft der Logik II, Werke 6, S. 25
   The term "reflection" is primarily used of light, when, propagated rectilinearly, it strikes a mirrored surface and is thrown back by it.
     — Encyclopedia §112, Addition (tr. Geraets, Suchting and Harris)
     DE: Der Ausdruck Reflexion wird zunächst vom Lichte gebraucht, insofern dasselbe in seinem geradlinigen Fortgange auf eine spiegelnde Fläche trifft und von dieser zurückgeworfen wird.
     — Enzyklopädie I: Die Wissenschaft der Logik, §112 Zusatz, Werke 8, S. 232
   Reflection is initially the transcending of the isolated determinacy and a relating of it, whereby it is posited in relationship but is nevertheless maintained in its isolated validity.
     — Encyclopedia §81 (tr. Geraets, Suchting and Harris)
-    DE: Die Reflexion ist zunächst das Hinausgehen über die isolierte Bestimmtheit und ein Beziehen derselben, wodurch diese in Verhältnis gesetzt, übrigens in ihrem isolierten Gelten erhalten wird. Die Dialektik dagegen ist dies immanente Hinausgehen, worin die Einseitigkeit und Beschränktheit der Verstandesbestimmungen sich als das, was sie ist, nämlich als ihre Negation darstellt.
+    DE: Die Reflexion ist zunächst das Hinausgehen über die isolierte Bestimmtheit und ein Beziehen derselben, wodurch diese in Verhältnis gesetzt, übrigens in ihrem isolierten Gelten erhalten wird.
     — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 172
   Reflection is what makes truth into the result, but it is likewise what sublates the opposition between the result and its coming-to-be.
     — The Phenomenology of Spirit ¶21 (tr. Pinkard)
+    DE: Sie ist es, die das Wahre zum Resultate macht, aber diesen Gegensatz gegen sein Werden ebenso aufhebt …
+    — Phänomenologie des Geistes, Werke 3, S. 25
   What external reflection determines and posits in the immediate are determinations which to that extent are external to it. – In the sphere of being, external reflection was the infinite; the finite stands as the first, as the real from which the beginning is made as from a foundation that abides, whereas the infinite is the reflection into itself standing over against it.
     — The Science of Logic (tr. di Giovanni)
     DE: Was die äußerliche Reflexion an dem Unmittelbaren bestimmt und setzt, sind insofern demselben äußerliche Bestimmungen. - Sie war das Unendliche in der Sphäre des Seins; das Endliche gilt als das Erste, als das Reale; von ihm wird als dem zugrunde Liegenden und zugrunde Liegenbleibenden angefangen, und das Unendliche ist die gegenüberstehende Reflexion-in-sich.
@@ -80,13 +82,19 @@ Citations:
   Implicitly existent reflection is self-reference without negation, abstract self-identity and therefore positedness itself. – The merely diverse thus passes over through the positedness into negative reflection.
     — The Science of Logic (tr. di Giovanni)
     DE: Die an sich seiende Reflexion ist die Beziehung auf sich ohne Negation, die abstrakte Identität mit sich, damit eben das Gesetztsein selbst. - Das bloß Verschiedene geht also durch das Gesetztsein über in die negative Reflexion.
-    — Wissenschaft der Logik II, Werke 6, S. 53
+    — Wissenschaft der Logik II, Werke 6, S. 52
 
 # ---- Secondary ----
 Secondary:
   Le passage de cette réflexion subjective à la réflexion objective, comme de la réflexion externe à la réflexion interne, est la découverte de l'hégélianisme. C'est l'être lui-même qui se critique dans ses propres déterminations, dans ses propres positions de soi.
     — Jean Hyppolite, Logique et existence (1953), p. 112
     Tr: The passage from this subjective reflection to objective reflection, as from external to internal reflection, is the discovery of Hegelianism. It is being itself that criticizes itself in its own determinations, in its own positings of itself.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
   elle saisit le contenu lui-même comme réflexion; c'est l'être qui se connaît par l'homme, et non l'homme qui réfléchit sur l'être.
     — Jean Hyppolite, Logique et existence (1953), p. 106
     Tr: it grasps the content itself as reflection; it is being that knows itself through man, and not man who reflects on being.
+  Hegels Lehre, das Objekt reflektiere sich in sich selbst, überdauert ihre idealistische Version, weil einer veränderten Dialektik das Subjekt, seiner Souveränität entkleidet, virtuell erst recht zur Reflexionsform der Objektivität wird.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 50
+    Tr: Hegel's doctrine that the object reflects itself into itself outlasts its idealist version, because for a changed dialectic the subject, stripped of its sovereignty, becomes all the more the form in which objectivity is reflected.

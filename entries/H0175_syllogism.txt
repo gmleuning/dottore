@@ -47,7 +47,7 @@ Texts:
   The Science of Logic
     The Doctrine of the Concept › The syllogism
   The Encyclopaedia Logic
-    §180
+    §181
     §182
     §184
     §192
@@ -61,15 +61,15 @@ Citations:
   The syllogism is the result of the restoration of the concept in the judgment, and consequently the unity and the truth of the two.
     — The Science of Logic, The syllogism (tr. di Giovanni)
     DE: Der Schluß hat sich als die "Wiederherstellung des Begriffes im Urteile und somit als die Einheit und Wahrheit beider ergeben.
-    — Wissenschaft der Logik II, Werke 6, S. 351
+    — Wissenschaft der Logik II, Werke 6, S. 352
   Therefore, it is not just that the syllogism is rational but that everything rational is a syllogism.
     — The Science of Logic, The syllogism (tr. di Giovanni)
-    DE: Der Sdiluß ist daher nicht nur vernünftig, sondern alles Vernünftige ist ein Schluß.
-    — Wissenschaft der Logik II, Werke 6, S. 351
+    DE: Der Schluß ist daher nicht nur vernünftig, sondern alles Vernünftige ist ein Schluß.
+    — Wissenschaft der Logik II, Werke 6, S. 352
   Like the Concept and the judgment, the syllogism also is usually considered only as a form of our subjective thinking, and it is said therefore that the syllogism is the grounding of the judgment.
-    — Encyclopedia §180, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §181, Addition (tr. Geraets, Suchting and Harris)
     DE: Wie der Begriff und das Urteil, so pflegt auch der Schluß bloß als eine Form unseres subjektiven Denkens betrachtet zu werden, und es heißt demgemäß, der Schluß sei die Begründung des Urteils.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §180, Werke 8, S. 332
+    — Enzyklopädie I: Die Wissenschaft der Logik, §181 Zusatz, Werke 8, S. 332
   According to the determined form, the two extremes of the Syllogism are the Individual and the Universal, and the Particular, since in it these two determinations are united, is their middle term.
     — The Philosophical Propaedeutic (tr. Miller)
     DE: Die beiden Extreme des Schlusses, als welcher das Erkennen dessen, was ist, dargestellt wird, das Ding-an-sich und die reine Einheit des Selbstbewußtseins, sind somit abstrakte Allgemeinheiten; und so fixiert, sind sie durchaus ein Ungeistiges.
@@ -77,7 +77,7 @@ Citations:
   In the syllogism, the determinations of the concept are like the extremes of the judgment, and at the same time their determinate unity is posited.
     — The Science of Logic (tr. di Giovanni)
     DE: Im Schlüsse sind die Begriffsbestimmungen wie die Extreme des Urteils, zugleich ist die bestimmte Einheit derselben gesetzt.
-    — Wissenschaft der Logik II, Werke 6, S. 351
+    — Wissenschaft der Logik II, Werke 6, S. 352
   Im Schluß ist die ganze Vernünftigkeit, Idee enthalten, wenigstens äußerlich.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 90
     Tr: The syllogism contains the whole of rationality, the idea, at least externally.
@@ -91,7 +91,7 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 353
   The syllogism has been taken according to the distinctions which it contains, and the universal result of its course is that the self-sublation of these distinctions and of the self-externality of the Concept is produced in it.
     — Encyclopedia §192 (tr. Geraets, Suchting and Harris)
-    DE: Der Schluß ist nach den Unterschieden, die er enthält, genommen worden, und das allgemeine Resultat des Verlaufs derselben ist, daß sich darin das Sichaufheben dieser Unterschiede und des Außersichseins des Begriffs ergibt. Und zwar hat sich 1. jedes der Momente selbst als die Totalität der Momente, somit als ganzer Schluß erwiesen, sie sind so an sich identisch; und 2. die Negation ihrer Unterschiede und deren Vermittlung macht das Fürsichsein aus; so daß ein und dasselbe Allgemeine es ist, welches in diesen Formen ist und als deren Identität es hiermit auch gesetzt ist.
+    DE: Der Schluß ist nach den Unterschieden, die er enthält, genommen worden, und das allgemeine Resultat des Verlaufs derselben ist, daß sich darin das Sichaufheben dieser Unterschiede und des Außersichseins des Begriffs ergibt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §192, Werke 8, S. 344
   To this extent, therefore, the categorical syllogism is no longer subjective; in that connection of identity, objectivity begins; the middle term is the identity, full of content, of its extremes, and these are contained in it in their self-subsistence, for their self-subsistence is the said substantial universality which is the genus.
     — The Science of Logic (tr. di Giovanni)
@@ -103,3 +103,12 @@ Secondary:
   C'est seulement le raisonnement, la médiation, qui développe le caractère dialectique de ce est, en montrant à la fois l'opposition des termes, leur contradiction, et leur identité.
     — Jean Hyppolite, Logique et existence (1953), p. 130
     Tr: Only the syllogism, mediation, develops the dialectical character of this "is", by showing at once the opposition of the terms, their contradiction and their identity.
+  Produktion, Distribution, Austausch, Konsumtion bilden so einen regelrechten Schluß; Produktion die Allgemeinheit, Distribution und Austausch die Besonderheit, Konsumtion die Einzelnheit, worin sich das Ganze zusammenschließt. Dies ist allerdings ein Zusammenhang, aber ein flacher.
+    — Karl Marx, Grundrisse, Einleitung (1857), MEW 42, S. 25
+    Tr: Production, distribution, exchange and consumption thus form a regular syllogism: production the universality, distribution and exchange the particularity, consumption the singularity in which the whole closes itself together. This is indeed a connection, but a shallow one.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Es ist merkwürdig, daß Hegel, der diese Absurdität der Vermittlung auf ihren abstrakt logischen, daher unverfälschten, untransigirbaren Ausdruck reducirt, sie zugleich als spekulatives Mysterium der Logik, als das vernünftige Verhältniß, als den Vernunftschluß bezeichnet.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 97
+    Tr: It is remarkable that Hegel, who reduces this absurdity of mediation to its abstract logical, and therefore unfalsified, uncompromising expression, at the same time calls it the speculative mystery of logic, the rational relation, the syllogism of reason.

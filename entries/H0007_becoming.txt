@@ -85,10 +85,9 @@ Citations:
     — Encyclopedia §89 (tr. Geraets, Suchting and Harris)
     DE: Das Sein im Werden als eins mit dem Nichts, so das Nichts [als] eins mit dem Sein sind nur Verschwindende; das Werden fällt durch seinen Widerspruch in sich in die Einheit, in der beide aufgehoben sind, zusammen; sein Resultat ist somit das Dasein.
     — Enzyklopädie I: Die Wissenschaft der Logik, §89, Werke 8, S. 193
-  In our reflection, what becomes is not and yet it also is; there is both being and non being in it. 'Becoming' is defined in this simple way, and yet it is a unity of immensely distinct terms too, namely, of being and non-being and becoming-all together-a unity in which being and non-being are posited as utterly identical.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: Reflektieren wir darauf, so ist nicht, was wird, und doch ist es auch; es ist Sein und Nichtsein darin. Und Werden ist doch diese einfache Vorstellung, eine Einheit von Unterschieden, die so ungeheuer unterschieden sind wie Sein und Nichts; es ist die Identität von Sein und Nichts.
+  Reflektieren wir darauf, so ist nicht, was wird, und doch ist es auch; es ist Sein und Nichtsein darin. Und Werden ist doch diese einfache Vorstellung, eine Einheit von Unterschieden, die so ungeheuer unterschieden sind wie Sein und Nichts; es ist die Identität von Sein und Nichts.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 464
+    Tr: If we reflect on it, what becomes is not, and yet it also is; there is being and non-being in it. And yet becoming is this simple representation, a unity of differences as immensely different as being and nothing; it is the identity of being and nothing.
   Becoming thus contains being and nothing as two such unities, each of which is itself unity of being and nothing; the one is being as immediate and as reference to nothing; the other is nothing as immediate and as reference to being; in these unities the determinations are of unequal value.
     — The Science of Logic (tr. di Giovanni)
     DE: Das Werden enthält also Sein und Nichts als zwei solche Einheiten, deren jede selbst Einheit des Seins und Nichts ist; die eine das Sein als unmittelbar und als Beziehung auf das Nichts; die andere das Nichts als unmittelbar und als Beziehung auf das Sein: die Bestimmungen sind in ungleichem Werte in diesen Einheiten.
@@ -97,19 +96,40 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Dieses hat zunächst das abstrakte Sein und Nichts zu seinen Bestimmungen; als Veränderung Daseiende, Etwas und Anderes; nun als Unendliches, Endliches und Unendliches, selbst als Werdende.
     — Wissenschaft der Logik I, Werke 5, S. 164
-  Becoming is a simple representation relating itself to itself, something wholly immediate, although it contains within itself the two determinations, being and non being.
+  Becoming is a simple representation relating itself to itself, something wholly immediate, although it contains within itself the two determinations, being and non-being.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Werden ist eine Bestimmung, sich auf sich beziehend, etwas Unmittelbares, eine ganz einfache Vorstellung, enthält aber die beiden Bestimmungen: Sein und Nichtsein.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 159 (Parallelstelle)
   Becoming is the first concrete thought and hence the first concept, whereas being and nothing, in contrast, are empty abstractions.
     — Encyclopedia §88, Addition (tr. Geraets, Suchting and Harris)
     DE: Das Werden ist der erste konkrete Gedanke und damit der erste Begriff, wohingegen Sein und Nichts leere Abstraktionen sind.
     — Enzyklopädie I: Die Wissenschaft der Logik, §88 Zusatz, Werke 8, S. 192
   Becoming is only the transposition of being into nothing and of nothing into being, where each is negated.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Das Werden ist nur das Umschlagen von Sein in Nichts und von Nichts in Sein, wo jedes negiert ist …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 357 (Parallelstelle)
   Becoming is simply the positedness of what being is in its truth.
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §88, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Werden ist nur das Gesetztsein dessen, was das Sein seiner Wahrheit nach ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §88 Zusatz, Werke 8, S. 192
 
 # ---- Secondary ----
 Secondary:
   On peut dire encore que c'est l'être qui se divise en être et néant, et se montre alors comme devenir. La logique hégélienne ne part pas de deux termes étrangers qu'elle combinerait, mais de la médiation.
     — Jean Hyppolite, Logique et existence (1953), p. 223
     Tr: One can also say that it is being that divides itself into being and nothing, and so shows itself as becoming. Hegel's logic does not start from two foreign terms that it would combine, but from mediation.
+  Instead he says that "what the truth is, is neither Being nor Nothing, but on the contrary, that Being does not now pass over into Nothing nor Nothing into Being, but rather has already passed over"—a transition, accordingly, which has always taken place already. Being and Nothing exist solely as passing over or transition itself, as Becoming.
+    — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 89
+  The unity of being and nothing in becoming is best described as a dialectical, rather than a speculative unity, since it consists in the vanishing of each into the other, not in their coexistence.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 79
+  In ihrer rationellen Gestalt ist sie dem Bürgerthum und seinen doktrinären Wortführern ein Aergerniß und ein Greuel, weil sie in dem positiven Verständniß des Bestehenden zugleich auch das Verständniß seiner Negation, seines nothwendigen Untergangs einschließt, jede gewordne Form im Flusse der Bewegung, also auch nach ihrer vergänglichen Seite auffaßt, sich durch nichts imponiren läßt, ihrem Wesen nach kritisch und revolutionär ist.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), Nachwort, MEGA II/6, S. 709
+    Tr: In its rational shape it is a scandal and an abomination to the bourgeoisie and its doctrinaire spokesmen, because in its positive understanding of what exists it includes at the same time the understanding of its negation, of its necessary going-under; because it grasps every form that has come to be in the flow of movement, and so by its transient side as well; because it lets nothing impose on it and is in its essence critical and revolutionary.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Daraus wächst der Behauptung ihrer Identität jene Unruhe zu, die Hegel Werden nennt: sie erzittert in sich.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 158
+    Tr: From this the assertion of their identity takes on the unrest that Hegel calls becoming: it trembles within itself.
+  Becoming, for Hegel, will then be interpreted as the marking of this difference between being and nothing. Yet at the same time, it will be nothing without the concrete existence of their identity.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 52

@@ -42,8 +42,9 @@ Texts:
     The Doctrine of the Concept › Judgment
   The Encyclopaedia Logic
     §166
+    §167
     §172
-    §180
+    §181
   The Phenomenology of Spirit
     ¶61
     ¶536
@@ -62,9 +63,9 @@ Citations:
     DE: Das Urteilen ist insofern eine andere Funktion als das Begreifen oder vielmehr die andere Funktion des Begriffes, als es das Bestimmen des Begriffes durch sich selbst ist …
     — Wissenschaft der Logik II, Werke 6, S. 301–302
   The syllogism is the unity of the Concept and the judgment; it is the Concept as the simple identity into which the form-distinctions of the judgment have returned, and it is judgment, insofar as it is posited at the same time in reality, i. e., in the distinction of its determinations.
-    — Encyclopedia §180 (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §181 (tr. Geraets, Suchting and Harris)
     DE: Der Schluß ist die Einheit des Begriffes und des Urteils; - er ist der Begriff als die einfache Identität, in welche die Formunterschiede des Urteils zurückgegangen sind, und Urteil, insofern er zugleich in Realität, nämlich in dem Unterschiede seiner Bestimmungen gesetzt ist.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §180, Werke 8, S. 331
+    — Enzyklopädie I: Die Wissenschaft der Logik, §181, Werke 8, S. 331
   The nature of judgment, or of the proposition per se, which includes the difference between subject and predicate within itself, is destroyed by the speculative judgment, and the identical proposition, which the former comes to be, contains the counter-stroke to those relations. – This conflict between the form of a proposition per se and the unity of the concept which destroys that form is similar to what occurs in the rhythm between meter and accent.
     — The Phenomenology of Spirit ¶61 (tr. Pinkard)
     DE: Formell kann das Gesagte so ausgedrückt werden, daß die Natur des Urteils oder Satzes überhaupt, die den Unterschied des Subjekts und Prädikats in sich schließt, durch den spekulativen Satz zerstört wird und der identische Satz, zu dem der erstere wird, den Gegenstoß zu jenem Verhältnisse enthält. - Dieser Konflikt der Form eines Satzes überhaupt und der sie zerstörenden Einheit des Begriffs ist dem ähnlich, der im Rhythmus zwischen dem Metrum und dem Akzente stattfindet.
@@ -79,15 +80,19 @@ Citations:
   In judgment the first, as subject, conveys the reflective semblance of an independent subsistence, whereas it is in fact sublated in the predicate as in its other; this negation is indeed contained in the content of the above propositions, but their positive form contradicts the content; consequently, what is contained in them is not posited – whereas this was precisely the intent behind the use of a proposition.
     — The Science of Logic (tr. di Giovanni)
     DE: Im Urteile hat das Erste als Subjekt den Schein eines selbständigen Bestehens, da es vielmehr in seinem Prädikate als seinem Anderen aufgehoben ist; diese Negation ist in dem Inhalte jener Sätze wohl enthalten, aber ihre positive Form widerspricht demselben; es wird somit das nicht gesetzt, was darin enthalten ist, — was gerade die Absicht, einen Satz zu gebrauchen, wäre.
-    — Wissenschaft der Logik II, Werke 6, S. 561
+    — Wissenschaft der Logik II, Werke 6, S. 562
   The judgment is usually taken in a subjective sense, as an operation and a form, which occurs only in thinking that is conscious of itself.
-    — Encyclopedia §166, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §167 (tr. Geraets, Suchting and Harris)
     DE: Das Urteil wird gewöhnlich in subjektivem Sinn genommen, als eine Operation und Form, die bloß im selbstbewußten Denken vorkomme.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §166 Zusatz, Werke 8, S. 318
+    — Enzyklopädie I: Die Wissenschaft der Logik, §167, Werke 8, S. 318
   Judgment is this positing of the determinate concepts through the concept itself.
     — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil ist dies Setzen der bestimmten Begriffe durch den Begriff selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 301
   The judgment is usually considered to be a combination of concepts, and indeed of concepts of diverse sorts.
-    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §166, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Urteil pflegt als eine Verbindung von Begriffen, und zwar von verschiedenartigen Begriffen betrachtet zu werden.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §166 Zusatz, Werke 8, S. 317
   Vereinigung und Sein sind gleichbedeutend; in jedem Satz drückt das Bindewort »ist« die Vereinigung des Subjekts und Prädikats aus - ein Sein; Sein kann nur geglaubt werden; Glauben setzt ein Sein voraus
     — Frühe Schriften, Werke 1, S. 251
     Tr: Union and being mean the same; in every proposition the copula "is" expresses the union of subject and predicate, a being; being can only be believed; believing presupposes a being.

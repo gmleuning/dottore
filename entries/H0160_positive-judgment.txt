@@ -60,7 +60,7 @@ Citations:
     — The Science of Logic, The judgment of existence › The positive judgment (tr. di Giovanni)
     DE: Von der Beziehung, welche noch keine Vermittlung oder Negation enthält, wird dies Urteil das Positive genannt.
     — Wissenschaft der Logik II, Werke 6, S. 312
-  Insofern nur die Bestimmtheit des Prädikats ahne die Allgemeinheit negiert wird, so bleibt die allgemeine Sphäre, die das Prädikat enthält, und es ist noch eine positive Beziehung auf diese vorhanden; das Urteil ist das negative Urteil des Inhalts.
+  Insofern nur die Bestimmtheit des Prädikats ohne die Allgemeinheit negiert wird, so bleibt die allgemeine Sphäre, die das Prädikat enthält, und es ist noch eine positive Beziehung auf diese vorhanden; das Urteil ist das negative Urteil des Inhalts.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 107
     Tr: Insofar as only the determinacy of the predicate is negated, without the universality, the universal sphere that contains the predicate remains, and a positive relation to it is still present; the judgment is the negative judgment of content.
   The positive judgment has in fact no truth through its form as positive judgment; whoever calls truth the correctness of an intuition or a perception, the agreement of representation with the subject matter, has for a minimum no expression left for that which is the subject matter and the aim of philosophy.
@@ -69,3 +69,5 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 318
   The positive judgment is the connection of the singular and the universal which are such immediately and each, therefore, is not at the same time what the other is.
     — The Science of Logic (tr. di Giovanni)
+    DE: Das positive Urteil ist die Beziehung des unmittelbar Einzelnen und Allgemeinen, also solcher, deren das eine zugleich nicht ist, was das andere …
+    — Wissenschaft der Logik II, Werke 6, S. 319

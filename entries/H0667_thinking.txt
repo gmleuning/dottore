@@ -114,7 +114,7 @@ Texts:
   The Encyclopaedia Logic
     §28 Zusatz
   Aphorisms from the Wastebook
-    Werke 2, S. 556
+    Werke 2, S. 556–557
 Citations:
   It knows that what is thought, is; and that what is, only is in so far as it is a thought
     — Encyclopedia §465 (tr. Wallace and Miller, rev. Inwood)
@@ -127,17 +127,15 @@ Citations:
   It is connected with philosophical thinking in that, as thinking, thought thinks the universal object, that it makes what is universal its object, or determines what is objective to it as what is universal.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
     DE: Das philosophische Denken hat sogleich diesen Zusammenhang, daß der Gedanke als Denken einen allgemeinen Gegenstand vor sich hat, daß er das Allgemeine zu seinem Gegenstande macht oder das Gegenständliche sich als das Allgemeine bestimmt.
-    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 117
-  But thinking is also in him; the human being is himself thinking, he exists as thinking, thought is his concrete existence and actuality; and, further, since thinking is in his existence and his existence is in his thinking, thinking is concrete, must be taken as having content and fill ing; it is rational thought and as such the determination of the human being.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 117 (Parallelstelle)
+  But thinking is also in him; the human being is himself thinking, he exists as thinking, thought is his concrete existence and actuality; and, further, since thinking is in his existence and his existence is in his thinking, thinking is concrete, must be taken as having content and filling; it is rational thought and as such the determination of the human being.
     — The Science of Logic (tr. di Giovanni)
     DE: Aber das Denken ist auch an ihm; der Mensch selbst ist Denken, er ist da als denkend, es ist seine Existenz und Wirklichkeit; und ferner, indem es in seinem Dasein und sein Dasein im Denken ist, ist es konkret, ist mit Inhalt und Erfüllung zu nehmen, es ist denkende Vernunft, und so ist es Bestimmung des Menschen.
     — Wissenschaft der Logik I, Werke 5, S. 132–133
-  This thinking, then, is what is inwardly self-determining, what sustains specificity within itself and gives itself a content, and one that is brought to the place of honor because it is a content of thinking.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
   The thinking that is merely the in-itself [Ansich] of the idea is none other than abstract thinking, which has merely this finite existence, i.e., existence in the subjective self consciousness, over against which it lacks the objectivity of concrete being-in-and for-self; therefore it is rightly not revered by self-consciousness.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Das Denken, welches nur das Ansich der Idee ist, ist eben das abstrakte Denken, welches nur diese endliche Existenz, nämlich im subjektiven Selbstbewußtsein, und gegen dieses nicht die Objektivität des konkreten Anundfürsichseins hat, daher mit Recht von diesem nicht verehrt wird.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 359–360
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 359–360 (Parallelstelle)
   Das Denken aber hat nur Gedanken zu seinem Resultat; es verflüchtigt die Form der Realität zur Form des reinen Begriffs, und wenn es auch die wirklichen Dinge in ihrer wesentlichen Besonderheit und ihrem wirklichen Dasein faßt und erkennt, so erhebt es dennoch auch dies Besondere in das allgemeine ideelle Element, in welchem allein das Denken bei sich selber ist.
     — Vorlesungen über die Ästhetik III, Werke 15, S. 244
     Tr: But thinking has only thoughts for its result; it volatilizes the form of reality into the form of the pure concept, and even when it grasps and knows actual things in their essential particularity and their actual existence, it still raises this particular into the universal ideal element in which alone thinking is with itself.
@@ -146,12 +144,14 @@ Citations:
     DE: Ich, das Denken, ist demnach unendlich, darum, weil es sich im Denken zu einem Gegenstand verhält, der es selbst ist.
     — Enzyklopädie I: Die Wissenschaft der Logik, §28 Zusatz, Werke 8, S. 95
   Thinking is the third and last main stage in the development of intelligence; for in thinking the immediate unity of the subjective and objective present in intuition, a unity that is in itself, is restored out of the opposition of these two sides arising in representation as a unity enriched by this opposition, and so as a unity that is in and for itself, the end that is accordingly bent back into the beginning.
-    — Encyclopedia (tr. Wallace and Miller, rev. Inwood)
+    — Encyclopedia §465, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Das Denken ist die dritte und letzte Hauptentwicklungsstufe der Intelligenz; denn in ihm wird die in der Anschauung vorhandene, unmittelbare, an sich seiende Einheit des Subjektiven und Objektiven, aus dem in der Vorstellung erfolgenden Gegensatze dieser beiden Seiten, als eine um diesen Gegensatz bereicherte, somit an und für sich seiende wiederhergestellt, dies Ende demnach in jenen Anfang zurückgebogen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §465 Zusatz, Werke 10, S. 283–284
   Thinking is the authentic ground that ought to be reached, that unfolds itself and determines itself, and in this way provides a place for the particular content, giving it scope within itself and containing it within itself.
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: Dies ist der wahrhafte Boden, der bereitet werden soll, der sich selbst entfaltet, bestimmt und auf diese Weise dem besonderen Inhalt einen Platz gibt, ihn gewähren läßt und in sich erhält. In der orientalischen Anschauung taumelt das Besondere, ist bestimmt, vorüberzugehen; im Boden des Denkens dagegen hat es auch seine Stelle.
-    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 168–169
+    DE: Dies ist der wahrhafte Boden, der bereitet werden soll, der sich selbst entfaltet, bestimmt und auf diese Weise dem besonderen Inhalt einen Platz gibt, ihn gewähren läßt und in sich erhält.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 168 (Parallelstelle)
   The usual royal road in philosophy is to read prefaces and book reviews, in order to get an approximate idea of things. … The last royal road in studying is thinking for oneself.
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Der gewöhnliche königliche Weg in der Philosophie ist, die Vorreden und Rezensionen zu lesen, um eine ungefähre Vorstellung von der Sache zu bekommen. … Der letzte königliche Weg beim Studium ist das Selbstdenken.
-    — Jenaer Schriften, Werke 2, S. 556
+    — Jenaer Schriften, Werke 2, S. 556–557

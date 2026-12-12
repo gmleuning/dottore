@@ -46,8 +46,8 @@ Texts:
   The Science of Logic
     The Doctrine of Being › Existence › Finitude
   The Encyclopaedia Logic
-    §23
-    §59
+    §25
+    §60
     §118
     §133
   Lectures on the Philosophy of Religion
@@ -68,20 +68,20 @@ Citations:
     DE: Das Endliche verändert sich nicht nur, wie Etwas überhaupt, sondern es vergeht, und es ist nicht bloß möglich, daß es vergeht, so daß es sein könnte, ohne zu vergehen. Sondern das Sein der endlichen Dinge als solches ist, den Keim des Vergehens als ihr Insichsein zu haben; die Stunde ihrer Geburt ist die Stunde ihres Todes.
     — Wissenschaft der Logik I, Werke 5, S. 139–140
   In fact, however, the finitude of the determinations of the understanding does not lie in their subjectivity; on the contrary, they are finite in themselves, and their finitude should be exhibited in these determinations themselves.
-    — Encyclopedia §59, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §60, Addition 1 (tr. Geraets, Suchting and Harris)
     DE: In der Tat liegt jedoch die Endlichkeit der Verstandesbestimmungen nicht in ihrer Subjektivität, sondern dieselben sind an sich endlich, und ihre Endlichkeit ist an ihnen selbst aufzuzeigen. Nach Kant ist dagegen dasjenige, was wir denken, falsch …
-    — Enzyklopädie I: Die Wissenschaft der Logik, §59 Zusatz, Werke 8, S. 146
+    — Enzyklopädie I: Die Wissenschaft der Logik, §60 Zusatz 1, Werke 8, S. 146
   Diese Endlichkeit der Subjektivität ist an ihm selbst aufgehoben, und die Einheit des Seins und des Begriffs ist nicht eine Voraussetzung gegen ihn, an der er gemessen wird. - Das Sein in seiner Unmittelbarkeit ist zufälliges; wir haben gesehen, daß seine Wahrheit die Notwendigkeit ist.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 532
-    Tr: This finitude of subjectivity is sublated in itself, and the unity of being and the concept is not a presupposition set over against it by which it is measured. Being in its immediacy is contingent; we have seen that its truth is necessity.
+    Tr: This finitude of subjectivity is sublated in the concept itself, and the unity of being and concept is not a presupposition over against the concept by which it is measured. Being in its immediacy is contingent; we have seen that its truth is necessity.
   The finitude of the latter consists altogether in the fact that thinking, which is a merely formal activity in them, adopts its content as something given from outside, and the content is not known to be determined from within by the underlying thought, so that the form and content do not completely permeate one another.
-    — Encyclopedia §133 (tr. Geraets, Suchting and Harris)
-    DE: Die Endlichkeit der letzteren besteht überhaupt darin, daß hier das Denken als bloß formelle Tätigkeit seinen Inhalt als einen gegebenen von außenher aufnimmt und daß der Inhalt nicht als durch die ihm zugrunde liegenden Gedanken von innen heraus bestimmt gewußt wird, daß somit Form und Inhalt einander nicht vollständig durchdringen, wohingegen in der Philosophie diese Trennung hinwcgfällt und dieselbe deshalb als unendliches Erkennen zu bezeichnen ist.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §133, Werke 8, S. 266
+    — Encyclopedia §133, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Endlichkeit der letzteren besteht überhaupt darin, daß hier das Denken als bloß formelle Tätigkeit seinen Inhalt als einen gegebenen von außenher aufnimmt und daß der Inhalt nicht als durch die ihm zugrunde liegenden Gedanken von innen heraus bestimmt gewußt wird, daß somit Form und Inhalt einander nicht vollständig durchdringen, wohingegen in der Philosophie diese Trennung hinwegfällt und dieselbe deshalb als unendliches Erkennen zu bezeichnen ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §133 Zusatz, Werke 8, S. 266
   The finitude of the thought-determinations has further to be taken in two ways: first, they are only subjective and are permanently in antithesis to the objective; secondly, being quite generally of limited content, they persist both in their antithesis to each other, and (even more) in their antithesis to the Absolute.
-    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §25, Remark (tr. Geraets, Suchting and Harris)
     DE: Näher ist die Endlichkeit der Denkbestimmungen auf die gedoppelte Weise aufzufassen: die eine, daß sie nur subjektiv sind und den bleibenden Gegensatz am Objektiven haben, die andere, daß sie, als beschränkten Inhaltes überhaupt, sowohl gegeneinander als noch mehr gegen das Absolute im Gegensatze verharren.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §23 Zusatz, Werke 8, S. 91
+    — Enzyklopädie I: Die Wissenschaft der Logik, §25 Anmerkung, Werke 8, S. 91
   Die Endlichkeit ist nämlich die als Schranke gesetzte Schranke, es ist das Dasein mit der Bestimmung gesetzt, in sein Ansichsein überzugehen, unendlich zu werden.
     — Wissenschaft der Logik I, Werke 5, S. 151
     Tr: Finitude, namely, is the restriction posited as restriction; it is determinate being posited with the determination of passing over into its being-in-itself, of becoming infinite.
@@ -89,9 +89,10 @@ Citations:
     — Encyclopedia §118, Addition (tr. Geraets, Suchting and Harris)
     DE: Die Endlichkeit der Dinge besteht dann darin, daß ihr unmittelbares Dasein dem nicht entspricht, was sie an sich sind.
     — Enzyklopädie I: Die Wissenschaft der Logik, §118 Zusatz, Werke 8, S. 246–247
-  Finitude is when reality, objectivity, or existence is not absolutely adequate to the Idea or, more precisely, to subjectivity.
-    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
-    DE: Das Sterbliche, Endliche ist von Platon richtig als das bestimmt, dessen Existenz, Realität nicht absolut adäquat ist der Idee oder bestimmter der Subjektivität.
+  Das Sterbliche, Endliche ist von Platon richtig als das bestimmt, dessen Existenz, Realität nicht absolut adäquat ist der Idee oder bestimmter der Subjektivität.
     — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 50
+    Tr: Plato rightly determines the mortal, the finite, as that whose existence, whose reality, is not absolutely adequate to the Idea, or more precisely to subjectivity.
   Finitude consists in some object or other having a determination, something external [to it].
     — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Die Endlichkeit besteht darin, daß ein Unterschied, eine Äußerlichkeit ist für irgendeinen Gegenstand.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 93 (Parallelstelle)

@@ -50,7 +50,7 @@ Texts:
   The Science of Logic
     The Doctrine of Being › Being-for-itself › Repulsion and attraction › The one one of attraction
   The Encyclopaedia Logic
-    §95
+    §98
   The Phenomenology of Spirit
     ¶150
 Citations:
@@ -67,10 +67,15 @@ Citations:
     DE: Es verschlingt so die attrahierten Eins nicht in sich als in einen Punkt, d. h. es hebt sie nicht abstrakt auf.
     — Wissenschaft der Logik I, Werke 5, S. 195
   The repulsion which shows itself in the concept of the One was assumed to be its fundamental force; it is not attraction, however, but chance, i. e., what is without thought, that is supposed to bring them together.
-    — Encyclopedia §95, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §98, Remark (tr. Geraets, Suchting and Harris)
     DE: Als ihre Grundkraft ist auch die am Begriffe des Eins sich zeigende Repulsion angenommen worden; nicht aber so die Attraktion, sondern der Zufall, d. i. das Gedankenlose, soll sie zusammenbringen.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §95, Werke 8, S. 206
-  For that reason, the expression of universal attraction has to that extent great importance as it is directed against the un thinking representation for which everything presents itself in the shape of contingency and for which determinateness has the form of sensuous self-sufficiency.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §98 Anmerkung, Werke 8, S. 206
+  For that reason, the expression of universal attraction has to that extent great importance as it is directed against the unthinking representation for which everything presents itself in the shape of contingency and for which determinateness has the form of sensuous self-sufficiency.
     — The Phenomenology of Spirit ¶150 (tr. Pinkard)
     DE: Der Ausdruck der allgemeinen Attraktion hat darum insofern große Wichtigkeit, als er gegen das gedankenlose Vorstellen gerichtet ist, welchem alles in der Gestalt der Zufälligkeit sich darbietet und welchem die Bestimmtheit die Form der sinnlichen Selbständigkeit hat.
     — Phänomenologie des Geistes, Werke 3, S. 122
+
+# ---- Secondary ----
+Secondary:
+  Yet whereas repulsion is a relation that seeks not to be a relation, attraction is the overt and unequivocal relatedness of the ones.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 277

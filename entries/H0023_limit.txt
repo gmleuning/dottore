@@ -63,14 +63,14 @@ Citations:
   It is from outside these limited worlds that they are limited and that their limitation disappears in the idea, which is their unity.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Es fällt außer diese begrenzten Welten, daß sie begrenzte sind und daß ihre Grenze in der Idee, die ihre Einheit ist, verschwindet.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 108
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 108 (Parallelstelle)
   But the limit is equally, essentially, the non-being of the other; thus, through its limit, something at the same time is.
     — The Science of Logic (tr. di Giovanni)
-    DE: Aber sie ist wesentlich ebenso das Nichtsein des Anderen, so ist Etwas zugleich durch seine Grenze. Indem Etwas begrenzend ist, wird es zwar dazu herabgesetzt, selbst begrenzt zu sein; aber seine Grenze ist, als Aufhören des Anderen an ihm, zugleich selbst nur das Sein des Etwas; dieses ist durch sie das, was es ist, hat in ihr seine Qualität. - Dies Verhältnis ist die äußere Erscheinung dessen, daß die Grenze einfache Negation oder die erste Negation, das Andere aber zugleich die Negation der Negation, das Insichsein des Etwas ist.
+    DE: Aber sie ist wesentlich ebenso das Nichtsein des Anderen, so ist Etwas zugleich durch seine Grenze.
     — Wissenschaft der Logik I, Werke 5, S. 136
   The limit here is not at first distinct from the something of its existence, but, as one, is essentially this negative point itself.
     — The Science of Logic (tr. di Giovanni)
-    DE: Die Grenze unterscheidet sich hier nicht zuerst von dem Etwas ihres Daseins, sondern ist als Eins unmittelbar dieser negative Punkt selbst. Aber das Sein, das hier begrenzt ist, ist wesentlich als Kontinuität, vermöge derer es über die Grenze und dies Eins hinausgeht und gleichgültig dagegen ist.
+    DE: Die Grenze unterscheidet sich hier nicht zuerst von dem Etwas ihres Daseins, sondern ist als Eins unmittelbar dieser negative Punkt selbst.
     — Wissenschaft der Logik I, Werke 5, S. 230
   A limit is set, it is exceeded, then there is another limit, and so on without end.
     — Encyclopedia §94, Addition (tr. Geraets, Suchting and Harris)
@@ -86,3 +86,5 @@ Secondary:
   Toute position est négation, mais elle est une négation interne, une négation de soi par soi; tel est le sens de la catégorie spéculative de limitation.
     — Jean Hyppolite, Logique et existence (1953), p. 125
     Tr: Every position is negation, but an internal negation, a negation of self by self: such is the sense of the speculative category of limitation.
+  Only by setting a limit to the other is something definitely this thing, rather than another; or, as Hegel also puts it, only through the limit does something have its distinctive defining "quality".
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 207

@@ -37,7 +37,7 @@ Texts:
   Berlin Writings
     Werke 11, S. 530
   The Encyclopaedia Logic
-    §59
+    §60
   The Philosophy of Nature
     §359
   The Philosophy of Mind
@@ -59,9 +59,9 @@ Citations:
     — Berliner Schriften, Werke 11, S. 530
     Tr: But in that spirit knows of the restriction, in that the restriction is for it, it is already thereby posited as an object, as the other; and the other of the restriction is at first the unrestricted, the other of the finite is the infinite. So the finite has its restrictedness in the infinite; the restricted has the unrestricted as its restriction or limit.
   Something is only known, or even felt, to be a restriction, or a defect, if one is at the same time beyond it.
-    — Encyclopedia §59 (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §60, Remark (tr. Geraets, Suchting and Harris)
     DE: Als Schranke, Mangel wird etwas nur gewußt, ja empfunden, indem man zugleich darüber hinaus ist.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §59, Werke 8, S. 144
+    — Enzyklopädie I: Die Wissenschaft der Logik, §60 Anmerkung, Werke 8, S. 144
   Where there is a limitation, it is a negation only for a third, for an external comparison.
     — Encyclopedia §359 (tr. Miller)
     DE: Wo eine Schranke ist, ist sie eine Negation nur für ein Drittes, für eine äußerliche Vergleichung.
@@ -79,3 +79,8 @@ Citations:
   Das Gerede von den Schranken des menschlichen Denkens ist seicht; Gott zu erkennen, ist der einzige Zweck der Religion.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 94
     Tr: The talk of the limits of human thinking is shallow; to know God is the sole aim of religion.
+
+# ---- Secondary ----
+Secondary:
+  Such a limitation does not, therefore, mark the point at which something is no longer there, but it belongs unambiguously to, and forms part of, what the thing is.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 221

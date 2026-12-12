@@ -54,6 +54,13 @@ apart: they clarify Hegel's text and never replace it, so Def stays Hegel's own 
         — Jean Hyppolite, Logique et existence (1953), p. 3
         Tr: Hegel's Logic starts from an identification of thought and the thing thought.
 
+Reserve (last, under its own comment line) holds further commentators' quotations in the same form, kept for later
+review. It lives only in the entry file: build_thesaurus.py leaves it out of data/dottore.csv, so the page never shows it.
+
+    # ---- Reserve (not shown on the page) ----
+    Reserve:
+      ...
+
 Inside the tools an entry is a dict of field strings in the old one-line form ({'N': 'a, b. c, d.', 'F': 'German: x;
 Latin: y.', ...}), so the merge code (raid_merge, apply_review) works on it unchanged.
 
@@ -66,9 +73,9 @@ sys.path.insert(0, HERE)
 from convert import split_paragraphs
 
 DIR = os.path.join(ROOT, 'entries')
-FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst', 'F', 'Phr', 'Def', 'Texts', 'Citations', 'Secondary']
+FIELDS = ['G', 'Gloss', 'HGloss', 'N', 'V', 'Adj', 'Adv', 'Slang', 'Inst', 'F', 'Phr', 'Def', 'Texts', 'Citations', 'Secondary', 'Reserve']
 SINGLE = {'G', 'Gloss', 'HGloss', 'Def'}
-LINES = {'Texts', 'Citations', 'Secondary'}   # kept line by line (joined with newlines inside the tools)
+LINES = {'Texts', 'Citations', 'Secondary', 'Reserve'}   # kept line by line (joined with newlines inside the tools)
 CITE = '— '    # in Citations, a line starting with this is the source of the quote (or of the German) above it
 DE = 'DE: '    # in Citations, the German original of the quote above
 TR = 'Tr: '    # in Citations, an unsourced translation of the original-language quote above
@@ -179,6 +186,9 @@ def render(nid, entry, N):
     if entry.get('Secondary'):
         out += ['', '# ---- Secondary ----', 'Secondary:']
         out += [('    ' if l.startswith((CITE, DE, TR)) else '  ') + l for l in to_lines('Secondary', entry['Secondary'])]
+    if entry.get('Reserve'):
+        out += ['', '# ---- Reserve (not shown on the page) ----', 'Reserve:']
+        out += [('    ' if l.startswith((CITE, DE, TR)) else '  ') + l for l in to_lines('Reserve', entry['Reserve'])]
     return '\n'.join(out) + '\n'
 
 

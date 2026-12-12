@@ -66,7 +66,7 @@ Citations:
     — Enzyklopädie I: Die Wissenschaft der Logik, §206, Werke 8, S. 363
   In the concept of freedom in the Critique of Practical Reason, the accomplishment of the end does not get beyond a mere ought, but, in the teleological judgement of living things, Kant comes to the point of so regarding the living organism that in it the concept, the universal, contains the particular too, and, as an end, it determines the particular and external, the disposition of the limbs, not from without but from within, and in such a way that the particular corresponds to the end of its own accord.
     — Aesthetics (tr. Knox)
-    DE: Beim Freiheitsbegriif der praktischen Vernunft bleibt die Erfüllung des Zwecks im bloßen Sollen stehen; im teleologischen Urteil nun aber über das Lebendige kommt Kant darauf, den lebendigen Organismus so zu betrachten, daß der Begriff, das Allgemeine, hier noch das Besondere enthalte und als Zweck das Besondere und Äußere, die Beschaffenheit der Glieder, nicht von außen her, sondern von innen heraus und in der Weise bestimme, daß das Besondere von selbst dem Zweck entspreche.
+    DE: Beim Freiheitsbegriff der praktischen Vernunft bleibt die Erfüllung des Zwecks im bloßen Sollen stehen; im teleologischen Urteil nun aber über das Lebendige kommt Kant darauf, den lebendigen Organismus so zu betrachten, daß der Begriff, das Allgemeine, hier noch das Besondere enthalte und als Zweck das Besondere und Äußere, die Beschaffenheit der Glieder, nicht von außen her, sondern von innen heraus und in der Weise bestimme, daß das Besondere von selbst dem Zweck entspreche.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 85
   Teleology is above all contrasted with mechanism, in which the determinateness posited in the object, being external, is one that gives no sign of self-determination.
     — The Science of Logic (tr. di Giovanni)
@@ -80,3 +80,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: In der Teleologie dagegen wird der Inhalt wichtig, weil sie einen Begriff, ein an und für sich Bestimmtes und damit Selbstbestimmendes voraussetzt, also von der Beziehung der Unterschiede und ihres Bestimmtseins durch einander, von der Form die in sich reflektierte' Einheit, ein an und für sich Bestimmtes, somit einen Inhalt unterschieden hat.
     — Wissenschaft der Logik II, Werke 6, S. 439
+
+# ---- Secondary ----
+Secondary:
+  Hegel's concrete analysis of the dialectics of human labour annuls the unyielding antithesis of causality and teleology, i.e. it locates conscious human purposes concretely within the overall causal network, without destroying it, going beyond it or appealing to any transcendental principle.
+    — Georg Lukács, The Young Hegel (1948), tr. Rodney Livingstone (1975), p. 345

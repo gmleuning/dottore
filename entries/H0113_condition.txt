@@ -67,8 +67,8 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 114
   One thing conditions the other, and absolute necessity thus appears as presupposed, i.e., as conditioned by contingent things.
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
-    DE: … so liegt darin, als ob die zufälligen Dinge die absolute Notwendigkeit bedingten; eins bedingt das andere, und so erscheint die Notwendigkeit als vorausgesetzt …
-    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 29
+    DE: Eins bedingt das andere, und so erscheint die Notwendigkeit als vorausgesetzt, bedingt von den zufälligen Dingen.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 29 (Parallelstelle)
   Among the three moments, condition, matter [i.e., thing in question], and activity: (a) The condition is (Cl) what is presupposed; as only posited it is only in relation to the matter; but as pre[supposed] it is by itself: it is a contingent, external circumstance that exists without reference to the matter.
     — Encyclopedia §148 (tr. Geraets, Suchting and Harris)
     DE: Unter den drei Momenten, der Bedingung, der Sache und der Tätigkeit, ist a. die Bedingung a) das Vorausgesetzte; als nur Gesetztes ist sie nur als relativ auf die Sache, aber als voraus ist sie als für sich, - zufälliger, äußerlicher Umstand, der ohne Rücksicht auf die Sache existiert; in dieser Zufälligkeit aber zugleich in Rücksicht auf die Sache …
@@ -79,6 +79,8 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 116
   Condition is the in-itself of the ground; so much is it the essential moment of the ground-connection, that it is the simple self-identity of the ground.
     — The Science of Logic (tr. di Giovanni)
+    DE: Die Bedingung ist das Ansichsein des Grundes; sie ist so sehr wesentliches Moment der Grundbeziehung, daß sie die einfache Identität desselben mit sich ist.
+    — Wissenschaft der Logik II, Werke 6, S. 115
   Second, as condition, being is now posited as that which it essentially is, namely as a moment and consequently as the being of an other, and at the same time as the in-itself of an other; it is in itself but only through the negation of itself, namely through the ground and through its self-sublating and consequent presupposing reflection; the in-itself of being is thus only something posited.
     — The Science of Logic (tr. di Giovanni)
     DE: Zweitens, als Bedingung ist das Sein nun auch als das gesetzt, was es wesentlich ist, nämlich als Moment, somit eines Anderen, und zugleich als das Ansichsein gleichfalls eines Anderen; es ist an sich aber nur durch die Negation seiner, nämlich durch den Grund und durch dessen sich aufhebende und damit voraussetzende Reflexion; das Ansichsein des Seins ist somit nur ein Gesetztes.
@@ -93,3 +95,5 @@ Citations:
     — Wissenschaft der Logik II, Werke 6, S. 168
   Condition is therefore, first, an immediate, manifold existence.
     — The Science of Logic (tr. di Giovanni)
+    DE: Die Bedingung ist also erstens ein unmittelbares, mannigfaltiges Dasein.
+    — Wissenschaft der Logik II, Werke 6, S. 113

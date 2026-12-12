@@ -42,7 +42,7 @@ Texts:
   The Philosophy of Nature
     §376
   The Philosophy of Right
-    §150
+    §152
   The Philosophy of Mind
     §552
   The Encyclopaedia Logic
@@ -52,14 +52,16 @@ Texts:
 Citations:
   The concept is, to start with, formal, the concept in its beginning or as the immediate concept.
     — The Science of Logic, Subjectivity (tr. di Giovanni)
+    DE: Der Begriff ist zuerst der formelle, der Begriff im Anfang oder der als unmittelbarer ist.
+    — Wissenschaft der Logik II, Werke 6, S. 272
   Thus, as the connection of its moments posited as self-subsisting and indifferent, the concept is judgment.
     — The Science of Logic, Subjectivity (tr. di Giovanni)
     DE: So als Beziehung seiner als selbständig und gleichgültig gesetzten Momente ist er das Urteil.
     — Wissenschaft der Logik II, Werke 6, S. 272
   Subjectivity is itself the absolute form and existent actuality of substance, and the difference between the subject on the one hand and substance as its object [Gegenstand], end, and power on the other is the same as their difference in form, both of which differences have disappeared with equal immediacy.
-    — The Philosophy of Right §150 (tr. Nisbet)
+    — The Philosophy of Right §152 (tr. Nisbet)
     DE: Die Subjektivität ist selbst die absolute Form und die existierende Wirklichkeit der Substanz, und der Unterschied des Subjekts von ihr als seinem Gegenstande, Zwecke und Macht ist nur der zugleich ebenso unmittelbar verschwundene Unterschied der Form.
-    — Grundlinien der Philosophie des Rechts, §150, Werke 7, S. 303
+    — Grundlinien der Philosophie des Rechts, §152, Werke 7, S. 303
   Both subjectivity and objectivity are thoughts in any case; and indeed they are determinate thoughts, which have to prove themselves to be grounded in the thinking that is universal and self-determining.
     — Encyclopedia §192, Addition (tr. Geraets, Suchting and Harris)
     DE: Beide, sowohl die Subjektivität als auch die Objektivität, sind jedenfalls Gedanken, und zwar bestimmte Gedanken, welche sich als in dem allgemeinen und sich selbst bestimmenden Denken begründet zu erweisen haben.
@@ -82,3 +84,12 @@ Secondary:
   Les formes du jugement, comme du concept et du raisonnement, ne sont pas des formes vides. La pensée est toujours intuitive en même temps que discursive. Ces formes sont donc signifiantes par elles-mêmes; elles disent l'être autant que la pensée
     — Jean Hyppolite, Logique et existence (1953), p. 168
     Tr: The forms of judgment, like those of the concept and the syllogism, are not empty forms. Thought is always intuitive as well as discursive. These forms are therefore meaningful in themselves; they say being as much as thought
+  In der That aber wird der Werth hier das Subjekt eines Processes, worin er unter dem beständigen Wechsel der Formen von Geld und Waare, seine Größe selbst verändert, sich als Mehrwerth von sich selbst als ursprünglichem Werth abstößt, sich selbst verwerthet.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 172
+    Tr: In fact, however, value here becomes the subject of a process in which, under the constant change of the forms of money and commodity, it alters its own magnitude, repels itself as surplus value from itself as original value, valorizes itself.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Als das übergreifende Subjekt eines solchen Processes, worin er Geldform und Waarenform bald annimmt, bald abstreift, sich aber in diesem Wechsel erhält und ausreckt, bedarf der Werth vor allem einer selbstständigen Form, wodurch seine Identität mit sich selbst konstatirt wird.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 172
+    Tr: As the overreaching subject of such a process, in which it now takes on, now sheds the money form and the commodity form, yet preserves and extends itself in this change, value needs above all an independent form in which its identity with itself is established.

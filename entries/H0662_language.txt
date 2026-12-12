@@ -198,18 +198,20 @@ Texts:
     ¶652
   The Science of Logic
   The Encyclopaedia Logic
-    §23
+    §24
     §145
   Aphorisms from the Wastebook
     Werke 2, S. 557
 Citations:
   Sound articulating itself further for determinate representations, speech, and its system, language, give to sensations, intuitions, representations a second, higher reality than their immediate one, in general an existence that carries weight in the realm of representation.
     — Encyclopedia §459 (tr. Wallace and Miller, rev. Inwood)
-    DE: Der für die bestimmten Vorstellungen sich weiter artikulierende Ton, die Rede, und ihr System, die Sprache, gibt den Empfindungen, Anschauungen, Vorstellungen ein zweites, höheres als ihr unmittelbares Dasein, überhaupt eine Existenz, die im Reiche des Vorsteilem gilt.
+    DE: Der für die bestimmten Vorstellungen sich weiter artikulierende Ton, die Rede, und ihr System, die Sprache, gibt den Empfindungen, Anschauungen, Vorstellungen ein zweites, höheres als ihr unmittelbares Dasein, überhaupt eine Existenz, die im Reiche des Vorstellens gilt.
     — Enzyklopädie III: Die Philosophie des Geistes, §459, Werke 10, S. 271
   Alphabetic writing is in and for itself the more intelligent form
     — Encyclopedia §459, Remark (tr. Wallace and Miller, rev. Inwood)
-  First, poetic expression does seem to lie throughout in words alone and therefore to be related purely to language, but the words are only signs of ideas and therefore the real origin of poetic speech lies neither in the choice of single words and the manner of their coir location into sentences and elaborate paragraphs, nor in eu phony, rhythm, rhyme, etc., but in the sort and kind of ideas [or of the way of imagining things].
+    DE: Die Buchstabenschrift ist an und für sich die intelligentere …
+    — Enzyklopädie III: Die Philosophie des Geistes, §459 Anmerkung, Werke 10, S. 274
+  First, poetic expression does seem to lie throughout in words alone and therefore to be related purely to language, but the words are only signs of ideas and therefore the real origin of poetic speech lies neither in the choice of single words and the manner of their coir location into sentences and elaborate paragraphs, nor in euphony, rhythm, rhyme, etc., but in the sort and kind of ideas [or of the way of imagining things].
     — Aesthetics (tr. Knox)
     DE: Erstens nämlich scheint zwar der poetische Ausdruck durchaus nur in den Worten zu liegen und sich deshalb rein auf das Sprachliche zu beziehen; insofern aber die Worte selbst nur die Zeichen für Vorstellungen sind, so liegt der eigentliche Ursprung der poetischen Sprache weder in der Wahl der einzelnen Wörter und in der Art ihrer Zusammenstellung zu Sätzen und ausgebildeten Perioden noch in dem Wohlklang, Rhythmus, Reim usf., sondern in der Art und Weise der Vorstellung.
     — Vorlesungen über die Ästhetik III, Werke 15, S. 275
@@ -219,11 +221,13 @@ Citations:
     — Phänomenologie des Geistes, Werke 3, S. 236
   On the other hand, he who has mastered a language and is also acquainted with other languages with which to compare it, to such is given the capacity to feel in the grammar of the language the spirit and culture of a people; the same rules and forms now have an enriched, living value.
     — The Science of Logic (tr. di Giovanni)
+    DE: Wer dagegen einer Sprache mächtig ist und zugleich andere Sprachen in Vergleichung mit ihr kennt, dem erst kann sich der Geist und die Bildung eines Volks in der Grammatik seiner Sprache zu fühlen geben; dieselben Regeln und Formen haben nunmehr einen erfüllten, lebendigen Wert.
+    — Wissenschaft der Logik I, Werke 5, S. 53
   It is in language that these thought-determinations are primarily deposited. Hence, the instruction in grammar that is imparted to children has the useful role of making them unconsCiously attentive to distinctions that occur in thinking.
-    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §24, Addition 2 (tr. Geraets, Suchting and Harris)
     DE: In der Sprache vornehmlich sind solche Denkbestimmungen niedergelegt, und s© hat der Unterricht in der Grammatik, welcher den Kindern erteilt wird, das Nützliche, daß man sie unbewußt auf Unterschiede des Denkens aufmerksam macht.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §23 Zusatz, Werke 8, S. 85
-  Language in general is this airy element, this sensory-un sensory, by increasing knowledge of which the child's mind rises more and more above the sensory, the individual, to the universal, to thinking.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §24 Zusatz 2, Werke 8, S. 85
+  Language in general is this airy element, this sensory-unsensory, by increasing knowledge of which the child's mind rises more and more above the sensory, the individual, to the universal, to thinking.
     — Encyclopedia §396, Addition (tr. Wallace and Miller, rev. Inwood)
     DE: Die Sprache überhaupt ist dies luftige Element, dies Sinnlich-Unsinnliche, durch dessen sich erweiternde Kenntnis der Geist des Kindes immer mehr über das Sinnliche, Einzelne zum Allgemeinen, zum Denken erhoben wird.
     — Enzyklopädie III: Die Philosophie des Geistes, §396 Zusatz, Werke 10, S. 82
@@ -236,7 +240,7 @@ Citations:
     DE: Sprache und Arbeit sind Äußerungen, worin das Individuum nicht mehr an ihm selbst sich behält und besitzt, sondern das Innere ganz außer sich kommen läßt und dasselbe Anderem preisgibt.
     — Phänomenologie des Geistes, Werke 3, S. 235
   Das Formelle der Sprache aber ist das Werk des Verstandes, der seine Kategorien in sie einbildet; dieser logische Instinkt bringt das Grammatische derselben hervor.
-    — Enzyklopädie III: Die Philosophie des Geistes, §459, Werke 10, S. 272
+    — Enzyklopädie III: Die Philosophie des Geistes, §459 Anmerkung, Werke 10, S. 272
     Tr: The formal side of language, however, is the work of the understanding, which builds its categories into it; this logical instinct produces its grammar.
   In seiner Sprache reden, ist eines der höchsten Bildungsmomente. Ein Volk gehört sich.
     — Jenaer Schriften, Werke 2, S. 557

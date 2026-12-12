@@ -33,10 +33,11 @@ Phr:
 Def: Physics treats matter that has individuality, being-for-self developed within itself, and so is determined from within. Matter wrests itself from gravity, manifests itself, and develops its spatial determinations out of its own immanent form instead of receiving them from a centre it merely sought. The sphere runs from universal individuality, through particular individuality, to the total individual body.
 Texts:
   The Philosophy of Nature
+    §246
     §247
     §248
-    §§272–336
     §273
+    §§272–336
   The Science of Logic
     Werke 5, S. 186
   The Encyclopaedia Logic
@@ -46,7 +47,7 @@ Texts:
 Citations:
   Matter has individuality, in so far as it has being-for-self developed within itself, and is therefore determined within itself.
     — Encyclopedia §272 (tr. Miller)
-    DE: Die Materie hat Individualität, insofern sie das Fürsichsein so in ihr selbst hat, daß es in ihr entwickelt und sie damit an ihr seihst bestimmt ist.
+    DE: Die Materie hat Individualität, insofern sie das Fürsichsein so in ihr selbst hat, daß es in ihr entwickelt und sie damit an ihr selbst bestimmt ist.
     — Enzyklopädie II: Die Naturphilosophie, §272, Werke 9, S. 109
   Matter thus wrests itself from gravity, manifests itself, and determines itself within itself.
     — Encyclopedia §272 (tr. Miller)
@@ -64,9 +65,9 @@ Citations:
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 426
     Tr: The thoughts in physics are only formal thoughts of the understanding; the more specific content, the material, cannot be determined by thought itself but must be taken from experience.
   It is the weakness of physics that it is too much dominated by the category of identity; for identity is the fundamental category of the Understanding.
-    — Encyclopedia §247, Addition (tr. Miller)
+    — Encyclopedia §246, Addition (tr. Miller)
     DE: Es ist der Mangel der Physik, daß sie zu sehr im Identischen ist; denn die Identität ist die Grundkategorie des Verstandes.
-    — Enzyklopädie II: Die Naturphilosophie, §247 Zusatz, Werke 9, S. 20
+    — Enzyklopädie II: Die Naturphilosophie, §246 Zusatz, Werke 9, S. 20
   Physics and natural history are called empirical sciences par excellence, and they profess to belong entirely to the sphere of perception and experience, and in this way to be opposed to the Philosophy of Nature, i.e. to a knowledge of Nature from thought.
     — Encyclopedia §247 (tr. Miller)
     DE: Die Physik und Naturgeschichte heißen zunächst empirische Wissenschaften und geben sich dafür, ganz der Wahrnehmung und Erfahrung anzugehören und auf diese Weise der Naturphilosophie, der Naturerkenntnis aus dem Gedanken, entgegengesetzt zu sein.

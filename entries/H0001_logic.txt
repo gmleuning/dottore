@@ -50,7 +50,7 @@ Texts:
   The Encyclopaedia Logic
     §9
     §19
-    §23
+    §24
   Nuremberg and Heidelberg Writings
     Werke 4, S. 12
     Werke 4, S. 162
@@ -87,15 +87,17 @@ Citations:
     DE: Die spekulative Logik enthält die vorige Logik und Metaphysik, konserviert dieselben Gedankenformen, Gesetze und Gegenstände, aber sie zugleich mit weiteren Kategorien weiterbildend und umformend.
     — Enzyklopädie I: Die Wissenschaft der Logik, §9, Werke 8, S. 53
   In the Logic, thoughts are grasped in such a way that they have no content other than one that belongs to thinking itself, and is brought forth by thinking.
-    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §24, Addition 2 (tr. Geraets, Suchting and Harris)
     DE: In der Logik werden die Gedanken so gefaßt, daß sie keinen anderen Inhalt haben als einen dem Denken selbst angehörigen und durch dasselbe hervorgebrachten.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §23 Zusatz, Werke 8, S. 84
+    — Enzyklopädie I: Die Wissenschaft der Logik, §24 Zusatz 2, Werke 8, S. 84
   The business of the Logic can also be expressed by saying that it considers how far the thought-determinations are capable of grasping what is true.
-    — Encyclopedia §23, Addition (tr. Geraets, Suchting and Harris)
+    — Encyclopedia §24, Addition 2 (tr. Geraets, Suchting and Harris)
     DE: Das Geschäft der Logik kann auch so ausgedrückt werden, daß in ihr die Denkbestimmungen betrachtet werden, inwiefern sie fähig seien, das Wahre zu fassen.
-    — Enzyklopädie I: Die Wissenschaft der Logik, §23 Zusatz, Werke 8, S. 86
+    — Enzyklopädie I: Die Wissenschaft der Logik, §24 Zusatz 2, Werke 8, S. 86
   Logic has nothing to do with a thought about something which stands outside by itself as the base of thought; nor does it have to do with forms meant to provide mere markings of the truth; rather, the necessary forms of thinking, and its specific determinations, are the content and the ultimate truth itself.
     — The Science of Logic (tr. di Giovanni)
+    DE: Es ist in ihr nicht um ein Denken über etwas, das für sich außer dem Denken zugrunde läge, zu tun, um Formen, welche bloße Merkmale der Wahrheit abgeben sollten; sondern die notwendigen Formen und eigenen Bestimmungen des Denkens sind der Inhalt und die höchste Wahrheit selbst.
+    — Wissenschaft der Logik I, Werke 5, S. 44
   Wenn das Absolute ausgleitet und aus dem Boden, wo es herumspaziert, ins Wasser fällt, so wird es ein Fisch, ein Organisches, Lebendiges. Wenn es nun ebenso ausgleitet und ins reine Denken fällt - denn auch das reine Denken soll nicht sein Boden sein -, so soll es, dahineinplumpend, etwas Schlechtes, Endliches werden, von dem man sich eigentlich schämen muß zu sprechen, wenn's nicht amtshalber geschähe und weil einmal nicht zu leugnen ist, daß eine Logik da sei. … Soll denn das Denken ein viel schlechteres Element sein?
     — Jenaer Schriften, Werke 2, S. 543
     Tr: If the absolute slips and falls from the ground where it is strolling about into the water, it becomes a fish, something organic, living. If it now slips in the same way and falls into pure thinking (for pure thinking too is not supposed to be its ground), then, plopping into it, it is supposed to become something bad, finite, which one ought really to be ashamed to speak of, were it not done in the line of duty and because it cannot be denied that there is such a thing as a logic. … Is thinking, then, supposed to be a far worse element?
@@ -105,6 +107,25 @@ Secondary:
   La Logique hégélienne part d'une identification de la pensée et de la chose pensée. La chose, l'être, n'est pas au delà de la pensée, et la pensée n'est pas une réflexion subjective qui serait étrangère à l'être.
     — Jean Hyppolite, Logique et existence (1953), p. 3
     Tr: Hegel's Logic starts from an identification of thought and the thing thought. The thing, being, is not beyond thought, and thought is not a subjective reflection that would be foreign to being.
+  With Hegel, metaphysics ceases to be speculation about the nature of ultimate reality.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 195
+  Indem die Hegelsche Logik immer schon es mit dem Medium des Begriffs zu tun hat und auf das Verhältnis des Begriffs zu seinem Inhalt, dem Nichtbegrifflichen, selber nur allgemein reflektiert, ist sie der Absolutheit des Begriffs, welche sie zu beweisen sich anheischig macht, vorher schon sicher.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 47
+    Tr: Because Hegel's logic always already deals with the medium of the concept, and reflects only in general on the concept's relation to its content, the nonconceptual, it is sure in advance of the absoluteness of the concept that it undertakes to prove.
+  "The logical" is not the quintessence or totality of all determinations of thought but the dimension which underlies all posited determinations of thought, just as a geometric continuum underlies all posited points.
+    — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 95
+  In der Methode des Bearbeitens hat es mir grossen Dienst geleistet, daß ich by mere accident – Freiligrath fand einige ursprünglich dem Bakunin gehörige Bände Hegels u. schickte sie mir als Präsent – Hegels Logik wieder durchgeblättert hatte. Wenn je wieder Zeit für solche Arbeiten kommt, hätte ich grosse Lust in 2 od. 3 Druckbogen das Rationelle an der Methode, die H. entdeckt, aber zugleich mystificirt hat, dem gemeinen Menschenverstand zugänglich zu machen.
+    — Karl Marx, Brief an Engels, 14. Januar 1858, MEGA III/9, S. 23 f.
+    Tr: In the method of working it through, it was a great service to me that by mere accident (Freiligrath found some volumes of Hegel that had belonged to Bakunin and sent them to me as a present) I had leafed through Hegel's Logic again. If there is ever time for such work again, I should very much like to make accessible to ordinary human understanding, in two or three printer's sheets, what is rational in the method that H. discovered but at the same time mystified.
+  Die Mystifikation, welche die Dialektik in Hegel's Händen untergeht, verhindert in keiner Weise, daß er ihre allgemeinen Bewegungsformen zuerst in umfassender und bewußter Weise dargestellt hat. Sie steht bei ihm auf dem Kopf. Man muß sie umstülpen, um den rationellen Kern in der mystischen Hülle zu entdecken.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), Nachwort, MEGA II/6, S. 709
+    Tr: The mystification that dialectic undergoes in Hegel's hands in no way prevents him from having been the first to present its general forms of movement in a comprehensive and conscious way. With him it stands on its head. It must be turned right side up, to discover the rational kernel within the mystical shell.
+  Die Logik — das Geld des Geistes, der spekulative, der Gedankenwerth des Menschen und der Natur — ihr gegen alle wirkliche Bestimmtheit vollständig gleichgültig gewordnes und darum unwirkliches Wesen — das entäusserte, daher von der Natur und d[em] wirklichen Menschen abstrahirende Denken; das abstrakte Denken.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 402
+    Tr: Logic, the money of spirit, the speculative thought-value of man and of nature, their essence grown wholly indifferent to all actual determinateness and therefore non-actual; thinking that has externalized itself and therefore abstracts from nature and from actual human beings: abstract thinking.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
   Hegel ne revient pas au dogmatisme antérieur, il prolonge la logique transcendentale en logique spéculative. Les catégories deviennent les catégories mêmes de l'Absolu.
     — Jean Hyppolite, Logique et existence (1953), p. 70
     Tr: Hegel does not go back to the earlier dogmatism; he extends transcendental logic into speculative logic. The categories become the categories of the absolute itself.
@@ -113,5 +134,11 @@ Secondary:
     Tr: It is always the whole that develops, that reproduces itself in a deeper and more explicit form. The circle of essence takes up that of being, and the circle of the concept that of essence.
   The image of the realm of shadows seems superior, but what both metaphors have in common is the abstraction from the world and from concreteness.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 195
-  With Hegel, metaphysics ceases to be speculation about the nature of ultimate reality.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 195
+  Thus Hegel's point is not only that in his Logic he did not complete the enormous task before him, but beyond that, in an absolute sense, that it cannot be completed.
+    — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 82
+  Nicht die Logik der Sache, sondern die Sache der Logik ist das philosophische Moment. Die Logik dient nicht zum Beweis des Staats, sondern der Staat dient zum Beweis der Logik.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 18
+    Tr: Not the logic of the matter but the matter of logic is the philosophical moment. The logic does not serve to prove the state; the state serves to prove the logic.
+  Es ist ein psychologisches Gesetz, daß der in sich frei gewordene theoretische Geist zur praktischen Energie wird, als Wille aus dem Schattenreich des Amenthes heraustretend, sich gegen die weltliche, ohne ihn vorhandene Wirklichkeit kehrt.
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Anmerkungen zum Ersten Teil, MEGA I/1, S. 67 f.
+    Tr: It is a psychological law that the theoretical spirit, having become free in itself, turns into practical energy and, stepping out of the shadow-realm of Amenthes as will, turns against the worldly actuality that exists without it.
