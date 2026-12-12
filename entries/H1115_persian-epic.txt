@@ -1,0 +1,34 @@
+# 1115 Persian Epic
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › x. Oriental Epic › c. Middle Eastern Epic
+G: Die epische Kunst der Perser
+Gloss: The epic and narrative poetry of Persia, from Firdausi to Rumi.
+HGloss: Persian epic: Firdausi's Book of Kings, reaching back to the ancient sagas, then love epics, didactic tales and mystical narrative.
+
+N:
+  Persian epic; the Shahnama, the Book of Kings, Firdausi, Rustam, Sohrab, Jamshid, the Sassanids, the Kayanians, Iran and Turan
+  Nizami, the Khamsa, Layla and Majnun, Khosrow and Shirin, the love epic, the masnavi, Saadi, the Bustan, the Gulistan, Rumi, the Masnavi-ye Ma'navi, mystical narrative
+
+Adj:
+  Persian, Iranian, Shahnama-like, courtly, tender, sweet, didactic, mystical
+
+F:
+  Persian: šāhnāma [book of kings], masnavī [rhymed couplet poem], dāstān [tale], pahlavān [hero], ḥamāsa [epic]
+
+# ---- Hegel ----
+Def: Persian poetry flowers after Islam has transformed the language and nation, yet at its start stands Firdausi's Shahnama, which reaches back to the oldest Persian sagas and runs through the heroic age to the last Sassanids. It is not an epic proper, since no individually enclosed action is its centre; its oldest figures hover so vaguely that one cannot tell persons from tribes, and it lacks the fresh breath of immediate life a national epic needs. Persian epic then spreads into tender love epics (Nizami), turns didactic (Saadi), and deepens into the pantheistic mysticism of Rumi's tales.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Oriental Epic
+Citations:
+  The flower of Persian poetry, on the other hand, falls into the period of the new civilization introduced when Mohammedanism transformed the Persian language and the nation.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Die Blüte der persischen Poesie fällt umgekehrt in die Zeit ihrer schon zu einer neuen Bildung durch den Mohammedanismus umgewandelten Sprache und Nationalität.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 399
+  Yet we cannot call even this poem an epic proper because it does not have as its centre an individually self-enclosed action.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Eine eigentliche Epopöe jedoch dürfen wir auch dieses Gedicht nicht nennen, da es keine individuell umschlossene Handlung zum Mittelpunkte macht.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 399
+  In its further sequel the epic art of Persia went on into love-epics of great tenderness and a lot of sweetness, in which Nisami especially became famous.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: In dem weiteren Verfolge breitet sich die epische Kunst der Perser teils über Liebesepopöen von großer Weiche und vieler Süßigkeit aus, durch welche Nisami vornehmlich sich berühmt machte
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 400

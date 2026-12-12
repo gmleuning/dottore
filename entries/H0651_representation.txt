@@ -105,3 +105,8 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Das gemeine Denken konstruiert nicht: hier ein Lindenbaum neben Weiden, Stecklingen usw. und unten läuft eine Kuh vorbei. Es beweist nicht, sondern es nimmt seine Anstrengung zum Beweise für etwas, die Langeweile für Tiefe und seine Ermattung für das Resultat.
     — Jenaer Schriften, Werke 2, S. 548
+
+# ---- Secondary ----
+Secondary:
+  When Hegel uses Vorstellung, he generally has in mind a contrast with Begriff. He relies on two associations Vorstellung usually has in ordinary language: vagueness and a sensuous quality.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 160

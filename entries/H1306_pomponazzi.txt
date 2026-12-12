@@ -1,0 +1,32 @@
+# 1306 Pomponazzi
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients
+G: Pomponatius
+Gloss: Pietro Pomponazzi, the Renaissance Aristotelian who held that the immortality of the soul cannot be proved from Aristotle.
+HGloss: Pomponazzi, the Aristotelian who believed as a Christian what he showed could not be proved by reason.
+
+N:
+  Pomponazzi; Renaissance Aristotelianism, Paduan Aristotelianism, Alexandrism; mortalism, the question of immortality
+  double truth; what is true in philosophy and false in theology
+
+V:
+  believe as a Christian, deny as a philosopher
+
+Adj:
+  Aristotelian, Alexandrist, Averroist, mortalist
+
+F:
+  Latin: De immortalitate animae, duplex veritas
+  Italian: Pietro Pomponazzi
+
+# ---- Hegel ----
+Def: Pomponazzi is Hegel's chief example of the revived pure Aristotelians. Writing on the immortality of the soul, he showed, in a manner peculiar to the age, that what he believed as a Christian could not be proved from Aristotle, and he held the vegetative and sensitive soul to be mortal. Hegel sets him against the Averroists, who made only the universal nous immortal, and against Alexander of Aphrodisias; both opinions were condemned in 1513. The scholastics were wrongly called Aristotelians, so the Reformation's war on Aristotle was really a war on scholasticism.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 13–14
+Citations:
+  Besonders Pomponacius war so ein Aristoteliker, der unter anderem von der Unsterblichkeit der Seele schrieb und dabei nach einem diesem Zeitalter ganz besonders eigenen Gebrauche zeigte, daß sie, die er als Christ glaube, nach Aristoteles sich nicht beweisen lasse.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 13
+    Tr: Pomponazzi in particular was such an Aristotelian, who wrote among other things on the immortality of the soul and showed, by a usage quite peculiar to this age, that it, which he believed as a Christian, could not be proved according to Aristotle.
+  Die Scholastiker hießen fälschlich Aristoteliker; die Reformation stritt so gegen Aristoteles, eigentlich aber gegen die Scholastiker.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 14
+    Tr: The scholastics were wrongly called Aristotelians; so the Reformation fought against Aristotle, but really against the scholastics.

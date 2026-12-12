@@ -1,0 +1,27 @@
+# 1127 Ossian
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › i. Pre-Christian Germanic Poetry
+G: Die Gedichte Ossians
+Gloss: The Gaelic poems published by Macpherson as Ossian's.
+HGloss: Ossian, the old blind singer and hero, lyric in tone but epic in content, mourning a world just past in a northern land of storm and mist.
+
+N:
+  Ossian; the Ossianic poems, Fingal, Temora, Macpherson, the Ossian controversy, Oisín, Fionn mac Cumhaill, the Fenian cycle
+  the blind bard, the old singer, the lament, the misty heath, ghosts on clouds, Morven, Selma
+
+Adj:
+  Ossianic, Gaelic, bardic, plaintive, elegiac, misty, northern, stormy, melancholy
+
+F:
+  Scottish Gaelic: Oisean, Fionnghall
+  Irish: Oisín, fiannaíocht [Fenian lore]
+
+# ---- Hegel ----
+Def: Hegel defends the Ossian poems against Johnson and Shaw: no modern poet could invent such ancient conditions, so original poems must underlie them, however modernized over a thousand years of oral life. They seem mainly lyric, the old blind singer recalling days of glory, yet stay epic in content, since the laments concern what has been. They lack Homer's firm plasticity and daylight clarity: we are in a northern land of storm and mist where spirits ride the clouds.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  In their ensemble they appear to be predominantly lyric: it is Ossian, the old blind singer and hero, who in his melancholy recollections makes the days of glory rise before him. Yet although his songs are born of grief and mourning, in their contents they still remain epic, for even these laments are concerned with what has been.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: In ihrer ganzen Haltung erscheinen sie vorherrschend lyrisch: es ist Ossian, der alte erblindete Sänger und Held, der in klagevoller Erinnerung die Tage der Herrlichkeit vor sich aufsteigen läßt; doch obgleich seine Gesänge von der Wehmut und Trauer ausgehen, so bleiben sie ebenso ihrem Gehalte nach wiederum episch, denn eben diese Klagen gehen um das, was gewesen ist
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 403

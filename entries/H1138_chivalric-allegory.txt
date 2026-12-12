@@ -1,0 +1,31 @@
+# 1138 Chivalric Allegory
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › ii. Medieval Epic Poetry › cc. Chivalric Epic
+G: Die großen allegorischen Gedichte; fabliaux und contes
+Gloss: Medieval allegorical poems like the Roman de la Rose, and their counterpart in the fabliaux and contes.
+HGloss: The more prosaic and abstract allegorical poems of thirteenth-century France, and against them the fabliaux and contes, perfected by Boccaccio.
+
+N:
+  chivalric allegory; the allegorical poem, the dream vision, the Roman de la Rose, the Romance of the Rose, Guillaume de Lorris, Jean de Meun, courtly love allegory, personification allegory
+  the fabliau, fabliaux, the conte, contes, the novella, tales of love and adultery, the Decameron, Boccaccio, the Canterbury Tales
+
+Adj:
+  allegorical, abstract, prosaic, bawdy, ribald, anecdotal
+
+F:
+  French: fabliau, conte, roman
+  Italian: novella, Decameron
+
+# ---- Hegel ----
+Def: A second kind of chivalric poetry, more prosaic and abstract, is the great allegorical poems favoured in northern France in the thirteenth century, such as the Roman de la Rose. Against them stand the many anecdotes and longer tales, the fabliaux and contes, which take their matter from daily life, knights, clergy and townsfolk, above all stories of love and adultery, comic or tragic, in prose or verse: a genre Boccaccio brought to completion.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  Secondly, a kind that is more prosaic and abstract consists of the long allegorical poems that were favourites especially in northern France in the thirteenth century.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Prosaischer zweitens und abstrakter sind die großen allegorischen Gedichte, wie sie besonders in Nordfrankreich im dreizehnten Jahrhundert beliebt waren
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 410
+  This genre was perfected by Boccaccio with his more cultivated mind and in the purest style.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: eine Gattung, welche in reinster Weise mit gebildeterem Geist Boccaccio zur Vollendung brachte.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 410

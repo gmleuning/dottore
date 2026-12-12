@@ -1,0 +1,50 @@
+# 1150 The Lyric Poet
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › b. Lyric Poetry › ii. Particular Aspects of Lyric
+G: Der lyrische Dichter
+Gloss: The poet as the speaking subject of the lyric.
+HGloss: The lyric poet, the subject in whom the world is concentrated.
+
+N:
+  the lyric poet; lyricist, songster, bard, singer, troubadour, minnesinger, Sappho, Pindar, Hafez, Li Bai, Petrarch, Goethe
+  poet, lyrist†, scald, skald, minstrel, versifier
+  vocalist, melodist, songstress, chaunter, chauntress†, cantatrice†
+  rhapsode, songwriter, sonneteer, odist, hymnist, elegist, the singing subject, the lyrical I, Anacreon, Horace, Klopstock, Schiller, Walther von der Vogelweide
+
+V:
+  sing [Slang], compose, express
+  pour forth, give voice, utter, voice, confess, lament, rhapsodize
+
+Adj:
+  lyrical, songful, Sapphic, Pindaric
+  poetic, poetical, lyric
+  bardic, Anacreontic, Horatian, Petrarchan, self-expressive
+
+Adv:
+  in song
+  lyrically, from the heart, in his own voice
+
+F:
+  German: meistersinger
+  French: trouvere, poète maudit
+
+Phr:
+  Sappho, the tenth Muse
+  the world in one heart
+  the sweet singer
+
+# ---- Hegel ----
+Def: The lyric poet, a poetic concrete person, is the centre and proper content of lyric, the inner link joining universal reflections and particular feelings into living individuality. The poet does not act or enter dramatic conflict but lends words to inner life so as to awaken the same spirit in hearers, and even a commissioned bard such as Pindar chiefly portrays himself.
+Texts:
+  Aesthetics
+    Poetry › Lyric Poetry › Particular Aspects of Lyric Poetry › The Lyric Poet
+Citations:
+  Thus as the centre and proper content of lyric poetry there must be placed the poetic concrete person, the poet, but he must not proceed to actual deeds and actions or become involved in the movement of dramatic conflicts.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Lyric Poet (tr. Knox)
+    DE: Als der Mittelpunkt und eigentliche Inhalt der lyrischen Poesie hat sich daher das poetische konkrete Subjekt, der Dichter, hinzustellen, ohne jedoch zur wirklichen Tat und Handlung fortzugehen und sich in die Bewegung dramatischer Konflikte zu verwickeln.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 439
+  Consequently in his poems he is not so much concerned to honour the hero whose fame he spreads in this way as to make himself, the poet, heard.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Lyric Poet (tr. Knox)
+    DE: So ehrt er auch in seinen Gedichten nicht sowohl den Helden durch den Ruhm, den er über ihn verbreitet, sondern er läßt sich, den Dichter, hören.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 440
+  For the lyric poet is driven to express in song everything shaped poetically in his heart and mind.
+    — Aesthetics (tr. Knox)

@@ -1,0 +1,54 @@
+# 1214 The Religion of Expediency (Roman)
+# Spirit › 3. Absolute Spirit › II. Religion › β. Determinate Religion
+G: Die Religion der Zweckmäßigkeit oder des Verstandes
+Gloss: The religion of the Romans, in which the gods serve practical ends.
+HGloss: The Roman religion of expediency, gods in the service of the state's ends.
+
+N:
+  the religion of expediency; Roman religion, religion of utility, the gods as useful, Jupiter Capitolinus, Fortuna, the imperial cult, the household gods, augury, auspices
+  the religion of purposiveness, the religion of the understanding, the religion of external purpose, finite purposiveness, external teleology, the religion of dominion, the religion of the Roman state, the Roman pantheon, the Roman gods, Jupiter Optimus Maximus, Juno, Minerva, Mars, Janus, Vesta, the lares, the penates, the genius, numen, the vestals, the pontiffs, the pontifex maximus, the augurs, the haruspices, divination, the omens, the sacred chickens, vow, votive offering, the ex-voto, the triumph, the games, the deified emperor, the apotheosis of the emperor, the fortune of Rome, the eternal city, world-dominion, the prosaic gods, the gods as means, utility, usefulness, serviceableness, practical piety, superstition, the Pantheon
+  usability
+
+V:
+  propitiate, consult the auspices, bargain with the gods
+  use, employ, serve a purpose, make vows, pay vows, take the omens, divine, inaugurate, sacrifice for gain, appease, placate, deify the emperor, dominate, subjugate
+
+Adj:
+  Roman, utilitarian, expedient, prosaic, civic, augural, augurous†, auspicial†, prescious†, extispicious†
+  purposive, useful, serviceable, practical, pragmatic, political, imperial, official, juridical, legalistic, contractual, votive, superstitious, unpoetic, sober, cold, mercenary, Capitoline
+
+Adv:
+  expediently, with the gods' favour
+  usefully, practically, prosaically, for a purpose, for advantage, to the purpose, by vow, for the state, under good auspices
+
+F:
+  German: Zweckmäßigkeit, Verstand, Nützlichkeit
+  Latin: Lares and Penates, pietas, the pax deorum [peace of the gods], do ut des, religio, lares et penates, pontifex maximus, haruspex, auspicia, votum, Fortuna publica, Roma aeterna, ex voto
+
+Phr:
+  do ut des [Lat.]
+  gods of the hearth
+  religio as binding
+
+# ---- Hegel ----
+Def: The Roman religion of expediency or purposiveness unites the religions of beauty and of sublimity, so that both lose their one-sidedness and also their higher content. The gods are reduced to means, and the One gives way to an empirical, universal aim. That aim is Rome itself: Jupiter Capitolinus is the god who makes Rome dominant, an abstract power and not the genuine spiritual One.
+Texts:
+  Lectures on the Philosophy of Religion
+    Determinate Religion (1827) › The Religion of Expediency
+  The Philosophy of History
+    Werke 12, S. 358
+Citations:
+  The religion of beauty loses the concrete individuality of its gods and hence also their ethical, independent content; the gods are reduced to means.
+    — Lectures on the Philosophy of Religion, Determinate Religion (1827) › The Religion of Expediency (tr. Brown, Hodgson and Stewart)
+    DE: Die Religion der Schönheit verliere die konkrete Individualität ihrer Götter sowie ihren selbständigen sittlichen Inhalt: die Götter werden nur zu Mitteln herabgesetzt.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 156 (Parallelstelle)
+  This dominant Rome in the form of a ruling god is Jupiter Capitolinus. He is the principal god who makes Rome dominant—the Jupiter who has the meaning of ruling and has a purpose within the world, and it is the Roman people through whom and for whom he accomplishes this purpose.
+    — Lectures on the Philosophy of Religion, Determinate Religion (1827) › The Religion of Expediency (tr. Brown, Hodgson and Stewart)
+    DE: … und diese sehende Roma in der Form eines herrschenden Gottes ist der Jupiter Capitolimts, ein besonderer Jupiter, denn es gibt viele Jupiter, wohl 300 loves. Dieser lupiter Capitolinus ist nicht Zeus, der der Vater der Götter und Menschen ist, sondern er hat nur den Sinn des Herrschens und seinen Zweck in der Welt, und das römische Volk ist es …
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 165–166 (Parallelstelle)
+  The distinct elements of Roman religion are, according to what has been said, subjective religiosity and a ritualism having for its object purely superficial external aims.
+    — The Philosophy of History (tr. Sibree)
+    DE: Die unterschiedenen Elemente der römischen Religion sind nach dem Gesagten: Die innerliche Religiosität und eine vollkommen äußerliche Zweckmäßigkeit.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 358
+  In the religion of expediency it is accordingly this infinite form that has come to the intuition of self-consciousness.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)

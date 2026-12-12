@@ -209,7 +209,7 @@ Quotations from commentators (so far Hyppolite's *Logique et existence*) go to a
 the page shows below Hegel's citations under its own heading, set apart by a grey rule instead of the accent colour.
 They clarify Hegel's text and never replace it: `Def` stays Hegel's own view, and only the commentator's own sentences
 are taken, not his renderings of Hegel. The sheet's header carries `Section: Secondary` and `Orig: FR` (the
-original's language, which then names the fields: `FR-file`, `FR-cite`, and `FR:` in each block); each block gives the
+original's language, which then names the fields: `FR-file`, `FR-cite`, and `FR:` in each block; `Orig: EN` for an English commentary such as Houlgate, which needs no translation); each block gives the
 original and, where no published translation is at hand, a `Tr:` line, shown as an unsourced translation. The apply
 writes the original, its source line and the translation, and leaves `Texts` alone. A commentary text in copyright is
 kept out of the repository in `work/txt/` (the sheet's header says where to restore it from).

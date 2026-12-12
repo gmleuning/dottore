@@ -1,0 +1,27 @@
+# 1130 Medieval Epic Poetry
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic
+G: Die epische Poesie des christlichen Mittelalters
+Gloss: The epic poetry of the Christian Middle Ages.
+HGloss: Medieval epic, sprung from the fresh spirit of the Middle Ages and settled Catholicism without decisive influence from antiquity.
+
+N:
+  medieval epic poetry; the medieval epic, the chanson de geste, the romance, the heroic epic, the verse romance, the Middle Ages, Christendom, Catholicism
+  minstrel, jongleur, trouvère, troubadour, Minnesinger
+
+Adj:
+  medieval, Christian, Catholic, chivalric, Gothic, feudal
+
+F:
+  French: chanson de geste
+  Middle High German: Heldenepos, höfisches Epos
+
+# ---- Hegel ----
+Def: In the epic poetry of the Christian Middle Ages Hegel first considers the works that grew from the fresh spirit of the Middle Ages and settled Catholicism without direct and decisive influence from ancient literature. Their matter falls into three main elements: national heroic material (the Cid, the Nibelungenlied), religious poems (above all Dante), and chivalry.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  When we cast a glance at the epic poetry of the Christian Middle Ages, we have above all to consider first those works which, without being directly and decisively influenced by the literature and civilization of antiquity, issued from the fresh spirit of the Middle Ages and their established Catholicism.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Wenn wir nun zweitens auf die epische Poesie des christlichen Mittelalters einen Blick werfen, so haben wir zunächst vornehmlich diejenigen Werke zu beachten, welche ohne direkteren und durchgreifenden Einfluß der alten Literatur und Bildung aus dem frischen Geiste des Mittelalters und befestigten Katholizismus hervorgegangen sind.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 404
