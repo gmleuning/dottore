@@ -1,0 +1,25 @@
+# 1318 Bacon and Böhme
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy
+G: Bacon und Böhme
+Gloss: The two founders with whom modern philosophy first appears: Bacon, leader of the philosophy of experience, and Böhme, the German theosopher.
+HGloss: Bacon and Böhme, two wholly disparate individuals and philosophies, with whom modern philosophy makes its first appearance: experience of the finite and the inward intuition of the divine.
+
+N:
+  Bacon and Böhme; the first appearance of modern philosophy; philosophy of experience and theosophy, empiricism and mysticism
+  the English and the German beginnings; worldly man and shoemaker
+
+Adj:
+  disparate, opposed, extreme
+
+F:
+  German: Erfahrungsphilosophie, Theosophie
+
+# ---- Hegel ----
+Def: Modern philosophy first appears in two wholly disparate individuals and philosophies. Baconian philosophy in general means philosophizing that rests on experience and observation of external nature and of human nature, its inclinations, desires and rational and legal determinations, and draws conclusions and general laws from them. At the other extreme stands Böhme, the German theosopher, who places the intellectual world in his own heart. Both have left the beyond: Bacon turns to finite presence, Böhme takes the divine life into self-consciousness.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 74–120
+Citations:
+  Zwei vollkommen disparate Individuen und Philosophien. - Baconischc Philosophie heißt im allgemeinen Philosophieren, das sich auf Erfahrung, Beobachtung der äußerlichen oder geistigen Natur des Menschen in seinen Neigungen, Begierden, vernünftigen, rechtlichen Bestimmungen basiert.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 74
+    Tr: Two wholly disparate individuals and philosophies. Baconian philosophy in general means philosophizing that is based on experience, on observation of external nature or of the spiritual nature of the human being in its inclinations, desires, and rational and legal determinations.

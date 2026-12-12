@@ -1,0 +1,25 @@
+# 1358 Fichte's Reworked System
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy › 3. Fichte
+G: Fichtes neu umgebildetes System
+Gloss: Fichte's later system and popular writings, in which the divine idea and absolute life replace the finite I.
+HGloss: Fichte's reworked system: the later popular presentation of faith, love, hope and religion, without philosophical interest, in which God is absolute being and life.
+
+N:
+  later Fichte; divine idea, absolute being and life, the blessed life
+  popular writings; Way to the Blessed Life, nature of the scholar
+
+Adj:
+  late, popular, edifying, religious
+
+F:
+  German: Anweisung zum seligen Leben, göttliche Idee
+
+# ---- Hegel ----
+Def: In his later, popular writings Fichte set out faith, love, hope and religion without philosophical interest, for a general public. Popularly he says that not the finite I but the divine idea is the ground of all philosophy; all being is living and active in itself, there is no other life than being and no other being than God, who is absolute being and life and who comes forth and reveals himself as the world. These writings have something moving and edifying and may be of great worth for their content, but that content would have to be developed speculatively; this is present only in his earlier philosophical writings, so they cannot be considered in the history of philosophy. Fichte gave his time a great stirring and completed Kantianism.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 388; 413–415
+Citations:
+  Fichte hat eine große Aufregung seiner Zeit gegeben, den Kantianismus vollendet.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 413
+    Tr: Fichte gave a great stirring to his time and completed Kantianism.

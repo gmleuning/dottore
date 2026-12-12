@@ -1,0 +1,36 @@
+# 1336 Wolff
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › ii. Period of the Thinking Understanding › 1. Period of Metaphysics › c. Third Division
+G: Wolff
+Gloss: Christian Wolff, who systematized Leibniz's philosophy and made philosophizing at home in the German language.
+HGloss: Wolff, the teacher of the Germans, who made thought in the form of thought common property, but spun philosophy out into dry understanding by the geometric method.
+
+N:
+  Wolff; Leibnizian-Wolffian philosophy, school metaphysics, rational thoughts
+  ontology, cosmology, rational psychology, natural theology; geometric method, pedantry
+  Tschirnhausen, Thomasius; philosophy in the mother tongue
+
+V:
+  systematize, define, demonstrate, divide into disciplines
+
+Adj:
+  Wolffian, pedantic, systematic, dogmatic
+
+F:
+  German: Vernünftige Gedanken, Verstandesphilosophie, Bestimmtheit statt Determination
+  Latin: methodus geometrica
+
+# ---- Hegel ----
+Def: Christian Wolff (1679–1754), a baker's son from Breslau, professor at Halle, driven out at the instigation of the pietists and recalled by Frederick II, systematized the Leibnizian philosophy, whence it is called Leibnizian-Wolffian. He has immortal merit for the education of the German understanding: he made, not exactly philosophy, but thought in the form of thought into common property, in place of speaking from feeling and representation, and, writing in German, made philosophizing at home in Germany; for a science belongs to a people only when it has it in its own language. But his philosophy is a philosophy of the understanding built on Leibniz in which the speculative has wholly vanished; he divided philosophy into its formal disciplines and spun it out with pedantic application of the geometric method, even to rules for besieging fortresses, a barbarism of pedantry that discredited itself. Its content is already popular philosophy, and it ruled until Kant.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 256–263
+Citations:
+  Wolff hat sich um die Verstandesbildung der Deutschen große Verdienste, unsterbliche Verdienste erworben; er ist es erst, welcher nicht gerade die Philosophie, aber den Gedanken in der Form des Gedankens zum allgemeinen Eigentum gemacht
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 256
+    Tr: Wolff earned great, immortal merit for the education of the understanding of the Germans; he was the first to make, not exactly philosophy, but thought in the form of thought into common property.
+  Wolff hat sich nun in Ansehung der Philosophie vorzüglich in Beziehung auf deutsche allgemeine Bildung verdient gemacht; und er darf vor allen als Lehrer der Deutschen genannt werden.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 258
+    Tr: In respect of philosophy Wolff earned his merit chiefly in relation to general German education; he may be named before all others as the teacher of the Germans.
+  Diese Barbarei des Pedantismus oder dieser Pedantismus der Barbarei so in seiner ganzen Ausführlichkeit und Breitheit dargestellt, hat notwendig sich selbst allen Kredit genommen
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 263
+    Tr: This barbarism of pedantry, or this pedantry of barbarism, set out in all its detail and breadth, necessarily robbed itself of all credit.

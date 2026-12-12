@@ -1,0 +1,37 @@
+# 1309 Ciceronian Popular Philosophy
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › ii. Renaissance and Reformation › 1. Study of the Ancients
+G: Ciceronianische Populärphilosophie
+Gloss: The revived Ciceronian manner of philosophizing from life and experience, as in Petrarch, Erasmus and Montaigne.
+HGloss: Ciceronian popular philosophy, which speaks from the self and its experience and so belongs with the Reformation.
+
+N:
+  Ciceronian popular philosophy; popular philosophizing, worldly wisdom, moral essay, the essay; Petrarch, Erasmus, Montaigne, Charron, Melanchthon
+  philosophy of common sense, practical wisdom, lessons of life
+  the mother tongue, the vernacular; Luther's German Bible
+
+V:
+  speak from oneself, draw on experience, moralize, essay
+
+Adj:
+  Ciceronian, popular, essayistic, vernacular, worldly-wise
+
+F:
+  German: Populärphilosophie, gesunder Menschenverstand, Muttersprache
+  Latin: sermo, humanitas
+  French: essais
+
+# ---- Hegel ----
+Def: The Ciceronian way of philosophizing, also renewed, has no speculative value but this importance for general culture: in it a person speaks from himself as a whole, from his own experience and present. It is popular philosophizing, drawn from inner and outer experience, as in Petrarch and much of Erasmus. After the dry and groundless abstractions of scholasticism such writing is welcome, and in this respect it belongs to the Protestant reform: the principle of leading human beings back into themselves and removing what is foreign to them, even in language. Montaigne and Charron belong to sound common sense rather than to philosophy proper.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 16–17
+Citations:
+  Es ist populäres Philosophieren, wird aus der inneren und äußeren Erfahrung geschöpft.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 16
+    Tr: It is popular philosophizing, drawn from inner and outer experience.
+  Den deutschen Christen das Buch ihres Glaubens in ihre Muttersprache übersetzt zu haben, ist eine der größten Revolutionen, die geschehen konnte
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 16
+    Tr: To have translated the book of their faith into their mother tongue for the German Christians is one of the greatest revolutions that could have happened.
+  Ebenso die populären Schriften von Montaigne, Charron enthalten Anmutiges, Geistreiches, Lehrreiches; sie können nicht zur eigentlichen Philosophie gerechnet werden, sie gehören zum gesunden Menschenverstand.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 17
+    Tr: Likewise the popular writings of Montaigne and Charron contain much that is graceful, witty and instructive; they cannot be counted as philosophy proper, they belong to sound common sense.

@@ -1,0 +1,88 @@
+# 1356 Fichte
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › iii. Newest German Philosophy
+G: Fichte
+Gloss: The thinker who removed the unknowable thing-in-itself and derived the whole world of experience from the activity of the self, which sets itself up and marks out its own limits.
+HGloss: Fichte, who made the I the principle and removed the thing in itself.
+
+N:
+  Fichte; the self-positing I, the I and the not-I, subjective idealism, striving, the vocation of man, intellectual intuition, productive imagination
+
+V:
+  posit, strive, act
+
+Adj:
+  Fichtean, subjective, activist
+
+Adv:
+  by self-positing
+
+F:
+  German: das Ich, Wissenschaftslehre [science of knowledge], Tathandlung [deed-act], Anstoß [check], intellektuelle Anschauung [intellectual intuition], Produktive Einbildungskraft [productive imagination]
+
+Phr:
+  the I posits itself [Fichte]
+  what sort of philosophy one chooses depends on what sort of person one is [Fichte]
+  I = I
+
+# ---- Hegel ----
+Def: Fichte's philosophy is a more consistent development of Kant's. It begins with the I, the transcendental unity of self-consciousness, which is what is certain. Where Kant took the categories empirically from logic, Fichte's great merit is to have called for and attempted their derivation from the I. The I is active and produces its determinations, yet remains burdened with the antithesis of the not-I.
+Texts:
+  Lectures on the History of Philosophy
+    Modern Philosophy › Johann Gottlieb Fichte
+  The Philosophy of Mind
+    §415
+  Aesthetics
+    Werke 13, S. 93
+  The Philosophy of Right
+    §140
+  The Encyclopaedia Logic
+    §131
+  Berlin Writings
+    Werke 11, S. 255
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 115
+    Werke 2, S. 94
+  Jena Writings
+    Werke 2, S. 296
+    Werke 2, S. 11
+Citations:
+  [I]t should be regarded as a more consistent presentation and development of Kant's philosophy.
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Johann Gottlieb Fichte (tr. Brown)
+  Fichte went beyond this, and that is his great merit. He called for, and sought to complete, the derivation or construction of the categories of thought from the I
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Johann Gottlieb Fichte (tr. Brown)
+    DE: Fichte ist weitergegangen, und dies ist sein großes Verdienst; er hat gefordert und zu vollbringen gesucht die Ableitung …
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 393 (Parallelstelle)
+  Fichte's philosophy takes the same standpoint, and Non-I is determined only as object of the I, only in consciousness; it remains an infinite impetus, i.e. a thing-in-itself Both philosophies therefore show that they have not reached the concept and not reached the mind as it is in and for itself, but only as it is in relation to an Other.
+    — Encyclopedia §415 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Fichtesche Philosophie hat denselben Standpunkt, und Nicht-Ich ist nur als Gegenstand des Ich, nur im Bewußtsein bestimmt; es bleibt als unendlicher Anstoß, d. i. als Ding-an-sich.
+    — Enzyklopädie III: Die Philosophie des Geistes, §415, Werke 10, S. 202–203
+  Now so far as concerns the closer connection of Fichte's propositions with one tendency of irony, we need in this respect emphasize only the following points about this irony, namely that [first] Fichte sets up the ego as the absolute principle of all knowing, reason, and cognition, and at that the ego that remains throughout abstract and formal.
+    — Aesthetics (tr. Knox)
+    DE: Was nun den näheren Zusammenhang Fichtescher Sätze mit der einen Richtung der Ironie angeht, so brauchen wir in dieser Beziehung nur den folgenden Punkt herauszuheben, daß Fichte zum absoluten Prinzip alles Wissens, aller Vernunft und Erkenntnis das Ich feststellt, und zwar das durchaus abstrakt und formell bleibende Ich.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 93
+  Fichtesche Philosophie ist Vollendung der Kantischen Philosophie.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 387
+    Tr: Fichte's philosophy is the completion of Kant's philosophy.
+  Fichte hat aber dies Prinzip nicht als Idee, sondern noch im Bewußtsein über das, was wir als Wissen tun, aufgefaßt und in der Gestalt der Subjektivität festgehalten. - »Wissenschaft ist ein System der Erkenntnis durch einen obersten Grundsatz, welcher den Gehalt und die Form des Wissens ausdrüd«.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 391
+    Tr: But Fichte grasped this principle not as idea, but still in consciousness, about what we do as knowing, and held it fast in the shape of subjectivity. "Science is a system of cognition through a highest principle that expresses the content and the form of knowledge."
+  Fichte selbst hat die Einseitigkeit seines Prinzips durch Inkonsequenz am Ende verbessert und damit Sittlichkeit und Wahrheit in ihren Rechten erhalten.
+    — Berliner Schriften, Werke 11, S. 255
+    Tr: Fichte himself in the end improved the one-sidedness of his principle through inconsistency, and so kept ethical life and truth in their rights.
+  Hence Fichte’s philosophy is an authentic product of speculation.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Fichtes Philosophie ist deswegen echtes Produkt der Spekulation.
+    — Jenaer Schriften, Werke 2, S. 115
+  In Fichte’s system identity constitutes itself only as subjective Subject-Object.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Die Identität hat sich im Fichteschen System nur zu einem subjektiven Subjekt-Objekt konstituiert.
+    — Jenaer Schriften, Werke 2, S. 94
+  Fichte hat so das Wissen des Wissens erst zum Bewußtsein gebracht.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 393
+    Tr: Fichte thus first brought the knowledge of knowledge to consciousness.
+  Die Fichtesche Philosophie ist die Synthese beider; sie fordert die Form der Objektivität und der Grundsätze wie Kant, aber setzt den Widerstreit dieser reinen Objektivität gegen die Subjektivität zugleich als ein Sehnen und eine subjektive Identität.
+    — Jenaer Schriften, Werke 2, S. 296
+    Tr: Fichte's philosophy is the synthesis of both; it demands the form of objectivity and of principles as Kant does, but at the same time posits the conflict of this pure objectivity with subjectivity as a longing and a subjective identity.
+  Das reine Denken seiner selbst, die Identität des Subjekts und des Objekts, in der Form Ich = Ich ist Prinzip des Fichteschen Systems
+    — Jenaer Schriften, Werke 2, S. 11
+    Tr: Pure thinking of oneself, the identity of subject and object, in the form I = I, is the principle of Fichte's system.

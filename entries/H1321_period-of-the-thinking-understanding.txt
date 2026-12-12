@@ -1,0 +1,36 @@
+# 1321 Period of the Thinking Understanding
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy
+G: Periode des denkenden Verstandes
+Gloss: Modern philosophy proper, from Descartes on, in which free thinking that starts from itself becomes the principle.
+HGloss: The period of the thinking understanding, in which thinking that proceeds from itself is the principle, first as metaphysics, then in the transition through idealism, skepticism and French philosophy.
+
+N:
+  period of the thinking understanding; modern philosophy proper, philosophy of the new world, the new beginning of philosophy
+  free thought, thinking for oneself, thinking from oneself, the Protestant principle of inwardness
+  rationalism and empiricism, a subordinate opposition; a priori and a posteriori
+  metaphysics of the understanding; skepticism, criticism
+
+V:
+  think for oneself, think from oneself, reflect, prove by thinking
+
+Adj:
+  modern, rationalist, empiricist, metaphysical, understanding
+
+F:
+  German: denkender Verstand, Innerlichkeit, Rationalismus, Empirismus
+
+# ---- Hegel ----
+Def: With this period we first reach the philosophy of the new world: its principle is thinking that proceeds from itself, the inwardness that is the Protestant principle, beginning with Descartes. What is to count must prove itself to my free thinking. This is the first philosophy proper since the Neoplatonists, a new beginning of philosophy. Yet the content is not yet developed necessarily out of thought; thought works on a content given by representation, observation and experience. Hence metaphysics on one side and the particular sciences on the other. The opposition of rationalism and empiricism belongs here, but Hegel calls it a subordinate one, since even the metaphysics that admits only immanent thought takes its content from experience. Its first form is the metaphysics of the thinking understanding; the second is skepticism and criticism directed against it.
+Texts:
+  Lectures on the History of Philosophy
+    Werke 20, S. 120–313
+Citations:
+  In dieser neuen Periode ist das Prinzip das Denken, das von sich ausgehende Denken, - diese Innerlichkeit, die überhaupt in Rücksicht auf das Christentum aufgezeigt und die das protestantische Prinzip ist.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 120
+    Tr: In this new period the principle is thinking, thinking that proceeds from itself: this inwardness, which was shown in general with respect to Christianity and which is the Protestant principle.
+  Es ist der Gegensatz von Rationalismus und Empirismus, aber es ist ein untergeordneter, weil auch das Philosophieren, was nur den immanenten Gedanken gelten lassen will, nicht methodisch Entwickeltes aus der Notwendigkeit des Denkens nimmt
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 121
+    Tr: It is the opposition of rationalism and empiricism, but it is a subordinate one, because even the philosophizing that will let only immanent thought count does not take what it develops methodically from the necessity of thinking.
+  Die Form der Philosophie, welche durch das Denken zunächst erzeugt wird, ist die der Metaphysik, die Vorm des denkenden Verstandes; die zweite ist der Skeptizismus und Kritizismus gegen den denkenden Verstand, gegen die Metaphysik als solche und gegen das Allgemeine des Empirismus.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 122
+    Tr: The form of philosophy that thinking first produces is that of metaphysics, the form of the thinking understanding; the second is skepticism and criticism against the thinking understanding, against metaphysics as such and against the universal of empiricism.
