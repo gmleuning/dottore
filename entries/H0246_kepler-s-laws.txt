@@ -51,3 +51,8 @@ Citations:
     — Encyclopedia §270, Addition (tr. Miller)
     DE: Alles kommt auf den Beweis an, daß die Bahn elliptisch sei; dieses hat aber Newton nicht bewiesen, und doch ist es der Nerv des Keplerschen Gesetzes.
     — Enzyklopädie II: Die Naturphilosophie, §270 Zusatz, Werke 9, S. 99
+
+# ---- Secondary ----
+Secondary:
+  The logical derivation of specific laws of nature, such as Galileo’s law of fall and Kepler’s laws of planetary motion, occurs in Hegel’s philosophy of nature, but, as we shall see, the conceptual foundation for such laws is provided by the pure logic of being (specifically, the doctrine of measure)
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 105

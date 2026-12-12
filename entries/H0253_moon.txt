@@ -54,3 +54,8 @@ Citations:
   Das Spröde, der Mond, ist darum undurchsichtig, der Komet aber durchsichtig.
     — Enzyklopädie II: Die Naturphilosophie, §317 Zusatz, Werke 9, S. 228
     Tr: The brittle, the moon, is therefore opaque, but the comet is transparent.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  But Hegel was not so stupid as not to realize how important the linking of the non-falling Moon with the falling apple was. To explain that “antithesis” involved achieving a true “concept”–and it was not the “explanation of nothing at all.”
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 312

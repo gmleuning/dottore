@@ -63,3 +63,9 @@ Citations:
     — Encyclopedia §270, Addition (tr. Miller)
     DE: Der Planet ist, als das Dritte, der Schluß, mit dem wir das Ganze haben; diese Vierheit der Himmelskörper bildet das vollendete System der vernünftigen Körperlichkeit.
     — Enzyklopädie II: Die Naturphilosophie, §270 Zusatz, Werke 9, S. 104
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Erde ist die natürliche Form des logischen Grundes, als negative Einheit des Gegensatzes etc.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 417
+    Tr: The earth is the natural form of the logical ground, as the negative unity of the opposition, etc.

@@ -190,3 +190,9 @@ Citations:
     — Encyclopedia §275, Addition (tr. Miller)
     DE: Indem die Bewegung in sich zurückgegangen ist, so hat die himmlische Sphäre ihr selbständiges ideales Leben in sich vollendet und beschlossen …
     — Enzyklopädie II: Die Naturphilosophie, §275 Zusatz, Werke 9, S. 111
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  In der Repulsion der Atome ist also die Materialität derselben, die im Fall nach gerader Linie, und die Formbestimmung derselben, die in der Declination ponirt war, synthetisch vereinigt.
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Teil II, Erstes Kapitel „Die Declination des Atoms von der graden Linie“, MEGA I/1, S. 39
+    Tr: In the repulsion of the atoms, therefore, their materiality, which was posited in the fall in a straight line, and their form-determination, which was posited in the declination, are synthetically united.

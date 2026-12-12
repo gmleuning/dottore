@@ -49,3 +49,9 @@ Citations:
     — Encyclopedia §357, Addition (tr. Miller)
     DE: Der Organismus muß also das Äußerliche als subjektiv setzen, es sich erst zu eigen machen, mit sich identifizieren, und das ist das Assimilieren.
     — Enzyklopädie II: Die Naturphilosophie, §357 Zusatz 1, Werke 9, S. 464
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Natur ist der unorganische Leib des Menschen, nämlich die Natur, so weit sie nicht selbst menschlicher Körper ist.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Die entfremdete Arbeit“, MEGA I/2, S. 368
+    Tr: Nature is the inorganic body of man, namely nature insofar as it is not itself the human body.

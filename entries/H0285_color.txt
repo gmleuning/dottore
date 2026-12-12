@@ -126,3 +126,8 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Der Schatten, den das Kerzenlicht projiziert, von dem Tageslicht des Morgens erleuchtet, wird blau; der Schatten, den Tageslicht wirft (der schwächer ist, und um welchen aufkommen zu lassen man sich vom Licht entfernen muß), vom Kerzenlicht erhellt, wird rot. - Der Schatten, vom Kerzenlicht geworfen, ganz nahe an das Licht gehalten, schimmert gegen das Grünliche hin.
     — Jenaer Schriften, Werke 2, S. 541
+
+# ---- Secondary ----
+Secondary:
+  Hegel is unjust to the conceptual achievements that we owe to the mathematical schematization of Nature. His antipathy to Newton's metaphysics certainly led him to adopt mistaken views in optics and color theory himself. But we can hardly deny that his metaphysical objections were sound, and that his insistence on the dynamic concept of force as a “unity of opposites” was right.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 478

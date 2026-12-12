@@ -51,3 +51,9 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: In der Musik ist der Ton das Verklingende, Haltlose, das einer Festigkeit, wie der Takt sie hereinbringt, schlechthin bedarf; die Rede aber braucht dies Feste nicht, weil sie einerseits in der Vorstellung selbst ihren Anhalt hat und andererseits sich überhaupt nicht vollständig in das Äußerliche des Klingens und Verklingens hineinlegt, sondern gerade die innere Vorstellung zu ihrem wesentlichen Kunstelemente behält.
     — Vorlesungen über die Ästhetik III, Werke 15, S. 296
+
+# ---- Secondary ----
+Secondary:
+  Musik, und wohl jegliche Kunst, findet den Impuls, der jeweils den ersten Takt beseelt, nicht sogleich erfüllt, sondern erst im artikulierten Verlauf.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 26
+    Tr: Music, and probably every art, finds the impulse that animates the first bar fulfilled not at once but only in the articulated course.

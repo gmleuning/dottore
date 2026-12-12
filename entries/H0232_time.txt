@@ -197,3 +197,23 @@ Citations:
     — Encyclopedia §258, Remark (tr. Miller)
     DE: Die Zeit ist dasselbe Prinzip als das Ich = Ich des reinen Selbstbewußtseins; aber dasselbe oder der einfache Begriff noch in seiner gänzlichen Äußerlichkeit und Abstraktion, - als das angeschaute bloße Werden, das reine Insichsein als schlechthin ein Außersichkommen.
     — Enzyklopädie II: Die Naturphilosophie, §258 Anmerkung, Werke 9, S. 49
+
+# ---- Secondary ----
+Secondary:
+  Die Zeit verliert damit ihren qualitativen, veränderlichen, flußartigen Charakter: sie erstarrt zu einem genau umgrenzten, quantitativ meßbaren, von quantitativ meßbaren »Dingen« (den verdinglichten, mechanisch objektivierten, von der menschlichen Gesamtpersönlichkeit genau abgetrennten »Leistungen« des Arbeiters) erfüllten Kontinuum: zu einem Raum.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, I
+    Tr: Time thereby loses its qualitative, changeable, flowing character: it congeals into a precisely bounded, quantitatively measurable continuum filled with quantitatively measurable “things” (the reified, mechanically objectified “performances” of the worker, precisely severed from the human personality as a whole): into a space.
+  If time is ‘the being which, in being, is not and in non-being, is’, then this also means, rigorously put: ‘Time itself is not what it is.’ Time is not always (simultaneously, successively, and permanently) the same as itself. The concept of time has its own moments: it differentiates itself and thus temporalizes itself.
+    — Catherine Malabou, The Future of Hegel (1996), tr. Lisabeth During (2005), p. 14
+  Die Zeit dagegen ist das Feuer des Wesens, das die Erscheinung ewig verzehrt, und ihr den Stempel der Abhängigkeit und Wesenlosigkeit aufdrückt.
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Teil II, Viertes Kapitel „Die Zeit“, MEGA I/1, S. 49
+    Tr: Time, by contrast, is the fire of essence, which eternally consumes appearance and stamps on it the mark of dependence and essencelessness.
+  Die Arbeit ist das lebendige, gestaltende Feuer; die Vergänglichkeit der Dinge, ihre Zeitlichkeit, als ihre Formung durch die lebendige Zeit.
+    — Karl Marx, Grundrisse (1857–58), Kapitel vom Kapital, MEW 42, S. 278
+    Tr: Labour is the living, form-giving fire; the transitoriness of things, their temporality, as their formation by living time.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Ökonomie der Zeit, darin löst sich schließlich alle Ökonomie auf.
+    — Karl Marx, Grundrisse (1857–58), Kapitel vom Geld, MEW 42, S. 105
+    Tr: Economy of time: into this all economy finally resolves itself.

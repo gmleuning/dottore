@@ -88,3 +88,18 @@ Citations:
   Das reine Denken seiner selbst, die Identität des Subjekts und des Objekts, in der Form Ich = Ich ist Prinzip des Fichteschen Systems
     — Jenaer Schriften, Werke 2, S. 11
     Tr: Pure thinking of oneself, the identity of subject and object, in the form I = I, is the principle of Fichte's system.
+
+# ---- Secondary ----
+Secondary:
+  Im Idealismus – am ausdrücklichsten bei Fichte – waltet bewußtlos die Ideologie, das Nichtich, l'autrui, schließlich alles an Natur Mahnende sei minderwertig, damit die Einheit des sich selbst erhaltenden Gedankens getrost es verschlingen darf.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 31
+    Tr: In idealism, most explicitly in Fichte, the ideology holds sway unconsciously that the not-I, l'autrui, and finally everything that recalls nature is inferior, so that the unity of self-preserving thought may swallow it with a clear conscience.
+  Nachdem bereits Kant in der methodisch vielfach falsch verstandenen und zur Vernunftkritik in falschen Gegensatz gebrachten »Kritik der praktischen Vernunft« die theoretisch (kontemplativ) unüberwindlichen Schranken als praktisch lösbar aufzuzeigen versucht hat, stellt Fichte das Praktische, das Handeln, die Tätigkeit in den methodischen Mittelpunkt der vereinheitlichten Gesamtphilosophie.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, II: „Die Antinomien des bürgerlichen Denkens“
+    Tr: After Kant, in the Critique of Practical Reason, so often misunderstood in method and set in false opposition to the critique of reason, had already tried to show that the limits insurmountable in theory (contemplatively) could be resolved in practice, Fichte puts the practical, action, activity at the methodical centre of a unified philosophy as a whole.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Das bestimmt das System als reines Werden, reinen Prozeß, schließlich jenes absolute Erzeugen, zu welchem Fichte, insofern der authentische Systematiker der Philosophie, das Denken erklärt.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 35
+    Tr: This determines the system as pure becoming, pure process, finally as that absolute producing which Fichte, in this respect the authentic systematizer of philosophy, declares thinking to be.

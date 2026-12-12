@@ -47,3 +47,8 @@ Citations:
     — The Philosophy of Right §205 (tr. Knox, rev. Houlgate)
     DE: Der allgemeine Stand hat die allgemeinen Interessen des gesellschaftlichen Zustandes zu seinem Geschäfte; der direkten Arbeit für die Bedürfnisse muß er daher entweder durch Privatvermögen oder dadurch enthoben sein, daß er vom Staat, der seine Tätigkeit in Anspruch nimmt, schadlos gehalten wird, so daß das Privatinteresse in seiner Arbeit für das Allgemeine seine Befriedigung findet.
     — Grundlinien der Philosophie des Rechts, §205, Werke 7, S. 357
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  A competent bureaucracy, selected by tough examinations, is the true social basis and substance of the state.
+    — Henri Lefebvre, Hegel, Marx, Nietzsche, or The Realm of Shadows (1975), tr. David Fernbach (2020), p. 12

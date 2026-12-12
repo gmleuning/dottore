@@ -69,3 +69,17 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
     DE: Am schädlichsten ist es, sich vor Irrtümern bewahren zu wollen. Die Furcht, aktiv sich Irrtum zu schaffen, ist die Behaglichkeit und die Begleitung von absolut passivem Irrtum. … Diese Steinheit oder Steinigkeit oder Steinernheit … diese Strengflüssigkeit ist es, auf die man Verzicht tun muß. Die Bildsamkeit, nicht das instinktmäßige non aridet, ist die Wahrheit.
     — Jenaer Schriften, Werke 2, S. 550
+
+# ---- Secondary ----
+Secondary:
+  Das Grosse an der Hegelschen Phänomenologie und ihrem Endresultate – der Dialektik, der Negativität als dem bewegenden und erzeugenden Princip – ist also, einmal daß Hegel die Selbsterzeugung des Menschen als einen Proceß faßt, die Vergegenständlichung als Entgegenständlichung, als Entäusserung, und als Aufhebung dieser Entäusserung; daß er also das Wesen der Arbeit faßt und den gegenständlichen Menschen, wahren, weil wirklichen Menschen, als Resultat seiner eignen Arbeit begreift.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 404 f.
+    Tr: What is great in Hegel’s Phenomenology and its final result, the dialectic of negativity as the moving and generating principle, is therefore first that Hegel grasps the self-generation of the human being as a process, objectification as de-objectification, as externalization, and as the sublation of this externalization; that he therefore grasps the essence of labour and comprehends objective man, true because actual man, as the result of his own labour.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  The Hegel of Kojève was exclusively that of the Phenomenology of Spirit, taken as the idealism of the scissions of self-consciousness, held in the ascending metaphor that follows from sensible immediacy to absolute knowledge, with, at its heart, the master-slave dialectic.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 11
+  Die Phänomenologie ist daher die verborgne, sich selbst noch unklare und mysticirende Kritik; aber insofern sie die Entfremdung des Menschen – wenn auch der Mensch nur in der Gestalt des Geistes erscheint – festhält liegen in ihr alle Elemente der Kritik verborgen und oft schon in einer weit den hegel’schen Standpunkt überragenden Weise vorbereitet und ausgearbeitet.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 404
+    Tr: The Phenomenology is therefore the hidden critique, still unclear to itself and mystifying; but insofar as it holds fast to the alienation of the human being, even though the human being appears only in the shape of spirit, all the elements of critique lie hidden in it, and are often already prepared and worked out in a way that rises far above Hegel’s own standpoint.

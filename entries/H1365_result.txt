@@ -30,3 +30,17 @@ Citations:
   Er schreitet immer vorwärts zu, weil nur der Geist ist Fortschreiten.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 456
     Tr: It always strides forward, because only spirit is progress.
+
+# ---- Secondary ----
+Secondary:
+  Philosophy, for its part, is the duplicate and shadow of the completed political system: the perfect philosophical system consecrates, legitimates, founds it. Philosophy as such is perfected in Hegelianism, which sums up and condenses its history; it finds full realization in the state to which the system brings theory.
+    — Henri Lefebvre, Hegel, Marx, Nietzsche, or The Realm of Shadows (1975), tr. David Fernbach (2020), p. 13
+  Ihr verlangt, daß man an wirkliche Lebenskeime anknüpfen soll, aber ihr vergeßt, daß der wirkliche Lebenskeim des deutschen Volkes bisher nur unter seinem Hirnschädel gewuchert hat. Mit einem Worte: Ihr könnt die Philosophie nicht aufheben, ohne sie zu verwirklichen.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844), MEGA I/2, S. 176
+    Tr: You demand that one link up with actual seeds of life, but you forget that the actual seed of life of the German people has so far flourished only under its skull. In a word: you cannot sublate philosophy without actualizing it.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Der Kopf dieser Emancipation ist die Philosophie, ihr Herz das Proletariat. Die Philosophie kann sich nicht verwirklichen ohne die Aufhebung des Proletariats, das Proletariat kann sich nicht aufheben ohne die Verwirklichung der Philosophie.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie. Einleitung (1844), MEGA I/2, S. 183
+    Tr: The head of this emancipation is philosophy, its heart the proletariat. Philosophy cannot actualize itself without the sublation of the proletariat; the proletariat cannot sublate itself without the actualization of philosophy.

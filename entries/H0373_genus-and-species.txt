@@ -61,3 +61,18 @@ Citations:
     — Encyclopedia §370, Addition (tr. Miller)
     DE: Es gibt nur einen Typus des Tiers (§ 352 Zus., S. 436), und alles Verschiedene ist nur Modifikation desselben.
     — Enzyklopädie II: Die Naturphilosophie, §368 Zusatz, Werke 9, S. 503–504
+
+# ---- Secondary ----
+Secondary:
+  In Hegel's logical theory, the specification of a concept is the sundering of the species (two or more) from the original concept; and, since the concept still subsists in antithesis to the sundered species, the genus is necessarily a species of itself. In the case of Life it is the human species that is identical with the genus from which the others are (logically) sundered.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 488
+  Die Anatomie des Menschen ist ein Schlüssel zur Anatomie des Affen. Die Andeutungen auf Höhres in den untergeordnetren Tierarten können dagegen nur verstanden werden, wenn das Höhere selbst schon bekannt ist.
+    — Karl Marx, Grundrisse, Einleitung (1857), MEW 42, S. 39
+    Tr: The anatomy of man is a key to the anatomy of the ape. The intimations of something higher in the subordinate animal species can, on the other hand, be understood only when the higher itself is already known.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  He only overthrows the stable species in the interest of a stable universal continuum; but his acceptance of the essential fluidity of nature as an image of Reason, his willingness to admit that the exuberance of nature was essential, not accidental, implies that he was conceptually prepared for the Darwinian revolution long before it happened.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 488
+  It is right to specify the animal types in terms of their means of mutual attack and defence (or escape) because that is how the animals distinguish themselves.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 484

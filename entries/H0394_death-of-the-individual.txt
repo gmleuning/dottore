@@ -89,3 +89,15 @@ Citations:
     — The Phenomenology of Spirit ¶451 (tr. Pinkard)
     DE: Diese Allgemeinheit, zu der der Einzelne als solcher gelangt, ist das reine Sein, der Tod; es ist das unmittelbare natürliche Gewordensein, nicht das Tun eines Bewußtseins.
     — Phänomenologie des Geistes, Werke 3, S. 332
+
+# ---- Secondary ----
+Secondary:
+  Wenn das Tier, welches das natürliche Sein des Menschen ausmacht, nicht sterben würde, mehr noch, wenn der Mensch nicht den Tod in sich hätte als Quelle seiner Angst, die umso stärker ist, als er sie sucht, ersehnt und sich manchmal sogar freiwillig auferlegt, gäbe es weder Mensch noch Freiheit, weder Geschichte noch Individuum.
+    — Georges Bataille, „Hegel, der Tod und das Opfer“ (1955), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: If the animal that makes up man's natural being did not die, and more than that, if man did not have death within him as the source of his anguish, which is all the stronger because he seeks it, longs for it and sometimes even imposes it on himself of his own will, there would be neither man nor freedom, neither history nor individual.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Aber der Tod des Tieres ist das Werden des Bewusstseins.
+    — Georges Bataille, „Hegel, der Tod und das Opfer“ (1955), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: But the death of the animal is the becoming of consciousness.

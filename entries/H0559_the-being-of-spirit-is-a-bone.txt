@@ -42,3 +42,8 @@ Citations:
     — The Phenomenology of Spirit ¶344 (tr. Pinkard)
     DE: Er ist das unendliche Urteil, daß das Selbst ein Ding ist, - ein Urteil, das sich selbst aufhebt.
     — Phänomenologie des Geistes, Werke 3, S. 260
+
+# ---- Secondary ----
+Secondary:
+  First then, the truth that "the spirit is not a bone" is easily grasped, because the proposition "the spirit is a bone" is an infinite judgment. To put this another way, the proposition involves a category mistake: a bone is logically not the kind of thing that "the spirit" can be.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 595
