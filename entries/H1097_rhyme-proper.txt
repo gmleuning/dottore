@@ -1,0 +1,26 @@
+# 1097 Rhyme Proper
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › ii. Rhyme
+G: Der eigentliche Reim
+Gloss: Full end-rhyme, and the stanza forms built on it.
+HGloss: Rhyme proper, the full echo of like sounds at the line's end, in which the modern inward self hears itself; with it the rhymed stanza forms.
+
+N:
+  rhyme proper; full rhyme, perfect rhyme, stanza forms, rhyme royal, Spenserian stanza, ballad stanza
+  end-rhyme, rhyme scheme, couplet, sonnet, internal rhyme, masculine rhyme, feminine rhyme, eye rhyme, tercet, rime riche, like ending, end-sound
+  quatrain, sestet, octave, refrain, envoi, triplet, distich
+  ottava rima, terza rima
+
+# ---- Hegel ----
+Def: Rhyme proper brings to maturity what alliteration and assonance achieve imperfectly: a complete accord between whole stems apart from initial letters, with one, two or three syllables. Its place is the line's end, in simple return or artful interlacings that satisfy, tease and content the ear, and lyric, loving it for its subjectivity, develops it into stanza systems.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhyme
+Citations:
+  What in this way alliteration and assonance are qualified to achieve only imperfectly, rhyme finally brings to life in full maturity.
+    — Aesthetics, Versification › Rhyme (tr. Knox)
+    DE: Yy) Was nun in dieser Weise Alliteration und Assonanz nur unvollständig herauszustellen befugt sind, bringt endlich der Reim zur reifsten Erscheinung.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 313
+  Amongst the particular sorts of poetry it is especially lyric which is fondest of using rhymes owing to its subjective character, i.e. its inner feeling and its mode of expressing it.
+    — Aesthetics, Versification › Rhyme (tr. Knox)
+    DE: Unter den besonderen Arten der Dichtkunst ist es vornehmlich die lyrische Poesie, welche ihrer Innerlichkeit und subjektiven Ausdrucksweise wegen sich am liebsten des Reimes bedient und dadurch das Sprechen selbst schon zu einer Musik der Empfindung und melodischen Symmetrie …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 314

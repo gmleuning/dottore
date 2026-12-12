@@ -1,0 +1,26 @@
+# 1088 Sense-Accent
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 2. Poetic Expression › c. Versification › i. Rhythmic Verse › 2. Accent
+G: Sinnakzent
+Gloss: The stress that falls by meaning on the important word, which may cross the metrical accent.
+HGloss: The sense-accent, which the meaning lays on the significant word and which may agree or contend with the metrical accent.
+
+N:
+  sense-accent; logical stress, rhetorical accent, sense stress, meaning-stress, word accent
+
+Adj:
+  emphatic
+
+# ---- Hegel ----
+Def: Sense accent is the emphasis syllables and words receive from the poetic idea they signify, which hovers over their metrical value, stressing some and setting back others as insignificant, so that spiritual life is breathed into the verse. Poetry must not yield to it so far as directly to oppose the rules of metre.
+Texts:
+  Aesthetics
+    Poetry › Poetic Expression › Versification › Rhythmic Versification
+Citations:
+  Besides, however, in the second place, there hovers over all the validity that syllables and words have in their metrical position, the value that they have of signifying a poetical idea.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: … ßß) Außerdem aber zweitens schwebt über aller Gültigkeit der Silben und Wörter innerhalb ihrer metrischen Stellung der Wert dessen, was sie von Seiten der poetischen Vorstellung her bedeuten.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 299
+  Owing to this immanent sense of theirs they likewise become relatively emphasized or must be put in the background as insignificant, and in this way alone is the ultimate extreme of spiritual life breathed into the verse. But poetry must not yield to this to the extent of directly opposing the rhythmic rules of metre.
+    — Aesthetics, Versification › Rhythmic Versification (tr. Knox)
+    DE: Durch diesen ihnen immanenten Sinn werden sie deshalb gleichfalls relativ herausgehoben oder müssen als bedeutungsloser zurückstehen, wodurch dem Verse nun erst die letzte geistige Spitze der Lebendigkeit eingehaucht ist. Doch darf die Poesie hierin füglich nicht so weit gehen, daß sie sich in dieser Rücksicht den rhythmischen Regeln des Metrums direkt gegenüberstellt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 299

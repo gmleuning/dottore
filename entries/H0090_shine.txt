@@ -17,7 +17,7 @@ V:
   give a false impression
 
 Adj:
-  seeming, apparent, ostensible, outward, superficial, surface, skin-deep, specious, illusory, illusive, delusive, chimerical, phantasmal, spectral &c H1166, shadowy, unreal, insubstantial, hollow, empty, sham, spurious &c H0710, factitious, meretricious; nugatory, nonessential
+  seeming, apparent, ostensible, outward, superficial, surface, skin-deep, specious, illusory, illusive, delusive, chimerical, phantasmal, spectral &c H1201, shadowy, unreal, insubstantial, hollow, empty, sham, spurious &c H0710, factitious, meretricious; nugatory, nonessential
   visionary &c H0656, immaterial &c H0232, dreamy, ethereal, airy, cloud built, cloud formed, gossamery
   make-believe, counterfeit, pseudo, so-called, pretended, feigned
   deceptive, plausible
@@ -91,3 +91,5 @@ Secondary:
   Il faut donc prendre l'apparence en elle-même, et non pas comme l'apparence d'un être caché
     — Jean Hyppolite, Logique et existence (1953), p. 113
     Tr: Shine must therefore be taken in itself, and not as the shine of a hidden being
+  For Hegel, Schein is not “mere appearance” in the sense of error and illusion.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 164

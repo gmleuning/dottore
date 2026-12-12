@@ -1,0 +1,28 @@
+# 1126 Pre-Christian Germanic Poetry
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic
+G: Die vorchristlichen Überreste der neuen Völkerschaften
+Gloss: The poetry surviving from the heathen days of the Celtic and Germanic peoples.
+HGloss: The poetic remains from the pre-Christian days of the new peoples, kept mostly by oral tradition and so not unharmed.
+
+N:
+  pre-Christian Germanic poetry; heathen poetry, Celtic poetry, Gaelic poetry, Welsh bardic poetry, the Welsh triads, Norse poetry, Old Norse, skaldic verse, the sagas
+  bard, skald, oral tradition, lay, heroic lay
+
+Adj:
+  pagan, heathen, Germanic, Celtic, Gaelic, Nordic, Norse, bardic, northern, misty
+
+F:
+  Old Norse: skáld [poet], kviða [lay]
+  Welsh: bardd [bard], trioedd [triads]
+  German: Bardengesang
+
+# ---- Hegel ----
+Def: The first group of romantic epic is the poetic remains that survive from the pre-Christian days of the new peoples, mostly through oral tradition and so not unharmed: the poems ascribed to Ossian, Welsh bardic songs with their triads, the heroic songs of the older Edda and the Norse myths of the gods.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  In a first group we may include all the poetic remains which have survived from the pre-Christian days of these new peoples, for the most part in oral tradition and therefore not unimpaired.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Zu einer ersten Gruppe können wir alle die poetischen Überreste rechnen, welche sich noch aus den vorchristlichen Tagen der neuen Völkerschaften größtenteils durch mündliche Tradition und deshalb nicht unversehrt erhalten haben.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 402

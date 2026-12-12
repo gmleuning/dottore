@@ -1,0 +1,72 @@
+# 1308 Spinoza
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › d. Modern Philosophy › i. Rationalism
+G: Spinoza
+Gloss: The thinker who overcame the split between mind and matter by making both aspects of a single infinite substance, God or nature, of which all things are passing modes.
+HGloss: Spinoza, the one substance, the necessary beginning of all philosophy.
+
+N:
+  Spinoza; the one substance, God or nature, mode, affect, affection, attribute, adequate ideas, monism, pantheism, parallelism, ratio, conatus, determinism, the Ethics, tractatus, blessedness; Spinozism, acosmism
+
+V:
+  unify, determine, see under the aspect of eternity
+
+Adj:
+  Spinozist, monist, pantheist, determinist
+
+Adv:
+  under the aspect of eternity, necessarily
+
+F:
+  Latin: affectus, scientia intuitiva, natura naturans, natura naturata, beatitudo, imaginatio
+
+Phr:
+  Deus sive Natura, sub specie aeternitatis, amor dei intellectualis, determinatio negatio est, conatus sese conservandi [Lat]. Worship likeness and images, that is paper and ink [Spinoza], entweder Spinozismus oder keine Philosophie [Ger.] [Hegel, Lectures on the History of Philosophy]
+  omnis determinatio est negatio [Hegel, Lat.], der gottbetrunkene Mensch [Novalis, Ger.], le prince des philosophes [Deleuze, Fr.]
+
+# ---- Hegel ----
+Def: For Spinoza only absolute substance truly is, the unity of thinking and being, and the particular is something altogether limited. The great merit of this way of thinking, which must be the foundation of every authentic view, is its renunciation of everything determinate for the One; what is unsatisfying is that the One is fixed and immobile, and the free subject a mere transient modification.
+Texts:
+  Lectures on the History of Philosophy
+    Modern Philosophy › Benedict Spinoza
+  The Science of Logic
+    Werke 5, S. 178–179
+    Werke 5, S. 291
+  The Encyclopaedia Logic
+    §50
+    §77
+    §150
+  Lectures on the Philosophy of Religion
+Citations:
+  Spinoza's simple reality [das Einfache] is absolute substance; only absolute substance truly is
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Benedict Spinoza (tr. Brown)
+    DE: Der einfache Gedanke des Spinozistischen Idealismus ist: Was wahr ist, ist schlechthin nur die eine Substanz …
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 161 (Parallelstelle)
+  The great merit of the Spinozist way of thinking in philosophy is its renunciation of everything determinate and particular, and its orientation solely to the One—heeding and honoring only the One, acknowledging it alone.
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Benedict Spinoza (tr. Brown)
+    DE: Es ist das Großartige der Denkungsart des Spinoza, auf alles Bestimmte, Besondere verzichten zu können und sich nur zu verhalten zu dem Einen, nur dies achten zu können; es ist ein großartiger Gedanke, der aber nur die Grundlage aller wahrhaften Ansicht sein muß.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 167 (Parallelstelle)
+  This view [Ansicht] must be the foundation of every authentic view.
+    — Lectures on the History of Philosophy 1825–6, Modern Philosophy › Benedict Spinoza (tr. Brown)
+  Thus the being of the Eleatics or the Spinozistic substance are only the abstract negation of all determinateness, without ideality being posited in them – in the case of Spinoza, as it will be further mentioned below, infinity is only the absolute affirmation of a thing, consequently only the unmoved unity; substance does not therefore ever attain the determination of being-for-itself, even less so of subject and of spirit.
+    — The Science of Logic (tr. di Giovanni)
+    DE: So ist das eleatische Sein oder die spinozische Substanz nur die abstrakte Negation aller Bestimmtheit, ohne daß in ihr selbst die Idealität gesetzt wäre; - bei Spinoza ist, wie weiter unten erwähnt werden wird, die Unendlichkeit nur die absolute Affirmation eines Dinges, somit nur die unbewegte Einheit; die Substanz kommt daher nicht einmal zur Bestimmung des Fürsichseins, viel weniger des Subjekts und des Geistes.
+    — Wissenschaft der Logik I, Werke 5, S. 178–179
+  Spinoza was by descent a Jew, and on the whole it is the Oriental intuition, according to which everything finite appears as something merely transient and ephemeral, that has found in his philosophy its expression at the level of thought.
+    — Encyclopedia §150, Addition (tr. Geraets, Suchting and Harris)
+    DE: Spinoza war seiner Herkunft nach ein Jude, und es ist überhaupt die orientalische Anschauung, nach welcher alles Endliche bloß als ein Vorübergehendes, als ein Verschwindendes erscheint, welche in seiner Philosophie ihren gedankenmäßigen Ausdruck gefunden hat.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §150, Werke 8, S. 295
+  That is what Spinoza's nature [is, or] the matter and nature of the materialists and naturalists: a natural totality, which in its actual, intuited existence, however, is just this infinite multiplicity of changing things; and even if in its extension it is boundless, this extension is precisely the form that belongs only to representation.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+  But for Spinoza substance and its absolute unity has the form of an unmoved unity, that is, a unity which is not self-mediated, a rigidity in which there is no place yet for the concept of the negative unity of the self, of subjectivity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber bei Spinoza hat die Substanz und deren absolute Einheit die Form von unbewegter, d. i. nicht sich mit sich selbst vermittelnder Einheit, von einer Starrheit, worin der Begriff der negativen Einheit des Selbst, die Subjektivität, sich noch nicht findet.
+    — Wissenschaft der Logik I, Werke 5, S. 291
+  It is true that the absolute substance of Spinoza is not yet the absolute spirit, and it is rightly required that God must be determined as absolute spirit.
+    — Encyclopedia §50 (tr. Geraets, Suchting and Harris)
+    DE: Die absolute Substanz Spinozas ist freilich noch nicht der absolute Geist, und es wird mit Recht gefordert, daß Gott als absoluter Geist bestimmt werden müsse.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §50, Werke 8, S. 133
+  Spinozas System ist der in den Gedanken erhobene absolute Pantheismus und Monotheismus.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 164
+    Tr: Spinoza's system is absolute pantheism and monotheism raised into thought.
+  Spinoza's substance is the universal, and consequently the abstract, determination.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
