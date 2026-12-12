@@ -1,0 +1,29 @@
+# 1136 Arthurian Cycle
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › ii. Medieval Epic Poetry › cc. Chivalric Epic › 1. Saga-Cycles
+G: Der Sagenkreis von König Arthur und der Tafelrunde
+Gloss: The romances of King Arthur, the Round Table and the Grail.
+HGloss: The English cycle of Arthur and the Round Table, mixing legend, knighthood, service of ladies and fealty with Christian mysticism around the Grail.
+
+N:
+  Arthurian cycle; the matter of Britain, Arthurian romance, King Arthur, the Round Table, Camelot, Guinevere, Lancelot, Gawain, Percival, Parzival, Galahad, Tristan and Isolde, Merlin, Mordred, Avalon
+  the Holy Grail, the Grail quest, the Fisher King, Prester John
+  Chrétien de Troyes, Wolfram von Eschenbach, Malory
+
+Adj:
+  Arthurian, Anglo-Norman, courtly, knightly, mystical, allegorical
+
+F:
+  French: matière de Bretagne, le Graal
+  Middle High German: der Gral, Artusroman
+  Welsh: Arthur
+
+# ---- Hegel ----
+Def: A second circle of legends arises in England around King Arthur and the Round Table. Legend, Anglo-Norman knighthood, service of ladies and vassal fidelity mix murkily and fantastically with allegorical Christian mysticism, since a chief aim of the knights is the search for the Holy Grail, around which the most varied web of adventures is spun until the fellowship flees to Prester John in Abyssinia.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:
+  One chief aim of all the knightly exploits is the search for the Holy Grail, a vessel containing the blood of Christ, around which a most varied web of adventures is woven
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: indem ein Hauptzweck aller Rittertaten in der Aufsuchung des heiligen Grals besteht, eines Gefäßes mit dem heiligen Blute Christi, um welches sich die buntesten Gewebe von Abenteuern erzeugen
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 409

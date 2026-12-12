@@ -1,0 +1,36 @@
+# 1118 The Iliad
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xx. Classical Epic of Greece and Rome › a. Homeric Epic
+G: Die Ilias
+Gloss: Homer's poem of the wrath of Achilles in the Trojan War.
+HGloss: The Iliad, whose unity is the wrath of Achilles, a state rather than an aim, set against the whole war of Greeks and Asiatics.
+
+N:
+  the Iliad; the wrath of Achilles, the siege of Troy, the Trojan War, Ilium, the quarrel of Achilles and Agamemnon, Briseis, Patroclus, Hector, the death of Hector, the ransom of Hector, Priam, the catalogue of ships, the shield of Achilles
+  Achilles, Agamemnon, Menelaus, Helen, Paris, Odysseus, Nestor, Diomedes, Ajax, Calchas, Andromache, Hecuba, Thetis, Zeus, Hera, Athena, Apollo, Ares
+  war epic, martial epic, heroic warfare, aristeia, single combat
+
+Adj:
+  Iliadic, Trojan, Achillean, martial, warlike, heroic, wrathful
+
+F:
+  Greek: Ilias, mēnis [wrath], aristeia [excellence in battle], kleos [glory], timē [honour]
+  Latin: Ilias
+
+Phr:
+  Sing, goddess, the wrath of Achilles son of Peleus [Homer, Iliad 1.1]
+
+# ---- Hegel ----
+Def: In the Iliad the battle of Greeks and Trojans and the victory of the Hellenes are tied to the wrath of Achilles, which is the binding centre of the whole. That wrath is from the start not an aim but a state: insulted, Achilles flares up and withdraws idly to the ships, and only when his friend is killed by Hector is he drawn into action. War is the most fitting epic situation, and the Iliad presents it most richly, as the first legendary battle of Greeks against Asiatics.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › Particular Characteristics of Epic Proper
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry
+Citations:
+  So, for example, in the Iliad the battle between the Greeks and the Trojans and the victory of the former are linked with the wrath of Achilles which therefore is the sustaining centre of the whole epic.
+    — Aesthetics, Poetry › The Poetic Work of Art (tr. Knox)
+    DE: So ist in der Ilias z. B. der Kampf der Griechen und Troer und der Sieg der Hellenen an den Zorn des Achilles geknüpft, welcher dadurch den zusammenhaltenden Mittelpunkt des Ganzen abgibt.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 248
+  In the Iliad again, the wrath of Achilles is the occasion for all that follows and is the particular subject-matter of the epic narrative, yet from the very start it is not a purpose or aim at all but a situation
+    — Aesthetics, Poetry › Epic Poetry › Particular Characteristics of Epic Proper (tr. Knox)
+    DE: In der Ilias wiederum ist der Zorn des Achilles, der mit allem, was sich aus dieser Veranlassung Weiteres begibt, den besonderen Gegenstand der Erzählung ausmacht, nicht einmal von Hause aus ein Zweck, sondern ein Zustand
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 362

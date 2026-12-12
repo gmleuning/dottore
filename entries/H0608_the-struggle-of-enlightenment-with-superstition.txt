@@ -6,8 +6,8 @@ HGloss: The struggle of pure insight against faith, in which insight misundersta
 
 N:
   the struggle of enlightenment with superstition; superstition &c H0667, credulity, priestcraft, fanaticism, obscurantism, bigotry &c H0679, mumbo jumbo, the infection of insight, silent spread, the idol falls
-  credulousness, cullibility†, gullibility, gross credulity, self delusion, self deception, one's blind side, hyperorthodoxy† &c H1193, misjudgment &c H0669
-  iconoclasm, precisianism†, bibliolatry†, sabbatarianism†, puritanism, anthropomorphism, idolatry &c H1168, dissent &c H0667, Christianism
+  credulousness, cullibility†, gullibility, gross credulity, self delusion, self deception, one's blind side, hyperorthodoxy† &c H1228, misjudgment &c H0669
+  iconoclasm, precisianism†, bibliolatry†, sabbatarianism†, puritanism, anthropomorphism, idolatry &c H1203, dissent &c H0667, Christianism
   intolerance, dogmatism, zealotry
   bias, partiality, infatuation
   the battle of Enlightenment, the war on superstition, the critique of faith, the unmasking of priests, misrepresentation of faith
@@ -19,7 +19,7 @@ V:
 
 Adj:
   superstitious &c H0667, credulous &c H0667, obscurantist, priest-ridden, fanatical, bigoted; critical, polemical, debunking
-  idolatrous &c H1168, visionary &c H0656
+  idolatrous &c H1203, visionary &c H0656
   narrow-minded, illiberal, intolerant, infatuated, narrow-souled, opiniative†
   gullible, easily deceived &c H0710, simple, green, soft, childish, silly, stupid, easily convinced, over-credulous, over confident, over trustful, confiding &c H0667
   unsuspecting, suspectless

@@ -1,0 +1,42 @@
+# 1116 Classical Epic of Greece and Rome
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic
+G: Das klassische Epos der Griechen und Römer
+Gloss: The epic poetry of Greece and Rome.
+HGloss: The classical epic of Homer, and its imitations in Virgil.
+
+N:
+  classical epic of Greece and Rome; Iliad, Odyssey, Aeneid, Homer, Virgil, Hesiod, Apollonius, Lucan
+  the Homeric poems, the Argonautica, the Theogony, Works and Days, the Pharsalia, the epic cycle, the rhapsodes, the Homeridae, the heroic hexameter
+  epithet
+
+V:
+  sing, recite
+  rhapsodize, chant, narrate, invoke the Muse
+
+Adj:
+  Homeric, Virgilian, classical
+  Greek, Roman, Hesiodic, Hellenic, Latin, hexametric, heroic
+
+Adv:
+  in hexameters
+  in the classical manner, in heroic verse
+
+Phr:
+  arma virumque cano [Lat.] [Virgil]
+  Homer sometimes nods
+  the wine-dark sea
+
+# ---- Hegel ----
+Def: Classical epic takes us first into the truly epic world of art, above all in Homer, whose poems hover beautifully between the universal ethical order and individual character, spirit and nature, intention and outcome. Later Greek epic lost its naive freshness, and Rome, lacking an epic bible, produced the artistic epic, finest in the Aeneid, with historical and didactic poetry.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Classical Epic of Greece and Rome
+Citations:
+  [W]e find in the Homeric poems for the first time a world hovering beautifully between the universal foundations of life in the ethical order of family, state, and religious belief, and the individual personal character
+    — Aesthetics, The Historical Development of Epic Poetry › The Classical Epic of Greece and Rome (tr. Knox)
+    DE: … so finden wir die "Welt dieser Gedichte zum ersten Male auf der schönen Schwebe zwischen den allgemeinen Lebensgrundlagen der Sittlichkeit in Familie, Staat und religiösem Glauben und der individuellen Besonderheit des Charakters …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 401
+  On the contrary, alongside the artistic epic proper, of which the Aeneid remains the finest example, the historical epic and the didactic poem were there from early times
+    — Aesthetics, The Historical Development of Epic Poetry › The Classical Epic of Greece and Rome (tr. Knox)
+    DE: … als dessen schönstes Produkt die Äneis stehenbleibt, das historische Epos und das Lehrgedicht zu dem Beweise geltend, daß es den Römern hauptsächlich anstand, die halb schon prosaischen Gebiete der Poesie auszubilden …
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 402

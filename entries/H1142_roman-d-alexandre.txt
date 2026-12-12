@@ -1,0 +1,24 @@
+# 1142 Roman d'Alexandre
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › xxx. Romantic Epic › ii. Medieval Epic Poetry › cc. Chivalric Epic › 3. Romans d'Antiquité
+G: Die Abenteuer Alexanders (Roman d'Alexandre)
+Gloss: The medieval romances of Alexander the Great's adventures.
+HGloss: The adventures of Alexander sung in the manner of the chivalric epic.
+
+N:
+  Roman d'Alexandre; the Alexander romance, the Alexandreis, Walter of Châtillon, Lamprecht's Alexanderlied, the Pseudo-Callisthenes, Alexandre de Paris, the alexandrine
+  Alexander's marvels, the journey to the East, Bucephalus
+
+Adj:
+  Alexandrian, marvellous, chivalric, oriental
+
+F:
+  French: Roman d'Alexandre, alexandrin [the twelve-syllable line named after it]
+  Latin: Alexandreis
+  German: Alexanderlied
+
+# ---- Hegel ----
+Def: Hegel names Alexander's adventures as the third theme of the last circle of chivalric epic, sung in the unchanged manner of the knightly epic. (The twelfth-century Roman d'Alexandre is Knox's example; Hegel names no single work.)
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Romantic Epic
+Citations:

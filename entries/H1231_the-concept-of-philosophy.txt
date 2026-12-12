@@ -1,0 +1,63 @@
+# 1231 The Concept of Philosophy (the Three Syllogisms)
+# Spirit › 3. Absolute Spirit › III. Philosophy
+G: Der Begriff der Philosophie
+Gloss: Philosophy as the unity of its parts, each of which can serve as the link joining the other two.
+HGloss: The three syllogisms by which philosophy grasps itself, logic, nature and spirit each taking the middle in turn.
+
+N:
+  the concept of philosophy; the three syllogisms, the circle of the system, the self-mediation of the whole, logic, nature, and spirit in mutual mediation
+  the idea of philosophy, the three conclusions, the triple syllogism, the syllogism of syllogisms, the triad of syllogisms, the closed circle, the ring, the self-thinking idea, the self-knowing truth, the system as a whole, the unity of the parts, the totality, the organic whole, the whole, each part as middle term, the middle term, the mean, the link, the bond, mutual mediation, reciprocal mediation, the return to the beginning, the result as beginning, science, the science of sciences, the truth aware of itself
+
+V:
+  mediate, circle, close
+  syllogize, conclude, link, join, unite, connect, bind together, interlink, intermediate, come full circle, return upon itself, round off, complete, encircle, comprehend, think itself
+
+Adj:
+  syllogistic, circular, self-mediating
+  triadic, threefold, triple, cyclical, self-enclosed, self-contained, closed, rounded, total, organic, systematic, reciprocal, interlinked, self-returning, self-thinking
+
+Adv:
+  in a circle
+  circularly, syllogistically, triadically, reciprocally, systematically, in a ring, full circle, as a whole, by mutual mediation
+
+F:
+  German: die drei Schlüsse
+
+Phr:
+  a circle of circles [Hegel]
+  the circle of circles
+
+# ---- Hegel ----
+Def: The concept of philosophy is the self-thinking idea, truth that knows, the logical as universality verified in concrete content as its actuality. With it science returns to its beginning, the logical now its result as the spiritual. Three syllogisms develop this appearance, each of logic, nature and spirit in turn serving as middle, until the eternal idea eternally sets itself to work, engenders and enjoys itself as absolute spirit.
+Texts:
+  The Philosophy of Mind
+    §§572–577
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 54
+  The Encyclopaedia Logic
+    §13
+  Lectures on the History of Philosophy
+Citations:
+  This concept of philosophy is the self-thinking Idea, the knowing truth (§236), the logical with the meaning that it is the universality verified in the concrete content as in its actuality.
+    — Encyclopedia §574 (tr. Wallace and Miller, rev. Inwood)
+    DE: Dieser Begriff der Philosophie ist die sich denkende Idee, die wissende Wahrheit (§ 236), das Logische mit der Bedeutung, daß es die im konkreten Inhalte als in seiner Wirklichkeit bewährte Allgemeinheit ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §574, Werke 10, S. 393
+  The eternal Idea, the Idea that is in and for itself, eternally remains active, engenders and enjoys itself as absolute mind.
+    — Encyclopedia §577 (tr. Wallace and Miller, rev. Inwood)
+    DE: … und diese Bewegung ebensosehr die Tätigkeit des Erkennens ist, die ewige an und für sich seiende Idee sich ewig als absoluter Geist betätigt …
+    — Enzyklopädie III: Die Philosophie des Geistes, §577, Werke 10, S. 394
+  Philosophy posits the objective totality of empirical knowledge as identical with pure self-consciousness, so that the latter becomes totally suspended as concept or opposite, and with it the former too.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: … durch diese wird die objektive Totalität des empirischen Wissens gleichgesetzt dem reinen Selbstbewußtsein, letzteres hiermit ganz als Begriff oder als Entgegengesetztes aufgehoben, und damit auch das erstere.
+    — Jenaer Schriften, Werke 2, S. 54
+  The philosophy that is the latest in time is the result of all the preceding philosophies; and it must therefore contain the principles of all of them; for this reason, it is the most unfolded, the richest, and the most concrete one-provided that it does deserve the name of philosophy.
+    — Encyclopedia §13 (tr. Geraets, Suchting and Harris)
+    DE: Die der Zeit nach letzte Philosophie ist das Resultat aller vorhergehenden Philosophien und muß daher die Prinzipien aller enthalten; sie ist darum, wenn sie anders Philosophie ist, die entfaltetste, reichste und konkreteste.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §13, Werke 8, S. 58
+  The Concept of Philosophy The history of philosophy has to present this discipline in the shape of the era and the individual figures from which a coherent form [Gebilde] emerged and with which that form is connected.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+
+# ---- Secondary ----
+Secondary:
+  The system, however, was not conceived as a ladder but as a circle, and charts that mechanically copy the table of contents are therefore misleading.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 242

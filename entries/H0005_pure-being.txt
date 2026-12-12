@@ -64,3 +64,8 @@ Citations:
     — The Science of Logic, With what must the science begin? (tr. di Giovanni)
     DE: Die einfache Unmittelbarkeit ist selbst ein Reflexionsausdruck und bezieht sich auf den Unterschied von dem Vermittelten. In ihrem wahren Ausdrucke ist daher diese einfache Unmittelbarkeit das reine Sein.
     — Wissenschaft der Logik I, Werke 5, S. 68
+
+# ---- Secondary ----
+Secondary:
+  He tried to strip them of their aura. He discussed them as the poorest and most abstract categories
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 214

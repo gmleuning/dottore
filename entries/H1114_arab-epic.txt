@@ -1,0 +1,31 @@
+# 1114 Arab Epic
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › a. Epic Poetry › iii. Historical Development of Epic › x. Oriental Epic › c. Middle Eastern Epic
+G: Die Heldenlieder der Araber
+Gloss: The heroic poetry of the Arabs, from the pre-Islamic odes to the Thousand and One Nights.
+HGloss: Arab heroic song, the first real poetry of the East: solid, independent human figures without mythology, later giving way to fables, maxims and tales.
+
+N:
+  Arab epic; Arabic heroic poetry, the Mu'allaqat, the suspended odes, the qasida, the Hamasa, the Diwan of the Hudhayli poets, pre-Islamic poetry, jahiliyya poetry
+  clan honour, blood revenge, hospitality, desert chivalry, the raid, the lament
+  the Thousand and One Nights, the Arabian Nights, Scheherazade, the maqama, the Maqamat of al-Hariri, the fable, the wisdom saying
+
+Adj:
+  Arabic, Arab, pre-Islamic, heroic, bardic, bold, proud, chivalrous
+
+F:
+  Arabic: muʿallaqāt [suspended odes], qaṣīda [ode], ḥamāsa [valour], maqāma [rhymed-prose tale], alf layla wa-layla [Thousand and One Nights], shāʿir [poet]
+
+# ---- Hegel ----
+Def: The Arabs are poets by nature and from the first. Their lyrically narrating heroic songs, the Mu'allaqat, paint the original state of the still heathen Arabs, clan honour, the heat of revenge, hospitality, love and the lust for adventure, with traits that recall Spanish chivalry. This is the first real poetry of the East, without fantasy or prose, mythology, gods or genii, with solid, independent and humanly real figures. After the conquests of the Muslim Arabs this heroic character fades into instructive fables, cheerful maxims, the tales of the Thousand and One Nights and the witty Maqamat of Hariri.
+Texts:
+  Aesthetics
+    Poetry › Epic Poetry › The Historical Development of Epic Poetry › The Oriental Epic
+Citations:
+  But from the very beginning the Arabs have been naturally poetic and from early times onwards have had real poets.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Von Hause aus aber poetischer Natur und von früh an wirkliche Dichter sind die Araber.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 398
+  Here, for the first time in the East, we have real poetry, without either prose or fantasticalness, without mythology, without gods, devils, genii, fairies and other Eastern beings, but instead with solid and independent individuals; and the whole is humanly real and firmly self-contained, even if play is made with images and comparisons that are queer and eccentric.
+    — Aesthetics, Poetry › Epic Poetry › The Historical Development of Epic Poetry (tr. Knox)
+    DE: Dies zuerst ist im Orient eine wirkliche Poesie, ohne Phantasterei oder Prosa, ohne Mythologie, ohne Götter, Dämonen, Genien, Feen und das sonstige orientalische Wesen, sondern mit gediegenen, selbständigen Gestalten und, wenn auch seltsam, wunderlich und spielend in Bildern und Vergleichen, doch aber menschlich-real und fest in sich beschlossen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 398

@@ -1,0 +1,22 @@
+# 1166 Church Song
+# Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry › 3. Different Genres › b. Lyric Poetry › ii. Particular Aspects of Lyric › xxx. Kinds of Lyric Proper › c. Song › i. Song Proper
+G: Kirchenlied
+Gloss: The hymns of the congregation.
+HGloss: The church song, the congregation's common voice before God.
+
+N:
+  church song; chorale, church hymn, Lutheran chorale, hymn tune, Kirchenlied
+  carol, motet
+
+# ---- Hegel ----
+Def: Church song shows that a higher, universal content is not excluded from song: most Protestant hymns for the edification of the faithful express longing for God, prayer for mercy, repentance, hope, confidence and doubt. They arise as the concern of an individual heart but are expressed universally, so that everyone may or should share them.
+Texts:
+  Aesthetics
+    Poetry › Lyric Poetry › Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper
+Citations:
+  They express the longing for God, a prayer for his mercy, the repentance, hope, confidence, doubt, faith, etc., of the Protestant heart
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)
+    DE: Sie drücken die Sehnsucht nach Gott, die Bitte um seine Gnade, die Reue, Hoffnung, Zuversicht, den Zweifel, Glauben usf.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 459
+  [B]ut they are expressed in a universal way so that these feelings and situations may or should be at the same time the concern of more or less everyone.
+    — Aesthetics, Particular Aspects of Lyric Poetry › The Kinds of Lyric Proper (tr. Knox)

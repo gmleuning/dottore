@@ -1,0 +1,51 @@
+# 1254 Zeno of Elea
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle › 1. Presocratics
+G: Zenon
+Gloss: The Eleatic who defended Parmenides by paradoxes showing that motion and plurality contradict themselves.
+HGloss: Zeno, the originator of dialectic, who shows the contradiction in motion, Achilles and the tortoise, the arrow, by thinking it through.
+
+N:
+  Zeno of Elea
+  Zeno's paradoxes, Achilles and the tortoise, the flying arrow, the dichotomy, the stadium, dialectic, reductio ad absurdum
+
+V:
+  reduce to absurdity
+
+Adj:
+  Zenonian
+
+Phr:
+  the flying arrow is at rest [Zeno]
+
+# ---- Hegel ----
+Def: Zeno says the same as Parmenides but proceeds more dialectically: he confronts the many and shows that the manifold is not, that it annihilates itself, since whatever involves change is self-contradictory. It was primarily he who elaborated the dialectic, as in the arguments against motion, among them the Achilles, in which the faster body cannot overtake the slower.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › The Eleatics
+  The Encyclopaedia Logic
+    §88
+Citations:
+  Plato says that Parmenides established being, whereas Zeno proceeded more dialectically yet said the same thing, except that he confronted the 'many' and showed that this 'many', this manifold, this limited domain, is not, that instead it annihilates itself.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Eleatics (tr. Brown)
+    DE: Allein eben im reinen Wesen, Sein, Eins fällt dieser Unterschied hinweg; es ist sowohl reine Materie als reiner Gedanke (wenn ich von diesem Unterschiede spreche) für Parmenides und Melissos selbst nicht vorhanden, sondern aufgehoben, und es müßte nur in der Weise ihres Ausdrucks sein …
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 294 (Parallelstelle)
+  Thus it was primarily Zeno who elaborated the dialectic.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Eleatics (tr. Brown)
+  Zeno says the contrary, that the second cannot overtake the first
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › The Eleatics (tr. Brown)
+  Thus Zeno first showed that movement contradicts itself, and that it therefore is not; likewise the Ancients recognised coming to be and passing away, the two kinds of becoming, as untrue determinations …
+    — Encyclopedia §88, Addition (tr. Geraets, Suchting and Harris)
+    DE: … wie Zenon zuerst von der Bewegung zeigte, daß sie sich widerspreche, daß sie also nicht sei, oder wie die Alten das Entstehen und Vergehen, die zwei Arten des Werdens, für unwahre Bestimmungen mit dem Ausdrucke erkannten …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §88, Werke 8, S. 194
+  Zenons Dialektik der Materie ist bis auf den heutigen Tag unwiderlegt; man ist noch nicht darüber hinausgekommen und läßt die Sache im Unbestimmten liegen.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 304
+    Tr: Zeno's dialectic of matter is unrefuted to this day; no one has yet got beyond it, and the matter is left undetermined.
+  Zenon macht nur die Grenze, die Teilung, das Moment der Diskretion des Raums und der Zeit in seiner ganzen Bestimmtheit geltend; daher entsteht der Widerspruch.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 314
+    Tr: Zeno asserts only the limit, the division, the moment of the discreteness of space and time in its full determinacy; hence the contradiction arises.
+  Zenon zeigt nun, daß die Vorstellung der Bewegung einen Widerspruch enthält, und bringt vier Weisen der Widerlegung der Bewegung vor.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 305
+    Tr: Zeno now shows that the representation of motion contains a contradiction, and brings forward four ways of refuting motion.
+  Wir sehen für Zenons Bewußtsein den einfachen unbewegten Gedanken verschwinden, aber selbst denkende Bewegung werden; indem er die sinnliche Bewegung bekämpft, gibt er sie sich.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 305
+    Tr: We see, for Zeno's consciousness, simple unmoved thought vanish, but itself become thinking movement; in combating sensuous motion he gives it to himself.
