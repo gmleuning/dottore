@@ -56,3 +56,12 @@ Citations:
     — Encyclopedia §142 (tr. Geraets, Suchting and Harris)
     DE: Die Existenz ist unmittelbare Einheit des Seins und der Reflexion, daher Erscheinung, kommt aus dem Grunde und geht zu Grunde.
     — Enzyklopädie I: Die Wissenschaft der Logik, §142, Werke 8, S. 279
+
+# ---- Secondary ----
+Secondary:
+  Quant à la « chose en soi », elle n'est que l'abstraction absolue de la pure pensée réalisée en objet, le terme final de tout « chosisme ».
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 101
+    Tr: As for the “thing in itself”, it is only the absolute abstraction of pure thought realized as an object, the final term of all “thingism”.
+  Für Hegel sind »an sich« und »für uns« durchaus nicht Gegensätze, sondern im Gegenteil: notwendige Korrelate. Daß etwas bloß »an sich« gegeben sei, bedeutet für Hegel, daß es bloß »für uns« gegeben ist. Der Gegensatz des »für uns oder an sich« ist vielmehr das »für sich«, jene Art des Gesetztseins, wo das Gedachtsein des Gegenstandes zugleich das Bewußtsein des Gegenstandes über sich selbst bedeutet.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, II: „Die Antinomien des bürgerlichen Denkens“
+    Tr: For Hegel 'in itself' and 'for us' are by no means opposites but, on the contrary, necessary correlates. That something is given merely 'in itself' means for Hegel that it is given merely 'for us'. The opposite of 'for us or in itself' is rather 'for itself', that kind of positedness in which the object's being thought means at the same time the object's consciousness of itself.

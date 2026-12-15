@@ -51,3 +51,9 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Für uns kann die Physiognomik allein von Wichtigkeit werden, indem sich die Pathognomik nur mit der Art und Weise beschäftigt, wie bestimmte Gefühle und Leidenschaften sich in gewissen Organen leiblich machen.
     — Vorlesungen über die Ästhetik II, Werke 14, S. 369
+
+# ---- Secondary ----
+Secondary:
+  L'individualité, en agissant, est son corps même; mais ce corps, pris comme extériorité, est encore un signe ambigu.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 258
+    Tr: Individuality, in acting, is its very body; but this body, taken as externality, is still an ambiguous sign.

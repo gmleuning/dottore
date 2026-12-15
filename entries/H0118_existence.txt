@@ -94,3 +94,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Dasein als solches ist Unmittelbares, Beziehungsloses; oder es ist in der Bestimmung des Seins.
     — Wissenschaft der Logik I, Werke 5, S. 127
+
+# ---- Secondary ----
+Secondary:
+  Es ist weder Hegel noch sonst Jemand eingefallen, die Existenz irgend eines Dinges ohne empirische Prämissen beweisen zu wollen; er beweist bloß die Nothwendigkeit des Existirenden.
+    — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 284
+    Tr: Neither Hegel nor anyone else ever thought of proving the existence of any thing without empirical premises; he proves only the necessity of what exists.

@@ -64,3 +64,8 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Der Grundsatz eines Systems der Philosophie ist ihr Resultat. Wie wir die letzte Szene eines Schauspiels, das letzte Blatt eines Romans lesen oder Sancho die Auflösung des Rätsels vorher zu sagen für besser hielt, so ist der Anfang einer Philosophie allerdings auch ihr Ausgang, was bei jenen nicht der Fall ist. Aber niemand wird sich mit diesem Ende jener oder dem Worte des Rätsels begnügen, sondern die Bewegung, durch welche es zustande kommt, wird für das Wesentliche gehalten.
     — Jenaer Schriften, Werke 2, S. 550
+
+# ---- Secondary ----
+Secondary:
+  It is sufficient for us that as Marx noted in the Critique of Political Economy, and Hegel always insisted, the end is contained in the beginning, but we can only see the beginning fully as we approach the end.
+    — C. L. R. James, Notes on Dialectics: Hegel, Marx, Lenin (1948), p. 191

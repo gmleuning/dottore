@@ -129,3 +129,15 @@ Citations:
   Das unmittelbare Wissen ist nicht Erkennen, Begreifen; denn dazu gehört, daß der Inhalt bestimmt in sich, als konkret gefaßt werde.
     — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 327
     Tr: Immediate knowledge is not cognition, comprehension; for that requires that the content be grasped as determinate within itself, as concrete.
+
+# ---- Secondary ----
+Secondary:
+  Der Bezug des Erkennens zum Absoluten kann aber, gesetzt daß wir das Absolute als das Absolute denken, nur der Bezug des Absoluten zu uns, den Erkennenden, sein. […] Zwischen uns und dem Absoluten ist nichts, es sei denn das Absolute, das als Strahl zu uns kommt.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 98f.
+    Tr: But the relation of knowing to the absolute, provided we think the absolute as the absolute, can only be the relation of the absolute to us, the knowers. […] Between us and the absolute there is nothing, unless it be the absolute itself, coming to us as a ray.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Wissen ist Erkennen; aber Erkennen ist nicht schon Wissen. [...] Wissen ist das in seinem eigenen unterschiedhaften Wesen aufgehobene Erkennen.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 321
+    Tr: Knowing is cognizing; but cognizing is not yet knowing. [...] Knowing is cognizing sublated in its own differentiating essence.

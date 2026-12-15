@@ -103,3 +103,15 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker, rev.)
     DE: In Deutschland wird immer der gesunde Menschenverstand in Schutz genommen gegen die sogenannten Anmaßungen der Philosophie. Eitle Mühe, denn wenn ihnen die Philosophie auch alles einräumt, so nützt es sie doch nichts, denn — sie haben keinen. Der echte gesunde Menschenverstand ist nicht bäurische Roheit, sondern in der gebildeten Sphäre mit den Bestimmtheiten der Bildung frei und gewaltsam umgehend nach der Wahrheit
     — Jenaer Schriften, Werke 2, S. 543–544
+
+# ---- Secondary ----
+Secondary:
+  Das Innere des Dinges, in das der Verstand eindringt, ist das Innere des eigentlichen Inneren, der Innerlichkeit des Selbst. Nur weil das Innere des Dinges im Grunde dasselbe ist mit dem Inneren des Selbst, findet sich der Verstand ständig bei seinem Erklären befriedigt.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 182
+    Tr: The inner of the thing into which the understanding penetrates is the inner of the proper inner, the inwardness of the self. Only because the inner of the thing is at bottom the same as the inner of the self does the understanding keep finding itself satisfied in its explaining.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Bewegung des Erklärens ist reine Tautologie und als solche absoluter Wechsel. Sie ist in sich das Gegenteil ihrer selbst.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 179
+    Tr: The movement of explaining is pure tautology and as such absolute change. It is in itself the opposite of itself.

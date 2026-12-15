@@ -84,3 +84,9 @@ Citations:
     — Encyclopedia §136, Addition (tr. Geraets, Suchting and Harris)
     DE: Das Verhältnis der Kraft und ihrer Äußerung ist im Rückblick auf das unmittelbare Verhältnis des Ganzen und der Teile als unendlich zu betrachten, da in demselben die Identität der beiden Seiten, welche in diesem letzten Verhältnis nur erst an sich vorhanden war, gesetzt ist.
     — Enzyklopädie I: Die Wissenschaft der Logik, §136 Zusatz, Werke 8, S. 270
+
+# ---- Secondary ----
+Secondary:
+  Die Trennung von Potenz und Aktus, von Kraft und Aeußerung, gehört nur der Endlichkeit an, im Unendlichen ist die Potenz selbst ihr Aktus, die Kraft ihre eigene Aeußerung.
+    — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 283
+    Tr: The separation of potency and act, of force and expression, belongs only to finitude; in the infinite the potency is itself its act, the force its own expression.

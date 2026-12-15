@@ -56,3 +56,8 @@ Citations:
     — Encyclopedia §103, Remark (tr. Geraets, Suchting and Harris)
     DE: Der Unterschied der kontinuierlichen und diskreten Größen von den extensiven und intensiven besteht darin, daß die ersteren auf die Quantität überhaupt gehen, diese aber auf die Grenze oder Bestimmtheit derselben als solcher. - Gleichfalls sind die extensive und intensive Größe auch nicht zwei Arten, deren jede eine Bestimmtheit enthielte, welche die andere nicht hätte; was extensive Größe ist, ist ebensosehr als intensive, und umgekehrt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §103 Anmerkung, Werke 8, S. 216
+
+# ---- Secondary ----
+Secondary:
+  The limit is thus a feature of discrete magnitude in particular: it belongs to such magnitude because this magnitude is discontinuous and so brings continuous magnitude to an end.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 6

@@ -90,3 +90,30 @@ Citations:
     — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
     DE: Die Wahrheit der Wissenschaft ist ein ruhiges, alles erleuchtendes und erfreuendes Licht sowie eine Wärme, in der alles zugleich gedeihlich hervorsprießt und die inneren Schätze in der Breite des Lebens auseinanderlegt. Der Gedankenblitz ist der Kapaneus, der dies himmlische Feuer auf eine schlechte verschwindende Weise formal vernichtend nachahmt und zu keinem bestehenden Leben zu kommen vermag.
     — Jenaer Schriften, Werke 2, S. 545
+
+# ---- Secondary ----
+Secondary:
+  Die Subjektität des Subjekts ist als die absolute Selbstgewißheit »die Wissenschaft«. […] Die Philosophie ist als das absolute Erkennen keineswegs dadurch die Wissenschaft, daß sie darnach strebt, ihr Verfahren exakt und ihre Ergebnisse zwingend und damit sich selbst dem, was im Wesen und Rang unter ihr liegt, der wissenschaftlichen Forschung, gleich zu machen.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 133
+    Tr: The subjectness of the subject, as absolute self-certainty, is 'science'. […] Philosophy as absolute cognition is in no way science by striving to make its procedure exact and its results compelling, and so to make itself equal to what lies beneath it in essence and rank, scientific research.
+  L'élément du savoir que peu à peu constitue la Phénoménologie n'est pas autre chose que le milieu où disparaissent immédiatement sujet et objet, c'est-à-dire le savoir de leur unité.
+    — Michel Foucault, La constitution d’un transcendantal historique dans la Phénoménologie de l’esprit de Hegel (1949), p. 99
+    Tr: The element of knowing that the Phenomenology gradually constitutes is nothing other than the medium in which subject and object immediately disappear, that is, the knowing of their unity.
+  La réflexion n'est pas en dehors de l'Absolu, c'est l'Absolu lui-même qui se réfléchit et la réflexion est elle-même absolue.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 561
+    Tr: Reflection is not outside the Absolute; it is the Absolute itself that reflects itself, and reflection is itself absolute.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Wissenschaft, um deren System es sich handelt, ist das Ganze des höchsten und eigentlichen Wissens. Dieses Wissen ist die Philosophie.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 14
+    Tr: The Science whose system is at issue is the whole of the highest and genuine knowing. This knowing is philosophy.
+  Das System ist kein beliebiger Rahmen, keine nachträgliche Ordnung, die erst zum absoluten Wissen hinzukäme, sondern das absolute Wissen ist nur begriffen, weiß sich selbst nur, wenn es sich entfaltet und darstellt im System und als System.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 24
+    Tr: The system is no arbitrary frame, no subsequent order that would only be added to absolute knowing; rather, absolute knowing is comprehended, knows itself, only when it unfolds and presents itself in the system and as system.
+  Die Wissenschaften sind im Grunde Philosophie, aber sie sind diese dergestalt, daß sie ihren eigenen Grund verlassen und sich nach ihrer Weise in dem einrichten, was die Philosophie ihnen eröffnet hat. Das ist der Bereich der τέχνη.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 194
+    Tr: The sciences are at bottom philosophy, but they are so in such a way that they abandon their own ground and settle in their own fashion into what philosophy has opened up for them. That is the realm of τέχνη.
+  »System der Wissenschaft« besagt: Die Wissenschaft ist in sich die absolute Organisation der Absolutheit des Absoluten. […] Die Wissenschaft ist das Subjekt des Systems, nicht ihr Objekt.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 199
+    Tr: 'System of Science' means: science is in itself the absolute organization of the absoluteness of the absolute. […] Science is the subject of the system, not its object.

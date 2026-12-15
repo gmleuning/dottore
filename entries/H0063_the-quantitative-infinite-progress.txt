@@ -68,3 +68,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Der Progreß ins Unendliche ist überhaupt der Ausdruck des Widerspruchs, hier desjenigen, den das quantitativ Endliche oder das Quantum überhaupt enthält.
     — Wissenschaft der Logik I, Werke 5, S. 262
+
+# ---- Secondary ----
+Secondary:
+  The infinitely big or small lies beyond every finite quantum, but it is itself a quantum and so is necessarily finite; it must, therefore, lie beyond the quantum that it is, and it must do so endlessly, to infinity.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 162
