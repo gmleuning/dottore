@@ -533,12 +533,11 @@ function dialHTML(e,re,full=true){
   return `<article id="a${e.id}" class="dia hgc"><div class="eh"><a class="num" href="#d=${e.id}">${e.id}</a><span class="head">${mk(e.h,re)}</span><button class="thb${thId===e.id?' on':''}" type="button" data-id="${e.id}" title="The thesaurus entry: its words, phrases and languages">Thesaurus</button></div>
 <div class="path">${path}</div>${body}${hid?`<button class="more" data-id="${e.id}" data-m="d">show the whole slide (${hid} more part${hid>1?'s':''})</button>`:''}</article>`;
 }
-// switching view: an open panel of the other view turns into this view's panel on the same entry (Hegel <-> Thesaurus)
-function setMode(m,id){
+// switching view closes the other view's panel: crossing from a panel lands on that entry with the page to itself
+function setMode(m){
   if(m===MODE) return;
   MODE=m; setChar(); qHint();
-  const other=m==='d'?'hg':'th';
-  if(document.body.classList.contains(other)){ if(id) (m==='d'?thes:hegel)(id,true); else closeSides(); }
+  if(document.body.classList.contains(m==='d'?'hg':'th')) closeSides();
 }
 
 // ---------- the map: a page of its own (#map), the whole system as a tree, opened out in full ----------
@@ -585,9 +584,9 @@ function helpHTML(){
 function diaHelpHTML(){
   document.title="Dialectica";
   const n=D.filter(e=>e.H).length;
-  return `<div class="help"><p>This is <em>Dialectica</em>, the mirror of the book: each entry is Hegel's own material on the concept (his definition, where he treats it, quotations with their German, and commentators below). Type a word or phrase to search all of it, in English and German, including who is quoted and from which work (Hyppolite, Werke 5), though not the translators; the parts that match are shown and highlighted, and entries whose headword matches come first. Type an entry number to open it in its place and scroll on.</p>
-<p><em>Thesaurus</em> on an entry opens its words in the side panel, which follows the outlined entry as you scroll. <em>Dottore ›</em> in that panel, or the logo, goes back to the thesaurus.</p>
-<p>${n} Hegel slides.</p></div>`;
+  return `<div class="help"><p>Type a word or phrase to find it in Hegel's own words: every slide that holds it, in his definition, the texts where he treats the concept, the quotations in English and German, or the commentators who follow him, with the matching passages shown and highlighted. Slides whose headword matches come first; the rest follow in the order of the Hegelian system. Or cross back into <a class="x" href="#">Dottore</a>, the thesaurus, where the words are the entries.</p>
+<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that slide in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own. Click a quotation to open its German, or the translation of a German one; long quotations open in full when clicked. <em>Thesaurus</em> opens an entry's words (nouns, verbs, phrases, the word in other tongues) beside the page; while it is open it follows the outlined slide as you scroll, and <em>Dottore ›</em> at its top crosses to that entry in the thesaurus. A name finds the author or work quoted (<em>Hyppolite</em>, <em>Werke 13</em>), never the translator; <em>Werke</em> alone finds the word. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>Ubergang</em> finds <em>Übergang</em>).</p>
+<p>${n} Hegel slides loaded.</p></div>`;
 }
 
 // ---------- routing: #q=word, #e=123 (Dottore), #dq=word, #d=123 (Dialectica) or #map ----------
@@ -672,8 +671,12 @@ function setChar(){
 }
 DARKQ.addEventListener('change',setChar);
 // with an entry or a search open, the figure first goes home; only from the home page does il Dottore open his play
-for(const a of document.querySelectorAll('a.fig')) a.addEventListener('click',ev=>{
-  if(location.hash.length>1){ ev.preventDefault(); $('#q').value=''; location.hash=''; } });
+// Dialectica's figure and name always lead to her own main page (her counterpart of the play is still being written)
+for(const a of document.querySelectorAll('a.fig,a.nmlink,#home')) a.addEventListener('click',ev=>{
+  // the whole book stops first, so a scroll still settling cannot rewrite the address before the page changes
+  if(document.documentElement.dataset.char==='dialectica'){ ev.preventDefault(); $('#q').value=''; closeWhole();
+    if(location.hash!=='#dq=') location.hash='dq='; else window.scrollTo(0,0); return; }
+  if(location.hash.length>1){ ev.preventDefault(); $('#q').value=''; closeWhole(); location.hash=''; } });
 function applyS(){
   const r=document.documentElement;
   if(S.theme==='auto') delete r.dataset.theme; else r.dataset.theme=S.theme;
