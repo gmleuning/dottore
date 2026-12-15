@@ -10,7 +10,7 @@ Heads are shown without parentheticals, [Tetrad] tags and quotation marks (searc
 heads identical (Logic, Nature, Spirit, Subjectivity, Phenomenology of Spirit); the source files keep the full names.
 
 Each entry is headed "6 Reines Nichts • Pure Nothing", with its place in the Hegelian system
-(the node's ancestors) as the path line below. Rows: N., V., Adj., Adv., Sl. (slang), Inst. (instances), F. (one line per language), Phr.
+(the node's ancestors) as the path line below. Rows: N., V., Adj., Adv., Sl. (slang), Inst. (instances), T. (Tongues: one line per language), Phr.
 Cross-references "&c (becoming) H0007" become "&c (becoming) 7", which the page links to entry 7."""
 import csv, json, os, re, runpy, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # run from the project root
@@ -36,7 +36,7 @@ def label(node):
     if depth == 2: return lab.upper()
     return lab
 
-ROWS = [('Nouns', 'N.'), ('Verbs', 'V.'), ('Adjective', 'Adj.'), ('Adverbs', 'Adv.'), ('Slang', 'Sl.'), ('Instances', 'Inst.'), ('Foreign', 'F.'), ('Phrases', 'Phr.')]
+ROWS = [('Nouns', 'N.'), ('Verbs', 'V.'), ('Adjective', 'Adj.'), ('Adverbs', 'Adv.'), ('Slang', 'Sl.'), ('Instances', 'Inst.'), ('Tongues', 'T.'), ('Phrases', 'Phr.')]
 HOLD = '\x01'
 
 
@@ -137,7 +137,7 @@ def main():
         for col, tag in ROWS:
             t = r[col].strip()
             if not t: continue
-            if col == 'Foreign': ss = foreign(t)
+            if col == 'Tongues': ss = foreign(t)
             elif col == 'Phrases': ss = phrases(t)
             else: ss = senses(t)
             ss = [xrefs(s) for s in ss]

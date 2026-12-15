@@ -46,6 +46,9 @@ h1 .lg.dia{height:68px;margin:-8px 0}
 #plate .lg{width:150px;height:auto;margin:0 auto}
 #plate .lg.dia{width:176px;margin:0 -13px}   /* Dialectica is drawn smaller within her frame */
 #plate b{display:block;font-size:25px;font-weight:600;letter-spacing:.04em;margin-top:8px}
+/* il Dottore's name under his figure is lettering (an image), black or white with the ink */
+.nmi{display:none}
+:root[data-char="dottore"][data-ink="l"] #plate .nmi.l, :root[data-char="dottore"][data-ink="d"] #plate .nmi.d{display:block;width:136px;height:auto;margin:12px auto 0}
 .wide #plate{display:block}
 .wide header{border-bottom-color:transparent}   /* with the logo in the margin, the rule runs under the search column only */
 .wide .bar{border-bottom:1px solid var(--rule)}
@@ -99,7 +102,7 @@ a.x:hover{border-bottom-style:solid}
 .more{font:13px var(--ui);color:var(--link);background:none;border:0;padding:6px 0 0;cursor:pointer}
 .slot{scroll-margin-top:var(--headh,110px)}
 .slot>article{scroll-margin-top:var(--headh,110px)}
-.slot.here>article{border-color:var(--accent)}
+.slot.here>article,#out article.here{border-color:var(--accent)}
 /* the map page: the whole system as a tree; a node's children fold under it */
 .mtools{display:flex;gap:8px;align-items:baseline;margin:0 0 10px}
 .mtools b{flex:1;font-size:1.24em}
@@ -125,8 +128,8 @@ a.x:hover{border-bottom-style:solid}
 /* side panels: Wiktionary (double-click a word) and settings */
 .side{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);z-index:20;background:var(--paper);border-left:1px solid var(--rule);
   display:none;flex-direction:column;font:15px/1.6 var(--ui)}
-body.wk #wk, body.set #set, body.hg #hg{display:flex}
-@media (min-width:1000px){ body.wk, body.set, body.hg{padding-right:420px} }
+body.wk #wk, body.set #set, body.hg #hg, body.th #th{display:flex}
+@media (min-width:1000px){ body.wk, body.set, body.hg, body.th{padding-right:420px} }
 @media (max-width:600px){   /* phones: Wiktionary rises from the bottom, leaving the word in view */
   #wk{top:auto;left:0;width:100%;height:58vh;height:58dvh;border-left:0;border-top:1px solid var(--rule);border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18)} }
 .sh{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--rule)}
@@ -162,28 +165,45 @@ body.wk #wk, body.set #set, body.hg #hg{display:flex}
 .side a:hover{text-decoration:underline}
 #wk .wkf{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule);font-size:13px}
 #wk .wkm{color:var(--muted);margin:16px 0}
-/* the Hegel slide: definition, texts, citations, then secondary (commentators') citations */
+/* the Hegel slide: definition, texts, citations, then secondary (commentators') citations. The same body (.hgc) is the
+   side panel in Dottore and each entry in Dialectica, the mirror view where Hegel's texts come first (#d=). */
 .hgb{font:12px var(--ui);background:none;border:1px solid var(--rule);border-radius:10px;color:var(--muted);padding:0 8px;cursor:pointer;align-self:center}
 .hgb:hover,.hgb.on{color:var(--accent);border-color:var(--accent)}
+.sh a.st{color:inherit;text-decoration:none}
+.sh a.st:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.sh .sw{color:var(--accent);border-color:var(--accent);white-space:nowrap}
+.sh .sw:hover{color:var(--paper);background:var(--accent);text-decoration:none}
 #hg .sb{font:16px/1.6 var(--body)}
 #hg .hgn{font:13px var(--ui);color:var(--muted);margin:12px 0 0}
 #hg .hgd{margin:8px 0 0;font-size:17px;line-height:1.62}
-#hg h3{font:600 12px var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
-#hg blockquote{margin:0 0 14px;padding:0 0 0 12px;border-left:2px solid var(--accent)}
-#hg .qt{color:var(--soft);font-size:15.5px}
-#hg .qt.long{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
-#hg .qm{font:12px var(--ui);color:var(--link);background:none;border:0;padding:2px 0 0;cursor:pointer}
-#hg cite{display:block;font:12.5px/1.5 var(--ui);font-style:normal;color:var(--muted);margin-top:4px}
-#hg .qt.hd{cursor:pointer}
-#hg .qt.hd:hover{color:var(--ink)}
-#hg .qdb{font:12px var(--ui);color:var(--link);background:none;border:0;padding:0 0 0 6px;cursor:pointer}
-#hg .qd{margin:8px 0 0;padding:0 0 0 10px;border-left:1px solid var(--rule);color:var(--soft);font-size:15px;font-style:italic;hyphens:auto}
-#hg .qd cite{font-style:normal}
-#hg .sec blockquote{border-left-color:var(--rule)}
-#hg .sec .qt{font-size:15px}
-#hg .tx{margin:0 0 12px;font:14px/1.55 var(--ui)}
-#hg .tx b{display:block;color:var(--ink)}
-#hg .tx div{color:var(--soft)}
+.hgc h3{font:600 12px var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+.hgc blockquote{margin:0 0 14px;padding:0 0 0 12px;border-left:2px solid var(--accent)}
+.hgc .qt{color:var(--soft);font-size:15.5px}
+.hgc .qt.long{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.hgc .qm{font:12px var(--ui);color:var(--link);background:none;border:0;padding:2px 0 0;cursor:pointer}
+.hgc cite{display:block;font:12.5px/1.5 var(--ui);font-style:normal;color:var(--muted);margin-top:4px}
+.hgc .qt.hd{cursor:pointer}
+.hgc .qt.hd:hover{color:var(--ink)}
+.hgc .qdb{font:12px var(--ui);color:var(--link);background:none;border:0;padding:0 0 0 6px;cursor:pointer}
+.hgc .qd{margin:8px 0 0;padding:0 0 0 10px;border-left:1px solid var(--rule);color:var(--soft);font-size:15px;font-style:italic;hyphens:auto}
+.hgc .qd cite{font-style:normal}
+.hgc .sec blockquote{border-left-color:var(--rule)}
+.hgc .sec .qt{font-size:15px}
+.hgc .tx{margin:0 0 12px;font:14px/1.55 var(--ui)}
+.hgc .tx b{display:block;color:var(--ink)}
+.hgc .tx div{color:var(--soft)}
+/* in Dialectica the Hegel body is the entry itself and follows the text-size setting */
+article.dia .hgd{margin:2px 0 4px;max-width:46em}
+article.dia .qt,article.dia .qd{font-size:.93em}
+article.dia h3{margin:16px 0 8px}
+.thb{font:12px var(--ui);background:none;border:1px solid var(--rule);border-radius:10px;color:var(--muted);padding:0 8px;cursor:pointer;align-self:center}
+.thb:hover,.thb.on{color:var(--accent);border-color:var(--accent)}
+/* the Thesaurus slide, Dialectica's counterpart of the Hegel slide: the Dottore entry, drawn without its card */
+#th .sb{font:16px/1.55 var(--body)}
+#th article{border:0;background:none;padding:12px 0 0;margin:0}
+#th .eh .num{font:13px var(--ui)}
+#th .hgb{display:none}
+#th .pos{padding-left:2.6em}
 #set h3{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:20px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
 #set .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:7px 0;font-size:14px}
 #set .row>span{color:var(--ink)}
@@ -202,7 +222,7 @@ body.wk #wk, body.set #set, body.hg #hg{display:flex}
 <style id="dyn"></style>
 </head>
 <body>
-<div id="plate"><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt="Il Dottore"><img class="lg dot d" src="dottore_lines_white.png" alt="Il Dottore"><img class="lg dia l" src="dottore_logo.svg" alt="Dialectica"><img class="lg dia d" src="dottore_logo_white.svg" alt="Dialectica"></a><a href="#" class="nmlink"><b><span class="nm dot">Dottore</span><span class="nm dia">Dialectica</span></b></a></div>
+<div id="plate"><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt="Il Dottore"><img class="lg dot d" src="dottore_lines_white.png" alt="Il Dottore"><img class="lg dia l" src="dottore_logo.svg" alt="Dialectica"><img class="lg dia d" src="dottore_logo_white.svg" alt="Dialectica"></a><a href="#" class="nmlink"><b><img class="nmi l" src="dottore_title.png" alt="Dottore"><img class="nmi d" src="dottore_title_white.png" alt="Dottore"><span class="nm dia">Dialectica</span></b></a></div>
 <header><div class="bar">
   <h1><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt=""><img class="lg dot d" src="dottore_lines_white.png" alt=""><img class="lg dia l" src="dottore_logo.svg" alt=""><img class="lg dia d" src="dottore_logo_white.svg" alt=""></a><a href="#" id="home"><span class="nm dot">Dottore</span><span class="nm dia">Dialectica</span></a></h1>
   <input id="q" type="search" placeholder="Search a word, phrase, or entry number…" autocomplete="off" spellcheck="false" autofocus>
@@ -217,7 +237,8 @@ body.wk #wk, body.set #set, body.hg #hg{display:flex}
 </div></header>
 <main id="out"></main>
 <aside id="wk" class="side" aria-label="Wiktionary"><div class="sh"><b id="wkt"></b><button id="wkx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="wkb"></div></aside>
-<aside id="hg" class="side" aria-label="Hegel"><div class="sh"><b id="hgt"></b><button id="hgx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="hgb"></div></aside>
+<aside id="hg" class="side" aria-label="Hegel"><div class="sh"><b><a id="hgt" class="st" href="#" title="Open in Dialectica, where Hegel's texts come first"></a></b><a id="hgv" class="btn sw" href="#" title="Open in Dialectica, where Hegel's texts come first">Dialectica ›</a><button id="hgx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb hgc" id="hgb"></div></aside>
+<aside id="th" class="side" aria-label="Thesaurus"><div class="sh"><b><a id="tht" class="st" href="#" title="Open in the thesaurus (Dottore)"></a></b><a id="thv" class="btn sw" href="#" title="Open in the thesaurus (Dottore)">Dottore ›</a><button id="thx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="thb"></div></aside>
 <aside id="set" class="side" aria-label="Settings"><div class="sh"><b>Settings</b><button id="setx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="setb"></div></aside>
 <script>
 const D=/*__DATA__*/[];
@@ -227,19 +248,21 @@ const BYID=new Map(D.map((e,i)=>[e.id,i]));
 const DEF={theme:'auto',acc:'#a8261b',size:17,leading:1.55,width:980,font:'palatino',
   char:{light:'dottore',dark:'dialectica'},
   partial:false,full:false,hideobs:false,gloss:false,path:true,jump:'line',
-  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,Inst:true,F:true,Phr:true},   // N. V. Adj. Adv. Sl. Inst. F. Phr.
+  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,Inst:true,T:true,Phr:true},   // N. V. Adj. Adv. Sl. Inst. T. Phr.
   scripts:{},
   wk:{on:true,langs:'all',open:'en-de',examples:2,ety:'timeline',ipa:true,audio:true}};
 const FONTS={palatino:'"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif',
   georgia:'Georgia,"Times New Roman",serif', garamond:'"EB Garamond",Garamond,"Adobe Garamond Pro","Times New Roman",serif',
   sans:'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif'};
 function merge(a,b){ for(const k in b){ if(b[k]&&typeof b[k]==='object'&&a[k]&&typeof a[k]==='object') merge(a[k],b[k]); else a[k]=b[k]; } return a; }
-let S=(()=>{ let s={}; try{ s=JSON.parse(localStorage.getItem('dottore.settings')||'{}')||{}; }catch(e){} return merge(structuredClone(DEF),s); })();
+let S=(()=>{ let s={}; try{ s=JSON.parse(localStorage.getItem('dottore.settings')||'{}')||{}; }catch(e){}
+  if(s.rows) for(const k of ['F','L']) if(k in s.rows){ if(!('T' in s.rows)) s.rows.T=s.rows[k]; delete s.rows[k]; }   // the F. row (Foreign) is now T. (Tongues)
+  return merge(structuredClone(DEF),s); })();
 function saveS(){ try{ localStorage.setItem('dottore.settings',JSON.stringify(S)); }catch(e){} }
 const slug=l=>l.toLowerCase().replace(/[^a-z]+/g,'-');
-// languages whose foreign words carry an original-script form (marked nativeromanization by the build)
-const ROWNAME={'N.':'Nouns','V.':'Verbs','Adj.':'Adjectives','Adv.':'Adverbs','Sl.':'Slang','Inst.':'Instances','F.':'Foreign','Phr.':'Phrases'};
-const SCRIPT_LANGS=[...new Set(D.flatMap(e=>e.pos.filter(g=>g[0]==='F.').flatMap(g=>g[1].filter(s=>s.includes('')).map(s=>(s.match(/^\[([^\]]+)\]/)||[])[1]))).filter(Boolean))].sort();
+// languages whose words in the T. (Tongues) row carry an original-script form (marked nativeromanization by the build)
+const ROWNAME={'N.':'Nouns','V.':'Verbs','Adj.':'Adjectives','Adv.':'Adverbs','Sl.':'Slang','Inst.':'Instances','T.':'Tongues','Phr.':'Phrases'};
+const SCRIPT_LANGS=[...new Set(D.flatMap(e=>e.pos.filter(g=>g[0]==='T.').flatMap(g=>g[1].filter(s=>s.includes('')).map(s=>(s.match(/^\[([^\]]+)\]/)||[])[1]))).filter(Boolean))].sort();
 
 // ---------- text folding (length-preserving: one char in, one char out) ----------
 const foldCache=new Map();
@@ -319,13 +342,13 @@ function entryHTML(e,re,full){
     let rows='';
     senses.forEach((s,k)=>{
       const r=hits(re,fs[k]);
-      const L=tag==='F.'?(s.match(/^\[([^\]]+)\]/)||[])[1]:(tag==='Phr.'&&s.includes('')?({Gr:'Greek',Chin:'Chinese',Rus:'Russian'})[(s.match(/\[(Gr|Chin|Rus)\.\]/)||[])[1]]||null:null);
+      const L=tag==='T.'?(s.match(/^\[([^\]]+)\]/)||[])[1]:(tag==='Phr.'&&s.includes('')?({Gr:'Greek',Chin:'Chinese',Rus:'Russian'})[(s.match(/\[(Gr|Chin|Rus)\.\]/)||[])[1]]||null:null);
       if(full||r.length||!re) rows+=`<div class="sense${L?' L-'+slug(L):''}">${renderSense(s,r)}</div>`; else hidden++;
     });
     if(rows) body+=`<div class="pos" data-t="${tag}"><span class="pt" title="${ROWNAME[tag]||''}">${tag}</span>${rows}</div>`;
   }
   const path=e.p.map(x=>`<span>${esc(x)}</span>`).join('');
-  return `<article id="a${e.id}"${S.gloss&&e.d?' class="open"':''}><div class="eh"><a class="num" href="#e=${e.id}">${e.id}</a><span class="head${e.d?' hasdef" title="Show the gloss':''}">${head}</span>${e.g?`<span class="gloss">${decorate(esc(e.g))}</span>`:''}${e.H?`<button class="hgb" type="button" data-id="${e.id}" title="Hegel's definition, quotations and where he treats it">Hegel</button>`:''}${opp}</div>
+  return `<article id="a${e.id}"${S.gloss&&e.d?' class="open"':''}><div class="eh"><a class="num" href="#e=${e.id}">${e.id}</a><span class="head${e.d?' hasdef" title="Show the gloss':''}">${head}</span>${e.g?`<span class="gloss">${decorate(esc(e.g))}</span>`:''}${e.H?`<button class="hgb${hgId===e.id?' on':''}" type="button" data-id="${e.id}" title="Hegel's definition, quotations and where he treats it">Hegel</button>`:''}${opp}</div>
 <div class="path">${path}</div>${e.d?`<div class="def"><div>${esc(e.d)}</div></div>`:''}${body}${hidden?`<button class="more" data-id="${e.id}">show full entry (${hidden} more line${hidden>1?'s':''})</button>`:''}</article>`;
 }
 
@@ -337,65 +360,113 @@ function makeRe(q){
 }
 
 let lastRe=null, lastQ='';
-function search(q){
-  const out=$('#out');
-  q=q.trim();
-  if(!q){ out.innerHTML=helpHTML(); return; }
+// Hegel's material folded for search, built the first time Dialectica is searched: definition, each work with its
+// places, and each quotation (Hegel's, then secondary) with its German and translation
+let HF=null;
+function hIndex(){
+  if(HF) return HF;
+  HF=new Map();
+  for(const e of D) if(e.H){ const H=e.H;
+    HF.set(e,{d:fold(H.d||''), t:H.t.map(([w,ls])=>fold([w,...ls].join('\n'))), q:H.q.concat(H.s||[]).map(x=>fold([x[0],x[2]||'',x[4]||''].join('\n')))}); }
+  return HF;
+}
+// mode: 'e' searches the thesaurus (Dottore), 'd' Hegel's texts (Dialectica)
+function search(q,mode='e'){
+  const out=$('#out'), dia=mode==='d';
+  q=q.trim(); SRid=null;
+  if(!q){ out.innerHTML=dia?diaHelpHTML():helpHTML(); return; }
   const n=q.replace(/^#/,'');
-  if(BYID.has(n)){ goWhole(n); return; }
+  if(BYID.has(n)){ setMode(mode,n); goWhole(n,mode); return; }
   const re=makeRe(q); lastRe=re;
   // headword matches first, then the entries with the most matching words, then the order of the system
-  const headHits=[], bodyHits=[], cnt=new Map();
+  const headHits=[], bodyHits=[], cnt=new Map(), X=dia?hIndex():null;
   for(const e of D){
-    let c=0; for(const g of e.pos) for(const f of g[2]) c+=hits(re,f).length;
+    let c=0;
+    if(dia){ const x=X.get(e); if(!x) continue; c=hits(re,x.d).length; for(const f of x.t.concat(x.q)) c+=hits(re,f).length; }
+    else for(const g of e.pos) for(const f of g[2]) c+=hits(re,f).length;
     if(hits(re,e.fh).length||(e.fx&&hits(re,e.fx).length)){ headHits.push(e); cnt.set(e,c); continue; }
     if(c){ bodyHits.push(e); cnt.set(e,c); }
   }
   const byCount=(a,b)=>cnt.get(b)-cnt.get(a);   // D is already in the order of the system, and sort is stable
   headHits.sort(byCount); bodyHits.sort(byCount);
   const res=headHits.concat(bodyHits);
-  let html=`<div class="status">${res.length} entr${res.length===1?'y contains':'ies contain'} “${esc(q)}”${headHits.length&&bodyHits.length?` · ${headHits.length} headword match${headHits.length>1?'es':''} listed first`:''}</div>`;
+  let html=`<div class="status">${res.length} ${dia?`Hegel slide${res.length===1?' contains':'s contain'}`:`entr${res.length===1?'y contains':'ies contain'}`} “${esc(q)}”${headHits.length&&bodyHits.length?` · ${headHits.length} headword match${headHits.length>1?'es':''} listed first`:''}</div>`;
   if(res.length>3&&S.jump!=='hide') html+=`<div class="jump${S.jump==='open'?' open':''}"><button class="jt" type="button" title="Show all / one line">all ${res.length}</button><span class="jl">`+
     res.map(e=>`<a href="#a${e.id}" data-scroll="${e.id}">${e.id} ${esc(e.h)}</a>`).join(' ')+'</span></div>';
   if(!res.length && !S.partial) html+='<div class="help">No whole-word matches. Try ticking <em>partial words</em>.</div>';
-  html+=res.map(e=>entryHTML(e,re,S.full)).join('');
+  html+=res.map(e=>dia?dialHTML(e,re,S.full):entryHTML(e,re,S.full)).join('');
   out.innerHTML=html;
-  document.title=`${q} — Dottore`;
-  if(lastQ!==q) window.scrollTo(0,0);    // a new search starts at the first entry; a settings re-render keeps the place
-  lastQ=q;
+  document.title=`${q} — ${dia?'Dialectica':'Dottore'}`;
+  if(lastQ!==mode+q) window.scrollTo(0,0);    // a new search starts at the first entry; a settings re-render keeps the place
+  lastQ=mode+q;
+  onSearchScroll();
+}
+// In search results the entry at the top of the view is outlined, and an open Hegel or Thesaurus panel follows it,
+// as in the whole book; the address stays the search.
+let SRid=null, srTick=false;
+function onSearchScroll(){
+  if(W||srTick) return; srTick=true;
+  requestAnimationFrame(()=>{ srTick=false; if(W) return;
+    const r=$('#out').getBoundingClientRect();
+    for(const el of document.elementsFromPoint(r.left+40,headH()+12)){ const a=el.closest('#out article'); if(a){ setHere(a.id.slice(1)); return; } }
+    if(!SRid){ const a=$('#out article'); if(a) setHere(a.id.slice(1)); } });
+}
+addEventListener('scroll',onSearchScroll,{passive:true});
+function setHere(id){
+  const a=document.getElementById('a'+id); if(!a||W) return;
+  if(SRid===id&&a.classList.contains('here')) return;
+  document.querySelectorAll('#out article.here').forEach(x=>x.classList.remove('here'));
+  SRid=id; a.classList.add('here');
+  const b=document.body;
+  if(a.classList.contains('dia')){ if(b.classList.contains('th')) thes(id,true); }
+  else if(b.classList.contains('hg')) hegel(id,true);
 }
 
 // ---------- the whole: every entry in the order of the system, one scroll ----------
+// Two views of it: Dottore (#e=, the thesaurus entries) and its mirror, Dialectica (#d=), where each entry is its Hegel
+// slide and the thesaurus entry opens in the side panel instead.
 // Only the entries near the view are drawn (an observer fills slots as they come near and empties them when far);
 // the rest are blank slots of estimated height, which become measured heights once drawn. Whatever entry is at the top
 // of the view is the anchor: if slots above it change height, the page scrolls by the difference so the text stays put.
-let W=null;
+let W=null, MODE='e';               // MODE: 'e' Dottore, 'd' Dialectica
 if('scrollRestoration' in history) history.scrollRestoration='manual';   // the page places itself from the #e= in the address
-const HT=new Map();                 // measured heights by entry index (reset when the width or text size changes)
-function estH(e){
+const HTS={e:new Map(),d:new Map()}; // measured heights by entry index, one map per view (reset when the width or text size changes)
+let HT=HTS.e;
+function estH(e,mode){
   const w=Math.min(S.width,innerWidth)-80, cpl=Math.max(20,w/(S.size*.47)), lh=S.size*S.leading;
-  let lines=0; for(const g of e.pos) for(const s of g[1]) lines+=Math.ceil(s.length/cpl);
+  let lines=0;
+  if(mode==='d'){
+    const H=e.H||{d:'',t:[],q:[]};
+    lines=Math.ceil((H.d||'').length/cpl);
+    for(const [,ls] of H.t) lines+=.9*(1+ls.length);
+    for(const q of H.q.concat(H.s||[])) lines+=Math.min(7,Math.ceil(q[0].length/cpl))+1.2;
+    return 92+lines*lh+40*(!!H.t.length+!!H.q.length+!!H.s);
+  }
+  for(const g of e.pos) for(const s of g[1]) lines+=Math.ceil(s.length/cpl);
   return 92+lines*lh+e.pos.length*6;
 }
 function headH(){ return document.querySelector('header').offsetHeight+8; }
 function draw(i){
-  const sl=W.slots[i]; if(sl.firstChild) return;
-  sl.style.height=''; sl.innerHTML=entryHTML(D[i],null,true); HT.set(i,sl.offsetHeight);
+  const sl=W.slots[i]; if(!sl||sl.firstChild) return;
+  sl.style.height=''; sl.innerHTML=W.mode==='d'?dialHTML(D[i]):entryHTML(D[i],null,true); HT.set(i,sl.offsetHeight);
 }
+// the slot at the top of the view; looked for under any side panel, which may cover the middle of a narrow window
 function topSlot(){
-  const el=document.elementFromPoint(innerWidth/2,headH()+12);
-  return (el&&el.closest('.slot'))||(W.cur>=0?W.slots[W.cur]:null);
+  const r=$('#out').getBoundingClientRect(), x=r.left+Math.min(40,r.width/2), y=headH()+12;
+  for(const el of document.elementsFromPoint(x,y)){ const sl=el.closest('.slot'); if(sl) return sl; }
+  return W.cur>=0?W.slots[W.cur]:null;
 }
 function blank(i){
-  const sl=W.slots[i]; if(!sl.firstChild) return;
+  const sl=W.slots[i]; if(!sl||!sl.firstChild) return;
   const h=sl.offsetHeight; HT.set(i,h); sl.style.height=h+'px'; sl.textContent='';
 }
-function openWhole(){
+function openWhole(mode){
   closeWhole();
   const out=$('#out'); out.innerHTML=''; out.classList.add('whole');
   document.documentElement.style.overflowAnchor='none';   // the slots do their own anchoring
-  const frag=document.createDocumentFragment(), slots=[];
-  D.forEach((e,i)=>{ const d=document.createElement('div'); d.className='slot'; d.dataset.i=i; d.style.height=(HT.get(i)||estH(e))+'px'; slots.push(d); frag.appendChild(d); });
+  const frag=document.createDocumentFragment(), slots=[];   // slots[i] for entry D[i]; Dialectica skips entries without a Hegel slide
+  D.forEach((e,i)=>{ if(mode==='d'&&!e.H) return;
+    const d=document.createElement('div'); d.className='slot'; d.dataset.i=i; d.style.height=(HT.get(i)||estH(e,mode))+'px'; slots[i]=d; frag.appendChild(d); });
   out.appendChild(frag);
   const io=new IntersectionObserver(es=>{
     const a=topSlot(), t0=a&&a.getBoundingClientRect().top;
@@ -403,7 +474,7 @@ function openWhole(){
     if(a){ const d=a.getBoundingClientRect().top-t0; if(Math.abs(d)>.5) window.scrollBy(0,d); }
   },{rootMargin:'1500px 0px'});
   slots.forEach(d=>io.observe(d));
-  W={slots,io,cur:-1};
+  W={slots,io,cur:-1,mode};
   addEventListener('scroll',onWholeScroll,{passive:true});
 }
 function closeWhole(){
@@ -412,11 +483,14 @@ function closeWhole(){
   W.io.disconnect(); W=null; removeEventListener('scroll',onWholeScroll);
   $('#out').classList.remove('whole'); document.documentElement.style.overflowAnchor='';
 }
-function goWhole(id){
+function goWhole(id,mode='e'){
   const key=[S.width,S.size,S.leading,S.font,innerWidth].join();   // heights measured under other settings no longer hold
-  if(W&&W.key!==key){ HT.clear(); closeWhole(); } else if(!W&&HT.key!==key) HT.clear();
-  if(!W){ openWhole(); W.key=HT.key=key; }
-  const i=BYID.get(id);
+  if(W&&(W.key!==key||W.mode!==mode)) closeWhole();
+  HT=HTS[mode]; if(HT.key!==key){ HT.clear(); HT.key=key; }
+  if(!W){ openWhole(mode); W.key=key; }
+  let i=BYID.get(id);
+  while(i<D.length-1&&!W.slots[i]) i++;   // an entry Dialectica lacks: the next one it has
+  if(!W.slots[i]) return;
   document.documentElement.style.setProperty('--headh',headH()+'px');
   for(let k=Math.max(0,i-2);k<=Math.min(D.length-1,i+4);k++) draw(k);   // draw the target and its neighbours before jumping
   W.slots[i].scrollIntoView({block:'start'});
@@ -428,13 +502,31 @@ function onWholeScroll(){
   requestAnimationFrame(()=>{ wsTick=false; if(!W) return;
     const sl=topSlot(); if(sl) setCur(+sl.dataset.i); });
 }
+// the current entry (outlined): it names the address, and an open Hegel or Thesaurus panel follows it
 function setCur(i){
-  if(!W||W.cur===i) return;
+  if(!W||W.cur===i||!W.slots[i]) return;
   if(W.cur>=0) W.slots[W.cur].classList.remove('here');
   W.cur=i; W.slots[i].classList.add('here');
-  const e=D[i];
-  history.replaceState(null,'','#e='+e.id);
-  document.title=`${e.id}. ${e.h} — Dottore`;
+  const e=D[i], dia=W.mode==='d';
+  history.replaceState(null,'',(dia?'#d=':'#e=')+e.id);
+  document.title=`${e.id}. ${e.h} — ${dia?'Dialectica':'Dottore'}`;
+  const b=document.body;
+  if(!dia&&b.classList.contains('hg')) hegel(e.id,true);
+  if(dia&&b.classList.contains('th')) thes(e.id,true);
+}
+// Dialectica's entry: the Hegel slide as the entry itself, with a Thesaurus button where Dottore has its Hegel button
+function dialHTML(e,re,full=true){
+  const path=e.p.map(x=>`<span>${esc(x)}</span>`).join('');
+  const body=hegelBody(e,re,full), hid=hegelBody.hidden;
+  return `<article id="a${e.id}" class="dia hgc"><div class="eh"><a class="num" href="#d=${e.id}">${e.id}</a><span class="head">${mk(e.h,re)}</span><button class="thb${thId===e.id?' on':''}" type="button" data-id="${e.id}" title="The thesaurus entry: its words, phrases and languages">Thesaurus</button></div>
+<div class="path">${path}</div>${body}${hid?`<button class="more" data-id="${e.id}" data-m="d">show the whole slide (${hid} more part${hid>1?'s':''})</button>`:''}</article>`;
+}
+// switching view: an open panel of the other view turns into this view's panel on the same entry (Hegel <-> Thesaurus)
+function setMode(m,id){
+  if(m===MODE) return;
+  MODE=m; setChar(); qHint();
+  const other=m==='d'?'hg':'th';
+  if(document.body.classList.contains(other)){ if(id) (m==='d'?thes:hegel)(id,true); else closeSides(); }
 }
 
 // ---------- the map: a page of its own (#map), the whole system as a tree, opened out in full ----------
@@ -474,19 +566,29 @@ function openMap(from){
 function helpHTML(){
   document.title="Dottore";
   return `<div class="help"><p>Type a word or phrase to list every entry that contains it, with the matching lines shown and highlighted. Entries whose headword matches come first; the rest follow in the order of the Hegelian system.</p>
-<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that entry in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own; click any entry to read it there in its place. Click a headword to reveal its gloss. Double-click any word to look it up in Wiktionary. Underlined numbers are cross-references (<em>&amp;c</em>) and can be clicked. <kbd>Alt</kbd>+click any word or phrase in an entry to search for it. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>naive</em> finds <em>naïve</em>). Words marked † are obsolete. Fonts, colours, scripts and the Wiktionary panel can be set under <em>settings</em>.</p>
+<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that entry in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own; click any entry to read it there in its place. Click a headword to reveal its gloss. <em>Hegel</em> opens an entry's Hegel slide (his definition, where he treats it, quotations) beside the page; while it is open it follows the outlined entry as you scroll. <em>Dialectica ›</em> at the top of the slide crosses into <em>Dialectica</em>, the mirror of the book, where Hegel's texts are the entries and <em>Thesaurus</em> opens each entry's words in the side panel instead. The T. row, <em>Tongues</em>, gives the word in other languages. Double-click any word to look it up in Wiktionary. Underlined numbers are cross-references (<em>&amp;c</em>) and can be clicked. <kbd>Alt</kbd>+click any word or phrase in an entry to search for it. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>naive</em> finds <em>naïve</em>). Words marked † are obsolete. Fonts, colours, scripts and the Wiktionary panel can be set under <em>settings</em>.</p>
 <p>${D.length} entries loaded.</p></div>`;
 }
 
-// ---------- routing: #q=word, #e=123 or #map ----------
+function diaHelpHTML(){
+  document.title="Dialectica";
+  const n=D.filter(e=>e.H).length;
+  return `<div class="help"><p>This is <em>Dialectica</em>, the mirror of the book: each entry is Hegel's own material on the concept (his definition, where he treats it, quotations with their German, and commentators below). Type a word or phrase to search all of it, in English and German; the parts that match are shown and highlighted, and entries whose headword matches come first. Type an entry number to open it in its place and scroll on.</p>
+<p><em>Thesaurus</em> on an entry opens its words in the side panel, which follows the outlined entry as you scroll. <em>Dottore ›</em> in that panel, or the logo, goes back to the thesaurus.</p>
+<p>${n} Hegel slides.</p></div>`;
+}
+
+// ---------- routing: #q=word, #e=123 (Dottore), #dq=word, #d=123 (Dialectica) or #map ----------
+// In Dialectica the search box searches Hegel's texts; anywhere else, the thesaurus.
 let typing=false;
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
   if(MAP&&MAP.isConnected) mapY=scrollY;
-  if(h==='map'){ const from=W?W.cur:-1; if(!typing) $('#q').value=''; closeWhole(); openMap(from); return; }
-  if(h.startsWith('e=')){ const id=h.slice(2); if(BYID.has(id)){ if(!typing) $('#q').value=''; goWhole(id); return; } }
-  closeWhole();
+  if(h==='map'){ const from=W?W.cur:-1; if(!typing) $('#q').value=''; setMode('e'); closeWhole(); openMap(from); return; }
+  if(/^[ed]=/.test(h)){ const id=h.slice(2), m=h[0]; if(BYID.has(id)){ if(!typing) $('#q').value=''; setMode(m,id); goWhole(id,m); return; } }
+  if(h.startsWith('dq=')){ const q=h.slice(3); setMode('d'); closeWhole(); if(!typing) $('#q').value=q; search(q,'d'); return; }
   if(h.startsWith('a')&&BYID.has(h.slice(1))) return;   // in-page jump anchor
+  setMode('e'); closeWhole();
   const q=h.startsWith('q=')?h.slice(2):'';
   if(!typing) $('#q').value=q;
   search(q);
@@ -495,16 +597,17 @@ window.addEventListener('hashchange',route);
 
 let timer;
 // With partial words on, matching inside words is slow on every keystroke, so the search waits for Enter.
-function qHint(){ $('#q').placeholder=S.partial?'Search a word, phrase, or entry number, then press Enter…':'Search a word, phrase, or entry number…'; }
+function qHint(){ $('#q').placeholder=(MODE==='d'?'Search Hegel’s texts, or an entry number':'Search a word, phrase, or entry number')+(S.partial?', then press Enter…':'…'); }
+const QP=()=>MODE==='d'?'#dq=':'#q=';
 $('#q').addEventListener('input',()=>{
   clearTimeout(timer); if(S.partial) return;
   timer=setTimeout(()=>{ typing=true; const v=$('#q').value.trim();
-    history.replaceState(null,'',v?'#q='+encodeURIComponent(v):location.pathname+location.search); route(); typing=false; },220);
+    history.replaceState(null,'',v?QP()+encodeURIComponent(v):MODE==='d'?'#dq=':location.pathname+location.search); route(); typing=false; },220);
 });
 $('#q').addEventListener('keydown',ev=>{
-  if(ev.key==='Enter'){ clearTimeout(timer); const v=$('#q').value.trim(); const h=v?'#q='+encodeURIComponent(v):'';
+  if(ev.key==='Enter'){ clearTimeout(timer); const v=$('#q').value.trim(); const h=v?QP()+encodeURIComponent(v):MODE==='d'?'#dq=':'';
     if(location.hash===h) route(); else location.hash=h; }
-  if(ev.key==='Escape'){ $('#q').value=''; location.hash=''; }
+  if(ev.key==='Escape'){ $('#q').value=''; location.hash=MODE==='d'?'dq=':''; }
 });
 document.addEventListener('keydown',ev=>{
   if(ev.key==='/'&&document.activeElement!==$('#q')&&!ev.target.closest('.side')){ ev.preventDefault(); $('#q').focus(); $('#q').select(); }
@@ -513,13 +616,18 @@ document.addEventListener('keydown',ev=>{
 
 $('#out').addEventListener('click',ev=>{
   const more=ev.target.closest('.more');
-  if(more){ const e=D[BYID.get(more.dataset.id)]; more.closest('article').outerHTML=entryHTML(e,lastRe,true); return; }
+  if(more){ const e=D[BYID.get(more.dataset.id)], here=more.closest('article').classList.contains('here');
+    more.closest('article').outerHTML=more.dataset.m==='d'?dialHTML(e,lastRe,true):entryHTML(e,lastRe,true);
+    if(here) $('#a'+e.id).classList.add('here'); return; }
   const jt=ev.target.closest('.jt');
   if(jt){ jt.parentNode.classList.toggle('open'); return; }
   const j=ev.target.closest('[data-scroll]');
   if(j){ ev.preventDefault(); document.getElementById('a'+j.dataset.scroll).scrollIntoView({behavior:'smooth',block:'start'}); return; }
   const hb=ev.target.closest('.hgb');
   if(hb){ hegel(hb.dataset.id); return; }
+  const tb=ev.target.closest('.thb');
+  if(tb){ thes(tb.dataset.id); return; }
+  if(ev.target.closest('.hgc blockquote')){ quoteClick(ev); return; }
   const hd=ev.target.closest('.head.hasdef');
   if(hd&&!ev.altKey&&ev.detail<2){ hd.closest('article').classList.toggle('open'); return; }
   const it=ev.target.closest('.it');
@@ -534,7 +642,7 @@ $('#out').addEventListener('click',ev=>{
 // The bookplate logo goes in the left margin when the margin is wide enough for it; otherwise the logo stays in the bar.
 function placePlate(){
   const r=document.documentElement, b=document.body;
-  const side=matchMedia('(min-width:1000px)').matches&&['wk','set','hg'].some(c=>b.classList.contains(c))?420:0;   // an open side pane narrows the page
+  const side=matchMedia('(min-width:1000px)').matches&&['wk','set','hg','th'].some(c=>b.classList.contains(c))?420:0;   // an open side pane narrows the page
   const avail=r.clientWidth-side, margin=(avail-Math.min(S.width,avail))/2;
   r.classList.toggle('wide',margin>=190);
   r.style.setProperty('--plate-x',Math.max(12,margin-174)+'px');
@@ -545,7 +653,7 @@ new MutationObserver(placePlate).observe(document.body,{attributes:true,attribut
 const DARKQ=matchMedia('(prefers-color-scheme: dark)');
 function setChar(){
   const r=document.documentElement, dark=S.theme==='dark'||(S.theme==='auto'&&DARKQ.matches);
-  r.dataset.ink=dark?'d':'l'; r.dataset.char=(dark?S.char.dark:S.char.light)||(dark?'dialectica':'dottore');
+  r.dataset.ink=dark?'d':'l'; r.dataset.char=MODE==='d'?'dialectica':(dark?S.char.dark:S.char.light)||(dark?'dialectica':'dottore');   // her own view always shows Dialectica
   // il Dottore's figure opens his play (a page of its own); Dialectica's, and both names, go home
   for(const a of document.querySelectorAll('a.fig')){ const play=r.dataset.char==='dottore';
     a.href=play?'ten_times_doctor.html':'#'; a.title=play?'Il Dottore in Doctor Ten-Times':''; }
@@ -661,31 +769,69 @@ $('#setb').addEventListener('click',ev=>{
     if(S.font==='custom') setS('font','palatino'); applyS(); renderSettings(); return; }
   if(ev.target.id==='reset'){ S=structuredClone(DEF); saveS(); applyS(); renderSettings(); route(); }
 });
-function closeSides(){ document.body.classList.remove('wk','set','hg'); wkSeq++; hgOn(null); }
-// ---------- the Hegel slide ----------
-let hgId=null;
+function closeSides(){ document.body.classList.remove('wk','set','hg','th'); wkSeq++; hgOn(null); thOn(null); }
+// ---------- the Hegel slide (Dottore's side panel) and the Thesaurus slide (Dialectica's) ----------
+// Each opens from its button, closes from the same button, and while open follows the outlined entry as the page scrolls.
+// The panel's title goes over to the other view at the same entry.
+let hgId=null, thId=null;
 function hgOn(id){ hgId=id; document.querySelectorAll('.hgb').forEach(b=>b.classList.toggle('on',b.dataset.id===id)); }
-function hegel(id){
-  const e=D[BYID.get(id)]; if(!e||!e.H) return;
-  if(document.body.classList.contains('hg')&&hgId===id){ closeSides(); return; }
-  document.body.classList.remove('wk','set'); document.body.classList.add('hg'); hgOn(id);
-  const H=e.H;
-  $('#hgt').textContent=e.h.split(' • ').pop();
-  let h=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`;
-  if(H.d) h+=`<p class="hgd">${esc(H.d)}</p>`;
-  if(H.t.length) h+='<h3>Texts</h3>'+H.t.map(([w,ls])=>`<div class="tx"><b>${esc(w)}</b>${ls.map(l=>`<div>${esc(l)}</div>`).join('')}</div>`).join('');
+function thOn(id){ thId=id; document.querySelectorAll('.thb').forEach(b=>b.classList.toggle('on',b.dataset.id===id)); }
+// definition, texts, citations and secondary citations: the panel in Dottore, the entry itself in Dialectica
+// mk: text escaped, with the hits of re marked (fold keeps lengths, so the positions carry over)
+function mk(t,re){
+  if(!re) return esc(t);
+  const r=hits(re,fold(t)); if(!r.length) return esc(t);
+  let h='',p=0; for(const [a,b] of r){ h+=esc(t.slice(p,a))+'<mark>'+esc(t.slice(a,b))+'</mark>'; p=b; }
+  return h+esc(t.slice(p));
+}
+// With a search (re) and not full, only the parts holding a hit are shown, and hegelBody.hidden counts the rest;
+// a quotation whose hit is in its German or translation opens that beneath it, and a long one is shown whole.
+function hegelBody(e,re,full=true){
+  hegelBody.hidden=0;
+  const H=e.H; if(!H) return '<p class="hgd" style="color:var(--muted)">No Hegel material for this entry yet.</p>';
+  const hit=t=>!!(re&&t&&hits(re,fold(t)).length), only=re&&!full;
+  const dOn=!only||hit(H.d);
+  const tx=H.t.filter(([w,ls])=>!only||hit([w,...ls].join('\n')));
+  const qOn=x=>!only||hit(x[0])||hit(x[2])||hit(x[4]);
+  const qs=H.q.filter(qOn), ss=(H.s||[]).filter(qOn);
+  let shown=(dOn&&H.d?1:0)+tx.length+qs.length+ss.length, showD=dOn;
+  if(only&&!shown&&H.d){ showD=true; shown=1; }   // a match in the head alone: show the definition
+  hegelBody.hidden=(H.d?1:0)+H.t.length+H.q.length+(H.s||[]).length-shown;
+  let h='';
+  if(H.d&&showD) h+=`<p class="hgd">${mk(H.d,re)}</p>`;
+  if(tx.length) h+='<h3>Texts</h3>'+tx.map(([w,ls])=>`<div class="tx"><b>${mk(w,re)}</b>${ls.map(l=>`<div>${mk(l,re)}</div>`).join('')}</div>`).join('');
   // a quotation with its German: click the English (or "Deutsch") to open the original beneath it.
   // A quotation in the original alone, with an unsourced translation t: the original shows, the translation opens beneath.
-  const tq=(q,c,t,lg='de')=>`<blockquote><div class="qt hd${q.length>600?' long':''}"${lg?` lang="${lg}"`:''} title="Click for an English translation">${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}<button class="qdb" type="button" aria-expanded="false" data-l="English">English ▾</button></cite><div class="qd qtr" lang="en" hidden>${esc(t)}<cite>unsourced translation</cite></div></blockquote>`;
-  const bq=([q,c,d,dc,t],lg)=>t?tq(q,c,t,lg):`<blockquote><div class="qt${q.length>600?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${esc(q)}</div>${q.length>600?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?'<button class="qdb" type="button" aria-expanded="false">Deutsch ▾</button>':''}</cite>${d?`<div class="qd" lang="de" hidden>${esc(d)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`;
-  if(H.q.length) h+='<h3>Citations</h3>'+H.q.map(x=>bq(x,'de')).join('');
+  const lng=q=>q.length>600&&!hit(q);
+  const tq=(q,c,t,lg='de')=>{ const o=hit(t); return `<blockquote><div class="qt hd${lng(q)?' long':''}"${lg?` lang="${lg}"`:''} title="Click for an English translation">${mk(q,re)}</div>${lng(q)?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}<button class="qdb" type="button" aria-expanded="${o}" data-l="English">English ${o?'▴':'▾'}</button></cite><div class="qd qtr" lang="en"${o?'':' hidden'}>${mk(t,re)}<cite>unsourced translation</cite></div></blockquote>`; };
+  const bq=([q,c,d,dc,t],lg)=>{ if(t) return tq(q,c,t,lg); const o=hit(d);
+    return `<blockquote><div class="qt${lng(q)?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${mk(q,re)}</div>${lng(q)?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?`<button class="qdb" type="button" aria-expanded="${o}">Deutsch ${o?'▴':'▾'}</button>`:''}</cite>${d?`<div class="qd" lang="de"${o?'':' hidden'}>${mk(d,re)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`; };
+  if(qs.length) h+='<h3>Citations</h3>'+qs.map(x=>bq(x,'de')).join('');
   // commentators, below Hegel's own passages and set apart: they clarify his text, never replace it.
   // Their originals are in several languages (Hyppolite in French), so they carry no lang of their own.
-  if(H.s) h+='<div class="sec"><h3>Secondary</h3>'+H.s.map(x=>bq(x,'')).join('')+'</div>';
-  $('#hgb').innerHTML=h; $('#hgb').scrollTop=0;
+  if(ss.length) h+='<div class="sec"><h3>Secondary</h3>'+ss.map(x=>bq(x,'')).join('')+'</div>';
+  return h;
+}
+// follow: called as the outlined entry changes; it never closes the panel, and an unchanged entry is left as it is
+function hegel(id,follow){
+  const i=BYID.get(id), e=D[i], b=document.body; if(!e||(!e.H&&!follow)) return;
+  if(b.classList.contains('hg')&&hgId===id){ if(!follow) closeSides(); return; }
+  b.classList.remove('wk','set','th'); thOn(null); b.classList.add('hg'); hgOn(id);
+  $('#hgt').textContent=nameOf(e); $('#hgt').href=$('#hgv').href='#d='+e.id;
+  $('#hgb').innerHTML=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`+hegelBody(e); $('#hgb').scrollTop=0;
+  if(!follow){ if(W&&W.mode==='e') setCur(i); else if(!W) setHere(id); }   // the entry whose button was pressed becomes the outlined one
+}
+function thes(id,follow){
+  const i=BYID.get(id), e=D[i], b=document.body; if(!e) return;
+  if(b.classList.contains('th')&&thId===id){ if(!follow) closeSides(); return; }
+  b.classList.remove('wk','set','hg'); hgOn(null); b.classList.add('th'); thOn(id);
+  $('#tht').textContent=nameOf(e); $('#tht').href=$('#thv').href='#e='+e.id;
+  $('#thb').innerHTML=entryHTML(e,null,true); $('#thb').scrollTop=0;
+  if(!follow){ if(W&&W.mode==='d') setCur(i); else if(!W) setHere(id); }
 }
 $('#hgx').addEventListener('click',closeSides);
-$('#hgb').addEventListener('click',ev=>{
+$('#thx').addEventListener('click',closeSides);
+function quoteClick(ev){
   const m=ev.target.closest('.qm,.qt,.qdb'); if(!m) return;
   const bq=m.closest('blockquote'), qt=bq.querySelector('.qt');
   if(qt.classList.contains('long')&&!m.matches('.qdb')){ qt.classList.remove('long'); bq.querySelector('.qm')?.remove(); return; }
@@ -693,6 +839,12 @@ $('#hgb').addEventListener('click',ev=>{
   if(window.getSelection&&String(window.getSelection()).length&&!m.matches('.qdb')) return;   // selecting text is not a click
   qd.hidden=!qd.hidden; const b=bq.querySelector('.qdb');
   if(b){ const l=b.dataset.l||'Deutsch'; b.textContent=l+(qd.hidden?' ▾':' ▴'); b.setAttribute('aria-expanded',String(!qd.hidden)); }
+}
+$('#hgb').addEventListener('click',quoteClick);
+// in the Thesaurus slide a cross-reference stays in Dialectica (the panel then follows to that entry); a headword shows its gloss
+$('#thb').addEventListener('click',ev=>{
+  const x=ev.target.closest('a.x[href^="#e="]'); if(x){ ev.preventDefault(); location.hash='d='+x.getAttribute('href').slice(3); return; }
+  const hd=ev.target.closest('.head.hasdef'); if(hd&&ev.detail<2) hd.closest('article').classList.toggle('open');
 });
 $('#gear').addEventListener('click',()=>{
   if(document.body.classList.contains('set')){ closeSides(); return; }
@@ -792,7 +944,7 @@ async function getHTML(u){ try{ const r=await fetch(u); return r.ok?new DOMParse
 async function wiki(word){
   word=word.trim(); if(!word) return;
   const seq=++wkSeq;
-  document.body.classList.remove('set','hg'); hgOn(null); document.body.classList.add('wk');
+  document.body.classList.remove('set','hg','th'); hgOn(null); thOn(null); document.body.classList.add('wk');
   $('#wkt').textContent=word;
   const body=$('#wkb');
   body.innerHTML='<div class="wkm">Looking up Wiktionary…</div>';
@@ -839,7 +991,7 @@ $('#wkb').addEventListener('click',ev=>{
   if(ev.target.closest('a[data-q]')&&innerWidth<1000) closeSides();
 });
 document.addEventListener('dblclick',ev=>{
-  if(!S.wk.on||ev.target.closest('header,.sh,input,button,select,.tag,.pt,.num,a.x,#set,#hg')) return;   // not register tags, N./V. labels, numbers
+  if(!S.wk.on||ev.target.closest('header,.sh,input,button,select,.tag,.pt,.num,a.x,#set,#hg,.hgc blockquote')) return;   // not register tags, N./V. labels, numbers
   const w=String(getSelection()).replace(/[†\[\]().,;:!?“”"‘’«»]/g,' ').trim().split(/\s+/)[0]||'';
   if(/\p{L}/u.test(w)) wiki(w.replace(/^'+|'+$/g,''));
 });
