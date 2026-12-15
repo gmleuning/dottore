@@ -9,7 +9,7 @@
 /* Gowun Dodum (SIL OFL), Latin subset, for the titles of Hegel's works in the Hegel slide */
 @font-face{font-family:"Gowun Dodum";font-weight:400;font-display:swap;src:url(gowun_dodum_latin.woff2) format("woff2")}
 :root{
-  --bg:#ffffff; --paper:#ffffff; --ink:#111111; --muted:#6e6e6e; --soft:#4f4f4f; --rule:#e1e1e1; --obs:#7a7a7a;
+  --bg:#ffffff; --paper:#ffffff; --ink:#111111; --muted:#6e6e6e; --grey:#6e6e6e; --soft:#4f4f4f; --rule:#e1e1e1; --obs:#7a7a7a;
   --accent:var(--acc,#a8261b); --dark:0;
   --size:17px; --leading:1.55; --width:980px;
   --body:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
@@ -17,15 +17,18 @@
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0e0e0e; --paper:#161616; --ink:#f0f0f0; --muted:#9c9c9c; --soft:#c4c4c4; --rule:#2e2e2e; --obs:#8e8e8e;
+    --bg:#0e0e0e; --paper:#161616; --ink:#f0f0f0; --muted:#9c9c9c; --grey:#9c9c9c; --soft:#c4c4c4; --rule:#2e2e2e; --obs:#8e8e8e;
     --accent:color-mix(in srgb, var(--acc,#a8261b) 60%, #fff); --dark:1;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0e0e0e; --paper:#161616; --ink:#f0f0f0; --muted:#9c9c9c; --soft:#c4c4c4; --rule:#2e2e2e; --obs:#8e8e8e;
+  --bg:#0e0e0e; --paper:#161616; --ink:#f0f0f0; --muted:#9c9c9c; --grey:#9c9c9c; --soft:#c4c4c4; --rule:#2e2e2e; --obs:#8e8e8e;
   --accent:color-mix(in srgb, var(--acc,#a8261b) 60%, #fff); --dark:1;
 }
 :root{ --link:var(--accent); --mark:color-mix(in srgb, var(--accent) 18%, var(--bg)); }
+/* all text in full ink, except the search bar, which keeps its grey */
+body{--muted:var(--ink); --soft:var(--ink); --obs:var(--ink)}
+header{--muted:var(--grey)}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:var(--size)/var(--leading) var(--body)}
@@ -568,7 +571,7 @@ function openMap(from){
 
 function helpHTML(){
   document.title="Dottore";
-  return `<div class="help"><p>Type a word or phrase to list every entry that contains it, with the matching lines shown and highlighted. Entries whose headword matches come first; the rest follow in the order of the Hegelian system.</p>
+  return `<div class="help"><p>Type a word or phrase to list every entry that contains it, with the matching lines shown and highlighted. Entries whose headword matches come first; the rest follow in the order of the Hegelian system. Or cross into <a class="x" href="#dq=">Dialectica</a>, the mirror of the book, where Hegel's own texts are the entries.</p>
 <p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that entry in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own; click any entry to read it there in its place. Click a headword to reveal its gloss. <em>Hegel</em> opens an entry's Hegel slide (his definition, where he treats it, quotations) beside the page; while it is open it follows the outlined entry as you scroll. <em>Dialectica ›</em> at the top of the slide crosses into <em>Dialectica</em>, the mirror of the book, where Hegel's texts are the entries and <em>Thesaurus</em> opens each entry's words in the side panel instead. The T. row, <em>Tongues</em>, gives the word in other languages. Double-click any word to look it up in Wiktionary. Underlined numbers are cross-references (<em>&amp;c</em>) and can be clicked. <kbd>Alt</kbd>+click any word or phrase in an entry to search for it. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>naive</em> finds <em>naïve</em>). Words marked † are obsolete. Fonts, colours, scripts and the Wiktionary panel can be set under <em>settings</em>.</p>
 <p>${D.length} entries loaded.</p></div>`;
 }
