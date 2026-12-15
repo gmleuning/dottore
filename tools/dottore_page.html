@@ -362,7 +362,10 @@ function entryHTML(e,re,full){
 function makeRe(q){
   const f=reEsc(fold(q.trim()).replace(/\s+/g,' ')).replace(/ /g,'\\s+');
   if(!f) return null;
-  return S.partial ? new RegExp(f,'gu') : new RegExp('(?<![\\p{L}\\p{N}])'+f+'(?![\\p{L}\\p{N}])','gu');
+  // "Werke" alone finds the word (Lesen und Vorlesen dramatischer Werke), not the citation label "Werke 13";
+  // "Werke 13" finds that volume's citations
+  const lab=/(^|\s)werke$/.test(fold(q.trim()))?'(?!\\s*\\d)':'';
+  return S.partial ? new RegExp(f+lab,'gu') : new RegExp('(?<![\\p{L}\\p{N}])'+f+'(?![\\p{L}\\p{N}])'+lab,'gu');
 }
 
 let lastRe=null, lastQ='';
