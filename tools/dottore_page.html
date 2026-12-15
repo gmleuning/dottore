@@ -168,7 +168,8 @@ body.wk #wk, body.set #set, body.hg #hg, body.th #th{display:flex}
 .hgb:hover,.hgb.on{color:var(--accent);border-color:var(--accent)}
 .sh a.st{color:inherit;text-decoration:none}
 .sh a.st:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.sh a.st:after{content:" ›";color:var(--muted);font-weight:400}
+.sh .sw{color:var(--accent);border-color:var(--accent);white-space:nowrap}
+.sh .sw:hover{color:var(--paper);background:var(--accent);text-decoration:none}
 #hg .sb{font:16px/1.6 var(--body)}
 #hg .hgn{font:13px var(--ui);color:var(--muted);margin:12px 0 0}
 #hg .hgd{margin:8px 0 0;font-size:17px;line-height:1.62}
@@ -233,8 +234,8 @@ article.dia h3{margin:16px 0 8px}
 </div></header>
 <main id="out"></main>
 <aside id="wk" class="side" aria-label="Wiktionary"><div class="sh"><b id="wkt"></b><button id="wkx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="wkb"></div></aside>
-<aside id="hg" class="side" aria-label="Hegel"><div class="sh"><b><a id="hgt" class="st" href="#" title="Open in Dialectica, where Hegel's texts come first"></a></b><button id="hgx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb hgc" id="hgb"></div></aside>
-<aside id="th" class="side" aria-label="Thesaurus"><div class="sh"><b><a id="tht" class="st" href="#" title="Open in the thesaurus (Dottore)"></a></b><button id="thx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="thb"></div></aside>
+<aside id="hg" class="side" aria-label="Hegel"><div class="sh"><b><a id="hgt" class="st" href="#" title="Open in Dialectica, where Hegel's texts come first"></a></b><a id="hgv" class="btn sw" href="#" title="Open in Dialectica, where Hegel's texts come first">Dialectica ›</a><button id="hgx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb hgc" id="hgb"></div></aside>
+<aside id="th" class="side" aria-label="Thesaurus"><div class="sh"><b><a id="tht" class="st" href="#" title="Open in the thesaurus (Dottore)"></a></b><a id="thv" class="btn sw" href="#" title="Open in the thesaurus (Dottore)">Dottore ›</a><button id="thx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="thb"></div></aside>
 <aside id="set" class="side" aria-label="Settings"><div class="sh"><b>Settings</b><button id="setx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="setb"></div></aside>
 <script>
 const D=/*__DATA__*/[];
@@ -244,7 +245,7 @@ const BYID=new Map(D.map((e,i)=>[e.id,i]));
 const DEF={theme:'auto',acc:'#a8261b',size:17,leading:1.55,width:980,font:'palatino',
   char:{light:'dottore',dark:'dialectica'},
   partial:false,full:false,hideobs:false,gloss:false,path:true,jump:'line',
-  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,Inst:true,L:true,Phr:true},   // N. V. Adj. Adv. Sl. Inst. L. Phr.
+  rows:{N:true,V:true,Adj:true,Adv:true,Sl:true,Inst:true,T:true,Phr:true},   // N. V. Adj. Adv. Sl. Inst. T. Phr.
   scripts:{},
   wk:{on:true,langs:'all',open:'en-de',examples:2,ety:'timeline',ipa:true,audio:true}};
 const FONTS={palatino:'"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif',
@@ -252,13 +253,13 @@ const FONTS={palatino:'"Iowan Old Style","Palatino Linotype",Palatino,"Book Anti
   sans:'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif'};
 function merge(a,b){ for(const k in b){ if(b[k]&&typeof b[k]==='object'&&a[k]&&typeof a[k]==='object') merge(a[k],b[k]); else a[k]=b[k]; } return a; }
 let S=(()=>{ let s={}; try{ s=JSON.parse(localStorage.getItem('dottore.settings')||'{}')||{}; }catch(e){}
-  if(s.rows&&'F' in s.rows){ if(!('L' in s.rows)) s.rows.L=s.rows.F; delete s.rows.F; }   // the F. row (Foreign) is now L. (Langage)
+  if(s.rows) for(const k of ['F','L']) if(k in s.rows){ if(!('T' in s.rows)) s.rows.T=s.rows[k]; delete s.rows[k]; }   // the F. row (Foreign) is now T. (Tongues)
   return merge(structuredClone(DEF),s); })();
 function saveS(){ try{ localStorage.setItem('dottore.settings',JSON.stringify(S)); }catch(e){} }
 const slug=l=>l.toLowerCase().replace(/[^a-z]+/g,'-');
-// languages whose words in the L. (Langage) row carry an original-script form (marked nativeromanization by the build)
-const ROWNAME={'N.':'Nouns','V.':'Verbs','Adj.':'Adjectives','Adv.':'Adverbs','Sl.':'Slang','Inst.':'Instances','L.':'Langage','Phr.':'Phrases'};
-const SCRIPT_LANGS=[...new Set(D.flatMap(e=>e.pos.filter(g=>g[0]==='L.').flatMap(g=>g[1].filter(s=>s.includes('')).map(s=>(s.match(/^\[([^\]]+)\]/)||[])[1]))).filter(Boolean))].sort();
+// languages whose words in the T. (Tongues) row carry an original-script form (marked nativeromanization by the build)
+const ROWNAME={'N.':'Nouns','V.':'Verbs','Adj.':'Adjectives','Adv.':'Adverbs','Sl.':'Slang','Inst.':'Instances','T.':'Tongues','Phr.':'Phrases'};
+const SCRIPT_LANGS=[...new Set(D.flatMap(e=>e.pos.filter(g=>g[0]==='T.').flatMap(g=>g[1].filter(s=>s.includes('')).map(s=>(s.match(/^\[([^\]]+)\]/)||[])[1]))).filter(Boolean))].sort();
 
 // ---------- text folding (length-preserving: one char in, one char out) ----------
 const foldCache=new Map();
@@ -338,7 +339,7 @@ function entryHTML(e,re,full){
     let rows='';
     senses.forEach((s,k)=>{
       const r=hits(re,fs[k]);
-      const L=tag==='L.'?(s.match(/^\[([^\]]+)\]/)||[])[1]:(tag==='Phr.'&&s.includes('')?({Gr:'Greek',Chin:'Chinese',Rus:'Russian'})[(s.match(/\[(Gr|Chin|Rus)\.\]/)||[])[1]]||null:null);
+      const L=tag==='T.'?(s.match(/^\[([^\]]+)\]/)||[])[1]:(tag==='Phr.'&&s.includes('')?({Gr:'Greek',Chin:'Chinese',Rus:'Russian'})[(s.match(/\[(Gr|Chin|Rus)\.\]/)||[])[1]]||null:null);
       if(full||r.length||!re) rows+=`<div class="sense${L?' L-'+slug(L):''}">${renderSense(s,r)}</div>`; else hidden++;
     });
     if(rows) body+=`<div class="pos" data-t="${tag}"><span class="pt" title="${ROWNAME[tag]||''}">${tag}</span>${rows}</div>`;
@@ -527,7 +528,7 @@ function openMap(from){
 function helpHTML(){
   document.title="Dottore";
   return `<div class="help"><p>Type a word or phrase to list every entry that contains it, with the matching lines shown and highlighted. Entries whose headword matches come first; the rest follow in the order of the Hegelian system.</p>
-<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that entry in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own; click any entry to read it there in its place. Click a headword to reveal its gloss. <em>Hegel</em> opens an entry's Hegel slide (his definition, where he treats it, quotations) beside the page; while it is open it follows the outlined entry as you scroll. Click the slide's title to cross into <em>Dialectica</em>, the mirror of the book, where Hegel's texts are the entries and <em>Thesaurus</em> opens each entry's words in the side panel instead. The L. row, <em>Langage</em>, gives the word in other languages. Double-click any word to look it up in Wiktionary. Underlined numbers are cross-references (<em>&amp;c</em>) and can be clicked. <kbd>Alt</kbd>+click any word or phrase in an entry to search for it. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>naive</em> finds <em>naïve</em>). Words marked † are obsolete. Fonts, colours, scripts and the Wiktionary panel can be set under <em>settings</em>.</p>
+<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that entry in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own; click any entry to read it there in its place. Click a headword to reveal its gloss. <em>Hegel</em> opens an entry's Hegel slide (his definition, where he treats it, quotations) beside the page; while it is open it follows the outlined entry as you scroll. <em>Dialectica ›</em> at the top of the slide crosses into <em>Dialectica</em>, the mirror of the book, where Hegel's texts are the entries and <em>Thesaurus</em> opens each entry's words in the side panel instead. The T. row, <em>Tongues</em>, gives the word in other languages. Double-click any word to look it up in Wiktionary. Underlined numbers are cross-references (<em>&amp;c</em>) and can be clicked. <kbd>Alt</kbd>+click any word or phrase in an entry to search for it. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>naive</em> finds <em>naïve</em>). Words marked † are obsolete. Fonts, colours, scripts and the Wiktionary panel can be set under <em>settings</em>.</p>
 <p>${D.length} entries loaded.</p></div>`;
 }
 
@@ -745,7 +746,7 @@ function hegel(id,follow){
   const i=BYID.get(id), e=D[i], b=document.body; if(!e||(!e.H&&!follow)) return;
   if(b.classList.contains('hg')&&hgId===id){ if(!follow) closeSides(); return; }
   b.classList.remove('wk','set','th'); thOn(null); b.classList.add('hg'); hgOn(id);
-  $('#hgt').textContent=nameOf(e); $('#hgt').href='#d='+e.id;
+  $('#hgt').textContent=nameOf(e); $('#hgt').href=$('#hgv').href='#d='+e.id;
   $('#hgb').innerHTML=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`+hegelBody(e); $('#hgb').scrollTop=0;
   if(!follow&&W&&W.mode==='e') setCur(i);   // the entry whose button was pressed becomes the outlined one
 }
@@ -753,7 +754,7 @@ function thes(id,follow){
   const i=BYID.get(id), e=D[i], b=document.body; if(!e) return;
   if(b.classList.contains('th')&&thId===id){ if(!follow) closeSides(); return; }
   b.classList.remove('wk','set','hg'); hgOn(null); b.classList.add('th'); thOn(id);
-  $('#tht').textContent=nameOf(e); $('#tht').href='#e='+e.id;
+  $('#tht').textContent=nameOf(e); $('#tht').href=$('#thv').href='#e='+e.id;
   $('#thb').innerHTML=entryHTML(e,null,true); $('#thb').scrollTop=0;
   if(!follow&&W&&W.mode==='d') setCur(i);
 }
