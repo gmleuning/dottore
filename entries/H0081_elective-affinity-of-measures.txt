@@ -62,3 +62,8 @@ Citations:
     — Encyclopedia §333, Remark (tr. Miller)
     DE: Berthollet in seinem berühmten Werke Statique chimique hat, indem er die Reihen der Verwandtschaft vollkommen anerkennt, die Umstände zusammengestellt und untersucht, welche in die Resultate der chemischen Aktion eine Veränderung bringen, Resultate, die häufig nur nach der einseitigen Bedingung der Wahlverwandtschaft bestimmt werden.
     — Enzyklopädie II: Die Naturphilosophie, §333 Anmerkung, Werke 9, S. 324
+
+# ---- Secondary ----
+Secondary:
+  As the lines above from the Logic indicate, the reason, from Hegel’s point of view, why the order of elective affinities between measures does not simply coincide with the order of stoichiometric ratios between them is that elective affinity is a qualitative relation between measures, rather than a merely quantitative one.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 306

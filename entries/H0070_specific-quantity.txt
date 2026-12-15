@@ -48,3 +48,8 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Das Maß nämlich ist die Quantität, insofern sie selbst wieder qualitativ bestimmend wird, so daß die bestimmte Qualität an eine quantitative Bestimmtheit gebunden ist.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 181
+
+# ---- Secondary ----
+Secondary:
+  Note that a measure is not an ideal standard that a thing has to meet in order to be itself; it is the magnitude a thing actually has and to which it owes its distinctive quality.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 248

@@ -42,3 +42,9 @@ Citations:
     — The Phenomenology of Spirit ¶462 (tr. Pinkard)
     DE: Das sittliche Reich ist auf diese Weise in seinem Bestehen eine unbefleckte, durch keinen Zwiespalt verunreinigte Welt. Ebenso ist seine Bewegung ein ruhiges Werden der einen Macht desselben zur anderen, so daß jede die andere selbst erhält und hervorbringt.
     — Phänomenologie des Geistes, Werke 3, S. 341
+
+# ---- Secondary ----
+Secondary:
+  Cette totalité reste à l'intérieur de soi; elle est mesure et équilibre, c'est-à-dire justice, une justice qui n'est ni une loi transcendante au delà de cette totalité présente à elle-même, ni un pur arbitraire qui réaliserait son équilibre par le mécanisme d'un hasard sans pensée.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 337
+    Tr: This totality remains within itself; it is measure and balance, that is to say justice, a justice that is neither a transcendent law beyond this totality present to itself nor a pure arbitrariness that would achieve its balance through the mechanism of thoughtless chance.

@@ -51,3 +51,8 @@ Citations:
 Secondary:
   Conceived as a measure, the quantum is thus no longer a limit to which a thing is indifferent
     — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 247
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  In this sense, a thing’s magnitude, which allows the thing to be what it is and so is or belongs to its measure, is actually impotent as a measure in the face of its own quantitative nature: as a measure, it sets a limit for itself as mere quantum, but in so doing it cannot prevent itself from going (as a mere quantum) beyond that limit.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 249
