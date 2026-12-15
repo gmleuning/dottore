@@ -196,7 +196,7 @@ body.wk #wk, body.set #set, body.hg #hg, body.th #th{display:flex}
 .hgc .sec blockquote{border-left-color:var(--rule)}
 .hgc .sec .qt{font-size:15px}
 .hgc .tx{margin:0 0 8px;font:14px/1.55 var(--ui);color:var(--soft)}
-.hgc .tx b{font:700 15px/1.5 "Gowun Dodum",var(--ui);color:var(--ink);margin-right:.45em}   /* the work, its places after it on the line */
+.hgc .tx b{font:400 15px/1.5 "Gowun Dodum",var(--ui);color:var(--ink);margin-right:.45em}   /* the work, its places after it on the line */
 .hgc .tx div{padding-left:1em}
 /* in Dialectica the Hegel body is the entry itself and follows the text-size setting */
 article.dia .hgd{margin:2px 0 4px;max-width:46em}
@@ -362,7 +362,10 @@ function entryHTML(e,re,full){
 function makeRe(q){
   const f=reEsc(fold(q.trim()).replace(/\s+/g,' ')).replace(/ /g,'\\s+');
   if(!f) return null;
-  return S.partial ? new RegExp(f,'gu') : new RegExp('(?<![\\p{L}\\p{N}])'+f+'(?![\\p{L}\\p{N}])','gu');
+  // "Werke" alone finds the word (Lesen und Vorlesen dramatischer Werke), not the citation label "Werke 13";
+  // "Werke 13" finds that volume's citations
+  const lab=/(^|\s)werke$/.test(fold(q.trim()))?'(?!\\s*\\d)':'';
+  return S.partial ? new RegExp(f+lab,'gu') : new RegExp('(?<![\\p{L}\\p{N}])'+f+'(?![\\p{L}\\p{N}])'+lab,'gu');
 }
 
 let lastRe=null, lastQ='';
@@ -373,9 +376,12 @@ function hIndex(){
   if(HF) return HF;
   HF=new Map();
   for(const e of D) if(e.H){ const H=e.H;
-    HF.set(e,{d:fold(H.d||''), t:H.t.map(([w,ls])=>fold([w,...ls].join('\n'))), q:H.q.concat(H.s||[]).map(x=>fold([x[0],x[2]||'',x[4]||''].join('\n')))}); }
+    HF.set(e,{d:fold(H.d||''), t:H.t.map(([w,ls])=>fold([w,...ls].join('\n'))), q:H.q.concat(H.s||[]).map(x=>fold([x[0],noTr(x[1]),x[2]||'',noTr(x[3]),x[4]||''].join('\n')))}); }
   return HF;
 }
+// a source line without its translator, "(tr. Miller)" or ", tr. Lisabeth During (2005)": translators are not searched
+const TRX=/(\s*\(tr\.[^)]*\)|,\s*tr\.[^,]*)/;
+const noTr=c=>(c||'').split(TRX).filter((p,i)=>i%2===0).join(' ');
 // mode: 'e' searches the thesaurus (Dottore), 'd' Hegel's texts (Dialectica)
 function search(q,mode='e'){
   const out=$('#out'), dia=mode==='d';
@@ -579,7 +585,7 @@ function helpHTML(){
 function diaHelpHTML(){
   document.title="Dialectica";
   const n=D.filter(e=>e.H).length;
-  return `<div class="help"><p>This is <em>Dialectica</em>, the mirror of the book: each entry is Hegel's own material on the concept (his definition, where he treats it, quotations with their German, and commentators below). Type a word or phrase to search all of it, in English and German; the parts that match are shown and highlighted, and entries whose headword matches come first. Type an entry number to open it in its place and scroll on.</p>
+  return `<div class="help"><p>This is <em>Dialectica</em>, the mirror of the book: each entry is Hegel's own material on the concept (his definition, where he treats it, quotations with their German, and commentators below). Type a word or phrase to search all of it, in English and German, including who is quoted and from which work (Hyppolite, Werke 5), though not the translators; the parts that match are shown and highlighted, and entries whose headword matches come first. Type an entry number to open it in its place and scroll on.</p>
 <p><em>Thesaurus</em> on an entry opens its words in the side panel, which follows the outlined entry as you scroll. <em>Dottore ›</em> in that panel, or the logo, goes back to the thesaurus.</p>
 <p>${n} Hegel slides.</p></div>`;
 }
@@ -783,6 +789,8 @@ let hgId=null, thId=null;
 function hgOn(id){ hgId=id; document.querySelectorAll('.hgb').forEach(b=>b.classList.toggle('on',b.dataset.id===id)); }
 function thOn(id){ thId=id; document.querySelectorAll('.thb').forEach(b=>b.classList.toggle('on',b.dataset.id===id)); }
 // definition, texts, citations and secondary citations: the panel in Dottore, the entry itself in Dialectica
+// a source line marked like mk, its translator left unmarked
+const mkSrc=(c,re)=>c.split(TRX).map((p,i)=>i%2?esc(p):mk(p,re)).join('');
 // mk: text escaped, with the hits of re marked (fold keeps lengths, so the positions carry over)
 function mk(t,re){
   if(!re) return esc(t);
@@ -798,7 +806,7 @@ function hegelBody(e,re,full=true){
   const hit=t=>!!(re&&t&&hits(re,fold(t)).length), only=re&&!full;
   const dOn=!only||hit(H.d);
   const tx=H.t.filter(([w,ls])=>!only||hit([w,...ls].join('\n')));
-  const qOn=x=>!only||hit(x[0])||hit(x[2])||hit(x[4]);
+  const qOn=x=>!only||hit(x[0])||hit(noTr(x[1]))||hit(x[2])||hit(noTr(x[3]))||hit(x[4]);
   const qs=H.q.filter(qOn), ss=(H.s||[]).filter(qOn);
   let shown=(dOn&&H.d?1:0)+tx.length+qs.length+ss.length, showD=dOn;
   if(only&&!shown&&H.d){ showD=true; shown=1; }   // a match in the head alone: show the definition
@@ -813,9 +821,9 @@ function hegelBody(e,re,full=true){
   // a quotation with its German: click the English (or "Deutsch") to open the original beneath it.
   // A quotation in the original alone, with an unsourced translation t: the original shows, the translation opens beneath.
   const lng=q=>q.length>600&&!hit(q);
-  const tq=(q,c,t,lg='de')=>{ const o=hit(t); return `<blockquote><div class="qt hd${lng(q)?' long':''}"${lg?` lang="${lg}"`:''} title="Click for an English translation">${mk(q,re)}</div>${lng(q)?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}<button class="qdb" type="button" aria-expanded="${o}" data-l="English">English ${o?'▴':'▾'}</button></cite><div class="qd qtr" lang="en"${o?'':' hidden'}>${mk(t,re)}<cite>unsourced translation</cite></div></blockquote>`; };
-  const bq=([q,c,d,dc,t],lg)=>{ if(t) return tq(q,c,t,lg); const o=hit(d);
-    return `<blockquote><div class="qt${lng(q)?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${mk(q,re)}</div>${lng(q)?'<button class="qm" type="button">show all</button>':''}<cite>${c?esc(c):''}${d?`<button class="qdb" type="button" aria-expanded="${o}">Deutsch ${o?'▴':'▾'}</button>`:''}</cite>${d?`<div class="qd" lang="de"${o?'':' hidden'}>${mk(d,re)}${dc?`<cite>${esc(dc)}</cite>`:''}</div>`:''}</blockquote>`; };
+  const tq=(q,c,t,lg='de')=>{ const o=hit(t); return `<blockquote><div class="qt hd${lng(q)?' long':''}"${lg?` lang="${lg}"`:''} title="Click for an English translation">${mk(q,re)}</div>${lng(q)?'<button class="qm" type="button">show all</button>':''}<cite>${c?mkSrc(c,re):''}<button class="qdb" type="button" aria-expanded="${o}" data-l="English">English ${o?'▴':'▾'}</button></cite><div class="qd qtr" lang="en"${o?'':' hidden'}>${mk(t,re)}<cite>unsourced translation</cite></div></blockquote>`; };
+  const bq=([q,c,d,dc,t],lg)=>{ if(t) return tq(q,c,t,lg); const o=hit(d)||hit(noTr(dc));
+    return `<blockquote><div class="qt${lng(q)?' long':''}${d?' hd':''}"${d?' title="Click for the German"':''}>${mk(q,re)}</div>${lng(q)?'<button class="qm" type="button">show all</button>':''}<cite>${c?mkSrc(c,re):''}${d?`<button class="qdb" type="button" aria-expanded="${o}">Deutsch ${o?'▴':'▾'}</button>`:''}</cite>${d?`<div class="qd" lang="de"${o?'':' hidden'}>${mk(d,re)}${dc?`<cite>${mkSrc(dc,re)}</cite>`:''}</div>`:''}</blockquote>`; };
   if(qs.length) h+='<h3>Citations</h3>'+qs.map(x=>bq(x,'de')).join('');
   // commentators, below Hegel's own passages and set apart: they clarify his text, never replace it.
   // Their originals are in several languages (Hyppolite in French), so they carry no lang of their own.
