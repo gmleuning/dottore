@@ -6,6 +6,8 @@
 <title>Dottore</title>
 <link rel="icon" href="dottore_logo.svg" type="image/svg+xml">
 <style>
+/* Gowun Dodum (SIL OFL), Latin subset, for the titles of Hegel's works in the Hegel slide */
+@font-face{font-family:"Gowun Dodum";font-weight:400;font-display:swap;src:url(gowun_dodum_latin.woff2) format("woff2")}
 :root{
   --bg:#ffffff; --paper:#ffffff; --ink:#111111; --muted:#6e6e6e; --soft:#4f4f4f; --rule:#e1e1e1; --obs:#7a7a7a;
   --accent:var(--acc,#a8261b); --dark:0;
@@ -177,22 +179,22 @@ body.wk #wk, body.set #set, body.hg #hg, body.th #th{display:flex}
 #hg .sb{font:16px/1.6 var(--body)}
 #hg .hgn{font:13px var(--ui);color:var(--muted);margin:12px 0 0}
 #hg .hgd{margin:8px 0 0;font-size:17px;line-height:1.62}
-.hgc h3{font:600 12px var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+.hgc h3{font:600 13.5px var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
 .hgc blockquote{margin:0 0 14px;padding:0 0 0 12px;border-left:2px solid var(--accent)}
-.hgc .qt{color:var(--soft);font-size:15.5px}
+.hgc .qt{color:var(--ink);font-size:15.5px}
 .hgc .qt.long{display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
 .hgc .qm{font:12px var(--ui);color:var(--link);background:none;border:0;padding:2px 0 0;cursor:pointer}
 .hgc cite{display:block;font:12.5px/1.5 var(--ui);font-style:normal;color:var(--muted);margin-top:4px}
 .hgc .qt.hd{cursor:pointer}
-.hgc .qt.hd:hover{color:var(--ink)}
+.hgc .qt.hd:hover{color:var(--accent)}
 .hgc .qdb{font:12px var(--ui);color:var(--link);background:none;border:0;padding:0 0 0 6px;cursor:pointer}
-.hgc .qd{margin:8px 0 0;padding:0 0 0 10px;border-left:1px solid var(--rule);color:var(--soft);font-size:15px;font-style:italic;hyphens:auto}
+.hgc .qd{margin:8px 0 0;padding:0 0 0 10px;border-left:1px solid var(--rule);color:var(--soft);font-size:15px;font-style:italic;hyphens:auto;color:var(--ink)}
 .hgc .qd cite{font-style:normal}
 .hgc .sec blockquote{border-left-color:var(--rule)}
 .hgc .sec .qt{font-size:15px}
-.hgc .tx{margin:0 0 12px;font:14px/1.55 var(--ui)}
-.hgc .tx b{display:block;color:var(--ink)}
-.hgc .tx div{color:var(--soft)}
+.hgc .tx{margin:0 0 8px;font:14px/1.55 var(--ui);color:var(--soft)}
+.hgc .tx b{font:700 15px/1.5 "Gowun Dodum",var(--ui);color:var(--ink);margin-right:.45em}   /* the work, its places after it on the line */
+.hgc .tx div{padding-left:1em}
 /* in Dialectica the Hegel body is the entry itself and follows the text-size setting */
 article.dia .hgd{margin:2px 0 4px;max-width:46em}
 article.dia .qt,article.dia .qd{font-size:.93em}
@@ -800,9 +802,10 @@ function hegelBody(e,re,full=true){
   hegelBody.hidden=(H.d?1:0)+H.t.length+H.q.length+(H.s||[]).length-shown;
   let h='';
   if(H.d&&showD) h+=`<p class="hgd">${mk(H.d,re)}</p>`;
-  // short references (§257, ¶162, Werke 16, S. 108) run on in a row; a list holding a long one (a path through the
-  // work's divisions) keeps one per line
-  const locs=ls=>ls.every(l=>l.length<=30)?`<div>${ls.map(l=>mk(l,re)).join('; ')}</div>`:ls.map(l=>`<div>${mk(l,re)}</div>`).join('');
+  // the work, then its places on the same line: short references (§257, Werke 16, S. 108) separated by commas, or by
+  // semicolons when a reference has a comma of its own; a list holding a long one (a path through the work's divisions)
+  // goes one per line beneath the title
+  const locs=ls=>ls.every(l=>l.length<=30)?ls.map(l=>mk(l,re)).join(ls.some(l=>l.includes(','))?'; ':', '):ls.map(l=>`<div>${mk(l,re)}</div>`).join('');
   if(tx.length) h+='<h3>Texts</h3>'+tx.map(([w,ls])=>`<div class="tx"><b>${mk(w,re)}</b>${locs(ls)}</div>`).join('');
   // a quotation with its German: click the English (or "Deutsch") to open the original beneath it.
   // A quotation in the original alone, with an unsourced translation t: the original shows, the translation opens beneath.
