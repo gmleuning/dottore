@@ -68,3 +68,9 @@ Citations:
     — The Philosophical Propaedeutic (tr. Miller)
     DE: Die Familie ist eine natürliche Gesellschaft erstens, weil jemand einer Familie nicht durch seinen Willen, sondern durch die Natur als Mitglied angehört, und zweitens, weil die Verhältnisse und das Benehmen der Mitglieder zueinander nicht sowohl auf Überlegung und Entschluß, sondern auf Gefühl und Trieb beruhen.
     — Nürnberger und Heidelberger Schriften, Werke 4, S. 245–246
+
+# ---- Secondary ----
+Secondary:
+  Et d’ailleurs la Société (l’État) s’intéresse au Tun, à l’action de l’individu, tandis que la Famille attribue une valeur à son Sein, à son être pur et simple, c’est-à-dire à son néant et à sa mort. […] Mourir sur un champ de bataille est le fait d’un Citoyen ; mourir dans son lit, accomplit l’individu en tant que membre de la Famille.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 100
+    Tr: Moreover Society (the State) is interested in the Tun, the individual’s action, while the Family attaches value to his Sein, his being pure and simple, that is, to his nothingness and his death. […] To die on a battlefield is a Citizen’s act; dying in one’s bed fulfils the individual as a member of the Family.

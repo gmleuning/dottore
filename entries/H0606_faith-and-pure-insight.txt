@@ -74,3 +74,9 @@ Citations:
   Daß die Vernunft eine Magd des Glaubens sei, wie man sich in älteren Zeiten ausdrückte und wogegen die Philosophie unüberwindlich ihre absolute Autonomie behauptete, diese Vorstellungen oder Ausdrücke sind verschwunden
     — Jenaer Schriften, Werke 2, S. 287
     Tr: That reason is a handmaid of faith, as people put it in older times, and against which philosophy invincibly asserted its absolute autonomy: these representations or expressions have vanished.
+
+# ---- Secondary ----
+Secondary:
+  La foi est la conscience que l’esprit a de soi, mais comme essence, comme repos positif, l’intellection est la conscience de soi de l’esprit, mais comme seule conscience de soi, comme négation de tout ce qui est Autre – et en particulier de l’essence.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 75
+    Tr: Faith is spirit’s consciousness of itself, but as essence, as positive rest; insight is spirit’s self-consciousness, but as self-consciousness alone, as the negation of everything that is Other, and in particular of essence.

@@ -61,3 +61,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Ebenso findet es Sätze und Gesetze und beweist deren Notwendigkeit, aber nicht als eine Notwendigkeit der Sache an und für sich selbst, d. i. aus dem Begriffe, sondern des Erkennens, das an den gegebenen Bestimmungen, den Unterschieden der Erscheinung fortgeht und für sich den Satz als Einheit und Verhältnis oder aus der Erscheinung deren Grund erkennt.
     — Wissenschaft der Logik II, Werke 6, S. 512
+
+# ---- Secondary ----
+Secondary:
+  L’entendement, à la recherche de la nécessité de la loi, fait une différence qui n’en est pas une et, reconnaissant lui-même l’identité de ce qu’il vient de séparer, aboutit sous le nom de nécessité à de simples tautologies.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 129
+    Tr: The understanding, in search of the necessity of the law, makes a difference that is no difference and, itself recognizing the identity of what it has just separated, arrives under the name of necessity at mere tautologies.

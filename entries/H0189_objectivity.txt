@@ -76,3 +76,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Jene Objektivität ist daher das Unmittelbare selbst auf unmittelbare Weise.
     — Wissenschaft der Logik II, Werke 6, S. 474
+
+# ---- Secondary ----
+Secondary:
+  La vérité de l’objectivité est d’être l’œuvre de la subjectivité, et de ne se présenter que comme son propre négatif.
+    — Michel Foucault, La constitution d’un transcendantal historique dans la Phénoménologie de l’esprit de Hegel (1949), p. 81
+    Tr: The truth of objectivity is to be the work of subjectivity, and to present itself only as its own negative.

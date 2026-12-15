@@ -50,6 +50,12 @@ Citations:
     DE: Der Organismus muß also das Äußerliche als subjektiv setzen, es sich erst zu eigen machen, mit sich identifizieren, und das ist das Assimilieren.
     — Enzyklopädie II: Die Naturphilosophie, §357 Zusatz 1, Werke 9, S. 464
 
+# ---- Secondary ----
+Secondary:
+  D’après Hegel, l’animal, en mangeant la plante, réalise et révèle sa supériorité sur elle. Mais en se nourrissant de plantes, l’animal dépend d’elles et n’arrive donc pas à les dépasser véritablement.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 168
+    Tr: According to Hegel, the animal, by eating the plant, realizes and reveals its superiority over it. But in feeding on plants the animal depends on them and so does not truly manage to surpass them.
+
 # ---- Reserve (not shown on the page) ----
 Reserve:
   Die Natur ist der unorganische Leib des Menschen, nämlich die Natur, so weit sie nicht selbst menschlicher Körper ist.

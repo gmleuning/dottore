@@ -53,3 +53,9 @@ Citations:
     — The Phenomenology of Spirit ¶753 (tr. Pinkard)
     DE: In dem Rechtszustande ist also die sittliche Welt und die Religion derselben in dem komischen Bewußtsein versunken und das unglückliche das Wissen dieses ganzen Verlustes.
     — Phänomenologie des Geistes, Werke 3, S. 547
+
+# ---- Secondary ----
+Secondary:
+  L’Empire romain n’est pas un État proprement dit : c’est le patrimoine d’un Particulier, de l’Empereur.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 105
+    Tr: The Roman Empire is not a State properly speaking: it is the patrimony of a Particular, the Emperor.

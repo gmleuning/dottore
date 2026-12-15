@@ -62,3 +62,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Dasselbe Verhältnis ist auf die Attraktiv- und Repulsivkraft angewendet worden, um die verschiedene Dichtigkeit der Körper zu begreifen; auch das umgekehrte Verhältnis der Sensibilität und Irritabilität hat dazu dienen sollen, um aus dem Ungleichwerden dieser Faktoren des Lebens die verschiedenen Bestimmungen des Ganzen, der Gesundheit, wie auch die Verschiedenheit der Gattungen der Lebendigen zu begreifen.
     — Wissenschaft der Logik I, Werke 5, S. 454
+
+# ---- Secondary ----
+Secondary:
+  Pour l’entendement tout est d’abord une force, mais la force n’est pas autre chose que le concept, la pensée du monde sensible, ou la réflexion de ce monde en lui-même.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 116
+    Tr: For the understanding everything is at first a force, but force is nothing other than the concept, the thought of the sensible world, or the reflection of this world into itself.

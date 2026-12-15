@@ -47,3 +47,8 @@ Citations:
     — Encyclopedia §293, Remark (tr. Miller)
     DE: - Wenigstens hätte die Bestimmung des intensiven Quantums so viel Recht als die des extensiven, auf welche letztere Kategorie sich jene gewöhnliche Vorstellung der Dichtigkeit beschränkt.
     — Enzyklopädie II: Die Naturphilosophie, §293 Anmerkung, Werke 9, S. 160
+
+# ---- Secondary ----
+Secondary:
+  Speculative logic has led us to an important insight: extensive magnitude turns, of its own accord, into intensive magnitude.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 142
