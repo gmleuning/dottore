@@ -240,7 +240,7 @@ article.dia h3{margin:16px 0 8px}
     <label><input type="checkbox" id="partial"> partial words</label>
     <label><input type="checkbox" id="full"> show full entries</label>
     <label><input type="checkbox" id="hideobs"> hide obsolete (†)</label>
-    <button id="theme" class="btn" type="button" title="Switch light/dark">light / dark</button>
+    <button id="theme" class="btn" type="button" title="Cross to the other view">Dialectica</button>
     <a id="mapbtn" class="btn" href="#map" title="The whole system as a tree; click an entry to read it">map</a>
     <button id="gear" class="btn" type="button" title="Settings">settings</button>
   </div>
@@ -667,6 +667,7 @@ new MutationObserver(placePlate).observe(document.body,{attributes:true,attribut
 // which character shows: the setting for the theme in effect (an explicit theme, or the system's)
 const DARKQ=matchMedia('(prefers-color-scheme: dark)');
 function setChar(){
+  $('#theme').textContent=MODE==='d'?'Dottore':'Dialectica';
   const r=document.documentElement, dark=S.theme==='dark'||(S.theme==='auto'&&DARKQ.matches);
   r.dataset.ink=dark?'d':'l'; r.dataset.char=MODE==='d'?'dialectica':(dark?S.char.dark:S.char.light)||(dark?'dialectica':'dottore');   // her own view always shows Dialectica
   // il Dottore's figure opens his play (a page of its own); Dialectica's, and both names, go home
@@ -723,9 +724,12 @@ function setS(path,val,rerender){
 }
 for(const id of ['partial','full','hideobs'])
   $('#'+id).addEventListener('change',ev=>{ setS(id,ev.target.checked,id!=='hideobs'); if($('#setb').innerHTML) renderSettings(); });
+// the button crosses to the other view: an open entry to its mirror, otherwise to the other view's main page
+// (light and dark now live only in settings, where the theme follows the system unless set)
 $('#theme').addEventListener('click',()=>{
-  const dark=getComputedStyle(document.documentElement).getPropertyValue('--dark').trim()==='1';
-  setS('theme',dark?'light':'dark'); if($('#setb').innerHTML) renderSettings();
+  const m=location.hash.match(/^#([ed])=(\d+)/);
+  $('#q').value=''; closeWhole();
+  location.hash=m?(m[1]==='e'?'d=':'e=')+m[2]:(MODE==='d'?'':'dq=');
 });
 
 // ---------- settings panel ----------
