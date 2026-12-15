@@ -47,6 +47,8 @@ Citations and Texts. Its header says so and names the original's language, which
     Tr: Hegel's Logic starts from an identification of thought and the thing thought.
 
 An English commentary takes `Orig: EN` (blocks give EN:, the header EN-file and EN-cite) and needs no Tr.
+A Secondary block may add `Field: Reserve` (kept in the entry file, not shown: for an entry that already shows five
+commentators) and `Work:` (filled into a `{work}` in the cite line, for a sheet that covers several pieces in one book).
 """
 import difflib, os, re, subprocess, sys, unicodedata
 
@@ -233,11 +235,14 @@ def apply_secondary(head, blocks):
     added = 0
     for b in blocks:
         e, nid = entries[b['node']], b['node']
-        lines = e['Secondary'].split('\n') if e.get('Secondary') else []
-        have = {norm(l) for l in lines if not l.startswith((E.CITE, E.TR, E.DE))}
+        field = b.get('Field', 'Secondary')                 # 'Reserve' keeps it in the entry file only, off the page
+        lines = e[field].split('\n') if e.get(field) else []
+        have = {norm(l) for f in ('Secondary', 'Reserve') for l in (e.get(f) or '').split('\n')
+                if not l.startswith((E.CITE, E.TR, E.DE))}
         if norm(b[O]) in have: continue
-        lines += [b[O], E.CITE + head[f'{O}-cite'].format(page=b['Page'])] + ([E.TR + b['Tr']] if b.get('Tr') else [])
-        e['Secondary'] = '\n'.join(lines); added += 1; changed.add(nid)
+        cite = head[f'{O}-cite'].format(page=b['Page'], work=b.get('Work', ''))
+        lines += [b[O], E.CITE + cite] + ([E.TR + b['Tr']] if b.get('Tr') else [])
+        e[field] = '\n'.join(lines); added += 1; changed.add(nid)
     n = E.save(entries, only=changed)
     print(f'{added} secondary citations added; {n} entry files rewritten')
 
