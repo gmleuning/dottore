@@ -88,7 +88,7 @@ This thesaurus has 1,327 entries, with around 100,000 English words, 5,200 phras
 - **`wordfreq`**: a check against the 30,000 commonest English words, so that ordinary words are not missing.
 - **Contemporary English** added by hand: colloquial, slang and vulgar words, tagged by register. Slurs against groups of people are left out.
 - **Hegel's German** for the heads and the German lines, and the technical vocabulary of his texts in English translation.
-- **Langage** (the L. row, after Saussure's term): words in 32 languages, chiefly Arabic, Latin, Chinese, Sanskrit, German, Japanese, Greek and French, with their original scripts.
+- **Tongues** (the T. row): words in 32 languages, chiefly Arabic, Latin, Chinese, Sanskrit, German, Japanese, Greek and French, with their original scripts.
 - **Wiktionary** (CC BY-SA), consulted live by the dictionary panel and not stored in the book.
 
 ---
