@@ -800,7 +800,10 @@ function hegelBody(e,re,full=true){
   hegelBody.hidden=(H.d?1:0)+H.t.length+H.q.length+(H.s||[]).length-shown;
   let h='';
   if(H.d&&showD) h+=`<p class="hgd">${mk(H.d,re)}</p>`;
-  if(tx.length) h+='<h3>Texts</h3>'+tx.map(([w,ls])=>`<div class="tx"><b>${mk(w,re)}</b>${ls.map(l=>`<div>${mk(l,re)}</div>`).join('')}</div>`).join('');
+  // short references (§257, ¶162, Werke 16, S. 108) run on in a row; a list holding a long one (a path through the
+  // work's divisions) keeps one per line
+  const locs=ls=>ls.every(l=>l.length<=30)?`<div>${ls.map(l=>mk(l,re)).join('; ')}</div>`:ls.map(l=>`<div>${mk(l,re)}</div>`).join('');
+  if(tx.length) h+='<h3>Texts</h3>'+tx.map(([w,ls])=>`<div class="tx"><b>${mk(w,re)}</b>${locs(ls)}</div>`).join('');
   // a quotation with its German: click the English (or "Deutsch") to open the original beneath it.
   // A quotation in the original alone, with an unsourced translation t: the original shows, the translation opens beneath.
   const lng=q=>q.length>600&&!hit(q);
