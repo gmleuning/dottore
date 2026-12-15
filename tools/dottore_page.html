@@ -46,9 +46,10 @@ h1 .lg.dia{height:68px;margin:-8px 0}
 #plate .lg{width:150px;height:auto;margin:0 auto}
 #plate .lg.dia{width:176px;margin:0 -13px}   /* Dialectica is drawn smaller within her frame */
 #plate b{display:block;font-size:25px;font-weight:600;letter-spacing:.04em;margin-top:8px}
-/* il Dottore's name under his figure is lettering (an image), black or white with the ink */
+/* each character's name under the figure is lettering (an image), black or white with the ink */
 .nmi{display:none}
 :root[data-char="dottore"][data-ink="l"] #plate .nmi.l, :root[data-char="dottore"][data-ink="d"] #plate .nmi.d{display:block;width:136px;height:auto;margin:12px auto 0}
+:root[data-char="dialectica"][data-ink="l"] #plate .nmi.dl, :root[data-char="dialectica"][data-ink="d"] #plate .nmi.dd{display:block;width:140px;height:auto;margin:6px auto 0}
 .wide #plate{display:block}
 .wide header{border-bottom-color:transparent}   /* with the logo in the margin, the rule runs under the search column only */
 .wide .bar{border-bottom:1px solid var(--rule)}
@@ -222,7 +223,7 @@ article.dia h3{margin:16px 0 8px}
 <style id="dyn"></style>
 </head>
 <body>
-<div id="plate"><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt="Il Dottore"><img class="lg dot d" src="dottore_lines_white.png" alt="Il Dottore"><img class="lg dia l" src="dottore_logo.svg" alt="Dialectica"><img class="lg dia d" src="dottore_logo_white.svg" alt="Dialectica"></a><a href="#" class="nmlink"><b><img class="nmi l" src="dottore_title.png" alt="Dottore"><img class="nmi d" src="dottore_title_white.png" alt="Dottore"><span class="nm dia">Dialectica</span></b></a></div>
+<div id="plate"><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt="Il Dottore"><img class="lg dot d" src="dottore_lines_white.png" alt="Il Dottore"><img class="lg dia l" src="dottore_logo.svg" alt="Dialectica"><img class="lg dia d" src="dottore_logo_white.svg" alt="Dialectica"></a><a href="#" class="nmlink"><b><img class="nmi l" src="dottore_title.png" alt="Dottore"><img class="nmi d" src="dottore_title_white.png" alt="Dottore"><img class="nmi dl" src="dialectica_title.png" alt="Dialectica"><img class="nmi dd" src="dialectica_title_white.png" alt="Dialectica"></b></a></div>
 <header><div class="bar">
   <h1><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt=""><img class="lg dot d" src="dottore_lines_white.png" alt=""><img class="lg dia l" src="dottore_logo.svg" alt=""><img class="lg dia d" src="dottore_logo_white.svg" alt=""></a><a href="#" id="home"><span class="nm dot">Dottore</span><span class="nm dia">Dialectica</span></a></h1>
   <input id="q" type="search" placeholder="Search a word, phrase, or entry number…" autocomplete="off" spellcheck="false" autofocus>
