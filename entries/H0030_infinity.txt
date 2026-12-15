@@ -94,3 +94,9 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: In der Unendlichkeit ist die Befriedigung vorhanden, daß alle Bestimmtheit, Veränderung, alle Schranke und mit ihr das Sollen selbst verschwunden, als aufgehoben, das Nichts des Endlichen gesetzt ist.
     — Wissenschaft der Logik I, Werke 5, S. 151
+
+# ---- Secondary ----
+Secondary:
+  S’il est vrai que l’infini est la contradiction absolue, comme le dit Hegel dès son premier système […] et s’il est vrai que le fini contient lui aussi essentiellement des contradictions et que la conscience, la vie sont les contraires d’elles-mêmes, ne peut-on par là même être amené à l’idée d’une parenté profonde entre le fini et l’infini ?
+    — Jean Wahl, Le malheur de la conscience dans la philosophie de Hegel (1929), p. 69
+    Tr: If it is true that the infinite is absolute contradiction, as Hegel says from his first system on […], and if it is true that the finite too essentially contains contradictions, and that consciousness and life are the opposites of themselves, may we not thereby be led to the idea of a deep kinship between the finite and the infinite?

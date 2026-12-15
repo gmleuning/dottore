@@ -56,3 +56,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: … die reine Quantität ist die Indifferenz als aller Bestimmungen fähig, so aber, daß diese ihr äußerlich [sind] und sie aus sich keinen Zusammenhang mit denselben hat …
     — Wissenschaft der Logik I, Werke 5, S. 445
+
+# ---- Secondary ----
+Secondary:
+  Pure being and pure quantity can also be described as indifference, since the former lacks all difference and determination, and the latter is “capable of all determinations” but indifferent to those that may arise: quantity does not have to take the form of any particular quantum.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 336

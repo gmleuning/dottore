@@ -75,3 +75,9 @@ Citations:
   Solche Vereinigung der Früheren hat schon Platon, aber nicht durchgeführt; er ist die Idee nur überhaupt.
     — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 188
     Tr: Plato already has such a union of his predecessors, but does not carry it through; he is the idea only in general.
+
+# ---- Secondary ----
+Secondary:
+  Cette distinction absolue des catégories, ce pluralisme des genres de l'être chez Aristote, est ce qui l'oppose à Parménide et à Platon, et si Hegel doit beaucoup au système aristotélicien dans son ensemble, il doit beaucoup plus comme logicien à la dialectique platonicienne, au Parménide et au Sophiste.
+    — Jean Hyppolite, Logique et existence (1953), p. 198
+    Tr: This absolute distinction of the categories, this pluralism of the kinds of being in Aristotle, is what sets him against Parmenides and Plato; and if Hegel owes much to the Aristotelian system as a whole, he owes far more, as a logician, to Platonic dialectic, to the Parmenides and the Sophist.

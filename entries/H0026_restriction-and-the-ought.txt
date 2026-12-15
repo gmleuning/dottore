@@ -53,3 +53,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Aber nur die Schranke ist als das Endliche gesetzt; das Sollen ist nur an sich, somit für uns, beschränkt.
     — Wissenschaft der Logik I, Werke 5, S. 143
+
+# ---- Secondary ----
+Secondary:
+  Hegel associates the ought with the notions of limit, restriction and finitude: A restriction is essentially something that ought to be overcome, and, conversely, if something ought to be the case, this implies a restriction or obstacle that needs to be overcome.
+    — Michael Inwood, A Hegel Dictionary (1992), p. 209

@@ -59,3 +59,9 @@ Citations:
     — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
     DE: Das organische Leben verhält sich zur unorganischen Natur, findet darin seine Mittel, wodurch es sich erhält, und diese Mittel existieren selbständig gegen dasselbe.
     — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 34 (Parallelstelle)
+
+# ---- Secondary ----
+Secondary:
+  La nature organique n’a donc pas d’histoire ; elle tombe directement de l’universel dans le particulier : de la Vie en général à cette plante, cet animal.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 84
+    Tr: Organic nature therefore has no history; it falls directly from the universal into the particular: from Life in general to this plant, this animal.

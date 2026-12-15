@@ -83,3 +83,8 @@ Citations:
     — Encyclopedia §310, Addition (tr. Miller)
     DE: Beim Kristall ist vielmehr die Form der Materie nicht äußerlich, sondern diese ist selbst Zweck, das an und für sich Wirksame.
     — Enzyklopädie II: Die Naturphilosophie, §310 Zusatz, Werke 9, S. 200
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  The Pyramids have the imperishable fixity of crystals, while Greek temple architecture expresses the fascinated interest of Greek geometers in the fact that the simplest shapes that could be drawn or constructed involved ratios for which there was no adequate numerical expression.
+    — H. S. Harris, Hegel’s Ladder, vol. 2: The Odyssey of Spirit (1997), p. 587

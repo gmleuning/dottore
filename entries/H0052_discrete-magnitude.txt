@@ -56,3 +56,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Die diskrete Größe ist also das Außereinander des vielen Eins, als des Gleichen, nicht das viele Eins überhaupt, sondern als das Viele einer Einheit gesetzt.
     — Wissenschaft der Logik I, Werke 5, S. 229
+
+# ---- Secondary ----
+Secondary:
+  Discrete magnitude, as a kind of quantity, is an aggregate of ones that form a continuity in their discreteness: “because discrete magnitude is quantity, its discreteness is itself continuous”.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 5
