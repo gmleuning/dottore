@@ -1,0 +1,152 @@
+# Ludwig Feuerbach, The Fiery Brook: Selected Writings, translated and introduced by Zawar Hanfi (Anchor 1972; Verso 2012)
+# Commentary, so each quotation goes to an entry's Secondary field, below Hegel's own passages. Only Feuerbach's own
+# sentences are taken (not Hanfi's introduction, not Feuerbach's quotations of Hegel). Most are hostile: they are kept
+# as checks on Hegel, not as verdicts. English only: the German originals of these essays are not in data/txt.
+# Checked against the Verso 2012 scan. The scan has no printed page numbers; pages were counted from the page breaks,
+# which agree with the table of contents at every chapter start (53, 97, 135, 145, 153, 175, 247, 265, 297).
+# The text is kept out of the repository (in copyright; the repository is public): restore it to work/txt/ from the
+# project files (sources/feuerbach/) before running the check.
+
+Title: The Fiery Brook
+Section: Secondary
+Orig: EN
+EN-file: work/txt/Feuerbach, Ludwig. The Fiery Brook (Hanfi).txt
+EN-cite: Ludwig Feuerbach, {work}, in The Fiery Brook, tr. Zawar Hanfi (1972), p. {page}
+
+## H0484 Sense-Certainty
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 77
+EN: My brother is called John, or, if you like, Adolph, but there are innumerable people besides him who are called by the same name. Does it follow from this that my brother John is not real? Or that Johnness is the truth?
+
+## H0484 Sense-Certainty
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 78
+EN: This can, of course, happen in the Phenomenology where turning around costs nothing but a little word. But, in reality, where I must turn my ponderous body around, the “here” proves to be a very real thing even behind my back.
+
+## H1353 Newest German Philosophy
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 73
+EN: As far as Hegel is concerned, he is a Fichte as mediated through a Schelling.
+
+## H1366 The Hegelian System
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 86
+EN: The Hegelian philosophy is, uniquely, a rational mysticism. Hence it fascinates in the same measure as it repels.
+
+## H0006 Pure Nothing
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 87
+EN: Nothingness cannot be thought at all, because to think is to determine, as Hegel himself says. If nothingness were conceived, it would come to be determined, and hence it would no longer be nothingness.
+
+## H0004 Being
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 59
+EN: Hegel starts from Being; i.e., the notion of Being or abstract Being. Why should I not be able to start from Being itself; i.e., real Being?
+
+## H1370 Logic
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 95
+EN: Only metaphysical relationships are logical; only metaphysics, as the science of categories, is the true, esoteric logic. This is the profound insight of Hegel.
+
+## H0221 The Absolute Idea
+Field: Reserve
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 74
+EN: The externalization of the Idea is, so to speak, only a dissembling; it is only a pretense and nothing serious— the Idea is just playing a game.
+
+## H1372 Dialectic
+Field: Reserve
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 72
+EN: Dialectics is not a monologue that speculation carries on with itself, but a dialogue between speculation and empirical reality.
+
+## H1367 Phenomenology of Spirit
+Field: Reserve
+Work: Towards a Critique of Hegel’s Philosophy (1839)
+Page: 79
+EN: The Phenomenology is nothing but a phenomenological Logic.
+
+## H1317 Modern Philosophy
+Work: Preliminary Theses on the Reform of Philosophy (1842)
+Page: 153
+EN: Spinoza is actually the initiator of modern speculative philosophy; Schelling, its restorer; and Hegel, its consummator.
+
+## H1370 Logic
+Work: Preliminary Theses on the Reform of Philosophy (1842)
+Page: 155
+EN: The Hegelian Logic is theology that has been turned into reason and presence; it is theology turned into logic.
+
+## H0835 Absolute Spirit
+Work: Preliminary Theses on the Reform of Philosophy (1842)
+Page: 157
+EN: The Absolute Spirit is the “deceased spirit” of theology that, as a specter, haunts the Hegelian philosophy.
+
+## H1353 Newest German Philosophy
+Work: Preliminary Theses on the Reform of Philosophy (1842)
+Page: 167
+EN: Hegel compensates his lack of realism through robustly sensuous words; Schelling through fine words—Hegel expressed the uncommon in a common way, whereas Schelling expressed the common in an uncommon way.
+
+## H1365 Result
+Work: Preliminary Theses on the Reform of Philosophy (1842)
+Page: 167
+EN: Hegel, as the self-negation of negative thought, or as the culmination of the old philosophy, is the negative beginning of the new philosophy.
+
+## H0757 The System of Needs
+Work: Preliminary Theses on the Reform of Philosophy (1842)
+Page: 171
+EN: We speak in truth only and always of one and the same being; i.e., of man, even if we do so in a different sense and in a different quality, when we speak of the burgher, the subject, the family member, and the person.
+
+## H0048 Quantity
+Work: Principles of the Philosophy of the Future (1843)
+Page: 184
+EN: No wonder then that the theists have been vexed by the circumstance that although Hegel’s Logic understands itself as the presentation of God in his eternal, world-antecedent essence, it nevertheless deals—for example, in the doctrine of magnitude—with extensive and intensive quantity, fractions, powers, proportions, etc.
+
+## H1190 Religion
+Work: Principles of the Philosophy of the Future (1843)
+Page: 206
+EN: The secret of Hegel’s dialectic lies ultimately in this alone, that it negates theology through philosophy in order then to negate philosophy through theology.
+
+## H1325 Spinoza
+Work: Principles of the Philosophy of the Future (1843)
+Page: 208
+EN: The Hegelian philosophy is inverted, that is, theological, idealism, just as the Spinozist philosophy is theological materialism.
+
+## H0152 Doctrine of the Concept
+Work: Principles of the Philosophy of the Future (1843)
+Page: 209
+EN: The third part of the Logic is, and it is even expressly called, the Subjective Logic, and yet the forms of subjectivity which constitute its object are not supposed to be subjective. The concept, the judgment, the conclusion, indeed even the individual forms of conclusion and judgment such as the problematic or assertive judgment, are not our concepts, judgments, and conclusions; no, they are objective forms existing absolutely and in and for themselves.
+
+## H0005 Pure Being
+Work: Principles of the Philosophy of the Future (1843)
+Page: 214
+EN: Being in Hegel’s Logic is the being of the old metaphysics which is predicated of all things without distinction because of its underlying assumption that all things agree in that they are.
+
+## H1288 The Athenian School
+Work: Principles of the Philosophy of the Future (1843)
+Page: 219
+EN: What is imagination and fantasy with the neo-Platonists, Hegel has merely transformed into the concept, or in other words, rationalized. Hegel is not the “German or Christian Aristotle”; he is the German Proclus. “Absolute philosophy” is the reborn Alexandrian philosophy.
+
+## H0154 The Concept as Such
+Work: Principles of the Philosophy of the Future (1843)
+Page: 221
+EN: Hegel is a realist, but a purely idealistic realist, or rather an abstract realist; namely, a realist abstracting from all reality.
+
+## H0228 Space
+Work: Principles of the Philosophy of the Future (1843)
+Page: 234–235
+EN: Hegel attributes to space—as to nature in general—a negative determination. … But far from being the negation of reason, space is the first sphere of reason, for it is space that makes room for the idea, for reason.
+
+## H0246 Kepler's Laws
+Work: Principles of the Philosophy of the Future (1843)
+Page: 238
+EN: The Hegelian philosophy, too, as we know, is a circle of circles, although in relation to the planets it declares—and led to this by empirical evidence—the circular course to be “the course of a defectively regular movement”; in contrast to the circle, the ellipse is the symbol, the coat of arms of sensuous philosophy, of thought that is based on perception.
+
+## H1370 Logic
+Work: Fragments Concerning the Characteristics of My Philosophical Development (1846), note of 1826
+Page: 269
+EN: But Hegel’s Logic is as it were, the corpus iuris, the pandects of philosophy; it contains the whole of philosophy according to its principles of thought—both ancient and modern.
+
+## H1374 Nature
+Work: Fragments Concerning the Characteristics of My Philosophical Development (1846), “Doubts” (1827–28)
+Page: 270
+EN: If nature did not exist, the Logic, this immaculate virgin, would never be able to produce it out of itself.
