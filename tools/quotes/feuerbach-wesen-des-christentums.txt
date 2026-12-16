@@ -1,0 +1,22 @@
+# Ludwig Feuerbach, Das Wesen des Christentums (1841; text of the 3rd edition, Sämtliche Werke vol. 7, 1849), in the
+# edition of Werner Schuffenhauer (Berlin: Akademie-Verlag, 1956), as transcribed by Zeno.org with its page numbers
+# (Zeno marks the end of each page). The book names Hegel rarely; only the two passages that say something about him
+# are taken. The translations are unsourced (Hanfi translates only the Introduction and the second Preface, and
+# George Eliot translated the 2nd edition, whose wording differs).
+# The text is kept out of the repository: restore it to work/txt/ from the project files (sources/feuerbach/).
+
+Title: Das Wesen des Christentums
+Section: Secondary
+Orig: DE
+DE-file: work/txt/Feuerbach, Ludwig. Das Wesen des Christentums (Schuffenhauer 1956).txt
+DE-cite: Ludwig Feuerbach, Das Wesen des Christentums (1841; 3rd ed. 1849), ed. Werner Schuffenhauer (1956), S. {page}
+
+## H0232 Time
+Page: 66
+DE: Nicht die Hegelsche Dialektik – die Zeit ist das Mittel, Gegensätze, Widersprüche in einem und demselben Wesen zu vereinigen.
+Tr: Not the Hegelian dialectic: time is the means of uniting opposites, contradictions, in one and the same being.
+
+## H1193 The Knowledge of God
+Page: 354
+DE: Wenn nun aber, wie es in der Hegelschen Lehre heißt, das Bewußtsein des Menschen von Gott das Selbstbewußtsein Gottes ist, so ist ja per se das menschliche Bewußtsein göttliches Bewußtsein. … Kehre es um, so hast du die Wahrheit: Das Wissen des Menschen von Gott ist das Wissen des Menschen von sich, von seinem eignen Wesen.
+Tr: But if, as Hegel’s doctrine has it, man’s consciousness of God is God’s self-consciousness, then human consciousness is per se divine consciousness. … Turn it round and you have the truth: man’s knowledge of God is man’s knowledge of himself, of his own essence.

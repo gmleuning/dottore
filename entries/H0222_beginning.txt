@@ -119,9 +119,6 @@ Secondary:
   Le commencement du « mouvement », c’est ce qui n’est pas en mouvement ; c’est donc l’absence d’opposition entre l’Homme et le Monde, ou ce qui est la même chose, c’est l’absence de l’Homme.
     — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 391
     Tr: The beginning of “movement” is what is not in movement; it is therefore the absence of opposition between Man and the World, or, what is the same thing, the absence of Man.
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Man muß sich immer wieder sagen: Hegel setzt schon am Anfang das voraus, was er am Ende gewinnt. Aber man darf das nicht als Einwand gegen das Werk sagen und vorbringen. … Denn es gehört zum Wesen der Philosophie, daß sie, wo immer sie aus ihren Grundfragen und für diese zum Werke geht und zum Werke kommt, gerade das schon vorwegnimmt, was sie dann sagt.
     — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 43
     Tr: One must say it to oneself again and again: Hegel presupposes at the beginning what he gains at the end. But one may not say or raise this as an objection to the work. … For it belongs to the essence of philosophy that wherever it sets to work from its basic questions and for them, it anticipates precisely what it then says.
@@ -137,6 +134,9 @@ Reserve:
   Hegel fängt beim Anfangen an. Der Anfang fängt sich selbst an.
     — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 19
     Tr: Hegel begins with beginning. The beginning begins itself.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
   Denken vergißt sich bis zum Sein, um sich durch Erinnern als Subjekt in Besitz zu bringen und so zu sein als Wahrsein.
     — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 33
     Tr: Thinking forgets itself down to being, in order to bring itself into possession as subject through recollecting, and so to be as being-true.
