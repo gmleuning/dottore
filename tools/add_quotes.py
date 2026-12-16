@@ -47,7 +47,7 @@ Citations and Texts. Its header says so and names the original's language, which
     Tr: Hegel's Logic starts from an identification of thought and the thing thought.
 
 An English commentary takes `Orig: EN` (blocks give EN:, the header EN-file and EN-cite) and needs no Tr.
-A Secondary block may add `Field: Reserve` (kept in the entry file, not shown: for an entry that already shows five
+A Secondary block may add `Field: Reserve` (kept in the entry file, not shown: for an entry that already shows ten (Marx gets two more)
 commentators) and `Work:` (filled into a `{work}` in the cite line, for a sheet that covers several pieces in one book).
 """
 import difflib, os, re, subprocess, sys, unicodedata
