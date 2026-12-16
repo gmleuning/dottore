@@ -113,9 +113,6 @@ Secondary:
   La critique que Kant fait de l’ontologie classique est destinée à préparer une nouvelle ontologie, celle dans laquelle l’être n’est plus que le sujet qui se pose lui-même, un acte et non un substrat inerte.
     — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 454
     Tr: Kant’s critique of classical ontology is meant to prepare a new ontology, one in which being is nothing but the subject that posits itself, an act and not an inert substrate.
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Der Kantische Block projiziert auf Wahrheit die Selbstverstümmelung der Vernunft, die sie sich als Initiationsritus ihrer Wissenschaftlichkeit zufügte.
     — Theodor W. Adorno, Negative Dialektik (1966), S. 379
     Tr: The Kantian block projects onto truth the self-mutilation of reason, which reason inflicted on itself as the initiation rite of its scientific standing.
@@ -131,5 +128,8 @@ Reserve:
   Man kann sagen, daß Fichte und Hegel dort einen Grund suchen, wo es für Kant nur Abgrund geben konnte.
     — Martin Heidegger, Vier Seminare (1977), S. 38, Protokoll
     Tr: One can say that Fichte and Hegel seek a ground where for Kant there could only be abyss.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
   Marx was always quoting and denouncing and praising Hegel, and Hegel was always quoting and denouncing and praising Kant. The line is continuous.
     — C. L. R. James, Notes on Dialectics: Hegel, Marx, Lenin (1948), p. 163
