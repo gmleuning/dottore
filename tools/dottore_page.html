@@ -544,7 +544,7 @@ function setMode(m){
   if(document.body.classList.contains(m==='d'?'hg':'th')) closeSides();
 }
 
-// ---------- the map: a page of its own (#map), the whole system as a tree, opened out in full ----------
+// ---------- the map: a page of its own (#map in Dottore, #dmap in Dialectica), the whole system as a tree, opened out in full ----------
 let MAP=null, mapY=0;   // the tree is built once, so its folds are kept; mapY is where the reader left the page
 function nameOf(e){ return e.h.split(' • ').pop(); }
 function buildMap(){
@@ -565,10 +565,13 @@ function buildMap(){
   });
 }
 // from: the index of the entry being read when the map was opened, or -1
+// The tree is shared by both views; its links lead into the view it was opened from.
 function openMap(from){
   if(!MAP) buildMap();
+  const dia=MODE==='d';
+  if(MAP.dataset.m!==MODE){ MAP.dataset.m=MODE; for(const a of MAP.querySelectorAll('.mn a')) a.href=(dia?'#d=':'#e=')+a.nextElementSibling.textContent; }
   $('#out').replaceChildren(MAP); lastQ='';
-  document.title='Map — Dottore';
+  document.title='Map — '+(dia?'Dialectica':'Dottore');
   window.scrollTo(0,mapY);
   const t=MAP.querySelector(`.mt[data-i="${from}"]`); if(!t) return;
   for(let p=t.parentElement.closest('.mt');p;p=p.parentElement.closest('.mt')) p.classList.remove('shut');
@@ -589,17 +592,17 @@ function diaHelpHTML(){
   document.title="Dialectica";
   const n=D.filter(e=>e.H).length;
   return `<div class="help"><p>Type a word or phrase to find it in Hegel's own words: every slide that holds it, in his definition, the texts where he treats the concept, the quotations in English and German, or the commentators who follow him, with the matching passages shown and highlighted. Slides whose headword matches come first; the rest follow in the order of the Hegelian system. Or cross back into <a class="x" href="#">Dottore</a>, the thesaurus, where the words are the entries.</p>
-<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that slide in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#map">map</a> opens the whole system as a tree on a page of its own. Click a quotation to open its German, or the translation of a German one; long quotations open in full when clicked. <em>Thesaurus</em> opens an entry's words (nouns, verbs, phrases, the word in other tongues) beside the page; while it is open it follows the outlined slide as you scroll, and <em>Dottore ›</em> at its top crosses to that entry in the thesaurus. A name finds the author or work quoted (<em>Hyppolite</em>, <em>Werke 13</em>), never the translator; <em>Werke</em> alone finds the word. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>Ubergang</em> finds <em>Übergang</em>).</p>
+<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that slide in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#dmap">map</a> opens the whole system as a tree on a page of its own; click any entry to read its slide there in its place. Click a quotation to open its German, or the translation of a German one; long quotations open in full when clicked. <em>Thesaurus</em> opens an entry's words (nouns, verbs, phrases, the word in other tongues) beside the page; while it is open it follows the outlined slide as you scroll, and <em>Dottore ›</em> at its top crosses to that entry in the thesaurus. A name finds the author or work quoted (<em>Hyppolite</em>, <em>Werke 13</em>), never the translator; <em>Werke</em> alone finds the word. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>Ubergang</em> finds <em>Übergang</em>).</p>
 <p>${n} Hegel slides loaded.</p></div>`;
 }
 
-// ---------- routing: #q=word, #e=123 (Dottore), #dq=word, #d=123 (Dialectica) or #map ----------
+// ---------- routing: #q=word, #e=123, #map (Dottore); #dq=word, #d=123, #dmap (Dialectica) ----------
 // In Dialectica the search box searches Hegel's texts; anywhere else, the thesaurus.
 let typing=false;
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
   if(MAP&&MAP.isConnected) mapY=scrollY;
-  if(h==='map'){ const from=W?W.cur:-1; if(!typing) $('#q').value=''; setMode('e'); closeWhole(); openMap(from); return; }
+  if(h==='map'||h==='dmap'){ const from=W?W.cur:-1; if(!typing) $('#q').value=''; setMode(h==='map'?'e':'d'); closeWhole(); openMap(from); return; }
   if(/^[ed]=/.test(h)){ const id=h.slice(2), m=h[0]; if(BYID.has(id)){ if(!typing) $('#q').value=''; setMode(m,id); goWhole(id,m); return; } }
   if(h.startsWith('dq=')){ const q=h.slice(3); setMode('d'); closeWhole(); if(!typing) $('#q').value=q; search(q,'d'); return; }
   if(h.startsWith('a')&&BYID.has(h.slice(1))) return;   // in-page jump anchor
@@ -668,6 +671,7 @@ new MutationObserver(placePlate).observe(document.body,{attributes:true,attribut
 const DARKQ=matchMedia('(prefers-color-scheme: dark)');
 function setChar(){
   $('#theme').textContent=MODE==='d'?'Dottore':'Dialectica';
+  $('#mapbtn').href=MODE==='d'?'#dmap':'#map';
   const r=document.documentElement, dark=S.theme==='dark'||(S.theme==='auto'&&DARKQ.matches);
   r.dataset.ink=dark?'d':'l'; r.dataset.char=MODE==='d'?'dialectica':(dark?S.char.dark:S.char.light)||(dark?'dialectica':'dottore');   // her own view always shows Dialectica
   // il Dottore's figure opens his play (a page of its own); Dialectica's, and both names, go home
@@ -724,12 +728,12 @@ function setS(path,val,rerender){
 }
 for(const id of ['partial','full','hideobs'])
   $('#'+id).addEventListener('change',ev=>{ setS(id,ev.target.checked,id!=='hideobs'); if($('#setb').innerHTML) renderSettings(); });
-// the button crosses to the other view: an open entry to its mirror, otherwise to the other view's main page
+// the button crosses to the other view: an open entry to its mirror, the map to the other view's map, otherwise to the other view's main page
 // (light and dark now live only in settings, where the theme follows the system unless set)
 $('#theme').addEventListener('click',()=>{
   const m=location.hash.match(/^#([ed])=(\d+)/);
   $('#q').value=''; closeWhole();
-  location.hash=m?(m[1]==='e'?'d=':'e=')+m[2]:(MODE==='d'?'':'dq=');
+  location.hash=m?(m[1]==='e'?'d=':'e=')+m[2]:location.hash==='#map'?'dmap':location.hash==='#dmap'?'map':(MODE==='d'?'':'dq=');
 });
 
 // ---------- settings panel ----------
