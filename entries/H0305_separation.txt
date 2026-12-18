@@ -1,0 +1,52 @@
+# 305 Separation
+# Nature › 2. Physics › III. Physics of Total Individuality › γ. Chemical Process
+G: Scheidung
+Gloss: The breaking up of a compound into its components; analysis, decomposition.
+HGloss: The separation of the neutral product into its components; reduction, the inverse of combination.
+
+N:
+  separation; decomposition, analysis, resolution, dissociation, disintegration, breakdown, breakup, extraction, distillation, sublimation, precipitation, refinement, purification, filtration, electrolysis
+  dissection, catalysis, dissolution, corruption &c H0761, dispersion &c H0044, disjunction
+  parting, detachment, segregation, divorce, sejunction, seposition†, diduction†, diremption, discerption†, elision, caesura, break, fracture, division, subdivision, rupture, compartition†, dismemberment, dislocation, luxation, severance, disseverance, scission, rescission, abscission, laceration, dilaceration†, disruption, abruption, avulsion, divulsion†, section, resection, cleavage, fission, partibility†, separability, evulsion†
+  reduction
+
+V:
+  separate, decompose, analyse, dissociate, resolve, extract, distil, sublimate, refine, purify, filter, precipitate, isolate
+  disjoin, disconnect, disengage, disunite, dispair, dispart, detach, cut off, rescind, segregate, set apart, keep apart, insulate, throw out of gear, cut adrift, unloose, undo, unbind, unchain, unlock &c H0271, unpack, unravel &c H0240, disentangle, set free &c H0683, disembroil†, feaze†
+  elutriate [Chem], lixiviate†, clarify, filtrate, absterge†, deterge†
+  decompound, analyze, disembody, dissolve, resolve into its elements, separate into its elements, electrolyze [Chem], dissect, decentralize, break up, disperse &c H0044, crumble into dust
+  part, part company, leave
+
+Adj:
+  separated, decomposed, isolated, refined, distilled, pure
+  disjoined, discontinuous &c H0052, multipartite, abstract, disjunctive, secant, insular, disparate, discrete, loose, free, unattached, unannexed, unassociated, unconnected, distinct, straggling, rift, reft, rimose†, rimulose†
+  catalytic, analytical, resolvent, separative, solvent
+  analytic
+
+Adv:
+  apart, asunder†, separately
+  one by one, severally, adrift, in twain†, in the abstract, abstractedly
+  by analysis
+
+F:
+  Latin: separatio
+
+Phr:
+  separate the wheat from the chaff
+  to break down
+  to separate out
+
+# ---- Hegel ----
+Def: Separation is the dissociation of the neutral body, beginning its reversion to particular chemical bodies and their indifference through a series of processes, each dissociation being inseparably linked with a combination. Its forms include reduction, as when a metal combined with sulphur as acid is freed and assumes a pure form, completing the cycle of the chemical process.
+Texts:
+  The Philosophy of Nature
+    §334
+Citations:
+  The dissociation of the neutral body is the beginning of its reversion to particular chemical bodies, back to their indifference
+    — Encyclopedia §334 (tr. Miller)
+    DE: In der Auflösung des Neutralen beginnt der Rückgang zu den besonderen chemischen bis zu den indifferenten Körpern durch eine Reihe einerseits eigentümlicher Prozesse …
+    — Enzyklopädie II: Die Naturphilosophie, §334, Werke 9, S. 327
+  It is in this way that metals are finally reduced: when, for example, sulphur, which as acid combined with a base, is driven off and the metal assumes a pure form.
+    — Encyclopedia §334, Addition (tr. Miller)
+    DE: So geht es weiter bis zur Reduktion der Metalle, wenn z. B. der als Säure mit einer Base verbundene Schwefel abgetrieben und das Metall regulinisch wird.
+    — Enzyklopädie II: Die Naturphilosophie, §334 Zusatz, Werke 9, S. 330

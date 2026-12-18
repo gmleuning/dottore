@@ -1,0 +1,59 @@
+# 311 Physical Geography
+# Nature › 3. Organics › I. Terrestrial Organism › α. History of the Earth
+G: Physische Geographie
+Gloss: The description of the earth's surface: its continents, seas, mountains and rivers.
+HGloss: The configuration of the earth's surface, the division of land and sea, of continents and mountains.
+
+N:
+  physical geography; geography, topography, physiography, geomorphology, relief, landforms, continents, oceans, mountains, ranges, plains, plateaus, valleys, rivers, watersheds, coasts, islands, peninsulas, archipelagos, deserts, steppes, tundra, chorography
+  gazetteer
+  land covered with water, gulf, gulph†, bay, inlet, bight, estuary, arm of the sea, bayou, fiord, armlet, frith, firth, ostiary†, mouth, lagune, lagoon, indraught, cove, creek, natural harbor, roads, strait, narrows, Euripus, sound, belt, gut, kyles, continental slope, continental shelf, abra, barranca, barranco
+  lake, loch, lough, mere, tarn, plash, broad, pond, pool, lin, puddle, slab, well, artesian well, standing water, dead water, sheet of water, fish pond, mill pond, ditch, dike, dyke, dam, reservoir &c H0766, alberca†, barachois†, hog wallow, linn, ghyll, aljibar†
+  plain, table-land, face of the country, open country, champaign country†, basin, downs, waste, weary waste, desert, wild, steppe, pampas, savanna, prairie, heath, common, wold†, veldt, moor, moorland, bush, plateau &c H0233, campagna, alkali flat, llano, mesa, mesilla, playa, shaking prairie, trembling prairie
+  meadow, mead, haugh, pasturage, park, field, lawn, green, plat, plot, grassplat†, greensward, sward, turf, sod, heather, lea, ley, lay, grounds, maidan, agostadero†
+  stream &c H0264
+  conduit, channel, duct, watercourse, race, head race, tail race, abito†, aboideau†, bito, acequia, acequiador†, acequiamadre†, arroyo, adit, aqueduct, canal, trough, gutter, flume, ingate, runner, lock-weir, tedge†, vena, main, gully, moat, drain, sewer, culvert, cloaca, sough, kennel, siphon, piscina, pipe &c H0279, funnel, tunnel &c H0208, water pipe, waste pipe, gully hole, spout, scupper, adjutage†, ajutage†, hose, gargoyle, gurgoyle†, penstock, weir, flood gate, water gate, sluice, lock, valve, rose, waterworks, ostium, outgate†, trocha†, burrock†
+  pipeline
+  the face of the earth
+  orography
+
+V:
+  map, chart, survey, explore
+  flow &c H0264, blow &c H0264
+  describe
+
+Adj:
+  geographical, topographical, physiographic, geomorphological, continental, oceanic, montane, riverine, coastal, insular
+  midland, littoral, riparian, territorial
+  lacustrine
+  champaign, alluvial, campestral†, campestrial†, campestrian†, campestrine†
+  vascular &c H0279
+
+Adv:
+  geographically, from sea to sea
+
+Inst:
+  sea, river, beach, coast, mountain, valley, ocean, ben, shore, pit, climb, cave, delta, cliff, sierra, dale, canyon, slope, glen, sands, brook, highland, dell, vale, cavity, combe, slade, strath, grot
+  seaside, glacier, bluff, waterfall, cascade, ascent, ledge, gorge, hillside, iceberg, dune, laguna, waterway, ravine, incline, lakeside, burrow, upland, landfall, alp, seaboard, lowland, cirque, seabed, seashore, knoll, grotto, aquifer, atoll, backwater, fjord, wadi, geyser, corrie, gulch, riverbank, sinkhole, precipice, mountainside, cay, promontory, pothole, lakeshore, headland, waterside, dingle, crag, caldera, escarpment, foreshore, massif, monticle†, knap, foreland, loma, picacho†, tump, craig, tor, clough, naze, foss
+  geological formation, water level, high sea, water table, natural spring, ice mass, mid-water, mountain range, mountain chain, natural depression, international waters, seven seas, territorial waters, natural elevation, mineral vein, volcanic crater, groundwater level, ice field, hot spring, sea-coast, man-made lake, ice cap, artificial lake, thermal spring, swallow hole, tidal stream, tidal river, oceanic abyss, mud puddle, sea floor, sea bottom, river bottom, lake bottom, lake bed, ocean floor, ocean bottom, water hole, swimming hole, creek bed, tidal basin, rift valley, continental glacier, kettle hole, ripple mark, sand dune, littoral zone, dry wash, sand bar, coral reef
+  rapid, ridge, riverside, savannah, crater, straits, berg, piedmont, butte, foothill, ghaut, ghat
+
+F:
+  French: aboiteau
+  Spanish: vega
+
+Phr:
+  here be dragons, hic sunt dracones [Lat.]
+  the lay of the land
+  from sea to shining sea
+
+# ---- Hegel ----
+Def: Physical geography treats the configuration of the earth's surface, connected with its axes and polarization: the distribution of land and sea, the massing of land in the north and its tapering toward the south, the division into Old and New World and into continents differing in physical, organic and anthropological character, and the mountain ranges.
+Texts:
+  The Philosophy of Nature
+    §339
+Citations:
+  Standing in closer relationship to these axes and their polarization is the distribution of sea and land, the compact spreading of the land in the north, the division and sharp tapering of the parts towards the south, and then the separation into an Old and a New World, and the further division of the former into continents distinguished from one another and from the New World by their physical, organic, and anthropological character, to all of which is joined a continent even younger and more immature than the New World; mountain ranges, etc.
+    — Encyclopedia §339 (tr. Miller)
+    DE: Zu diesen Achsen und deren Polarisation steht in näherer Beziehung die Verteilung des Meers und des Landes, dessen zusammenhängende Ausbreitung im Norden, die Teilung und zugespitzte Verengerung der Teile gegen Süden, die weitere Absonderung in eine alte und in eine neue Welt und die fernere Verteilung von jener in die durch ihren physikalischen, organischen und anthropologischen Charakter untereinander und gegen die neue Welt verschiedenen Weltteile, an welche sich ein noch jüngerer und unreifer anschließt; - die Gebirgszüge usf. Zusatz, a) Während die Mächte dieses Prozesses als selbständig gegen ihr Produkt erscheinen …
+    — Enzyklopädie II: Die Naturphilosophie, §339, Werke 9, S. 343

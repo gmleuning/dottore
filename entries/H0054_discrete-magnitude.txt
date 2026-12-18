@@ -1,0 +1,63 @@
+# 54 Discrete Magnitude
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › II. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude
+G: Diskrete Größe
+Gloss: Amount taken as a set of separate units, like a heap or a count.
+HGloss: Diskrete Größe, quantity as a plurality of ones outside one another, which still contains continuity as their unit.
+
+N:
+  discrete magnitude
+  discreteness, discontinuity, separateness, distinctness, granularity, graininess, atomicity, digitality, units, ones, items, members, quanta, grain, particle, bit, quantum, abjunction†, cataclasm†, inconnection†
+  disjunction &c H0305, interruption, break, fracture, flaw, fault, crack, cut, gap &c H0230, solution of continuity†, caesura, broken thread, parenthesis, episode, rhapsody, patchwork, intermission, alternation &c H0234, dropping fire
+  disconnection, isolation
+
+V:
+  discretize, quantize, digitize, break up, divide, segment, partition, chunk, count &c H0057
+
+Adj:
+  discrete, discontinuous, separate, distinct, granular, grainy, particulate, atomic, digital, quantized, countable, numerable
+  disjoined, disjunctive, disparate, apart, asunder†, loose
+  unsuccessive†, broken, interrupted, disconnected, unconnected, fitful &c H0234, spasmodic, desultory, intermitting, occasional, intermittent, alternate, recurrent &c H0234, immethodical†
+  sporadic
+
+Adv:
+  discretely, piecemeal, bit by bit, one by one, step by step
+
+F:
+  German: Diskretion
+
+Phr:
+  drop by drop, gutta cavat lapidem [Lat.]
+  like 'angel visits few and far between' [Campbell]
+
+# ---- Hegel ----
+Def: Discrete magnitude is quantity posited in the determinateness immanent to it, the one: the outsideness of one another as discontinuous, as broken off. Discreteness is a moment of quantity and for that very reason the whole of it, so it never separates from continuity. The broken-off ones do not restore the relation of atom and void, since their discreteness is itself continuous, consisting in the ones being the same as one another and having one unity. It is the many of a unity, not just many ones.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Quantity › Continuous and discrete magnitude
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 169
+Citations:
+  On the other hand, discrete magnitude is this outsideness-of-one-another as discontinuous, as broken off.
+    — The Science of Logic, Quantity › Continuous and discrete magnitude (tr. di Giovanni)
+    DE: Die diskrete Größe aber ist dies Außereinander als nicht kontinuierlich, als unterbrochen.
+    — Wissenschaft der Logik I, Werke 5, S. 228
+  Because discrete magnitude is quantity, its discreteness is itself continuous. Such a continuity in the discrete consists in the ones being the same as one another, or in that they have the same unity.
+    — The Science of Logic, Quantity › Continuous and discrete magnitude (tr. di Giovanni)
+    DE: Weil die diskrete Größe Quantität ist, ist ihre Diskretion selbst kontinuierlich. Diese Kontinuität am Diskreten besteht darin, daß die Eins das einander Gleiche sind oder daß sie dieselbe Einheit haben.
+    — Wissenschaft der Logik I, Werke 5, S. 229
+  Aber jede dieser beiden Arten von Größe hat sowohl die Diskretion als die Kontinuität an ihr, und der Unterschied ist nur dieser, daß in der diskreten Größe die Diskretion, in der kontinuierlichen aber die Kontinuität das Prinzip ausmacht.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 169
+    Tr: But each of these two kinds of magnitude has both discreteness and continuity in it, and the difference is only this: that in discrete magnitude discreteness, and in continuous magnitude continuity, makes up the principle.
+  Discrete magnitude as such is not supposed to be immediately limited, but, when distinguished from continuous magnitude, it is an existence and a something, the determinateness of which, and in it also the first negation and limit, is the “one.”
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die diskrete Größe als solche soll unmittelbar nicht begrenzt sein; aber als unterschieden von der kontinuierlichen ist sie als ein Dasein und ein Etwas, dessen Bestimmtheit das Eins und als in einem Dasein auch erste Negation und Grenze ist.
+    — Wissenschaft der Logik I, Werke 5, S. 230
+  Discrete magnitude is therefore the one-outside-the-other of the many ones as of a same – not the many ones in general, but posited rather as the many of a unity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die diskrete Größe ist also das Außereinander des vielen Eins, als des Gleichen, nicht das viele Eins überhaupt, sondern als das Viele einer Einheit gesetzt.
+    — Wissenschaft der Logik I, Werke 5, S. 229
+
+# ---- Secondary ----
+Secondary:
+  Discrete magnitude, as a kind of quantity, is an aggregate of ones that form a continuity in their discreteness: “because discrete magnitude is quantity, its discreteness is itself continuous”.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 5

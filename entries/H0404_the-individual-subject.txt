@@ -1,0 +1,63 @@
+# 404 The Individual Subject
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul › a. Natural Qualities
+G: Das individuelle Subjekt
+Gloss: The individual person, considered in their natural endowment.
+HGloss: The soul singularized into the individual subject, with its natural endowment of talent, temperament and character.
+
+N:
+  the individual subject; individual, person, personality, self, ego, character, idiosyncrasy, individuality, personal makeup, psychological profile
+  particularity, peculiarity, idiocrasy &c H0405, singularity &c H0075
+  affections, affect, qualities, disposition, nature, spirit, tone, temper, temperament, diathesis, cast of mind, cast of soul, habit of mind, habit of soul, frame of mind, frame of soul, predilection, turn, natural turn of mind, bent, bias, predisposition, proneness, proclivity, propensity, propenseness†, propension†, propendency†, vein, humor, mood, grain, mettle, sympathy &c H0539
+  originality, mannerism
+  personage, mortal, somebody, one
+  myself
+  natural endowment
+
+V:
+  individuate, characterize, distinguish oneself
+  be endowed
+
+Adj:
+  individual, personal, idiosyncratic, characteristic, distinctive, singular
+  particular, specific, original, peculiar
+  distinguishing
+  inborn, inbred, ingrained, deep-rooted, ineffaceable, inveterate, congenital, dyed in the wool, implanted by nature, inherent, in the grain
+
+Adv:
+  individually, personally, in one's own way
+  in one's heart, at heart, heart and soul &c H0674
+
+F:
+  Sanskrit: pudgala [person]
+  Latin: persona [rationalis naturae individua substantia] [Boethius]
+
+Phr:
+  every man in his humour
+  each to his own
+  one of a kind
+  affection is a coal that must be cool'd else suffer'd it will set the heart on fire [Venus and Adonis]
+
+# ---- Hegel ----
+Def: The individual subject is the soul differentiated into singularity, still only as an individualization of natural determinacy and not yet the opposition proper to consciousness. This natural determinacy takes the form of predisposition, temperament, character, physiognomy and the other dispositions and idiosyncrasies found in families and single persons. Here the sphere of contingency begins, and the peculiarities of individuals should not be rated highly: the more cultivated someone is, the less their behaviour shows anything peculiar to themself alone.
+Texts:
+  The Philosophy of Mind
+    §395
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 254
+Citations:
+  The soul is differentiated into the individual subject. But this subjectivity comes into consideration here only as an individualization of natural determinacy. This determinacy becomes the mode of the varying temperament, talent, character, physiognomy, and other dispositions and idiosyncrasies, in families or in single individuals.
+    — Encyclopedia §395 (tr. Wallace and Miller, rev. Inwood)
+    DE: Diese Subjektivität kommt aber hier nur als Vereinzelung der Naturbestimmtheit in Betracht. Sie ist als der Modus des verschiedenen Temperaments, Talents, Charakters, der Physiognomie und anderer Dispositionen und Idiosynkrasien von Familien oder den singulären Individuen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395, Werke 10, S. 70
+  Now first of all we must remark that it is in the individual soul that the sphere of the contingent begins, for only the universal is the necessary.
+    — Encyclopedia §395, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Zunächst muß nun über die individuelle Seele bemerkt werden, daß in derselben die Sphäre des Zufälligen beginnt, da nur das Allgemeine das Notwendige ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395 Zusatz, Werke 10, S. 71
+  The more cultivated a man is, the less his behaviour exhibits anything peculiar only to him, anything therefore contingent.
+    — Encyclopedia §395, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Je gebildeter ein Mensch ist, desto weniger tritt in seinem Betragen etwas nur ihm Eigentümliches, daher Zufälliges hervor.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395 Zusatz, Werke 10, S. 71
+  We must look at this definition more closely: the human being is human as a subject, and as a natural subject it is this single individual; the will involved is this singular will, and it is fulfilled with the content of its singularity.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Näher muß man diese Bestimmung vor Augen haben: der Mensch ist Mensch als Subjekt, und als natürliches Subjekt ist er dieses einzelne Subjekt, und sein Wille ist dieser einzelne Wille; sein Wille ist erfüllt mit dem Inhalt der Einzelheit.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 254 (Parallelstelle)

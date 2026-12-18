@@ -1,0 +1,45 @@
+# 24 Constitution
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit
+G: Beschaffenheit
+Gloss: What something happens to be through its circumstances and its dealings with other things.
+HGloss: Beschaffenheit, the determinateness something has through its being-for-other: its outward make-up, open to influence and alteration.
+
+N:
+  constitution
+  make-up, condition, state, circumstance, situation, disposition, external character, accidental nature
+  habitude, diathesis, fabric &c H0270, stamp, set, fit, mold, mould
+  category, estate, lot, mood, temper, aspect &c H0420, dilemma, pass, predicament
+  phase, position, posture, attitude, place, point, terms, regime, footing, standing, status
+
+V:
+  constitute, condition, dispose, frame, shape
+
+Adj:
+  constituted, conditioned, circumstanced, situated
+
+Adv:
+  by circumstance
+
+# ---- Hegel ----
+Def: Constitution is the determinateness that belongs to something as external existence: what it has in it, but not as part of its being-in-itself. Constituted in this or that way, something is caught up in external influences and relationships, which appear accidental, although it is the quality of something to be given over to them. When something alters, the alteration falls on its constitution, the unstable surface of its otherness, while the something preserves itself and its determination is left untouched, until the two pass into one another.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Existence › Finitude › Determination, constitution, and limit
+Citations:
+  Constituted in this or that way, the something is caught up in external influences and in external relationships. This external connection on which the constitution depends, and the being determined through an other, appear as something accidental. But it is the quality of the something to be given over to this externality and to have a constitution.
+    — The Science of Logic, Finitude › Determination, constitution, and limit (tr. di Giovanni)
+    DE: Diese äußerliche Beziehung, von der die Beschaffenheit abhängt, und das Bestimmtwerden durch ein Anderes erscheint als etwas Zufälliges. Aber es ist Qualität des Etwas, dieser Äußerlichkeit preisgegeben zu sein und eine Beschaffenheit zu haben.
+    — Wissenschaft der Logik I, Werke 5, S. 133
+  In so far as something alters, the alteration falls on the side of its constitution; the latter is that in the something which becomes an other. The something itself preserves itself in the alteration; the latter affects only this unstable surface of the something’s otherness, not its determination.
+    — The Science of Logic, Finitude › Determination, constitution, and limit (tr. di Giovanni)
+    DE: Insofern Etwas sich verändert, so fällt die Veränderung in die Beschaffenheit; sie ist am Etwas das, was ein Anderes wird. Es selbst erhält sich in der Veränderung, welche nur diese unstete Oberfläche seines Andersseins, nicht seine Bestimmung trifft.
+    — Wissenschaft der Logik I, Werke 5, S. 133
+  The transition of determination and constitution into each other is at first the sublation of their distinction, and existence or something in general is thereby posited; moreover, since this something in general results from a distinction that also includes qualitative otherness within it, there are two somethings.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Zunächst ist das Übergehen der Bestimmung und Beschaffenheit ineinander das Aufheben ihres Unterschiedes; damit ist das Dasein oder Etwas überhaupt gesetzt, und indem es aus jenem Unterschiede resultiert, der das qualitative Anderssein ebenso in sich befaßt, sind Zwei Etwas, aber nicht nur Andere gegeneinander überhaupt, so daß diese Negation noch abstrakt wäre und nur in die Vergleichung fiele, sondern sie ist nunmehr als den Etwas immanent.
+    — Wissenschaft der Logik I, Werke 5, S. 134–135
+
+# ---- Secondary ----
+Secondary:
+  We have seen the thing divide itself into its determination and constitution, but it now turns out that it is constitution all the way down, for it is vulnerable to being determined and changed by an other right to its core.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 196

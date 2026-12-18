@@ -1,0 +1,94 @@
+# 690 Contract
+# Spirit › 2. Objective Spirit › I. Abstract Right
+G: Vertrag
+Gloss: An agreement in which two wills unite in relation to property.
+HGloss: The union of two wills in relation to property, the mediation through which I hold property by another's will.
+
+N:
+  contract; agreement, covenant, compact, pact, treaty, bargain, deal, engagement &c H0692, stipulation, indenture, bond, accord, convention
+  affidation†, paction†, bundobast†
+  settlement, compromise, cartel
+  Protocol, concordat, charter
+  pledge, word of honor, warranty, obligation
+  dealing, transaction, negotiation
+  clauses, provisions, proviso &c H0115, ultimatum, sine qua non
+  undertaking
+  agreement of wills
+
+V:
+  contract, agree &c H0099, covenant, engage, bind oneself, stipulate, bargain &c H0700, strike a deal, sign, shake on it
+  treat, negotiate, make terms
+  make a bargain, strike a bargain, come to terms, come to an understanding, compromise &c H0691, set at rest, close, close with, conclude, complete, settle, confirm, ratify, clench, subscribe, underwrite, endorse, indorse†, put the seal to, seal &c H0780, indent
+  promise, undertake, pledge oneself, commit oneself
+  accede, concur, consent
+
+Adj:
+  contractual, binding, consensual, covenanted, synallagmatic, agreed
+  conventional, under hand and seal
+
+Adv:
+  contractually, by agreement, under contract
+  by contract
+
+F:
+  German: Zollverein, Sonderbund
+  Latin: contractus, pactum, consensus ad idem [meeting of minds], Magna Charta, casus foederris
+  Greek: synallagma
+  Arabic: ʿahd [covenant]
+
+Phr:
+  pacta sunt servanda [Lat.] [agreements must be kept]
+  my word is my bond
+  a gentleman's agreement
+  to shake on it
+
+# ---- Hegel ----
+Def: Contract is the relation in which property is held through the will of another person as well as one's own. In it a common will is brought into existence: I remain an owner by ceasing to be one, alienating my property to another in agreement with that other's will, so that property now contains the moment of another person's will.
+Texts:
+  The Philosophy of Right
+    §71
+    §§72–81
+    §75 Zusatz
+    §104
+  The Philosophical Propaedeutic
+    Werke 4, S. 241
+  The Philosophy of Mind
+    §493
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 60
+Citations:
+  Contract is the process in which there is revealed and mediated the contradiction that I am and remain the independent owner of something from which I exclude the will of another only insofar as in identifying my will with the will of another I cease to be an owner.
+    — The Philosophy of Right §72 (tr. Knox, rev. Houlgate)
+    DE: Das Eigentum, von dem die Seite des Daseins oder der Äußerlichkeit nicht mehr nur eine Sache ist, sondern das Moment eines (und hiermit anderen) Willens in sich enthält, kommt durch den Vertrag zustande - als den Prozeß, in welchem der Widerspruch, daß Ich für mich seiender, den anderen Willen ausschließender Eigentümer insofern bin und bleibe, als Ich in einem mit dem anderen identischen Willen aufhöre, Eigentümer zu sein, sich darstellt und vermittelt.
+    — Grundlinien der Philosophie des Rechts, §72, Werke 7, S. 155
+  Explanatory: My promise in the contract contains the acknowledgement on my part that I have parted with the title to the property and that the other party has acquired title to the same.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Erläuterung. Mein Versprechen im Vertrag enthält, daß ich etwas durch meinen Willen aus der Sphäre des Meinigen ausgeschlossen habe, und zugleich habe ich anerkannt, daß es der andere in die seinige aufgenommen hat.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 241
+  The contract is valid in and for itself and does not become so only through the performance of one or the other party, which would imply an infinite regress or infinite division of the thing, the labour, and the time.
+    — Encyclopedia §493 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Vertrag ist an und für sich gültig und wird es nicht erst durch die Leistung des einen oder des anderen, was einen unendlichen Regreß oder unendliche Teilung der Sache, der Arbeit und der Zeit in sich schlösse.
+    — Enzyklopädie III: Die Philosophie des Geistes, §493, Werke 10, S. 308
+  Im Vertrage aber sind zwei identische Willen, die beide Personen sind und Eigentümer bleiben wollen; der Vertrag geht also von der Willkür der Person aus, und diesen Ausgangspunkt hat die Ehe ebenfalls mit dem Vertrage gemein.
+    — Grundlinien der Philosophie des Rechts, §75 Zusatz, Werke 7, S. 159
+    Tr: But in the contract there are two identical wills, both of which are persons and want to remain owners; the contract thus starts from the arbitrary will of the person, and marriage too shares this starting point with the contract.
+  Vertrag ist Beziehung des Willens auf Willen, aber eines Andern - Beziehung des Willens auf sich selbst, seine Realität als innerhalb seiner.
+    — Grundlinien der Philosophie des Rechts, §104, Werke 7, S. 200
+    Tr: Contract is the relation of will to will, but to the will of another: the relation of the will to itself, its reality as within it.
+  The contract or agreement nevertheless contains the right to require its performance; but this again is a matter [Sache] for the particular will, which may, as such, act in contravention of that right which has being-in-itself.
+    — The Philosophy of Right §81, Addition (tr. Nisbet)
+    DE: In dem Vertrage, in der Übereinkunft liegt allerdings das Recht, die Leistung zu verlangen; diese ist aber wiederum Sache des besonderen Willens, der als solcher dem an sich seienden Recht zuwiderhandeln kann.
+    — Grundlinien der Philosophie des Rechts, §81 Zusatz, Werke 7, S. 172
+  In a contract, the consenting parties will retain their particular wills; thus, contract has not yet progressed beyond the stage of arbitrariness, and it therefore remains susceptible to wrong.
+    — The Philosophy of Right §81, Addition (tr. Nisbet)
+    DE: Im Vertrage behalten die Übereinkommenden noch ihren besonderen Willen, der Vertrag ist also aus der Stufe der Willkür noch nicht heraus und bleibt somit dem Unrechte preisgegeben.
+    — Grundlinien der Philosophie des Rechts, §81 Zusatz, Werke 7, S. 172
+  Dieser Erwerb geschieht nur durch den Vertrag, die gegenseitige Einwilligung zweier Personen, sich eines Eigentums zu entäußern, es dem anderen zu überlassen, und die Einwilligung, es anzunehmen.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 60
+    Tr: This acquisition takes place only through contract, the mutual consent of two persons, of the one to alienate a property and leave it to the other, and of the other to accept it.
+
+# ---- Secondary ----
+Secondary:
+  Sie müssen sich daher wechselseitig als Privateigenthümer anerkennen. Dieß Rechtsverhältniß, dessen Form der Vertrag ist, ob nun legal entwickelt oder nicht, ist ein Willensverhältniß, worin sich das ökonomische Verhältniß wiederspiegelt.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 114
+    Tr: They must therefore recognize one another as private owners. This legal relation, whose form is the contract, whether legally developed or not, is a relation of wills in which the economic relation is reflected.

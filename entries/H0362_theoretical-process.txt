@@ -1,0 +1,48 @@
+# 362 Theoretical Process
+# Nature › 3. Organics › III. Animal Nature › β. The Animal's Process of Assimilation
+G: Theoretischer Prozess
+Gloss: The animal's relation to its world through the senses.
+HGloss: The theoretical process: the senses, through which the animal relates to its object without consuming it.
+
+N:
+  theoretical process; sensation, perception, sense perception, the senses, awareness, sensibility, receptivity, observation, attentiveness
+  apprehension, impression
+  attention
+  the theoretical relation, sense-relation, perception of the world
+  sensorium
+
+V:
+  sense, perceive, feel, see, hear, smell, taste, touch, notice, observe
+  discern
+
+Adj:
+  sensory, perceptual, sensible, perceptive, receptive, observant
+  sensitive, sentient
+  theoretical
+
+Adv:
+  perceptibly, by the senses
+  theoretically, through the senses
+
+F:
+  Sanskrit: indriya [sense faculty]
+
+Phr:
+  nihil est in intellectu quod non prius fuerit in sensu [Lat.]
+  the five senses
+  to sense danger
+
+# ---- Hegel ----
+Def: The theoretical process is sensibility as outward process, a determinate feeling differentiated into manifold senses toward non-organic nature, free and disinterested, leaving the external object's existence untouched. The senses are feeling, for the mechanical sphere; smell and taste; and sight and hearing, in which the physical self is manifested in space and in time.
+Texts:
+  The Philosophy of Nature
+    §§357–358
+Citations:
+  The theoretical process is the free, disinterested one of sensation which also leaves the existence of the external object unaffected.
+    — Encyclopedia §357a, Addition (tr. Miller)
+    DE: Der theoretische Prozeß ist das Freie, Begierdelose der Empfindung, der das Äußere auch bestehen läßt.
+    — Enzyklopädie II: Die Naturphilosophie, §357 Zusatz 2, Werke 9, S. 465
+  In sight, the physical self manifests itself spatially, and in hearing, temporally.
+    — Encyclopedia §358, Addition (tr. Miller)
+    DE: Im Sehen manifestiert sich das physische Selbst als räumliches, iin Hören als zeitliches.
+    — Enzyklopädie II: Die Naturphilosophie, §358 Zusatz, Werke 9, S. 467

@@ -1,0 +1,52 @@
+# 68 Direct Ratio
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › II. Magnitude › γ. Quantitative Ratio
+G: Direktes Verhältnis
+Gloss: A relation in which two amounts rise or fall together, keeping a constant quotient; direct proportion.
+HGloss: Ratio in which the exponent is a fixed quotient of two quanta that vary together.
+
+N:
+  direct ratio; direct proportion, direct variation, linear relation, linearity, constant ratio, constant quotient, proportionality constant, rate, gradient, slope; correspondence, covariation, correlation, positive correlation; lockstep, parity, parallel
+  direct relation, the exponent
+
+V:
+  vary directly, keep pace with, increase together, correlate, track, follow, match, scale with, outmarch†
+  rise and fall together
+
+Adj:
+  directly proportional, proportionate, linear, corresponding, covariant, correlated, positively correlated, in lockstep
+  direct, proportional
+
+Adv:
+  in direct proportion, proportionally, in step, in tandem, hand in hand
+  directly
+
+F:
+  Latin: pari passu
+
+Phr:
+  pari passu [Lat.]
+  the more, the more
+
+# ---- Hegel ----
+Def: Direct ratio is the immediate ratio, in which the determinateness of each quantum lies in that of the other. Both have only one limit, itself a quantum, the exponent. One side counts as unit and the other as amount, and when one is altered the other is increased or decreased in proportion, so that the two really make up only one quantum. Because the exponent, as a mere quotient, does not settle which side is unit and which amount, the direct ratio passes into the inverse ratio.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Ratio or the quantitative relation › The direct ratio
+Citations:
+  In the ratio which, as immediate, is direct, the determinateness of each quantum lies in the reciprocal determinateness of the other. There is only one determinateness or limit of both – one which is itself a quantum, namely the exponent of the ratio.
+    — The Science of Logic, Ratio or the quantitative relation › The direct ratio (tr. di Giovanni)
+    DE: Das direkte Verhältnis i. Im Verhältnisse, welches als unmittelbar das direkte ist, liegt die Bestimmtheit des einen Quantums gegenseitig in der Bestimmtheit des anderen. Es ist nur eine Bestimmtheit oder Grenze beider, die selbst Quantum ist, der Exponent des Verhältnisses.
+    — Wissenschaft der Logik I, Werke 5, S. 374
+  Accordingly, the two truly constitute only one quantum; the one side has only the value of unit with respect to the other, not of an amount; and the other only that of amount.
+    — The Science of Logic, Ratio or the quantitative relation › The direct ratio (tr. di Giovanni)
+    DE: Hiernach machen beide eigentlich nur ein Quantum aus; das eine hat gegen das andere nur den Wert der Einheit, nicht einer Anzahl; das andere nur den der Anzahl …
+    — Wissenschaft der Logik I, Werke 5, S. 375
+  In direct ratio, this unit is only the common element of both sides; as such, it continues into the other side, the amount; the amount itself, or the exponent, is by itself indifferent to the unit.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Im direkten Verhältnisse ist diese Einheit nur das Gemeinschaftliche beider Seiten; sie als solche kontinuiert sich in die andere Seite, in die Anzahl; die Anzahl selbst für sich oder der Exponent ist gegen die Einheit gleichgültig.
+    — Wissenschaft der Logik I, Werke 5, S. 376–377
+
+# ---- Secondary ----
+Secondary:
+  The direct ratio is thus not merely a fixed, unchanging relation between quanta, but one that remains fixed as those quanta themselves undergo change.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 183

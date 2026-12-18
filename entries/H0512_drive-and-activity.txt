@@ -1,0 +1,37 @@
+# 512 Drive and Activity
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › a. Immediate Self-Consciousness (Desire)
+G: Trieb und Tätigkeit
+Gloss: The urge to act, and the action that satisfies it.
+HGloss: The drive to sublate the object, and the activity that satisfies it.
+
+N:
+  drive and activity; drive; activity
+  satisfaction
+
+F:
+  German: Trieb
+  Sanskrit: pravṛtti [activity, impulse]
+
+Phr:
+  the urge to act
+  an urge to act
+
+# ---- Hegel ----
+Def: Drive and activity make up the process of desire. Self-consciousness, immediate and single, is the contradiction between its certainty of itself and an external object, and a being that bears a contradiction and feels it necessarily has the urge to sublate it. It is aware of itself implicitly in the object, which answers to the urge, and by its activity negates both one-sided moments, so that the subject is made objective and the object subjective.
+Texts:
+  The Philosophy of Mind
+    §§426–427
+  Lectures on the History of Philosophy
+    Werke 20, S. 282
+Citations:
+  Self-consciousness, therefore, is aware of itself implicitly in the object, which in this relation is conformable to the urge.
+    — Encyclopedia §427 (tr. Wallace and Miller, rev. Inwood)
+    DE: Das Selbstbewußtsein weiß sich daher an sich im Gegenstande, der in dieser Beziehung dem Triebe gemäß ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §427, Werke 10, S. 216
+  In this process the given object is posited subjectively, just as subjectivity divests itself of its one-sidedness and becomes objective to itself.
+    — Encyclopedia §427 (tr. Wallace and Miller, rev. Inwood)
+    DE: Das gegebene Objekt wird hierin ebenso subjektiv gesetzt, als die Subjektivität sich ihrer Einseitigkeit entäußert und sich objektiv wird.
+    — Enzyklopädie III: Die Philosophie des Geistes, §427, Werke 10, S. 216–217
+  Es ist zwar dies im Trieb, daß die reine Tätigkeit, das Denken, und der Inhalt unmittelbar als Eins gesetzt sind; er hat an ihm selbst seinen Inhalt, und dieser ist nicht toter, ruhender, sondern sich bewegender, und beides, Bewegung (Hinausgehen) und Inhalt sind dasselbe.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 282
+    Tr: It is indeed in drive that pure activity, thinking, and the content are posited immediately as one; drive has its content in itself, and this content is not dead or at rest but moving, and both, movement (going out) and content, are the same.

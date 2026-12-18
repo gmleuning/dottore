@@ -1,0 +1,107 @@
+# 522 Struggle for Recognition
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › b. Recognitive Self-Consciousness
+G: Kampf um Anerkennung
+Gloss: The life-and-death struggle of two selves, each demanding to be acknowledged by the other.
+HGloss: The struggle of two self-consciousnesses, each risking its life to be recognized as free.
+
+N:
+  struggle for recognition; life-and-death struggle, duel, contest of wills, battle of wills, rivalry, combat, single combat, trial of strength, showdown, honour duel, vendetta
+  monomachy†, satisfaction, passage of arms, affair of honor, triangular duel, hostile meeting, digladiation†, deeds of arms, feats of arms, appeal to arms &c H0804
+  conflict, skirmish, rencounter†, rencontre†, collision, affair, brush, battle, battle royal, action, engagement, joust, tournament, tilting [Mediev.], tournay, list, pitched battle
+  controversy, polemics, debate &c H0672, war of words, logomachy†, litigation, paper war, high words, sparring, disceptation†, tracasserie†, towrow†, brabble†
+  competition, corrivalry†, corrivalship†, agonism, concours, match, sham fight
+  contention, strife, contestation, belligerency, opposition
+  two of a trade, emulation, race
+  enemy, antagonist, foe, foeman†, open enemy, bitter enemy, opponent, back friend
+  public enemy, enemy to society
+  the struggle to the death, the fight for recognition, mortal combat, the trial by death
+  arguing
+  agon
+  Armageddon, naumachia†
+  class struggle
+
+V:
+  struggle, fight &c H0804, contend, clash, duel, risk one's life, stake one's life, challenge, defy
+  contest, strive, scramble, wrestle, spar, square, exchange blows, exchange fisticuffs, fib, justle†, tussle, tilt, box, stave, fence, pickeer†, wrangle
+  stem, breast, encounter, stem the tide, breast the tide, stem the current, stem the flood, buffet the waves, beat up against, make head against, grapple with, kick against the pricks &c H0804, do battle with &c H0804, do battle against
+  dare, beard, brave &c H0805, bid defiance to, set at defiance, set at naught, hurl defiance at, dance the war dance, beat the war drums, snap the fingers at, laugh to scorn, disobey &c H0794
+  be discordant, disagree, come amiss &c H0105, jar, jostle, pull different ways, have no measures with, misunderstand one another, live like cat and dog, differ, dissent &c H0669, have a bone to pick, have a crow to pluck with
+
+Adj:
+  agonistic, combative, rivalrous, mortal, life-and-death, contentious
+  competitive, rival, belligerent, bellicose, unpeaceful†, warlike &c H0804, quarrelsome &c H0406, pugnacious, pugilistic, gladiatorial, palestric, palestrical†
+  discordant, disagreeing, out of tune, ajar, on bad terms, dissentient &c H0669, unreconciled, unpacified
+  struggling
+
+Adv:
+  to the death, tooth and nail, at swords' points
+  in mortal struggle
+
+F:
+  German: Kampf auf Leben und Tod, Klassenkampf
+  Greek: agōn, thymos [spiritedness]
+  French: à outrance, passage d'armes
+  Italian: duello
+  Korean: injeong tujaeng [struggle for recognition]
+
+Phr:
+  it is only through staking one's life that freedom is won [Hegel]
+  give me liberty, or give me death [Patrick Henry]
+  a fight to the death
+  to stake one's life
+  nitor in adversum [Lat.]
+  quot homines tot sententiae [Lat.] [Terence]
+  no love lost between them, non nostrum tantas componere lites [Lat.] [Virgil]
+  Mars gravior sub pace latet [Lat.] [Claudius]
+  hoity toity!
+  don't tread on me
+  don't you dare
+  don't even think of it
+  Go ahead, make my day! [Dirty Harry]
+  a verbis ad verbera [Lat.]
+  a word and a blow
+  a very pretty quarrel as it stands [Sheridan]
+  commune periculum concordiam parit [Lat.]
+  lis litem generat [Lat.]
+  every hand being against one
+  he makes no friend who never made a foe [Tennyson]
+  with friends like that, who needs enemies?
+  Lord protect me from my friends
+  I can protect myself from my enemies
+
+# ---- Hegel ----
+Def: The struggle for recognition is the life and death struggle in which two individuals, each certain of itself but not yet of the other, must raise their certainty of being for themselves to truth. To show itself as pure being-for-itself, bound to no determinate existence and not shackled to life, each stakes its own life and aims at the death of the other. Only by this staking is freedom proven. One who has not risked their life may be recognized as a person but has not reached the truth of recognition as self-sufficient self-consciousness.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶185–189
+  Aesthetics
+    Werke 14, S. 171–172
+Citations:
+  The relation of both self-consciousnesses is thus determined in such a way that it is through a life and death struggle that each proves its worth to itself, and that both prove their worth to each other.
+    — The Phenomenology of Spirit ¶187 (tr. Pinkard)
+    DE: Sie müssen in diesen Kampf gehen, denn sie müssen die Gewißheit ihrer selbst, für sich zu sein, zur Wahrheit an dem Anderen und an ihnen selbst erheben.
+    — Phänomenologie des Geistes, Werke 3, S. 149
+  And it is solely by staking one’s life that freedom is proven to be the essence
+    — The Phenomenology of Spirit ¶187 (tr. Pinkard)
+    DE: Und es ist allein das Daransetzen des Lebens, wodurch die Freiheit, wodurch es bewährt wird …
+    — Phänomenologie des Geistes, Werke 3, S. 149
+  The individual who has not risked his life may admittedly be recognized as a person, but he has not achieved the truth of being recognized as a self-sufficient self-consciousness.
+    — The Phenomenology of Spirit ¶187 (tr. Pinkard)
+    DE: Das Individuum, welches das Leben nicht gewagt hat, kann wohl als Person anerkannt werden; aber es hat die Wahrheit dieses Anerkanntseins als eines selbständigen Selbstbewußtseins nicht erreicht.
+    — Phänomenologie des Geistes, Werke 3, S. 149
+  For honour's fight for personal independence is not bravery defending the common weal and the call of justice in the same or of rectitude in the sphere of private life; on the contrary, honour's struggle is only for the recognition and the abstract inviolability of the individual person.
+    — Aesthetics (tr. Knox)
+    DE: Denn die persönliche Selbständigkeit, für welche die Ehre kämpft, zeigt sich nicht als die Tapferkeit für ein Gemeinwesen und für den Ruf der RechtschafTenheit in demselben oder der Rechtlichkeit im Kreise des privaten Lebens; sie streitet im Gegenteil nur für die Anerkennung und die abstrakte Unverletzlichkeit des einzelnen Subjekts.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 171–172
+
+# ---- Secondary ----
+Secondary:
+  Wenn der Mensch nicht auf Leben und Tod mit seinesgleichen kämpfen würde, könnte seine Souveränität nicht anerkannt werden, sie wäre wie inexistent. Es wäre die Souveränität eines Fuchses oder einer Amsel.
+    — Georges Bataille, „Hegel, der Mensch und die Geschichte“ (1956), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: If man did not fight his fellows to the death, his sovereignty could not be recognized; it would be as if nonexistent. It would be the sovereignty of a fox or a blackbird.
+  Sans cette lutte à mort de pur prestige, il n’y aurait jamais eu d’êtres humains sur terre.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 14
+    Tr: Without this fight to the death for pure prestige, there would never have been human beings on earth.
+  Cette lutte contre l’autre peut bien avoir de multiples occasions qu’évoqueront les historiens; mais ces occasions ne sont pas les motifs véritables d’un conflit qui essentiellement est un conflit pour la reconnaissance.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 164
+    Tr: This struggle against the other may well have many occasions, which historians will recount; but these occasions are not the true motives of a conflict that is essentially a conflict for recognition.

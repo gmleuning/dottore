@@ -1,0 +1,171 @@
+# 139 The Absolute
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality
+G: Das Absolute
+Gloss: The all-inclusive reality in which every limited thing is contained; the unconditioned whole.
+HGloss: The absolute identity of form and content, in which all determinations have vanished, positive only as their abyss.
+
+N:
+  the absolute; the unconditioned, the infinite, the all, the whole, the totality, the One, Godhead, deity, the divine; substance, God or nature; ground of being, ultimate reality, totality of being
+  all, sum total, tout ensemble, Alpha and Omega, be all and end all
+  Divinity
+  the one and all
+
+V:
+  absolutize, totalize; contain all, comprehend all, encompass all
+  include, contain, encompass
+
+Adj:
+  absolute, unconditioned, unlimited, infinite, all-inclusive, all-embracing, all-encompassing, total, complete, perfect &c H0209, ultimate, supreme, sovereign, divine, transcendent, immanent
+  whole &c H0132, integral
+  entire
+  unconditional
+  immense, measureless, illimitable
+  paramount, preeminent
+
+Adv:
+  absolutely, utterly, totally, unconditionally, without exception
+  completely, altogether, wholly, in toto
+
+F:
+  Latin: absolutum, natura naturans, Deus sive natura [Spinoza], sub specie aeternitatis
+  Greek: plērōma, hen kai pan
+  Hebrew: Ein Sof
+  Arabic: al-ḥaqq [the Real]
+  Sanskrit: brahman, paramātman
+  Chinese: dao [the Way], taiji, tian [Heaven]
+  Korean: jeoldaeja [the Absolute]
+  French: plan d'immanence [plane of immanence] [Deleuze]
+
+Phr:
+  Deus sive natura [Lat.] [Spinoza]
+  the Dao that can be spoken is not the eternal Dao [Laozi]
+  neti neti [Skt.] [not this, not this]
+  hen kai pan [Gr.]
+  the be-all and end-all
+  first and last
+
+# ---- Hegel ----
+Def: The absolute is the simple, solid identity into which every determinateness of being, essence and reflection has dissolved, so that determining it seems to be pure negation and the absolute a void of all predicates, yet equally their position. The task of saying what it is cannot be met by external reflection that picks up determinations here and there; it can only be the absolute's own exposition, a displaying of what it is, through its attribute and its mode.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › The absolute
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 25–26
+  Lectures on the History of Philosophy
+    Werke 20, S. 440
+  The Encyclopaedia Logic
+    §82
+    §112
+  The Phenomenology of Spirit
+    ¶16
+  Jena Writings
+    Werke 2, S. 25
+Citations:
+  The simple solid identity of the absolute is indeterminate
+    — The Science of Logic, Actuality › The absolute (tr. di Giovanni)
+    DE: Die einfache gediegene Identität des Absoluten ist unbestimmt …
+    — Wissenschaft der Logik II, Werke 6, S. 187
+  The task is indeed to demonstrate what the absolute is. But this demonstration cannot be either a determining or an external reflection by virtue of which determinations of the absolute would result, but is rather the exposition of the absolute, more precisely the absolute’s own exposition, and only a displaying of what it is.
+    — The Science of Logic, Actuality › The absolute (tr. di Giovanni)
+    DE: Es soll aber dargestellt werden, was das Absolute ist; aber dies Darstellen kann nicht ein Bestimmen noch äußere Reflexion sein, wodurch Bestimmungen desselben würden, sondern es ist die Auslegung, und zwar die eigene Auslegung des Absoluten und nur ein Zeigen dessen, was es ist.
+    — Wissenschaft der Logik II, Werke 6, S. 187
+  What must be shown above all is how far reflection is capable of grasping the Absolute, and how far in its speculative activity it carries with it the necessity and possibility of being synthesized with absolute intuition.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Es ist vornehmlich zu zeigen, inwiefern die Reflexion das Absolute zu fassen fähig ist und in ihrem Geschäft, als Spekulation, die Notwendigkeit und Möglichkeit trägt, mit der absoluten Anschauung synthesiert und für sich, subjektiv, ebenso vollständig zu sein …
+    — Jenaer Schriften, Werke 2, S. 25–26
+  Das Absolute ist selbst als diese Bewegung des Sich-Aufhebens zu fassen; dies ist dann wirkliches Erkennen und Erkennen des Absoluten.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 440
+    Tr: The absolute is itself to be grasped as this movement of self-sublation; this, then, is actual cognition and cognition of the absolute.
+  If, for example, we say that "the Absolute is the unity of the subjective and the objective," that is certainly correct; but it is still one-sided, in that it expresses only the aspect of unity and puts the emphasis on that, whereas in fact, of course, the subjective and the objective are not only identical but also distinct.
+    — Encyclopedia §82, Addition (tr. Geraets, Suchting and Harris)
+    DE: Sagen wir z. B., das Absolute sei die Einheit des Subjektiven und des Objektiven, so ist dies zwar richtig, jedoch insofern einseitig, als hier nur die Einheit ausgesprochen und auf diese der Akzent gelegt wird, während doch in der Tat das Subjektive und das Objektive nicht nur identisch, sondern auch unterschieden sind.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §82 Zusatz, Werke 8, S. 178
+  The absolute, only as absolute identity, is absolute in a determined guise, that is, as identical absolute; it is posited as such by reflection over against opposition and manifoldness; or it is only the negative of reflection and determination in general. – It is not just the exposition of the absolute which is therefore something incomplete, but this absolute itself which is only arrived at.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Absolute, nur als absolute Identität, ist es bestimmt, nämlich als Identisches; es ist durch die Reflexion so gesetzt gegen die Entgegensetzung und Mannigfaltigkeit; oder es ist nur das Negative der Reflexion und des Bestimmens überhaupt. - Nicht nur jenes Auslegen des Absoluten ist daher ein Unvollkommenes, sondern auch dies Absolute selbst, bei welchem nur angekommen wird.
+    — Wissenschaft der Logik II, Werke 6, S. 190
+  The absolute is the absolute form which in its diremption of itself is utterly identical with itself, is the negative as negative or the negative that rejoins itself and in this way alone is the absolute self-identity which equally is indifferent towards its distinctions or is absolute content.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Absolute ist die absolute Form, welche als die Entzweiung ihrer schlechthin identisch mit sich ist, das Negative als Negatives, oder das mit sich zusammengeht und nur so die absolute Identität mit sich ist, die ebensosehr gleichgültig gegen ihre Unterschiede oder absoluter Inhalt ist; der Inhalt ist daher nur diese Auslegung selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 194
+  For as first undifferentiated identity, the absolute is itself only the determinate absolute, or attribute, because it is the unmoved, still unreflected absolute.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Denn das Absolute als erste indifferente Identität ist selbst nur das bestimmte Absolute oder Attribut, weil es das unbewegte, noch unreflektierte Absolute ist.
+    — Wissenschaft der Logik II, Werke 6, S. 194
+  The absolute itself is the absolute unity of the two; it is that which constitutes in general the ground of the essential relation which, as only relation, has yet to return into this its identity and whose ground is not yet posited.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Absolute selbst ist die absolute Einheit beider; es ist dasjenige, was überhaupt den Grund des wesentlichen Verhältnisses ausmacht, das als Verhältnis nur noch nicht in diese seine Identität zurückgegangen und dessen Grund noch nicht gesetzt ist.
+    — Wissenschaft der Logik II, Werke 6, S. 188
+  The absolute is attribute because, as simple absolute identity, it is in the determination of identity; now to the determination as such other determinations can be attached, for instance, also that there are several attributes.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Absolute ist darum Attribut, weil es als einfache absolute Identität in der Bestimmung der Identität ist; an die Bestimmung überhaupt können nun andere Bestimmungen angeknüpft werden, z. B. auch, daß mehrere Attribute seien.
+    — Wissenschaft der Logik II, Werke 6, S. 192
+  Das Absolute soll fürs Bewußtsein konstruiert werden, [das] ist die Aufgabe der Philosophie; da aber das Produzieren sowie die Produkte der Reflexion nur Beschränkungen sind, so ist dies ein Widerspruch.
+    — Jenaer Schriften, Werke 2, S. 25
+    Tr: The absolute is to be constructed for consciousness: that is the task of philosophy; but since the producing as well as the products of reflection are only limitations, this is a contradiction.
+
+# ---- Secondary ----
+Secondary:
+  C'est comme médiation qu'il faut penser l'Absolu, mais cette médiation est aussi l'immédiat, elle n'est pas un moyen de penser l'Absolu, c'est l'Absolu lui-même qui est médiation. … La substance spinoziste manquait encore de ce principe de réflexion sur soi.
+    — Jean Hyppolite, Logique et existence (1953), p. 195
+    Tr: The absolute must be thought as mediation, but this mediation is also the immediate: it is not a means of thinking the absolute; the absolute itself is mediation. … Spinoza's substance still lacked this principle of reflection into itself.
+  “the absolute” appears not at all at the pinnacle, but in the second part of the Objective Logic … and not even at the pinnacle of that but at the beginning of its third section, surmounted, of all things, by “actuality”
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 222
+  If we are to remain true to its definition, Hegel argued, then it is necessary to conceive of the absolute as the whole of substance and its modes, as the unity of the infinite and finite.
+    — Frederick C. Beiser, „Introduction: Hegel and the Problem of Metaphysics“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 7
+  Hegel concludes that the absolute is not something underlying the phenomenal world, but the conceptual system embedded in it.
+    — Michael Inwood, A Hegel Dictionary (1992), p. 28
+  Das Nicht-Absolute ist nicht irgendwie trotzdem, sondern gerade deshalb absolut, weil es nicht-absolut ist: Dieses Nicht, aufgrund dessen das Absolute relativ sein kann, gehört zum Absoluten selbst, ist nicht verschieden von ihm, d. h. nicht abgestorben und tot danebenliegend.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 48
+    Tr: The non-absolute is absolute not somehow despite this, but precisely because it is non-absolute: this not, by virtue of which the absolute can be relative, belongs to the absolute itself, is not distinct from it, that is, does not lie beside it dead and withered.
+  Das Wesen des Absoluten ist die un-endliche Absolvenz, und darin Negativität und Positivität zugleich als absolute, un-endliche.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 72
+    Tr: The essence of the absolute is in-finite absolvence, and in it negativity and positivity at once, as absolute, in-finite.
+  Die Absolvenz als solche Überwindung ist daher gleichsam Erlösung aus der Zerrissenheit. Das Absolute wird als Absolvenz Absolution.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 107
+    Tr: Absolvence as such overcoming is therefore, as it were, redemption from disruption. The absolute, as absolvence, becomes absolution.
+  Diese Einheit als die alle Entzweiung und damit alles Unglück aufhebende ist das Absolute als das Glück. Es löst die Verstrickung, es versöhnt den Streit.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 141
+    Tr: This unity, as the one that sublates all diremption and thereby all unhappiness, is the absolute as happiness. It loosens the entanglement, it reconciles the strife.
+  Nur absolute Erkenntnis erkennt die Dinge an sich. In dieser Überzeugung gehen Kant und Hegel zusammen, nur mit dem Unterschied, daß Hegel das absolute Wissen als mögliches unsriges in Anspruch nimmt, während Kant die Möglichkeit eines ontischen theoretischen Wissens des Absoluten für den Menschen leugnet.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 158
+    Tr: Only absolute knowledge knows things in themselves. In this conviction Kant and Hegel go together, with the one difference that Hegel claims absolute knowing as possibly ours, while Kant denies to man the possibility of an ontic theoretical knowing of the absolute.
+  Weil das Absolute seinem Wesen nach der Erschließung nicht widerstehen kann, sondern umgekehrt, sich offenbaren will. Dieser Wille zum Sichzeigen ist sein Wesen. Das Erscheinen ist der Wesenswille des Geistes.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 72
+    Tr: Because the absolute, by its essence, cannot resist disclosure but on the contrary wills to reveal itself. This will to show itself is its essence. Appearing is the essential will of spirit.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Dieses Bei-uns-an-wesen, die Parusie, gehört zum Absoluten an und für sich.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 131
+    Tr: This presence-with-us, the parousia, belongs to the absolute in and for itself.
+  Die Einheit von Absolvenz (Loslösung aus der Relation), Absolvieren (Vollständigkeit des Loslösens) und Absolution (Freispruch aus der Vollständigkeit) kennzeichnen die Absolutheit des Absoluten.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 136
+    Tr: The unity of absolvence (detachment from the relation), absolving (completeness of the detaching) and absolution (acquittal from the completeness) marks the absoluteness of the absolute.
+  Die Erfahrung ist als die Präsentation der absoluten Repräsentation die Parusie des Absoluten. Die Erfahrung ist die Absolutheit des Absoluten, sein Erscheinen im absolventen Sicherscheinen.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 186
+    Tr: Experience, as the presentation of absolute representation, is the parousia of the absolute. Experience is the absoluteness of the absolute, its appearing in absolving self-appearing.
+  Das »bei uns« hat sich enthüllt als das »nicht ohne uns«. Im »bei uns« zu Beginn des Stückes ist das Wesen des »uns« noch ungedacht. Im »nicht ohne uns« am Ende des Werkes hat sich das Wesen des »uns« bestimmt.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 204
+    Tr: The ‘with us’ has revealed itself as the ‘not without us’. In the ‘with us’ at the beginning of the piece, the essence of the ‘us’ is still unthought. In the ‘not without us’ at the end of the work, the essence of the ‘us’ has been determined.
+  Das »Absolute« ist das Seiende im Ganzen dergestalt, daß das Wissen von dem Seienden im Ganzen und zwar als solches, das sich als dieses weiß, das »Sein« des Seienden ausmacht.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 215
+    Tr: The ‘absolute’ is beings as a whole in such a way that the knowing of beings as a whole – and indeed as that which knows itself as this – constitutes the ‘being’ of beings.
+  Aber das Ereignis ist weder dasselbe wie das Absolute, noch ist es gar seine Ent-gegensetzung, etwa die Endlichkeit gegenüber der Unendlichkeit.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 215
+    Tr: But the event is neither the same as the absolute, nor is it even its opposite, say finitude over against infinity.
+  Inwiefern ist diese Endgestalt des ersten Anfangs trotz des Gegenscheins abgründig fern vom anderen Anfang – von der Anfängnis selbst? Weil hier alle Verbergung zum voraus endgültig getilgt ist und das Nichterscheinen nur als Vorspiel des Nochnichterscheinens gilt.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 309
+    Tr: To what extent is this final shape of the first beginning, despite the appearance to the contrary, abysmally far from the other beginning – from the inception itself? Because here all concealment is finally erased in advance, and not-appearing counts only as a prelude to not-yet-appearing.
+  Das Absolute ist selbst unterwegs zu sich – d. h. es ist bei sich, indem es unterwegs ist; aber dieses Unterwegs ist schon am Ziel und ist am Beginn zumal. Dieses Unterwegs ist das »Werden« als Sein und das Sein als Werden.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 320
+    Tr: The Absolute is itself on the way to itself – that is, it is with itself in being on the way; but this being-on-the-way is already at the goal and at the beginning at once. This being-on-the-way is ‘becoming’ as being and being as becoming.
+  Das Absolute – nicht das Höchste – Spitze – Ende – sondern Mitte.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 334
+    Tr: The Absolute – not the highest – peak – end – but middle.
+  Das Erkennen – ist nicht unser Brechen (und Bruch und Gebrochenheit) des Strahls – sondern ist der Strahl selbst, wodurch »die Wahrheit« uns bricht. Das Erkennen – sind gar nicht eigentlich wir und unsere Tätigkeit, sondern ist das Strahlen – Scheinen des Absoluten.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 427
+    Tr: Cognition is not our refracting (and breaking and brokenness) of the ray, but is the ray itself, by which ‘the truth’ breaks upon us. Cognition is not really we and our activity at all, but is the radiating, shining of the Absolute.
+  Wenn das Sein derart den Menschen braucht, um zu sein, so muß demnach eine Endlichkeit des Seins angenommen werden; daß also das Sein nicht absolut für sich sei, ist der schärfste Gegensatz zu Hegel. Denn wenn Hegel zwar sagt, daß das Absolute nicht »ohne uns« ist, sagt er es nur auf das christliche »Gott bedarf der Menschen« hin. Dagegen ist für Heideggers Denken das Sein nicht ohne seine Beziehung zum Dasein. Nichts ist weiter von Hegel und allem Idealismus entfernt.
+    — Martin Heidegger, Vier Seminare (1977), S. 108–109, Protokoll
+    Tr: If being needs man in this way in order to be, then a finitude of being must be assumed; that being is not absolutely for itself is the sharpest opposition to Hegel. For although Hegel does say that the absolute is not ‘without us’, he says it only with a view to the Christian ‘God needs men’. For Heidegger’s thinking, by contrast, being is not without its relation to Dasein. Nothing is further from Hegel and all idealism.

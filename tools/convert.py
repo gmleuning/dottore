@@ -15,10 +15,10 @@ LANG = {
 MULTI = {'Gr., Lat.': ('Greek', 'Latin'), 'It., Sp.': ('Italian', 'Spanish'),
          'Ar., Turk.': ('Arabic', 'Turkish'), 'Turk., from Ar. qisma': ('Turkish', None)}
 OVERRIDE = {
-    'H0425': 'Empfindsamkeit',
-    'H1241': 'Nyāya und Vaiśeṣika (Gotama und Kaṇāda)',
-    'H1324': 'Descartes',
-    'H0555': 'Beobachtung des Selbstbewusstseins in seiner Reinheit und seiner Beziehung auf äußere Wirklichkeit; logische und psychologische Gesetze',
+    'H0427': 'Empfindsamkeit',
+    'H1243': 'Nyāya und Vaiśeṣika (Gotama und Kaṇāda)',
+    'H1326': 'Descartes',
+    'H0557': 'Beobachtung des Selbstbewusstseins in seiner Reinheit und seiner Beziehung auf äußere Wirklichkeit; logische und psychologische Gesetze',
 }
 ORDER = ['German', 'Latin', 'Greek', 'French', 'Italian', 'Spanish', 'Portuguese', 'Occitan',
          'Middle English', 'Old Norse', 'Danish', 'Afrikaans', 'Hebrew', 'Aramaic', 'Arabic', 'Persian',

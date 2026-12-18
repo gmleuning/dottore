@@ -1,0 +1,117 @@
+# 510 Self-Consciousness
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness)
+G: Selbstbewusstsein
+Gloss: Awareness that has itself as its object; the self knowing itself.
+HGloss: The truth of consciousness: the I that is its own object, I = I, whose first form is desire.
+
+N:
+  self-consciousness; self-awareness, self-knowledge, reflexivity, self-reflection, self-recognition, self-relation, the I that is a we, apperception
+  the I, I am I, selfhood, the native realm of truth
+
+V:
+  know oneself, be self-aware, reflect upon oneself, recognize oneself
+  be aware of oneself, reflect, apperceive
+
+Adj:
+  self-conscious, self-aware, self-knowing, reflexive, reflective, introspective
+  meditative, contemplative
+  apperceptive
+
+Adv:
+  self-consciously, reflexively
+
+F:
+  German: Selbstbewußtsein
+  Sanskrit: ātma-jñāna [self-knowledge], sva-saṃvedana [self-awareness]
+  Korean: jagi uisik [self-consciousness]
+  French: aperception [Leibniz]
+
+Phr:
+  know thyself, gnōthi seauton [Gr.]
+  I that is We, and We that is I [Hegel]
+
+# ---- Hegel ----
+Def: Self-consciousness is the certainty that is equal to its truth: consciousness is its own object, and the otherness it distinguishes is for it no difference at all. With it we enter the native realm of truth. Yet it is not the motionless tautology of "I am I", for it is a return out of otherness, preserving the sensuous world as appearance whose essence is its own unity with itself. This unity must become essential to it, so it is desire; it finds satisfaction only in another self-consciousness, and so the concept of spirit appears.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶166–230
+    ¶466
+    ¶653
+    ¶682
+  The Philosophy of Mind
+    §440
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 44
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 96–97
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 117
+  The Philosophy of Nature
+    §275
+  The Philosophical Propaedeutic
+  The Science of Logic
+    Werke 5, S. 175
+Citations:
+  Thus, with self-consciousness we have now entered into the native realm of truth.
+    — The Phenomenology of Spirit ¶167 (tr. Pinkard)
+    DE: Mit dem Selbstbewußtsein sind wir also nun in das einheimische Reich der Wahrheit eingetreten.
+    — Phänomenologie des Geistes, Werke 3, S. 138
+  However, self-consciousness is in fact the reflection out of the being of the sensuous and perceived world and is essentially the return from out of otherness.
+    — The Phenomenology of Spirit ¶167 (tr. Pinkard)
+    DE: Aber in der Tat ist das Selbstbewußtsein die Reflexion aus dem Sein der sinnlichen und wahrgenommenen Welt und wesentlich die Rückkehr aus dem Anderssein.
+    — Phänomenologie des Geistes, Werke 3, S. 138
+  A self-consciousness is for a self-consciousness. Only thereby is there in fact self-consciousness
+    — The Phenomenology of Spirit ¶177 (tr. Pinkard)
+    DE: Es ist ein Selbstbewußtsein für ein Selbstbewußtsein.
+    — Phänomenologie des Geistes, Werke 3, S. 144
+  Accordingly, whereas the soul was the truth only as an immediate unconscious totality, and whereas in consciousness, by contrast, this totality was divided into the I and the object external to it, so that there knowledge still had no truth, the free mind is to be cognized as the self-knowing truth.
+    — Encyclopedia §440, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Das Wissen der Wahrheit hat jedoch zunächst selber nicht die Form der Wahrheit, denn dasselbe ist auf der jetzt erreichten Entwicklungsstufe noch etwas Abstraktes, - die formelle Identität des Subjektiven und Objektiven. Erst wenn diese Identität zum wirklichen Unterschiede fortentwickelt ist und sich zur Identität ihrer selbst und ihres Unterschiedes gemacht hat …
+    — Enzyklopädie III: Die Philosophie des Geistes, §440 Zusatz, Werke 10, S. 231
+  Along with consciousness there is posited distinction, initially vis-a-vis the self; determinacy is here posited as the distinction that properly belongs to the self, in other words it is the self's relationship to itself, i.e., it is self-consciousness.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Mit dem Bewußtsein ist der Unterschied gesetzt, zuerst gegen das Selbst; er ist hier gesetzt als der eigene Unterschied des Selbst. Es ist das Verhältnis zu sich selbst, und das Bewußtsein ist so Selbstbewußtsein.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 44 (Parallelstelle)
+  For him, the right and the necessity reside in self-consciousness; for only self consciousness is a self-positing, a Subject-Object, and it does not first have to be connected with the Absolute as something higher; rather self-consciousness is itself the Absolute, that is, it is absolute identity.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Fichte hat nur eins der Entgegengesetzten ins Absolute oder es als das Absolute gesetzt; das Recht und die Notwendigkeit liegt ihm im Selbstbewußtsein, denn nur dies ist ein Sich-selbst-Setzen, ein Subjekt = Objekt, und dies* Selbstbewußtsein wird nicht erst auf das Absolute als ein Höheres bezogen, sondern es ist selbst das Absolute …
+    — Jenaer Schriften, Werke 2, S. 96–97
+  Das Selbstbewußtsein hat in seiner Bildung oder Bewegung die drei Stufen: 1. der Begierde, insofern es auf andere Dinge, 2. des Verhältnisses von Herrschaft und Knechtschaft, sofern es auf ein anderes, ihm ungleiches Selbstbewußtsein gerichtet ist, 3. des allgemeinen Selbstbewußtseins, das sich in anderen Selbstbewußtsein[en] und zwar ihnen gleich, so wie sie ihm selbst gleich, erkennt.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 117
+    Tr: Self-consciousness has in its formation or movement three stages: 1. desire, insofar as it is directed to other things; 2. the relation of mastery and servitude, insofar as it is directed to another self-consciousness unequal to it; 3. universal self-consciousness, which recognizes itself in other self-consciousnesses, and indeed as equal to them, as they are equal to it.
+  But self-consciousness exists only as consciousness: this latter posits determinations within itself, and self-consciousness is the pure reflection of the Ego of consciousness into itself, in so far as it is object to itself.
+    — Encyclopedia §275, Addition (tr. Miller)
+    DE: Aber das Selbstbewußtsein ist nur als Bewußtsein; dieses setzt Bestimmungen in sich, und das Selbstbewußtsein ist die reine Reflexion des Ichs des Bewußtseins in sich, insofern es Objekt seiner selbst ist.
+    — Enzyklopädie II: Die Naturphilosophie, §275 Zusatz, Werke 9, S. 113
+  Self-Consciousness is, according to this its essential universality, only real to itself in so far as it knows its reflection in others.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Das Selbstbewußtsein ist sich nach dieser seiner wesentlichen Allgemeinheit nur real, insofern es seinen Widerschein in anderen weiß …
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 122
+  Self-consciousness is thus the nearest example of the presence of infinity – granted, of a still abstract infinity, but one which is of a totally different, concrete determination than the being-for-itself in general, whose infinity still has only qualitative determinateness.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Selbstbewußtsein ist so das nächste Beispiel der Präsenz der Unendlichkeit, - einer freilich immer abstrakten Unendlichkeit, die jedoch zugleich von ganz anders konkreter Bestimmung ist als das Fürsichsein überhaupt, dessen Unendlichkeit noch ganz nur qualitative Bestimmtheit hat.
+    — Wissenschaft der Logik I, Werke 5, S. 175
+
+# ---- Secondary ----
+Secondary:
+  La conscience de soi est essentiellement conscience pratique, conscience d’un dépassement du savoir de l’Autre.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 141
+    Tr: Self-consciousness is essentially practical consciousness, consciousness of going beyond the knowledge of the Other.
+  Die Phänomenologie beginnt eigentlich mit B. Weil eben das Selbstbewußtsein das Wesen des Bewußtseins ausmacht – ist das bloße Bewußtsein – auch nur die abstrakte Gestalt des Selbstbewußtseins.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 301
+    Tr: The Phenomenology really begins with B. Because self-consciousness constitutes the essence of consciousness, mere consciousness is also only the abstract shape of self-consciousness.
+  Mit einem Wort, wir haben hier die in der „Kritik der Synoptiker“ angekündigte, im „Entdeckten Christenthum“ ausgeführte & leider in der Hegelschen Phänomenologie längst anticipirte Philosophie des Selbstbewußtseins.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 148
+    Tr: In a word, we have here the philosophy of self-consciousness announced in the “Critique of the Synoptics”, carried out in “Christianity Exposed” and, unfortunately, long anticipated in Hegel’s Phenomenology.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Sich selbst verborgen ist das Bewußtsein Selbstbewußtsein.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 183
+    Tr: Hidden from itself, consciousness is self-consciousness.
+  »Das Bewußtsein ist Selbstbewußtsein.« Dieser Satz muß in seiner spekulativen Bedeutung genommen werden. Das »ist« bedeutet nicht: Bei den Bewußtseinsakten, die sich auf die Dinge richten, ist immer auch ein Akt der Reflexion als Begleiter vorhanden, sondern … : Das Wesen … des Bewußtseins liegt im Selbstbewußtsein. Bewußtsein west als Selbstbewußtsein.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 193
+    Tr: "Consciousness is self-consciousness." This sentence must be taken in its speculative meaning. The "is" does not mean that alongside the acts of consciousness directed at things there is always also an accompanying act of reflection … : the essence of consciousness lies in self-consciousness. Consciousness has its essence as self-consciousness.
+  Der abstrakte & verhimmelte Ausdruck, wozu eine wirkliche Kollision sich bei Hegel verzerrt, gilt diesem „kritischen“ Kopf für die wirkliche Kollision.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 147
+    Tr: The abstract and heavenly expression into which a real collision is distorted in Hegel counts for this “critical” head as the real collision.

@@ -1,0 +1,65 @@
+# 746 Sex Difference
+# Spirit › 2. Objective Spirit › III. Ethical Life › α. Family › a. Marriage
+G: Geschlechtsunterschied
+Gloss: The difference between man and woman.
+HGloss: The natural difference of the sexes given its ethical significance.
+
+N:
+  sex difference; difference of the sexes, sexual dimorphism, gender, masculine and feminine, man and woman, gender roles, complementarity
+  sex, sexuality, masculinity, maleness &c H0414, femininity &c H0414
+  sexual difference, manhood, womanhood, the natural determinacy of the sexes
+
+V:
+  differentiate, complement
+  differ
+
+Adj:
+  sexual, gendered, masculine, feminine, complementary
+  female, womanly
+  male, manly, virile
+
+Adv:
+  by sex, by gender
+  as man and woman
+
+F:
+  Chinese: yin and yang
+  French: différence des sexes, identité sexuelle, genre, sexe, différence sexuelle
+  German: Geschlecht, Geschlechterdifferenz, Differenz der Geschlechter
+  Italian: genere
+  Spanish: género
+  Greek: genos
+  Latin: genus
+  Swedish: Kön
+
+Phr:
+  male and female created he them [Bible]
+  the opposite sex
+  vive la différence
+
+# ---- Hegel ----
+Def: Sex difference is the natural difference of the two sexes, which has a rational basis and so acquires intellectual and ethical significance. The ethical substance divides itself through it into a concrete unity: one sex directed to personal self-subsistence and free universality, the other to maintaining spirit in unity, in the family.
+Texts:
+  The Philosophy of Right
+    §§165–166
+  The Phenomenology of Spirit
+    ¶458
+Citations:
+  The difference in the natural characteristics of the two sexes has a rational basis and consequently acquires an intellectual and ethical significance. This significance is determined by the difference into which the ethical substantiality, as the concept in itself, sunders itself in order that, through this difference, its vitality may become a concrete unity.
+    — The Philosophy of Right §165 (tr. Knox, rev. Houlgate)
+    DE: Die natürliche Bestimmtheit der beiden Geschlechter erhalt durch ihre Vernünftigkeit intellektuelle und sittliche Bedeutung. Diese Bedeutung ist durch den Unterschied bestimmt, in welchen sich die sittliche Substantialität als Begriff an sich selbst dirimiert, um aus ihm ihre Lebendigkeit als konkrete Einheit zu gewinnen. ► [zu …
+    — Grundlinien der Philosophie des Rechts, §165, Werke 7, S. 318
+  In this way, both the sexes overcome their natural essence, and they emerge in their ethical significance as diversities who divide between them the two differences that ethical substance gives itself.
+    — The Phenomenology of Spirit ¶458 (tr. Pinkard)
+    DE: Auf diese Weise überwinden die beiden Geschlechter ihr natürliches Wesen und treten in ihrer sittlichen Bedeutung auf, als Verschiedenheiten, welche die beiden Unterschiede, die die sittliche Substanz sich gibt, unter sich teilen.
+    — Phänomenologie des Geistes, Werke 3, S. 338
+
+# ---- Secondary ----
+Secondary:
+  He rationalized patriarchal control most subtly of all within the dialectics of a divine feminine principle and a human masculine principle. The former presided in the family, the latter in the community.
+    — Carla Lonzi, „Let’s Spit on Hegel“ (1970), tr. Veronica Newman, p. 3
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Her condition, which is the consequence of her oppression, is treated by Hegel as its cause. The difference between the sexes is used to form the natural metaphysical basis both for their opposition and for their reunification.
+    — Carla Lonzi, „Let’s Spit on Hegel“ (1970), tr. Veronica Newman, p. 4

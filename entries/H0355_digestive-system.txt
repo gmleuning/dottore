@@ -1,0 +1,66 @@
+# 355 Digestive System
+# Nature › 3. Organics › III. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape
+G: Verdauungssystem
+Gloss: The organs of digestion.
+HGloss: The system of reproduction, the intestines and their glands, the organism's process with what it takes in.
+
+N:
+  digestive system; digestive tract, alimentary canal, gut, guts, bowels, entrails, viscera, intestines, stomach, belly, maw, gullet, oesophagus, glands, chitterings†
+  abdomen
+  paunch, venter, ventricle, crop, craw, gizzard
+  mouth, oral cavity, jaws, lips, tongue, palate, gums, salivary glands, uvula, tonsils, throat, gorge, esophagus, pharynx, weasand†, mazard†
+  tummy, tum, pot, potbelly, beer belly, beer gut, spare tyre, midriff, pylorus, rumen, reticulum, omasum, abomasum
+  small intestine, large intestine, bowel, colon, caecum, appendix, vermiform appendix, rectum, anus, sphincter, back passage, fundament, cloaca, vent, imperforation†
+  kidneys, ureter, bladder, urethra, prostate, innards, insides, tripe, tripes, chitterlings, chitlins, giblets, vitals, inwards
+
+V:
+  digest, ingest, absorb, secrete, excrete
+  chew, swallow, gulp, burp, belch, hiccup, gurgle, rumble, growl
+
+Adj:
+  digestive, alimentary, gastric, intestinal, visceral, enteric, abdominal
+  nutritive, nutritious
+  oral, buccal, gastrointestinal, colonic, rectal, anal, pyloric, renal, ruminant, pot-bellied, big-bellied, beer-bellied, paunchy
+
+Adv:
+  in the gut
+  internally
+
+Slang:
+  gob, cakehole, trap, piehole, kisser
+  breadbasket, corporation
+  arsehole, asshole, bunghole, ring, poop chute, ringpiece
+  chops
+
+F:
+  German: Bauch, Magen, Darm, Gedärm
+  Latin: venter, alvus, intestina, anus
+  Greek: gastēr, enteron, koilia
+
+Phr:
+  an army marches on its stomach
+  the way to a man's heart is through his stomach
+  eyes bigger than one's stomach
+  to have the stomach for it
+  to digest
+
+# ---- Hegel ----
+Def: The digestive system is the system of reproduction, which creates no structure of its own as the other systems do, its function being assimilation. In crass form it is cellular tissue, glands and skin; turned outward it takes in food by the mouth and works on it with saliva, juices and bile; turned inward it is stomach and intestine.
+Texts:
+  The Philosophy of Nature
+    §354
+  The Philosophy of Right
+    §263
+Citations:
+  Reproduction or the system of digestion is not present, strictly speaking, as a developed, articulated whole
+    — Encyclopedia §354, Addition (tr. Miller)
+    DE: Denn während die Systeme der Sensibilität und Irritabilität dem Unterschiedenen der Entwicklung angehören, so macht die Reproduktion keine Gestalt …
+    — Enzyklopädie II: Die Naturphilosophie, §354 Zusatz, Werke 9, S. 453
+  The simplest animals are merely an intestinal canal.
+    — Encyclopedia §354, Addition (tr. Miller)
+    DE: Die einfachsten Tiere sind nur ein Darmkanal.
+    — Enzyklopädie II: Die Naturphilosophie, §354 Zusatz, Werke 9, S. 454
+  But the analysis of sensation reveals two aspects, and these are divided in such a way that both of them appear as complete systems: the first is abstract feeling or self-containment, dull internal movement, reproduction, inner self-nutrition, growth [Produzieren], and digestion.
+    — The Philosophy of Right §263, Addition (tr. Nisbet)
+    DE: Die Analyse der Empfindung gibt aber nun zwei Seiten an und teilt sich so, daß die Unterschiede als ganze Systeme erscheinen: das erste ist das abstrakte Fühlen, das Beisichbehalten, die dumpfe Bewegung in sich, die Reproduktion, das innerliche Sichnähren, Produzieren und Verdauen.
+    — Grundlinien der Philosophie des Rechts, §263 Zusatz, Werke 7, S. 411

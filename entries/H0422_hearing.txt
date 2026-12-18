@@ -1,0 +1,69 @@
+# 422 Hearing
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul › c. Sensation › i. The Senses › 1. Sight and Hearing
+G: Gehör
+Gloss: The sense of sound, which perceives the inner trembling of bodies.
+HGloss: Gehör, the sense of the body's inward ideality: it perceives the tremor in which the body gives up its material subsistence as sound.
+
+N:
+  hearing
+  deafness, hardness of hearing, surdity†, inaudibility, inaudibleness†, audition, ear, earlobe, lobe, lughole [Slang], lugs [Slang], earhole, eardrum, tympanum, cochlea, ear canal, inner ear, auricle, pinna
+
+V:
+  hear, listen, heed, attend, eavesdrop, earwig
+  overhear, hark†, lend an ear, prick up one's ears
+  be deaf, have no ear, shut one's ears, stop one's ears, close one's ears, turn a deaf ear to
+  render deaf, stun, deafen
+
+Adj:
+  aural, auditory, acoustic
+  auricular, phonic
+  deaf, earless, surd, hard of hearing, dull of hearing, deaf-mute, stunned, deafened, stone deaf, deaf as a post, deaf as an adder, deaf as a beetle, deaf as a trunkmaker†
+  inaudible, out of hearing
+
+Adv:
+  by ear
+
+Phr:
+  he that hath ears to hear, let him hear [Bible]
+  hear no evil
+
+# ---- Hegel ----
+Def: Hearing is the sense of the pure inwardness of the corporeal, as against sight, the sense of an ideality without inwardness. It is related to time become physical, to sound. Sound is the temporal positedness of a body: a vibration or mechanical tremor in which the body, without changing its place as a whole, moves only its parts, sets its inner spatiality down in time, lets its pure inwardness come forth and at once restores itself.
+Texts:
+  The Philosophy of Mind
+    §401
+    §448
+  Lectures on the History of Philosophy
+    Werke 19, S. 211
+  The Philosophy of Nature
+    §358
+Citations:
+  In contrast to sight, which is the sense of ideality devoid of inwardness, hearing is the sense of the pure inwardness of the corporeal. Just as sight is related to space become physical, to light, so hearing is related to time become physical, to sound.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: … als dem Sinne der innerlichkeitslosen Idealität, steht das Gehör als der Sinn der reinen Innerlichkeit des Körperlichen gegenüber. Wie sich das Gesicht auf den physikalisch gewordenen Raum, auf das Licht, bezieht, so bezieht sich das Gehör auf die physikalisch gewordene Zeit, auf den Ton.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 104–105
+  For sound is the temporal positedness of corporeality, the movement, the vibration of a body within itself, a trembling, a mechanical tremor in which the body, without having to alter its relative place as a whole body, moves only its parts, posits its inner spatiality temporally, thus sublates its indifferent asunderness and by this sublation lets its pure inwardness emerge, but immediately restores itself from the superficial alteration it has undergone from the mechanical tremor.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Denn der Ton ist das Zeitlichgesetztwerden der Körperlichkeit, die Bewegung, das Schwingen des Körpers in sich selber, ein Erzittern, eine mechanische Erschütterung, bei welcher der Körper, ohne seinen relativen Ort als ganzer Körper verändern zu müssen, nur seine Teile bewegt, seine innere Räumlichkeit zeitlich setzt, also sein gleichgültiges Außereinandersein aufhebt und durch diese Aufhebung seine reine Innerlichkeit hervortreten laßt, aus der oberflächlichen Veränderung, welche er durch die mechanische Erschütterung erlitten hat …
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 105
+  There is a body that makes a sound and a subject that hears; the being is of two sorts, although in itself the hearing is inwardly one and is a unitary operation.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: … es ist ein Körper, der schallt, und ein Subjekt, welches hört; das Sein ist zweierlei, aber das Hören für sich ist innerlich eins und ist eine Wirksamkeit.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 211 (Parallelstelle)
+  Sight as a sense does not spring from an earlier function but is, like hearing, a sense of the brain; in eye and ear sense is related to its own self-but in the former case, the external object is an indifferent self, while in the latter, it is a self-sublating self.
+    — Encyclopedia §358, Addition (tr. Miller)
+    DE: Das Gesicht ist nicht der Sinn einer früheren Funktion, sondern wie das Gehör der Sinn des Gehirns; im Auge und Ohr bezieht sich der Sinn auf sich selbst, - dort aber ist die gegenständliche Wirklichkeit als gleichgültiges Selbst, hier als sich aufhebendes.
+    — Enzyklopädie II: Die Naturphilosophie, §358 Zusatz, Werke 9, S. 468
+  Lastly, for hearing, the object is one that subsists materially but vanishes ideally; in sound, the ear perceives the vibration, i.e., the merely ideal, not real, negation of the object's independence.
+    — Encyclopedia §448, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Für das Gehör endlich ist der Gegenstand ein materiell bestehender, jedoch ideell verschwindender; im Tone vernimmt das Ohr das Erzittern, d. h. die nur ideelle, nicht reale Negation der Selbständigkeit des Objektes.
+    — Enzyklopädie III: Die Philosophie des Geistes, §448 Zusatz, Werke 10, S. 251–252
+  In hearing, such contact is even less necessary and in seeing it does not occur at all.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: … dieselbe aber beim Hören noch weniger nötig ist und beim Sehen gar nicht stattfindet.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 105
+
+# ---- Secondary ----
+Secondary:
+  In any case, if sight is ideal, hearing, Hegel notes, is even more so; it as it were sublates [relève] sight.
+    — Jacques Derrida, „Speech and Writing according to Hegel“ (1968), tr. Alfonso Lingis, Man and World 11 (1978), p. 127

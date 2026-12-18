@@ -1,0 +1,139 @@
+# 719 Punishment
+# Spirit › 2. Objective Spirit › I. Abstract Right › γ. Wrong › c. Coercion and Crime › iii. Cancellation of Crime
+G: Strafe
+Gloss: Retribution imposed by right.
+HGloss: Punishment, the criminal's own right, honouring them as a rational being; justice instead of revenge.
+
+N:
+  punishment; penalty, sanction, retribution, penance &c H0716, sentence, chastisement, correction, discipline, castigation, the punitive power, penal justice, the criminal honoured as rational, redargution†
+  punition†, chastening
+  infliction, trial, thunderbolt, Nemesis, requital &c H0705, penology, retributive justice
+  pain, pains and penalties, weregild†, wergild, the devil to pay
+  condemnation, conviction, judgment, proscription, damnation, death warrant
+  reproof, rebuke, increpation†, jobation†
+  prison, prison house, jail, gaol, cage, coop, den, cell, stronghold, fortress, keep, donjon, dungeon, Bastille, oubliette, bridewell, house of correction, hulks, tollbooth, panopticon, penitentiary, guardroom, lockup, hold, round house, watch house, station house, sponging house, station, house of detention, black hole, fold, pound, inclosure &c H0230, isolation &c H0539, penal settlement, penal colony, bilboes, stocks, limbo, calaboose, chauki†, choky, thana, workhouse, hencoop†
+  prisoner, prisoner of war, POW, captive, inmate, detainee, hostage, close prisoner
+  jail bird, ticket of leave man
+  scourge, rod, cane, stick, ratan, rattan, birch, birch rod, azote, blacksnake, bullwhack, chicote†, kurbash†, quirt, rawhide, sjambok, rod in pickle†, switch, ferule, cudgel, truncheon
+  whip, bullwhip, lash, strap, thong, knout, cat, cat o'nine tails, rope's end
+  pillory, whipping post, cucking stool, ducking stool, brank, trebuchet, trebuket†
+  triangle, wooden horse, iron maiden, thumbscrew, boot, rack, wheel, iron heel, chinese water torture
+  treadmill, crank, galleys
+  scaffold, block, ax, guillotine, stake, cross, gallows, gibbet, tree, drop, noose, rope, halter, bowstring, death chair, electric chair, gas chamber, lethal injection, firing squad, scarpines†, decollation†, noyade†
+  goaler, jailer, executioner, electrocutioner†, lyncher, hangman, headsman, Jack Ketch
+  retribution by law, the criminal's own right, just deserts
+  time, hard time, life, life sentence, the chair, the needle, solitary, the hole, the big house, joint, inside, the pokey, community service, a slap on the wrist
+  switching
+  imprisonment, incarceration, convict, death penalty, capital punishment, execution, fine, ban, suspension, detention, curfew
+
+V:
+  punish, penalize, sentence, sanction, chastise, discipline, correct, castigate
+  chasten, inflict punishment, administer correction, deal retributive justice, cowhide
+  reprimand
+  stand committed, be imprisoned &c H0714
+  take prisoner, take hostage &c H0687
+  do time, serve time, go down, put away, lock up, throw the book at, ground
+  incarcerate
+
+Adj:
+  punitive, penal, disciplinary, retributive, corrective
+  punishing, punitory†, inflictive, castigatory
+  imprisoned &c H0714, in prison, in durance vile, in limbo, in custody, doing time, in charge, in chains, under lock and key, under hatches, on parole, cohibitive†
+  behind bars, up the river, grounded
+  correctional
+
+Adv:
+  punitively, as punishment
+  by way of punishment, as retribution
+
+Slang:
+  bird, porridge, nick, can, hoosegow, juvie
+  lambaste
+  do bird, bang up
+  banged up
+  pen
+  stretch, slammer, clink, jug, stir
+  send down
+
+F:
+  Latin: poena, quod, lex talionis, in quod
+  French: peine forte et dure, detenu, chevronne
+  Arabic: ḥadd [fixed penalty]
+  Sanskrit: daṇḍa
+
+Phr:
+  let the punishment fit the crime [Gilbert]
+  so wird der Verbrecher als Vernünftiges geehrt [Ger.] [Hegel, Philosophy of Right §100 Remark]
+  to pay one's debt to society
+  I stand corrected
+  culpan paena premit comes [Lat.] [Horace]
+  eating the bitter bread of banishment [Richard II]
+  gravis ira regum est semper [Lat.] [Seneca]
+  sera tamen tacitis paena venit pedibus [Lat.] [Tibullus]
+  suo sibi gladio hunc jugulo [Lat.] [Terence]
+
+# ---- Hegel ----
+Def: Punishment is the annulment of crime that is right not only in itself but also the criminal's own right. Because the crime is the act of a rational being, it sets up a universal law which the criminal has recognized in acting, and under which they are to be subsumed as under their right: punishment honours them as rational.
+Texts:
+  The Philosophy of Right
+    §98
+    §§99–101
+    §217
+  The Phenomenology of Spirit
+    ¶159
+  The Philosophical Propaedeutic
+    Werke 4, S. 225
+  Jena Writings
+    Werke 2, S. 479–480
+  Lectures on the History of Philosophy
+    Werke 19, S. 87
+  Early Writings
+    Werke 1, S. 306
+    Werke 1, S. 337–338
+    Werke 1, S. 341
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 227
+  The Science of Logic
+    Werke 6, S. 107
+Citations:
+  For his action is the action of a rational being and this implies that it is something universal and that by doing it the criminal has set up a law which he has explicitly recognized in his action and under which in consequence he should be subsumed as under his right.
+    — The Philosophy of Right §100 (tr. Knox, rev. Houlgate)
+    DE: Denn in seiner als eines Vernünftigen Handlung liegt, daß sie etwas Allgemeines, daß durch sie em Gesetz aufgestellt ist, das er in ihr für sich anerkannt hat, unter welches er also als unter sein Recht subsumiert werden darf.
+    — Grundlinien der Philosophie des Rechts, §100, Werke 7, S. 190
+  The crime, according to its content, has its reflective turn into itself, or has its inversion in actual punishment, and this is the conciliation of the law with the actuality opposed to it in the crime.
+    — The Phenomenology of Spirit ¶159 (tr. Pinkard)
+    DE: Das Verbrechen seinem Inhalte nach aber hat seine Reflexion-in-sich oder seine Verkehrung an der wirklichen Strafe; diese ist die Aussöhnung des Gesetzes mit der ihm im Verbrechen entgegengesetzten Wirklichkeit.
+    — Phänomenologie des Geistes, Werke 3, S. 130
+  The criminal who is punished may wish, of course, that the punishment be warded off but the Universal Will brings with it the decree that the criminal shall be punished.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Der Verbrecher, der bestraft wird, kann allerdings wünschen, daß die Strafe von ihm abgewendet werde; aber der allgemeine Wille bringt es mit sich, daß das Verbrechen bestraft wird.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 225
+  Dies z. B. auf die Strafe angewandt, so ist in ihr allein die Wiedervergeltung vernünftig; denn durch sie wird das Verbrechen bezwungen.
+    — Jenaer Schriften, Werke 2, S. 479–480
+    Tr: Applied to punishment, for example, this means that retribution alone is rational in it; for through retribution the crime is subdued.
+  Punishment, or vindicating the ethical over against the unethical, is a putting-down of what oversteps the prescribed measure; but this measure is not yet represented as the ethical.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Die Strafe, das Geltendmachen des Sittlichen gegen das Unsittliche ist eine Herabsetzung dessen, was das Maß überschreitet; aber dies Maß ist noch nicht als das Sittliche vorgestellt.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 87 (Parallelstelle)
+  Die Strafe ist Wirkung eines übertretenen Gesetzes, von dem der Mensch sich losgesagt hat, aber von welchem er noch abhängt und welchem, weder der Strafe noch seiner Tat, er nicht entfliehen kann.
+    — Frühe Schriften, Werke 1, S. 341
+    Tr: Punishment is the effect of a transgressed law, from which the human being has broken loose, but on which he still depends, and from which, neither from the punishment nor from his deed, he cannot escape.
+  Die Strafe ist das Bewußtsein einer fremden Macht, eines Feindseligen; wenn sie ausgewirkt hat unter der Herrschaft des Gesetzes, so ist dieses Gesetz befriedigt, und ich bin befreit von einem Fremden, das von mir abläßt und sich wieder in die drohende Gestalt zurückzieht, das ich aber nicht zum Freunde gemacht habe.
+    — Frühe Schriften, Werke 1, S. 306
+    Tr: Punishment is the consciousness of an alien power, of something hostile; when it has run its course under the rule of the law, the law is satisfied, and I am freed from something alien that lets me go and withdraws again into its threatening shape, but which I have not made into a friend.
+  Punishment for such an injury is another injury, and something is relinquished-life, property, etc. But such punishment has here the sense of an utterly dry, formal punishment in the manner of civil punishment.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Die Strafe gegen eine solche Verletzung ist wieder eine Verletzung, und es wird etwas aufgegeben: Leben, Eigentum usf. Aber diese Strafe hat hier den Sinn einer ganz trockenen, förmlichen Strafe in der "Weise der bürgerlichen Strafe.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 227 (Parallelstelle)
+  Strafe ist die notwendige üble Folge eines Verbrechens, aber nicht jede Folge kann eine Strafe genannt werden, z. B. nicht das, daß der Charakter sich in den Verbrechen noch mehr verschlimmert; man kann nicht sagen, er hat verdient, noch schlechter zu werden. der Entgegensetzung der Tugend und des Lasters ist durch eines das andere ausgeschlossen, also wenn das eine gesetzt ist, das andere nur möglich.
+    — Frühe Schriften, Werke 1, S. 337–338
+    Tr: Punishment is the necessary bad consequence of a crime, but not every consequence can be called a punishment, for example not that the character grows still worse in crimes; one cannot say he has deserved to become still worse. In the opposition of virtue and vice one is excluded by the other, so if the one is posited the other is only possible.
+  Each of these different determinations has been regarded as the ground of punishment, on the ground that it is the essential determination, and by default the others, since they are different from it, have been regarded as only accidental.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Jede dieser verschiedenen Bestimmungen ist als Grund der Strafe betrachtet worden, weil jede eine wesentliche Bestimmung ist und dadurch die anderen, als von ihr unterschieden, gegen sie nur als Zufälliges bestimmt werden.
+    — Wissenschaft der Logik II, Werke 6, S. 107
+
+# ---- Secondary ----
+Secondary:
+  When I am punished, the state infringes on (what would otherwise be) my right, but it does me no injustice because I have forfeited this right through an act of my own will. […] Finally, Hegel’s theory appears to provide a purely retributivist justification only of the claim that punishing a criminal is not contrary to right. It provides no retributivist reason why the state should actually inflict the punishments the theory says they have a right to inflict.
+    — Allen W. Wood, „Hegel’s Ethics“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 221

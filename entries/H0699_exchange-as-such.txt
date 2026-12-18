@@ -1,0 +1,59 @@
+# 699 Exchange as Such
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange
+G: Tausch als solcher
+Gloss: The exchange of one thing for another.
+HGloss: The exchange of one thing for another.
+
+N:
+  exchange as such; exchange &c H0153, trade, interchange &c H0153, commerce, traffic, reciprocity
+  reciprocation
+  mercature†, buying and selling, bargain and sale, business, nundination†, custom, shopping, commercial enterprise, speculation, jobbing, stockjobbing†, agiotage†, brokery†
+  commutation, permutation
+  scorse†, truck system
+  transfer, barter &c H0700
+  quid pro quo
+  exchange-value, equivalent form of value, relative form of value
+
+V:
+  exchange, trade, swap, interchange, barter, sell
+  swop, truck, commutate &c H0021, compound for
+  commute
+  buy and sell, give and take, nundinate†, carry on a trade, ply a trade, drive a trade, be in business, be in the city, keep a shop, deal in, employ one's capital in
+  reciprocate, alternate, counterchange†
+
+Adj:
+  commercial, mercantile, reciprocal, exchangeable
+  trading, interchangeable, marketable, staple, in the market, for sale
+  interchanged, mutual, commutative, intercurrent
+
+Adv:
+  in exchange, in trade
+  vice versa, backwards and forwards, by turns, turn and turn about, each in his turn, everyone in his turn
+  in return
+
+F:
+  German: Tauschwert, Äquivalentform, relative Wertform
+  Latin: permutatio, mutatis mutandis
+  Greek: allagē
+
+Phr:
+  a fair exchange is no robbery
+  tit for tat
+  even exchange
+
+# ---- Hegel ----
+Def: Exchange as such is the first species of real contract, in which one property is given for another. It divides into barter, the exchange of one specific thing for another, and purchase or sale, the exchange of a specific thing for money, which counts only as value.
+Texts:
+  The Philosophy of Right
+    §80
+Citations:
+  (1) Exchange as such: (α) exchange of a thing pure and simple, i.e. exchange of one specific thing for another of the same kind; (β) purchase or sale (emtio, venditio); exchange of a specific thing for one characterized as universal, one which counts as value alone and which lacks the other specific determination of utility—i.e. for money.
+    — The Philosophy of Right §80 (tr. Knox, rev. Houlgate)
+    DE: Tauschvertrag, 1. Tausch als solcher: a) einer Sache überhaupt, d. i. einer spezifischen Sache gegen eine andere desgleichen, ß) Kauf oder Verkauf (emtio venditio); Tausch einer spezifischen Sache gegen eine, die als die allgemeine bestimmt ist, d. i. welche nur als der Wert ohne die andere spezifische Bestimmung zur Benutzung gilt, - gegen Geld.
+    — Grundlinien der Philosophie des Rechts, §80, Werke 7, S. 166
+
+# ---- Secondary ----
+Secondary:
+  Die Waaren können nicht selbst zu Markte gehn und sich nicht selbst austauschen. Wir müssen uns also nach ihren Hütern umsehn, den Waarenbesitzern.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 113
+    Tr: Commodities cannot go to market by themselves and exchange themselves. We must therefore look round for their guardians, the owners of commodities.

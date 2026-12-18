@@ -1,0 +1,25 @@
+# 382 Birds Whose Young Walk and Feed at Once
+# Nature › 3. Organics › III. Animal Nature › γ. The Animal's Genus Process › a. Genus and Species (Zoology) › iii. Vertebrata › 3. Birds
+G: Vögel, deren Junge sogleich gehen und sich ernähren können
+Gloss: Birds whose chicks can walk and find their own food as soon as they hatch.
+HGloss: Lamarck's first three orders of birds, whose young walk and feed at once: palmipeds, waders and gallinaceous birds, the birds closest to the earth and the water.
+
+N:
+  precocial birds; nidifugous birds, palmipeds, web-footed birds, waders, gallinaceous birds, fowl that run from the nest
+  waterfowl, wildfowl, goose, swan, penguin, poultry, rooster, pelican, flamingo, snipe, pheasant, gosling, seagull, moa, reeve, brant, gander, stork, jaeger, ibis, mallard, woodcock, bantam, guan, cochin, tern, puffin
+  aquatic bird, water bird, sea bird, game bird, elephant bird, mound-bird, mound builder, mound bird, water hen, marsh hen, wading bird, scrub fowl, jungle fowl, domestic fowl, shore bird, brush turkey, jungle cock, coastal diving bird, black swan, mute swan, jungle hen, fighting cock
+  turkey, heron, rhea
+
+Adj:
+  precocial, nidifugous, web-footed, palmiped†, gallinaceous
+
+# ---- Hegel ----
+Def: Following Lamarck, the first three orders of birds, the web-footed birds, waders and gallinaceous birds, are set apart because their young, as soon as they leave the egg, can walk and feed themselves, an advantage over all other birds. Hegel questions whether this should put these orders first.
+Texts:
+  The Philosophy of Nature
+    §368
+Citations:
+  Lamarck (loc. cit., p. 150) proposes the following classification of birds from this standpoint: 'If one bears in mind that aquatic birds like the palmipedes, for example, sandpipers, and gallinaceous birds, have the advantage over all other birds that their young, as soon as they emerge from the egg, can walk and feed themselves, it will be seen that they must form the first three orders, and that the Columbidae, Passeres, birds of prey, and climbers must form the last four orders of this class; for their young, when they have emerged from the egg, can neither walk, nor feed themselves.'
+    — Encyclopedia §370, Addition (tr. Miller)
+    DE: Lamarck (a. a. O., S. 150) will folgende Rangordnung unter den Vögeln in dieser Beziehung machen: »Bedenkt man, daß die Wasservögel (wie z.B. die plattfüßigen Vögel), daß die Strandläufer und das Hühnergeschlecht den Vorteil vor allen übrigen Vögeln haben, daß ihre Jungen, nachdem sie aus dem Ei gekrochen sind, sogleich gehen und sich ernähren können, so wird man einsehen, daß sie die drei ersten Ordnungen bilden müssen und daß die Taubenarten, die Sperlingsarten, die Raubvögel und die Kletterer die vier letzten Ordnungen dieser Klasse bilden müssen, denn ihre Jungen, nachdem sie aus dem Ei gekrochen sind, können weder gehen noch sich von selbst ernähren.«
+    — Enzyklopädie II: Die Naturphilosophie, §368 Zusatz, Werke 9, S. 513

@@ -1,0 +1,75 @@
+# 597 Self-Alienated Spirit: Culture
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World
+G: Der sich entfremdete Geist
+Gloss: The world in which individuals become estranged from their natural selves and shape themselves through education and refinement.
+HGloss: Spirit estranged from itself, the world of culture, where the self must give up its natural being to count as anything.
+
+N:
+  self-alienated spirit; culture, cultivation, formation, education, refinement, civilization; alienation, estrangement, self-estrangement, divided world, courtly society
+  improvement, amelioration, betterment
+  fashion, style, ton, bon ton, society, good society, polite society, drawing-room, civilized life, town, high life, court, world, fashionable world, gay world, Vanity Fair, show &c H0674
+  manners, breeding &c H0480, air, demeanor &c H0420, gentlemanliness, gentility, decorum, propriety, conventions of society, Mrs
+  Grundy, punctilio, formality, etiquette, point of etiquette, dress &c H0761
+  dilettantism, dilettanteism, virtu, fine art
+  dislike &c H0674, hate &c H0539
+
+V:
+  cultivate, refine, educate, form, alienate, estrange, externalize, renounce
+  civilize
+
+Adj:
+  cultured, cultivated, refined &c H0839, educated, alienated, estranged, divided, courtly
+  polished, thoroughbred, unembarrassed, janty†, jaunty, dashing
+  courteous, polite, civil, mannerly, urbane, well-behaved, well- mannered, well-bred, well-brought up, good-mannered, civilized, gentlemanlike, gallant, on one's good behavior
+  tasteful, classical, aesthetic
+
+Adv:
+  by cultivation, in estrangement
+  culturally
+
+F:
+  German: Bildung, Entfremdung, Entäußerung [externalization], Kultur, Zivilisation [inner culture against outer civilization] [Elias]
+  Latin: cultura animi [Cicero], civilitas, urbanitas
+  Greek: paideia, asteiosynē, politeia
+  French: the ancien régime, distingue, degage, monde, beau monde, savoir faire, bienséance, position, éducation, libération des préjugés, raffinement des moeurs, civilisation, civilité
+  Italian: civiltà [civil life] [Vico], cortesia, urbanità, gentilezza, buona creanza
+  Arabic: adab [refinement, letters]
+  Sanskrit: saṃskāra [refinement]
+  Korean: gyoyang [culture, Bildung]
+
+Phr:
+  culture as the alienation of natural being [Hegel]
+  a stranger to oneself
+  to lose oneself
+  nihil tetigit quod non ornavit [Lat.] [from Johnson's epitaph on Goldsmith]
+  chacun a son gout [Fr.]
+  oculi pictura tenentur aures cantibus [Lat.] [Cicero]
+  a la francaise, a la parisienne
+  a l' anglaise [Fr.], a l' americaine [Fr.]
+  autre temps autre mauers [Fr.]
+  chaque pays a sa guise [Fr.]
+
+# ---- Hegel ----
+Def: Self-alienated spirit, culture, is the world in which substance is spirit as the unity of self and essence, but each means to the other an alienation. Consciousness faces an objective actuality that exists freely on its own, which actual self-consciousness enters by relinquishing itself, and over against this actual world stands pure consciousness and a beyond. It unfolds as the world of culture and the realm of faith and pure insight, then as Enlightenment, and ends in absolute freedom.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶484–595
+  The Philosophy of Nature
+    §247
+Citations:
+  It is in this manner that substance is spirit, or the self-conscious unity of the self and essence. However, for each other, what each of them means is also alienation from the other.
+    — The Phenomenology of Spirit ¶484 (tr. Pinkard)
+    DE: Die Substanz ist auf diese Weise Geist, selbstbewußte Einheit des Selbsts und des Wesens; aber beides hat auch die Bedeutung der Entfremdung füreinander.
+    — Phänomenologie des Geistes, Werke 3, S. 360
+  On the one hand, through its self-relinquishing, actual self-consciousness makes a transition into the actual world, which then passes over again back into actual self-consciousness.
+    — The Phenomenology of Spirit ¶484 (tr. Pinkard)
+    DE: Einerseits geht das wirkliche Selbstbewußtsein durch seine Entäußerung in die wirkliche Welt über und diese in jenes zurück; andererseits aber ist eben diese Wirklichkeit, sowohl die Person wie die Gegenständlichkeit …
+    — Phänomenologie des Geistes, Werke 3, S. 360
+
+# ---- Secondary ----
+Secondary:
+  The Phenomenology of the Spirit is the story of the Bildung of the spirit.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 381
+  La Bildung n’est qu’un aspect de la Entfremdung (dépaysement) ou de la Entäusserung (aliénation).
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 121
+    Tr: Bildung is only one aspect of Entfremdung (estrangement) or Entäusserung (alienation).

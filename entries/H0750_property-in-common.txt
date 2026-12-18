@@ -1,0 +1,53 @@
+# 750 Property in Common
+# Spirit › 2. Objective Spirit › III. Ethical Life › α. Family › b. Family Resources
+G: Gemeinsames Eigentum
+Gloss: Property belonging jointly to the family.
+HGloss: Property as the common possession of the family.
+
+N:
+  property in common; common property, community of goods, joint ownership, communal ownership, coparcenary, marital property, community property
+  participation, cotenancy†, joint tenancy, occupancy in common, possession in common, tenancy in common, joint stock, common stock, co-partnership, partnership, communion, community of possessions, communism, socialism, cooperation &c H0792, endaemonism†, Fourierism, phalansterianism†, Saint Simonianism†
+  participator, sharer, co-partner, partner, shareholder, co-tenant, joint tenant, tenants in common, co-heir, co-parcener†
+  communist, socialist, endaemonist†
+  snacks, coportion†, picnic, hotchpot†, co-heirship, co-parceny†, co- parcenary, gavelkind
+  joint property, co-ownership
+  stockholder
+
+V:
+  share, hold in common, pool
+  participate, partake, share in, come in for a share, go shares, go snacks, go halves, share and share alike
+  have in common, possess in common, be seized in common, have as joint tenants, possess as joint tenants, be seized as joint tenants
+  join in, have a hand in &c H0792
+  combine, club together
+  own jointly
+
+Adj:
+  common, joint, communal, shared, undivided
+  partaking, communistic
+
+Adv:
+  in common, jointly
+
+F:
+  German: Kommunismus
+  Arabic: mushāʿ [undivided common property]
+
+Phr:
+  what's mine is yours
+  held in common
+
+# ---- Hegel ----
+Def: Family property is common property. The husband represents the family as a legal person and administers its resources, but no member has property of their own, and each has a right in the common stock. This right may conflict with the head's administration, since the ethical disposition of the family is still immediate.
+Texts:
+  The Philosophy of Right
+    §171
+  Early Writings
+    Werke 1, S. 250
+Citations:
+  These are common property so that, while no member of the family has property of his own, each has his right in the common stock.
+    — The Philosophy of Right §171 (tr. Knox, rev. Houlgate)
+    DE: Dieses ist gemeinsames Eigentum, so daß kein Glied der Familie ein besonderes Eigentum, jedes aber sein Recht an das Gemeinsame hat.
+    — Grundlinien der Philosophie des Rechts, §171, Werke 7, S. 324
+  In der Gütergemeinschaft sind die Sachen kein Eigentum, aber es ist in ihr das Recht, das Eigentum an einem Teil derselben versteckt.
+    — Frühe Schriften, Werke 1, S. 250
+    Tr: In community of goods things are not property, but the right, the property in a part of them, is hidden in it.

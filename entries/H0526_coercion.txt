@@ -1,0 +1,60 @@
+# 526 Coercion
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › b. Recognitive Self-Consciousness › i. Struggle for Recognition › 3. Coercion and Subjection
+G: Zwang
+Gloss: The force by which one self compels another to give way.
+HGloss: Zwang, the compulsion by which the victor forces the other self into submission.
+
+N:
+  coercion
+  compulsion &c H0714, constraint, duress, force, intimidation
+  enforcement
+  necessity, obligation, subjection &c H0529
+
+V:
+  coerce &c H0714, compel, force, constrain, intimidate
+  restrain, check, enthrall
+
+Adj:
+  coercive, compulsory, forced, coerced
+  compelling, obligatory, peremptory
+
+Adv:
+  under duress, by force, perforce, at swordpoint
+  on compulsion, forcibly
+  under compulsion
+
+Phr:
+  to bring someone to heel
+
+# ---- Hegel ----
+Def: Coercion belongs to the life-and-death struggle and the force that ends it. Each self-consciousness puts the other's life in danger and exposes its own, bent on compelling the other to recognize it. Such combat in its extreme form occurs only in the state of nature, not in civil society and the state, where recognition is already present; and although a state may arise by force, it does not rest on force, which only brings into existence what is justified in itself.
+Texts:
+  The Philosophy of Mind
+    §432
+  The Philosophy of Right
+    §91
+    §93
+  Jena Writings
+    Werke 2, S. 476
+  Distichs on a Pet Dog (poem, 1798)
+    Rosenkranz, Hegels Leben (1844), S. 83
+Citations:
+  The combat of recognition is thus a life and death struggle; each of the two self-consciousnesses puts the other's life in danger, and exposes itself to it—but only in danger, for each is equally bent on maintaining his life, since it is the embodiment of his freedom.
+    — Encyclopedia §432 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Kampf des Anerkennens geht also auf Leben und Tod; jedes der beiden Selbstbewußtsein[e] bringt das Leben des anderen in Gefahr und begibt sich selbst darein, aber nur als in Gefahr, denn ebenso ist jedes auf die Erhaltung seines Lebens als des Daseins seiner Freiheit gerichtet.
+    — Enzyklopädie III: Die Philosophie des Geistes, §432, Werke 10, S. 221
+  For although the state may arise by force, it does not rest on force; force, in producing the state, has brought into existence only what is justified in and for itself, the laws, the constitution.
+    — Encyclopedia §432, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Denn obgleich der Staat auch durch Gewalt entstehen kann, so beruht er doch nicht auf ihr; die Gewalt hat in seiner Hervorbringung nur ein an und für sich Berechtigtes, die Gesetze, die Verfassung, zur Existenz gebracht.
+    — Enzyklopädie III: Die Philosophie des Geistes, §432 Zusatz, Werke 10, S. 221
+  In dem Begriff des Zwangs selbst wird unmittelbar etwas Äußeres für die Freiheit gesetzt; aber eine Freiheit, für welche etwas wahrhaft Äußeres, Fremdes wäre, ist keine Freiheit; ihr Wesen und ihre formelle Definition ist gerade, daß nichts absolut Äußeres ist.
+    — Jenaer Schriften, Werke 2, S. 476
+    Tr: In the very concept of coercion something external to freedom is immediately posited; but a freedom for which something were truly external, alien, is no freedom; its essence and its formal definition is precisely that nothing is absolutely external.
+  Only he who wills to be coerced can be coerced into anything.I The will is Idea or actually free only in so far as it has existence [Dasein], and the existence in which it has embodied itself is the being of freedom.
+    — The Philosophy of Right §91 (tr. Nisbet)
+    DE: Wollen - will im Äußerlichen sein Weil der Wille, nur insofern er Dasein hat, Idee oder wirklich frei und das Dasein, in welches er sich gelegt hat, Sein der Freiheit ist, so zerstört Gewalt oder Zwang in ihrem Begriff sich unmittelbar selbst, als Äußerung eines Willens, welche die Äußerung oder Dasein eines Willens aufhebt.
+    — Grundlinien der Philosophie des Rechts, §91, Werke 7, S. 179
+  Here! The word tears him loose from instinct and compels him to return to his master. … Have you never yet seen what "must" means? Here you see it. He cannot do otherwise. You cry out at the blows: obey the calling word of the master.
+    — Distichs on a Pet Dog (poem, 1798) (tr. Hoffheimer, rev.)
+    DE: Hieher! Das Wort reißt ihn los vom Instinct und nöthigt ihn zum Herrn. … Habt Ihr noch nie gesehen, was es heißt: Müssen? Hier seh't Ihr's. Er kann nicht anders. Du schreist der Schläge: gehorche dem rufenden Worte des Herrn.
+    — Rosenkranz, Hegels Leben (1844), S. 83

@@ -1,0 +1,63 @@
+# 312 Geology (Oryctognosy)
+# Nature › 3. Organics › I. Terrestrial Organism
+G: Geologie
+Gloss: The science of the earth's minerals and rocks.
+HGloss: The science of the earth's mineral formations, the dead body of the earth's former life.
+
+N:
+  geology; oryctognosy, mineralogy, petrology, lithology, crystallography, rock, stone, mineral, ore, lode, vein, seam, bedrock; minerals, ores, gems
+  geognosy, oryctology†, oryctography†
+  flint, marble, fossil, crystal, quartz, granite
+  earth science, the science of rocks
+  limestone, lava, gravel, shale
+  sandstone, grit, conglomerate, magma, basalt, tuff, obsidian, dolomite
+  road metal, crushed rock, pudding stone, emery stone, emery rock, sedimentary rock, igneous rock, metamorphic rock, pit run, volcanic rock, pit-run gravel, bank gravel, verde antique, volcanic glass, oil shale, pillow lava
+
+V:
+  mine, quarry, prospect, assay, extract, excavate
+  geologize, survey
+
+Adj:
+  geological, mineral, mineralogical, lithic, petrous, rocky, stony, metalliferous
+  granitic
+  petrological
+
+Adv:
+  geologically, underground
+
+F:
+  German: Oryktognosie
+  Sanskrit: dhātu [mineral, element]
+
+Phr:
+  sermons in stones [As You Like It]
+  set in stone
+  rock bottom
+
+# ---- Hegel ----
+Def: Geology and oryctognosy concern the earth's mineral formations: the former the rock species, the latter lodes and veins. The earth's physical organization begins not with a simple germ but divided into a granitic and a calcareous principle, whose moments develop through a series of formations into metals, fossils and finally mechanical stratifications lacking formative process.
+Texts:
+  The Philosophy of Nature
+    §288 Zusatz
+    §340
+Citations:
+  Werner's mineralogy distinguished between rock species and lodes or veins: geology treats of the former and oryctognosy of the latter.
+    — Encyclopedia §340, Addition (tr. Miller)
+    DE: In der Mineralogie unterschied man, nach Werner, Gebirgsarten und Gangarten: die Geologie behandelte das erste, die Oryktognosie das zweite.
+    — Enzyklopädie II: Die Naturphilosophie, §340 Zusatz, Werke 9, S. 351–352
+  The physical organization of the earth, as immediate, does not begin with the simple, enveloped form of the germ, but with a beginning (Ausgang) which has fallen apart into a duality, into the concrete granitic principle and the calcareous principle
+    — Encyclopedia §340 (tr. Miller)
+    DE: Die physikalische Organisierung beginnt als unmittelbar nicht mit der einfachen, eingehüllten Form des Keimes, sondern mit einem Ausgang, der in einen gedoppelten zerfallen ist, in das konkrete granitische Prinzip, den die Dreiheit der Momente in sich schon entwickelt darstellenden Gebirgskern, und in das Kalkige …
+    — Enzyklopädie II: Die Naturphilosophie, §340, Werke 9, S. 351
+  Wenn also die Geologie die zwei Prinzipien des Vulkanismus und des Neptunismus annimmt, so sind dieselben allerdings wesentlich und gehören zum Prozeß des Gestaltens der Erde.
+    — Enzyklopädie II: Die Naturphilosophie, §288 Zusatz, Werke 9, S. 152
+    Tr: If, then, geology assumes the two principles of vulcanism and neptunism, these are indeed essential and belong to the process by which the earth is shaped.
+  The rocks comprise the concrete mass and geology studies the further formation of a fundamental form of rock species and its modifications, in which the rocks remain concrete formations.
+    — Encyclopedia §340, Addition (tr. Miller)
+    DE: Die Gebirgsarten begreifen die konkrete Masse, und die Geologie betrachtet die weitere Formation einer Grundform von Gebirgsarten und ihre Modifikationen, worin sie konkrete Gebilde bleiben.
+    — Enzyklopädie II: Die Naturphilosophie, §340 Zusatz, Werke 9, S. 352
+
+# ---- Secondary ----
+Secondary:
+  Any actual history that its formations may have is scientifically irrelevant. It is only as a frozen picture of the dynamic processes of organic growth and development that geology has any rational interest.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 483

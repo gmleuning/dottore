@@ -1,0 +1,81 @@
+# 616 The Moral Worldview
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › iii. Spirit Certain of Itself: Morality
+G: Die moralische Weltanschauung
+Gloss: The view that duty and the world stand opposed, so that virtue and happiness can be reconciled only in a beyond.
+HGloss: The moral worldview, which postulates the harmony of duty and nature in a beyond that is never reached.
+
+N:
+  the moral worldview; moral world-picture, the postulates of practical reason, God, freedom, and immortality, the highest good, harmony of virtue and happiness, endless moral progress, the moral law, duty versus inclination; Kantian ethics, Fichtean ethics
+  the moral view of the world, the moral outlook, the postulates, the harmony of morality and nature, the beyond, pure duty, the holy lawgiver
+
+V:
+  postulate, posit, hope, strive endlessly, ought
+  moralize, oppose, defer, harmonize
+
+Adj:
+  moral, deontological, dutiful, postulated, regulative
+  Kantian, otherworldly
+
+Adv:
+  morally, as a postulate
+  by postulate, in a beyond
+
+F:
+  Latin: summum bonum, ad infinitum
+  French: vision du monde, conception du monde
+
+Phr:
+  ought implies can
+  duty for duty's sake [F. H. Bradley, on Kant]
+  virtue is its own reward
+  pie in the sky
+
+# ---- Hegel ----
+Def: The moral worldview is the stance of a self-consciousness that knows duty as its sole essential purpose and is bound by nothing else. Because it is essentially mediation, it is still related to an otherness, which is for it a meaningless actuality: a nature complete in itself, with laws of its own, as unconcerned with moral self-consciousness as that consciousness is with nature. From this relation of mutual indifference and essential claim arise the postulates that would harmonize morality and nature.
+Texts:
+  The Phenomenology of Spirit
+    ¶442
+    ¶¶599–615
+    ¶600
+    ¶612
+    ¶617
+Citations:
+  For self-consciousness, duty cannot assume the form of something alien.
+    — The Phenomenology of Spirit ¶599 (tr. Pinkard)
+    DE: … die Pflicht kann nicht die Form eines Fremden für es erhalten.
+    — Phänomenologie des Geistes, Werke 3, S. 442
+  The object is thereby a world perfected within itself with an individuality all its own; it is a self-sufficient whole of laws peculiar to itself as well as a self-sufficient operation of these laws and their free realization – a nature as such, whose laws and activities belong to itself, a nature which, as an essence, is as unconcerned with moral self-consciousness as moral self-consciousness is unconcerned with it.
+    — The Phenomenology of Spirit ¶599 (tr. Pinkard)
+    DE: Er ist hierdurch eine zur eigenen Individualität in sich vollendete Welt, ein selbständiges Ganzes eigentümlicher Gesetze sowie ein selbständiger Gang und freie Verwirklichung derselben, - eine Natur überhaupt, deren Gesetze wie ihr Tun ihr selbst angehören, als einem Wesen, das unbekümmert um das moralische Selbstbewußtsein ist, wie dieses um sie.
+    — Phänomenologie des Geistes, Werke 3, S. 443
+  The moral worldview contains the development of the moments which are contained in this relation between such entirely conflicting presuppositions.
+    — The Phenomenology of Spirit ¶600 (tr. Pinkard)
+    DE: Die moralische Weltanschauung enthält die Entwicklung der Momente, die in dieser Beziehung so ganz widerstreitender Voraussetzungen vorhanden sind.
+    — Phänomenologie des Geistes, Werke 3, S. 443
+  When we regard the moral worldview in such a way that this objective mode is nothing but the concept of moral self-consciousness itself which it makes objective to itself, what results from and through this consciousness about the form of its origin is another shape of its exposition. – The first, which is the starting-point, is actual moral self-consciousness, or that there is such a self-consciousness at all.
+    — The Phenomenology of Spirit ¶612 (tr. Pinkard)
+    DE: Indem wir die moralische Weltanschauung so betrachten, daß diese gegenständliche Weise nichts anderes ist als der Begriff des moralischen Selbstbewußtseins selbst, den es sich gegenständlich macht, so ergibt sich durch dies Bewußtsein über die Form ihres Ursprungs eine andere Gestalt ihrer Darstellung. - Das erste nämlich, wovon ausgegangen wird, ist das wirkliche moralische Selbstbewußtsein oder, daß es ein solches gibt.
+    — Phänomenologie des Geistes, Werke 3, S. 451
+  This moral worldview consists in the relation between moral being-in-and-for-itself and natural being-in-and-for-itself.
+    — The Phenomenology of Spirit ¶600 (tr. Pinkard)
+    DE: Von dieser Bestimmung an bildet sich eine moralische Weltanschauung aus, die in der Beziehung des moralischen Anundfürsichseins und des natürlichen Anundfürsichseins besteht.
+    — Phänomenologie des Geistes, Werke 3, S. 443
+  The ethical world, disrupted into the this-worldly present and the other-worldly beyond, and the moral worldview are thus the spirits whose movement and whose return into spirit’s simple self existing-for itself develop themselves, and, as their goal and result, the actual self consciousness of absolute spirit steps forward. usage.
+    — The Phenomenology of Spirit ¶442 (tr. Pinkard)
+    DE: Die sittliche Welt, die in das Diesseits und Jenseits zerrissene Welt und die moralische Weltanschauung sind also die Geister, deren Bewegung und Rückgang in das einfache fürsichseiende Selbst des Geistes sich entwickeln und als deren Ziel und Resultat das wirkliche Selbstbewußtsein des absoluten Geistes hervortreten wird.
+    — Phänomenologie des Geistes, Werke 3, S. 327
+
+# ---- Secondary ----
+Secondary:
+  Kant est l’idéologue de la Révolution (critique de la Nützlichkeit).
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 148
+    Tr: Kant is the ideologue of the Revolution (critique of Nützlichkeit).
+  L’exposé de Hegel n’est pas seulement l’exposé d’une certaine philosophie, mais celui d’une expérience spirituelle dont cette philosophie est l’expression.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 457
+    Tr: Hegel’s account is not only the account of a certain philosophy but that of a spiritual experience of which this philosophy is the expression.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Si la Loi est le vrai Moi dans le Moi, c’est qu’il y a un Moi qui n’est pas le vrai Moi, un monde qui n’est pas le vrai monde.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 458
+    Tr: If the Law is the true I within the I, it is because there is an I that is not the true I, a world that is not the true world.

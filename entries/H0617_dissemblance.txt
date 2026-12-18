@@ -1,0 +1,68 @@
+# 617 Dissemblance
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › iii. Spirit Certain of Itself: Morality
+G: Verstellung
+Gloss: The evasions by which the moral outlook shifts its ground whenever pressed; moral self-deception.
+HGloss: The dissemblance of the moral consciousness, which shifts its ground at every postulate.
+
+N:
+  dissemblance; displacement, shifting, equivocation, evasion, duplicity, insincerity, hypocrisy, double-dealing, prevarication, a nest of thoughtless contradictions
+  perversion of truth, suppression of truth, perversion, distortion, false coloring, shuffling, fencing
+  lip homage, lip service, hollowness, mere show, double dealing, cant, humbug, jesuitism, pharisaism
+  pretense, pretext, false plea &c H0736, subterfuge, make-believe, sham &c H0712
+  sophistry, casuistry, jesuitry, special pleading
+  artifice, dodge, sidestep
+  shiftiness, dissimulation
+
+V:
+  dissemble, dissimulate, shift, equivocate, evade, prevaricate, shuffle, waffle
+  misrepresent, belie, falsify, distort, palter, miscite†
+  feign, pretend, play a double game, act a part
+  pervert, quibble, elude, gloss over
+  waver, vacillate
+  displace
+
+Adj:
+  dissembling, insincere, duplicitous, evasive, equivocal, shifty, hypocritical
+  affected, canting
+  jesuitical, pharisaical, double tongued, double faced, double minded, Janus faced
+
+Adv:
+  insincerely, evasively, with tongue in cheek
+  shiftily
+
+F:
+  German: ein ganzes Nest gedankenloser Widersprüche [Hegel, Phenomenology ¶631, adapting Kant's 'ein ganzes Nest von dialektischen Anmaßungen', Critique of Pure Reason B637]
+  Latin: dissimulatio, suppressio veri, suggestio falsi &c H0712
+  Arabic: nifāq [hypocrisy]
+  Italian: furbizia [artful cunning], in petto [kept in the breast, unannounced]
+
+Phr:
+  a whole nest of thoughtless contradictions [Hegel, Phenomenology ¶631, adapting Kant, Critique of Pure Reason B637]
+  to shift one's ground
+  to move the goalposts
+
+# ---- Hegel ----
+Def: Dissemblance is what the moral worldview shows itself to be when its postulates are examined: a nest of thoughtless contradictions. Consciousness fixes one moment, passes at once into its opposite and cancels the first, and as soon as it has set up the second it shifts its ground again, making the contrary into the essence. Knowing both its contradiction and its shifting, it confesses that it is in earnest about neither side.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶616–631
+    ¶630
+Citations:
+  The moral worldview is thus in fact nothing but the elaboration of this fundamental contradiction according to its various aspects. It is, to use a most appropriately Kantian phrase here, a whole nest of thoughtless contradictions.
+    — The Phenomenology of Spirit ¶617 (tr. Pinkard)
+    DE: Die moralische Weltanschauung ist daher in der Tat nichts anderes als die Ausbildung dieses zum Grunde liegenden Widerspruchs nach seinen verschiedenen Seiten; sie ist, um einen Kantischen Ausdruck hier, wo er am passendsten ist, zu gebrauchen, ein ganzes Nest gedankenloser Widersprüche.
+    — Phänomenologie des Geistes, Werke 3, S. 453
+  It thereby confesses that it is in fact serious about neither of them.
+    — The Phenomenology of Spirit ¶617 (tr. Pinkard)
+    DE: Es bekennt damit, daß es ihm in der Tat mit keinem derselben Ernst ist.
+    — Phänomenologie des Geistes, Werke 3, S. 454
+  It would always have to pretend that this feigned truth is its truth, for it would have to express itself and exhibit itself as an objective representation, but it would know that this is only dissemblance.
+    — The Phenomenology of Spirit ¶630 (tr. Pinkard)
+    DE: Es müßte sie noch immer für seine Wahrheit ausgeben, denn es müßte sich als gegenständliche Vorstellung aussprechen und darstellen, aber wüßte, daß dies nur eine Verstellung ist; es wäre hiermit in der Tat die Heuchelei und jenes Verschmähen jener Verstellung schon die erste Äußerung der Heuchelei.
+    — Phänomenologie des Geistes, Werke 3, S. 464
+
+# ---- Secondary ----
+Secondary:
+  L’exposé que Hegel consacre à la vision morale du monde est une critique de toute la philosophie kantienne et non pas seulement de sa philosophie pratique.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 467
+    Tr: Hegel’s account of the moral worldview is a critique of the whole of Kantian philosophy and not only of its practical philosophy.

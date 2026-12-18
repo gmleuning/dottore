@@ -1,0 +1,54 @@
+# 147 Absolute Relation
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality
+G: Absolutes Verhältnis
+Gloss: Actuality as the necessary relation of things to one another.
+HGloss: Necessity as relation: substance, causality, and reciprocity, in which actuality returns into itself as concept.
+
+N:
+  absolute relation; necessary relation, necessary connection, necessary nexus; relation of substance, cause, and reciprocity; ontological dependence; relationality as such
+  relation, bearing, reference, connection, correlation &c H0153
+  the absolute relationship, substance causality and reciprocity, the relation of necessity
+
+V:
+  necessitate, connect necessarily, bind, determine
+  bring into relation with, connect, link &c H0271
+  relate necessarily
+
+Adj:
+  necessary, absolute, binding, constitutive, essential
+  requisite, indispensable
+  real, actual
+  relational
+
+Adv:
+  necessarily, absolutely, essentially
+
+F:
+  German: das absolute Verhältnis
+  Latin: nexus necessarius
+
+Phr:
+  no effect without a cause
+  the nature of the case
+  all bound up together
+
+# ---- Hegel ----
+Def: The absolute relation is necessity as being that is simply reflection: a distinguishing whose moments are each the whole of necessity, so that their subsisting is one and their difference only the shine of the movement in which the absolute expounds itself. It is manifestation, self-identical absolute actuality. In its immediate concept it is the relation of substance and accidents; as real it is causality; and returning upon itself it is reciprocity, whose truth is the concept.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › The absolute relation
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 48
+Citations:
+  Absolute necessity is not so much the necessary, even less a necessary, but necessity
+    — The Science of Logic, Actuality › The absolute relation (tr. di Giovanni)
+    DE: Die absolute Notwendigkeit ist nicht sowohl das Notwendige, noch weniger ein Notwendiges, sondern Notwendigkeit …
+    — Wissenschaft der Logik II, Werke 6, S. 217
+  This relation in its immediate concept is the relation of substance and accidents, the immediate internal disappearing and becoming of the absolute reflective shine.
+    — The Science of Logic, Actuality › The absolute relation (tr. di Giovanni)
+    DE: Dies Verhältnis in seinem unmittelbaren Begriff ist das Verhältnis der Substanz und der Akzidenzen, das unmittelbare Verschwinden und Werden des absoluten Scheines in sich selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 218
+  The causal relation between the Absolute and its appearance is a false identity; for absolute opposition is at the basis of this relation.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Eine falsche Identität ist das Kausalverhältnis zwischen dem Absoluten und seiner Erscheinung; denn diesem Verhältnis liegt die absolute Entgegensetzung zum Grunde.
+    — Jenaer Schriften, Werke 2, S. 48

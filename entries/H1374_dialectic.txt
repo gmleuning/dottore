@@ -1,0 +1,160 @@
+# 1374 Dialectic (the Negatively Rational Side)
+# Spirit › 3. Absolute Spirit › III. Philosophy › γ. The Hegelian System › c. Encyclopaedia of the Philosophical Sciences › i. Logic (一)
+G: Die dialektische oder negativ-vernünftige Seite
+Gloss: The second side of any concept: the way a fixed concept, thought through, undoes itself and turns into its opposite.
+HGloss: The dialectical or negatively rational side: the self-sublation of the finite determinations and their passing into their opposites; the moving soul of scientific progress.
+
+N:
+  dialectic, dialectics, the dialectical, the dialectical moment, the negatively rational; self-sublation, passing over into the opposite; determinate negation &c (advance) H0225; contradiction &c H0105; negativity, the power of the negative
+  dialectical method, dialectical movement, the dialectical process; immanent critique, immanent transcending; antinomy, paradox, aporia, reductio ad absurdum
+  scepticism &c H0534, elenchus, Socratic method, Zeno's paradoxes, Kant's antinomies
+  thesis, antithesis and synthesis [not Hegel's] &c H0104
+
+V:
+  sublate itself, negate itself, pass over into its opposite, turn into its opposite, undo itself, refute itself, contradict itself, unravel; go beyond, transcend
+  dialecticize
+
+Adj:
+  dialectical, negatively rational, self-sublating, self-negating, immanent, antinomic, paradoxical, aporetic, elenctic
+
+Adv:
+  dialectically, immanently, from within
+
+F:
+  German: Dialektik, das Dialektische, negativ-vernünftig, Sichaufheben, Umschlagen
+  Greek: dialektikē, dialegesthai, elenchos, aporia, antinomia
+  Latin: reductio ad absurdum, disputatio
+
+Phr:
+  the dialectical constitutes the moving soul of scientific progression [Hegel]
+  everything finite is its own sublation [Hegel]
+  the tremendous power of the negative [Hegel]
+  Plato, the founder of dialectic [Diogenes Laertius, after Hegel]
+
+# ---- Hegel ----
+Def: Dialectic is the second side of the logical, the dialectical moment: the self-sublation of the finite determinations of the understanding on their own part, and their passing into their opposites. Taken by itself, apart from the understanding, it is scepticism, which keeps only the bare negation as its result; and it is usually regarded as an external art that arbitrarily confuses determinate concepts and produces a mere semblance of contradiction in them. Properly grasped it is immanent transcending, in which the one-sidedness of the understanding's determinations shows itself as their negation: everything finite is its own sublation. So the dialectical is the moving soul of scientific progression, the principle through which alone immanent coherence and necessity enter the content of science, and all genuine, not external, elevation above the finite lies in it. In the method of the absolute idea it is the moment of the advance, in which the initial universal determines itself from within as the other of itself. Dialectic is one of the ancient sciences most misjudged by the moderns; Hegel recalls that the ancients counted Plato its founder.
+Texts:
+  The Encyclopaedia Logic
+    §79
+    §81
+  The Science of Logic
+    The Doctrine of the Concept › The absolute idea
+Citations:
+  The dialectical moment is the self-sublation of these finite determinations on their own part, and their passing into their opposites.
+    — Encyclopedia §81 (tr. Geraets, Suchting and Harris)
+    DE: Das dialektische Moment ist das eigene Sichaufheben solcher endlichen Bestimmungen und ihr Übergehen in ihre entgegengesetzten.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 172
+  That is what everything finite is: its own sublation. Hence, the dialectical constitutes the moving soul of scientific progression, and it is the principle through which alone immanent coherence and necessity enter into the content of science, just as all genuine, nonexternal elevation above the finite is to be found in this principle.
+    — Encyclopedia §81 (tr. Geraets, Suchting and Harris)
+    DE: Alles Endliche ist dies, sich selbst aufzuheben. Das Dialektische macht daher die bewegende Seele des wissenschaftlichen Fortgehens aus und ist das Prinzip, wodurch allein immanenter Zusammenhang und Notwendigkeit in den Inhalt der Wissenschaft kommt, so wie in ihm überhaupt die wahrhafte, nicht äußerliche Erhebung über das Endliche liegt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 172–173
+  Dialectic is usually considered as an external art, which arbitrarily produces a confusion and a mere semblance of contradictions in determinate concepts, in such a way that it is this semblance, and not these determinations, that is supposed to be null and void, whereas on the contrary what is understandable would be true.
+    — Encyclopedia §81 (tr. Geraets, Suchting and Harris)
+    DE: Die Dialektik wird gewöhnlich als eine äußere Kunst betrachtet, welche durch Willkür eine Verwirrung in bestimmten Begriffen und einen bloßen Schein von Widersprüchen in ihnen hervorbringt, so daß nicht diese Bestimmungen, sondern dieser Schein ein Nichtiges und das Verständige dagegen vielmehr das Wahre sei.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 172
+  This no less synthetic than analytic moment of the judgment through which the initial universal determines itself from within itself as the other of itself is to be called the dialectical moment. Dialectic is one of those ancient sciences that have been the most misjudged in the metaphysics of the moderns, and in general also by popular philosophy, both ancient and recent.
+    — The Science of Logic, The absolute idea (tr. di Giovanni)
+    DE: Dieses sosehr synthetische als analytische Moment des Urteils, wodurch das anfängliche Allgemeine aus ihm selbst als das Andere seiner sich bestimmt, ist das dialektische zu nennen. Die Dialektik ist eine derjenigen alten Wissenschaften, welche in der Metaphysik der Modernen und dann überhaupt durch die Popularphilosophie sowohl der Alten als der Neueren am meisten verkannt worden.
+    — Wissenschaft der Logik II, Werke 6, S. 557
+
+# ---- Secondary ----
+Secondary:
+  le second est celui de l'anéantissement des déterminations, il saisit le premier moment comme négation et comme négation seulement.
+    — Jean Hyppolite, Logique et existence (1953), p. 86
+    Tr: the second is the moment of the annihilation of the determinations; it grasps the first moment as negation, and as negation only.
+  C'est la chose même qui est dialectique dans ses déterminations, ou, si l'on veut, c'est le mouvement dialectique des déterminations qui constitue la chose même.
+    — Jean Hyppolite, Logique et existence (1953), p. 219
+    Tr: It is the thing itself that is dialectical in its determinations, or, if you like, it is the dialectical movement of the determinations that constitutes the thing itself.
+  As a matter of fact, Hegel’s dialectic never was the rigorous method that Marx and his followers sought to make of it
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 287
+  Fichte introduced into German philosophy the three-step of thesis, antithesis, and synthesis, using these three terms. Schelling took up this terminology; Hegel did not. He never once used these three terms together to designate three stages in an argument or account in any of his books.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 168
+  In other words, Hegel’s dialectic is at most a method of exposition; it is not a method of discovery.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 175
+  Dialectic can no doubt be represented syllogistically, but to do so is to fail to capture the movement in which a category turns into its opposite (or at least into a different category). It also risks reducing dialectic to a general pattern of thought and so obscuring the fact that it is the specific dynamic generated by a specific category. Dialectic is thus beyond the grasp of formal logic.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 61
+  Hegels Negativität ist keine, weil sie mit dem Nicht und Nichten nie ernst macht, – das Nicht schon in das »Ja« aufgehoben hat.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 47
+    Tr: Hegel’s negativity is none, because it never takes the not and nihilating seriously; it has already sublated the not into the ‘yes’.
+  Die »Negativität« ist die »Energie« des unbedingten Denkens, weil sie von Anfang an alles Negative, Nichthafte schon darangegeben hat.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 14
+    Tr: ‘Negativity’ is the ‘energy’ of unconditioned thinking because from the beginning it has already given up everything negative, everything of the character of nothing.
+  Die Philosophie als ab-solute, als un-bedingte, muß in einer eigentümlichen Weise die Negativität in sich schließen, und d. h., doch im Grunde nicht ernst nehmen.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 24
+    Tr: Philosophy as ab-solute, as un-conditioned, must enclose negativity within itself in a peculiar way, and that means: at bottom not take it seriously.
+  Dialectics is not a monologue that speculation carries on with itself, but a dialogue between speculation and empirical reality.
+    — Ludwig Feuerbach, Towards a Critique of Hegel’s Philosophy (1839), in The Fiery Brook, tr. Zawar Hanfi (1972), p. 72
+  Daß man übrigens solche Begriffe, wenn man sie von der ihnen zu Grunde liegenden empirischen Wirklichkeit trennt, wie einen Handschuh umdrehen kann, ist bereits von Hegel ausführlich genug bewiesen, bei dem diese Methode den abstrakten Ideologen gegenüber berechtigt war.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 380
+    Tr: That such concepts, once separated from the empirical reality underlying them, can be turned inside out like a glove, Hegel has already shown at sufficient length; with him this method was justified against the abstract ideologists.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Das Negative ist daher im Grunde das Selbst des absoluten Selbstbewußtseins. Das Negative ist die »Energie« des (absoluten) Denkens.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 27
+    Tr: The negative is therefore at bottom the self of absolute self-consciousness. The negative is the ‘energy’ of (absolute) thinking.
+  Aber diese oft genug auch von »philosophischer« Seite vorgebrachte Kritik an Hegels Denken denkt gar nicht philosophisch. Sie übersieht völlig, daß die Synthesis das Tragende und Leitende ist. […] Um den Gang des Bewußtseins in seinem Erscheinen zur Darstellung bringen zu können, muß das darstellende Denken allem voraus die Synthesis denken und aus ihr her erst die Thesis und Antithesis denken.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 89
+    Tr: But this criticism of Hegel’s thinking, often enough raised from the ‘philosophical’ side too, does not think philosophically at all. It entirely overlooks that the synthesis is what carries and leads. […] To present the course of consciousness in its appearing, presenting thought must think the synthesis before everything else and only from it think thesis and antithesis.
+  Das dialogisch-agonische Wesen des διαλέγεσθαι kehrt in gewandelter, neuzeitlicher und unbedingter Gestalt wieder in Hegels Bestimmung des Wesens des Bewußtseins.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 95
+    Tr: The dialogical-agonal essence of διαλέγεσθαι returns, in altered, modern and unconditioned form, in Hegel’s determination of the essence of consciousness.
+  Das Bewußtsein ist Bewußtsein als das Gespräch zwischen dem natürlichen und dem realen Wissen, welches Gespräch die Versammlung seines Wesens durch seine Gestalten hindurch vollbringt. […] Hegel begreift nicht die Erfahrung dialektisch, sondern er denkt das Dialektische aus dem Wesen der Erfahrung.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 184
+    Tr: Consciousness is consciousness as the dialogue between natural and real knowing, a dialogue that accomplishes the gathering of its essence through its shapes. […] Hegel does not grasp experience dialectically; he thinks the dialectical from the essence of experience.
+  Die Erörterungen über die Dialektik gleichen dem Verfahren, das Springen der Quelle aus dem stehenden Wasser der Abwässer zu erklären.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 183
+    Tr: The discussions of dialectic resemble the procedure of explaining the springing of a source from the standing water of sewage.
+  Die Dialektik interpretiert als Versuch, das Ontologische gegenüber dem Ontischen zu fassen und zu explizieren.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 46
+    Tr: Dialectic interpreted as an attempt to grasp and explicate the ontological as against the ontic.
+  Dialektik als »Prinzip« d. h. als eine Vorbestimmung des »Seins«. Das Sein hier in einem vor-dialektischen Sinne formal-allgemein angesetzt und durch das All hindurchgesetzt.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 157
+    Tr: Dialectic as ‘principle’, that is, as a predetermination of ‘being’. Being here posited in a pre-dialectical sense as formal-universal and set through the whole.
+  Hegels Negativität entspricht nicht dem Denken des Seins, sondern der neuzeitlichen Auslegung des Seins als Vor-stellen (Denken – Vernunft – Wille).
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 211
+    Tr: Hegel’s negativity does not correspond to the thinking of being, but to the modern interpretation of being as re-presenting (thinking – reason – will).
+  Die Negativität gehört zum Wesen der Wirklichkeit (»Sein«) als Werden. Warum? Weil Seiendheit als Subjektivität begriffen ist und das Wesen der Subjektivität im Sich-vorstellen besteht: darin liegt das Unterscheiden und damit das Verneinen in verschiedenen Stufen.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 211
+    Tr: Negativity belongs to the essence of actuality (‘being’) as becoming. Why? Because beingness is grasped as subjectivity and the essence of subjectivity consists in representing-oneself: therein lies distinguishing and thereby negating at various stages.
+  Gleichwohl zu fragen, warum die Negativität so festgehalten und exponiert? Damit die »Zerrissenheit« des Bewußtseins ans Licht kommt. Weshalb aber die »Zerrissenheit«? Um sichtbar zu machen die schon vorhandene »Wiederherstellung«, die nur sein kann, wenn Zerrissenheit wesentlich ist.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 277
+    Tr: Still, it must be asked why negativity is held fast and exposed in this way. So that the ‘disruption’ of consciousness comes to light. But why the ‘disruption’? To make visible the ‘restoration’ already present, which can only be if disruption is essential.
+  Das Wesen der Negation ist die Negativität als die einfache Negation – die Negativität als das aus sich heraus gehende In-sich-Zurück-Kehren.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 290
+    Tr: The essence of negation is negativity as simple negation – negativity as the returning-into-itself that goes out of itself.
+  Das Einfache ist gerade nicht das Unmittelbare – sondern das Vermittelte – genauer – das ursprünglich »Vermittelnde«. Die einfache Negation ist die volle Negativität.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 295
+    Tr: The simple is precisely not the immediate – but the mediated – more exactly, the originally ‘mediating’. Simple negation is full negativity.
+  Es ist merkwürdig, daß Hegel das Dialektische als zweites und nicht als drittes Moment versteht.
+    — Martin Heidegger, Heraklit (Seminar mit Eugen Fink 1966/67, 1970), S. 183
+    Tr: It is remarkable that Hegel understands the dialectical as the second and not the third moment.
+  Derartige Konstruktionen gerade wie die Hegelsche Methode, werden nur kritisirt, indem man aufzeigt, wie sie zu machen sind & dadurch beweist, daß man Herr über sie ist.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 569
+    Tr: Constructions of this kind, just like the Hegelian method, are criticized only by showing how they are made and thereby proving that one is master of them.
+  Proudhon sucht von französischem Standpunkte aus, nach einer Dialektik wie Hegel sie wirklich gegeben hat.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 589
+    Tr: Proudhon searches, from a French standpoint, for a dialectic such as Hegel actually gave.
+  Zu dieser Illusion kommt man aber nur dann, wenn man entweder die Politik als die Basis der empirischen Geschichte annimmt, oder wenn man, wie Hegel, überall die Negation der Negation nachzuweisen hat, oder endlich wenn man nachdem die neue Macht geschaffen ist, als unwissender Berliner Bürger über die neue Schöpfung reflektirt.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 360
+    Tr: One arrives at this illusion only if one either takes politics as the basis of empirical history, or, like Hegel, has to demonstrate the negation of the negation everywhere, or finally reflects on the new creation, once the new power exists, as an ignorant Berlin burgher.
+  La méthode hégélienne n’est donc nullement « dialectique » : elle est purement contemplative et descriptive, voire phénoménologique au sens husserlien du terme.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 449
+    Tr: The Hegelian method is therefore not at all ‘dialectical’: it is purely contemplative and descriptive, indeed phenomenological in the Husserlian sense of the term.
+  Indem Marx den vorwärtsweisenden Teil der Hegelschen Methode, die Dialektik, als Wirklichkeitserkenntnis aufnahm, hat er sich nicht nur von der Nachfolge Hegels scharf getrennt, sondern zugleich die Philosophie Hegels selbst entzweigespalten.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Was ist orthodoxer Marxismus?“
+    Tr: In taking over the forward-pointing part of Hegel’s method, dialectic, as knowledge of reality, Marx not only separated himself sharply from Hegel’s successors but at the same time split Hegel’s philosophy itself in two.
+  La dialectique, avant d’être une méthode, est une expérience par laquelle Hegel passe d’une idée à une autre.
+    — Jean Wahl, Le malheur de la conscience dans la philosophie de Hegel (1929; 2nd ed. 1951), p. 1
+    Tr: Before it is a method, the dialectic is an experience through which Hegel passes from one idea to another.
+  The triad "thesis, antithesis, synthesis" is peculiarly Fichtean in Hegel’s view (and I believe that he never uses it except when he is discussing Fichte’s views).
+    — H. S. Harris, Hegel’s Ladder, vol. 2: The Odyssey of Spirit (1997), p. 452 n. 28
+  Thus Hegel is neither a monist nor a dualist. If any number is to be assigned to him, it is the number 3.
+    — Michael Inwood, A Hegel Dictionary (1992), p. 296
+  As for the ‘fountain-head of the dialectic’ it is really a mistake to look for any such thing, because the word ‘dialectic’ means several different things in Hegel’s mature thought.
+    — H. S. Harris, Hegel’s Development: Toward the Sunlight 1770–1801 (1972), p. 390
+  If it is possible to say of marxism that it is the most idealistic of materialisms, it is equally true of Hegel’s dialectic that it is the most materialistic of idealisms.
+    — C. L. R. James, Notes on Dialectics: Hegel, Marx, Lenin (1948), p. 170
+  Jene gewaltige Dialektik, jene innere, treibende Kraft, die die einzelnen Gedankenbestimmungen, als wäre sie das böse Gewissen ihrer Unvollkommenheit und Einseitigkeit, zu immer neuer Entwicklung und Wiedergeburt forttreibt, bis sie endlich als absolute Idee in unvergänglicher, fleckenloser Herrlichkeit zum letzten Male aus dem Grab der Negation erstehen, hat Schelling nicht anders fassen können, denn als Selbstbewußtsein der einzelnen Kategorieen, während sie doch das Selbstbewußtsein des Allgemeinen, des Denkens, der Idee ist.
+    — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 281 f.
+    Tr: That mighty dialectic, that inner driving force which, as if it were the bad conscience of their imperfection and one-sidedness, drives the single determinations of thought on to ever new development and rebirth until at last they rise for the last time from the grave of negation as the absolute Idea in imperishable, spotless glory: Schelling could only grasp it as the self-consciousness of the single categories, whereas it is the self-consciousness of the universal, of thinking, of the Idea.

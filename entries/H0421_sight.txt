@@ -1,0 +1,67 @@
+# 421 Sight
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul › c. Sensation › i. The Senses › 1. Sight and Hearing
+G: Gesicht
+Gloss: The sense of light and colour, which takes in its objects at a distance and leaves them as they are.
+HGloss: Gesicht, the sense of physical ideality, related to light, the ideal physical element; it lets its object be.
+
+N:
+  sight
+  view, glance, glimpse, gaze, ken, espial, perlustration†, conspection†, conspectuity†
+  spectator, beholder, observer, looker-on, onlooker, eyewitness, bystander, passer by, sightseer, rubbernecker
+  vision, seeing, eye, peepers [Slang], baby blues, orbs, iris, pupil, retina, cornea, lens, eyelid, eyelash, lash, eyebrow, lid, viewer, watcher
+  lippitude†, presbyopia, chromato pseudo blepsis†, nyctalopia†, strabism†, blearedness†, hemeralopia†, xanthocyanopia†, pseudoscope†, polyscope
+
+V:
+  see, look, watch, behold
+  discern, descry, espy, catch a glimpse of
+  witness, look on &c H0239, gawk, rubber [Slang], rubberneck
+  eyeball [Slang], clock [Slang], check out [Slang], scope out, peep, ogle, gawp
+
+Adj:
+  visual, optical
+  ocular, optic
+  periscopic
+
+Adv:
+  by sight
+
+Phr:
+  out of sight, out of mind
+  the scales falling from one's eyes
+  an eye like Mars to threaten or command [Hamlet]
+  her eyes are homes of silent prayer [Tennyson]
+  O dark, dark, dark, amid the blaze of noon [Milton]
+
+# ---- Hegel ----
+Def: Sight is the sense of the physical ideal that we call light, which is, as it were, space become physical, weightless and without inwardness, whose essence is to manifest its other. It is concerned only with this ideal element and with its darkening, that is, with colour. It lets things subsist calmly and relates itself only to their ideal side, so that its relation to them is theoretical and not yet practical, and for this it may be called the noblest sense. It is also very imperfect, since it gives a body only as surface and not at once as a spatial whole.
+Texts:
+  The Philosophy of Mind
+    §401
+  The Philosophy of Nature
+    §320
+    §355
+Citations:
+  Sight is the sense of the physical ideal that we call light.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Das Gesicht ist der Sinn desjenigen physischen Ideellen, welches wir das Licht nennen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 104
+  In seeing we have, as it were, a merely theoretical, not yet a practical, relationship to things; for in seeing we let things subsist calmly as beings and relate ourselves only to their ideal side.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Wir verhalten uns dabei zu den Dingen gleichsam nur theoretisch, noch nicht praktisch, denn wir lassen dieselben beim Sehen ruhig als ein Seiendes bestehen und beziehen uns nur auf ihre ideelle Seite.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 104
+  On the other hand, sight is a very imperfect sense because by it a body does not come to us immediately as a spatial totality, as body, always only as surface, only according to the two dimensions of width and height
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Andererseits ist das Gesicht ein sehr unvollkommener Sinn, weil durch denselben der Körper nicht als räumliche Totalität, nicht als Körper, sondern immer nur als Fläche, nur nach den beiden Dimensionen der Breite und Höhe unmittelbar an uns kommt und wir erst dadurch …
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 104
+  Only colours are for sight; shape belongs to touch and only discloses itself to sight through the alternation of light and shade.
+    — Encyclopedia §320, Addition (tr. Miller)
+    DE: Für das Gesicht sind nur Farben; die Gestalt gehört dem Gefühle an und ist für das Gesicht nur ein Erschlossenes durch den Wechsel des Dunklen und Hellen.
+    — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 268
+  Sight and weeping which are functions of a single organ, may seem remote from one another, but both have the inner ground of their connection in the sentient nature [of the creature], and have therefore a higher link which cannot be said to lie in the process of the living organism.
+    — Encyclopedia §355, Addition (tr. Miller)
+    DE: Sehen und "Weinen, die in einem Organe sind, wieweit sie auch auseinander zu liegen scheinen, haben den imieren Grund ihres Zusammenhanges in der empfindenden Natur, finden also einen höheren Zusammenhang, von dem man nicht sagen kann, daß er in dem Prozeß des lebendigen Organismus liegt, ββ) Noch gibt es Zusammenhänge anderer Art, wo Erscheinungen im Organischen an voneinander entfernten Teilen hervortreten, die nicht physisch, sondern nur an sich zusammenhängen, so daß man sagt, es gebe eine Sympathie zwischen solchen Teilen, die man durch die Nerven erklären wollte.
+    — Enzyklopädie II: Die Naturphilosophie, §355 Zusatz, Werke 9, S. 456
+  Sight has to do only with this ideal element and with its obscuration by the dark, i.e. with colour.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Nur mit diesem ideellen Elemente und mit dessen Trübung durch das Finstere, d. h. mit der Farbe hat das Gesicht es zu tun. Die Farbe ist das Gesehene, das Licht das Mittel des Sehens.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 104

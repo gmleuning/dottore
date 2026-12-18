@@ -1,0 +1,61 @@
+# 503 Force and the Play of Forces
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such › c. Force and the Understanding › ii. Laws
+G: Kraft und Spiel der Kräfte
+Gloss: Force taken as both cause and expression, and the interplay of forces that set one another in motion.
+HGloss: Force which expresses itself and is driven back into itself, the play of forces.
+
+N:
+  force and the play of forces; play of forces, interplay of forces, soliciting and solicited force, the exchange of forces, dynamic interplay, give and take, push and pull, interaction; force as expression and as withdrawn
+  force and its expression, the soliciting and the solicited, the vanishing of force, action and reaction
+
+V:
+  interplay, interact, solicit, provoke, respond, exchange
+  express, exert, vanish
+
+Adj:
+  dynamic, interactive, reciprocal, interplaying
+  forceful, interacting, solicited
+
+Adv:
+  in play, in interplay, back and forth
+  dynamically
+
+F:
+  German: Spiel der Kräfte
+
+Phr:
+  the play of forces
+
+# ---- Hegel ----
+Def: Force is the movement in which self-sufficient matters spread out into their being, which is its expression, and are driven back again into a unity, which is force proper. These are not two separate things: the force driven back must express itself, and in expressing it remains within itself. First only a concept of the understanding, force becomes actual by doubling into two forces that solicit and are solicited, each of which is only through the other. So the realization of force is at once the loss of its reality: what proves to be its essence is a universal, the inner of things.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶136–143
+  The Science of Logic
+    Werke 5, S. 256
+Citations:
+  This movement is, however, what is called force. One moment of this, namely, the force as the propagation of the self-sufficient matters in their being, is their expression. However, the force as the disappearance of the self-sufficient matters is the force driven out of its expression back into itself, or the genuine force.
+    — The Phenomenology of Spirit ¶136 (tr. Pinkard)
+    DE: Diese Bewegung ist aber dasjenige, was Kraft genannt wird: das eine Moment derselben, nämlich sie als Ausbreitung der selbständigen Materien in ihrem Sein, ist ihre Äußerung-, sie aber als das Verschwundensein derselben ist die in sich aus ihrer Äußerung zurückgedrängte oder die eigentliche Kraft.
+    — Phänomenologie des Geistes, Werke 3, S. 110
+  Rather, their essence is purely and simply this: Each is only through the other; what each is through the other is immediately no longer to be while it is the other.
+    — The Phenomenology of Spirit ¶141 (tr. Pinkard)
+    DE: … welche sich nur eine entgegengesetzte Spitze böten, sondern ihr Wesen ist dies schlechthin, jede nur durchs andere und [das], was jede so durchs andere ist, unmittelbar nicht mehr zu sein …
+    — Phänomenologie des Geistes, Werke 3, S. 115
+  The realization of force is therefore at the same time the loss of reality
+    — The Phenomenology of Spirit ¶141 (tr. Pinkard)
+    DE: Die Realisierung der Kraft ist also zugleich Verlust der Realität …
+    — Phänomenologie des Geistes, Werke 3, S. 115
+  What is viewed on the one side as only an aggregate of mutually external atoms is considered on the other side as the expression of a fundamental simple force. – Now these relations of whole and parts, of force and its expression, that come up for contrast here, do not belong in this place; they will be considered later on.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Was in der Raumerfüllung einerseits nur als eine Menge einander äußerlicher Atome angesehen wird, wird andererseits als die Äußerung einer zugrunde liegenden einfachen Kraft betrachtet. - Diese Verhältnisse von Ganzem und Teilen, der Kraft und ihrer Äußerung, die hier einander gegenübertreten, gehören aber noch nicht hierher, sondern werden weiterhin betrachtet werden.
+    — Wissenschaft der Logik I, Werke 5, S. 256
+
+# ---- Secondary ----
+Secondary:
+  Das Wirkliche sind nicht die vereinzelten Kräfte als Substanzen, sondern das Wirkliche ist das Spiel der Kräfte. … Das Wahre ist das Spiel, die Mitte, nicht die Extreme, – die Mitte, die die Extreme in ihrem Verhalten zueinander hält, das Verhältnis.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 168
+    Tr: What is actual is not the isolated forces as substances; what is actual is the play of forces. … The true is the play, the middle, not the extremes: the middle that holds the extremes in their comportment to one another, the relation.
+  Contrairement à la chose qui est sans lien avec la multitude de ses propriétés, la force n’a de sens qu’en tant qu’elle se manifeste, et pose au dehors de soi ce qu’elle est au dedans de soi.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 118
+    Tr: Unlike the thing, which has no bond with the multitude of its properties, force has meaning only insofar as it manifests itself and posits outside itself what it is within itself.

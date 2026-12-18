@@ -1,0 +1,46 @@
+# 660 Associative Imagination
+# Spirit › 1. Subjective Spirit › III. Mind (Psychology) › α. Theoretical Mind › b. Representation › ii. Imagination
+G: Assoziierende Einbildungskraft
+Gloss: Imagination that links images by their likenesses and connections; association of ideas.
+HGloss: Imagination that connects images according to their common features and forms general representations.
+
+N:
+  associative imagination; association of ideas, associationism, train of thought, chain of association, linking, connection, combination, free association, stream of consciousness, laws of association, contiguity and resemblance
+  bond of union
+  analogy, association
+  association of thought, succession of thought, flow of thought, current of thought, succession of ideas, flow of ideas, train of ideas, current of ideas
+  correlation, interrelation
+  associating imagination, train of images, linkage, contiguity, resemblance
+
+V:
+  associate, link &c H0271, connect, combine, relate, call to mind
+  bring into relation with
+  join, conjoin
+  call up, suggest
+
+Adj:
+  associative, connective, combinatorial, discursive, free-associating
+  associational, linked, suggestive
+
+Adv:
+  associatively, by association
+
+Phr:
+  one thing leads to another
+  one thing reminds one of another
+  a train of thought
+
+# ---- Hegel ----
+Def: Associative imagination relates images to one another, subsuming individual representations under a universal that forms their connection and giving them a subjective bond in place of an objective one. What enables images to relate is what they have in common, so that universal representations arise by the spontaneous activity of intelligence, not by many similar images piling up on one another while a mere spectator looks on.
+Texts:
+  The Philosophy of Mind
+    §456
+Citations:
+  Hence even the association of representations is to be conceived as subsumption of the individual representations under a universal representation, which forms the connection between them.
+    — Encyclopedia §456 (tr. Wallace and Miller, rev. Inwood)
+    DE: Auch die Assoziation der Vorstellungen ist daher als Subsumtion der einzelnen unter eine allgemeine^ welche deren Zusammenhang ausmacht, zu fassen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §456, Werke 10, S. 265
+  In the production of universal representations, the intelligence thus operates spontaneously, it is, therefore, an inept mistake to assume that universal representations arose, without any help from the mind, by the superimposition of many similar images
+    — Encyclopedia §456, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Bei der Erzeugung der allgemeinen Vorstellungen verhält sich die Intelligenz also selbsttätig; es ist daher ein geistloser Irrtum, anzunehmen, die allgemeinen Vorstellungen entständen - ohne Zutun des Geistes - dadurch, daß viele ähnliche Bilder aufeinanderfielen …
+    — Enzyklopädie III: Die Philosophie des Geistes, §456 Zusatz, Werke 10, S. 266

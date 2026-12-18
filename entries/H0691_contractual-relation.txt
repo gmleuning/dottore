@@ -1,0 +1,61 @@
+# 691 Contractual Relation
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract
+G: Vertragsverhältnis
+Gloss: The relation between parties set up by an agreement.
+HGloss: The relation of the contracting wills, a common will which is not yet universal.
+
+N:
+  contractual relation; parties, contracting parties, privity, obligation, mutual consent, common will, offer and acceptance, consideration, meeting of minds
+  acquiescence, approval &c H0537, compliance, agreement, concession, yieldance†, yieldingness†, accession, acknowledgment, acceptance, agnition†
+  clauses, provisions, proviso &c H0115, covenant, stipulation, ultimatum, sine qua non
+  promise, undertaking, word, troth†, plight, pledge, parole, word of honor, vow, oath &c H0664, profession, assurance, warranty, guarantee, insurance, contract &c H0690
+  presentation, overture, proposal, proposition, motion, invitation, candidature, offering &c H0695
+  compromise, commutation, composition, middle term, compensation &c H0699, abatement of differences, adjustment, mutual concession, adaption
+  mutual obligation, the bond between parties
+  consensus ad idem
+
+V:
+  offer, accept, consent, oblige, be party to
+  assent &c H0669, yield assent, admit, allow, concede, grant, yield, come round, come over, give into, acknowledge, agnize†, give consent, comply with, agree to, fall in with, embrace an offer, close with, take at one's word, have no objection
+  acquiesce, agree &c H0099, accede, concur
+  proffer, present, tender, bid, propose, move, make a motion, make advances, start, invite, hold out, place in one's way, put forward
+  perform an obligation, fulfill an obligation, discharge an obligation, acquit oneself of an obligation, make good, make good one's word, make good one's promise, keep one's word, keep one's promise, redeem one's pledge, keep faith with, stand to one's engagement
+  bind, obligate, engage
+
+Adj:
+  contractual, mutual, bilateral, reciprocal, obligatory
+  correlative, interdependent
+  binding
+
+Adv:
+  mutually, by consent
+  contractually
+
+F:
+  Latin: quid pro quo, casus foederris
+  Italian: mezzo termine
+  Arabic: ījāb wa-qabūl [offer and acceptance]
+
+Phr:
+  quid pro quo [Lat.]
+  a meeting of minds
+  chi tace accousente [It.]
+  non possumus [Lat.]
+  your humble servant [Iron.]
+  bien oblige [Fr.]
+  not on your life
+  not even if you beg on your knees
+  ignoscito saepe alteri nunquam tibi [Lat.]
+  tempori parendum [Lat.]
+  to God, thy country, and thy friend be true [Vaughan]
+
+# ---- Hegel ----
+Def: The contractual relation is the relation of two immediate, self-subsistent persons who agree. Contract springs from their arbitrary will; the identical will that it brings into existence is posited by the parties and therefore only common, not universal; and its object is a single external thing, which alone can be alienated by the parties' choice.
+Texts:
+  The Philosophy of Right
+    §§72–75
+Citations:
+  The two contracting parties are related to each other as immediate self-subsistent persons. Therefore (α) contract arises from the arbitrary will. (β) The identical will which is brought into existence by the contract is only one posited by the parties, and so is only a will shared in common and not a will that is universal
+    — The Philosophy of Right §75 (tr. Knox, rev. Houlgate)
+    DE: Da die beiden kontrahierenden Teile als unmittelbare selbständige Personen sich zueinander verhalten, so geht der Vertrag a) von der Willkür aus; ß) der identische Wille, der durch den Vertrag in das Dasein tritt, ist nur ein durch sie gesetzter, somit nur gemeinsamer, nicht an und für sich allgemeiner; y) der Gegenstand des Vertrags ist eine einzelne äußerliche Sache …
+    — Grundlinien der Philosophie des Rechts, §75, Werke 7, S. 157

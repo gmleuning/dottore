@@ -1,0 +1,69 @@
+# 721 Purpose and Responsibility
+# Spirit › 2. Objective Spirit › II. Morality
+G: Vorsatz und Schuld
+Gloss: The will's aim, and its answerability for what it does.
+HGloss: The deed as the will's purpose, and its responsibility, for it recognizes as its own only what it knew.
+
+N:
+  purpose and responsibility; purpose, aim, design, intent, premeditation; responsibility, accountability, culpability, imputability, authorship of a deed
+  intention &c H0726, intentionality, project &c H0207, undertaking &c H0678, ambition
+  predeliberation†, predetermination, foregone conclusion, resolve, presurmise†
+  duty, what ought to be done, moral obligation, accountableness†, liability, onus, bounden duty, imperative duty, call, call of duty
+  deed, act, overt act, gest transaction†
+  answerability, imputation, the deed and the action
+
+V:
+  purpose, intend, design; answer for, be accountable
+  mean, have to, propose to oneself, harbor a design, have in view, have in contemplation, have in one's eye, have in petto, have an eye to
+
+Adj:
+  purposeful, deliberate, premeditated, responsible, accountable, culpable
+  prepense†, predesignated, predesigned, advised, studied, designed, calculated, aforethought, intended &c H0726, foregone
+  amenable, liable, answerable
+  purposed
+
+Adv:
+  purposely &c H0726, deliberately, on purpose, by design
+  intentionally &c H0726, wittingly, knowingly, designedly, studiously, pointedly, with intent, with one's eyes open
+  advisedly, with premeditation, all things considered, with eyes open, in cold blood
+
+F:
+  Latin: quo animo
+  Arabic: niyya [intention]
+  Russian: postupok [the answerable deed] [Bakhtin]
+  French: acte libre, engagement
+
+Phr:
+  the buck stops here
+  to answer for
+  on one's own head be it
+  action is eloquence [Coriolanus]
+  actum aiunt ne agas [Terence]
+  awake, arise, or be forever fall'n [Paradise Lost]
+  dii pia facta vident [Lat.] [Ovid]
+  faire sans dire [Fr.]
+  fare fac [It.]
+  fronte capillata post est occasio calva [Lat.]
+  our deeds are sometimes better than our thoughts [Bailey]
+  the great end of life is not knowledge but action [Huxley]
+  thought is the soul of act [R. Browning]
+  vivre-ce nest pas respirer c'est agir [Fr.]
+  we live in deeds not years [Bailey]
+  cunctando restituit rem [Lat.], If it ain't broke don't fix it [Bert Lance]
+  stare decisis [Lat.], let the decision stand
+
+# ---- Hegel ----
+Def: Purpose and responsibility form the first moment of morality. The deed alters an existing external world, and the will is responsible for it in general insofar as the altered existence bears the predicate mine. But the will recognizes as its own action only what lay in its purpose, what it knew of the circumstances.
+Texts:
+  The Philosophy of Right
+    §§115–118
+  The Philosophy of Mind
+    §504
+Citations:
+  The deed [Tat] posits an alteration in this existence confronting the will, and my will has responsibility [schuld] in general for its deed insofar as the abstract predicate ‘mine’ belongs to the existence so altered.
+    — The Philosophy of Right §115 (tr. Knox, rev. Houlgate)
+    DE: Die Tat setzt eine Veränderung an diesem vorliegenden Dasein, und der Wille hat schuld überhaupt daran, insofern in dem veränderten Dasein das abstrakte Prädikat des Meinigen liegt.
+    — Grundlinien der Philosophie des Rechts, §115, Werke 7, S. 215
+  Obgleich alle Veränderung als solche, welche durch die Tätigkeit des Subjekts gesetzt wird, Tat desselben ist, so erkennt es dieselbe darum nicht als seine Handlung, sondern nur dasjenige Dasein in der Tat, was in seinem Wissen und Willen lag, was sein Vorsatz war, als das Seinige, - als seine Schuld, an. h. Die Absicht und das Wohl
+    — Enzyklopädie III: Die Philosophie des Geistes, §504, Werke 10, S. 313
+    Tr: Although every alteration as such that is posited by the subject's activity is its deed, it does not for that reason recognize it as its action, but recognizes as its own, as its guilt, only that existence in the deed which lay in its knowledge and will, which was its purpose. b. Intention and welfare
