@@ -1,0 +1,131 @@
+# 104 Opposition
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference
+G: Gegensatz
+Gloss: Difference in which each side is defined by the other as its opposite, as positive and negative, north and south.
+HGloss: Difference in which each side has its other within itself, as positive and negative.
+
+N:
+  opposition; opposite, the opposite, contrary, contrariety, converse, reverse, inverse, obverse, antipode, antipodes, counterpart, antonym, foil, complement; polarity, polarization, bipolarity, poles, pole and counterpole; positive and negative, plus and minus, north and south, light and dark, left and right; antagonism &c H0522, conflict, clash, confrontation, contradiction &c H0105; dichotomy, dualism, duality, binary; diametric opposition, biplicity†, biformity†, agnomen†, cognomination†, compellation†
+  contraposition, inversion &c H0230, opposite side, opposite poles
+  antithesis, oppositeness, repugnance
+  counteraction &c H0152, clashing, collision, resistance, reaction
+  oppugnancy†, oppugnation†, impugnation†, contravention, counterplot, reluctation†
+  the positive and the negative
+  antinomy
+
+V:
+  oppose, contrast, counter, contradict, contravene, contrapose, counterpose, antagonize, confront, face off, stand against, set against, pit against; polarize; invert, reverse
+
+Adj:
+  opposite, opposed, opposing, contrary, converse, reverse, inverse, obverse, antithetical, antithetic, antipodal, antipodean, diametrical, diametric, polar, bipolar, antonymous, antagonistic, adversarial, conflicting, incompatible, irreconcilable, dichotomous, binary, biconjugate†, bifurcous†, furcular†, hemi
+  contrarious†, contrariant†, dead against, contrasted, inconsistent, contradictory, at cross purposes, negative, hostile &c H0733
+  subcontrary†, fronting, facing, diametrically opposite
+  adverse, at variance &c H0105, at issue, at war with
+  counteracting, retroactive, renitent, reactionary, coquetting
+  revocatory†
+  repugnant
+
+Adv:
+  oppositely, contrariwise, conversely, inversely, on the contrary, diametrically, poles apart, at opposite ends
+
+F:
+  Latin: oppositio, vice versa, per contra
+  Greek: antithesis, antikeimenon
+  French: au contraire
+  Sanskrit: dvandva [pair of opposites]
+  Chinese: yin-yang
+
+Phr:
+  opposites attract
+  contraria contrariis curantur [Lat.]
+  omnis determinatio est negatio [Lat.]
+  war is the father of all things [Heraclitus]
+  at odds
+  on the other hand
+  all concord's born of contraries [B. Jonson]
+  thesis, antithesis, synthesis [Fichte]
+
+# ---- Hegel ----
+Def: Opposition is the determinate reflection, difference, brought to completion: the unity of identity and diversity, whose moments are diverse within one identity and so opposed. Each side contains its relation to its non-being and is the whole only through it. Likeness reflected into itself and containing the reference to unlikeness is the positive; unlikeness containing the reference to likeness is the negative. Each has the other in it, and each becomes a self-subsisting side of the opposition.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › The determinations of reflection › Difference › Opposition
+  Aesthetics
+    Werke 13, S. 82
+  The Phenomenology of Spirit
+    ¶319
+    ¶658
+    ¶661
+    ¶671
+  The Philosophy of Nature
+    §270
+  Aphorisms from the Wastebook
+    Werke 2, S. 561
+Citations:
+  In opposition, the determinate reflection, difference, is brought to completion. Opposition is the unity of identity and diversity; its moments are diverse in one identity, and so they are opposites.
+    — The Science of Logic, Difference › Opposition (tr. di Giovanni)
+    DE: Er ist die Einheit der Identität und der Verschiedenheit; seine Momente sind in einer Identität verschiedene; so sind sie entgegengesetzte.
+    — Wissenschaft der Logik II, Werke 6, S. 55
+  This self-likeness, reflected into itself and containing the reference to unlikeness within it, is the positive; and the unlikeness that contains within itself the reference to its non-being, to likeness, is the negative.
+    — The Science of Logic, Difference › Opposition (tr. di Giovanni)
+    DE: Diese in sich reflektierte Gleichheit mit sich, die in ihr selbst die Beziehung auf die Ungleichheit enthält, ist das Positive; so die Ungleichheit, die in ihr selbst die Beziehung auf ihr Nichtsein, die Gleichheit enthält, ist das Negative.
+    — Wissenschaft der Logik II, Werke 6, S. 56
+  Philosophy affords a reflective insight into the essence of the opposition only in so far as it shows how truth is just the dissolving of opposition and, at that, not in the sense, as may be supposed, that the opposition and its two sides do not exist at all, but that they exist reconciled.
+    — Aesthetics (tr. Knox)
+    DE: Die Philosophie gibt nur die denkende Einsicht in das Wesen des Gegensatzes, insofern sie zeigt, wie das, was Wahrheit ist, nur die Auflösung desselben ist, und zwar in der Weise, daß nicht etwa der Gegensatz und seine Seiten gar nicht, sondern daß sie in Versöhnung sind.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 82
+  As consciousness, it is separated into the opposition between itself and the object, an opposition which, to itself, is the essence.
+    — The Phenomenology of Spirit ¶658 (tr. Pinkard)
+    DE: Als Bewußtsein ist es in den Gegensatz seiner und des Gegenstandes, der für es das Wesen ist, getrennt; aber dieser Gegenstand eben ist das vollkommen Durchsichtige …
+    — Phänomenologie des Geistes, Werke 3, S. 483
+  The opposition of positive and negative is normally taken in the sense that the former (even though its name conveys positedness) is to be supposed as objective; the latter, instead, as something subjective that only belongs to an external reflection and has nothing to do with what exists objectively in and for itself, even is for the latter nothing at all.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Vornehmlich wird der Gegensatz vom Positiven und Negativen in dem Sinne genommen, daß jenes (ob es gleich seinem Namen nach das Poniertsein, Gesetztsein ausdrückt) ein Objektives sein soll, dieses aber ein Subjektives, welches nur einer äußeren Reflexion angehöre, das an und für sich seiende Objektive nichts angehe und ganz und gar nicht für dasselbe vorhanden sei.
+    — Wissenschaft der Logik II, Werke 6, S. 71
+  In opposition, the determinate reflection, difference, is brought to completion. Opposition is the unity of identity and diversity; its moments are diverse in one identity, and so they are opposites.
+    — The Science of Logic, Difference › Opposition (tr. di Giovanni)
+    DE: Er ist die Einheit der Identität und der Verschiedenheit; seine Momente sind in einer Identität verschiedene; so sind sie entgegengesetzte.
+    — Wissenschaft der Logik II, Werke 6, S. 55
+  In opposition, determinateness has progressed to self-subsistence; but ground is this self-subsistence as completed; in it, the negative is self-subsistent essence, but as negative; and, as self-identical in this negativity, ground is thus equally the positive.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Im Gegensatze ist die Bestimmung zur Selbständigkeit gediehen; der Grund aber ist diese vollendete Selbständigkeit; das Negative ist in ihm selbständiges Wesen, aber als Negatives; so ist er ebensosehr das Positive als das in dieser Negativität mit sich Identische. Der Gegensatz und sein Widerspruch ist daher im Grunde sosehr aufgehoben als erhalten.
+    — Wissenschaft der Logik II, Werke 6, S. 69
+  But in opposition these moments are equally determined within, indifferent to each other and mutually exclusive, self-subsisting determinations of reflection.
+    — The Science of Logic (tr. di Giovanni)
+    DE: … aber sie sind ebensosehr bestimmt an ihnen selbst, gleichgültig gegeneinander und sich gegenseitig ausschließend: die selbständigen Reflexionsbestimmungen.
+    — Wissenschaft der Logik II, Werke 6, S. 64
+  The opposition is the duality of the immediate otherness, and the sublating of this otherness.
+    — Encyclopedia §270, Addition (tr. Miller)
+    DE: Der Gegensatz ist das Gedoppelte: das unmittelbare Anderssein und das Aufheben dieses Andersseins selbst.
+    — Enzyklopädie II: Die Naturphilosophie, §270 Zusatz, Werke 9, S. 103
+  Einheit und Unterschied klingt arm und dürftig z. B. gegen die Pracht der Sonne, gegen Osten und Westen, daß jedes Ding seinen Osten und Westen in sich habe.
+    — Jenaer Schriften, Werke 2, S. 561
+    Tr: Unity and difference sound poor and meagre, for instance, against the splendour of the sun, against east and west, the saying that every thing has its east and west within it.
+
+# ---- Secondary ----
+Secondary:
+  La réflexion subjective et la réflexion objective se confondent alors, car la différence est devenue la différence interne ou la différence de l'essence. Elle apparaît comme l'opposition du positif et du négatif.
+    — Jean Hyppolite, Logique et existence (1953), p. 153
+    Tr: Subjective and objective reflection then merge, for difference has become internal difference, the difference of essence. It appears as the opposition of the positive and the negative.
+  In brief, dialectics can be defined as the doctrine of the unity of opposites. This embodies the essence of dialectics, but it requires explanations and development.
+    — V. I. Lenin, Conspectus of Hegel’s Book The Science of Logic (1914), Collected Works vol. 38, tr. Clemence Dutt (1976), p. 223
+  As for the bourgeoisie, Yang Hsien-chen talks about it, and Hegel of old talked about it. Such people existed in the olden days. Now they are even worse.
+    — Mao Tse-tung, Talk on Questions of Philosophy (18 August 1964), in Mao Tse-tung Unrehearsed, ed. Stuart Schram, tr. John Chinnery and Tieyun (1974)
+  Das Privateigentum als Privateigentum, als Reichtum, ist gezwungen, sich selbst und damit seinen Gegensatz, das Proletariat, im Bestehen zu erhalten. Es ist die positive Seite des Gegensatzes, das in sich selbst befriedigte Privateigentum. Das Proletariat ist umgekehrt als Proletariat gezwungen, sich selbst und damit seinen bedingenden Gegensatz, der es zum Proletariat macht, das Privateigentum, aufzuheben. Es ist die negative Seite des Gegensatzes, seine Unruhe in sich, das aufgelöste und sich auflösende Privateigentum.
+    — Karl Marx, Die heilige Familie (1845), Kap. IV.4
+    Tr: Private property as private property, as wealth, is compelled to maintain itself, and with it its opposite, the proletariat, in existence. It is the positive side of the opposition, private property satisfied in itself. The proletariat, conversely, is compelled as proletariat to sublate itself, and with it the opposite that conditions it and makes it the proletariat: private property. It is the negative side of the opposition, its unrest within itself, private property dissolved and dissolving itself.
+  Wirkliche Extreme können nicht mit einander vermittelt werden, eben weil sie wirkliche Extreme sind. Aber sie bedürfen auch keiner Vermittelung, denn sie sind entgegengesezten Wesens.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 97
+    Tr: Actual extremes cannot be mediated with one another, precisely because they are actual extremes. But neither do they need mediation, for they are of opposed essence.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Der Klassenkampf, auf den wir uns nur als auf das wichtigste Beispiel beziehen, ist dadurch charakterisiert, dass 1. der positive Begriff des Kapitalismus notwendig den negativen Begriff des Proletariats einschließt; 2. die im Begriff des Proletariats implizierte Realisierung der Negation auf ihre Weise, aber mit gleicher Notwendigkeit die Negation der Negation einschließt (weshalb die Revolution sowohl einen negativen als auch einen positiven Sinn besitzt).
+    — Georges Bataille, „Kritik der Grundlagen der Hegel’schen Dialektik“ (with Raymond Queneau, 1932), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: The class struggle, to which we refer only as the most important example, is characterized by this: 1. the positive concept of capitalism necessarily includes the negative concept of the proletariat; 2. the realization of negation implied in the concept of the proletariat includes, in its own way but with equal necessity, the negation of the negation (which is why the revolution has a negative as well as a positive sense).
+  Es handelt sich also nicht um eine Hegel’sche „negative Einheit“ von zwei Seiten eines Gegensatzes, sondern um die materiell bedingte Vernichtung einer bisherigen materiell bedingten Daseinsweise der Individuen, mit welcher zugleich jener Gegensatz sammt seiner Einheit verschwindet.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 302
+    Tr: So it is not a matter of a Hegelian “negative unity” of two sides of an opposition, but of the materially conditioned destruction of a hitherto materially conditioned mode of existence of individuals, with which the opposition and its unity vanish together.
+  Bentham begeht hier in seiner Empirie denselben Fehler, den Hegel in der Theorie begangen hat; er macht nicht Ernst mit der Überwindung der Gegensätze, er macht das Subjekt zum Prädikat, das Ganze dem Theil unterthan, und stellt dadurch Alles auf den Kopf.
+    — Friedrich Engels, Die Lage Englands. Das achtzehnte Jahrhundert (1844), MEGA I/3, S. 555
+    Tr: Bentham here commits in his empiricism the same mistake Hegel committed in theory; he is not in earnest about overcoming the oppositions, he makes the subject into the predicate, subordinates the whole to the part, and so stands everything on its head.

@@ -1,0 +1,68 @@
+# 739 Conviction
+# Spirit › 2. Objective Spirit › II. Morality › γ. The Good and Conscience › e. Evil and Its Forms
+G: Überzeugung
+Gloss: Taking one's own belief as the measure of right.
+HGloss: The conviction that holds whatever I believe right to be right, abolishing all objective truth.
+
+N:
+  conviction; subjective conviction as sole standard, moral subjectivism, sincerity as warrant, fanaticism of conviction, ethics of conviction; self-righteousness
+  subjective conviction, sincerity, personal belief, private persuasion, good faith, subjective certainty
+
+V:
+  be convinced, act on conviction, justify by sincerity
+  hold, believe, persuade oneself, follow one's conviction
+
+Adj:
+  convinced, self-righteous, fanatical, subjectivist, sincere
+  persuaded, subjective, self-certain
+
+Adv:
+  sincerely, out of conviction
+  from conviction, in good faith
+
+F:
+  German: Gesinnungsethik [Max Weber]
+  French: parti pris
+  Sanskrit: dṛṣṭi [a fixed view] [Nāgārjuna]
+
+Phr:
+  the sincerity of the conviction excuses nothing
+  true to one's convictions
+  to the best of my belief
+
+# ---- Hegel ----
+Def: Conviction is the principle that whatever the subject holds to be right is right, so that its own conviction decides the ethical character of an action. Since the good willed is still without content, this makes the subject solely responsible for subsuming an action under the good, and abolishes all objective right and duty.
+Texts:
+  The Philosophy of Right
+    §140
+  The Phenomenology of Spirit
+    ¶640
+    ¶654
+  Lectures on the History of Philosophy
+    Werke 18, S. 32
+    Werke 19, S. 357
+    Werke 19, S. 534
+Citations:
+  Since the good we will to do is here still without content, the principle of conviction only adds the further specification that the subsumption of an action under the category of good is the responsibility of the subject.
+    — The Philosophy of Right §140, Remark (tr. Knox, rev. Houlgate)
+    DE: Das Gute, das man will, hat noch keinen Inhalt; das Prinzip der Überzeugung enthält nun dies Nähere, * [handschriftlich:] Pflichten - wesentlich als System - objektive Unterordnung. daß die Subsumtion einer Handlung unter die Bestimmung des Guten dem Subjekte zustehe.
+    — Grundlinien der Philosophie des Rechts, §140 Anmerkung, Werke 7, S. 272
+  This is so because the essence of the action, duty, consists in the conviction which conscience has about that duty; this conviction is precisely what is the in-itself; it is universal self-consciousness in itself, or being-recognized, and is thereby actuality.
+    — The Phenomenology of Spirit ¶640 (tr. Pinkard)
+    DE: Denn das Wesen der Handlung, die Pflicht besteht in der Überzeugung des Gewissens von ihr; diese Überzeugung ist eben das Ansich selbst; es ist das an sich allgemeine Selbstbewußtsein oder das Anerkanntsein und hiermit die Wirklichkeit.
+    — Phänomenologie des Geistes, Werke 3, S. 470
+  It is worth drawing attention to one [other and more recent] form of this ultimate reconciliation, a form in which the subject is inwardly contented with itself just as it is, contented with its thoughts, its volition, its spiritual state, so that the subject, its own knowing, thinking, and conviction, has become the summum-has the character of the divine, of what has validity in and for itself.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Eine Form dieser Versöhnung ist auch die, daß das Subjekt in sich selbst mit sich, wie es steht und geht, mit seinen Gedanken, seinem Wollen, mit seinem Geistigen zufrieden ist; so daß sein Wissen, Denken, seine Überzeugung zum Höchsten geworden ist, die Bestimmung des Göttlichen, des an und für sich Geltenden hat.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 534 (Parallelstelle)
+  Solche eigene Überzeugung ist nichts anderes als die Meinung, welche dadurch zum Letzten für die Menschen geworden ist.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 32
+    Tr: Such conviction of one's own is nothing other than opinion, which has thereby become the ultimate for human beings.
+  So ist nur Überzeugung, subjektive Gewißheit gefordert; von der Wahrheit ist da keine Rede mehr, nur das Relative in Ansehung des Bewußtseins wird gefordert.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 357
+    Tr: So only conviction, subjective certainty, is demanded; there is no longer any talk of truth; only what is relative with respect to consciousness is demanded.
+
+# ---- Secondary ----
+Secondary:
+  In the Philosophy of Right, Hegel strongly criticizes an extreme or aberrant form of subjectivism to which he thinks the morality of conscience is prone: the “ethics of conviction” that he associates with the moral philosophy of Jakob Friedrich Fries (1773–1843). This is the view that no act can be morally condemned as long as the agent followed his own conscience or moral convictions (no matter how wrong and misguided those convictions might be).
+    — Allen W. Wood, „Hegel’s Ethics“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 224

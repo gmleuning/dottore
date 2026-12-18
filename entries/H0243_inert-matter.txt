@@ -1,0 +1,54 @@
+# 243 Inert Matter
+# Nature › 1. Mechanics › II. Finite Mechanics (Matter and Motion)
+G: Träge Materie
+Gloss: Matter considered as indifferent to rest or motion; mass, inertia.
+HGloss: Matter as indifferent to rest and motion, self-subsistent only by its mass and moved only by another.
+
+N:
+  inert matter; inertia, inertness, passivity, resistance, mass, inertial mass, momentum, sluggishness, torpor, deadweight, dead weight, ballast, lump, clod; indifference to motion and rest; first law of motion
+  dullness, inertion†, inactivity, languor, quiescence &c H0240, latency, inaction, atony, inoccupation†, segnity†, segnitude†, oscitation†, oscitancy†
+  dead matter
+
+V:
+  rest, remain, persist, resist, lie inert, lie dormant, stay put
+  stay, stand
+  stand still, stand fast
+  remain at rest
+
+Adj:
+  inert, inactive, passive, dead, lifeless, torpid &c H0406, sluggish, static, stationary, heavy, massy, ponderous, unresponsive, resistant, tardigrade, lusk, drony†, dronish†, torpedinous†, torporific†
+  dull, flat, slack, tame, slow, blunt, unreactive, uninfluential†
+  quiescent, still, moveless, fixed, immotile, at rest at a stand, at a standstill, at anchor, stock, standing still, sedentary, untraveled, stay-at-home, becalmed, stagnant, quiet, unmoved, undisturbed, unruffled, calm, restful, cataleptic, immovable &c H0012, sleeping &c H0406, silent &c H0276, still as a statue, still as a post, still as a mouse, still as death, vegetative, vegetating
+  massive
+
+Adv:
+  inertly, passively, at rest, motionless
+
+F:
+  Latin: vis inertiae
+  Sanskrit: tamas [inertia, darkness]
+
+Phr:
+  every body continues in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed upon it [Newton]
+  a body at rest
+
+# ---- Hegel ----
+Def: Inert matter is matter as simply universal and immediate, differing at first only in quantity and divided into masses or bodies. A body is indifferent to space and time and so to their relation, motion, which is external to it, as rest is too: it is moved or brought to rest only by an outside cause. This inadequacy to its concept is its finitude.
+Texts:
+  The Philosophy of Nature
+    §§263–264
+  The Science of Logic
+    Werke 5, S. 203
+Citations:
+  Matter fills space; this simply means that it is a real limit in space
+    — Encyclopedia §263, Addition (tr. Miller)
+    DE: Die Materie erfüllt den Raum, heißt nichts weiter als, sie ist eine reale Grenze im Raum …
+    — Enzyklopädie II: Die Naturphilosophie, §263 Zusatz, Werke 9, S. 64
+  This is the character given to body by ordinary (physikalischen) mechanics, which postulates as an axiom that a body is set in motion or comes to rest only through an external cause
+    — Encyclopedia §264, Remark (tr. Miller)
+    DE: In dieser Bestimmung wird der Körper in der physikalischen Mechanik überhaupt genommen, so daß es Axiom derselben ist, daß der Körper schlechthin nur durch eine äußerliche Ursache in Bewegung als in einen Zustand und ebenso in Ruhe versetzt werde.
+    — Enzyklopädie II: Die Naturphilosophie, §264 Anmerkung, Werke 9, S. 64–65
+  These are ways of representation, as Kant says, that would not make room for any other motive force except pressure and thrust, that is, except through influence from outside. This externality of cognition presupposes motion as always already externally present in matter; it does not occur to thought to grasp it as something internal, to conceive it as itself in matter, which for precisely that reason is assumed to be motionless and inert.
+    — The Science of Logic (tr. di Giovanni)
+    DE: … die Vorstellungsweise, welche, wie Kant sagt, sonst keine bewegenden Kräfte als nur durch Druck und Stoß, also nur durch Einwirkung von außen einräumen will. Diese Äußerlichkeit des Erkennens setzt die Bewegung immer schon als [an] der Materie äußerlich vorhanden voraus und denkt nicht daran, sie als etwas Innerliches zu fassen und sie selbst in der Materie zu begreifen, welche eben damit für sich als bewegungslos und als träge angenommen wird.
+    — Wissenschaft der Logik I, Werke 5, S. 204

@@ -7,10 +7,10 @@ HGloss: Nothing, pure nothing: simple equality with itself, complete emptiness, 
 N:
   pure nothing, nothing, nothingness, nil, naught, nought, nix, zero, cipher; non-being, nonbeing; nonentity, nullity, nihility, nonexistence &c (inexistence); void, vacuum, the void, vacancy, emptiness, blank, blankness; abyss, chasm, gulf
   negation, negativity, the negative; abstraction from all content
-  inexistence, nonexistence, nonsubsistence, negativeness, nihilism, abeyance, absence &c H0237, oblivion
+  inexistence, nonexistence, nonsubsistence, negativeness, nihilism, abeyance, absence &c H0239, oblivion
   nul, goose egg, none, zilch [Slang], zip [Slang], zippo [Slang]
-  no such thing, none in the world, nothing whatever, nothing at all, nothing on earth, not a particle &c H0054
-  vacuity, hiatus &c H0228
+  no such thing, none in the world, nothing whatever, nothing at all, nothing on earth, not a particle &c H0056
+  vacuity, hiatus &c H0230
   unsubstantiality†, insubstantiality, no degree, no part, no quantity, no thing
   nada
 
@@ -18,8 +18,8 @@ V:
   be nothing, amount to nothing, come to nothing, be null and void; nullify, annul, negate, nihilate, annihilate &c; empty, void, evacuate; vanish, vanish into nothing &c (ceasing-to-be) H0009
 
 Adj:
-  null, void, null and void, nil, empty &c H0237, vacant, blank, hollow, vacuous, inane; nonexistent &c H0004, unreal; negative, nugatory; indeterminate &c H0005; nihilistic, nihilist
-  inexistent, absent &c H0237, insubstantial, shadowy, spectral, visionary
+  null, void, null and void, nil, empty &c H0239, vacant, blank, hollow, vacuous, inane; nonexistent &c H0004, unreal; negative, nugatory; indeterminate &c H0005; nihilistic, nihilist
+  inexistent, absent &c H0239, insubstantial, shadowy, spectral, visionary
 
 Adv:
   in vain, for nothing, to no purpose; nowhere, never

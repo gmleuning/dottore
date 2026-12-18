@@ -1,0 +1,76 @@
+# 758 Civil Society
+# Spirit › 2. Objective Spirit › III. Ethical Life
+G: Bürgerliche Gesellschaft
+Gloss: The sphere of independent individuals bound together by their needs; the market society.
+HGloss: The ethical substance lost in its extremes: the concrete person as an end, related to others as means, the system of all-round dependence.
+
+N:
+  civil society; bourgeois society, market society, commercial society, the economy, the market, the private sphere, the system of needs, self-interest, individualism, interdependence, the external state
+  the civil sphere, the state of necessity, the state of the understanding, private persons, the burgher
+
+V:
+  trade, compete, associate, exchange, pursue one's interest
+  pursue self-interest, depend on others
+
+Adj:
+  civil, bourgeois, commercial, economic, market, private, individualistic
+  self-interested
+
+Adv:
+  in society, on the market
+  in civil society, as private persons
+
+F:
+  German: Not- und Verstandesstaat, das Man [the they] [Heidegger]
+  Latin: societas civilis
+  Korean: simin sahoe [civil society]
+  Chinese: neijuan [involution, self-defeating competition]
+  French: flâneur, flâneuse, boulevardier
+  Greek: koinonia politike
+
+Phr:
+  die bürgerliche Gesellschaft [ist] der Kampfplatz des individuellen Privatinteresses Aller gegen Alle [Ger.] [Hegel, Philosophy of Right §289 Remark]
+  the invisible hand [Adam Smith]
+  every man for himself
+  the rat race
+
+# ---- Hegel ----
+Def: Civil society is the sphere of difference between family and state, in which the ethical unity is lost in its extremes. The concrete person, a totality of needs, is its own end, yet attains satisfaction only through others, so that a system of all-round interdependence arises. It comprises the system of needs, the administration of justice, and the public authority and corporation. Hegel also calls it the external state, the state of necessity and of the understanding. Its creation belongs to the modern world, which first gives every determination of the idea its due; bürgerlich means 'bourgeois' as well as 'civil'.
+Texts:
+  The Philosophy of Right
+    §§182–256
+  Lectures on the History of Philosophy
+Citations:
+  The concrete person, who as a particular person is his own end, is, as a totality of needs and a mixture of caprice and natural necessity, one principle of civil society. But the particular person is essentially so related to other particular persons that each asserts himself and finds satisfaction by means of the others
+    — The Philosophy of Right §182 (tr. Knox, rev. Houlgate)
+    DE: Die konkrete Person, welche sich als besondere Zweck ist, als ein Ganzes von Bedürfnissen und eine Vermischung von Naturnotwendigkeit und Willkür, ist das eine Prinzip der bürgerlichen Gesellschaft, - aber die besondere Person als wesentlich in Beziehung auf andere solche Besonderheit, so daß jede durch die andere und zugleich schlechthin nur als durch die Form der Allgemeinheit …
+    — Grundlinien der Philosophie des Rechts, §182, Werke 7, S. 339
+  [T]here is formed a system of complete interdependence, wherein the livelihood, welfare, and rightful existence [rechtliches Dasein] of one individual are interwoven with the livelihood, welfare, and rights of all.
+    — The Philosophy of Right §183 (tr. Knox, rev. Houlgate)
+    DE: Der selbstsüchtige Zweck in seiner Verwirklichung, so durch die Allgemeinheit bedingt, begründet ein System allseitiger Abhängigkeit, daß die Subsistenz und das Wohl des Einzelnen und sein rechtliches Dasein in die Subsistenz, das Wohl und Recht aller verflochten …
+    — Grundlinien der Philosophie des Rechts, §183, Werke 7, S. 340
+  He says at the beginning that civil society derives its origin from mutual fear, and that every society is organized for individual advantage or from ambition or self-interest.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Er behauptet: »Der Ursprung aller bürgerlichen Gesellschaft rührt aus der gegenseitigen Furcht aller her« … »Jede Gesellschaft wird um des eigenen Vorteils oder Ruhms willen geschlossen, aus Eigennutz« …
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 227 (Parallelstelle)
+
+# ---- Secondary ----
+Secondary:
+  Familie und bürgerliche Gesellschaft sind die Voraussetzungen des Staats; sie sind die eigentlich thätigen; aber in der Spekulation wird es umgekehrt.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 8
+    Tr: Family and civil society are the presuppositions of the state; they are what is properly active; but in speculation this is turned upside down.
+  Erst in dem 18. Jahrhundert, in der „bürgerlichen Gesellschaft“, treten die verschiednen Formen des gesellschaftlichen Zusammenhangs dem einzelnen als bloßes Mittel für seine Privatzwecke entgegen, als äußerliche Notwendigkeit. Aber die Epoche, die diesen Standpunkt erzeugt, den des vereinzelten einzelnen, ist grade die der bisher entwickeltsten gesellschaftlichen (allgemeinen von diesem Standpunkt aus) Verhältnisse. Der Mensch ist im wörtlichsten Sinn ein ζῷον πολιτικόν, nicht nur ein geselliges Tier, sondern ein Tier, das nur in der Gesellschaft sich vereinzeln kann.
+    — Karl Marx, Grundrisse, Einleitung (1857), MEW 42, S. 20
+    Tr: Only in the eighteenth century, in “civil society”, do the various forms of social connection confront the individual as mere means for his private purposes, as external necessity. But the epoch that produces this standpoint, that of the isolated individual, is precisely the epoch of the most developed social (from this standpoint, universal) relations so far. The human being is in the most literal sense a ζῷον πολιτικόν, not merely a social animal but an animal that can singularize itself only in society.
+  Because of this, Hegel’s civil society is not conceived as a sort of natural realm resulting from individuals pursuing their private desires through unconstrained participation in the open market. This liberal or purely economic conception of civil society is what Hegel ridicules under the name of the “spiritual animal kingdom”.
+    — Allen W. Wood, „Hegel and Marxism“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 419
+  Hegels Begriff der »bürgerlichen Gesellschaft« keine liberal-demokratische Gesellschaftsvorstellung, sondern ein Staat!
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 80
+    Tr: Hegel’s concept of ‘civil society’ is no liberal-democratic notion of society, but a state!
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Thus, it is the contradictions (the internal dialectic) of civil society that engender the state and the political class.
+    — Henri Lefebvre, Hegel, Marx, Nietzsche, or The Realm of Shadows (1975), tr. David Fernbach (2020), p. 13
+  Hegel and Marx are so close at this point, in fact, that what really needs to be explained is why Hegel did not see things this way.
+    — Allen W. Wood, „Hegel and Marxism“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 435

@@ -1,0 +1,63 @@
+# 174 Assertoric Judgment
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment › d. Judgment of the Concept
+G: Assertorisches Urteil
+Gloss: A judgment of value stated as a bare claim: "this house is good."
+HGloss: The singular is judged good or true by bare assurance, which stands against the equal assurance of its opposite.
+
+N:
+  assertoric judgment; bare assertion, mere assertion, dogmatic claim, say-so, fiat, decree, pronouncement, verdict without reasons, bald statement, unsupported claim, opinion, gut feeling, intuition, taste
+  asseveration, assurance, protestation, profession
+  persuasion, conviction
+  the simple claim, affirmation
+
+V:
+  assert, declare, pronounce, proclaim, aver, say so, lay down the law, opine
+  make an assertion, have one's say, say, affirm, predicate, state, protest, profess
+  insist upon, assert roundly, assert positively, dogmatize
+  put forth, advance, allege, propound, maintain, contend
+  avow, avouch, asseverate
+  claim
+
+Adj:
+  assertoric, assertive, dogmatic, unsupported, ungrounded, bald, flat, bare, unargued
+  asserting, declaratory, affirmative, positive, emphatic, decided, confident, predicatory†, pronunciative, unretracted†
+  naked
+
+Adv:
+  dogmatically, flatly, baldly, by fiat, on one's say-so
+  assertorically
+
+F:
+  Latin: ipse dixit
+
+Phr:
+  ipse dixit [Lat.]
+  because I said so
+  de gustibus non est disputandum [Lat.]
+  take my word for it
+  because I say so
+
+# ---- Hegel ----
+Def: The assertoric judgement is the judgement of the concept in its immediacy: its subject is a concrete singular and its predicate expresses the relation of that singular's actual constitution to its concept, as in "this house is bad" or "this action is good". The singular ought to be something and may or may not conform. Since the connection is only asserted, its warrant is a subjective assurance, and its being good or bad hangs on an external third.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of the concept › The assertoric judgment
+  The Encyclopaedia Logic
+    §179
+Citations:
+  The subject is a concrete singular in general, and the predicate expresses this same singular as the connection of its actuality, its determinateness or constitution, to its concept.
+    — The Science of Logic, The judgment of the concept › The assertoric judgment (tr. di Giovanni)
+    DE: Das Subjekt ist ein konkretes Einzelnes überhaupt, das Prädikat drückt dasselbe als die Beziehung seiner Wirklichkeit, Bestimmtheit oder Beschaffenheit auf seinen Begriff aus.
+    — Wissenschaft der Logik II, Werke 6, S. 346
+  For this reason the judgment is so far only assertoric; its credential is only a subjective assurance. That something is good or bad, right, suitable or not, hangs on an external third.
+    — The Science of Logic, The judgment of the concept › The assertoric judgment (tr. di Giovanni)
+    DE: Das Urteil ist darum nur erst assertorisch', seine Bewährung ist eine subjektive Versicherung. Daß etwas gut oder schlecht, richtig, passend oder nicht usf. ist, hat seinen Zusammenhang in einem äußeren Dritten.
+    — Wissenschaft der Logik II, Werke 6, S. 346
+  In its initially immediate subject the assertoric judgment does not contain the relation of the particular and the universal that is expressed in the predicate.
+    — Encyclopedia §179 (tr. Geraets, Suchting and Harris)
+    DE: Das assertorische Urteil enthält an seinem zunächst unmittelbaren Subjekte nicht die Beziehung des Besonderen und Allgemeinen, welche im Prädikat ausgedrückt ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §179, Werke 8, S. 330
+  The judgment of the concept is at first immediate; as such, it is the assertoric judgment.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil des Begriffs ist zuerst unmittelbar; so ist es das assertorische Urteil.
+    — Wissenschaft der Logik II, Werke 6, S. 346

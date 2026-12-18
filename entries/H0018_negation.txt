@@ -1,0 +1,76 @@
+# 18 Negation
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › ii. Quality
+G: Negation
+Gloss: What a thing is not: the lack, exclusion or limit that marks where it stops.
+HGloss: Quality affected by a negating: still a quality, but one that counts as a lack, and further as limit and restriction.
+
+N:
+  negation, negativity, privation, exclusion, absence, lack, defect, want, shortfall, deficiency, limitation &c H0028
+  affirmation and negation
+  deficit, shortage
+
+V:
+  negate, deny, exclude, rule out, lack, want, fall short of
+
+Adj:
+  negative, privative, exclusive, apophatic; partial, one-sided
+
+Adv:
+  negatively; in part, partly
+
+F:
+  German: Negation, Verneinung
+  Latin: via negativa
+  Greek: apophasis
+
+Phr:
+  every quality is a limitation
+  the defect of a quality, le défaut de ses qualités [Fr.]
+  omnis determinatio est negatio [Spinoza]
+
+# ---- Hegel ----
+Def: Negation is quality affected by a negating: still a quality, but one that counts as a lack and is further determined as limit and restriction. Taken as mere lack it would be what nothing is; but it is an existence, a quality determined with non-being. Determinateness is negation posited as affirmative, which is Spinoza's proposition, omnis determinatio est negatio: a proposition of infinite importance, though negation taken merely as such is a formless abstraction, no more the last word for speculative philosophy than reality is the truth. Here negation stands immediately over against reality; later, among the determinations of reflection, it is opposed to the positive, the reality in which the negative hidden in reality shines forth. As first negation, negation in general, it is only abstract negativity, to be distinguished from the negation of the negation, which is concrete, absolute negativity.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Existence › Existence as such › Quality
+    The Doctrine of Being › Existence › Existence as such › Something
+  The Encyclopaedia Logic
+    §91
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 311
+Citations:
+  … when affected by a negating, it is negation in general, still a quality but one that counts as a lack and is further determined as limit, restriction. … Negation, for its part, taken as mere lack, would be what nothing is; but it is an existence, a quality, only determined with a non-being.
+    — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
+    DE: … sie als mit einer Verneinung behaftet, Negation überhaupt, [ist] gleichfalls eine Qualität, aber die für einen Mangel gilt, sich weiterhin als Grenze, Schranke bestimmt. … Die Negation als bloßer Mangel genommen wäre, was Nichts ist; aber sie ist ein Dasein, eine Qualität, nur mit einem Nichtsein bestimmt.
+    — Wissenschaft der Logik I, Werke 5, S. 118
+  Quality is equally to be posited in the determination of nothing, and the result is that the immediate or existent determinateness is posited as distinct, reflected, and the nothing, as thus the determinate element of determinateness, will equally be something reflected, a negation.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Sie ist ebensosehr in der Bestimmung des Nichts zu setzen, womit dann die unmittelbare oder die seiende Bestimmtheit als eine unterschiedene, reflektierte gesetzt wird; das Nichts so als das Bestimmte einer Bestimmtheit ist ebenso ein Reflektiertes, eine Verneinung.
+    — Wissenschaft der Logik I, Werke 5, S. 118
+  That determinateness is negation posited as affirmative is Spinoza's proposition: omnis determinatio est negatio, a proposition of infinite importance. Only, negation as such is formless abstraction.
+    — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
+    DE: Die Bestimmtheit ist die Negation als affirmativ gesetzt, - ist der Satz des Spinoza: Omnis determinatio est negatio. Dieser Satz ist von unendlicher Wichtigkeit; nur ist die Negation als solche die formlose Abstraktion.
+    — Wissenschaft der Logik I, Werke 5, S. 121
+  Negation stands immediately over against reality; further on, in the sphere proper to reflected determinations, it will be opposed to the positive, which is reality reflecting upon negation – the reality in which the negative, still hiding in reality as such, shines forth.
+    — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
+    DE: Die Negation steht unmittelbar der Realität gegenüber: weiterhin, in der eigentlichen Sphäre der reflektierten Bestimmungen, wird sie dem Positiven entgegengesetzt, welches die auf die Negation reflektierende Realität ist, - die Realität, an der das Negative scheint, das in der Realität als solcher noch versteckt ist.
+    — Wissenschaft der Logik I, Werke 5, S. 121f.
+  The negation is no longer abstract nothing, but as a being-there and as something, it is only a form of the something: it is as otherness.
+    — Encyclopedia §91 (tr. Geraets, Suchting and Harris)
+    DE: Die Negation, nicht mehr das abstrakte Nichts, sondern als ein Dasein und Etwas, ist nur Form an diesem, sie ist als Anderssein.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §91, Werke 8, S. 196
+  In all this, however, care must be taken to distinguish the first negation, negation as negation in general, from the second negation, the negation of negation which is concrete, absolute negativity, just as the first is on the contrary only abstract negativity.
+    — The Science of Logic, Existence as such › Something (tr. di Giovanni)
+    DE: Aber dabei ist die Negation als erste, als Negation überhaupt wohl zu unterscheiden von der zweiten, der Negation der Negation, welche die konkrete, absolute Negativität, wie jene erste dagegen nur die abstrakte Negativität ist.
+    — Wissenschaft der Logik I, Werke 5, S. 124
+  Diese Qualität ist endlich, ist wesentlich eine Grenze, eine Negation.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 311
+    Tr: This quality is finite; it is essentially a limit, a negation.
+
+# ---- Secondary ----
+Secondary:
+  d'une part elle approfondit le thème de Spinoza « qui est d'une importance infinie » : la détermination est négation, elle appréhende dans ce qui s'offre comme positif le manque ou l'insuffisance
+    — Jean Hyppolite, Logique et existence (1953), p. 135
+    Tr: on the one hand it deepens Spinoza's theme, "which is of infinite importance": determination is negation; it grasps in what offers itself as positive the lack or the insufficiency
+  All quality is negation, therefore, either overtly or covertly: it consists in being this, not that.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 174

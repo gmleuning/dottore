@@ -1,0 +1,52 @@
+# 544 Subjective Certainty
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › a. The Certainty and Truth of Reason › i. Reason's Certainty of Being All Reality › 1. Certainty (Subjective Reason)
+G: Subjektive Gewissheit
+Gloss: Sureness felt within, without outside confirmation.
+HGloss: Certainty within the self, not yet confirmed by its object.
+
+N:
+  subjective certainty; inner certainty, personal conviction, private assurance, felt certainty, sureness
+  subjective certitude, inner conviction, persuasion, unconfirmed certainty, mere certainty
+
+V:
+  feel sure, be convinced, believe
+  be persuaded, assure oneself
+  state the obvious
+
+Adj:
+  subjective, personal, private, felt, inward, unconfirmed
+  intrinsic, inherent, innate, inborn, ingrained
+  persuaded, untested
+  obvious, evident, unquestionable, indubitable, beyond doubt, autoptical†
+
+Adv:
+  subjectively, privately, inwardly
+  to one's own mind
+  obviously, of course, needless to say
+
+F:
+  German: Gewissheit [certainty, as distinct from Wahrheit, truth]
+  Sanskrit: svasaṃvedya [self-evident to oneself]
+
+Phr:
+  certainty is not truth
+  to know in one's heart
+  gut conviction
+
+# ---- Hegel ----
+Def: Subjective certainty is reason as my singularity, no immediate singularity but a universal one, which determines itself in and for itself and so constitutes certainty. As the pure singularity of subjectivity, reason is certain that the determinations of self-consciousness hold objectively: that what I think in my own thoughts belongs equally to the essence of things. In nature the concept is neither certainty nor knowledge; only here does it have the form of reason.
+Texts:
+  The Berlin Phenomenology
+    §439
+  The Philosophy of Right
+    §137
+Citations:
+  Der Geist hat sich zur Wahrheit der Seele und des Bewußtseins bestimmt, jener einfachen unmittelbaren Totalität und dieses Wissens, welches nun als unendliche Form von jenem Inhalte nicht beschränkt, nicht im Verhältnisse zu ihm als Gegenstand steht, sondern Wissen der substantiellen, weder subjektiven noch objektiven Totalität ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §440, Werke 10, S. 229
+    Tr: Spirit has determined itself as the truth of the soul and of consciousness, of that simple immediate totality and of this knowing, which, as infinite form, is now not limited by that content and does not stand in relation to it as to an object, but is knowing of the substantial totality, neither subjective nor objective.
+  Reason is therefore my singularity: it is not immediate but universal singularity, and determines itself in and for itself, constitutes certainty.
+    — The Berlin Phenomenology §439 (tr. Petry)
+  Here, within the formal point of view of morality, conscience lacks this objective content, and is thus for itself the infinite formal certainty of itself, which for this very reason is at the same time the certainty of this subject.
+    — The Philosophy of Right §137 (tr. Nisbet)
+    DE: Hier auf dem formellen Standpunkte der Moralität ist das Gewissen ohne diesen objektiven Inhalt, so für sich die unendliche formelle Gewißheit seiner selbst, die eben darum zugleich als die Gewißheit dieses Subjekts ist.
+    — Grundlinien der Philosophie des Rechts, §137, Werke 7, S. 255

@@ -1,0 +1,57 @@
+# 308 History of the Earth
+# Nature › 3. Organics › I. Terrestrial Organism
+G: Geschichte der Erde
+Gloss: The earth as having undergone a formative history.
+HGloss: The earth as the result of a past process of formation, whose stages are now only lying side by side.
+
+N:
+  history of the earth; geological history, earth history, deep time, geological time, aeons, eras, epochs, periods, ages; geogony, geogeny, cosmogony; revolutions of the globe, catastrophes, deluge, flood; Neptunism, Vulcanism, Plutonism, catastrophism, uniformitarianism
+  the past of the earth, the epochs of nature
+
+V:
+  form, evolve, accrete, erode, sediment, upheave
+  undergo, become
+
+Adj:
+  geological, geohistorical, primeval, primordial, antediluvian, diluvial, prehistoric, aeonian, primigenous†, diluvian†, protohistoric, paleocrystic†
+  prime, primitive, paleolithic, paleoanthropic†, primordinate†
+  initial, incipient, inchoate, embryonic, rudimental
+  geogonic, formative, past
+
+Adv:
+  in deep time, over aeons, from time immemorial
+  in the past, over ages
+
+F:
+  Sanskrit: kalpa [aeon], yuga [age]
+
+Phr:
+  no vestige of a beginning, no prospect of an end [James Hutton]
+  in the mists of time
+  time out of mind
+
+# ---- Hegel ----
+Def: The history of the earth lies in the past: the members of this implicit organism do not contain the life-process within themselves but form an external system whose shapes display an underlying idea. Hegel holds that creation is eternal rather than a single event and that nature as universal has no history, though the earth must be considered as having come to be.
+Texts:
+  The Philosophy of Nature
+    §339
+  Ode (poem, 1798)
+    Rosenkranz, Hegels Leben (1844), S. 83
+Citations:
+  The members of this merely implicit organism do not therefore contain the life-process within themselves, and constitute an external system whose forms exhibit the unfolding of an underlying Idea, but whose process of formation lies in the past.
+    — Encyclopedia §339 (tr. Miller)
+    DE: Die Glieder dieses nur an sich seienden Organismus enthalten daher nicht den Lebensprozeß in sich selbst und machen ein äußerliches System aus, dessen Gebilde die Entfaltung einer zum Grunde liegenden Idee darstellen, dessen Bildungsprozeß aber ein vergangener ist.
+    — Enzyklopädie II: Die Naturphilosophie, §339, Werke 9, S. 343
+  But the creation is eternal, it is not an event which once happened; it is an eternal generation, for the infinite creative power of the Idea is a perennial activity.
+    — Encyclopedia §339, Addition (tr. Miller)
+    DE: Die Schöpfung ist aber ewig, sie ist nicht einmal gewesen, sondern sie bringt sich ewig hervor, da die unendliche Schöpferkraft der Idee perennierende Tätigkeit ist.
+    — Enzyklopädie II: Die Naturphilosophie, §339 Zusatz, Werke 9, S. 344
+  Your friends mourn, O Nature! / You, thousand-formed Proteus, / Your power of change has abandoned, / And a lifeless bellows / Lies the aged earth's hide, / Whose pores once played with air and soul.
+    — Ode (poem, 1798) (tr. Hoffheimer, rev.)
+    DE: Deine Freunde trauern, o Natur! / Dich tausend gestalteten Proteus / Hat seine Wechselkraft verlassen, / Und ein entseelter Balg / Liegt der gealterten Erde Haut, / Aus deren Poren sonst Luft und Seele spielte.
+    — Rosenkranz, Hegels Leben (1844), S. 83
+
+# ---- Secondary ----
+Secondary:
+  However, the idea that there has been history, but there is none any more, then makes its appearance with a vengeance: according to Hegel by the time human history is launched, the history of the earth is completed and has ceased utterly to develop further.
+    — Georg Lukács, The Young Hegel (1948), tr. Rodney Livingstone (1975), p. 543

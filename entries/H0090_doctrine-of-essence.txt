@@ -1,0 +1,106 @@
+# 90 Doctrine of Essence (Mediation)
+# Logic
+G: Lehre vom Wesen
+Gloss: The study of concepts by which things are understood through what lies beneath their surface. These concepts come in pairs, each defined only by its relation to the other.
+HGloss: The truth of being: being gone into itself, the sphere of reflection and mediation, in which each determination is only in relation to its other.
+
+N:
+  doctrine of essence; essence, quiddity, whatness; nature, inner nature, true nature, real nature, intrinsic nature, inwardness, core, kernel, heart, marrow, pith, gist &c H0093, crux, nub, sum and substance, the heart of the matter, the nitty-gritty; the for-itself, the being-for-itself of the concept; shining into another
+  reflection; mediation; depth, profundity, the inner, the hidden, the underlying; correlates, paired concepts, pairs, correlatives, relata; surface and depth, appearance and reality
+  intrinsicality†, inbeing, inherence, noumenon, essentialness†, quintessence, egohood
+  substance
+  spirit &c H0093
+  the logic of essence, the sphere of mediation, the sphere of reflection, the relational categories
+  essentiality
+
+V:
+  underlie, lie beneath, lie at the root of, constitute, inform; mediate; reflect, reflect upon; get to the heart of, go to the root of, penetrate, probe, plumb, fathom, see through
+  delve into, go deep into
+
+Adj:
+  essential, intrinsic, inherent, innate, inner, inward, underlying, fundamental, basic, radical, constitutive, substantial, substantive, quidditative; deep, profound, hidden, latent; mediated, reflected, reflective, correlative, relational
+  implanted
+
+Adv:
+  essentially, in essence, at bottom, at heart, at root, fundamentally, intrinsically, in effect, in substance; in the main
+  practically, virtually, substantially, au fond, fairly
+  radically
+  by mediation
+
+F:
+  German: Wesenslogik, Wesen, Reflexion, Vermittlung
+  Latin: essentia, quidditas, per se, substantia, subsistentia, existentia, esse essentiae, esse existentiae
+  Greek: ousia, to ti ēn einai [the what-it-was-to-be], hypostasis, ousiōsis, hyparxis
+  French: au fond, la quiddité, l’essentiel de l’essence
+  Arabic: māhiyya [quiddity], dhāt [essence], jawhar [substance], ḥaqīqa
+  Sanskrit: svabhāva [own-nature], tattva [thatness, principle]
+  Chinese: ti [substance, essence]
+  Korean: bonjil [essence]
+
+Phr:
+  das Wesen ist das vergangene, aber zeitlos vergangene Sein [Ger.] [Hegel, Science of Logic II, Introduction]
+  ex nihilo nihil fit [Lat.]
+  to ti ēn einai [Gr.] [Aristotle]
+
+# ---- Hegel ----
+Def: Essence is the truth of being. Knowledge does not stop at what is immediate but penetrates behind it, and this is no activity of cognition external to being: it is the movement of being itself, which recollects itself and by this inwardness becomes essence, being that is past, but timelessly past, as the language has kept essence (Wesen) in the past participle of the verb to be, gewesen. Essence is not what abstraction leaves over when it has removed all determinacy. It first shines within itself as reflection, then determines itself in the essentialities, and as ground passes into concrete existence and appearance. In the Encyclopaedia's division it is the doctrine of thought in its reflection and mediation, the being-for-itself and shine of the concept, and its dialectical process is no longer passing over into another but shining into another.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence
+  The Encyclopaedia Logic
+    §83
+    §112
+    §161
+Citations:
+  The truth of being is essence. Being is the immediate.
+    — The Science of Logic, The Doctrine of Essence (tr. di Giovanni)
+    DE: Die Wahrheit des Seins ist das Wesen. Das Sein ist das Unmittelbare.
+    — Wissenschaft der Logik II, Werke 6, S. 13
+  But this course is the movement of being itself. That it is being’s nature to recollect itself, and that it becomes essence by virtue of this interiorizing, this has been displayed in being itself.
+    — The Science of Logic, The Doctrine of Essence (tr. di Giovanni)
+    DE: Aber dieser Gang ist die Bewegung des Seins selbst. Es zeigte sich an diesem, daß es durch seine Natur sich erinnert, und durch dies Insichgehen zum Wesen wird.
+    — Wissenschaft der Logik II, Werke 6, S. 13
+  This sphere is the doctrine of essence that stands between the doctrine of being and of the concept. – In the general division of logic in this work, it has been included in objective logic because, although essence is indeed already inwardness, the character of subject is to be reserved nominatim for the concept.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Dies ist die Lehre von dem Wesen, die zwischen der Lehre vom Sein und der vom Begriff inmitten steht. - Sie ist in der allgemeinen Einteilung dieses logischen Werks noch unter die objektive Logik gestellt worden, insofern, ob das Wesen zwar bereits das Innere, dem Begriffe der Charakter des Subjekts ausdrücklich vorzubehalten ist.
+    — Wissenschaft der Logik I, Werke 5, S. 58
+  In the sphere of Being the dialectical process is passing-over into another, whilst in the sphere of Essence it is shining into another. In contrast, the movement of the Concept is development, through which only that is posited which is already implicitly present.
+    — Encyclopedia §161, Addition (tr. Geraets, Suchting and Harris)
+    DE: Übergehen in Anderes ist der dialektische Prozeß in der Sphäre des Seins und Scheinen in Anderes in der Sphäre des Wesens. Die Bewegung des Begriffs ist dagegen Entwicklung, durch welche nur dasjenige gesetzt wird, was an sich schon vorhanden ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §161 Zusatz, Werke 8, S. 308–309
+
+# ---- Secondary ----
+Secondary:
+  L'essence serait comme le secret de l'apparence, mais ce secret n'est lui-même qu'une apparence.
+    — Jean Hyppolite, Logique et existence (1953), p. 113
+    Tr: Essence would be like the secret of shine, but this secret is itself only a shine.
+  Note, however, that essence is not what being is from the start, but what being eventually, finally, proves to be.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 366
+  Nothing, in other words, is absolutely immediate (unmittelbar) in the sense that it is in no way mediated; and nothing is mediated (vermittelt) in the absolute sense that it is in no sense immediate.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 201
+  Wesen ist, was nach dem Gesetz des Unwesens selber verdeckt wird; bestreiten, daß ein Wesen sei, heißt sich auf die Seite des Scheins, der totalen Ideologie schlagen, zu der mittlerweile das Dasein wurde.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 169
+    Tr: Essence is what is concealed by the very law of the inessential; to deny that there is an essence is to side with appearance, with the total ideology that existence has meanwhile become.
+  Das eigentlich Unmittelbare ist für Hegel nie das nur Vorhandene, sondern jenes, was sich zu seiner – (welcher?) – Unmittelbarkeit selbst vermittelt hat.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 439
+    Tr: For Hegel the genuinely immediate is never the merely present-at-hand, but that which has mediated itself to its – (which?) – immediacy.
+  Toute la logique de l'essence est la logique de l'apparaître, l'être est devenu tout entier apparaître
+    — Jean Hyppolite, Logique et existence (1953), p. 225
+    Tr: The whole logic of essence is the logic of appearing; being has become wholly appearing
+  Vermittlung ist vermittelt durchs Vermittelte.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 104
+    Tr: Mediation is mediated by what is mediated.
+  Hegel’s idiosyncratic terminology for material inferential and incompatibility relations is “mediation” and “determinate negation.” To be conceptually articulated, for him, is to stand in such relations to other such contents.
+    — Robert Brandom, „Georg Hegel’s Phenomenology of Spirit“, Topoi 27 (2008), p. 163
+  Die Kategorie der Vermittlung als methodischer Hebel zur Überwindung der bloßen Unmittelbarkeit der Empirie ist also nichts von außen (subjektiv) in die Gegenstände Hineingetragenes, ist kein Werturteil oder Sollen, das ihrem Sein gegenüberstände, sondern ist das Offenbarwerden ihrer eigentlichen, objektiven, gegenständlichen Struktur selbst.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, III
+    Tr: The category of mediation, as a methodological lever for overcoming the mere immediacy of the empirical, is therefore nothing carried into the objects from outside (subjectively), no value judgment or ought standing over against their being; it is the coming to manifestation of their own proper, objective, objectual structure itself.
+  Schelling hat bei Hegel wohl die Tiefe der durch die Negation und den Gegensatz hindurchgegangenen Vermittlung geahnt, aber nachmachen kann er’s nicht.
+    — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 288
+    Tr: Schelling has perhaps sensed in Hegel the depth of a mediation that has passed through negation and opposition, but he cannot imitate it.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Was übrigens bisher von deutschen Theoretikern über Wesen & Unwesen gesagt worden ist, findet sich Alles schon viel besser bei Hegel in der Logik.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 289
+    Tr: Whatever German theorists have said so far about essence and the inessential is all found already, and much better, in Hegel’s Logic.

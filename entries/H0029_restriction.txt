@@ -1,0 +1,86 @@
+# 29 Restriction
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › b. Finitude › iii. Finitude as Such › 2. Restriction and the Ought
+G: Die Schranke
+Gloss: A limit felt from within as a barrier that one already reaches beyond.
+HGloss: Schranke, the limit as something's own negation, posited as a restriction that its in-itself already transcends.
+
+N:
+  restriction
+  limitation, barrier, bar, obstacle, check, hindrance, impediment, constraint, restraint &c H0714, confinement, fetter, shackle, trammel, ceiling, glass ceiling, cap
+  let, knot, hitch, contretemps, screw loose [Slang], grit in the oil
+  prevention, preclusion, obstruction, stricture, interclusion†, impedition†, retardment†, oppilation†
+  deterrent, hamper, roadblock, blockage
+
+V:
+  limit, restrict, confine, bar, check, hinder, constrain, restrain, hem in, cramp, curb, fetter, trammel
+  retard, preclude, inhibit &c H0782, shackle &c H0714, antevert, countercheck†
+  hold back, hold in check, keep within bounds
+  impede, obstruct, impedite†
+
+Adj:
+  limited, restricted, confined, hemmed in, cramped, constrained
+
+Adv:
+  within limits
+
+F:
+  German: Schranke
+
+Phr:
+  the frog at the bottom of the well, jing di zhi wa [Chin.] [Zhuangzi]
+
+# ---- Hegel ----
+Def: Restriction is the limit of something posited as its own negative, a negative that is nonetheless essential to it. A bare limit lies quietly beside the existence of something; it becomes a restriction only when something transcends it in itself, referring to it from within as to something non-existent. Restriction is not anything alien or external to the finite: the finite's own determination is at the same time its restriction, and restriction is both itself and the ought, that in which the two are identical.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Existence › Finitude › Finitude › Restriction and the ought
+  Berlin Writings
+    Werke 11, S. 530
+  The Encyclopaedia Logic
+    §60
+  The Philosophy of Nature
+    §359
+  The Philosophy of Mind
+    §386 Zusatz
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 168
+  Lectures on the History of Philosophy
+    Werke 18, S. 94
+Citations:
+  In order for the limit that is in every something to be a restriction, the something must at the same time transcend it in itself – must refer to it from within as to a non-existent.
+    — The Science of Logic, Finitude › Restriction and the ought (tr. di Giovanni)
+    DE: Daß die Grenze, die am Etwas überhaupt ist, Schranke sei, muß es zugleich in sich selbst über sie hinausgehen, sich an ihm selbst auf sie als auf ein Nichtseiendes beziehen.
+    — Wissenschaft der Logik I, Werke 5, S. 143
+  The restriction of the finite is not anything external, but the finite’s own determination is rather also its restriction; and this restriction is both itself and the ought; it is that which is common to both, or rather that in which the two are identical.
+    — The Science of Logic, Finitude › Restriction and the ought (tr. di Giovanni)
+    DE: Die Schranke des Endlichen ist nicht ein Äußeres, sondern seine eigene Bestimmung ist auch seine Schranke; und diese ist sowohl sie selbst als auch Sollen; sie ist das Gemeinschaftliche beider oder vielmehr das, worin beide identisch sind.
+    — Wissenschaft der Logik I, Werke 5, S. 144
+  Indem aber der Geist von der Schranke weiß, indem sie für ihn ist, darin schon ist sie selbst als Gegenstand, als das Andere gesetzt; dies Andere der Schranke aber zunächst ist das Unbeschränkte, das Andere des Endlichen ist das Unendliche. - So hat dann das Endliche seine Beschränktheit an dem Unendlichen, das Beschränkte hat das Unbeschränkte zu seiner Schranke oder Grenze.
+    — Berliner Schriften, Werke 11, S. 530
+    Tr: But in that spirit knows of the restriction, in that the restriction is for it, it is already thereby posited as an object, as the other; and the other of the restriction is at first the unrestricted, the other of the finite is the infinite. So the finite has its restrictedness in the infinite; the restricted has the unrestricted as its restriction or limit.
+  Something is only known, or even felt, to be a restriction, or a defect, if one is at the same time beyond it.
+    — Encyclopedia §60, Remark (tr. Geraets, Suchting and Harris)
+    DE: Als Schranke, Mangel wird etwas nur gewußt, ja empfunden, indem man zugleich darüber hinaus ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §60 Anmerkung, Werke 8, S. 144
+  Where there is a limitation, it is a negation only for a third, for an external comparison.
+    — Encyclopedia §359 (tr. Miller)
+    DE: Wo eine Schranke ist, ist sie eine Negation nur für ein Drittes, für eine äußerliche Vergleichung.
+    — Enzyklopädie II: Die Naturphilosophie, §359, Werke 9, S. 469
+  Die Schranke ist also nicht in Gott und im Geiste, sondern sie wird vom Geiste nur gesetzt, um aufgehoben zu werden.
+    — Enzyklopädie III: Die Philosophie des Geistes, §386 Zusatz, Werke 10, S. 37
+    Tr: The restriction, then, is not in God and in spirit; it is posited by spirit only in order to be sublated.
+  Die Schranke der Endlichkeit also ist für uns, insofern wir darüber hinaus sind.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 168
+    Tr: The restriction of finitude, then, is for us insofar as we are beyond it.
+  The very fact that we are aware of a limitation is proof that we are beyond it, proof of our unlimitedness.
+    — Encyclopedia §386, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Schon daß wir von einer Schranke wissen, ist Beweis unseres Hinausseins über dieselbe, unserer Unbeschränktheit.
+    — Enzyklopädie III: Die Philosophie des Geistes, §386 Zusatz, Werke 10, S. 36
+  Das Gerede von den Schranken des menschlichen Denkens ist seicht; Gott zu erkennen, ist der einzige Zweck der Religion.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 94
+    Tr: The talk of the limits of human thinking is shallow; to know God is the sole aim of religion.
+
+# ---- Secondary ----
+Secondary:
+  Such a limitation does not, therefore, mark the point at which something is no longer there, but it belongs unambiguously to, and forms part of, what the thing is.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 221

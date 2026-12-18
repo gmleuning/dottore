@@ -1,0 +1,45 @@
+# 675 Subjective
+# Spirit › 1. Subjective Spirit › III. Mind (Psychology) › β. Practical Mind › a. Practical Feeling
+G: Subjektives praktisches Gefühl
+Gloss: Feeling as the will's inner sense of agreement or disagreement with itself.
+HGloss: The ought of the practical feeling, its judgment of what is pleasant or unpleasant to it.
+
+N:
+  subjective practical feeling; inner feeling, private sentiment, personal pleasure and pain, agreeable or disagreeable, liking and disliking, mood
+  subjective feeling, inner sense, self-agreement, contentment, discontent, the ought in feeling
+  aversion
+
+V:
+  like, dislike, enjoy, mind, resent
+  delight in, rejoice in, relish
+  disrelish, object to, mislike misrelish†, disvalue†, improbate†
+  agree, disagree, accord, be content, be discontent
+
+Adj:
+  subjective, personal, private, agreeable, disagreeable
+  pleasing, pleasant, pleasurable, gratifying, acceptable, welcome, beatic†, laetificant†, leef†
+  content, inward
+  enjoyable
+
+Adv:
+  subjectively, to one's liking
+  agreeably, contentedly, inwardly
+
+Phr:
+  de gustibus non est disputandum [Lat.]
+  against the grain
+
+# ---- Hegel ----
+Def: In practical feeling as subjective there is an ought: the will's own self-determination is set against an individuality that counts only so far as it is adequate to it. The feeling will compares how it is determined from outside with what its own nature determines it to be, and demands that the affection agree. Both sides being immediate, the judgement of pleasant and unpleasant that results is utterly subjective and superficial.
+Texts:
+  The Philosophy of Mind
+    §§471–472
+Citations:
+  Practical feeling involves the ought, its self-determination as being in itself, related to an individuality that is in being and which is allowed to count only in its adequacy to that self-determination.
+    — Encyclopedia §472 (tr. Wallace and Miller, rev. Inwood)
+    DE: Das praktische Gefühl enthält das Sollen, seine Selbstbestimmung als an sich seiend, bezogen auf eine seiende Einzelheit, die nur in der Angemessenheit zu jener als gültig sei.
+    — Enzyklopädie III: Die Philosophie des Geistes, §472, Werke 10, S. 292
+  The feeling will is, therefore, the comparing of its immediate determinedness coming from outside, with the determinedness posited in it by its own nature.
+    — Encyclopedia §472, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Der fühlende Wille ist daher das Vergleichen seines von außen kommenden, unmittelbaren Bestimmtseins mit seinem durch seine eigene Natur gesetzten Bestimmtsein.
+    — Enzyklopädie III: Die Philosophie des Geistes, §472 Zusatz, Werke 10, S. 293

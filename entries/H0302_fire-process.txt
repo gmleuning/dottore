@@ -1,0 +1,76 @@
+# 302 Fire-Process
+# Nature › 2. Physics › III. Physics of Total Individuality › γ. Chemical Process › b. Real Process (Combination)
+G: Feuerprozess
+Gloss: Combustion; the chemical process in which a body is consumed by fire.
+HGloss: Combustion, the process of fire in which a body is kindled and consumed, burning to an oxide.
+
+N:
+  fire-process; combustion, burning, oxidation, calcination, conflagration, ignition, deflagration, explosion, flame; phlogiston; incineration, cremation, spermary†, trophoplasm†, vertebration†, zoogloea†
+  increase of temperature, heating, calefaction†, tepefaction†, torrefaction†, melting, fusion, liquefaction &c H0277, ambustion†, incension†, accension†, concremation†, scorification†, cautery, cauterization, ustulation†, cracking, refining, cineration†, carbonization, cupellation [Chem]
+  inflammation, adustion†, flagration†, empyrosis†, incendiarism, arson
+  spark, scintillation, flash, bonfire, firework, pyrotechnics, pyrotechny, wildfire, sheet of fire, lambent flame, devouring element, recalescence [Phys.], fizgig†
+  fuel, firing
+  furnace, stove, kiln, oven, cracker, focus, combustion chamber, athanor†, hypocaust, reverberatory, volcano, forge, fiery furnace, limekiln, Dutch oven, tuyere, brasier, salamander, heater, warming pan, boiler, caldron†, seething caldron†, pot, urn, kettle, chafing-dish, retort, crucible, alembic, still, waffle irons, muffle furnace, induction furnace, electric heater, electric furnace, electric resistance heat
+  open-hearth furnace
+  fireplace, gas fireplace, coal fire, wood fire, fire-dog, fire- irons, grate, range, kitchener†, caboose, camboose†, poker, tongs, shovel, ashpan, hob, trivet, andiron, gridiron, ashdrop, frying-pan, stew-pan, backlog
+  hearth, inglenook
+  oil burner, gas burner, Franklin stove, pot-bellied stove, wood-burning stove, central heating, steam heat, hot water heat, gas heat, forced hot air, electric heat, heat pump, solar heat, convective heat
+  hothouse, bakehouse, conservatory, sudatory†, Turkish bath, Russian bath, vapor bath, steam bath, sauna, warm bath, vaporarium†
+  firewood, faggot, fagot, kindling, tinder
+  warmer
+
+V:
+  burn, combust, ignite, oxidize, calcine, incinerate, cremate, consume, deflagrate, explode
+  inflame, roast, toast, fry, grill, singe, parch, bake, torrefy†, scorch, brand, cauterize, sear, burn in, corrode, char, smelt, scorify†, reduce to ashes, burn to a cinder, commit to the flames, consign to the flames
+  glow, smoke, blaze, smolder
+  flare up, flame up, burst into a flame, take fire
+  fire, set fire to, set on fire, kindle, enkindle†, light, strike a light, apply the match to, apply the torch to, rekindle, relume†, fan the flame, add fuel to the flame, poke the fire, stir the fire, blow the fire, make a bonfire of
+  refuel, stoke, fire up
+
+Adj:
+  combustible, flammable, inflammable, burning, oxidizing, explosive, incendiary
+  carbonaceous, heat of combustion
+  diathermal†, diathermanous†, burnt, volcanic, radioactive
+  fiery, incandescent, incalescent†, candent†, ebullient, glowing, smoking, live, on fire, dazzling, blazing, in a blaze, alight, afire, ablaze, unquenched, unextinguished†, smoldering, in a heat, in a glow, in a fever, in a perspiration, in a sweat, sweltering, sweltered, blood hot, blood warm, warm as a toast, warm as wool, unquelled†
+  igneous
+  burned
+
+Adv:
+  in flames, up in smoke
+  by fire
+
+F:
+  French: auto dafe
+
+Phr:
+  ashes to ashes
+  burn to ashes
+
+# ---- Hegel ----
+Def: In the fire-process, the activity that was only implicit in the metals' difference exists independently as fire: the combustible, such as sulphur, is kindled into flame, and bodies in which difference is indifferent and inert are energized into the chemical opposition of acid and alkali. Chemical processes do not link up of themselves, so activity must come from outside.
+Texts:
+  The Philosophy of Nature
+    §283
+    §331
+    §336
+Citations:
+  The activity which, in the previous process, was only implicit in the differentiated determinateness of the metals brought into relation, when posited as an independent existence, is Fire, whereby what is in itself combustible (like sulphur)-the third kind of corporeality-is kindled into flame: whereby also, in general, those bodies in which difference is still indifferent and inert (as in neutrality), are energized into the chemical opposition of acid and (caustic) alkali
+    — Encyclopedia §331 (tr. Miller)
+    DE: Die im vorigen Prozesse nur an sich in der differenten Bestimmtheit der in Beziehung gebrachten Metalle seiende Tätigkeit für sich als existierend gesetzt, ist das Feuer, wodurch das an sich Verbrennliche (wie Schwefel) - die dritte Art der Körperlichkeit - befeuert, überhaupt das in noch gleichgültiger, abgestumpfter Differenz (wie in Neutralität) Befindliche zu der chemischen Entgegensetzung der Säure und des (kaustischen) Kaiischen begeistet sind, - nicht sowohl einer eigenen Art von reeller Körperlichkeit …
+    — Enzyklopädie II: Die Naturphilosophie, §331, Werke 9, S. 318
+  For chemical processes do not hang together, otherwise we should have Life, the circular return of a process.
+    — Encyclopedia §331, Addition (tr. Miller)
+    DE: Denn der Existenz nach hängen die chemischen Prozesse nicht zusammen; sonst hätten wir das Leben, den Rückgang des Prozesses in den Kreislauf.
+    — Enzyklopädie II: Die Naturphilosophie, §331 Zusatz, Werke 9, S. 318
+  Only in the process of fire is activity immanent-an instant of spontaneous life, whose activity, however, hastens to its death.
+    — Encyclopedia §336, Addition (tr. Miller)
+    DE: Nur im Feuerprozeß ist die Tätigkeit immanent, - ein Augenblick eigenen Lebens, dessen Tätigkeit jedoch ist, seinem Tode zuzueilen.
+    — Enzyklopädie II: Die Naturphilosophie, §336 Zusatz, Werke 9, S. 335
+  The substances in conflict with each other in the process of fire come together only externally; this is conditioned through the finitude of the chemical process.
+    — Encyclopedia §331, Addition (tr. Miller)
+    DE: Die im Feuerprozeß in Konflikt Stehenden kommen äußerlich zusammen, wie dies die Endlichkeit des chemischen Prozesses bedingt.
+    — Enzyklopädie II: Die Naturphilosophie, §331 Zusatz, Werke 9, S. 320
+  The life-process is also a fire-process for it consists in the consumption of particularized existences; but it perpetually reproduces its material. What is consumed by fire is, in the first place, the concrete, secondly its opposed sides.
+    — Encyclopedia §283, Addition (tr. Miller)
+    DE: Der Prozeß des Lebens ist auch Feuerprozeß, denn er besteht darin, die Besonderheiten zu verzehren; er bringt aber sein Material ewig wieder hervor. Was vom Feuer verzehrt wird, ist einmal das Konkrete, dann das Entgegengesetzte.
+    — Enzyklopädie II: Die Naturphilosophie, §283 Zusatz, Werke 9, S. 140

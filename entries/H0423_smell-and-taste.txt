@@ -1,0 +1,45 @@
+# 423 Smell and Taste
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul › c. Sensation › i. The Senses
+G: Geruch und Geschmack
+Gloss: The senses that perceive through chemical contact and dissolution.
+HGloss: The senses of real difference, smell and taste, which perceive the body's dissolving into air and water.
+
+N:
+  smell and taste; the chemical senses, nose and palate
+
+Adj:
+  chemical
+
+Adv:
+  by nose and tongue
+
+F:
+  Sanskrit: gandha and rasa
+
+# ---- Hegel ----
+Def: Smell and taste are the senses of real difference, the second class. They enter into relation with real corporeality, not yet as it persists on its own and resists, but only as it is dissolving and entering into process, the process by which bodies consume themselves by their own nature. They differ in that smell receives a body in the abstract, simple and indeterminate process of dissipation or evaporation, whereas taste is related to its real, concrete process and the chemical qualities that emerge in it.
+Texts:
+  The Philosophy of Mind
+    §401
+  Aesthetics
+    Werke 14, S. 254
+  The Philosophy of Nature
+    §315
+    §358
+Citations:
+  The senses of the second class enter into relation with real corporeality. But they do not yet have to do with it in so far as it is for itself, offers resistance, but only in so far as it is in the course of dissolution, enters into its process.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Sinne der zweiten Klasse treten in Beziehung zur reellen Körperlichkeit. Sie haben es aber mit dieser noch nicht insofern zu tun, als dieselbe für sich ist, Widerstand leistet, sondern nur insofern diese sich in ihrer Auflösung befindet, in ihren Prozeß eingeht.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 105
+  Now although both smell and taste stand in relation to self-dissolving corporeality, yet these two senses are distinguished from each other by the fact that smell receives a body in the abstract, simple, indeterminate process of dissipation or evaporation; whereas taste is related to the real, concrete process of the body and to the chemical determinacies emerging in this process: the sweet, the bitter, the alkaline, the acidic, and the salty.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Obgleich nun sowohl der Geruch wie der Geschmack zu der sich auflösenden Körperlichkeit in Beziehung stehen, so unterscheiden sich diese beiden Sinne voneinander doch dadurch, daß der Geruch den Körper in dem abstrakten, einfachen, unbestimmten Prozesse der Verflüchtigung oder Verduftung empfängt, - der Geschmack hingegen auf den realen konkreten Prozeß des Körpers und auf die in diesem Prozeß hervortretenden chemischen Bestimmtheiten des Süßen, des Bitteren, des Kaligen …
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 105
+  Now the senses, because they are senses, i.e. related to the material world, to things outside one another and inherently diverse, are themselves different; touch, smell, taste, hearing, and sight.
+    — Aesthetics (tr. Knox)
+    DE: Die Sinne nun, weil sie Sinne sind, d. i. sich auf das Materielle, das Außereinander und in sich Vielfache beziehen, sind selber verschiedene: Gefühl, Geruch, Geschmack, Gehör und Gesicht.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 254
+  Whereas feeling is the sense of the indifferent existence of things, smell and taste are the practical senses, whose object is the real being of things for an other by which they are consumed.
+    — Encyclopedia §358, Addition (tr. Miller)
+    DE: Während das Gefühl der Sinn des gleichgültigen Daseins der Dinge ist, so sind Geruch und Geschmack die praktischen Sinne, deren Gegenstand das reale Sein der Dinge für Anderes ist, wodurch sie verzehrt werden.
+    — Enzyklopädie II: Die Naturphilosophie, §358 Zusatz, Werke 9, S. 467

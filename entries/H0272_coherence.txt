@@ -1,0 +1,65 @@
+# 272 Coherence
+# Nature › 2. Physics › II. Physics of Particular Individuality › β. Cohesion
+G: Kohärenz
+Gloss: The holding together of the parts of a single body against outside force.
+HGloss: The body's coherence with itself against the force of another body, by which it maintains its shape.
+
+N:
+  coherence; inner cohesion, internal unity, integrity, solidity, toughness, resistance, strength, consistency, structural integrity, firmness, tenacity, fixity
+  grip, grasp, stickiness &c H0271, sequacity†, stubbornness, glue, cement, glutinousness†, sequaciousness†, viscidity
+  inseparability, inseparableness, bur, remora
+  density, solidness, impenetrability, impermeability, incompressibility, imporosity†, cohesion &c H0270, consistence, spissitude†
+  adherence, adhesion, adhesiveness, concretion accretion, conglutination, agglutination, agglomeration, aggregation, consolidation, set, cementation, sticking, soldering, connection, dependence
+  cohesiveness, holding together
+
+V:
+  hold together, resist, withstand, stand firm
+  be proof against, stand one's ground, repugn†, reluctate†
+  be tenacious, resist fracture
+  cohere
+
+Adj:
+  coherent, cohesive &c H0270, tough, solid, sturdy, robust, resistant, strong, integral, firm
+  dense, solidified, compact, close, serried, thickset, substantial, massive, lumpish, impenetrable, impermeable, nonporous, imporous†, incompressible, concrete, knotted, knotty, gnarled, crystalline, crystallizable, thick, grumous†, stuffy
+  tenacious, resisting, sequacious, stringy, gristly cartilaginous, leathery, coriaceous, tough as whitleather†, stubborn &c H0681
+  mighty, vigorous, forcible, adamantine, stout, hardy, powerful, potent, puissant†, valid
+  adhesive, adhering, cohering, sticky &c H0271
+  hard, rigid, stiff, starch, starched, stark, unbending, unlimber, unyielding, inflexible, tense, indurate, indurated, gritty, proof
+  staunch
+
+Adv:
+  firmly, solidly, in one piece
+  coherently
+
+F:
+  German: Zusammenhalt
+
+Phr:
+  a chain is no stronger than its weakest link
+  to hold fast
+  to stand firm
+
+# ---- Hegel ----
+Def: Coherence is matter's holding together with itself as its specific being-within-self, a homogeneous mass maintaining itself against another body placed in it, in a ratio of the intensity of its coherence to the other's weight. It is the identity of a body in the externality of its parts, and so a mode of resistance showing its character only through an other.
+Texts:
+  The Philosophy of Nature
+    §§295–296
+    §300
+    §315
+Citations:
+  If, therefore, a mass is pulled or pressed by a weight it reacts with a quantum of its 'in-itself'.
+    — Encyclopedia §296, Addition (tr. Miller)
+    DE: Wenn also eine Masse durch ein Gewicht gezogen oder gedrückt wird, so wirkt sie mit einem Quantum von Ansichsein entgegen.
+    — Enzyklopädie II: Die Naturphilosophie, §296 Zusatz, Werke 9, S. 165
+  For cohesion is the identity of the body in the mutual externality of its parts
+    — Encyclopedia §296, Addition (tr. Miller)
+    DE: Denn die Kohärenz ist die Identität des Körpers in seinem Außereinander …
+    — Enzyklopädie II: Die Naturphilosophie, §296 Zusatz, Werke 9, S. 166
+  The particular sound produced by matter depends on the nature of its cohesion, and these specific differences also are connected with the pitch of the sound.
+    — Encyclopedia §300, Addition (tr. Miller)
+    DE: Der besondere Ton, den die Materie hervorbringt, hängt von der Natur ihrer Kohärenz ab; und diese spezifischen Differenzen haben auch einen Zusammenhang mit der Höhe und Tiefe des Tons.
+    — Enzyklopädie II: Die Naturphilosophie, §300 Zusatz, Werke 9, S. 175
+  But the coherence of bodily parts is now determined from within outwards by a principle of form which is independent of heaviness.
+    — Encyclopedia §315, Addition (tr. Miller)
+    DE: Der Zusammenhang der Teile ist indessen jetzt durch ein von der Schwere unabhängiges Prinzip der Form von innen heraus bestimmt.
+    — Enzyklopädie II: Die Naturphilosophie, §315 Zusatz, Werke 9, S. 218

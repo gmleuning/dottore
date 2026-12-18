@@ -1,0 +1,80 @@
+# 607 The Vanity of Culture
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › ii. Self-Alienated Spirit: Culture › 1. The World of Self-Alienated Spirit › a. Culture and Its Realm of Actuality › ii. Language as the Actuality of Culture
+G: Die Eitelkeit der Bildung
+Gloss: The emptiness of a culture that has seen through everything and believes in nothing.
+HGloss: The vanity of a culture that sees through everything and knows nothing but its own cleverness.
+
+N:
+  the vanity of culture; vanity &c H0208, vainglory, hollowness, emptiness, frivolity, superficiality, affectation, pretension, conceit, show, display, vanity of vanities, vanity fair
+  conceitedness, self-conceit
+  fashion, style, ton, bon ton, society, polite society, civilization, world
+  triviality, levity
+  ostentation, pretense, pretensions, priggism, gaudery†
+  folly, trifling
+  fop, fine gentleman, swell, dandy, dandiprat, exquisite, coxcomb, beau, macaroni, blade, blood, buck, man about town, fast man, fribble, milliner, Jemmy Jessamy, carpet knight, masher, dude, attitudinarian†
+  fine lady, coquette, flirt, vamp, highflier, amorette†
+  nullity, futility, vacuity, the vanity of all things, self-dissolving wit
+  jadedness
+
+V:
+  preen, posture, show off, affect &c H0736, pretend
+  dissemble, feign, simulate
+  see through, dissolve, hollow out, mock
+
+Adj:
+  vain, vainglorious &c H0453, hollow, empty, frivolous, superficial, affected, pretentious
+  magniloquent, boastful
+  conceited, puffed up, inflated
+  full of affectation, pedantic, stilted, stagy, theatrical, big-sounding, ad captandum, canting, insincere
+  shallow, half-learned, empty-headed
+  null, futile
+
+Adv:
+  in vain, vainly, emptily
+
+F:
+  Latin: vanitas
+  Arabic: ghurūr [vanity, delusion]
+  Russian: poshlost [smug vulgarity, self-satisfied banality]
+  French: demi-monde, demi-mondaine, parvenu, arriviste, mauvais goût, nostalgie de la boue
+  German: Verfallenheit [fallenness] [Heidegger]
+
+Phr:
+  vanitas vanitatum, omnia vanitas [Lat.] [Bible]
+  Vanity Fair [Bunyan]
+  too clever by half
+  seen it all
+  how we apples swim! [Swift]
+  prouder than rustling in unpaid-for silk [Cymbeline]
+  less political chatter, closer to life, pomen'she politicheskoy treskotni, poblizhe k zhizni [Rus.] [Lenin]
+
+# ---- Hegel ----
+Def: The vanity of culture is the disrupted consciousness's awareness of itself: a derisive laughter at existence, at the confusion of the whole and at itself, and the fading sound of that confusion heard by itself. This vanity of every actuality and determinate concept is a double reflection of the real world: into this self as this self, which still takes that world as its immediate content, and into pure thought, which turns away from the world toward a heaven beyond it.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶524–526
+  The Philosophy of Right
+    §140 Zusatz
+Citations:
+  Its own disruption of consciousness, conscious of itself and giving expression to itself, is the derisive laughter about existence as much as it is about the disorientation of the whole and about itself.
+    — The Phenomenology of Spirit ¶524 (tr. Pinkard)
+    DE: Die ihrer selbst bewußte und sich aussprechende Zerrissenheit des Bewußtseins ist das Hohngelächter über das Dasein sowie über die Verwirrung des Ganzen und über sich selbst; es ist zugleich das sich noch vernehmende Verklingen dieser ganzen Verwirrung.
+    — Phänomenologie des Geistes, Werke 3, S. 389
+  Interrogating itself, this vanity of all actuality and of every determinate concept is the doubled reflection of the real world into itself, at one time in this self of consciousness as this self, and at another time in the pure universality of consciousness, or in thinking.
+    — The Phenomenology of Spirit ¶524 (tr. Pinkard)
+    DE: Diese sich selbst vernehmende Eitelkeit aller Wirklichkeit und alles bestimmten Begriffs ist die gedoppelte Reflexion der realen Welt in sich selbst; einmal in diesem Selbst des Bewußtseins, als diesem, das andere Mal in der reinen Allgemeinheit desselben oder im Denken.
+    — Phänomenologie des Geistes, Werke 3, S. 389
+  Dieser höchste Standpunkt der Subjektivität kann nur in einer Zeit hoher Bildung entstehen, wo der Ernst des Glaubens zugrunde gegangen ist und nur noch in der Eitelkeit aller Dinge sein Wesen hat.
+    — Grundlinien der Philosophie des Rechts, §140 Zusatz, Werke 7, S. 286
+    Tr: This highest standpoint of subjectivity can arise only in a time of high culture, when the seriousness of faith has perished and has its essence only in the vanity of all things.
+
+# ---- Secondary ----
+Secondary:
+  Le résultat est l’Eitelkeit, la vanité de toute chose. On le constate, et – on passe à l’ordre du jour. – Le « Neveu de Rameau » est donc une attitude nettement conformiste, malgré son aspect nihiliste et sceptique.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 131
+    Tr: The result is Eitelkeit, the vanity of all things. One notes it, and moves on to the next business. “Rameau’s Nephew” is therefore a plainly conformist attitude, despite its nihilistic and skeptical look.
+  L’homme vit dans un monde et pense dans un autre. Dans le monde de la culture il cherche à s’emparer du pouvoir ou de la richesse qui sont les objets de son désir, mais en s’en emparant il les dépasse, il sait que ce sont là des choses vaines et que leur poursuite ne saurait le satisfaire.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 404
+    Tr: Man lives in one world and thinks in another. In the world of culture he seeks to seize power or wealth, the objects of his desire, but in seizing them he goes beyond them; he knows that these are vain things and that pursuing them cannot satisfy him.
+  Most of those who charge Hegel with a priorism, or with forcing the facts into the straitjacket of his theories, are logically bound to read him the way they do, because they are themselves children of the Enlightenment, and they cannot conceive any relation between concept and fact except that of estranged "application".
+    — H. S. Harris, Hegel’s Ladder, vol. 2: The Odyssey of Spirit (1997), p. 276

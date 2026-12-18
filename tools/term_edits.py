@@ -3,8 +3,8 @@
 The edits live in tools/term_edits.tsv, one row per entry and field:
 
     nid   field   action    terms                      new        reason
-    H0099 V       drop      gybe | oogamy              (empty)    nautical / biological, no sense of difference
-    H0690 N       replace   pi ce justificative        pièce justificative   lost accent
+    H0101 V       drop      gybe | oogamy              (empty)    nautical / biological, no sense of difference
+    H0692 N       replace   pi ce justificative        pièce justificative   lost accent
 
 field is N, V, Adj, Adv (word groups), Phr (one phrase per line) or F (one language per line, 'Latin: a, b').
 A term matches an item whose core (without the dagger, bracketed tags and '&c Hnnnn') is the term exactly; every

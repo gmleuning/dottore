@@ -1,0 +1,40 @@
+# 366 Breathing
+# Nature › 3. Organics › III. Animal Nature › β. The Animal's Process of Assimilation › b. Practical Process › ii. Breathing, Cutaneous Process, and Thirst
+G: Atmen
+Gloss: The animal's process with air: drawing in and giving out breath.
+HGloss: The process with air, breathing, continuity presenting itself as interrupted, an evaporation of the blood.
+
+N:
+  breathing
+  respiration, breath, inhalation, exhalation, inspiration, expiration
+  the breathing process, interrupted continuity, evaporation of the blood
+
+V:
+  breathe, inhale, exhale, respire, pant, gasp
+  puff, wheeze, sniff, sneeze, cough
+  draw breath, take breath
+
+Adj:
+  respiratory
+
+Adv:
+  breathlessly, by breath
+
+Phr:
+  to catch one's breath
+  der Atmungsprozeß ist die als unterbrochen sich darstellende Kontinuität [Ger.] [Hegel, Encyclopedia §357 Zusatz]
+
+# ---- Hegel ----
+Def: Breathing is a spontaneously interrupted continuity: exhaling and inhaling volatilize the blood, a transition into air begun and drawn back. The blood is an absolute thirst, an unrest within and against itself that craves to be ignited; air is the fiery, negative element in which it satisfies itself and becomes for itself.
+Texts:
+  The Philosophy of Nature
+    §362
+Citations:
+  The respiratory process is a spontaneously interrupted continuity.
+    — Encyclopedia §362, Addition (tr. Miller)
+    DE: Der Atmungsprozeß ist die als unterbrochen sich darstellende Kontinuität.
+    — Enzyklopädie II: Die Naturphilosophie, §362 Zusatz, Werke 9, S. 477
+  The blood is this absolute thirst, its unrest within itself and against itself
+    — Encyclopedia §362, Addition (tr. Miller)
+    DE: Das Blut ist dieser absolute Durst, seine Unruhe in sich und gegen sich selbst …
+    — Enzyklopädie II: Die Naturphilosophie, §362 Zusatz, Werke 9, S. 477

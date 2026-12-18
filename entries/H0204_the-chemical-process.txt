@@ -1,0 +1,96 @@
+# 204 The Chemical Process
+# Logic › 3. Doctrine of the Concept (In and For Itself) › II. Objectivity › β. Chemism
+G: Der chemische Prozess
+Gloss: The process in which two attracted things combine and neutralize each other.
+HGloss: Two objects, tense against each other, combining through a middle into the neutral product.
+
+N:
+  the chemical process; reaction, chemical reaction, combination, union, neutralization, synthesis, bonding, fusion, merger, marriage, wedding; separation, decomposition, analysis; catalysis, middle term, catalyst, medium, solvent; neutral product, salt
+  coalescence
+  resolution, dissolution
+  compensation, equation
+  counteraction
+  mean &c H0056
+  chemical combination, tension and its discharge
+  uniting
+
+V:
+  react, combine, unite, bond, fuse, merge, neutralize, synthesize, catalyse, dissolve, precipitate
+  amalgamate, blend
+  liquefy, resolve
+
+Adj:
+  reactive, combinatory, synthetic, neutralizing, catalytic, solvent
+  analytical, resolvent
+  chemical, combinative
+
+Adv:
+  in combination, in solution, by reaction
+  chemically, by neutralization
+
+F:
+  Latin: menstruum, solve et coagula [dissolve and coagulate]
+  Greek: hieros gamos [sacred marriage]
+
+Phr:
+  solve et coagula [Lat.]
+  to cancel each other out
+  neutral ground
+
+# ---- Hegel ----
+Def: The chemical process starts from objects in tension with one another, their affinity, each striving to sublate its own one-sidedness and so the other's, to produce a reality adequate to the concept. They meet in a medium of communication, water among bodies, and in spirit the sign and language. Their opposed independence is sublated and tension blunted in a tranquil neutrality, where the process dies out until something external rekindles it.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Chemism › The process
+  The Philosophy of Nature
+    §313
+    §326
+    §327
+    §328
+    §329
+    §331
+    §335
+    §338
+  The Encyclopaedia Logic
+    §201
+Citations:
+  In the realm of bodies, water fulfills the function of this medium; in that of spirit, inasmuch as there is in it an analog of such a relation, the sign in general, and language more specifically, can be regarded as fulfilling it.
+    — The Science of Logic, Chemism › The process (tr. di Giovanni)
+    DE: … ihres Prozesses und seines Resultats; — im Körperlichen hat das Wasser die Funktion dieses Mediums; im Geistigen, insofern in ihm das Analogon eines solchen Verhältnisses stattfindet, ist das Zeichen überhaupt und näher die Sprache dafür anzusehen.
+    — Wissenschaft der Logik II, Werke 6, S. 431
+  Their prior self-subsistent determinateness is thus sublated in the union that conforms to the concept, which is one and the same in both; their opposition and tension are thereby blunted, with the result that in this reciprocal complementation the striving attains its tranquil neutrality.
+    — The Science of Logic, Chemism › The process (tr. di Giovanni)
+    DE: Ihre vorherige selbständige Bestimmtheit wird damit in der dem Begriffe, der in beiden ein und derselbe ist, gemäßen Vereinigung aufgehoben, ihr Gegensatz und Spannung hierdurch abgestumpft, womit das Streben in dieser gegenseitigen Ergänzung seine ruhige Neutralität erlangt.
+    — Wissenschaft der Logik II, Werke 6, S. 431
+  In the chemical process, the Notion [Concept] exhibits its moments discontinuously: the whole of the chemical process contains, on the one side, fixed determinateness in the mode of indifference, and on the other side, the urge to be internally opposed to self, an opposition in which indifference falls away.
+    — Encyclopedia §335, Addition (tr. Miller)
+    DE: Der Begriff stellt im chemischen Prozeß seine Momente nur unterbrochen dar: das Ganze des chemischen Prozesses enthält einerseits die feste Bestimmtheit, in der Weise der Indifferenz zu sein, und auf der andern Seite den Trieb, als Entgegensetzung seiner in sich zu sein, worin dann die Bestimmtheit wegfällt.
+    — Enzyklopädie II: Die Naturphilosophie, §335 Zusatz, Werke 9, S. 333–334
+  The finitude of the chemical process here, therefore, is that the two sides of Notion [Concept] and existence do not yet correspond to each other, whereas in the living creature the identity of the differences also exists.
+    — Encyclopedia §329, Addition (tr. Miller)
+    DE: Die Endlichkeit des chemischen Prozesses ist also hier, daß die beiden Seiten des Begriffs und der Existenz einander noch nicht entsprechen, während im Belebten die Identität der Unterschiede auch das Existierende ist. ö) Die Unterschiede heben sich zwar im chemischen Prozeß als einseitige auf; dieses Aufheben ist aber nur relativ, ein Verfallen in eine andere Einseitigkeit.
+    — Enzyklopädie II: Die Naturphilosophie, §329 Zusatz, Werke 9, S. 299
+  For the process requires three terms, namely, two self-subsistent extremes, and one middle term in which their determinatenesses come into contact and they are differentiated: whereas in the merely formal chemical process (see preceding §) only two terms were needed.
+    — Encyclopedia §328, Addition (tr. Miller)
+    DE: … denn es gehören drei dazu, nämlich zwei selbständige Extreme und eine Mitte, worin sich ihre Bestimmtheit berühre und sie sich differenzieren, während wir zum formalen chemischen Prozesse (s. vorh. §) nur zwei brauchten.
+    — Enzyklopädie II: Die Naturphilosophie, §328 Zusatz, Werke 9, S. 296
+  The chemical process is thus the unity of magnetism and electricity, which are the abstract, formal sides of this totality and are for that reason not the same process.
+    — Encyclopedia §326, Addition (tr. Miller)
+    DE: Der chemische Prozeß ist so die Einheit des Magnetismus und der Elektrizität, welche die abstrakten formellen Seiten dieser Totalität und darum nicht derselbe Prozeß sind.
+    — Enzyklopädie II: Die Naturphilosophie, §326 Zusatz, Werke 9, S. 289
+  Every chemical process would have to be set forth as a series of syllogisms, where what was at first an extreme, becomes a middle term, and the middle term gets posited as an extreme.
+    — Encyclopedia §331, Addition (tr. Miller)
+    DE: Jeder chemische Prozeß müßte als eine Reihe von Schlüssen dargestellt werden, wo, was erst Extrem war, Mitte wird und die Mitte als Extrem gesetzt würde.
+    — Enzyklopädie II: Die Naturphilosophie, §331 Zusatz, Werke 9, S. 320
+  The chemical process is thus an analogue of Life; the inner restlessness (Regsamkeit) of Life, there before our eyes, may astonish us.
+    — Encyclopedia §327, Addition (tr. Miller)
+    DE: Der chemische Prozeß ist so ein Analogon des Lebens; die innere Regsamkeit des Lebens, die man da vor sich sieht, kann in Erstaunen setzen.
+    — Enzyklopädie II: Die Naturphilosophie, §327 Zusatz, Werke 9, S. 292
+  The chemical process is the formative process of really individualized matter.
+    — Encyclopedia §313, Addition (tr. Miller)
+    DE: Der chemische Prozeß ist der Gestaltungsprozeß der real individualisierten Materie.
+    — Enzyklopädie II: Die Naturphilosophie, §313 Zusatz, Werke 9, S. 214
+  The chemical process is therefore a syllogism; and not merely the beginning of the process but its entire course is syllogistic.
+    — Encyclopedia §328, Addition (tr. Miller)
+    DE: Der chemische Prozeß ist also ein Schluß, und zwar nicht nur der Anfang, sondern ebenso auch der Verlauf desselben …
+    — Enzyklopädie II: Die Naturphilosophie, §328 Zusatz, Werke 9, S. 296

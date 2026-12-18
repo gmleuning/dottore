@@ -1,0 +1,136 @@
+# 227 Nature
+# (top of the system)
+G: Natur
+Gloss: The world of space, time and matter, understood as thought in the form of outwardness, where everything lies outside everything else.
+HGloss: The idea in the form of otherness: externality is the determination in which nature is nature, a system of stages in which the concept is hidden and seeks itself.
+
+N:
+  nature; the natural world, the physical world, the material world, creation, the cosmos, the universe, the world, the earth, Mother Nature, Dame Nature; externality, self-externality, otherness of the idea; the order of nature, course of nature, natural order; philosophy of nature, physiology [archaic sense], natural philosophy
+  world, universe, cosmos, kosmos†, macrocosm, megacosm†
+  the idea in its otherness
+  natura naturans
+
+V:
+  be natural, grow, come naturally; naturalize; externalize; go forth, alienate itself
+  lie outside, exist naturally
+
+Adj:
+  natural, physical, material, cosmic, mundane, earthly, worldly, elemental, organic; external, outward, sensuous; native, inborn, innate
+  terrestrial, sublunary
+  bodily, corporeal
+  exterior
+
+Adv:
+  naturally, by nature, according to nature, in the course of nature, physically
+  in nature, outwardly
+
+F:
+  German: Außersichsein, Anderssein, Naturphilosophie, Aufgang
+  Latin: natura, natura naturata, in rerum natura
+  Greek: physis
+  Sanskrit: prakṛti [nature, matter], svabhāva
+  Chinese: ziran [nature, self-so], tiandi [heaven and earth]
+  Russian: priroda
+  Spanish: naturaleza
+
+Phr:
+  natura non facit saltus [Lat.]
+  naturam expellas furca, tamen usque recurret [Lat.] [Horace]
+  nature loves to hide, physis kryptesthai philei [Gr.] [Heraclitus]
+  the idea in the form of otherness [Hegel]
+  a system of stages, not engendered naturally one out of the other [Hegel]
+  in the nature of things
+  Herrn Krugs Schreibfeder [Ger.] [Hegel, Krug review]
+
+# ---- Hegel ----
+Def: Nature is the idea in the form of otherness. Since the idea is thus the negative of itself, externality is not merely nature's relation to the idea but the determination in which nature exists as nature, showing necessity and contingency rather than freedom. It is to be regarded as a system of stages, one arising necessarily from another, generated not naturally but in the inner idea that grounds it. Its contingency is the impotence of nature, which keeps the determinations of the concept only abstractly and leaves the working out of the particular to external determination; this impotence sets limits to philosophy, and it is unreasonable to ask the concept to deduce such contingencies.
+Texts:
+  The Philosophy of Nature
+    §§245–376
+    §248
+    §312
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 110
+    Werke 16, S. 270
+    Werke 17, S. 398
+  The Phenomenology of Spirit
+    ¶56
+  The Philosophy of Mind
+    §381
+  The Encyclopaedia Logic
+    §18
+    §239 Zusatz
+  Early Writings
+    Werke 1, S. 420
+  Jena Writings
+    Werke 2, S. 194
+Citations:
+  Nature has presented itself as the Idea in the form of otherness.
+    — Encyclopedia §247 (tr. Miller)
+    DE: Die Natur hat sich als die Idee in der Form des Andersseins ergeben.
+    — Enzyklopädie II: Die Naturphilosophie, §247, Werke 9, S. 24
+  Nature is to be regarded as a system of stages, one arising necessarily from the other and being the proximate truth of the stage from which it results: but it is not generated naturally out of the other but only in the inner Idea which constitutes the ground of Nature.
+    — Encyclopedia §249 (tr. Miller)
+    DE: Die Natur ist als ein System von Stufen zu betrachten, deren eine aus der andern notwendig hervorgeht und die nächste Wahrheit derjenigen ist, aus welcher sie resultiert, aber nicht so, daß die eine aus der andern natürlich erzeugt würde, sondern in der inneren, den Grund der Natur ausmachenden Idee.
+    — Enzyklopädie II: Die Naturphilosophie, §249, Werke 9, S. 31
+  Wenn im Gange des Erkennens von der Natur zum Geiste fortgegangen, die Natur als Moment nur des Geistes bestimmt wird, entsteht nicht eine wahrhafte Mehrheit, ein substantielles Zwei, deren eines die Natur, das andere der Geist wäre, sondern die Idee, welche die Substanz der Natur ist, zum Geiste vertieft, behält in dieser unendlichen Intensität der Idealität jenen Inhalt in sich und ist reicher um die Bestimmung dieser Idealität selbst, die an und für sich, der Geist ist.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 398
+    Tr: When, in the course of cognition, we advance from nature to spirit and nature is determined only as a moment of spirit, there arises no true plurality, no substantial two, one of which would be nature and the other spirit; rather the idea, which is the substance of nature, deepened into spirit, keeps that content within itself in this infinite intensity of ideality and is richer by the determination of this ideality itself, which, in and for itself, is spirit.
+  Das Wesen der Natur als System der Gesetze derselben ist aber nichts anderes als das Allgemeine; die Natur nach ihrer Allgemeinheit, das System der sich entwickelnden Lebendigkeit und diese Entwicklung in ihrer wahrhaften Form, nicht die Natur in ihrer Einzelheit, in der sie für die sinnliche Wahrnehmung ist oder für die Anschauung.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 270
+    Tr: But the essence of nature as the system of its laws is nothing other than the universal: nature in its universality, the system of developing vitality and this development in its true form, not nature in its singularity, in which it is for sense perception or for intuition.
+  But in nature the Idea appears in the element of asunderness, is external not only to mind but also to itself, precisely because it is external to the inwardness that is in and for itself and which constitutes the essence of mind.
+    — Encyclopedia §381, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Aber in der Natur erscheint die Idee im Elemente des Außereinander, ist nicht nur dem Geiste äußerlich, sondern - weil diesem, weil der das Wesen des Geistes ausmachenden an und für sich seienden Innerlichkeit - eben deshalb auch sich selber äußerlich.
+    — Enzyklopädie III: Die Philosophie des Geistes, §381 Zusatz, Werke 10, S. 18
+  For, in fact, nature is posited by spirit, and it is spirit itself that makes nature into its presupposition.
+    — Encyclopedia §239, Addition (tr. Geraets, Suchting and Harris)
+    DE: In der Tat aber ist die Natur das durch den Geist Gesetzte, und der Geist selbst ist es, der sich die Natur zu seiner Voraussetzung macht.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §239 Zusatz, Werke 8, S. 391
+  Thus Nature has also been spoken of as the self-degradation of the Idea, in that the Idea, in this form of externality, is in a disparity with its own self.
+    — Encyclopedia §248 (tr. Miller)
+    DE: So ist die Natur auch als der Abfall der Idee von sich selbst ausgesprochen worden, indem die Idee als diese Gestalt der Äußerlichkeit in der Unangemessenheit ihrer selbst mit sich ist.
+    — Enzyklopädie II: Die Naturphilosophie, §248, Werke 9, S. 28
+  Nature is the idea implicitly and only implicitly, and the mode of its existence is to be outside itself in complete externality.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Die Natur ist die Idee an sich und nur an sich, und die Weise ihres Daseins ist, außer sich zu sein in vollkommener Äußerlichkeit.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 110 (Parallelstelle)
+  Nature is rather the Idea in the element of asunderness, so that like the Understanding it, too, holds fast to the moments of the Notion [Concept] in their dispersion, and represents them thus in reality; but in higher things the differentiated forms of the Notion are unified to the extreme of concretion (see Remark to following §).
+    — Encyclopedia §312 (tr. Miller)
+    DE: Die Natur ist vielmehr die Idee im Elemente des Außereinander, so daß sie ebenso wie der Verstand die Begriffsmomente zerstreut festhält und in Realität darstellt, aber in den höheren Dingen die unterschiedenen Begriffsformen zur höchsten Konkretion in einem vereint (s. Anm. folg. §).
+    — Enzyklopädie II: Die Naturphilosophie, §312, Werke 9, S. 203
+  die Natur nicht selbst Leben, sondern ein von der Reflexion obzwar aufs würdigste behandeltes fixiertes Leben ist
+    — Frühe Schriften, Werke 1, S. 420
+    Tr: nature is not itself life but a life fixed by reflection, even if treated by it in the worthiest way
+  Herr Krug kann sich nicht enthalten, die Sache wie der gemeinste Plebs zu verstehen und zu fordern, es solle jeder Hund und Katze, ja sogar Herrn Krugs Schreibfeder deduziert werden
+    — Jenaer Schriften, Werke 2, S. 194
+    Tr: Herr Krug cannot refrain from understanding the matter like the commonest rabble and demanding that every dog and cat, indeed even Herr Krug's pen, be deduced.
+
+# ---- Secondary ----
+Secondary:
+  Hegel’s philosophy of nature is unquestionably much less interesting and important than either the Logic or his philosophy of spirit, and few interpreters have had much to say in its favor.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 244
+  Der Mensch, der die Natur negiert, indem er in sie gleichsam als ihr Gegenbild die Anomalie eines »reinen Selbst« einführt – ist einerseits im Schoß dieser Natur gegenwärtig wie eine Nacht im Licht, wie eine Innerlichkeit in der Äußerlichkeit an sich seiender Dinge – wie eine Phantasmagorie, in der sich alles nur zusammenfügt, um sich wieder aufzulösen, alles nur auftaucht, um zu verschwinden, in der es nichts gibt, was nicht pausenlos der Nichtung der Zeit anheimfällt und darin die Schönheit des Traumes gewinnt.
+    — Georges Bataille, „Hegel, der Tod und das Opfer“ (1955), in Hegel, der Mensch und die Geschichte, tr. Rita Bischof (2018)
+    Tr: Man, who negates nature by introducing into it, as its counter-image as it were, the anomaly of a “pure self”, is on the one hand present in the lap of this nature like a night in the light, like an interiority in the exteriority of things that are in themselves, like a phantasmagoria in which everything comes together only to dissolve again, everything appears only to vanish, in which there is nothing that does not fall ceaselessly to the nihilation of time and so gain the beauty of a dream.
+  Natur ist eine gesellschaftliche Kategorie. D. h. was auf einer bestimmten Stufe der gesellschaftlichen Entwicklung als Natur gilt, wie die Beziehung dieser Natur zum Menschen beschaffen ist und in welcher Form seine Auseinandersetzung mit ihr stattfindet, also was die Natur der Form und dem Inhalt, dem Umfang und der Gegenständlichkeit nach zu bedeuten hat, ist stets gesellschaftlich bedingt.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Der Funktionswechsel des historischen Materialismus“
+    Tr: Nature is a social category. That is, what counts as nature at a given stage of social development, how this nature's relation to man is constituted and in what form his engagement with it takes place, and so what nature is to mean in form and content, in scope and objectivity, is always socially conditioned.
+  Die Natur als Natur, d. h. insofern sie sich sinnlich noch unterscheidet von jenem geheimen, in ihr verborgnen Sinn, die Natur getrennt, unterschieden von diesen Abstraktionen ist Nichts, ein sich als Nichts bewährendes Nichts, ist Sinnlos oder hat nur den Sinn einer Aüsserlichkeit, die aufgehoben werden muß.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 417
+    Tr: Nature as nature, that is, insofar as it is still sensibly distinguished from that secret sense hidden within it, nature separated and distinguished from these abstractions, is nothing, a nothing that proves itself to be nothing; it is senseless, or has only the sense of an externality that must be sublated.
+  L’Absolu se présuppose dans le Logos, s’oppose à soi-même dans la Nature, se pose concrètement dans l’esprit qui est l’identité des opposés et cet esprit lui-même devient Logos, se comprend soi-même comme se présupposant.
+    — Jean Hyppolite, Logique et existence (1953), p. 131
+    Tr: The Absolute presupposes itself in the Logos, opposes itself to itself in Nature, posits itself concretely in spirit, which is the identity of the opposites, and this spirit itself becomes Logos and comprehends itself as presupposing itself.
+  Mit viel größerem Rechte konnte Hobbes sein bellum omnium contra omnes aus der Natur beweisen, & Hegel, auf dessen Konstruktion unser wahrer Sozialist fußt, in der Natur den Zwiespalt, die liederliche Periode der absoluten Idee, erblicken & das Thier sogar die konkrete Angst Gottes nennen.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 533
+    Tr: With far more right Hobbes could prove his bellum omnium contra omnes from nature, and Hegel, on whose construction our true socialist rests, could see in nature discord, the dissolute period of the absolute Idea, and even call the animal the concrete anguish of God.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Natur muß sich daher selbst aufheben für den abstrakten Denker, weil sie schon von ihm als ein der Potenz nach aufgehobnes Wesen gesezt ist.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 418
+    Tr: For the abstract thinker, nature must therefore sublate itself, because he has already posited it as an essence sublated in potentiality.
+  Zuerst existirt der Begriff der Materie, das Abstraktum, die Vorstellung, & diese verwirklicht sich in der wirklichen Natur. Wörtlich die Hegelsche Theorie von der Präexistenz der schöpferischen Kategorieen.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 154
+    Tr: First the concept of matter exists, the abstraction, the representation, and this actualizes itself in real nature. Word for word the Hegelian theory of the pre-existence of the creative categories.

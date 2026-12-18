@@ -1,0 +1,85 @@
+# 281 Magnetism
+# Nature › 2. Physics › III. Physics of Total Individuality › α. Shape
+G: Magnetismus
+Gloss: Shape as a line of tension between two opposite poles joined at a neutral middle; polarity.
+HGloss: Shape as the linear tension of opposed poles united in a neutral middle, the concept as the north and south of a magnet.
+
+N:
+  magnetism; magnet, lodestone, loadstone, magnetic needle, compass, polarity, poles, north pole, south pole, magnetic field, lines of force, attraction and repulsion; neutral point, point of indifference; animal magnetism &c H0435
+  lodestar, loadstar, permanent magnet, siderite, magnetite, electromagnet, magnetic coil, voice coil, magnetic dipole, motor coil, rotor, stator
+  magnetic pole, magnetic monopole
+  contraposition, opposition, inversion &c H0230, opposite side, reverse, inverse, counterpart, antipodes, opposite poles
+  electrical attraction, electricity, static electricity, static, static cling, magnetic attraction, gravity, attraction of gravitation
+  attraction, attractiveness, attractivity†, drawing to, pulling towards, adduction
+  electrical charge, positive charge, negative charge
+  magnetic repulsion, magnetic levitation, antigravity
+  magnetic force
+  magnetic polarity, north and south pole
+
+V:
+  magnetize, attract, repel, polarize, draw, orient, point north
+  draw towards, pull towards, drag towards, adduce
+  push from, drive apart, drive from &c H0244, chase, dispel, retrude†, abduce, abduct, send away, repulse
+
+Adj:
+  magnetic, polar, bipolar, attractive, magnetized, ferromagnetic
+  attracting, attrahent†, adducent†, adductive†
+
+Adv:
+  magnetically, toward the pole, north and south
+  pole to pole
+
+F:
+  Sanskrit: ayaskānta [magnet, lit. lover of iron]
+  Chinese: cishi [loving stone, magnet]
+
+Phr:
+  like poles repel, unlike poles attract
+  true as the needle to the pole
+  ubi mel ibi apes [Lat.] [Plautus]
+
+# ---- Hegel ----
+Def: Magnetism is the principle of formation in its developed but still abstract determinateness: the point becomes a line whose form posits itself as opposed extremes, which exist only in the relation that is their middle term and point of indifference. The poles have an ideal, not mechanical, reality and are inseparable, so that the magnet naively exhibits the concept as syllogism.
+Texts:
+  The Philosophy of Nature
+    §295
+    §§312–314
+    §315
+    §322
+Citations:
+  The point first becomes the line where the form posits itself as opposed extremes which, as moments, lack an existence of their own, but are held only in their relation which appears as their middle term and as the point of indifference in their opposition.
+    — Encyclopedia §312 (tr. Miller)
+    DE: Der Punkt geht zunächst in die Linie über, und die Form setzt sich an derselben in Extreme entgegen, welche als Momente kein eigenes Bestehen haben und nur durch ihre Beziehung, welche erscheinend ihre Mitte und der Indifferenzpunkt des Gegensatzes ist, gehalten sind.
+    — Enzyklopädie II: Die Naturphilosophie, §312, Werke 9, S. 202
+  The poles are the sensibly existent ends of a real line (of a bar or also in a body extending further in every dimension); but as poles, they have no sensible, mechanical reality but an ideal one, and are absolutely inseparable.
+    — Encyclopedia §312, Remark (tr. Miller)
+    DE: Die Pole sind die sinnlich existierenden Enden einer realen Linie (eines Stabes, oder auch in einem nach allen Dimensionen weiter ausgedehnten Körper); als Pole haben sie aber nicht die sinnliche, mechanische Realität, sondern eine ideelle; sie sind schlechthin untrennbar.
+    — Enzyklopädie II: Die Naturphilosophie, §312 Anmerkung, Werke 9, S. 203
+  Magnetism, namely, is totality within itself, even though still an abstract one; for it is linear, admittedly, but extremes and unity are already developed as differences.
+    — Encyclopedia §295, Addition (tr. Miller)
+    DE: Der Magnetismus ist nämlich Totalität in sich, wenngleich noch abstrakte; denn er ist zwar linear, aber Extreme und Einheit entwickeln sich doch schon als Unterschiede.
+    — Enzyklopädie II: Die Naturphilosophie, §295 Zusatz, Werke 9, S. 164
+  Thus magnetism is, on its own account, a highly astonishing phenomenon; but a little thought about it makes it even more wonderful, and it was therefore placed in the forefront of the Philosophy of Nature as a basic principle.
+    — Encyclopedia §312, Addition (tr. Miller)
+    DE: Die Erscheinung des Magnetismus ist so für sich höchst frappant; aber noch wunderbarer wird sie, wenn man nun mit einigem Gedanken diese Erscheinung auffassen will. Der Magnetismus wurde so in der Naturphilosophie als ein Hauptanfang an die Spitze: gestellt.
+    — Enzyklopädie II: Die Naturphilosophie, §312 Zusatz, Werke 9, S. 205
+  Magnetism as such is not present in salts and minerals, since they are neutral substances in which difference is paralysed.
+    — Encyclopedia §312, Addition (tr. Miller)
+    DE: An Salzen und Erden kommt der Magnetismus als solcher nicht zum Vorschein, weil sie Neutrale sind, wo die Differenz paralysiert ist.
+    — Enzyklopädie II: Die Naturphilosophie, §312 Zusatz, Werke 9, S. 207
+  Magnetism, on the contrary, is this wholly universal feature of the earth, which at all points is magnetism in its entirety.-Two secondary aspects of magnetism fall to be mentioned here.
+    — Encyclopedia §312, Addition (tr. Miller)
+    DE: Sondern der Magnetismus ist dies ganz Allgemeine der Erde, die allenthalben der ganze Magnetismus ist. - Hieran schließen sich zwei Nebenpunkte.
+    — Enzyklopädie II: Die Naturphilosophie, §312 Zusatz, Werke 9, S. 207
+  Magnetism, therefore, is in the first place only this bare subject-status of matter, the formal existence of differences in the unity of the subject-cohesion as the activity of bringing distinct material points under the form of unity.
+    — Encyclopedia §312, Addition (tr. Miller)
+    DE: Der Magnetismus ist also nur erst dies Subjektsein der Materie, das formale Dasein der Unterschiede in der Einheit des Subjekts, - die Kohäsion als die Tätigkeit, unterschiedene materielle Punkte unter die Form der Einheit zu bringen.
+    — Enzyklopädie II: Die Naturphilosophie, §312 Zusatz, Werke 9, S. 204
+  Magnetism is this diremption, but this is not as yet plain in it.
+    — Encyclopedia §314, Addition (tr. Miller)
+    DE: Der Magnetismus ist diese Diremtion, aber man sieht es ihm noch nicht an.
+    — Enzyklopädie II: Die Naturphilosophie, §314 Zusatz, Werke 9, S. 216
+  Magnetism, however, differs from gravity in this, that it forces bodies into a quite different direction from the vertical one of gravity; its effect is to determine iron filings not to fall, nor to remain lying on the spot where they would have fallen, under the influence of gravity alone.
+    — Encyclopedia §313, Addition (tr. Miller)
+    DE: Der Magnetismus ist jedoch von der Schwere verschieden, indem er das Körperliche einer ganz anderen Richtung als der vertikalen der Schwere unterwirft; seine Wirksamkeit ist eben eine solche Determination, daß Eisenfeilstaub nicht an den Ort hinfällt oder da liegenbleibt, wo er der bloßen Schwere nach hinfallen würde.
+    — Enzyklopädie II: Die Naturphilosophie, §313 Zusatz, Werke 9, S. 212

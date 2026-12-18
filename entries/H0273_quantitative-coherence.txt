@@ -1,0 +1,44 @@
+# 273 Quantitative Coherence
+# Nature › 2. Physics › II. Physics of Particular Individuality › β. Cohesion › b. Coherence
+G: Quantitative Kohärenz
+Gloss: Cohesion measured as resistance to force, as in tensile, breaking or crushing strength.
+HGloss: Coherence as resistance in a determinate direction, as tensile, breaking or crushing strength.
+
+N:
+  quantitative coherence; strength of materials, tensile strength, compressive strength, shear strength, breaking strength, breaking point, load, stress, strain, tolerance, yield point, fracture, rupture
+  tug, pull
+  crushing strength, tenacity, resistance, degree of cohesion
+
+V:
+  withstand, bear, support, carry, break, snap, fracture, rupture, crack, buckle, give
+  give way
+  sustain
+  resist, hold
+
+Adj:
+  strong, load-bearing, tensile, compressive, breakable, fragile, frangible
+  brittle
+  tenacious, resistant
+
+Adv:
+  under stress, under load, to the breaking point
+  in degree, measurably
+
+Phr:
+  the breaking point
+  to bear the strain
+
+# ---- Hegel ----
+Def: Quantitative coherence is ordinary cohesion, the first and merely quantitative coherence of matter with itself: the strength with which it holds together in resistance to weight. The amount of weight decides whether a mass retains its coherence or gives it up, so that glass or wood bears a certain load before breaking; this order does not follow that of specific gravity.
+Texts:
+  The Philosophy of Nature
+    §296
+Citations:
+  The coherence of matter with its own self is, in the first place, merely quantitative—ordinary cohesion, the strength of matter's holding-together in resistance to the influence of weight
+    — Encyclopedia §296 (tr. Miller)
+    DE: … daher die Adhäsion mit anderem, ß) Die Kohärenz der Materie mit sieb selbst ist zunächst die bloß quantitative, - die gemeine Kohäsion, die Stärke des Zusammenhalts gegen Gewicht, - ferner aber die qualitative …
+    — Enzyklopädie II: Die Naturphilosophie, §296, Werke 9, S. 164
+  The amount of the weight determines whether the mass retains its coherence or gives it up
+    — Encyclopedia §296, Addition (tr. Miller)
+    DE: Die Größe des Gewichts entscheidet, ob die Masse ihre Kohärenz behält oder sie aufgibt …
+    — Enzyklopädie II: Die Naturphilosophie, §296 Zusatz, Werke 9, S. 165

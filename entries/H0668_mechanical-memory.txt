@@ -1,0 +1,81 @@
+# 668 Mechanical Memory
+# Spirit › 1. Subjective Spirit › III. Mind (Psychology) › α. Theoretical Mind › b. Representation › iii. Memory
+G: Mechanisches Gedächtnis
+Gloss: Memory that holds a series of words without regard to their meaning; learning by rote.
+HGloss: Memory that holds words in a series without their meaning, the mind making itself into a being, the passage to thought.
+
+N:
+  mechanical memory; rote memory, by-heart learning, rote, recitation, repetition &c H0057, parrotry, automatism, memorization, learning by rote, mechanical recall
+  iteration, reiteration, harping, recurrence, battology, tautology, monotony
+  echo, mocking bird, copyist
+  imitation, copying
+  rote learning, learning by heart, parroting, mechanical repetition
+  mnemonics
+
+V:
+  memorize, recite, repeat &c H0057, parrot, drill, rattle off
+  get at one's fingers' ends, know one's lesson, say one's lesson, repeat by heart, repeat by rote
+  iterate, reiterate, reecho, drum, harp upon, battologize†, hammer, redouble
+  recapitulate, rehearse, conjugate in all its moods tenses and inflexions†
+  get into the knack of, learn &c H0754
+  imitate, copy, reproduce
+  learn by rote, con
+
+Adj:
+  mechanical, rote, automatic, by-heart, parrot-like, routine
+  involuntary, instinctive, unconscious, unthinking
+
+Adv:
+  by rote, by heart, mechanically, parrot-fashion
+  without book, memoriter†
+  verbatim
+
+Inst:
+  data, website, internet, computer, software, laptop, iPad
+  malware, metadata, spreadsheet, ethernet, workstation, mainframe, cyberspace, bbs, autocorrect, keypad, supercomputer, spyware, ransomware, assembler, parser, trojan
+  computer network, memory board, computer memory, software system, software program, computer software, computer storage, electronic computer, software package, information processing system, computing machine, computing device, data processor, peripheral device, computer peripheral, internet site, local area network, home computer, computer program, wide area network, digital computer, bus network, read-only memory, local memory, operating system, web site, real storage, read-only storage, fixed storage, computer programme, raw data, output device, input device, data input device, virtual storage, virtual memory, database management system, accounting data, alpha software, beta software, quantum computer, tablet computer, compatible software, software documentation, computer-aided design, shrink-wrapped software, analog computer, volatile storage, non-volatile storage, supervisory software, analogue computer, authoring language, job control, system program, service program, source program, systems program, personal information manager, personal computer, executive program
+  app, apps, application, browser, database, hardware, desktop, tablet, smartphone, keyboard, touchscreen, interface, processor, chip, pixel, backup, patch, setup, template, tutorial, beta, demo, cloud, server, wifi, broadband, bandwidth, algorithm, artificial intelligence, AI, chatbot, bot, coding, programming, programmer, coder, developer, hacker, geek, techie, cybersecurity, password, login, username, spam, virus, firewall, bug, cursor, icon, folder, file, screenshot, emoji
+  logometer†, suan-pan†, abacist†
+  download, upload, delete, sync, reboot, restart, install, uninstall, update, upgrade, log in, log on, log off, click, scroll, swipe, tap, copy and paste, google, hack, code, program, crash, freeze, glitch, back up, zoom
+  online, offline, digital, virtual, wireless, electronic, computerized, automated, high-tech, techy, user-friendly, glitchy
+
+F:
+  Arabic: ḥāfiẓ [one who has memorized the Qur'an]
+  Latin: ipsissima verba [the very words]
+
+Phr:
+  the transition from memory to thought
+  parrot fashion
+  like master like man
+  like - but oh! how different! [Wordsworth]
+  genius borrows nobly [Emerson]
+  pursuing echoes calling 'mong the rocks [A. Coles]
+  quotation confesses inferiority [Emerson]
+  Imitation is the sincerest form of flattery
+  ecce iterum Crispinus [Lat.]
+  toujours perdrix [Fr.]
+  cut and come again [Crabbe]
+  tomorrow and tomorrow and tomorrow [Macbeth]
+  cantilenam eandem canis [Lat.] [Terence]
+  nullum est jam dictum quod non dictum sit prius [Lat.] [Terence]
+
+# ---- Hegel ----
+Def: Mechanical memory is intelligence positing itself as the universal space of names as senseless words, the abstract subjectivity that holds them in series and stable order. We know a composition by heart only when we attach no sense to the words. In this self-externalization mind makes itself a mechanism, yet thereby the difference between meaning and name is sublated, and memory passes into the activity of thought.
+Texts:
+  The Philosophy of Mind
+    §§463–464
+  The Science of Logic
+    Werke 6, S. 410
+Citations:
+  We obviously do not really know a composition by heart, until we attach no sense to the words
+    — Encyclopedia §463, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Man weiß bekanntlich einen Aufsatz erst dann recht auswendig, wenn man keinen Sinn bei den Worten hat …
+    — Enzyklopädie III: Die Philosophie des Geistes, §463 Anmerkung, Werke 10, S. 281
+  Memory is in this way the transition into the activity of the thought
+    — Encyclopedia §464 (tr. Wallace and Miller, rev. Inwood)
+    DE: Das Gedächtnis ist auf diese Weise der Übergang in die Tätigkeit des Gedankens …
+    — Enzyklopädie III: Die Philosophie des Geistes, §464, Werke 10, S. 282
+  A mechanical mode of representation, a mechanical memory, a habit, a mechanical mode of acting, mean that the pervasive presence that is proper to spirit is lacking in what spirit grasps or does.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Eine mechanische Vorstellungsweise, ein mechanisches Gedächtnis, die Gewohnheit, eine mechanische Handlungsweise bedeuten, daß die eigentümliche Durchdringung und Gegenwart des Geistes bei demjenigen fehlt, was er auffaßt oder tut.
+    — Wissenschaft der Logik II, Werke 6, S. 410

@@ -1,0 +1,64 @@
+# 163 Negative Judgment
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment › a. Judgment of Existence (Qualitative Judgment)
+G: Negatives Urteil
+Gloss: A judgment that denies a quality of a thing, as "the rose is not red."
+HGloss: The singular is not this abstract universal but a particular: the rose is not blue, but of some other colour.
+
+N:
+  negative judgment; negation, denial, negative statement, contradiction, gainsaying, disavowal, disclaimer, refusal, no, nay, declinature†
+  abnegation, abjuration, contravention, recusation [Law], protest, recusancy &c H0669, flat contradiction, emphatic contradiction, emphatic denial
+  negative proposition
+
+V:
+  deny, negate, gainsay, contradict, refute, rebut &c H0672, disavow, disclaim, repudiate &c H0681, reject, say no &c H0664, demur
+  contravene, controvert, give denial to, shake the head
+  disown, disaffirm, recant &c H0681, revoke &c H0801
+  dissent, disagree, refuse assent
+  confute†, disprove
+  refuse &c H0691
+
+Adj:
+  negative, negatory, denying, contradictory, apophatic, privative
+  denied, recusant &c H0669, at issue upon
+
+Adv:
+  negatively, no, nay†, not, not at all, by no means, nowise†
+  non
+  nah, nope, no way, not really, never
+
+F:
+  Latin: iudicium negativum, dementi
+  Greek: apophasis
+  Sanskrit: niṣedha [negation, prohibition]
+  German: Verneinung [negation that admits the repressed] [Freud]
+  French: dénégation [disavowal]
+
+Phr:
+  the rose is not red
+  omnis determinatio est negatio [Lat.]
+  to say no to
+  a white horse is not a horse, bai ma fei ma [Chin.] [Gongsun Long]
+
+# ---- Hegel ----
+Def: The negative judgement is the truth of the positive. Since in the positive judgement the content contradicts itself, it has to be said that the singular is not universal. The negation does not remove all relation of predicate to subject: it denies the abstract determinateness and keeps a universal sphere, so that to say the rose is not red still implies that it has a colour. The singular is thus determined as particular, and the judgement moves on to the infinite judgement.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of existence › The negative judgment
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 144–145
+Citations:
+  It is because of this purely logical content that the positive judgment is not true but has its truth in the negative judgment.
+    — The Science of Logic, The judgment of existence › The negative judgment (tr. di Giovanni)
+    DE: - Um dieses rein logischen Inhalts willen ist das positive Urteil nicht wahr, sondern hat seine Wahrheit im negativen Urteil.
+    — Wissenschaft der Logik II, Werke 6, S. 317
+  The positive judgment first attains its truth in the negative judgment
+    — The Science of Logic, The judgment of existence › The negative judgment (tr. di Giovanni)
+    DE: Das positive Urteil hat seine Wahrheit zunächst in dem negativen …
+    — Wissenschaft der Logik II, Werke 6, S. 318
+  Durch diese Negation der Bestimmtheit wird die ganze Sphäre des Prädikats und die positive Beziehung, welche im vorhergehenden negativen Urteil noch statthatte, aufgehoben; unendliches Urteil.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 144–145
+    Tr: Through this negation of the determinacy, the whole sphere of the predicate, and the positive relation that still held in the preceding negative judgment, is sublated: the infinite judgment.
+  The negative judgment is again, in and for itself, already the second negation or the negation of negation, and this, what it is in and for itself, is to be posited.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Vielmehr ist schon das negative Urteil an und für sich die zweite oder Negation der Negation, und dies, was es an und für sich ist, ist zu setzen.
+    — Wissenschaft der Logik II, Werke 6, S. 323

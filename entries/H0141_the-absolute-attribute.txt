@@ -1,0 +1,55 @@
+# 141 The Absolute Attribute
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality › α. The Absolute
+G: Das absolute Attribut
+Gloss: A single basic aspect under which the all-inclusive whole is understood, such as thought or physical extension.
+HGloss: The absolute as it is for reflection, the whole absolute under one determination, as Spinoza's thought and extension.
+
+N:
+  the absolute attribute; attribute, essential aspect, fundamental aspect, perspective on the whole; thought and extension; dual-aspect theory, double-aspect monism, parallelism; face of God, aspect of the One
+  the absolute in a determination, relative absolute
+
+V:
+  attribute, ascribe, predicate; aspect, view under
+  determine, express
+
+Adj:
+  attributive, aspectual, dual-aspect, parallel, fundamental, essential
+  determinate
+
+Adv:
+  under the aspect of, qua, in respect of
+  under an attribute
+
+F:
+  Latin: attributum, cogitatio et extensio [Spinoza], sub specie
+  Arabic: asmāʾ wa-ṣifāt [names and attributes]
+
+Phr:
+  Deus sive natura [Lat.] [Spinoza]
+  one substance, two attributes
+  sub specie aeternitatis
+  under one aspect
+
+# ---- Hegel ----
+Def: The absolute attribute is the relative absolute, the absolute in a determination of form. Since the form is the absolute's own, the attribute contains the whole content of the absolute, a totality that earlier appeared as a world or as one side of the essential relation, now its single true subsistence. But the determination that makes it an attribute is posited as unessential, a mere reflective shine; so the attribute is the absolute only in the determination of identity.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › The absolute › The absolute attribute
+  Lectures on the History of Philosophy
+    Werke 20, S. 149
+    Werke 20, S. 186
+Citations:
+  The attribute is just the relative absolute, a combination which only signifies the absolute in a form determination.
+    — The Science of Logic, The absolute › The absolute attribute (tr. di Giovanni)
+    DE: Das Attribut ist das nur relative Absolute, eine Verknüpfung, welche nichts anderes bedeutet als das Absolute in einer Formbestimmung.
+    — Wissenschaft der Logik II, Werke 6, S. 191
+  But because form is at the same time as the form of the absolute, the attribute is the whole content of the absolute
+    — The Science of Logic, The absolute › The absolute attribute (tr. di Giovanni)
+    DE: Aber weil sie zugleich als Form des Absoluten ist, so ist das Attribut der ganze Inhalt des Absoluten; es ist die Totalität …
+    — Wissenschaft der Logik II, Werke 6, S. 191
+  Absolute Substanz, Attribut und Modus, dies läßt Spinoza als Definitionen aufeinander folgen, nimmt sie als vorhandene auf, ohne daß die Attribute aus der Substanz, die Modi aus den Attributen hervorgingen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 186
+    Tr: Absolute substance, attribute and mode: Spinoza has these follow one another as definitions and takes them up as given, without the attributes issuing from substance or the modes from the attributes.
+  »So macht das Denken das absolute Attribut des Geistes aus«, Denken ist seine Qualität; …
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 149
+    Tr: “Thus thinking constitutes the absolute attribute of spirit”; thinking is its quality.

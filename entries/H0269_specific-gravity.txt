@@ -1,0 +1,83 @@
+# 269 Specific Gravity
+# Nature › 2. Physics › II. Physics of Particular Individuality
+G: Spezifische Schwere
+Gloss: The weight of a body relative to its volume; density.
+HGloss: The weight of a body related to its volume, the first individuation of matter in its relation to gravity.
+
+N:
+  specific gravity; density, specific weight, relative density, mass per volume, compactness, solidity, closeness, heaviness, ponderosity, weightiness; buoyancy, flotation, Archimedes' principle, exility†
+  weight, gravity, gravitation
+  lightness, levity, imponderability
+  consistence, impenetrability, incompressibility
+  hydrometer, areometer†
+  rarity, tenuity, absence of solidity, subtility, subtilty†, subtlety, sponginess, compressibility
+  rarefaction, expansion, dilatation, inflation, subtilization
+  vaporization, evaporation, diffusion, gassification†
+  ether &c H0259
+  relative weight
+
+V:
+  weigh, sink, float, displace
+  gravitate, press
+  be buoyed up
+  rarefy, expand, dilate, subtilize†
+  outweigh
+
+Adj:
+  dense, heavy, compact, solid, close, thick, ponderous, light, buoyant, rising
+  superfluitant†
+  massive, serried, impenetrable
+  weighty, ponderable, heavy as lead
+  imponderable, weightless, tenuous, imponderous†, astatic, suberose†, suberous†
+  rare, subtile†, thin, fine, compressible, flimsy, slight, cavernous, spongy &c H0279, spongious†, cushiony
+  rarefied, unsubstantial†, uncompact†, incompressed†, rarefiable†, shattery†
+  specific
+
+Adv:
+  by weight, for its size
+  densely
+
+Phr:
+  eureka! [Gr.] [Archimedes]
+  weight for weight
+  heavier than water
+
+# ---- Hegel ----
+Def: Specific gravity or density is the first, simple specification of matter, the relation of the weight of a mass to its volume. In it matter, in its selfhood, tears itself free from its abstract relation to the central body and universal gravity, ceases to fill space uniformly and opposes a specific inwardness to abstract externality; pores explain nothing.
+Texts:
+  The Philosophy of Nature
+    §§293–294
+    §305
+    §307
+    §312
+  The Phenomenology of Spirit
+    ¶289
+Citations:
+  The simple, abstract specification is the specific gravity or density of matter, a relation of the weight of its mass to the volume.
+    — Encyclopedia §293 (tr. Miller)
+    DE: Die einfache, abstrakte Spezifikation ist die spezifische Schwere oder Dichtigkeit der Materie, ein Verhältnis des Gewichts der Masse zu dem Volumen …
+    — Enzyklopädie II: Die Naturphilosophie, §293, Werke 9, S. 159
+  In this relation, matter, in its selfhood, tears itself free from its abstract relation to the central body, from universal gravity, ceases to be the uniform filling of space and opposes a specific inwardness to abstract asunderness.
+    — Encyclopedia §293 (tr. Miller)
+    DE: … wodurch das Materielle als selbstisch sich von dem abstrakten Verhältnisse zum Zentralkörper, der allgemeinen Schwere, losreißt, aufhört, die gleichförmige Erfüllung des Raums zu sein, und dem abstrakten Außereinander ein spezifisches Insichsein entgegensetzt.
+    — Enzyklopädie II: Die Naturphilosophie, §293, Werke 9, S. 159
+  This determinate conduct in which its cohesion would consist in its true concept and the determinate magnitude of its specific gravity are concepts entirely indifferent to each other.
+    — The Phenomenology of Spirit ¶289 (tr. Pinkard)
+    DE: Dies bestimmte Verhalten, worin seine Kohäsion in ihrem wahren Begriffe bestehen würde, aber selbst und die bestimmte Größe seiner spezifischen Schwere sind ganz gleichgültige Begriffe gegeneinander.
+    — Phänomenologie des Geistes, Werke 3, S. 219
+  Specific gravity is not yet cohesion, much less individuality, but on the contrary only an abstract, general inwardness not immanently specified and, consequently, most penetrable by heat; an inwardness which is most easily and most readily receptive to the negation of specific cohesion.
+    — Encyclopedia §305, Addition (tr. Miller)
+    DE: Spezifische Schwere ist noch nicht Kohäsion, viel weniger Individualität, im Gegenteil nur abstraktes, allgemeines Insichsein, nicht in sich spezifiziert, und darum am durchgängigsten für die Wärme, - ein Insichsein, das am leichtesten und bereitwilligsten der Negation des bestimmten Zusammenhangs empfänglich ist.
+    — Enzyklopädie II: Die Naturphilosophie, §305 Zusatz, Werke 9, S. 194
+  Specific gravity is only abstractly free, for the reference to another is not its own act but a matter of external comparison.
+    — Encyclopedia §307, Addition (tr. Miller)
+    DE: Die spezifische Schwere ist nur abstrakt frei, denn die Beziehung auf das Andere ist auch gleichgültig und fällt in den äußerlichen Vergleich.
+    — Enzyklopädie II: Die Naturphilosophie, §307 Zusatz, Werke 9, S. 197
+  Specific gravity is thus an all-pervasive, fundamental determination of bodies.
+    — Encyclopedia §293, Addition (tr. Miller)
+    DE: Das spezifische Gewicht ist so eine vollkommen durchdringende Grundbestimmung der Körper.
+    — Enzyklopädie II: Die Naturphilosophie, §293 Zusatz, Werke 9, S. 161
+  Specific gravity is here posited in the naivest fashion; it is not changed but only determined differently.
+    — Encyclopedia §312, Addition (tr. Miller)
+    DE: Die spezifische Schwere ist auf die naivste Weise hier gesetzt; sie wird nicht verändert, sondern nur anders determiniert.
+    — Enzyklopädie II: Die Naturphilosophie, §312 Zusatz, Werke 9, S. 210

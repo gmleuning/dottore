@@ -1,0 +1,30 @@
+# 388 Animals with Hoofs
+# Nature › 3. Organics › III. Animal Nature › γ. The Animal's Genus Process › a. Genus and Species (Zoology) › iii. Vertebrata › 4. Mammals
+G: Huftiere
+Gloss: Hoofed mammals: ungulates.
+HGloss: Mammals whose toes end in hoofs, strong in the upper body and tamed to work for man: swine, elephants, cattle, horses.
+
+N:
+  animals with hoofs
+  beast, beast of burden, nag, palfrey, blood horse, thoroughbred, galloway, courser, racer, hunter, jument†, pony, filly, colt, foal, barb, roan, jade, hack, bidet, pad, cob, tit [Vulg.], punch, goer, pack horse, draft horse, cart horse, dray horse, post horse, ketch, Shetland pony, shelty, sheltie, garran, garron, jennet, genet, bayard, stallion, gelding, broncho, cayuse, creature, critter, cow pony, Narraganset, waler, stud, Arab
+  Pegasus, Bucephalus, Rocinante
+  ass, donkey, jackass, mule, hinny, sumpter horse, sumpter mule, burro, cuddy, ladino, dromedary, catalo†
+  ungulate, perissodactyl, artiodactyl
+
+Inst:
+  horse, sheep, cattle, deer, elephant, cows, livestock, charger, camel, moose, mare, mustang, rhino, swine, zebra, mammoth, sow, reindeer, giraffe, bison, takin, pinto, antelope, impala, gnu, bronco, caribou, steed, llama, merino, gazelle, racehorse, rhinoceros, wether, longhorn, roebuck, farm animal, small livestock, river horse, goat, hippo
+
+Phr:
+  hold your horses
+  a dark horse
+
+# ---- Hegel ----
+Def: Hoofed animals, such as swine, elephants, horned cattle and horses, are a class of mammals whose strength lies in the upper body. Most can be tamed to work, and the formation of their extremities shows a special relation to their non-organic nature; following Lamarck, their feet serve only for walking or running.
+Texts:
+  The Philosophy of Nature
+    §368
+Citations:
+  [I]nto hoofed animals, like swine, elephants (which have a trunk), horned cattle, horses, etc. The strength of these animals resides in the upper part of the body, most of them can be tamed to work; and the formation of the extremities shows a special relationship to the animals' non-organic nature.
+    — Encyclopedia §370, Addition (tr. Miller)
+    DE: … 6. in Tiere mit flossenartigen Gliedmaßen, die Cetacea; 7. in Tiere mit Hufen, wie Schweine, Elefanten, die einen Rüssel haben, Rinder mit Hörnern, Pferde usw. Die Kraft dieser Tiere liegt nach oben, sie sind meist zahm zur Arbeit; und die Ausbildung der Extremitäten zeigt ein besonderes Verhältnis zur unorganischen Natur.
+    — Enzyklopädie II: Die Naturphilosophie, §368 Zusatz, Werke 9, S. 515

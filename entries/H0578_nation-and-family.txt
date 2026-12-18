@@ -1,0 +1,79 @@
+# 578 Nation and Family
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › i. True Spirit: The Ethical Order › 1. The Ethical World
+G: Volk und Familie
+Gloss: The people and the family as the two pillars of ethical life.
+HGloss: The people and the family as the two ethical powers.
+
+N:
+  nation and family; the people, folk, nation, community, tribe, clan; family, household, kin, kindred, kinsfolk, hearth and home
+  race, stock, generation, sept &c H0742, stirps, side, strain, breed
+  house, lineage, line, descent, ancestry, forefathers
+  people, public, society, nationality, commonwealth, body politic
+  consanguinity, relationship, blood, parentage &c H0742, filiation, affiliation, agnation†, connection, alliance, family connection, family tie, ties of blood
+  posterity, progeny, offspring, heirs
+  fraternity, brotherhood, sisterhood, cousinhood†
+  people and family, the community and the household, the polis and the hearth, the two ethical powers
+
+V:
+  belong, kin, ally, unite, gather
+  bind, uphold, support
+
+Adj:
+  national, popular, folk, communal, familial, domestic, kindred, ancestral
+  related, akin, consanguineous, of the blood, allied, collateral, cognate, agnate, connate, affiliated, fraternal
+  paternal, parental, maternal, linear, patriarchal
+
+Adv:
+  at home, in the bosom of the family, among one's own people
+  as people and family, in community
+
+F:
+  German: Volk, Rasse
+  Latin: populus, familia, domus, gens, natio, plebs
+  Greek: dēmos, ethnos, oikos, laos [the people as host], genos, ochlos, plēthos, hoi polloi
+  Sanskrit: kula [family, lineage]
+  Japanese: ie [household]
+  Russian: narod, narodnost' [the people as nation] [Slavophiles]
+  French: peuple, le peuple, les gens
+  Italian: popolo
+
+Phr:
+  blood is thicker than water
+  the family is the cell of society
+  the folk
+
+# ---- Hegel ----
+Def: Nation and family are the two shapes of the ethical substance. As actual substance it is a people, and as actual consciousness the citizens, who have their certainty of themselves in a spirit that exists and is in force. The family is the same ethical life in the element of immediacy, a natural ethical community, the unaware concept of the people's conscious actuality, standing over against the universal spirit. Its relations are ethical not through natural tie, sentiment or love but only as spiritual.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶446–452
+  The Philosophy of History
+    Werke 12, S. 60
+  The Philosophical Propaedeutic
+    Werke 4, S. 245–246
+Citations:
+  As the actual substance, it is a people, and as actual consciousness, it is the citizens of the nation.
+    — The Phenomenology of Spirit ¶446 (tr. Pinkard)
+    DE: Als die wirkliche Substanz ist er ein Volk, als wirkliches Bewußtsein Bürger des Volkes.
+    — Phänomenologie des Geistes, Werke 3, S. 329
+  This moment expressing ethical life in this element of immediacy, or in the element of being, or an immediate consciousness of itself as essence as well as being this self in an other, which is to say, as a natural ethical polity – this moment is the family.
+    — The Phenomenology of Spirit ¶449 (tr. Pinkard)
+    DE: Dieses, in diesem Elemente der Unmittelbarkeit oder des Seins die Sittlichkeit ausdrückend, oder ein unmittelbares Bewußtsein seiner wie als Wesens so als dieses Selbsts in einem Anderen, d. h. ein natürliches sittliches Gemeinwesen, - ist die Familie.
+    — Phänomenologie des Geistes, Werke 3, S. 330
+  The Spirit of the Family—the Penates—form one substantial being, as much as the Spirit of a People in the State; and morality in both cases consists in a feeling, a consciousness, and a will, not limited to individual personality and interest, but embracing the common interests of the members generally.
+    — The Philosophy of History (tr. Sibree)
+    DE: Der Geist der Familie, die Penaten sind ebenso ein substantielles Wesen als der Geist eines Volkes im Staate, und die Sittlichkeit besteht in beiden in dem Gefühle, dem Bewußtsein und dem Wollen nicht der individuellen Persönlichkeit und Interessen, sondern der allgemeinen aller Glieder derselben.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 60
+  Explanatory: The Family is a natural society, firstly, because one does not belong to the family through his free act but through nature, and secondly, because the relations and the behaviour of the members of a family toward each other rest not so much upon reflection and deliberate choice but upon feeling and impulse.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die Familie ist eine natürliche Gesellschaft erstens, weil jemand einer Familie nicht durch seinen Willen, sondern durch die Natur als Mitglied angehört, und zweitens, weil die Verhältnisse und das Benehmen der Mitglieder zueinander nicht sowohl auf Überlegung und Entschluß, sondern auf Gefühl und Trieb beruhen.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 245–246
+
+# ---- Secondary ----
+Secondary:
+  Et d’ailleurs la Société (l’État) s’intéresse au Tun, à l’action de l’individu, tandis que la Famille attribue une valeur à son Sein, à son être pur et simple, c’est-à-dire à son néant et à sa mort. […] Mourir sur un champ de bataille est le fait d’un Citoyen ; mourir dans son lit, accomplit l’individu en tant que membre de la Famille.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 100
+    Tr: Moreover Society (the State) is interested in the Tun, the individual’s action, while the Family attaches value to his Sein, his being pure and simple, that is, to his nothingness and his death. […] To die on a battlefield is a Citizen’s act; dying in one’s bed fulfils the individual as a member of the Family.
+  La famille c’est le culte des morts; elle dévoile le sens spirituel de la mort.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 332
+    Tr: The family is the cult of the dead; it unveils the spiritual meaning of death.

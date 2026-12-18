@@ -1,0 +1,100 @@
+# 1271 Aristotle
+# Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › i. From Thales to Aristotle › 3. Great Systems
+G: Aristoteles
+Gloss: The thinker who brought the forms back into things as their inner purpose and activity, and surveyed every field of knowledge; the turn from separate ideals to form at work in the world.
+HGloss: Aristotle, who brought the idea into the actual, the energeia, thought thinking itself.
+
+N:
+  Aristotle; the Philosopher, the Stagirite, the Peripatetics, the Lyceum, form and matter, hylomorphism, act and potency, the four causes, the unmoved mover, thought thinking itself, the organon, the golden mean
+  Aristotelianism, Aristotelism, the Peripatos, Peripateticism, the Peripatetic school, Theophrastus, the tutor of Alexander, the Metaphysics, the Physics, De Anima, the Nicomachean Ethics, the Politics, the Poetics
+  entelechy, actuality and potentiality, substance, the categories, the syllogism, the final cause, the prime mover, the active intellect, the immanent form, first philosophy, the doctrine of the mean, the political animal
+
+V:
+  classify, categorize, analyse, demonstrate
+  systematize, define, syllogize, observe, survey, distinguish, divide, investigate, collect, actualize
+
+Adj:
+  Aristotelian, Peripatetic, hylomorphic, teleological
+  Aristotelic, Aristotelean, immanent, entelechial, empirical, encyclopaedic, syllogistic, categorial, systematic
+
+Adv:
+  Aristotelianly
+  peripatetically, teleologically, syllogistically, empirically, systematically, in act, in actuality
+
+F:
+  Latin: actus purus, ipse dixit
+  Greek: energeia and dynamis, noēsis noēseōs, entelecheia, ousia, hylē, eidos, telos, to ti ēn einai, zōon politikon, eudaimonia, mesotēs
+  Arabic: Arisṭūṭālīs, al-Muʿallim al-Awwal [the First Teacher]
+
+Phr:
+  the master of those who know [Dante]
+  all men by nature desire to know [Aristotle]
+
+# ---- Hegel ----
+Def: In Aristotle the idea appears in its efficacy: what Plato's universal lacks, the principle of vitality or subjectivity, the activity of actualization, comes forward as energy and entelechy over against potentiality. At the summit stands Nous, the thinking of thinking, which of itself constitutes the nature of absolute spirit.
+Texts:
+  Lectures on the History of Philosophy
+    Greek Philosophy › Aristotle
+  The Encyclopaedia Logic
+    §142
+    §182
+    §204
+  The Phenomenology of Spirit
+    ¶22
+  The Science of Logic
+    Werke 6, S. 36–37
+  Aphorisms from the Wastebook
+    Werke 2, S. 562
+Citations:
+  The Platonic Idea is in general what is objective; but the principle of vitality [Lebendigkeit] or the principle of subjectivity is not yet emphasized.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Aristotle (tr. Brown)
+    DE: Das Platonische ist im Allgemeinen das Objektive, aber das Prinzip der Lebendigkeit, das Prinzip der Subjektivität fehlt darin; und dies Prinzip der Lebendigkeit …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 153 (Parallelstelle)
+  [T]he thinking of thinking, which is thus defined in abstract fashion and of itself constitutes the nature of absolute spirit.
+    — Lectures on the History of Philosophy 1825–6, Greek Philosophy › Aristotle (tr. Brown)
+    DE: Das absolute Denken (er nennt es den göttlichen νους), der Geist in seiner Absolutheit, dies Denken ist ein Denken dessen, was das Beste ist …
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 218 (Parallelstelle)
+  More precisely, therefore, Aristotle's polemic against Plato consists in his designation of the Platonic Idea as mere dynamis, and in urging, on the contrary, that the Idea, which is recognised by both of them equally to be what is alone true, should be regarded essentially as energeia, i. e., as the inwardness that is totally to the fore; so that it is the unity of inward and outward.
+    — Encyclopedia §142, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Polemik des Aristoteles gegen Platon besteht dann näher darin, daß die Platonische Idee als bloße δύναμις bezeichnet und dagegen geltend gemacht wird, daß die Idee, welche von beiden gleicherweise als das allein Wahre anerkannt wird, wesentlich als ἐνέργεια, d. h. als das Innere, welches schlechthin heraus ist, somit als die Einheit des Inneren und Äußeren oder als die Wirklichkeit in dem hier besprochenen emphatischen Sinne des Wortes zu betrachten sei.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §142 Zusatz, Werke 8, S. 281
+  Yet, in the sense in which Aristotle also determines nature as purposive doing, purpose is the immediate, the motionless, which is self-moving, or, is subject.
+    — The Phenomenology of Spirit ¶22 (tr. Pinkard)
+    DE: Allein, wie auch Aristoteles die Natur als das zweckmäßige Tun bestimmt, der Zweck ist das Unmittelbare, Ruhende, das Unbewegte, welches selbst bewegend ist; so ist es Subjekt1*.
+    — Phänomenologie des Geistes, Werke 3, S. 26
+  A category, according to the etymology of the word and Aristotle’s definition of it, is what is said and asserted of every existent. – But the difference is that a determinateness of being is essentially a transition into the opposite of it; the negative of every determinateness is just as necessary as that determinateness itself; as immediate determinacies, each determinateness immediately confronts the others.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Kategorie ist, ihrer Etymologie und der Definition des Aristoteles nach, dasjenige, was von dem Seienden gesagt, behauptet wird. - Allein eine Bestimmtheit des Seins ist wesentlich ein Übergehen ins Entgegengesetzte; die negative einer jeden Bestimmtheit ist so notwendig als sie selbst; als unmittelbaren Bestimmtheiten steht jeder die andere unmittelbar gegenüber.
+    — Wissenschaft der Logik II, Werke 6, S. 36–37
+  Bei Aristoteles ist das Denken konkret geworden; es ist nicht die unbewegte abstrakte Idee, sondern sie als konkret in der Wirksamkeit.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 246
+    Tr: In Aristotle thinking has become concrete; it is not the unmoved abstract idea, but the idea as concrete in its efficacy.
+  Aristotle is great and magisterial precisely in this bringing-together of the determinations of the concept, as he is in the simplicity of his procedure and in his concisely expressed judgments.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: In diesem Zusammenbringen der Bestimmungen zu einem Begriff ist Aristoteles groß und meisterhaft, sowie in der Einfachheit des Fortgangs, in dem Urteil in wenig Worten.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 148 (Parallelstelle)
+  Aristotle was the first to observe and describe the various forms, and the so called figures, of the syllogism in their subjective significance; indeed, he did this with such sureness and accuracy that, in essentials, there has been no need to add anything further.
+    — Encyclopedia §182, Addition (tr. Geraets, Suchting and Harris)
+    DE: Dabei wird unbedenklich zuzugeben sein, daß, sowenig es, um gehörig zu verdauen, zu atmen usw., eines vorgängigen Studiums der Anatomie und der Physiologie bedarf, ebensowenig auch, um richtige Schlüsse zu ziehen, man vorher Logik studiert zu haben braucht. - Aristoteles ist es, welcher zuerst die verschiedenen Formen und sogenannten Figuren des Schlusses in ihrer subjektiven Bedeutung beobachtet und beschrieben hat, und zwar mit solcher Sicherheit und Bestimmtheit, daß im wesentlichen nichts weiter hinzuzufügen gewesen ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §182 Zusatz, Werke 8, S. 336
+  In philosophizing there is nothing to be represented. Now and then there is an image. Men cling to this. The tabula rasa of Aristotle is accidental and used as a makeshift. Everyone is familiar with this. However, it does not express the essence of Aristotle's concept of the soul.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Im Philosophieren gibts nichts zum Vorstellen. Hier und da ein Bild. An das halten sich die Menschen. Tabula rasa von Aristoteles zufälligerweise, zur Notdurft gebraucht. Soviel weiß jeder vom Aristoteles. Es drückt von seinem Begriff der Seele nicht das Wesentliche aus.
+    — Jenaer Schriften, Werke 2, S. 562
+
+# ---- Secondary ----
+Secondary:
+  Daß aber in der Form der Waarenwerthe alle Arbeiten als gleiche menschliche Arbeit und daher als gleichgeltend ausgedrückt sind, konnte Aristoteles nicht aus der Werthform selbst herauslesen, weil die griechische Gesellschaft auf der Sklavenarbeit beruhte, daher die Ungleichheit der Menschen und ihrer Arbeitskräfte zur Naturbasis hatte. Das Geheimniß des Werthausdrucks, die Gleichheit und gleiche Gültigkeit aller Arbeiten, weil und insofern sie menschliche Arbeit überhaupt sind, kann nur entziffert werden, sobald der Begriff der menschlichen Gleichheit bereits die Festigkeit eines Volksvorurtheils besitzt. Das ist aber erst möglich in einer Gesellschaft, worin die Waarenform die allgemeine Form des Arbeitsprodukts, also auch das Verhältniß der Menschen zu einander als Waarenbesitzer das herrschende gesellschaftliche Verhältniß ist. Das Genie des Aristoteles glänzt grade darin, daß er im Werthausdruck der Waaren ein Gleichheitsverhältniß entdeckt. Nur die historische Schranke der Gesellschaft, worin er lebte, verhindert ihn herauszufinden, worin denn „in Wahrheit“ dieß Gleichheitsverhältniß besteht.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 91 f.
+    Tr: That in the form of commodity values all labours are expressed as equal human labour, and hence as of equal worth, Aristotle could not read off from the value form itself, because Greek society rested on slave labour and so had the inequality of human beings and of their labour powers as its natural basis. The secret of the expression of value, the equality and equal worth of all labours because and insofar as they are human labour as such, can only be deciphered once the concept of human equality already has the fixity of a popular prejudice. That, however, is only possible in a society in which the commodity form is the general form of the product of labour, and hence the relation of human beings to one another as owners of commodities is the dominant social relation. The genius of Aristotle shines precisely in his discovering a relation of equality in the value expression of commodities. Only the historical limit of the society in which he lived prevents him from finding out what "in truth" this relation of equality consists in.
+  Le Système aristotélicien donne ainsi une explication de la vie et une conception biologiste du Monde.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 349
+    Tr: The Aristotelian System thus gives an explanation of life and a biologistic conception of the World.
+  While Alexander and Napoleon went out to conquer the world with their armies, Aristotle and Hegel sought to master it with their minds.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 133
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die beiden zuletzt entwickelten Eigenthümlichkeiten der Aequivalentform werden noch faßbarer, wenn wir zu dem großen Forscher zurückgehn, der die Werthform, wie so viele Denkformen, Gesellschaftsformen und Naturformen zuerst analysirt hat. Es ist dieß Aristoteles.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 91
+    Tr: The two peculiarities of the equivalent form developed last become still more graspable if we go back to the great investigator who first analysed the value form, like so many forms of thought, forms of society and forms of nature. This is Aristotle.
