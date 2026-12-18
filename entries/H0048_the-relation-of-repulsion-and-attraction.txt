@@ -1,0 +1,61 @@
+# 48 The Relation of Repulsion and Attraction
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › γ. Being-for-Self › c. Repulsion and Attraction
+G: Beziehung der Repulsion und Attraktion
+Gloss: The interplay of pushing apart and drawing together, each of which requires and passes into the other.
+HGloss: Repulsion and attraction each the presupposition of the other, so that being-for-self passes over into quantity.
+
+N:
+  relation of repulsion and attraction; equilibrium, balance, dynamic equilibrium, homeostasis, steady state, tension, polarity, reciprocity &c H0153; interplay, interaction, give and take, ebb and flow, systole and diastole; oscillation, pulsation, rhythm, breathing; dialectic of attraction and repulsion; ying and yang
+  the interplay of repulsion and attraction, mutual presupposition, the unity of repulsion and attraction, the passage into quantity
+
+V:
+  balance, counterbalance, equilibrate, offset, compensate; pulse, pulsate, oscillate, breathe; interact, interplay
+  counteract, countervail, counterpoise
+  presuppose, pass into each other
+
+Adj:
+  balanced, equilibrated, dynamic, reciprocal, mutual, interdependent, polar, rhythmic, pulsating
+  correlative
+
+Adv:
+  in equilibrium, in balance, in tension; reciprocally, mutually, each upon each
+  vice versa, each other, one another, by turns &c H0153
+  each through the other
+
+F:
+  Latin: concordia discors, mutatis mutandis
+  Chinese: yin-yang
+
+Phr:
+  concordia discors [Lat.] [Horace]
+  they hold the balance of power
+  tug of war
+
+# ---- Hegel ----
+Def: The relation of repulsion and attraction is that of two determinations which break out of the difference of the one and the many, each first appearing on its own and yet essentially joined with the other. Taken abstractly, repulsion would be the mere dispersion of the many; but even as negative it is connection, so attraction lies within it, and attraction in turn is only through repulsion. Each presupposes the other, and in the other relates to itself. Their unity is a becoming that collapses into simple immediacy, which is quantity.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Being-for-itself › Repulsion and attraction › The connection of repulsion and attraction
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 168
+Citations:
+  The difference of the one and the many has determined itself as a difference of their mutual reference connecting them which breaks down into two, repulsion and attraction, each of which stands at first outside the other on its own, in such a way that the two are essentially joined together nevertheless.
+    — The Science of Logic, Repulsion and attraction › The connection of repulsion and attraction (tr. di Giovanni)
+    DE: Der Unterschied von Einem und Vielen hat sich zum Unterschiede ihrer Beziehung aufeinander bestimmt, welche in zwei Beziehungen, die Repulsion und die Attraktion, zerlegt ist, deren jede zunächst selbständig außer der anderen steht, so daß sie jedoch wesentlich zusammenhängen.
+    — Wissenschaft der Logik I, Werke 5, S. 195
+  In all this, however, the mediation of each with itself through the other is in fact negated; each of the two determinations is its own self-mediation.
+    — The Science of Logic, Repulsion and attraction › The connection of repulsion and attraction (tr. di Giovanni)
+    DE: Daß aber darin die Vermittlung durch Anderes mit sich in der Tat vielmehr negiert und jede dieser Bestimmungen Vermittlung ihrer mit sich selbst ist …
+    — Wissenschaft der Logik I, Werke 5, S. 197
+  This being, according to the determination which it has now acquired, is quantity.
+    — The Science of Logic, Repulsion and attraction › The connection of repulsion and attraction (tr. di Giovanni)
+    DE: Dieses Sein nach der Bestimmung, die es nunmehr erhalten, ist die Quantität.
+    — Wissenschaft der Logik I, Werke 5, S. 199
+  Aber indem dieser Unterschied, die Repulsion durch die Attraktion sich aufhebt, ist der Unterschied als aufgehobener gesetzt und damit in eine andere Bestimmung, die Quantität, übergegangen.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 168
+    Tr: But in that this difference, repulsion, sublates itself through attraction, the difference is posited as sublated and has thereby passed over into another determination, quantity.
+
+# ---- Secondary ----
+Secondary:
+  It soon becomes clear, however, that repulsion is the indispensable presupposition of attraction: for "if there were no ones, there would be nothing to attract", and it is through repulsion that the ones are ones.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 277

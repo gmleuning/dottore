@@ -1,0 +1,42 @@
+# 558 Physiognomy and Phrenology
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › a. The Certainty and Truth of Reason › ii. Observing Reason
+G: Physiognomik und Schädellehre
+Gloss: The attempt to read the mind from the body.
+HGloss: Reason seeking the mind in its immediate bodily actuality, in face and skull.
+
+N:
+  physiognomy and phrenology; observation of self-consciousness in its immediate actuality; reading mind from body, psychophysiology, body-mind correlation, outer expression of inner character, somatotype, biological determinism
+  the observation of the body as expression, the outer as expression of the inner, the body as sign, the organ
+  somatic reading
+
+V:
+  read off, infer from the body, correlate
+  read, infer, interpret, observe the body
+
+Adj:
+  psychophysical, somatic, physiognomic, phrenological, deterministic
+  bodily, external, expressive
+
+Adv:
+  from outward signs
+  from the body, outwardly, by signs
+
+Phr:
+  the body as the mirror of the soul
+  to judge by appearances
+  skin deep
+
+# ---- Hegel ----
+Def: Physiognomy and phrenology are observation's attempts to find the law relating self-consciousness to its immediate actuality, how the inner is expressed in the outer. The whole individuality is now the object: the original, inborn body and the traits that arise through acting. Physiognomy takes the outer as a sign and expression of the inner; phrenology takes it as a motionless thing, the skull. Observation thereby makes the actuality of spirit into a thing, ending in the judgement that the being of spirit is a bone.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶309–346
+Citations:
+  However, while the individual is at the same time only what he has done, so is his body also the expression of himself which is brought forth by him.
+    — The Phenomenology of Spirit ¶310 (tr. Pinkard)
+    DE: Aber indem das Individuum zugleich nur ist, was es getan hat, so ist sein Leib auch der von ihm hervorgebrachte Ausdruck seiner selbst; zugleich ein Zeichen …
+    — Phänomenologie des Geistes, Werke 3, S. 233
+  What is up for examination here are the relationships between both aspects. More specifically, what is up for examination is how this relation is to be determined and how we are to understand the expression of the inner in the outer.
+    — The Phenomenology of Spirit ¶311 (tr. Pinkard)
+    DE: Zwischen diesen beiden Seiten also wird hier das Verhältnis betrachtet, wie es zu bestimmen und was unter diesem Ausdrucke des Inneren im Äußeren zu verstehen ist.
+    — Phänomenologie des Geistes, Werke 3, S. 234

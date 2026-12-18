@@ -1,0 +1,58 @@
+# 176 Apodictic Judgment
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment › d. Judgment of the Concept
+G: Apodiktisches Urteil
+Gloss: A judgment of value stated with its reason, and so as necessary: "this house, being built thus, is good."
+HGloss: The subject's constitution named as the ground of its agreement with its concept: the house, so constituted, is good.
+
+N:
+  apodictic judgment; apodicticity, demonstrative certainty, necessary truth, grounded judgment, reasoned verdict, justified evaluation; demonstration, proof; certain knowledge
+  rigorous proof, conclusiveness, apodeixis†, apodixis†, probation, comprobation†
+  the necessary judgment of value, the judgment with its ground, the grounded verdict
+
+V:
+  demonstrate, prove, establish, ground, justify, warrant, show conclusively
+  substantiate, verify &c H0780
+
+Adj:
+  apodictic, apodeictic, demonstrative, demonstrable, necessary, certain, conclusive, incontrovertible, grounded, reasoned, justified, warranted
+  demonstrating, probative, unanswerable, apodeictical†, irresistible, irrefutable &c H0672, irrefragable
+  unimpeachable, undeniable, unquestionable, indisputable, incontestable, indubitable
+  sure, assured, solid, well-founded
+
+Adv:
+  apodictically, demonstrably, necessarily, conclusively, beyond doubt, QED
+  certainly, for certain, no doubt, doubtless, of course, to a certainty
+  of necessity, needs must
+  consequently
+
+F:
+  Latin: quod erat demonstrandum
+  Greek: apodeixis
+  Arabic: burhān [demonstration], yaqīn
+
+Phr:
+  quod erat demonstrandum [Lat.]
+  the house, being so built, is good
+  it goes without saying
+  by its very nature
+  cela va sans dire [Fr.]
+  there is no question, no question, not a shadow of doubt, there is not a shadow of doubt
+  the die is cast
+
+# ---- Hegel ----
+Def: The apodictic judgement states that the subject, as so and so constituted, is good or right. Its subject contains what it ought to be and also its constitution, which holds the ground why the predicate belongs to it or not. This judgement is truly objective, the truth of judgement in general: subject and predicate correspond and have the same concept. The fact is divided into ought and being and joins them, and this filled copula passes into the syllogism.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of the concept › The apodictic judgment
+Citations:
+  This judgment is now truly objective; or it is the truth of the judgment in general.
+    — The Science of Logic, The judgment of the concept › The apodictic judgment (tr. di Giovanni)
+    DE: Dieses Urteil ist nun wahrhaft objektiv; oder es ist die Wahrheit des Urteils überhaupt.
+    — Wissenschaft der Logik II, Werke 6, S. 349
+  The truth of the latter, however, is that it is internally fractured into its ought and its being; this is the absolute judgment on all actuality.
+    — The Science of Logic, The judgment of the concept › The apodictic judgment (tr. di Giovanni)
+    DE: Es ist aber die Wahrheit derselben, daß sie in sich gebrochen ist in ihr Sollen und ihr Sein; dies ist das absolute Urteil über alle Wirklichkeit.
+    — Wissenschaft der Logik II, Werke 6, S. 349–350
+  Es ist beim apodiktischen Urteil, wo, als in der Vollendung des Urteils, das Subjekt seine Bestimmtheit gegen das Prädikat verliert, an die daher stammende gedoppelte Bedeutung der Subjektivität erinnert worden, nämlich des Begriffs und ebenso der ihm sonst gegenüberstehenden Äußerlichkeit und Zufälligkeit.
+    — Wissenschaft der Logik II, Werke 6, S. 407
+    Tr: It is with the apodictic judgment, where, as in the completion of judgment, the subject loses its determinacy against the predicate, that we were reminded of the double meaning of subjectivity that stems from this: namely, of the concept, and equally of the externality and contingency otherwise opposed to it.

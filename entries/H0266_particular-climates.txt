@@ -1,0 +1,54 @@
+# 266 Particular Climates
+# Nature › 2. Physics › I. Physics of Universal Individuality › γ. Meteorological Process
+G: Besondere Klimate
+Gloss: The regions of the earth distinguished by their climate.
+HGloss: The particular meteorological processes of different regions: zones and climates.
+
+N:
+  particular climates; climates, climatic zones, latitudes, regions, clime, torrid zone, temperate zone, frigid zone, tropics, arctic, antarctic, equatorial region, polar region; microclimate
+  climate, zone, latitude, region
+
+V:
+  acclimatize, adapt, inhabit
+  vary by zone, differ in climate
+
+Adj:
+  climatic, tropical, temperate, arctic, polar, equatorial, torrid, frigid, continental, maritime, regional, zonal, estival, canicular†
+  Northern, septentrional, Boreal, Southern, Austral
+  sultry
+
+Adv:
+  in every clime, the world over
+  by zone, by latitude
+
+F:
+  Greek: klima [inclination, latitude]
+  Arabic: aqālīm [climes, the seven climes]
+  Japanese: fūdo [climate and culture] [Watsuji]
+  Korean: pungto [climate and soil]
+
+Phr:
+  caelum non animum mutant qui trans mare currunt [Lat.] [Horace]
+  the lie of the land
+  the climate of opinion
+
+# ---- Hegel ----
+Def: The particular forms of the earth's process depend on its position in relation to the sun, in climates and seasons. There is first the difference of heat and cold, of winter and summer, which is not merely quantitative but shows itself at specific nodal points, such as equinoxes and solstices; then the essential, qualitative alteration, the tension within the earth and between earth and atmosphere.
+Texts:
+  The Philosophy of Nature
+    §287
+  The Phenomenology of Spirit
+    ¶297
+Citations:
+  Under the first aspect, comes the difference of heat and cold, of winter and summer; it gets warmer or colder according to the position of the earth in relation to the sun.
+    — Encyclopedia §287, Addition (tr. Miller)
+    DE: Zur ersten Seite gehört der Unterschied von Wärme und Kälte, von Winter und Sommer; es wird wärmer oder kälter, je nachdem die Erde gegen die Sonne gestellt ist.
+    — Enzyklopädie II: Die Naturphilosophie, §287 Zusatz, Werke 9, S. 150
+  Now the essential point is the qualitative alteration: the tension within the earth itself, and between the earth and the atmosphere.
+    — Encyclopedia §287, Addition (tr. Miller)
+    DE: Das Wesentliche ist nun die qualitative Veränderung: die Spannung der Erde in sich selbst und der Erde und der Atmosphäre gegeneinander.
+    — Enzyklopädie II: Die Naturphilosophie, §287 Zusatz, Werke 9, S. 150
+  However, in relating the organic to the existing differences of the inorganic, and in relating the elements, zones, and climates with a view to law and necessity, observation never gets any further than the supposition of a “great influence.”
+    — The Phenomenology of Spirit ¶297 (tr. Pinkard)
+    DE: Aber die Beobachtung kommt in der Beziehung des Organischen auf die seienden Unterschiede des Unorganischen, die Elemente, Zonen und Klimate, in Ansehung des Gesetzes und der Notwendigkeit nicht über den großen Einfluß hinaus.
+    — Phänomenologie des Geistes, Werke 3, S. 226

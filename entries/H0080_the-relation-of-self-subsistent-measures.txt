@@ -1,0 +1,59 @@
+# 80 The Relation of Self-Subsistent Measures
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › III. Measure › β. Real Measure
+G: Verhältnis selbständiger Maße
+Gloss: The relation between things that each have their own measure.
+HGloss: Self-subsistent measures related to one another, each maintaining itself through its own measure.
+
+N:
+  relation of self-subsistent measures; interrelation, interaction, interdependence, interplay, mutual relation, network, system of proportions, comparative measure; correlation, correspondence, compatibility, combinability
+  reciprocity, reciprocation, mutuality
+  the relation of independent measures, the measure-relation, materials with their own measures, affinity
+  equivalence
+
+V:
+  interrelate, interact, combine, correspond, compare
+  relate, compare measures
+
+Adj:
+  interrelated, interdependent, interactive, mutual, relative, correlative &c H0153, compatible
+  reciprocal
+  self-subsistent, independent, relational
+
+Adv:
+  mutually, relative to one another, in relation
+  measure to measure
+
+Phr:
+  each after its own kind
+  weighed against each other
+  tit for tat
+
+# ---- Hegel ----
+Def: The relation of independent measures concerns measures that have become self-subsisting because within themselves they are specified relations, so that they are things, physical and at first material. At first the two sides subsist in things external to each other and are combined externally. Each is a ratio of two quantitatively determined qualities, as weight to volume is the specific gravity of a body (in modern terms its density). Yet these material beings are what they are qualitatively only through their quantitative determination as measures, and through it they are related to others in a series, their affinity, until one relation cuts itself off exclusively as elective affinity.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Measure › Real measure › The relation of independent measures
+  The Philosophy of Nature
+    §293
+Citations:
+  By measures we no longer mean now merely immediate measures, but measures that are self-subsistent because they become within themselves relations which are specified, and in this being-for-itself they are thus a something, things that are physical and at first material.
+    — The Science of Logic, Real measure › The relation of independent measures (tr. di Giovanni)
+    DE: Die Maße heißen nun nicht mehr bloß unmittelbare, sondern selbständige, insofern sie an ihnen selbst zu Verhältnissen von Maßen [werden], welche spezifiziert sind, so in diesem Fürsichsein Etwas, physikalische, zunächst materielle Dinge sind.
+    — Wissenschaft der Logik I, Werke 5, S. 413
+  But the self-subsistent materialities are what they qualitatively are only in virtue of the quantitative determination that they have as measures
+    — The Science of Logic, Real measure › The relation of independent measures (tr. di Giovanni)
+    DE: … die selbständigen Materialitäten sind aber, was sie qualitativ sind, nur durch die quantitative Bestimmung, die sie als Maße haben …
+    — Wissenschaft der Logik I, Werke 5, S. 414
+  These qualities are quantitatively determined, and their mutual relation is what constitutes the qualitative nature of the material something – the ratio of weight to volume, the specifically determined gravity.
+    — The Science of Logic, Real measure › The relation of independent measures (tr. di Giovanni)
+    DE: Diese Qualitäten sind quantitativ bestimmt, und das Verhältnis derselben zueinander macht die qualitative Natur des materiellen Etwas aus, - das Verhältnis des Gewichts zum Volumen die bestimmte spezifische Schwere.
+    — Wissenschaft der Logik I, Werke 5, S. 414
+  This immanent relation, constituting the selfhood of a material thing is, precisely, specific gravity; it is this independent, self-subsistent being which is related to itself alone, and is quite indifferent to mass.
+    — Encyclopedia §293, Addition (tr. Miller)
+    DE: Dies immanente Verhältnis, das die selbstische Natur eines Materiellen konstituiert, ist eben die spezifische Schwere; sie ist dies Anundfürsichsein, das sich nur auf sich selbst bezieht und ganz gleichgültig gegen die Masse ist …
+    — Enzyklopädie II: Die Naturphilosophie, §293 Zusatz, Werke 9, S. 160
+
+# ---- Secondary ----
+Secondary:
+  In Hegel’s view, therefore, the immediate measure we are considering here is best exemplified by the relation between the mass of a thing and the space it takes up, or its volume.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), pp. 279–280

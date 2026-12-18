@@ -1,0 +1,78 @@
+# 154 Doctrine of the Concept (In and For Itself)
+# Logic
+G: Lehre vom Begriff
+Gloss: The study of thought as free and self-organizing: concepts that develop themselves from within, as a seed unfolds into a plant.
+HGloss: The concept: the free, the self-subsistent power that is its own self-determination; the truth of being and essence, thought returned into itself, in and for itself.
+
+N:
+  doctrine of the concept, subjective logic; concept, notion, idea, comprehension, grasp; freedom &c H0683, self-determination, self-development, self-organization, autonomy, spontaneity; development, unfolding, evolution, growth, maturation; seed, germ &c H0149, kernel, embryo, acorn, bud; organic whole, living whole; the speculative, speculation; the in-and-for-itself, in and for itself
+  conception, thought
+  root, nucleus
+  unfoldment
+  rudiment, genesis
+  ripening, gestation
+  will, volition, free will
+  the logic of the concept, the realm of freedom
+
+V:
+  conceive, comprehend, grasp, apprehend, understand, conceptualize; develop, unfold, evolve, grow, mature, self-determine, self-organize
+
+Adj:
+  conceptual, notional, speculative, comprehensive, self-determining, self-developing, free, autonomous, spontaneous, organic, developmental
+
+Adv:
+  conceptually, notionally, in concept, in principle; freely, of itself
+
+F:
+  German: Begriffslogik, Begriff, Begreifen [grasping], Entwicklung
+  Latin: conceptus
+  Sanskrit: vikalpa
+
+Phr:
+  the acorn contains the oak
+  the truth is the whole [Hegel]
+  the concept is the free [Hegel]
+  to have a grasp of
+  to get the idea
+
+# ---- Hegel ----
+Def: The doctrine of the concept is the subjective logic, which treats the concept as the third to being and essence, to immediacy and reflection. Being and essence are the moments of its becoming, but the concept is their foundation and truth, the identity into which they have sunk. The objective logic is its genesis: substance is implicitly what the concept is explicitly, and the movement of substance through causality and reciprocity brings the concept forth. The concept is not something dead, empty and abstract, nor a general representation in our heads: it is the principle of all life, and so at the same time the altogether concrete. In the Encyclopaedia's division it is the doctrine of thought returned into itself and at home with itself in its development, the concept in and for itself. Its movement is neither passing over nor shining into another but development, in which only what is already implicitly present is posited, as a plant develops from its germ.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept
+  The Encyclopaedia Logic
+    §83
+    §161
+    §162
+Citations:
+  From this aspect the concept is at first to be regarded simply as the third to being and essence, to the immediate and to reflection.
+    — The Science of Logic, The Doctrine of the Concept (tr. di Giovanni)
+    DE: Der Begriff ist von dieser Seite zunächst überhaupt als das Dritte zum Sein und Wesen, zum Unmittelbaren und zur Reflexion anzusehen.
+    — Wissenschaft der Logik II, Werke 6, S. 245
+  Hence the objective logic, which treats of being and essence, constitutes in truth the genetic exposition of the concept.
+    — The Science of Logic, The Doctrine of the Concept (tr. di Giovanni)
+    DE: Die objektive Logik, welche das Sein und Wesen betrachtet, macht daher eigentlich die genetische Exposition des Begriffes aus.
+    — Wissenschaft der Logik II, Werke 6, S. 245
+  The doctrine of the Concept subdivides into: (1) the doctrine of the subjective or formal Concept, (2) that of objectivity or of the Concept as determined to immediacy, (3) that of the Idea, or of the Subject-Object, the unity of the Concept and of objectivity, the absolute Truth.
+    — Encyclopedia §162 (tr. Geraets, Suchting and Harris)
+    DE: Die Lehre vom Begriffe teilt sich in die Lehre 1. von dem subjektiven oder formellen Begriffe, 2. von dem Begriffe als zur Unmittelbarkeit bestimmtem, oder von der Objektivität, 3. von der Idee, dem Subjekt-Objekte, der Einheit des Begriffs und der Objektivität, der absoluten Wahrheit.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §162, Werke 8, S. 309
+  Logic falls into three parts: I. The Doctrine of Being; II. The Doctrine of Essence; III. The Doctrine of the Concept and [of the] Idea. In other words [it is divided] into the doctrine of thought: I. In its immediacy—the doctrine of the Concept in-itself; II. In its reflection and mediation—[the doctrine of] the being-for-itself and shine [or semblance] of the Concept; III. In its being-returned-into-itself and its developed being-with-itself—[the doctrine of] the Concept in- and for-itself.
+    — Encyclopedia §83 (tr. Geraets, Suchting and Harris)
+    DE: Die Logik zerfällt in drei Teile: I. Die Lehre von dem Sein. II. Die Lehre von dem Wesen. III. Die Lehre von dem Begriffe und der Idee. Nämlich in die Lehre von dem Gedanken: I. In seiner Unmittelbarkeit, - dem Begriffe an sich. II. In seiner Reflexion und Vermittlung, - dem Fürsichsein und Schein des Begriffes. III. In seinem Zurückgekehrtsein in sich selbst und seinem entwickelten Beisichsein, - dem Begriffe an und für sich.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §83, Werke 8, S. 179
+  In the sphere of Being the dialectical process is passing-over into another, whilst in the sphere of Essence it is shining into another. In contrast, the movement of the Concept is development, through which only that is posited which is already implicitly present.
+    — Encyclopedia §161, Addition (tr. Geraets, Suchting and Harris)
+    DE: Übergehen in Anderes ist der dialektische Prozeß in der Sphäre des Seins und Scheinen in Anderes in der Sphäre des Wesens. Die Bewegung des Begriffs ist dagegen Entwicklung, durch welche nur dasjenige gesetzt wird, was an sich schon vorhanden ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §161 Zusatz, Werke 8, S. 308–309
+
+# ---- Secondary ----
+Secondary:
+  Hegel dit de cette logique du concept ou du sens qu'elle est la logique subjective, mais il s'agit du sujet ou du soi qui est immanent à tout objet, et non d'une subjectivité distincte de l'être.
+    — Jean Hyppolite, Logique et existence (1953), p. 228
+    Tr: Hegel calls this logic of the concept, or of sense, the subjective logic, but the subject in question is the self immanent in every object, not a subjectivity distinct from being.
+  Es entsteht die gänzlich neue ― freilich bei Hegel selbst noch sehr problematische und nach ihm nicht mehr ernsthaft weiter gebaute ― Logik des konkreten Begriffs, die Logik der Totalität.
+    — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, II: „Die Antinomien des bürgerlichen Denkens“
+    Tr: There arises the entirely new logic of the concrete concept, the logic of totality, admittedly still very problematic in Hegel himself and no longer seriously developed after him.
+  The third part of the Logic is, and it is even expressly called, the Subjective Logic, and yet the forms of subjectivity which constitute its object are not supposed to be subjective. The concept, the judgment, the conclusion, indeed even the individual forms of conclusion and judgment such as the problematic or assertive judgment, are not our concepts, judgments, and conclusions; no, they are objective forms existing absolutely and in and for themselves.
+    — Ludwig Feuerbach, Principles of the Philosophy of the Future (1843), in The Fiery Brook, tr. Zawar Hanfi (1972), p. 209

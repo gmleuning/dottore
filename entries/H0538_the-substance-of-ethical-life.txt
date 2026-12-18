@@ -1,0 +1,64 @@
+# 538 The Substance of Ethical Life (Family, Fatherland, State)
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › c. Universal Self-Consciousness
+G: Die Substanz der Sittlichkeit
+Gloss: The shared life of family, homeland and state.
+HGloss: The ethical substance in which universal self-consciousness is actual: family, fatherland, state.
+
+N:
+  the substance of ethical life; ethical life; family, fatherland, homeland, state, community, commonwealth, people, nation, the common good, the public
+  folk, public, society, nationality, realm, commonweal
+  country, republic, kingdom
+  ethical substance, the common life, the substance of the people, family fatherland and state, shared mores
+
+V:
+  belong, serve, cherish, defend
+  share, uphold, sustain
+
+Adj:
+  ethical, communal, patriotic, familial, civic, national
+  social
+  substantial, shared
+
+Adv:
+  for family and country
+  in common, in shared life
+
+F:
+  German: Sittlichkeit &c H0741, Vaterland, Heimat [home ground]
+  Latin: patria, pro patria
+  Arabic: umma [community]
+  Chinese: jiaguo [family-state]
+  French: terre natale
+
+Phr:
+  dulce et decorum est pro patria mori [Lat.] [Horace]
+  hearth and home
+  for king and country
+
+# ---- Hegel ----
+Def: The substance of ethical life is what universal self-consciousness is the form of consciousness for. This mirroring, in which the concept knows itself in its objectivity as a subjectivity identical with itself, belongs to every essential spirituality: the family, the fatherland and the state. The unity of selves that are free and yet identical is present in the family, in love within its form of particularity, and in patriotism, the willing of the universal aims and interests of the state.
+Texts:
+  The Philosophy of Mind
+    §435
+    §436
+  The Philosophy of Right
+    §33
+  Aesthetics
+    Werke 15, S. 523
+Citations:
+  This universal mirroring of self-consciousness, the concept that is aware of itself in its objectivity as subjectivity identical with itself and therefore universal, is the form of consciousness of the substance of every essential spirituality—of the family, the fatherland, the state
+    — Encyclopedia §436, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Dies allgemeine Widererscheinen des Selbstbewußtseins, der Begriff, der sich in seiner Objektivität als mit sich identische Subjektivität und darum allgemein weiß, ist die Form des Bewußtseins der Substanz jeder wesentlichen Geistigkeit, der Familie, des Vaterlandes, des Staats, sowie aller Tugenden …
+    — Enzyklopädie III: Die Philosophie des Geistes, §436 Anmerkung, Werke 10, S. 226
+  It forms the substance of ethical life, especially of the family, of sexual love (there the unity has the form of particularity), of patriotism, this willing of the universal aims and interests of the state
+    — Encyclopedia §436, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Sie bildet die Substanz der Sittlichkeit, namentlich der Familie, der geschlechtlichen Liebe (da hat jene Einheit die Form der Besonderheit), der Vaterlandsliebe, dieses Wollens der allgemeinen Zwecke und Interessen des Staats …
+    — Enzyklopädie III: Die Philosophie des Geistes, §436 Zusatz, Werke 10, S. 227
+  But the ethical substance is likewise (a) natural spirit; - the family, (b) in its division and appearance; - civil society, (c) the state as freedom, which is equally universal and objective in the free self-sufficiency of the particular will; this actual and organic spirit (a) of a people (β) actualizes and reveals itself through the relationship between the particular national spirits (γ)
+    — The Philosophy of Right §33 (tr. Nisbet)
+    DE: Die sittliche Substanz aber ist gleichfalls a) natürlicher Geist; - die Familie, b) in ihrer Entzweiung und Erscheinung; - die bürgerliche Gesellschaft, * [handschriftlich:] d. i. andere Subjekte c) der Staat, als die in der freien Selbständigkeit des besonderen Willens ebenso allgemeine und objektive Freiheit; - welcher wirkliche und organische Geist a) eines Volks sich ß) durch das Verhältnis der besonderen Volksgeister hindurch y) in der Weltgeschichte zum allgemeinen Weltgeiste wirklich wird und offenbart …
+    — Grundlinien der Philosophie des Rechts, §33, Werke 7, S. 87–88
+  The substance of ethical life, as a concrete unity, is an ensemble of different relations and powers which only in a situation of inactivity, like that of the blessed gods, accomplish the work of the spirit in the enjoyment of an undisturbed life.
+    — Aesthetics (tr. Knox)
+    DE: Die sittliche Substanz ist als konkrete Einheit eine Totalität unterschiedener Verhältnisse und Mächte, welche jedoch nur in tatlosem Zustande als selige Götter das Werk des Geistes im Genuß eines ungestörten Lebens vollbringen. Umgekehrt aber liegt es ebensosehr im Begriffe dieser Totalität selbst, sich aus ihrer zunächst noch abstrakten Idealität zur realen Wirklichkeit und weltlichen Erscheinung umzusetzen.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 523

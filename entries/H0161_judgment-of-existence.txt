@@ -1,0 +1,59 @@
+# 161 Judgment of Existence (Qualitative Judgment)
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment
+G: Urteil des Daseins
+Gloss: A judgment that ascribes a simple, directly perceived quality to a single thing.
+HGloss: Judgment in which the predicate is an immediate quality of the immediate singular.
+
+N:
+  judgment of existence; qualitative judgment, judgment of inherence, judgment of quality, simple judgment, immediate judgment, perceptual judgment, observation statement, report of perception, attribution, ascription, characterization
+  imputation
+  the judgment of determinate being
+
+V:
+  ascribe, attribute, assign, predicate, characterize, describe, report, observe, note
+  inhere
+
+Adj:
+  qualitative, descriptive, perceptual, observational, attributive, immediate, simple
+  inherent
+
+Adv:
+  descriptively, observationally, at first sight
+  immediately, qualitatively
+
+Phr:
+  the grass is green
+  as it strikes the eye
+
+# ---- Hegel ----
+Def: The judgement of existence, or qualitative judgement, is judgement in its immediacy, before any reflection or movement of its terms. Judgement should be truth, the agreement of concept and reality, but at first it is not so. It is also the judgement of inherence: the subject, as immediate, is the first and essential term, and the predicate is something without subsistence of its own that has its foundation in the subject. It runs from positive through negative to infinite judgement.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of existence
+  The Encyclopaedia Logic
+    §174
+Citations:
+  The judgment is thus truth, for it is the agreement of the concept and reality. But it is not at first constituted in this way
+    — The Science of Logic, Judgment › The judgment of existence (tr. di Giovanni)
+    DE: Das Urteil ist in dieser Weise Wahrheit; denn es ist die Übereinstimmung des Begriffs und der Realität. So aber ist zuerst das Urteil nicht beschaffen …
+    — Wissenschaft der Logik II, Werke 6, S. 311
+  The judgment of existence is also the judgment of inherence because, though immediacy is its determination, it is the subject that in the distinction between subject and predicate is the immediate and hence the first and the essential term in the judgment, and the predicate consequently takes on the form of something that does not subsist on its own but has its foundation in the subject.
+    — The Science of Logic, Judgment › The judgment of existence (tr. di Giovanni)
+    DE: … weil die Unmittelbarkeit seine Bestimmung, im Unterschiede des Subjekts und Prädikats aber jenes das Unmittelbare, hierdurch das Erste und Wesentliche in diesem Urteile ist, so hat das Prädikat die Form eines Unselbständigen, das am Subjekte seine Grundlage hat. a. Das positive Urteil i. Das Subjekt und Prädikat sind, wie erinnert worden, zunächst Namen, deren wirkliche Bestimmung erst durch den Verlauf des Urteils erhalten wird.
+    — Wissenschaft der Logik II, Werke 6, S. 311
+  Posited in the judgment, the singular as singular (inwardly reflected) has a predicate, against which the subject, as relating itself to itself, remains at the same time an other.-In existence the subject is no longer immediately qualitative, but in relationship and connectedness with an o ther (with an external world).
+    — Encyclopedia §174 (tr. Geraets, Suchting and Harris)
+    DE: Das Einzelne, als Einzelnes (reflektiert in sich) ins Urteil gesetzt, hat ein Prädikat, gegen welches das Subjekt als sich auf sich beziehendes zugleich ein Anderes bleibt. - In der Existenz ist das Subjekt nicht mehr unmittelbar qualitativ, sondern im Verhältnis und Zusammenhang mit einem Anderen, mit einer äußeren Welt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §174, Werke 8, S. 325
+  First, as immediate, judgment is the judgment of existence; its subject is immediately an abstract, existent singular, and the predicate is an immediate determinateness or property of it, an abstract universal.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil, wie es unmittelbar ist, ist es zunächst das Urteil des Daseins; unmittelbar ist sein Subjekt ein abstraktes, seiendes Einzelnes; das Prädikat eine unmittelbare Bestimmtheit oder Eigenschaft desselben, ein abstrakt Allgemeines.
+    — Wissenschaft der Logik II, Werke 6, S. 310
+  The judgment of existence has passed over into the judgment of reflection.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil des Daseins ist in das Urteil der Reflexion übergegangen.
+    — Wissenschaft der Logik II, Werke 6, S. 326
+  In the immediate judgment, the judgment of existence, the subject is the underlying basis; the determination seems at first, therefore, to occur in the predicate.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Im unmittelbaren Urteile, dem Urteile des Daseins, ist das Subjekt das zum Grunde Liegende; die Bestimmung scheint sich daher zunächst am Prädikate zu verlaufen.
+    — Wissenschaft der Logik II, Werke 6, S. 318–319

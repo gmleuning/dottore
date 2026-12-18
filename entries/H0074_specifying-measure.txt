@@ -1,0 +1,53 @@
+# 74 Specifying Measure
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › III. Measure › α. Specific Quantity
+G: Spezifizierendes Maß
+Gloss: Measure that applies its own standard to something else, fixing the amounts that belong to it.
+HGloss: Measure as a standard that determines another quantum by itself.
+
+N:
+  specifying measure; standard, rule &c H0779, norm, criterion, gauge, yardstick, benchmark, touchstone, canon, model; regulation, calibration, standardization, normalization; specification, spec, tolerance
+  measure
+  regularity, formula
+  pattern
+  prototype
+  the measuring that specifies, the application of a standard, the rule and the specified
+
+V:
+  specify, standardize, calibrate, normalize, regulate, gauge, measure against
+  apply a standard, fix
+
+Adj:
+  standard, normative, regulative, regulatory, criterial, canonical
+  specifying, specificatory, determining
+
+Adv:
+  by the book, according to the standard, to spec
+  specifically, by its own standard
+
+F:
+  German: das spezifizierende Maß
+
+Phr:
+  the measure of a man
+  to take the measure of
+  set the standard
+
+# ---- Hegel ----
+Def: Specifying measure is the measure of one thing acting on the indifferent, external quantum of another. It is first a rule, an arbitrary unit applied from outside, but as specific measure its nature is to relate to an other. A something with an inner measure does not simply take on an alteration of magnitude that comes from outside: it reacts against it, assimilates it in its own way and makes something else of it, showing itself to be for itself in this externality. Measure then exists as a ratio whose exponent is its specific character.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Measure › Specific quantity › Specifying measure
+Citations:
+  Measure is a specific determining of the external magnitude, that is, of the indifferent magnitude which is now posited in the measuring something by some other concrete existence in general.
+    — The Science of Logic, Specific quantity › Specifying measure (tr. di Giovanni)
+    DE: Das Maß ist spezifisches Bestimmen der äußerlichen Größe, d. i. der gleichgültigen, die nun von einer anderen Existenz überhaupt an dem Etwas des Maßes gesetzt wird, welches zwar selbst Quantum …
+    — Wissenschaft der Logik I, Werke 5, S. 399
+  Its measure reacts against it, behaves towards the aggregate as an intensive measure and assimilates it in a way typically its own; it alters the externally imposed alteration, makes something else out of this quantum and demonstrates through this specifying function that in this externality it is for-itself.
+    — The Science of Logic, Specific quantity › Specifying measure (tr. di Giovanni)
+    DE: Sein Maß reagiert dagegen, verhält sich als ein Intensives gegen die Menge und nimmt sie auf eine eigentümliche Weise auf; es verändert die äußerlich gesetzte Veränderung, macht aus diesem Quantum ein Anderes und zeigt sich durch diese Spezifikation als Fürsichsein in dieser Äußerlichkeit.
+    — Wissenschaft der Logik I, Werke 5, S. 399–400
+
+# ---- Secondary ----
+Secondary:
+  To repeat: the specifying measure or exponent is the quantum, specific to a thing, that explains why different things increase by different amounts when the same amount is added to them.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 254

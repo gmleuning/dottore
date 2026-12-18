@@ -1,0 +1,55 @@
+# 738 Good Intention Justifying the Means
+# Spirit › 2. Objective Spirit › II. Morality › γ. The Good and Conscience › e. Evil and Its Forms
+G: Gute Absicht rechtfertigt die Mittel
+Gloss: Excusing an evil deed by a good purpose.
+HGloss: The pretence that a good intention justifies an evil means.
+
+N:
+  good intention justifying the means; the end justifies the means, consequentialism, ends-means reasoning, noble cause corruption, pious fraud, Machiavellianism, Jesuitry
+  warrant, be an excuse for, lend a color, vindicate, exculpate, exonerate, disculpate†
+  extenuate, palliate, varnish, put a good face upon, gloss over
+  apology, plea &c H0736, extenuating circumstances
+  pretext, pretense, ostensible motive, ostensible reason, color, gloss
+  white lie
+  jesuitism, Machiavelism
+  sophistry, casuistry, special pleading
+  the holy end, the good purpose, justification
+
+V:
+  justify, excuse &c H0780, rationalize, whitewash
+  pretend &c H0712, plead, allege, make a pretext of, use as a plea
+  sanctify
+  mitigate
+
+Adj:
+  consequentialist, Machiavellian, expedient, unscrupulous
+  justifying, excusing, well-meant, specious
+
+Adv:
+  expediently, by any means necessary
+  for a good end, with good intent
+
+F:
+  Latin: pia fraus, finis sanctificat media
+
+Phr:
+  the end justifies the means
+  the road to hell is paved with good intentions
+  for a good cause
+
+# ---- Hegel ----
+Def: The good intention justifying the means is the maxim that the end justifies the means. Taken generally it is trivial, since a just end justifies the means and an unjust end does not. In use it means that a good intention may make right an action that is in itself a crime.
+Texts:
+  The Philosophy of Right
+    §140
+  The Philosophical Propaedeutic
+    Werke 4, S. 268
+Citations:
+  To this context there also belongs the notorious maxim: ‘The end justifies the means.’ In itself and prima facie this expression is trivial and vacuous. Quite so, one may retort in terms equally general, a just end of course justifies the means, while an unjust end does not.
+    — The Philosophy of Right §140, Remark (tr. Knox, rev. Houlgate)
+    DE: So für sich zunächst ist dieser Ausdruck trivial und nichtssagend. Man kann ebenso unbestimmt erwidern, daß ein heiliger Zweck wohl die Mittel heilige, aber ein unheiliger Zweck sie nicht heilige. Wenn der Zweck recht ist, so sind es auch die Mittel, ist insofern ein tautologischer Ausdruck, als das Mittel eben das ist …
+    — Grundlinien der Philosophie des Rechts, §140 Anmerkung, Werke 7, S. 271
+  It is especially untruthful when what one imagines to be a good intention or disposition is in fact bad and harmful.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Zur Unwahrhaftigkeit gehört auch vorzüglich, wenn das, was man meint, eine gute Absicht oder Gesinnung sein soll, dagegen, was man tut …
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 268

@@ -1,0 +1,95 @@
+# 259 Air
+# Nature › 2. Physics › I. Physics of Universal Individuality › β. Elements
+G: Luft
+Gloss: The transparent, all-pervading element.
+HGloss: The element of undifferentiated simplicity, a universality that is passive yet devours everything individual.
+
+N:
+  air; atmosphere, ether, aether, sky, heavens, the blue, firmament, welkin†, ozone, breath, breeze, wind, draught, gust, zephyr; gas, vapour; transparency, all-pervasiveness, passivity
+  flatus, afflatus, efflation†, eluvium†, breath of air, puff, whiff, drift, aura, current, jet stream, undercurrent
+  elastic fluid, vapor, steam, essence, fume, reek, effluvium, ammonia, ammoniacal gas†, volatile alkali, vacuum, partial vacuum
+  open air, blue sky, cloud &c H0264
+  common air, atmospheric air, aerosphere†
+  the aerial element, the element of undifferentiated simplicity
+  aerial navigator, aeronaut, balloonist, Icarus, aeroplanist†, airman, aviator, birdman, man-bird, wizard of the air, aviatrix, flier, pilot, test pilot, glider pilot, bush pilot, steward, stewardess, crew, astronaut, cosmonaut, parachutist, paratrooper, aerostation
+  balloon, airship, aeroplane, biplane, monoplane, triplane, aerodrome, air balloon, pilot balloon, fire balloon, dirigible, zeppelin, aerostat, Montgolfier, kite, parachute
+  jet plane, rocket plane, jet liner, turbojet, prop-jet, propeller plane, corporate plane, corporate jet, private plane, private aviation, airline, common carrier, fighter, bomber, fighter-bomber, escort plane, spy plane, supersonic aircraft, subsonic aircraft
+  pneumatostatics†, aerostatics†, aerometry†, aeroscopy, aerography†, eudioscope†, baroscope†, aeroscope†, eudiometer†, aerometer†
+
+V:
+  air, aerate, ventilate, breathe, blow, waft, float, fan
+  inflate, perflate†, blow up
+  blow hard, blow great guns, blow a hurricane, wuther†, stream, issue
+  pervade
+
+Adj:
+  aerial, airy, aery, aeriform, ethereal, atmospheric, gaseous, vaporous, airborne, breezy, windy &c H0264, pneumatic, rarefied
+  volatile, evaporable†
+  meteorological, weatherwise
+  blowing, gusty, squally, stormy, tempestuous, blustering, boisterous &c H0133, tumultuary†
+  containing air, flatulent, effervescent
+  pervasive
+
+Adv:
+  in the air, in the open air, on the air
+
+F:
+  Latin: aer, spiritus
+  Greek: aēr, aithēr, pneuma
+  Italian: al fresco
+  Sanskrit: prāṇa [breath]
+  Chinese: qi [breath, vapour]
+
+Phr:
+  the air, a chartered libertine, is still [Henry V]
+  into thin air [Tempest]
+  out of thin air
+  up in the air
+
+# ---- Hegel ----
+Def: Air is the element of undifferentiated simplicity, no longer light's positive self-identity but a negative universality, reduced to a moment and therefore heavy. Harmless in appearance, it is an insidious power consuming what is individual and organic; toward light it is passive and transparent, outwardly an elastic fluid pervading everything. It is the universal posited as passive, indeterminate but absolutely determinable.
+Texts:
+  The Philosophy of Nature
+    §282
+    §282 Zusatz,
+    §283
+    §284
+    §303
+    §361
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 401
+Citations:
+  As negative universality, this identity is the harmless-seeming but insidious and consuming power over what is individual and organic.
+    — Encyclopedia §282 (tr. Miller)
+    DE: Diese Identität ist als die negative Allgemeinheit die verdachtlose, aber schleichende und zehrende Macht über das Individuelle und Organische …
+    — Enzyklopädie II: Die Naturphilosophie, §282, Werke 9, S. 136
+  Air is indeterminate but absolutely determinable: it is not yet immanently determined, but is only capable of being determined by its other
+    — Encyclopedia §282, Addition (tr. Miller)
+    DE: Die Luft ist das Unbestimmte, absolut Bestimmbare; sie ist noch nicht in sich selbst bestimmt, sondern nur durch ihr Anderes bestimmbar, und das ist das Licht …
+    — Enzyklopädie II: Die Naturphilosophie, §282 Zusatz, Werke 9, S. 137
+  Luft, Hauch usf. sind auch Bestimmungen, welche physikalisch sind, aber sie sind nicht so das Ideelle selbst, nicht die allgemeine Individualität, Subjektivität; Licht, das sich selbst manifestiert, - darin liegt das Moment des Sichselbstbestimmens der Individualität, der Subjektivität.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 401
+    Tr: Air, breath and so on are also determinations that are physical, but they are not in this way the ideal itself, not universal individuality, subjectivity; light, which manifests itself: in this lies the moment of the self-determining of individuality, of subjectivity.
+  Air is not dark but transparent because it is only in principle an individuality; opacity is first manifest in the Element of earth.
+    — Encyclopedia §282, Addition (tr. Miller)
+    DE: Die Luft ist nicht finster, sondern durchsichtig, weil sie die Individualität nur an sich ist; erst das Irdische ist das Undurchsichtige.
+    — Enzyklopädie II: Die Naturphilosophie, §282 Zusatz, Werke 9, S. 137
+  Air, too, is this negativity of particularity, but it is inconspicuous because still posited in the form of an undifferentiated sameness: as an isolated, individual and localized existence distinct from other modes of existence, it is fire.
+    — Encyclopedia §283, Addition (tr. Miller)
+    DE: Schon die Luft ist diese Negativität der Besonderheit, aber unscheinbar, weil sie noch in der Gestalt der ununterschiedenen Gleichheit gesetzt ist; aber als Isoliertes, Einzelnes, von anderen Weisen der Existenz Unterschiedenes, an einem bestimmten Orte Gesetztes ist sie das Feuer.
+    — Enzyklopädie II: Die Naturphilosophie, §283 Zusatz, Werke 9, S. 140
+  As the universal, air is pure, but not an inert purity; for what evaporates into air is not preserved therein but is reduced to a simple universality.
+    — Encyclopedia §282, Addition (tr. Miller)
+    DE: Die Luft ist, als das Allgemeine, rein, aber nicht das träge Reine; denn was in der Luft verduftet, erhält sich nicht darin, sondern wird zur einfachen Allgemeinheit reduziert.
+    — Enzyklopädie II: Die Naturphilosophie, §282 Zusatz, Werke 9, S. 138
+  Since air offers resistance only as mass, it is indifferent to the space it occupies.
+    — Encyclopedia §282, Addition (tr. Miller)
+    DE: Indem die Luft nur als Masse Widerstand leistet, ist sie gleichgültig gegen den Raum, den sie einnimmt.
+    — Enzyklopädie II: Die Naturphilosophie, §282 Zusatz, Werke 9, S. 138
+  This universality of air is thus the urge to posit the other to which it is related as actually identical with itself; but the other which air posits as identical with itself is individualized, particularized matter in general.
+    — Encyclopedia §282, Addition (tr. Miller)
+    DE: Diese Allgemeinheit der Luft ist somit der Trieb, das Andere, zu dem sie sich verhält, real identisch zu setzen; das Andere aber der Luft, welches sie mit sich identisch setzt, ist das Individualisierte, Partikularisierte überhaupt.
+    — Enzyklopädie II: Die Naturphilosophie, §282 Zusatz, Werke 9, S. 137
+  Die Luft ist so das schlechthin Korrosive, der Feind des Individuellen, der es als allgemeines Element setzt.
+    — Enzyklopädie II: Die Naturphilosophie, §282 Zusatz, Werke 9, S. 137
+    Tr: Air is thus the simply corrosive, the enemy of the individual, which posits it as a universal element.

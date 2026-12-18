@@ -1,0 +1,65 @@
+# 53 Continuous Magnitude
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › II. Magnitude › α. Quantity › b. Continuous and Discrete Magnitude
+G: Kontinuierliche Größe
+Gloss: Amount taken as an unbroken whole, like a line or a stretch of time.
+HGloss: Kontinuierliche Größe, quantity as the unbroken self-equality of its many ones, which still contains discreteness within it.
+
+N:
+  continuous magnitude
+  continuity, continuum, seamlessness, uninterruptedness, unbrokenness, connectedness, flow, stretch, extension, line
+  consecution, consecutiveness, succession, round, suite, progression, series, train chain, catenation, concatenation, scale, gradation, course, ceaselessness, constant flow, unbroken extent
+
+V:
+  continue, extend, stretch, run on, flow
+
+Adj:
+  continuous, continual, unbroken, uninterrupted, seamless, smooth, connected, analogue, analog, unsevered†, unclipped
+  continued, consecutive, progressive, gradual, serial, successive, immediate, entire, linear, in a row, unintermitting†, unremitting, unrelenting &c H0407, perennial, evergreen, constant, aoristic†, intransient†, longeval†, diuturnal†, sempervirent†, sempervirid†, unshifting†
+  intact, undivided
+
+Adv:
+  continuously, without a break, all the way
+  seriatim, in a line, in succession, in turn, running, gradually, at a stretch, in file, in column, in single file, in Indian file
+
+F:
+  German: Kontinuität
+
+Phr:
+  natura non facit saltus [Lat.] [Linnaeus, Philosophia Botanica §77]
+  la nature ne fait jamais des sauts [Fr.] [Leibniz, New Essays, Preface]
+  in an unbroken line
+
+# ---- Hegel ----
+Def: Continuous magnitude is quantity posited in the determination of continuity, as it first and immediately is. Continuity is the compact unity that holds together the discrete; posited as such, it is no longer only a moment but the whole of quantity. It is the outsideness of one another of parts that goes on positing itself without negation, as an internally self-same connectedness, in contrast with the broken-off outsideness of discrete magnitude.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Quantity › Continuous and discrete magnitude
+  The Encyclopaedia Logic
+    §100
+  The Philosophical Propaedeutic
+Citations:
+  Continuity is only the compact unity holding together as unity of the discrete; posited as such, it is no longer only moment but the whole quantity: continuous magnitude.
+    — The Science of Logic, Quantity › Continuous and discrete magnitude (tr. di Giovanni)
+    DE: Die Kontinuität ist nur die zusammenhängende, gediegene Einheit, als Einheit des Diskreten; so gesetzt ist sie nicht mehr nur Moment, sondern ganze Quantität, - kontinuierliche Größe.
+    — Wissenschaft der Logik I, Werke 5, S. 228
+  Quantity is the outsideness-of-one-another as such, and continuous magnitude is this outsideness-of-one-another onwardly positing itself without negation as an internally self-same connectedness.
+    — The Science of Logic, Quantity › Continuous and discrete magnitude (tr. di Giovanni)
+    DE: Die Quantität ist Außereinandersein an sich, und die kontinuierliche Größe ist dies Außereinandersein als sich ohne Negation fortsetzend, als ein in sich selbst gleicher Zusammenhang.
+    — Wissenschaft der Logik I, Werke 5, S. 228
+  But continuous quantity is also discrete, for it is only continuity of the many; and discrete quantity is also continuous, for its continuity is the One as that in which the many ones are the same, unity.a (1) Hence, continuous and discrete magnitude should not be looked upon as species, as if the determination of the one did not belong to the other, but they distinguish themselves only in this, that the same whole is posited first under one of its determinations, and then under the other.
+    — Encyclopedia §100 (tr. Geraets, Suchting and Harris)
+    DE: Jene Quantität ist aber ebensowohl diskret, denn sie ist nur Kontinuität des Vielen; diese ebenso kontinuierlich, [denn] ihre Kontinuität ist das Eins als Dasselbe der vielen Eins, die Einheit. i. Die kontinuierliche und diskrete Größe müssen daher nicht insofern als Arten angesehen werden, als ob die Bestimmung der einen der anderen nicht zukomme, sondern sie unterscheiden sich nur dadurch, daß dasselbe Ganze das eine Mal unter der einen, das andere Mal unter der anderen seiner Bestimmungen gesetzt ist. 2. Die Antinomie des Raums …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §100, Werke 8, S. 212–213
+  Continuous magnitude is quantity that continues without regard to any limit, and in so far as it is represented with one such limit, the latter is a limitation in general, without discreteness being posited in it.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die kontinuierliche Größe ist die sich fortsetzende Quantität ohne Rücksicht auf eine Grenze, und insofern sie mit einer solchen vorgestellt wird, ist diese eine Begrenzung überhaupt, ohne daß die Diskretion an ihr gesetzt sei.
+    — Wissenschaft der Logik I, Werke 5, S. 250
+  Continuous Magnitude, which at first is the kind of its quantity as such, is itself an indeterminate determination.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die kontinuierliche Größe, welche zunächst die Art seiner Quantität überhaupt ist, ist selbst eine unbestimmte Bestimmung.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 35
+
+# ---- Secondary ----
+Secondary:
+  Continuous magnitude, therefore, is the “unity of the discrete”, but it is nonetheless marked by continuity above all.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 4

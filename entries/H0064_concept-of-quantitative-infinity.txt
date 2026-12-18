@@ -1,0 +1,58 @@
+# 64 Concept of Quantitative Infinity
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › II. Magnitude › β. Quantum › c. Quantitative Infinity
+G: Begriff der quantitativen Unendlichkeit
+Gloss: The idea that a quantity always points beyond itself to a larger or smaller one.
+HGloss: The quantum's determination to be beyond itself, the infinite as its own other.
+
+N:
+  concept of quantitative infinity; self-surpassing of quantum, self-transcendence of quantity, inherent beyond, built-in incompleteness; open-endedness, indefinite extensibility, potential infinite; the next number, successor, the always-more; insatiability, unquenchability
+  the beyond of quantum, the ought of quantity
+  infinitesimal, the transfinite
+
+V:
+  point beyond, outrun itself, exceed itself, go beyond itself, overreach; extend indefinitely
+  surpass itself, exceed
+
+Adj:
+  open-ended, indefinitely extensible, unfinished, incomplete, insatiable, unquenchable, self-surpassing, potential
+  exceeding†, unbounded
+
+Adv:
+  always more, ever more, beyond any given amount
+  beyond itself, further
+
+F:
+  Latin: infinitum potentia
+  Greek: apeiron
+
+Phr:
+  there is always a bigger fish
+  the sky's the limit
+  beyond measure
+  out of all proportion
+
+# ---- Hegel ----
+Def: The concept of quantitative infinity is that quantum's alteration into another quantum goes on without end because quantum is inherently self-contradictory. It becomes another yet continues in its otherness, so that the other is again a quantum, but the other of quantum as such, its own unlimitedness. Quantum is an ought: it implies being determined for itself, and this is rather being determined in an other. The sending beyond itself that makes it finite is equally the determination of the infinite.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Quantum › Quantitative infinity › Its concept
+  The Encyclopaedia Logic
+    §94
+Citations:
+  Quantum becomes an other; but it continues in its otherness; the other is therefore also a quantum. This latter, however, is the other, not of a quantum, but of the quantum as such, the negative of itself as a limited something, and hence its own unlimitedness, infinity.
+    — The Science of Logic, Quantitative infinity › Its concept (tr. di Giovanni)
+    DE: Das Quantum wird ein Anderes-, es kontinuiert sich aber in sein Anderssein; das Andere ist also auch ein Quantum. Aber dieses ist das Andere nicht nur eines Quantums, sondern des Quantums selbst, das Negative seiner als eines Begrenzten, somit seine Unbegrenztheit, Unendlichkeit.
+    — Wissenschaft der Logik I, Werke 5, S. 260
+  Quantum is an ought; it implies that it be determined-for-itself, and this being-determined-for-itself is rather the being determined in an other
+    — The Science of Logic, Quantitative infinity › Its concept (tr. di Giovanni)
+    DE: Das Quantum ist ein Sollen; es enthält, für sich bestimmt zu sein, und dieses Fürsichbestimmtsein ist vielmehr das Bestimmtsein in einem Anderen …
+    — Wissenschaft der Logik I, Werke 5, S. 260
+  It is of great importance to grasp the concept of true Infinity in an adequate way, and not just to stop at the spurious infinity of the infinite progress.
+    — Encyclopedia §94, Addition (tr. Geraets, Suchting and Harris)
+    DE: Es ist von großer Wichtigkeit, den Begriff der wahren Unendlichkeit gehörig zu fassen und nicht bloß bei der schlechten Unendlichkeit des unendlichen Progresses stehenzubleiben.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §94 Zusatz, Werke 8, S. 199
+
+# ---- Secondary ----
+Secondary:
+  Yet it is change, rather than a form of finitude, because quanta, though limited, are not finite in the full qualitative sense – are not consigned by their nature to sheer non-being – but are infinite in their very limitedness: they continue explicitly beyond their own limit in the others that they become.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 160

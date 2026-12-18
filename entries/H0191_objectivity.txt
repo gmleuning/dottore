@@ -1,0 +1,83 @@
+# 191 Objectivity
+# Logic › 3. Doctrine of the Concept (In and For Itself)
+G: Objektivität
+Gloss: Thought realized as a world of self-standing objects; the kinds of order (mechanical, chemical and purposive) that belong to objects themselves.
+HGloss: The concept realized as immediacy: a totality of self-subsistent objects, the concept sunk in externality.
+
+N:
+  objectivity; object, world of objects, objective world; externality, outwardness, thinghood, thing-world, the objective; realization of the concept; immediacy regained
+  the realized concept, objecthood
+
+V:
+  objectify, objectivize, externalize, realize, embody, reify
+
+Adj:
+  objective, external, outward, real, realized, thingly
+
+Adv:
+  objectively, externally, in reality, out there
+  in the object
+
+F:
+  German: Objekt, Gegenstand
+  Latin: objectum, obiici, obiectum, esse obiective
+  Sanskrit: viṣaya [object]
+  French: objet, être objectif
+  Greek: antikeimenon
+
+Phr:
+  the world is everything that is the case [Wittgenstein]
+  the facts of the matter
+
+# ---- Hegel ----
+Def: Objectivity is the concept that has sublated the mediation in its self-determination and raised it to immediate self-reference: being in and for itself, pervaded throughout by the concept. Hegel compares the transition into it with the ontological proof. It is not mere sensuous existence but is free of accidentality. It runs through mechanism, where objects stand indifferent to one another; chemism, where they are specifically related; and teleology, where the concept is posited as purpose.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Objectivity
+  The Encyclopaedia Logic
+    §40
+    §207
+    §212
+  Aesthetics
+    Werke 13, S. 154
+Citations:
+  At the present standpoint of our treatise, objectivity has the meaning first of all of the being in and for itself of the concept that has sublated the mediation posited in its self-determination, raising it to immediate self-reference.
+    — The Science of Logic, Objectivity (tr. di Giovanni)
+    DE: Auf dem gegenwärtigen Standpunkte unserer Abhandlung hat zunächst die Objektivität die Bedeutung des anundfürsichseienden Seins des Begriffes, des Begriffes, der die in seiner Selbstbestimmung gesetzte Vermittlung zur unmittelbaren Beziehung auf sich selbst aufgehoben hat.
+    — Wissenschaft der Logik II, Werke 6, S. 408
+  Third, this essential unity of the objects is thereby posited as distinct from their self-subsistence. It is the subjective concept, but posited as referring in and for itself to the objectivity, as purpose. This is teleology.
+    — The Science of Logic, Objectivity (tr. di Giovanni)
+    DE: … diese wesentliche Einheit der Objekte ist eben damit als unterschieden von ihrer Selbständigkeit gesetzt, sie ist der subjektive Begriff, aber gesetzt als an und für sich selbst bezogen auf die Objektivität, als Zweck, - die Teleologie.
+    — Wissenschaft der Logik II, Werke 6, S. 409
+  For it determines that the subjectivity of the Concept, presupposed as confronting the objectivity, is something-deficient, in comparison with the totality that is con-cluded within itself; and it thereby turns itself outwards at once.
+    — Encyclopedia §207 (tr. Geraets, Suchting and Harris)
+    DE: … und an ihr selbst zugleich die Rückkehr in sich ist, indem sie die gegen die Objektivität vorausgesetzte Subjektivität des Begriffes in Vergleichung mit der in sich zusammengeschlossenen Totalität als ein Mangelhaftes bestimmt und sich damit zugleich nach außen kehrt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §207, Werke 8, S. 364
+  For objectivity as such just is, without any awareness of its Concept as subjective unity and universality within itself.
+    — Aesthetics (tr. Knox)
+    DE: Denn die Objektivität als solche ist nur, ohne daß ihr Begriff als subjektive Einheit und Allgemeinheit innerhalb ihrer für sie wäre.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 154
+  Der Begriff in seiner Objektivität ist die an und für sich seiende Sache selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 271
+    Tr: The concept in its objectivity is the fact (Sache) itself that is in and for itself.
+  Die Objektivität nämlich ist eben dies selbständige Auseinandertreten der Unterschiede des Begriffs.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 158
+    Tr: Objectivity, namely, is just this independent stepping-apart of the differences of the concept.
+  So objectivity is, as it were, only a wrapping under which the Concept lies hidden.
+    — Encyclopedia §212, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Objektivität ist so gleichsam nur eine Hülle, unter welcher der Begriff verborgen liegt.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §212 Zusatz, Werke 8, S. 367
+  Objectivity, moreover, is likewise the total concept that has withdrawn into identity with itself out of its determinateness.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Ebenso ist ferner die Objektivität der aus seiner Bestimmtheit in die Identität mit sich zusammengegangene, totale Begriff.
+    — Wissenschaft der Logik II, Werke 6, S. 466
+  That earlier objectivity is therefore the immediate itself in immediate mode.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Jene Objektivität ist daher das Unmittelbare selbst auf unmittelbare Weise.
+    — Wissenschaft der Logik II, Werke 6, S. 474
+
+# ---- Secondary ----
+Secondary:
+  La vérité de l’objectivité est d’être l’œuvre de la subjectivité, et de ne se présenter que comme son propre négatif.
+    — Michel Foucault, La constitution d’un transcendantal historique dans la Phénoménologie de l’esprit de Hegel (1949), p. 81
+    Tr: The truth of objectivity is to be the work of subjectivity, and to present itself only as its own negative.

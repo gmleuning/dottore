@@ -1,0 +1,119 @@
+# 645 Science: The Concept Grasping Itself
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › d. Absolute Knowing
+G: Wissenschaft
+Gloss: Knowledge in the form of a complete, self-grounding system; science in the fullest sense.
+HGloss: The concept grasping itself, science as spirit's knowledge of itself in its pure element.
+
+N:
+  science; the concept grasping itself, systematic philosophy, the system, philosophical science, logic as the beginning, the self-comprehending concept
+  systematic science, self-grounding knowledge, the concept knowing itself, the element of knowing, pure knowing
+
+V:
+  comprehend, systematize, grasp, conceive
+  comprehend itself, grasp itself, ground itself
+
+Adj:
+  scientific, systematic, conceptual, self-comprehending
+  self-grounding
+
+Adv:
+  systematically, scientifically, in the form of the concept
+  in the concept
+
+F:
+  German: der sich begreifende Begriff
+  Latin: scientia
+  Greek: epistēmē
+
+Phr:
+  the true shape in which truth exists can only be the scientific system of it [Hegel]
+  the science of it
+  to grasp the whole
+
+# ---- Hegel ----
+Def: Science, the concept grasping itself, is spirit that has won the pure element of its existence. The differences of consciousness that burdened its shapes are closed: the moments no longer appear as shapes of consciousness but as determinate concepts and their organic, self-grounded movement, in each of which truth and self-knowing are immediately one. Time, the concept merely intuited, is erased when the concept grasps itself. To each abstract moment of science there corresponds a shape of appearing spirit.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶798–805
+    ¶806
+  The Encyclopaedia Logic
+    §9
+    §17
+  The Philosophy of Mind
+    §387
+    §572
+    §574
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 452
+  The Philosophy of History
+    Werke 12, S. 293
+  Jena Writings
+    Werke 2, S. 509
+  Aphorisms from the Wastebook
+    Werke 2, S. 545
+Citations:
+  Spirit has won the pure element of its existence, the concept.
+    — The Phenomenology of Spirit ¶805 (tr. Pinkard)
+    DE: Er hat das reine Element seines Daseins, den Begriff, gewonnen.
+    — Phänomenologie des Geistes, Werke 3, S. 588
+  The moments of its movement no longer exhibit themselves in that movement as determinate shapes of consciousness; rather, as the difference in consciousness has returned into the self, the moments exhibit themselves as determinate concepts and as the organic self-grounded movement of these concepts.
+    — The Phenomenology of Spirit ¶805 (tr. Pinkard)
+    DE: Die Momente seiner Bewegung stellen sich in ihr nicht mehr als bestimmte Gestalten des Bewußtseins dar, sondern, indem der Unterschied desselben in das Selbst zurückgegangen, als bestimmte Begriffe und als die organische, in sich selbst gegründete Bewegung derselben.
+    — Phänomenologie des Geistes, Werke 3, S. 589
+  As this concept grasps itself, it sublates its temporal form, conceptually comprehends the intuiting, and is conceptually comprehended and conceptually comprehending intuiting.
+    — The Phenomenology of Spirit ¶801 (tr. Pinkard)
+    DE: … indem dieser sich selbst erfaßt, hebt er seine Zeitform auf, begreift das Anschauen und ist begriffenes und begreifendes Anschauen.
+    — Phänomenologie des Geistes, Werke 3, S. 584
+  In this way, philosophy shows itself as a circle that goes back into itself; it does not have a beginning in the same sense as the other sciences, so that the beginning only has a relation to the subject who takes the decision to philosophise, but not to the science as such.
+    — Encyclopedia §17 (tr. Geraets, Suchting and Harris)
+    DE: Auf diese Weise zeigt sich die Philosophie als ein in sich zurückgehender Kreis, der keinen Anfang im Sinne anderer Wissenschaften hat, so daß der Anfang nur eine Beziehung auf das Subjekt, als welches sich entschließen will zu philosophieren, nicht aber auf die Wissenschaft als solche hat. - Oder, was dasselbe ist …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §17, Werke 8, S. 63
+  Die Wissenschaft ist der entwickelte Zusammenhang der Idee in ihrer Totalität.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 452
+    Tr: Science is the developed connection of the idea in its totality.
+  Science contains within itself this necessity to relinquish itself of the form of the pure concept and to make the transition from the concept into consciousness.
+    — The Phenomenology of Spirit ¶806 (tr. Pinkard)
+    DE: Die Wissenschaft enthält in ihr selbst diese Notwendigkeit, der Form des reinen Begriffs sich zu entäußern, und den Übergang des Begriffs ins Bewußtsein.
+    — Phänomenologie des Geistes, Werke 3, S. 589
+  True science has its place much rather in the open field of consciousness.
+    — The Philosophy of History (tr. Sibree)
+    DE: Die wahre Wissenschaft ist vielmehr auf dem offenen Felde des Bewußtseins.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 293
+  Die bestimmte Wissenschaft ist nichts anderes als die fortgehende Darstellung und Analyse (das Wort im höheren Sinne genommen), wie das, was die Philosophie unentwickelt als eine einfache Bestimmtheit läßt, sich wieder verzweigt und selbst Totalität ist.
+    — Jenaer Schriften, Werke 2, S. 509
+    Tr: Determinate science is nothing other than the progressive presentation and analysis (taking the word in a higher sense) of how what philosophy leaves undeveloped as a simple determinacy branches out again and is itself a totality.
+  Hence the relationship of speculative science to the other sciences is simply the following: speculative science does not leave the empirical content of the other sciences aside, but recognises and uses it, and in the same way recognises and employs what is universal in these sciences, [i. e., ] the laws, the classifications,b etc., for its own content; but also it introduces other categories into these universals and gives them currency.
+    — Encyclopedia §9 (tr. Geraets, Suchting and Harris)
+    DE: Das Verhältnis der spekulativen Wissenschaft zu den anderen Wissenschaften ist insofern nur dieses, daß jene den empirischen Inhalt der letzteren nicht etwa auf der Seite läßt, sondern ihn anerkennt und gebraucht, daß sie ebenso das Allgemeine dieser Wissenschaften, die Gesetze, die Gattungen usf. anerkennt und zu ihrem eigenen Inhalte verwendet, daß sie aber auch ferner in diese Kategorien andere einführt und geltend macht.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §9, Werke 8, S. 52
+  The truth of science is a calm and quiet light, illuminating and joyous to all, like a warmth in which everything sprouts up in abundance and at the same time inner riches unfold in the broad spectrum of life. A flash of inspiration is like Capaneus who imitates this heavenly fire, but in a manner which is formal, inferior and ephemeral, being destructive and incapable of achieving any lasting life.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Die Wahrheit der Wissenschaft ist ein ruhiges, alles erleuchtendes und erfreuendes Licht sowie eine Wärme, in der alles zugleich gedeihlich hervorsprießt und die inneren Schätze in der Breite des Lebens auseinanderlegt. Der Gedankenblitz ist der Kapaneus, der dies himmlische Feuer auf eine schlechte verschwindende Weise formal vernichtend nachahmt und zu keinem bestehenden Leben zu kommen vermag.
+    — Jenaer Schriften, Werke 2, S. 545
+
+# ---- Secondary ----
+Secondary:
+  Die Subjektität des Subjekts ist als die absolute Selbstgewißheit »die Wissenschaft«. […] Die Philosophie ist als das absolute Erkennen keineswegs dadurch die Wissenschaft, daß sie darnach strebt, ihr Verfahren exakt und ihre Ergebnisse zwingend und damit sich selbst dem, was im Wesen und Rang unter ihr liegt, der wissenschaftlichen Forschung, gleich zu machen.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 133
+    Tr: The subjectness of the subject, as absolute self-certainty, is ‘science’. […] Philosophy as absolute cognition is in no way science by striving to make its procedure exact and its results compelling, and so to make itself equal to what lies beneath it in essence and rank, scientific research.
+  L’élément du savoir que peu à peu constitue la Phénoménologie n’est pas autre chose que le milieu où disparaissent immédiatement sujet et objet, c’est-à-dire le savoir de leur unité.
+    — Michel Foucault, La constitution d’un transcendantal historique dans la Phénoménologie de l’esprit de Hegel (1949), p. 99
+    Tr: The element of knowing that the Phenomenology gradually constitutes is nothing other than the medium in which subject and object immediately disappear, that is, the knowing of their unity.
+  La réflexion n’est pas en dehors de l’Absolu, c’est l’Absolu lui-même qui se réfléchit et la réflexion est elle-même absolue.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 561
+    Tr: Reflection is not outside the Absolute; it is the Absolute itself that reflects itself, and reflection is itself absolute.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Wissenschaft, um deren System es sich handelt, ist das Ganze des höchsten und eigentlichen Wissens. Dieses Wissen ist die Philosophie.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 14
+    Tr: The Science whose system is at issue is the whole of the highest and genuine knowing. This knowing is philosophy.
+  Das System ist kein beliebiger Rahmen, keine nachträgliche Ordnung, die erst zum absoluten Wissen hinzukäme, sondern das absolute Wissen ist nur begriffen, weiß sich selbst nur, wenn es sich entfaltet und darstellt im System und als System.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 24
+    Tr: The system is no arbitrary frame, no subsequent order that would only be added to absolute knowing; rather, absolute knowing is comprehended, knows itself, only when it unfolds and presents itself in the system and as system.
+  Die Wissenschaften sind im Grunde Philosophie, aber sie sind diese dergestalt, daß sie ihren eigenen Grund verlassen und sich nach ihrer Weise in dem einrichten, was die Philosophie ihnen eröffnet hat. Das ist der Bereich der τέχνη.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 194
+    Tr: The sciences are at bottom philosophy, but they are so in such a way that they abandon their own ground and settle in their own fashion into what philosophy has opened up for them. That is the realm of τέχνη.
+  »System der Wissenschaft« besagt: Die Wissenschaft ist in sich die absolute Organisation der Absolutheit des Absoluten. […] Die Wissenschaft ist das Subjekt des Systems, nicht ihr Objekt.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 199
+    Tr: ‘System of Science’ means: science is in itself the absolute organization of the absoluteness of the absolute. […] Science is the subject of the system, not its object.

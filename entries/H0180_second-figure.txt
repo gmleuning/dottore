@@ -1,0 +1,45 @@
+# 180 Second Figure
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › γ. Syllogism › a. Syllogism of Existence (Qualitative Syllogism)
+G: Zweite Figur
+Gloss: The form of inference whose connecting term is an individual instance.
+HGloss: The universal joined to the particular through the singular: P–S–U.
+
+N:
+  second figure; P–S–U, particular–singular–universal; individual as middle term
+  U-S-P, the singular as middle, the mean as individual, the particular conclusion
+
+V:
+  infer through the individual
+  mediate, conclude, infer through the singular
+
+Adj:
+  secondary, negative-concluding
+  second-figure, singular, mediating
+
+Adv:
+  in the second figure
+  through the individual
+
+F:
+  Latin: Cesare, Camestres, Festino, Baroco, figura secunda
+
+Phr:
+  no fish is a mammal
+  every whale is a mammal
+  therefore no whale is a fish
+  by example
+
+# ---- Hegel ----
+Def: The second figure, particular, singular, universal, expresses the truth of the first: that something is joined to a universal quality not in and for itself but by means of a contingency, in a singular, which is therefore the true middle. Since a conclusion is mediated, it contains negation. One premise is already mediated by the first syllogism, so that the two presuppose each other, and the terms exchange places.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › The syllogism › The syllogism of existence › The second figure
+Citations:
+  The truth of the first qualitative syllogism is that something is not in and for itself united to a qualitative determinateness which is a universal, but is united to it by means of a contingency or in a singularity.
+    — The Science of Logic, The syllogism of existence › The second figure (tr. di Giovanni)
+    DE: Die Wahrheit des ersten qualitativen Schlusses ist, daß etwas mit einer qualitativen Bestimmtheit als einer allgemeinen nicht an und für sich zusammengeschlossen ist, sondern durch eine Zufälligkeit oder in einer Einzelheit.
+    — Wissenschaft der Logik II, Werke 6, S. 365
+  [T]he second syllogism thus presupposes the first just as, conversely, the first presupposes the second.
+    — The Science of Logic, The syllogism of existence › The second figure (tr. di Giovanni)
+    DE: … der zweite Schluß setzt daher den ersten voraus, so wie umgekehrt der erste den zweiten voraussetzt.
+    — Wissenschaft der Logik II, Werke 6, S. 365

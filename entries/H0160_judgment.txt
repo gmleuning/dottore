@@ -1,0 +1,115 @@
+# 160 Judgment
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity
+G: Urteil
+Gloss: A statement joining a subject to a predicate, saying that an individual is of a certain kind; the dividing of a concept into its parts.
+HGloss: The concept's own self-division into its moments, an original division (Ur-teil): the singular is the universal.
+
+N:
+  judgment, proposition, statement, assertion, predication, declaration, affirmation, enunciation, pronouncement, verdict, finding, ruling, decision, determination, opinion, sentence; subject and predicate, copula; division of the concept, self-division
+
+V:
+  judge, adjudge, adjudicate, assess, appraise, evaluate, estimate, pronounce, rule, decide, determine, declare, assert, affirm, predicate, state, hold, deem, consider, reckon; divide, sunder
+  pass judgment
+  conclude
+  appreciate, value, rate
+  subdivide
+
+Adj:
+  judicial, judgmental, judicatory, judicative, judicious, evaluative, predicative, propositional, assertoric, declarative, apophantic
+
+Adv:
+  in judgment, judicially, in my judgment, to my mind, in my estimation
+  by judgment
+
+F:
+  German: Diremption, Ur-teilung, Aussage, aussagen, Satz, Rede
+  Latin: iudicium, subiectum et praedicatum, me judice, praedicatio, praedicare, propositio, praemissa, oratio, oratio enuntiativa, sententia, elocutio, enuntiatio, sermo
+  Greek: krisis, apophansis, lekton, katēgoria, katēgorō, protasis, logos, phasis, apophasis, logos apophantikos, thesis, axiōma
+  Arabic: ḥukm [judgment], qaḍiyya [proposition]
+  Korean: pandan [judgment]
+  French: dictum, dit, énoncé, énonçable, exprimable, prédication, prédiquer, attribuer, phrase
+  Italian: attribuzione, attribuire
+
+Phr:
+  judge not, that ye be not judged [Bible]
+  every judgment is an Ur-teil, an original division [Hölderlin]
+  to pass judgment
+
+# ---- Hegel ----
+Def: Judgement is the determinateness of the concept posited in the concept itself, the concept's own dividing and setting its determinations against each other. It is the other function of the concept beside conceiving, its first realization. It contains two self-standing sides, subject and predicate, which are determined only through the judgement itself, and their connection is the unity of the concept. Its development into a series of forms is the progressive determination of the concept. Hegel reads the word as Ur-teil, an original division, which he takes to express the unity of the concept as first and its distinction as original partition. Not every proposition (Satz) is a judgement: 'my friend N. has died' is a mere proposition, and would be a judgement only if it were in question whether he was really dead or only seemed so.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment
+  The Encyclopaedia Logic
+    §166
+    §167
+    §172
+    §181
+  The Phenomenology of Spirit
+    ¶61
+    ¶536
+    ¶664
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 437
+  Early Writings
+    Werke 1, S. 251
+Citations:
+  Judgment is the determinateness of the concept posited in the concept itself.
+    — The Science of Logic, Judgment (tr. di Giovanni)
+    DE: Das Urteil ist dies Setzen der bestimmten Begriffe durch den Begriff selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 301
+  Judging is therefore another function than conceiving; or rather, it is the other function of the concept, for it is the determining of the concept through itself.
+    — The Science of Logic, Judgment (tr. di Giovanni)
+    DE: Das Urteilen ist insofern eine andere Funktion als das Begreifen oder vielmehr die andere Funktion des Begriffes, als es das Bestimmen des Begriffes durch sich selbst ist …
+    — Wissenschaft der Logik II, Werke 6, S. 301–302
+  The syllogism is the unity of the Concept and the judgment; it is the Concept as the simple identity into which the form-distinctions of the judgment have returned, and it is judgment, insofar as it is posited at the same time in reality, i. e., in the distinction of its determinations.
+    — Encyclopedia §181 (tr. Geraets, Suchting and Harris)
+    DE: Der Schluß ist die Einheit des Begriffes und des Urteils; - er ist der Begriff als die einfache Identität, in welche die Formunterschiede des Urteils zurückgegangen sind, und Urteil, insofern er zugleich in Realität, nämlich in dem Unterschiede seiner Bestimmungen gesetzt ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §181, Werke 8, S. 331
+  The nature of judgment, or of the proposition per se, which includes the difference between subject and predicate within itself, is destroyed by the speculative judgment, and the identical proposition, which the former comes to be, contains the counter-stroke to those relations. – This conflict between the form of a proposition per se and the unity of the concept which destroys that form is similar to what occurs in the rhythm between meter and accent.
+    — The Phenomenology of Spirit ¶61 (tr. Pinkard)
+    DE: Formell kann das Gesagte so ausgedrückt werden, daß die Natur des Urteils oder Satzes überhaupt, die den Unterschied des Subjekts und Prädikats in sich schließt, durch den spekulativen Satz zerstört wird und der identische Satz, zu dem der erstere wird, den Gegenstoß zu jenem Verhältnisse enthält. - Dieser Konflikt der Form eines Satzes überhaupt und der sie zerstörenden Einheit des Begriffs ist dem ähnlich, der im Rhythmus zwischen dem Metrum und dem Akzente stattfindet.
+    — Phänomenologie des Geistes, Werke 3, S. 59
+  Judgment is the self-diremption of the concept; therefore, it is by starting from the unity of the concept as ground that the judgment is considered in accordance with its true objectivity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil ist die Diremtion des Begriffs durch sich selbst; diese Einheit ist daher der Grund, von welchem aus es nach seiner wahrhaften Objektivität betrachtet wird. Es ist insofern die ursprüngliche Teilung des ursprünglich Einen; das Wort Urteil bezieht sich hiermit auf das, was es an und für sich ist.
+    — Wissenschaft der Logik II, Werke 6, S. 304
+  In jedem Urteil nämlich ist das Subjekt eine vorausgesetzte Vorstellung, welche im Prädikate bestimmt, d. h. auf eine allgemeine Weise durch den Gedanken bestimmt, d. h. von der Inhaltsbestimmungen angegeben werden sollen, wenn auch diese allgemeine Weise - wie bei sinnlichen Prädikaten, rot, hart usf. —, d. i. sozusagen der Anteil des Gedankens ganz nur die leere Form der Allgemeinheit ist.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 437
+    Tr: For in every judgment the subject is a presupposed representation, which is supposed to be determined in the predicate, that is, determined in a universal way by thought, that is, by which determinations of content are to be stated, even if this universal way (as with sensuous predicates, red, hard and so on), that is, so to speak, thought's share, is only the empty form of universality.
+  In judgment the first, as subject, conveys the reflective semblance of an independent subsistence, whereas it is in fact sublated in the predicate as in its other; this negation is indeed contained in the content of the above propositions, but their positive form contradicts the content; consequently, what is contained in them is not posited – whereas this was precisely the intent behind the use of a proposition.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Im Urteile hat das Erste als Subjekt den Schein eines selbständigen Bestehens, da es vielmehr in seinem Prädikate als seinem Anderen aufgehoben ist; diese Negation ist in dem Inhalte jener Sätze wohl enthalten, aber ihre positive Form widerspricht demselben; es wird somit das nicht gesetzt, was darin enthalten ist, — was gerade die Absicht, einen Satz zu gebrauchen, wäre.
+    — Wissenschaft der Logik II, Werke 6, S. 562
+  The judgment is usually taken in a subjective sense, as an operation and a form, which occurs only in thinking that is conscious of itself.
+    — Encyclopedia §167 (tr. Geraets, Suchting and Harris)
+    DE: Das Urteil wird gewöhnlich in subjektivem Sinn genommen, als eine Operation und Form, die bloß im selbstbewußten Denken vorkomme.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §167, Werke 8, S. 318
+  Judgment is this positing of the determinate concepts through the concept itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Urteil ist dies Setzen der bestimmten Begriffe durch den Begriff selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 301
+  The judgment is usually considered to be a combination of concepts, and indeed of concepts of diverse sorts.
+    — Encyclopedia §166, Addition (tr. Geraets, Suchting and Harris)
+    DE: Das Urteil pflegt als eine Verbindung von Begriffen, und zwar von verschiedenartigen Begriffen betrachtet zu werden.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §166 Zusatz, Werke 8, S. 317
+  Vereinigung und Sein sind gleichbedeutend; in jedem Satz drückt das Bindewort »ist« die Vereinigung des Subjekts und Prädikats aus - ein Sein; Sein kann nur geglaubt werden; Glauben setzt ein Sein voraus
+    — Frühe Schriften, Werke 1, S. 251
+    Tr: Union and being mean the same; in every proposition the copula "is" expresses the union of subject and predicate, a being; being can only be believed; believing presupposes a being.
+
+# ---- Secondary ----
+Secondary:
+  Le Jugement (Urteil) énonce la division originaire, il est l'identité relative, la médiation encore immédiate.
+    — Jean Hyppolite, Logique et existence (1953), p. 130
+    Tr: Judgment (Urteil) states the original division; it is relative identity, mediation that is still immediate.
+  In Hegel’s view, in every judgment we get at least a partial glimpse of the fundamental identity between the structure of our thought and the structure of reality itself, and the function of the totality of our judgments is nothing less than to provide absolute knowledge of this identity, which is the culmination of philosophy itself.
+    — Paul Guyer, „Thought and Being: Hegel’s Critique of Kant’s Theoretical Philosophy“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 179
+  Im Satz wird das »ist« ausgesprochen. In dieses ruhige »ist« des gemeinen Satzes bringt Hegel die absolute Unruhe der Absolvenz. Diese Unruhe wirklich zu machen, diesem allein gilt das ganze Werk seiner Philosophie.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 93
+    Tr: In the proposition the "is" is spoken. Into this calm "is" of the ordinary proposition Hegel brings the absolute unrest of absolvence. To make this unrest actual: to this alone the whole work of his philosophy is devoted.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  « Penser, c’est juger », mais le jugement n’est pas une liaison plus ou moins arbitraire de représentations, il présente au contraire la division primordiale de ce qui est originairement un.
+    — Jean Hyppolite, Logique et existence (1953), p. 168
+    Tr: “To think is to judge”, but judgment is not a more or less arbitrary linking of representations; on the contrary it presents the primordial division of what is originally one.

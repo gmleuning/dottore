@@ -1,0 +1,59 @@
+# 173 Judgment of the Concept
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment
+G: Urteil des Begriffs
+Gloss: A judgment that measures a thing against what it ought to be: good, bad, true, beautiful.
+HGloss: The judgment of the concept, in which the subject is measured against its concept, its ought.
+
+N:
+  judgment of the concept; value judgment, evaluation, appraisal, assessment, verdict, normative judgment, critical judgment, taste, criticism, critique, rating, grading, review; good, bad, true, false, right, wrong, beautiful, ugly; ideal measure, standard, norm, criterion
+  valuation, appraisement
+  discrimination, distinction, appreciation of difference, estimation &c H0071
+  model, pattern, paradigm
+  the judgment of value, evaluative judgment
+  scaling, leveling
+
+V:
+  evaluate, appraise, assess, rate, grade, rank, judge, criticize, critique, review, approve, disapprove, commend, condemn
+  measure, value
+  estimate, appreciate
+  measure against the ought
+
+Adj:
+  evaluative, normative, critical, axiological, appraisive, judgmental, ideal
+  correct
+  appraising
+
+Adv:
+  by any standard, on the merits, in the final analysis, judged by its own concept
+  evaluatively, normatively
+
+Phr:
+  by their fruits ye shall know them [Bible]
+  weighed in the balances and found wanting [Bible]
+  as it should be
+  up to standard
+
+# ---- Hegel ----
+Def: The judgement of the concept is that in which the predicate, such as good, bad, true or right, measures the fact against its concept as an ought it presupposes. It has been called the judgement of modality and taken to concern only the copula's value for thought, but it is objective and the truth of the earlier judgements, since it rests on the concept itself and not on external reflection. It is assertoric, then problematic, then apodictic.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of the concept
+  The Encyclopaedia Logic
+    §171
+Citations:
+  The judgment of the concept has been called the judgment of modality, and has been regarded as containing the form of the connection of subject and predicate as this obtains in an external understanding, and as concerned with the value of the copula only in connection with thought.
+    — The Science of Logic, Judgment › The judgment of the concept (tr. di Giovanni)
+    DE: Man hat das Urteil des Begriffs Urteil der Modalität genannt und sieht es dafür an, daß es die Form enthalte, wie die Beziehung des Subjekts und Prädikats sich in einem äußerlichen Verstände verhalte, und daß es den Wert der Kopula nur in Beziehung auf das Denken angehe.
+    — Wissenschaft der Logik II, Werke 6, S. 344
+  But the judgment of the concept is instead objective and, as contrasted with the others, it is the truth, for it rests on the concept precisely in its determinateness as concept, not in some external reflection or with reference to some subjective, that is, accidental, thought.
+    — The Science of Logic, Judgment › The judgment of the concept (tr. di Giovanni)
+    DE: Das Urteil des Begriffs ist vielmehr das objektive und die Wahrheit gegen sie, eben weil ihm der Begriff, aber nicht in äußerer Reflexion oder in Beziehung auf ein subjektives, d. h. zufälliges Denken, in seiner Bestimmtheit als Begriff zugrunde liegt.
+    — Wissenschaft der Logik II, Werke 6, S. 345
+  The inner ground of this system of the judgment must be sought in the fact that, since the Concept is the ideal unity of being and essence, the unfolding of it that comes about in the judgment must also, first of all, reproduce these two stages in a conceptual transformation, while the Concept itself shows itself to be what determines the genuine judgment.
+    — Encyclopedia §171, Addition (tr. Geraets, Suchting and Harris)
+    DE: Der innere Grund dieser Systematik des Urteils ist darin zu suchen, daß, da der Begriff die ideelle Einheit des Seins und des Wesens ist, seine im Urteil zustande kommende Entfaltung auch zunächst diese beiden Stufen in begriffsmäßiger Umbildung zu reproduzieren hat, während er selbst, der Begriff, sich dann als das wahrhafte Urteil bestimmend erweist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §171 Zusatz, Werke 8, S. 322
+  Fourth, since in this essential identity the difference of subject and predicate has become a form, the judgment becomes subjective; it entails the opposition of the concept and its reality and the comparison of the two; it is the judgment of the concept.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Viertens, indem in dieser wesentlichen Identität der Unterschied des Subjekts und Prädikats zu einer Form geworden, so wird das Urteil subjektiv; es enthält den Gegensatz des Begriffes und seiner Realität und die Vergleichung beider; es ist das Urteil des Begriffs.
+    — Wissenschaft der Logik II, Werke 6, S. 310

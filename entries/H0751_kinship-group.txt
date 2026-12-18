@@ -1,0 +1,52 @@
+# 751 Kinship Group
+# Spirit › 2. Objective Spirit › III. Ethical Life › α. Family › b. Family Resources
+G: Stamm
+Gloss: A group bound by blood relationship; clan.
+HGloss: The tribe or clan, the family's wider natural relations.
+
+N:
+  kinship group; clan, tribe, lineage, kin group, phratry, sept &c H0742, house, stock, extended family, blood relations
+  stem, stirps, line, family, extraction
+  race, strain, breed, nation
+  consanguinity, relationship, blood, parentage &c H0742, filiation, affiliation, agnation†, family connection, family tie
+  pedigree, genealogy, ancestry, descent, line of ancestors
+  kin, kinsfolk, the wider family
+
+V:
+  descend, belong, trace one's lineage
+  relate, be akin
+
+Adj:
+  tribal, clannish, kindred, ancestral, consanguineous
+  related, akin, of the blood, allied, collateral, cognate, agnate
+  gentilitial
+
+Adv:
+  by blood, by descent
+  in kinship
+
+F:
+  Latin: gens, stirps
+  Sanskrit: gotra [lineage]
+  Chinese: zongzu [lineage]
+
+Phr:
+  blood will tell
+  kith and kin
+  one's own flesh and blood
+
+# ---- Hegel ----
+Def: The kinship group is the wider circle of clan or house from which the partners of a new family come. The new family is self-subsistent and based on ethical love, while its tie to the clan rests only on consanguinity; an individual's property is therefore essentially connected with the marriage and only remotely with the clan.
+Texts:
+  The Philosophy of Right
+    §172
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 129
+Citations:
+  A marriage brings into being a new family which is self-subsistent and independent of the clans or ‘houses’ from which its members have been drawn. The tie between these and the new family has a natural basis—consanguinity—but the new family is based on ethical love.
+    — The Philosophy of Right §172 (tr. Knox, rev. Houlgate)
+    DE: Durch eine Ehe konstituiert sich eine neue Familie, welche ein für sich Selbständiges gegen die Stämme oder Häuser ist, von denen sie ausgegangen ist; die Verbindung mit solchen hat die natürliche Blutsverwandtschaft zur Grundlage, die neue Familie aber die sittliche Liebe.
+    — Grundlinien der Philosophie des Rechts, §172, Werke 7, S. 324
+  Die Dauer ist nur Dauer des Stammes, der Familie, überhaupt der natürlichen Allgemeinheit.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 129
+    Tr: The duration is only the duration of the stock, the family, natural universality in general.

@@ -1,0 +1,93 @@
+# 611 The Truth of Enlightenment
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › ii. Self-Alienated Spirit: Culture › 2. Enlightenment
+G: Die Wahrheit der Aufklärung
+Gloss: What critical reason comes to hold as true: the useful, and a supreme being beyond all knowing.
+HGloss: The truth of the Enlightenment, the useful and an empty supreme being.
+
+N:
+  the truth of enlightenment; utility, usefulness &c H0208, the useful, utilitarianism &c H0730, instrumental reason, deism, the supreme being, pure matter, materialism, the empty beyond
+  efficacy, efficiency, adequacy, service, stead, help &c H0792, applicability, subservience &c H0208, function &c H0763, value, worth &c H0730, money's worth, productiveness &c H0306, utilization &c H0688, step in the right direction, ableness†, enablement
+  atheism, hylotheism†, positivism, nihilism
+  atheist, skeptic, unbeliever, deist, infidel, freethinker, rationalist, giaour, somatist†, theophobist†
+  natural philosophy, physical science
+  benefit
+  common weal, commonwealth public good, public interest
+  the absolute being without predicates
+
+V:
+  use, utilize, exploit, make useful, serve
+  be useful, avail, subserve &c H0208, conduce &c H0405, answer, serve one's turn, answer a purpose, serve a purpose
+  turn to account, turn to use
+  reduce to utility, profit
+
+Adj:
+  useful &c H0208, utilitarian, instrumental, practical, deistic, materialist
+  of use, serviceable, proficuous†, good for, subservient &c H0208, conducive &c H0405, subsidiary &c H0792
+  philanthropic, humanitarian
+
+Adv:
+  usefully, instrumentally
+  for use
+
+F:
+  German: Nützlichkeit, Enttäuschung
+  Latin: cui bono &c H0726
+  French: être suprême, désillusion
+  Arabic: maṣlaḥa [public interest, utility]
+  Spanish: desengaño [disenchantment]
+  Catalan: desengany
+  Italian: disinganno
+  Portuguese: desengano
+
+Phr:
+  everything is useful [Hegel on Enlightenment]
+  the greatest happiness of the greatest number [Bentham]
+  the greatest good
+  what's in it for me?
+
+# ---- Hegel ----
+Def: The truth of Enlightenment appears when pure insight, victorious, differentiates itself within itself. As pure thinking whose differences are no differences, its absolute essence collapses into the dull weaving of spirit in itself, and can be named either pure thought or pure thinghood, without recognizing that the two are the same. What brings the sides together is the useful, in which consciousness finds its concept; but the useful is still partly an object, and its withdrawal into the self gives rise to absolute freedom.
+Texts:
+  The Phenomenology of Spirit
+    ¶573
+    ¶¶574–581
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 342
+  Aphorisms from the Wastebook
+    Werke 2, S. 540
+Citations:
+  It is the concept alienated from itself – for the concept still remains here at the stage of this alienation
+    — The Phenomenology of Spirit ¶574 (tr. Pinkard)
+    DE: Der sich selbst entfremdete Begriff - denn er steht hier noch auf der Stufe dieser Entfremdung …
+    — Phänomenologie des Geistes, Werke 3, S. 425
+  This distinguishing of what is not distinguished thereby consists exactly in the absolute concept’s making itself its own object, and, over and against that movement, in its positing itself as the essence.
+    — The Phenomenology of Spirit ¶574 (tr. Pinkard)
+    DE: Dieses Unterscheiden des Nichtunterschiedenen besteht gerade darin, daß der absolute Begriff sich selbst zu seinem Gegenstande macht und jener Bewegung gegenüber sich als das Wesen setzt.
+    — Phänomenologie des Geistes, Werke 3, S. 424
+  Die Aufklärung, diese Eitelkeit des Verstandes, ist die heftigste Gegnerin der Philosophie; sie nimmt es übel, wenn diese die Vernunft in der christlichen Religion aufzeigt, wenn sie zeige, daß das Zeugnis des Geistes, der Wahrheit in der Religion niedergelegt ist.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 342
+    Tr: The Enlightenment, this vanity of the understanding, is the most vehement opponent of philosophy; it takes it amiss when philosophy shows the reason in the Christian religion, when it shows that the witness of the spirit, of truth, is laid down in religion.
+  In the closer examination of the positive result, which, to the Enlightenment, is the truth, it will turn out that the stain is in itself already sublated.
+    — The Phenomenology of Spirit ¶573 (tr. Pinkard)
+    DE: Sie wird diesen Makel aufheben; aus der näheren Betrachtung des positiven Resultates, das ihr die Wahrheit ist, wird sich ergeben, daß er an sich darin schon aufgehoben ist.
+    — Phänomenologie des Geistes, Werke 3, S. 424
+  A party may be said to exist when it falls apart internally. Thus the case of Protestantism, whose differences are now supposed to coincide in the attempts at unification - a proof that it no longer exists. For in falling apart the inner difference establishes itself as what is real.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Eine Partei ist dann, wenn sie in sich zerfällt. So der Protestantismus, dessen Differenzen jetzt in Unionsversuchen zusammenfallen sollen; - ein Beweis, daß er nicht mehr ist. Denn im Zerfallen konstituiert sich die innere Differenz als Realität.
+    — Jenaer Schriften, Werke 2, S. 540
+
+# ---- Secondary ----
+Secondary:
+  Wie sehr diese Theorie der wechselseitigen Exploitation, die Bentham bis zum Ueberdruß ausführte, schon im Anfange dieses Jahrhunderts als eine Phase des vorigen aufgefaßt werden konnte, beweist Hegel in der Phänomenologie. Siehe daselbst das Kapitel: Der Kampf der Aufklärung mit dem Aberglauben, wo die Brauchbarkeitstheorie als das letzte Resultat der Aufklärung dargestellt wird.
+    — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 466
+    Tr: Hegel in the Phenomenology shows how far this theory of mutual exploitation, which Bentham worked out ad nauseam, could already at the start of this century be grasped as a phase of the last one. See there the chapter The Struggle of Enlightenment with Superstition, where the theory of utility is presented as the last result of Enlightenment.
+  On dirait qu’en réduisant tout le spéculatif à l’humain, l’« Aufklärung » parvient à un monde sans aucune profondeur, un monde où les choses sont seulement ce qu’elles sont immédiatement, où les individus sont cloisonnés dans leur égoïsme naturel et ne se rattachent les uns aux autres que par la considération de leur intérêt.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), pp. 432–433
+    Tr: It would seem that, by reducing everything speculative to the human, the Enlightenment arrives at a world without any depth, a world where things are only what they immediately are, where individuals are walled off in their natural egoism and are connected to one another only by regard for their interest.
+  Nothing human is actually "perfect," but everything is perfectible; this is the Faith of the Enlightenment. We are no longer in Faith’s cultural world of Good and Bad. The standard of perfection now is "usefulness"; and like everything she comprehends, the singular human being exists to be useful to her fellows.
+    — H. S. Harris, Hegel’s Ladder, vol. 2: The Odyssey of Spirit (1997), p. 356
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  The world of Insight is a universe of mutual exploitation, and the self is both instrument and user.
+    — H. S. Harris, Hegel’s Ladder, vol. 2: The Odyssey of Spirit (1997), p. 356

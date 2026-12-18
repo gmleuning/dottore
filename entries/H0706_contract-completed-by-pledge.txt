@@ -1,0 +1,61 @@
+# 706 Contract Completed by Pledge
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract
+G: Vertrag mit Sicherheitsleistung
+Gloss: An agreement backed by a pledge.
+HGloss: The contract made complete by a pledge, which secures its performance.
+
+N:
+  contract completed by pledge; pledge, security, guarantee, collateral, surety, bail, caution, earnest, pawn
+  guaranty, gage, warranty, bond, tie, debenture, hypothecation, bill of sale, lien, pignoration†, real security, vadium†
+  sponsor, cosponsor, sponsion†, sponsorship, mainpernor†, hostage, cojuror†
+  stake, deposit, handsel
+  troth†, plight, word of honor
+  promissory note, bill, bill of exchange, I.O.U, personal security, covenant, specialty, parole &c H0692
+  suretyship
+  caveat
+
+V:
+  pledge, pawn, guarantee, secure, stand surety, put up collateral
+  give security, give bail, give substantial bail, go bail, impawn†, spout, mortgage, hypothecate, impignorate†
+  warrant, warrantee, assure, accept, indorse†, underwrite, insure, cosign, countersign
+  lend on security &c H0693
+  hold in pledge
+  hold out an expectation, contract an obligation, become bound to, become sponsor for, answer for, be answerable for
+  ensure
+
+Adj:
+  pledged, secured, guaranteed, collateral, pawned
+  bound, committed
+
+Adv:
+  in pledge, as security, in pawn
+  on pledge
+
+F:
+  Latin: pignus, arrha [earnest money]
+  Greek: hypothēkē
+
+Phr:
+  as surety
+  to put up as collateral
+  bonis avibus [Lat.]
+  gone where the woodbine twineth
+
+# ---- Hegel ----
+Def: The completion of a contract by pledge secures its performance where ownership and possession are separated, as in letting or in an undertaking not completed at once. The pledge puts or keeps me in actual possession of the value that is, or is to become, my property, though not of the specific thing itself.
+Texts:
+  The Philosophy of Right
+    §79
+    §80
+Citations:
+  C. Completion of a contract (cautio) through giving a pledge.
+    — The Philosophy of Right §80 (tr. Knox, rev. Houlgate)
+    DE: Vervollständigung eines Vertrags (cautio) durch Verpfändung.
+    — Grundlinien der Philosophie des Rechts, §80, Werke 7, S. 167
+  Now what the pledge effects is that in the one case I remain, and in the other case I am put, in actual possession of the value as that which is still or has already become my property, without in either case being in possession of the specific thing which I am handing over or which is to be mine.
+    — The Philosophy of Right §80 (tr. Knox, rev. Houlgate)
+    DE: Daß ich nun auch im wirklichen Besitze des Werts, als welcher noch oder bereits mein Eigentum ist, in dem einen Falle bleibe oder in dem anderen Falle darein gesetzt werde, ohne daß ich im Besitze der spezifischen Sache bin, die ich überlasse oder die mir werden soll, dies wird durch das Pfand bewirkt - eine spezifische Sache …
+    — Grundlinien der Philosophie des Rechts, §80, Werke 7, S. 167
+  Beim Vertrage wurde der Unterschied gemacht, daß durch die Übereinkunft (Stipulation) zwar das Eigentum mein wird, ich aber den Besitz nicht habe und diesen durch Leistung erst erhalten soll.
+    — Grundlinien der Philosophie des Rechts, §79, Werke 7, S. 169
+    Tr: With contract the distinction was made that through the agreement (stipulation) the property does become mine, but I do not have possession and am to receive it only through performance.

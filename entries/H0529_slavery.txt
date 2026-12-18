@@ -1,0 +1,84 @@
+# 529 Slavery
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › b. Recognitive Self-Consciousness › ii. Mastery and Servitude
+G: Sklaverei
+Gloss: The condition of one who is owned by another.
+HGloss: The servant as a thing for the master, a consciousness owned by another.
+
+N:
+  slavery; bondage, enslavement, thraldom, serfdom, servitude, captivity, chattel slavery, the yoke, chains, fetters, shackles; slave, bondsman, bondswoman, serf, thrall, helot, villein, chattel
+  subjection, dependence, dependency, subordination, thralldom, enthrallment, subjugation, feudalism, feudality†, vassalage, villenage, involuntary servitude, conquest
+  vassal, bondslave†, odalisque, villian, beadsman†, bedesman†, pensioner, pensionary, client, dependant, hanger on, satellite, parasite &c H0605, led captain, ward, hireling, mercenary, puppet, tool, creature, almsman†
+  service, servitorship†, tendence†, employ, tutelage, clientship†, liability &c H0144, constraint &c H0714, oppression &c H0794, yoke &c H0719, submission &c H0794, obedience &c H0794
+  bond, bandage, irons, pinion, gyve, trammel, manacle, handcuff, straight jacket, strait jacket, strait-jacket, strait-waistcoat, hopples†, vice, vise
+  churl, ryot, fellah, carle, kern, chuff
+  chattelhood
+  helotry
+
+V:
+  enslave, enthral, subjugate, shackle, fetter, chain, bind; serve &c H0530, toil, slave
+  break in, tame, master &c H0209, tread down, tread under foot, weigh down, drag at one's chariot wheels, reduce to subjection, reduce to slavery, enthrall, inthrall†, bethrall†, lead captive, take into custody &c H0714, rule &c H0796, drive into a corner, hold at the sword's point, keep under, hold in bondage, hold in leading strings, hold in swaddling clothes
+  enchain, fasten &c H0271, entrammel†, bridle, muzzle, hopple, gag, tie one's hands, hobble, bind hand and foot, swathe, swaddle, pin down, tether, picket, tie down, tie up, secure, forge fetters, disable, hamstring &c H0133, inwrap†
+  drudge
+  obey &c H0794, submit &c H0794
+  own
+
+Adj:
+  enslaved, servile, slavish, bonded, captive, unfree, in chains
+  cringing, groveling, abject
+  subject, dependent, subordinate, feudal, feudatory, in subjection to, under control, in leading strings, in harness, subjected, constrained &c H0714, downtrodden, overborne, overwhelmed, under the lash, on the hip, led by the nose, henpecked, the puppet of, the sport of, the plaything of, under one's orders, under one's command, under one's thumb, a slave to, at the mercy of, in the power of, in the hands of, in the clutches of, at the feet of, at one's beck and call &c H0794, liable &c H0144, parasitical, stipendiary
+  imprisoned, jailed
+
+Adv:
+  in chains, in bondage, slavishly
+
+F:
+  Latin: servitus, servus, adscriptus gleboe
+  Greek: douleia, doulos
+  French: ame damnee, protege
+
+Phr:
+  man is born free, and everywhere he is in chains [Rousseau]
+  slaves - in a land of light and law [Whittier]
+
+# ---- Hegel ----
+Def: Slavery is the historical shape of the relation of master and bondsman among peoples who had not risen to the concept of absolute freedom. The Greeks and Romans did not know that the human being as such, as this universal I and rational self-consciousness, is entitled to freedom; they held a person free only if born free. Freedom still had the character of something natural, and so there was slavery in their free states and war by slaves seeking recognition of their human rights.
+Texts:
+  The Philosophy of Mind
+    §433
+  Lectures on the Philosophy of Religion
+  Jena Writings
+    Werke 2, S. 491
+  The Philosophy of History
+    Werke 12, S. 129
+    Werke 12, S. 311
+    Werke 12, S. 403–404
+Citations:
+  As regards the historicity of the relationship under discussion, it can be remarked that the ancient peoples, the Greeks and Romans, had not yet risen to the concept of absolute freedom, since they did not know that man as such, as this universal I, as rational self-consciousness, is entitled to freedom.
+    — Encyclopedia §433, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Was das Geschichtliche des in Rede stehenden Verhältnisses betrifft, so kann hier bemerkt werden, daß die antiken Völker, die Griechen und Römer, sich noch nicht zum Begriff der absoluten Freiheit erhoben hatten, da sie nicht erkannten, daß der Mensch als solcher …
+    — Enzyklopädie III: Die Philosophie des Geistes, §433 Zusatz, Werke 10, S. 223
+  With them, therefore, freedom still had the determination of naturalness. That is why there was slavery in their free states and bloody wars arose among the Romans in which the slaves tried to free themselves, to obtain recognition of their eternal human rights.
+    — Encyclopedia §433, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Freiheit hatte also bei ihnen noch die Bestimmung der Natürlichkeit. Deshalb gab es in ihren Freistaaten Sklaverei und entstanden bei den Römern blutige Kriege, in denen die Sklaven sich frei zu machen, zur Anerkennung ihrer ewigen Menschenrechte zu gelangen suchten.
+    — Enzyklopädie III: Die Philosophie des Geistes, §433 Zusatz, Werke 10, S. 224
+  Jenes Verhältnis der Sklaverei ist in der empirischen Erscheinung der Universalität des römischen Reichs von selbst verschwunden; in dem Verluste der absoluten Sittlichkeit und mit der Erniedrigung des edlen Standes sind sich die beiden vorher besonderen Stände gleich geworden, und mit dem Aufhören der Freiheit hat notwendig die Sklaverei aufgehört.
+    — Jenaer Schriften, Werke 2, S. 491
+    Tr: That relation of slavery vanished of itself in the empirical appearance of the universality of the Roman Empire; in the loss of absolute ethical life, and with the degradation of the noble estate, the two formerly particular estates became equal, and with the ending of freedom slavery necessarily ended.
+  Die Sklaverei ist an und für sich Unrecht, denn das Wesen des Menschen ist die Freiheit, doch zu dieser muß er erst reif werden.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 129
+    Tr: Slavery is in and for itself wrong, for the essence of the human being is freedom; but for this he must first become ripe.
+  Erstens: die Sklaverei ist im Christentum unmöglich, denn der Mensch ist jetzt als Mensch nach seiner allgemeinen Natur in Gott angeschaut; jeder Einzelne ist ein Gegenstand der Gnade Gottes und des göttlichen Endzwecks: Gott will, daß alle Menschen selig werden.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 403–404
+    Tr: First: slavery is impossible in Christianity, for the human being is now intuited as human being, according to his universal nature, in God; each singular person is an object of God's grace and of the divine final end: God wills that all human beings be saved.
+  Slavery does not cease until the Will has been infinitely self-reflected—until Right is conceived as appertaining to every freeman, and the term freeman is regarded as a synonyme for man in his generic nature as endowed with Reason.
+    — The Philosophy of History (tr. Sibree)
+    DE: Die Sklaverei hört erst auf, wenn der Wille unendlich in sich reflektiert ist, wenn das Recht gedacht ist als dem Freien zukommend, der Freie aber der Mensch ist nach seiner allgemeinen Natur als mit Vernunft begabt.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 311
+
+# ---- Secondary ----
+Secondary:
+  But now this young lecturer, still only in his early thirties, made the audacious move to reject these earlier versions … and to inaugurate, as the central metaphor of his work, not slavery versus some mythical state of nature (as those from Hobbes to Rousseau had done earlier), but slaves versus masters, thus bringing into his text the present, historical realities that surrounded it like invisible ink.
+    — Susan Buck-Morss, „Hegel and Haiti“, Critical Inquiry 26.4 (2000), p. 846
+  En devenant par le travail maître de la Nature, l’Esclave se libère donc de sa propre nature, de son propre instinct qui le liait à la Nature et qui faisait de lui l’Esclave du Maître. En libérant l’Esclave de la Nature, le travail le libère donc aussi de lui-même, de sa nature d’Esclave : il le libère du Maître.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 28
+    Tr: By becoming master of Nature through work, the Slave thus frees himself from his own nature, from his own instinct which bound him to Nature and made him the Master’s Slave. In freeing the Slave from Nature, work therefore also frees him from himself, from his Slave’s nature: it frees him from the Master.

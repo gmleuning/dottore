@@ -1,0 +1,47 @@
+# 324 The Plant's Process of Formation
+# Nature › 3. Organics › II. Plant Nature
+G: Gestaltungsprozess der Pflanze
+Gloss: The process by which a plant builds its own body.
+HGloss: The plant's process of self-formation, its outward going in which each member is a whole plant.
+
+N:
+  the plant's process of formation; morphogenesis, growth, development, metamorphosis of plants, primal plant, organogenesis, differentiation
+  expansion, enlargement, pullulation
+  increase, increment, accretion
+  the formative process, self-building, vegetative growth, the unfolding of the plant
+
+V:
+  grow, develop, form, differentiate, metamorphose, shoot, ramify
+  expand, enlarge, swell, spring up, bud
+  build, unfold, articulate
+
+Adj:
+  formative, morphogenetic, developmental, metamorphic
+  vegetative
+
+Adv:
+  in formation, as it grows
+  by formation, from within
+
+F:
+  German: Metamorphose der Pflanzen [Goethe], Urpflanze [Goethe]
+
+Phr:
+  everything is leaf [Goethe]
+  to grow on
+  shoot up
+
+# ---- Hegel ----
+Def: The plant's process of formation is its inner relation to itself, which in so simple an organism is immediately a relation outward. It transforms absorbed nutriment into its own specific nature and organs, divides outwardly into root and leaf and inwardly into fibre and vessels, grows by fresh formations, and finally produces a new individual, the bud.
+Texts:
+  The Philosophy of Nature
+    §346
+Citations:
+  The inner process of the plant's relation to itself is, in keeping with the simple nature of the vegetable organism itself, immediately a relation to an outer world, and an externalization.
+    — Encyclopedia §346 (tr. Miller)
+    DE: Der Gestaltungsprozeß, der innere Prozeß der Beziehung der Pflanze auf sich selbst ist nach der einfachen Natur des Vegetativen selbst sogleich Beziehung auf Äußeres und Entäußerung.
+    — Enzyklopädie II: Die Naturphilosophie, §346, Werke 9, S. 394
+  The process of formation ought to be only an interior process of the plant, as a production of the plant from within itself; but because in the plant world the plant produces itself by coming out of itself, what it produces is an other—the bud.
+    — Encyclopedia §346a, Addition (tr. Miller)
+    DE: Der Gestaltungsprozeß soll nur Prozeß der Innerlichkeit sein, als Produktion der Pflanze aus sich selbst. Weil aber im Vegetabilischen das Hervorbringen seiner selbst als Außersichkommen ist, so ist es Hervorbringen eines Anderen, - der Knospe.
+    — Enzyklopädie II: Die Naturphilosophie, §346 Zusatz 2, Werke 9, S. 395

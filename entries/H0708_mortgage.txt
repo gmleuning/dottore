@@ -1,0 +1,47 @@
+# 708 Mortgage
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › iii. Contract Completed by Pledge
+G: Hypothek
+Gloss: A pledge of land or property as security for a debt.
+HGloss: A pledge of land or property, a lien which secures the contract.
+
+N:
+  mortgage; hypothec, lien, charge, encumbrance, deed of trust, mortgage bond, mortgagor and mortgagee, foreclosure, equity of redemption, incumbrance†
+  security, guaranty, guarantee, gage, bond, plight, collateral, hypothecation, bill of sale, pignoration†, real security
+  debenture
+  second mortgage, home loan &c H0706
+  mortgage deed
+
+V:
+  mortgage, hypothecate, encumber, pledge, foreclose, redeem
+  pawn, impawn†, impignorate†
+  secure
+
+Adj:
+  mortgaged, encumbered, hypothecated, secured
+  hypothecary
+
+Adv:
+  under mortgage
+  on mortgage, on security
+
+F:
+  Latin: hypotheca
+
+Phr:
+  mortgaged to the hilt
+  under water
+
+# ---- Hegel ----
+Def: Mortgage, like surety, is a particular form of pledge. The pledge is a specific thing that is my property only to the extent of the value I have handed over or am owed; its specific character and any excess value remain the property of the one who gave it. A pledge is not itself a contract, only a stipulation completing one.
+Texts:
+  The Philosophy of Right
+    §80
+Citations:
+  The pledge is a specific thing but one which is my property only to the extent of the value of the property which I have handed over into another’s possession or which is due to me
+    — The Philosophy of Right §80 (tr. Knox, rev. Houlgate)
+    DE: … die ich überlasse oder die mir werden soll, dies wird durch das Pfand bewirkt - eine spezifische Sache, die aber nur nach dem Werte meines zum Besitz überlassenen oder des mir schuldigen Eigentums mein Eigentum ist …
+    — Grundlinien der Philosophie des Rechts, §80, Werke 7, S. 167
+  Mortgage and surety are particular forms of pledge.
+    — The Philosophy of Right §80 (tr. Knox, rev. Houlgate)
+    DE: Hypothek, Bürgschaft sind besondere Formen hiervon.
+    — Grundlinien der Philosophie des Rechts, §80, Werke 7, S. 168

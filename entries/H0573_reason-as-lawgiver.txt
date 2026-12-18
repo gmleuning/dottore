@@ -1,0 +1,40 @@
+# 573 Reason as Lawgiver
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › a. The Certainty and Truth of Reason › iv. Individuality Real In and For Itself
+G: Gesetzgebende Vernunft
+Gloss: Reason laying down moral laws as self-evident, such as "everyone ought to speak the truth."
+HGloss: Healthy reason that gives laws immediately, such as that everyone ought to speak the truth, which prove contingent.
+
+N:
+  reason as lawgiver; moral legislation, lawgiving, self-evident moral laws, healthy reason, common sense morality, moral intuitionism, moral commandments, maxims, precepts, dicta
+  law-giving reason, legislative reason, the moral lawgiver, immediate commandments, self-evident laws, maxim, precept, sound reason
+
+V:
+  legislate, lay down, decree, command, prescribe, enjoin
+
+Adj:
+  legislative, prescriptive, imperative, self-evident, intuitive
+  law-giving
+
+Adv:
+  prescriptively, by command
+  by law, as lawgiver, immediately
+
+Phr:
+  everyone ought to speak the truth [Hegel's example]
+  love thy neighbour as thyself [Bible]
+  one ought always to tell the truth
+
+# ---- Hegel ----
+Def: Reason as lawgiver is the consciousness for which the matter in hand has become ethical substance, valid in and for itself, and which supposes that it knows immediately what is right and good and can state it in commands, such as that one should love one's neighbour as oneself. On examination such laws have no universal content: whether intelligent beneficence can happen or does good is contingent. They remain at the ought without actuality; they are not laws but only commands.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶419–428
+Citations:
+  This fact is thus the ethical substance, and the consciousness of it is ethical consciousness.
+    — The Phenomenology of Spirit ¶419 (tr. Pinkard)
+    DE: Was also dem Bewußtsein der Gegenstand ist, hat die Bedeutung, das Wahre zu sein; es ist und gilt in dem Sinne …
+    — Phänomenologie des Geistes, Werke 3, S. 311
+  This law thereby has no more universal content than did the first law which was considered, and it does not express something that is in and for itself, which, as an absolute ethical law, it is supposed to do; or, such laws stay fixed at the ought but have no actuality. They are not laws; they are only commands.
+    — The Phenomenology of Spirit ¶424 (tr. Pinkard)
+    DE: Dies Gesetz hat hiermit ebensowenig einen allgemeinen Inhalt als das erste, das betrachtet wurde, und drückt nicht, wie es als absolutes Sittengesetz sollte, etwas aus, das an und für sich ist. Oder solche Gesetze bleiben nur beim Sollen stehen, haben aber keine Wirklichkeit; sie sind nicht Gesetze, sondern nur Gebote.
+    — Phänomenologie des Geistes, Werke 3, S. 315

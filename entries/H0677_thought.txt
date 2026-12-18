@@ -1,0 +1,53 @@
+# 677 Thought
+# Spirit › 1. Subjective Spirit › III. Mind (Psychology) › β. Practical Mind › a. Practical Feeling
+G: Gedanke im praktischen Gefühl
+Gloss: Feeling that carries a thought-content, such as shame, remorse or hope.
+HGloss: Feelings whose content comes from thought: shame, remorse, the feelings of right and religion.
+
+N:
+  thought in practical feeling; reflective feeling, considered sentiment, rational emotion, the feeling-content made thought, justified feeling, moral judgment
+  shame, remorse, repentance, contrition, hope, fear, pride, feeling with a thought-content, moral feeling
+  compunction
+
+V:
+  reflect on, justify, rationalize, consider
+  repent, rue, blush, be ashamed
+
+Adj:
+  reflective, considered, rational, justified
+  ashamed, remorseful, repentant, contrite, hopeful, fearful
+
+Adv:
+  on reflection, upon consideration
+  with shame, remorsefully, hopefully
+
+Phr:
+  the heart has its reasons [Pascal]
+  hang one's head
+  pangs of conscience
+
+# ---- Hegel ----
+Def: Feelings whose content derives from thinking are those in which the substance of right, morality, ethical life and religion is taken up into the feeling will, such as shame and remorse. They are distinguished and justified by that content. But the content is not inseparably bound to feeling: remorse may be felt even over a good deed, and one can weigh an action against duty calmly in representation.
+Texts:
+  The Philosophy of Mind
+    §§471–472
+  Early Writings
+    Werke 1, S. 247
+Citations:
+  Remorse is the feeling of the discordance between my activity and my duty, or even only my advantage, in each case, therefore, between my activity and something determined-in-and-for-itself.
+    — Encyclopedia §472, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Reue ist das Gefühl der Nichtübereinstimmung meines Tuns mit meiner Pflicht oder auch nur mit meinem Vorteil, in jedem Falle also mit etwas An-und-für-sich-Bestimmtem.
+    — Enzyklopädie III: Die Philosophie des Geistes, §472 Zusatz, Werke 10, S. 294
+  That this content is not inseparably conjoined with the feeling can be seen in an empirical way from the fact that remorse can be sensed even over a good deed.
+    — Encyclopedia §472, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Daß jener Inhalt mit dem Gefühle nicht unzertrennlich verwachsen ist, das sieht man empirischerweise daraus, daß selbst über eine gute Tat Reue empfunden werden kann.
+    — Enzyklopädie III: Die Philosophie des Geistes, §472 Zusatz, Werke 10, S. 294
+  dieses Zürnen der Liebe über Individualität ist die Scham
+    — Frühe Schriften, Werke 1, S. 247
+    Tr: this anger of love at individuality is shame
+
+# ---- Secondary ----
+Secondary:
+  Il n’y a pas de pensée vide; toute pensée de soi est en même temps une pensée de l’être, de même que toute pensée de l’être est une pensée de soi.
+    — Jean Hyppolite, Logique et existence (1953), p. 167
+    Tr: There is no empty thought; every thought of oneself is at the same time a thought of being, just as every thought of being is a thought of oneself.

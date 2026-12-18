@@ -1,0 +1,54 @@
+# 114 The Complete Ground
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › γ. Ground › b. Determinate Ground
+G: Der vollständige Grund
+Gloss: A full account, in which a basis both differs from and corresponds to what it explains.
+HGloss: Ground in its completeness, a real ground grounded in turn, which leads to the condition.
+
+N:
+  the complete ground; complete explanation, full account, sufficient reason, full justification, total cause, whole story, the full picture, all things considered, comprehensive account; closure, completeness &c H0132, sufficiency
+  complement, supplement
+  completion &c H0209, integration, allness
+  totality, integrity, entirety
+  sufficient ground, full explanation, complete account
+
+V:
+  explain fully, account fully, give a complete account, leave nothing unexplained
+  render complete, complete &c H0209, make good, supply deficiencies
+  ground fully, explain completely, account for
+
+Adj:
+  complete, full, sufficient, exhaustive, comprehensive, thoroughgoing, conclusive, satisfying
+  entire, whole &c H0132, perfect &c H0209, good, absolute, thorough, plenary, solid, undivided, with all its parts
+  completing
+  radical, sweeping, thorough-going, dead
+  total, integral
+  adequate, satisfactory, valid
+
+Adv:
+  fully, completely &c H0132, exhaustively, comprehensively, in full
+  altogether, outright, wholly, totally, in toto, quite, all out, over head and ears, effectually, for good and all, nicely, through thick and thin, head and shoulders, neck and heel, neck and crop, in all respects, in every respect, at all points, out and out, to all intents and purposes, utterly, clean, clean as a whistle, to the full, to the utmost, to the backbone, hollow, stark, heart and soul, root and branch, down to the ground
+  to crown all, out of hand
+  sufficiently
+  thoroughly
+
+F:
+  Latin: ratio sufficiens, in extenso, toto coelo
+
+Phr:
+  the whole truth and nothing but the truth
+  the whole story
+
+# ---- Hegel ----
+Def: Complete ground contains formal and real ground together. In real ground the connection of the two contents is external and only posited, and so it has in turn another ground. This new ground has the same content as the one it grounds, and is also the immanent reflection of the link, relating the two determinations of content to each other. With it the identity of ground and grounded returns, and the contents that confronted each other immediately are mediated, each ground-connection resting on another.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Ground › Determinate ground › Complete ground
+Citations:
+  The newly arisen ground-connection is therefore the one which is complete, which contains the formal and real ground in itself at the same time and mediates the content determinations which in the real ground confronted each other immediately.
+    — The Science of Logic, Determinate ground › Complete ground (tr. di Giovanni)
+    DE: Die entstandene Grundbeziehung ist darum die vollständige, die den formellen und realen Grund zugleich in sich enthält und die im letzteren gegeneinander unmittelbaren Inhaltsbestimmungen vermittelt.
+    — Wissenschaft der Logik II, Werke 6, S. 110
+  It nevertheless frees itself from this indifferent unity in that the ground connection, in the complete ground, becomes a connection external to its identity, whereby content acquires immediacy.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Er befreit sich noch von derselben, indem die Grundbeziehung im vollständigen Grunde zu einer gegen ihre Identität äußerlichen Beziehung wird, wodurch der Inhalt die Unmittelbarkeit erhält.
+    — Wissenschaft der Logik II, Werke 6, S. 113–114

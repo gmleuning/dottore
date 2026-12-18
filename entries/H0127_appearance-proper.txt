@@ -1,0 +1,101 @@
+# 127 Appearance Proper
+# Logic › 2. Doctrine of Essence (Mediation) › II. Appearance
+G: Die Erscheinung
+Gloss: The shifting surface of things, ordered by laws.
+HGloss: Existence as appearance: a world of things having their subsistence in an other, yet with a stable content, the law.
+
+N:
+  appearance proper; phenomenon, phenomena, appearances, the phenomenal, phenomenal world; observable regularity, lawful appearance, pattern of appearance, ordered appearance; empirical world, world of experience; manifold of appearance
+  appearance, sight, spectacle, show, premonstration†, scene, species, view, lookout, outlook, prospect, vista, perspective, bird's-eye view, scenery, landscape, picture, tableau, display, exposure, rising of the curtain
+  event, occurrence, incident, happening
+  the flux of appearance
+  phenomenality
+
+V:
+  appear &c H0420, present, manifest, occur regularly, recur, follow a pattern
+  open to the view, meet the eye, present itself, reveal itself, stand forth
+  happen, occur, take place, come to pass, turn out
+  be visible, become visible &c H0420, seem, look, present the appearance of, wear the appearance of, carry the appearance of, have the appearance of, bear the appearance of, exhibit the appearance of, take the appearance of, take on the appearance of, assume the appearance, present the semblance of, wear the semblance of, carry the semblance of, have the semblance of, bear the semblance of, exhibit the semblance of, take the semblance of, take on the semblance of, assume the semblance of, look like, cut a figure, figure, present to the view, show &c H0664
+  be manifest, transpire &c H0664, speak for itself, stand to reason, stare one in the face, rear its head, give token, give sign, give indication of, tell its own tale &c H0664
+
+Adj:
+  phenomenal, apparent, empirical, observable, lawful, regular, patterned
+  salient, striking, demonstrative, prominent, in the foreground, notable, pronounced
+  seeming, ostensible, on view
+  visible, perceptible, perceivable, discernible, in view, in full view, in sight, exposed to view, en vidence, unclouded, unobscured
+
+Adv:
+  phenomenally, empirically, regularly, in appearance
+  apparently
+
+F:
+  French: coup d'oeil, mise en sc ne
+
+Phr:
+  saving the phenomena
+  to all appearances
+  on the surface
+
+# ---- Hegel ----
+Def: Appearance proper is concrete existence posited as what it is: essence in its concrete existence, whose immediacy is reflected and has negativity within it. To call something appearance is not to set it below some truer immediate thing, for appearance is the higher truth, concrete existence as essential. The reflection that makes it appearance is its own and not an external comparison. It unfolds as the law of appearance, the opposition of an apparent world and a world in itself, and the dissolution of that opposition into essential relation.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Appearance › Appearance
+  The Philosophy of Right
+    §82
+  The Encyclopaedia Logic
+    §131
+    §133
+    §134
+  The Phenomenology of Spirit
+    ¶47
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 116
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 117
+Citations:
+  At first, therefore, appearance is essence in its concrete existence; essence is immediately present in it.
+    — The Science of Logic, Appearance › Appearance (tr. di Giovanni)
+    DE: Die Erscheinung ist daher zunächst das Wesen in seiner Existenz; das Wesen ist unmittelbar an ihr vorhanden.
+    — Wissenschaft der Logik II, Werke 6, S. 148
+  But if it is said that something is only appearance, meaning that as contrasted with it immediate concrete existence is the truth, then the fact is that appearance is the higher truth
+    — The Science of Logic, Appearance › Appearance (tr. di Giovanni)
+    DE: Wenn aber gesagt wird, Etwas sei nur Erscheinung in dem Sinne, als ob dagegen die unmittelbare Existenz die Wahrheit wäre, so ist vielmehr die Erscheinung die höhere Wahrheit; denn sie ist die Existenz …
+    — Wissenschaft der Logik II, Werke 6, S. 148
+  Even if the appearance is in conformity with the essence, it is not in conformity with it from another point of view, for appearance is the stage of contingency, or essence in relation [Beziehung] to the inessential.
+    — The Philosophy of Right §82, Addition (tr. Nisbet)
+    DE: Ist die Erscheinung auch dem Wesen gemäß, so ist sie von anderer Seite angesehen demselben wieder nicht gemäß, denn die Erscheinung ist die Stufe der Zufälligkeit, das Wesen in Beziehung auf Unwesentliches.
+    — Grundlinien der Philosophie des Rechts, §82 Zusatz, Werke 7, S. 173
+  Appearance is both an emergence and a passing away which does not itself emerge and pass away but which instead is in itself and which constitutes the actuality and the living movement of truth.
+    — The Phenomenology of Spirit ¶47 (tr. Pinkard)
+    DE: Die Erscheinung ist das Entstehen und Vergehen, das selbst nicht entsteht und vergeht, sondern an sich ist und die Wirklichkeit und Bewegung des Lebens der Wahrheit ausmacht.
+    — Phänomenologie des Geistes, Werke 3, S. 46
+  The law of Appearance is its quiescent, universal image.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Das Gesetz der Erscheinung ist ihr ruhiges, allgemeines Abbild.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 116
+  Appearance is an aggregate of more detailed determinations that belong to the “this” or the concrete, and are not contained in the law but are rather determined each by an other. – Secondly, that which appearance contains distinct from the law determined itself as something positive or as another content; but it is essentially a negative; it is the form and its movement is a movement that belongs to appearance.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Erscheinung ist eine Menge näherer Bestimmungen, die dem Diesen oder dem Konkreten angehören und nicht im Gesetze enthalten, sondern durch ein Anderes bestimmt sind. - Zweitens das, was die Erscheinung von dem Gesetze Verschiedenes enthält, bestimmte sich als ein Positives oder als ein anderer Inhalt; aber es ist wesentlich ein Negatives; es ist die Form und ihre Bewegung als solche, die der Erscheinung zukommt.
+    — Wissenschaft der Logik II, Werke 6, S. 154
+  Its appearance is not only reflection-into-other but immanent reflection, and its externality is therefore the expression of what it is in itself; and since its content and its form are thus absolutely identical, it is, in and for itself, nothing but this: to express itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Seine Erscheinung ist nicht nur die Reflexion in Anderes, sondern in sich, und seine Äußerlichkeit daher die Äußerung dessen, was es an sich ist; und indem so sein Inhalt und seine Form schlechthin identisch sind, so ist es nichts an und für sich als dies, sich zu äußern.
+    — Wissenschaft der Logik II, Werke 6, S. 185
+  The content of appearance, which differs from the content of law, is the concrete existent which has negativity for its ground or is reflected into its non-being.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Inhalt der Erscheinung, der vom Inhalt des Gesetzes verschieden ist, ist das Existierende, das seine Negativität zu seinem Grunde hat oder in sein Nichtsein reflektiert ist.
+    — Wissenschaft der Logik II, Werke 6, S. 156
+  Die Erscheinung ist nun die Grenze beider Seiten, welche sie scheidet und zugleich aufeinander bezieht.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 117
+    Tr: Appearance is now the limit of both sides, which separates them and at the same time relates them to each other.
+  Appearance is what the thing is in itself, or the truth of it.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Erscheinung ist das, was das Ding an sich ist, oder seine Wahrheit.
+    — Wissenschaft der Logik II, Werke 6, S. 124–125
+
+# ---- Secondary ----
+Secondary:
+  Die einzelne Kraft verschwindet im Spiele. Das Sein der Kraft ist das Verschwinden … Das Sein der Kraft ist an ihm selbst ein Nichtsein, Schein: Das Scheinen verschwindet, so zwar, daß etwas anderes zum Vorschein kommt, d. h. das Scheinen ist Erscheinen.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 170
+    Tr: The single force disappears in the play. The being of force is disappearing … The being of force is in itself a non-being, semblance: the shining disappears, but in such a way that something else comes to light; that is, shining is appearing.

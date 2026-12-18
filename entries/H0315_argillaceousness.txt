@@ -1,0 +1,41 @@
+# 315 Argillaceousness
+# Nature › 3. Organics › I. Terrestrial Organism › β. Geology (Oryctognosy) › a. Primitive Rocks
+G: Tonartigkeit
+Gloss: The character of rocks rich in clay.
+HGloss: The argillaceous moment, clay and mica, the earth of plasticity.
+
+N:
+  argillaceousness; clay, argil, loam, marl, shale, slate, mudstone, kaolin, china clay, terra cotta, potter's clay
+  alumina
+  mica-slate, the clay series
+  argillite, pelite
+
+V:
+  mould, model, throw, fire
+  weather to clay
+
+Adj:
+  argillaceous, clayey, loamy, marly, shaly, slaty, plastic, earthy
+
+Adv:
+  like clay
+  in clay
+
+Phr:
+  we are the clay, and thou our potter [Bible]
+  feet of clay
+
+# ---- Hegel ----
+Def: The argillaceous moment and its cognate forms stand between the siliceous and the calcareous. In granite its place is taken by mica, the surface developed to the stage of opposition and the moment of combustibility containing the germ of every abstract form. Argillaceous earth and coal formations finally pass into peat, where mineral and vegetable are indistinguishable.
+Texts:
+  The Philosophy of Nature
+    §340
+Citations:
+  [M]ica, the surface which has developed to the stage of opposition, the punctiform principle which has unfolded itself, the moment of combustibility which contains the germ of every abstract form
+    — Encyclopedia §340, Addition (tr. Miller)
+    DE: … der spröden Punktualität, ß) dem Glimmer, der Fläche, welche sich zum Gegensatze entwickelt, der sich aufschließenden Punktualität, dem Momente der Brennbarkeit, das den Keim aller Abstraktionen enthält, endlich y) dem Feldspat …
+    — Enzyklopädie II: Die Naturphilosophie, §340 Zusatz, Werke 9, S. 352
+  Argillaceous earth and coal formations become transformed unmistakably into peat, where mineral and vegetable are no longer distinguishable
+    — Encyclopedia §340, Addition (tr. Miller)
+    DE: … Steinkohlenformationen bilden sich unverkennbar zum Torfe herab, wo man das Mineralische und Vegetabilische nicht mehr unterscheidet …
+    — Enzyklopädie II: Die Naturphilosophie, §340 Zusatz, Werke 9, S. 358

@@ -1,0 +1,80 @@
+# 258 Elements
+# Nature › 2. Physics › I. Physics of Universal Individuality
+G: Elemente
+Gloss: The basic physical substances of which the planet is made: air, fire, water and earth.
+HGloss: The physical elements as moments of the planet's individuality: air, fire and water, and earth.
+
+N:
+  elements; the four elements, fire, air, water and earth; elemental forces, the elemental; principles, roots
+  the physical elements, the universal individualities, the classical elements, element
+
+V:
+  constitute, compose, make up
+
+Adj:
+  elemental, elementary, primal, primordial, basic, fundamental, constituent
+  universal
+
+Adv:
+  elementally, in the elements
+
+F:
+  Latin: elementa
+  Greek: stoicheia, rhizōmata [Empedocles]
+  Arabic: arkān [pillars, elements]
+  Sanskrit: mahābhūta [great elements], pañcabhūta [five elements, adding ether]
+  Chinese: wuxing [five phases: wood, fire, earth, metal, water]
+  Japanese: godai [five great elements]
+  Korean: sadae [the four great elements], ohaeng [five phases]
+
+Phr:
+  the four winds
+  the elements be kind to thee [Antony and Cleopatra]
+  in one's element
+
+# ---- Hegel ----
+Def: The physical elements are the determinations of elemental totality, which existed as free heavenly bodies, now contained in the planet's individuality as subordinate moments. Hegel rejects the chemist's definition by simplicity: a physical element is a real matter not dissipated into chemical abstraction. There are four, air, fire and water as the elements of opposition, and earth, and light kindles their process.
+Texts:
+  The Philosophy of Nature
+    §§281–285
+    §289
+    §328
+  Lectures on the History of Philosophy
+    Werke 19, S. 169
+Citations:
+  The determinations of the elemental totality which have an immediate existence as free, independent bodies, are contained in the body of individuality as subordinate moments. As such, they constitute its universal, physical Elements.
+    — Encyclopedia §281 (tr. Miller)
+    DE: Der Körper der Individualität hat die Bestimmungen der elementarischen Totalität, welche unmittelbar als frei für sich bestehende Körper sind, als unterworfene Momente an ihm; so machen sie seine allgemeinen physikalischen Elemente aus.
+    — Enzyklopädie II: Die Naturphilosophie, §281, Werke 9, S. 133–134
+  In recent times, chemical simplicity has been arbitrarily accepted as the definition of an element.
+    — Encyclopedia §281 (tr. Miller)
+    DE: Für die Bestimmung eines Elements ist in neueren Zeiten willkürlich die chemische Einfachheit angenommen worden …
+    — Enzyklopädie II: Die Naturphilosophie, §281, Werke 9, S. 134
+  Außer den physischen Elementen treten dann hier die Momente ein, welche nur im Prozesse als solchem gesetzt sind: Wärme, Kälte usf.; jene Elemente: seiende reale Seite, gleich bestehend, - diese: Momente des Werdens oder des Vergehens, die nur in der Bewegung sind.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 169
+    Tr: Besides the physical elements, here the moments enter that are posited only in the process as such: heat, cold and so on; those elements are the existing real side, subsisting equally; these are moments of becoming or of passing away, which are only in the motion.
+  The Elements of opposition are first, being-for-self, but not the indifferent being-for-self of rigidity but being-for-self posited in individuality as a moment, as the unrest of individuality existing on its own account: Fire.
+    — Encyclopedia §283 (tr. Miller)
+    DE: Die Elemente des Gegensatzes sind erstens das Fürsichsein, aber nicht das gleichgültige der Starrheit, sondern das in der Individualität als Moment gesetzte, als die fürsichseiende Unruhe derselben, - das Feuer.
+    — Enzyklopädie II: Die Naturphilosophie, §283, Werke 9, S. 139
+  The four chemical elements are the abstractions of the physical Elements, whereas these latter are real in themselves.
+    — Encyclopedia §328, Addition (tr. Miller)
+    DE: Die vier chemischen Elemente sind die Abstraktionen der physikalischen Elemente, während diese ein Reales in sich sind.
+    — Enzyklopädie II: Die Naturphilosophie, §328 Zusatz, Werke 9, S. 296
+  The physical Elements are thus no longer mere moments of a single subject, but are now pervaded by this principle of individuality which is the same at each point of this physical existence.
+    — Encyclopedia §289, Addition (tr. Miller)
+    DE: Die physikalischen Elemente sind so nicht mehr nur Momente eines einzigen Subjekts; sondern das Prinzip der Individualität ist das sie Durchdringende, so daß es an allen Punkten dieses Physikalischen dasselbe ist.
+    — Enzyklopädie II: Die Naturphilosophie, §289 Zusatz, Werke 9, S. 156
+  The physical Elements, on the other hand, are universal matters particularized solely in conformity with the moments of the Notion [Concept]; consequently, there are only four of them.
+    — Encyclopedia §281, Addition (tr. Miller)
+    DE: Die physikalischen Elemente sind dagegen die allgemeinen, nur nach den Momenten des Begriffs partikularisierten Materien; also sind es nur vier.
+    — Enzyklopädie II: Die Naturphilosophie, §281 Zusatz, Werke 9, S. 136
+  The Elements are universal natural existences which are no longer self-subsistent and yet are still not individualized.
+    — Encyclopedia §281, Addition (tr. Miller)
+    DE: Die Elemente sind allgemeine Naturexistenzen, die nicht mehr selbständig und doch noch nicht individualisiert sind.
+    — Enzyklopädie II: Die Naturphilosophie, §281 Zusatz, Werke 9, S. 135
+
+# ---- Secondary ----
+Secondary:
+  Hegel refers to fire and water as the “elements of opposition.” He says that fire corresponds to the lunar plane, and water to the cometary.
+    — Glenn Alexander Magee, Hegel and the Hermetic Tradition (2001), p. 193

@@ -1,0 +1,30 @@
+# 329 Bast and Spiral Vessels
+# Nature › 3. Organics › II. Plant Nature › α. The Plant's Process of Formation › a. Formation as Such › ii. Cellular Tissue and Vessels
+G: Bast und Spiralgefäße
+Gloss: The plant's long fibres and coiled conducting vessels.
+HGloss: The vessels into which the cellular tissue draws itself out: the fibrous bast and the spiral vessels, the plant's lines of inner motion.
+
+N:
+  bast and spiral vessels; bast fibres, spiral ducts, coiled vessels
+  bast, spiral vessels, vessels, xylem, phloem, tracheids, sieve tubes, vascular bundles, ducts, fibres, fascicle, fascicule, tubes, vascular tissue
+
+V:
+  conduct, transport, channel
+
+Adj:
+  vascular, fibrous, fibrillous†, fasciculated, tubular, cannular†
+
+# ---- Hegel ----
+Def: Bast and spiral vessels arise as the cellular tissue is differentiated. Bast is the fibrous, tight cellular tissue proper, with long narrow cells; the spiral vessels are what the plant's second, inner division produces together with the vital vessels. Hegel sees in cells, fibres and spiral vessels the antithesis of node and line, with the vessels striving toward roundness.
+Texts:
+  The Philosophy of Nature
+    §346
+Citations:
+  Thus we see the original antithesis of grain or node and simple length in the antithesis of utricle and fibre, while the spiral vessels strive to attain to roundness.
+    — Encyclopedia §346a, Addition (tr. Miller)
+    DE: So sehen wir den ursprünglichen Gegensatz von Korn oder Knoten und einfacher Länge in dem Gegensatz von Bläschen und Fasern, während die Spiralgefäße zur Rundung streben.
+    — Enzyklopädie II: Die Naturphilosophie, §346 Zusatz 2, Werke 9, S. 402
+  [T]he second, more intimate diremption is the plant's own separation of itself into woody fibres or active spiral vessels and into other vessels which Prof. Schultz has called 'vital vessels'
+    — Encyclopedia §346a, Addition (tr. Miller)
+    DE: … so ist die zweite, nähere Diremtion das Sichscheiden der Pflanze selbst in die Holzfaser oder das tätige Spiralgefäß und in andere Gefäße, die Herr Professor Schultz Lebensgefäße genannt hat; er ist so gründlich in seiner Empirie …
+    — Enzyklopädie II: Die Naturphilosophie, §346 Zusatz 2, Werke 9, S. 400

@@ -1,0 +1,51 @@
+# 320 Atmosphere
+# Nature › 3. Organics › I. Terrestrial Organism › γ. Earth's Life
+G: Atmosphäre
+Gloss: The envelope of air surrounding the earth.
+HGloss: The air of the earth in its living process, its atmosphere, which is the medium of meteorological life.
+
+N:
+  atmosphere; air &c H0259, sky, heavens, firmament, welkin†, ether, aether, troposphere, stratosphere, ionosphere, envelope of air, vault of heaven; ambience, mood, climate, aura
+  common air, atmospheric air, aerosphere†
+  open air, blue sky, cloud &c H0264
+  weather, rise and fall of the barometer, isobar
+  empyrean, canopy of heaven
+  gas, vapor
+  wind, breath of air, breeze
+  the aerial envelope, the gaseous envelope
+
+V:
+  envelop, surround, enfold
+  breathe
+
+Adj:
+  atmospheric, aerial, airy, ethereal, celestial, ambient
+  meteorological, weatherwise
+  gaseous, aeriform, vaporous
+
+Adv:
+  in the air, aloft, overhead
+
+F:
+  Latin: atmosphaera
+  Greek: from atmos [vapour] and sphaira
+  Sanskrit: antarikṣa [atmosphere, mid-air]
+
+Phr:
+  this most excellent canopy, the air [Hamlet]
+  under the sky
+
+# ---- Hegel ----
+Def: The atmosphere is the first determinate life of the organic earth, air as the universal element generated in the earth's own process with the sea. It is the earth in dissolution and pure tension, the relation of gravity and heat, running through yearly, monthly and daily periods; it vivifies the earth without being its life-process.
+Texts:
+  The Philosophy of Nature
+    §341
+Citations:
+  Its first determinate life is now the atmosphere. But the meteorological process is not the life-process of the earth, although the earth is vivified by it
+    — Encyclopedia §341, Addition (tr. Miller)
+    DE: Ihr erstes bestimmtes Leben ist nun die Atmosphäre. Der meteorologische Prozeß ist aber nicht der Lebensprozeß der Erde, wiewohl die Erde durch ihn belebt wird …
+    — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 362
+  The atmosphere is the earth in its state of dissolution, of pure tension, the relation of gravity and heat
+    — Encyclopedia §341, Addition (tr. Miller)
+    DE: Sie ist die aufgelöste, rein gespannte Erde, das Verhältnis von Schwere und Wärme …
+    — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 362

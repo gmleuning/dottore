@@ -1,0 +1,48 @@
+# 307 Terrestrial Organism
+# Nature › 3. Organics
+G: Geologischer Organismus
+Gloss: The earth considered as an organism in outline only: the ground and framework of life, but not itself a living subject.
+HGloss: The earth as the organism that is only the presupposed framework of life, life in itself, a crystal of life.
+
+N:
+  terrestrial organism; the earth as organism, living earth, Gaia, Gaia hypothesis, the body of the earth, planetary body, geobody; geology, geognosy, geophysics; Mother Earth
+  mineralogy, lithology
+  the earth-organism, the geological organism, the earth as body, the universal organism, the skeleton of life, the crystal of life
+  tellus
+
+V:
+  form, shape, erode, deposit, upheave
+  organize, live, underlie
+
+Adj:
+  terrestrial, telluric, geological, geophysical, planetary, earthly
+  terraqueous†
+  organic
+
+Adv:
+  on earth, geologically
+  as a living body, organically
+
+F:
+  German: Erdkörper
+  Sanskrit: pṛthivī mātā [Mother Earth]
+  Quechua: Pachamama
+
+Phr:
+  the earth abideth for ever [Bible]
+  the living earth
+
+# ---- Hegel ----
+Def: The terrestrial organism is the first, merely implicit organism, which does not exist as a living creature because life is essentially a self-mediating activity. Subjective life makes this organism its own presupposition, an immediacy set over against it as condition and outer subsistence: only the shape of an organism, the earth-body as a universal system of individual bodies.
+Texts:
+  The Philosophy of Nature
+    §§338–342
+Citations:
+  The first organism, just because it is at first determined as immediate organism or as only implicitly organism, does not exist as a living creature; for as subject and process, life is essentially a self-mediating activity.
+    — Encyclopedia §338 (tr. Miller)
+    DE: Der erste Organismus, schon insofern er zunächst als unmittelbarer oder an sich seiender bestimmt ist, existiert nicht als Lebendiges-, das Leben ist als Subjekt und Prozeß wesentlich sich mit sich vermittelnde Tätigkeit.
+    — Enzyklopädie II: Die Naturphilosophie, §338, Werke 9, S. 342
+  This immediate totality presupposed by the subjective totality is only the shape of the organism—the Earth-body as the universal system of individual bodies.
+    — Encyclopedia §338 (tr. Miller)
+    DE: Diese von der subjektiven Totalität sich vorausgesetzte, unmittelbare Totalität ist nur die Gestalt des Organismus, - der Erdkörper als das allgemeine System der individuellen Körper.
+    — Enzyklopädie II: Die Naturphilosophie, §338, Werke 9, S. 342

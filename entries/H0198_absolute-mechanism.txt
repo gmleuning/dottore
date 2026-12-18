@@ -1,0 +1,80 @@
+# 198 Absolute Mechanism
+# Logic › 3. Doctrine of the Concept (In and For Itself) › II. Objectivity › α. Mechanism
+G: Absoluter Mechanismus
+Gloss: A mechanical system organized around a centre, as a solar system.
+HGloss: Mechanism organized as a syllogism: a central body and dependent objects in relations that form a system.
+
+N:
+  absolute mechanism; system, solar system, planetary system, centred system, hierarchy, organization, ordered whole, regime, establishment; centre and periphery; state, government &c
+  subordination, course, even tenor, routine, method, disposition, arrangement, array, discipline orderliness
+  rank, place &c H0058
+  regularity, uniformity, symmetry, music of the spheres
+  construction, formation, architecture
+  economy, government &c H0800
+  the system of centres, free mechanism, central body and satellites
+  orrery
+  disorder; irregularity; anomaly &c (unconformity) H0075; anarchy, anarchism; want of method; untidiness &c adj.; disunion; discord &c H0105
+  confusion; confusedness &c adj.; mishmash, mix; disarray, jumble, huddle, litter, lumber; cahotage†; farrago; mess, mash, muddle, muss, hash, hodgepodge; hotch-potch, hotch-pot†; imbroglio, chaos, omnium gatherum [Lat.], medley; mere mixture &c H0299; fortuitous concourse of atoms, disjecta membra [Lat.], rudis indigestaque moles [Lat.] [Ovid]
+  complexity &c H0132
+  turmoil &c H0614
+  [legal terms] disorderly person; disorderly persons offence; misdemeanor
+
+V:
+  centre, organize, systematize, order, arrange &c H0220, regulate, govern
+  methodize, coordinate, settle, fix
+  adjust
+  orbit, gravitate
+  be disorderly &c adj.; ferment, play at cross-purposes
+  put out of order; derange; ravel &c H0232; ruffle, rumple
+
+Adj:
+  systemic, systematic, centred, central, organized, hierarchical, ordered
+  orderly, regular, in trim, in its proper place, well regulated, correct, methodical, uniform, symmetrical, unconfused, arranged &c H0220
+  centralized
+  troublous†
+  disorderly, orderless; out of order, out of place, out of gear; irregular, desultory; anomalous &c (unconformable) H0075; acephalous†, deranged; aimless; disorganized; straggling; unmethodical, immethodical†; unsymmetric†, unsystematic; untidy, slovenly; dislocated; out of sorts; promiscuous, indiscriminate; chaotic, anarchical; unarranged &c (arrange) H0220; confused; topsy-turvy &c (inverted) H0230; shapeless &c H0280; disjointed, out of joint
+  riotous &c (violent) H0133
+  complex &c H0132
+
+Adv:
+  systematically, centrally, in order
+  methodically, in turn, in its turn, by steps, step by step, by regular steps, by regular gradations, by regular stages, by regular intervals, seriatim, by clockwork, at stated periods &c H0234
+  around a centre
+  irregularly &c adj.; by fits, by fits and snatches, by fits and starts; pellmell; higgledy-piggledy; helter-skelter, harum-scarum; in a ferment; at sixes and sevens, at cross-purposes; upside down &c H0230
+
+F:
+  Latin: gradatim, lucidus ordo
+  French: en regle
+
+Phr:
+  a place for everything, and everything in its place
+  the music of the spheres
+  in orbit
+  natura non facit saltum [Lat.]
+  order from disorder sprung [Paradise Lost]
+  ordo est parium dispariumque rerum sua loca tribuens dispositio [Lat.] [St. Augustine]
+  the cart before the horse
+  hysteron proteron [Gr.]
+  chaos is come again
+  the wreck of matter and the crush of worlds [Addison]
+
+# ---- Hegel ----
+Def: Absolute, or free, mechanism is the totality in which centre, relative centres and dependent objects each serve as the middle term of one of three syllogisms. The objects' fundamental determination is then objective universality, gravity persisting self-identical in particularization, while pressure and impact belong to mere externality. Hegel finds the same threefold structure in government, individual citizens and their needs. Merely external order passes into immanent determination, that is, law.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Mechanism › Absolute mechanism
+  The Philosophy of Nature
+    §286
+Citations:
+  Similarly, the government, the individual citizens, and the needs or the external life of these, are also three terms, of which each is the middle term of the other two.
+    — The Science of Logic, Mechanism › Absolute mechanism (tr. di Giovanni)
+    DE: So sind auch die Regierung, die Bürgerindividuen und die Bedürfnisse oder das äußerliche Leben der Einzelnen drei Termini, deren jeder die Mitte der zwei anderen ist.
+    — Wissenschaft der Logik II, Werke 6, S. 425
+  This totality, whose moments are themselves the completed relations of the concept, the syllogisms in which each of the three different objects runs through the determination of the middle term and the extreme, constitutes free mechanism.
+    — The Science of Logic, Mechanism › Absolute mechanism (tr. di Giovanni)
+    DE: Diese Totalität, deren Momente selbst die vollständigen Verhältnisse des Begriffes, die Schlüsse, sind, worin jedes der drei unterschiedenen Objekte die Bestimmung der Mitte und der Extreme durchläuft, macht den freien Mechanismus aus.
+    — Wissenschaft der Logik II, Werke 6, S. 425–426
+  Remark Just as the determinations of ordinary mechanics and dependent bodies are applied to absolute mechanics and the free central bodies of the solar system, so, too, the finite physics of single individual bodies is taken to be the same as the free, independent physics of the process of Earth.
+    — Encyclopedia §286, Remark (tr. Miller)
+    DE: Wie die Bestimmungen der gemeinen Mechanik und der unselbständigen Körper auf die absolute Mechanik und die freien Zentralkörper angewendet werden, so wird die endliche Physik der vereinzelten individuellen Körper für dasselbe genommen, als die freie selbständige Physik des Erdenprozesses ist.
+    — Enzyklopädie II: Die Naturphilosophie, §286 Anmerkung, Werke 9, S. 143

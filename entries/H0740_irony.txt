@@ -1,0 +1,94 @@
+# 740 Irony
+# Spirit › 2. Objective Spirit › II. Morality › γ. The Good and Conscience › e. Evil and Its Forms
+G: Ironie
+Gloss: A stance that treats all moral content as dependent on the self's whim.
+HGloss: Irony, the supreme form of subjectivity, which knows itself as master of all ethical content.
+
+N:
+  irony; romantic irony, Romantic irony [Friedrich Schlegel], ironic detachment, the ironic self, infinite absolute negativity, mockery, self-mockery, flippancy, nihilism, the subject as master of all things, persiflage, sardonicism, dicacity†, procacity†
+  ridicule, derision, banter, raillery, badinage
+  absolute subjectivity, subjective vanity, the self as master of all content, self-enjoyment, frivolity
+
+V:
+  ironize, mock, detach oneself, play, make light of, scoff
+  laugh in one's sleeve, rally, chaff
+  deride, sneer
+  hold cheap, think nothing of
+  play with, toy, dissolve
+
+Adj:
+  ironic, ironical, detached, flippant, sardonic, mocking, tongue-in-cheek
+  derisive, sarcastic, quizzical, burlesque
+  self-indulgent, frivolous, arbitrary
+
+Adv:
+  ironically, with tongue in cheek, tongue in cheek
+  at whim, playfully
+
+F:
+  Latin: ironia
+  Greek: eirōneia
+  Sanskrit: vakrokti [oblique speech]
+  Korean: baneo [irony]
+
+Phr:
+  die endlich höchste Form, in der diese Subjektivität sich vollkommen erfaßt und ausspricht, ist die Gestalt, die man … Ironie genannt hat [Ger.] [Hegel, Philosophy of Right §140 Remark]
+  Socratic irony
+  nothing is sacred
+
+# ---- Hegel ----
+Def: Irony is the supreme form of this subjectivity: it knows itself as the master of every ethical content, which it may accept or set aside at will. It acknowledges law and duty, yet holds itself above them as the one who decides. The name comes from Plato, but Socrates used irony against conceit, not against the Idea. Hegel's target is Friedrich von Schlegel, who set up this particular subjectivity as God in regard to the good and the beautiful, so that the objectively good is only a creature of my conviction.
+Texts:
+  The Philosophy of Right
+    §140
+  The Encyclopaedia Logic
+    §81
+  Lectures on the History of Philosophy
+    Werke 18, S. 459
+    Werke 18, S. 460
+    Werke 20, S. 415
+    Werke 20, S. 416
+  Aesthetics
+    Werke 13, S. 95
+Citations:
+  Finally, the supreme form in which this subjectivity is completely comprehended and expressed is the phenomenon which has been called by a name borrowed from Plato—‘irony’.
+    — The Philosophy of Right §140, Remark (tr. Knox, rev. Houlgate)
+    DE: Die höchste Form endlich, in welcher diese Subjektivität sich vollkommen erfaßt und ausspricht, ist die Gestalt, die man mit einem von Platon erborgten Namen Ironie genannt hat …
+    — Grundlinien der Philosophie des Rechts, §140 Anmerkung, Werke 7, S. 277
+  You actually accept a law, it says, and honestly respect it as absolute [an und für sich seiend]. So do I, but I go further than you, because I am beyond this law and can make it to suit myself.
+    — The Philosophy of Right §140, Remark (tr. Knox, rev. Houlgate)
+    DE: - Ihr nehmt ein Gesetz in der Tat und ehrlicherweise als an und für sich seiend, Ich bin auch dabei und darin, aber auch noch weiter als Ihr, ich bin auch darüber hinaus und kann es 50 oder so machen.
+    — Grundlinien der Philosophie des Rechts, §140 Anmerkung, Werke 7, S. 279
+  With Socrates, dialectical thinking still has a predominantly subjective shape, consistent with the general character of his philosophising, namely, that of irony.
+    — Encyclopedia §81, Addition (tr. Geraets, Suchting and Harris)
+    DE: Bei Sokrates hat das Dialektische, in Übereinstimmung mit dem allgemeinen Charakter seines Philosophierens, noch eine vorherrschend subjektive Gestalt, nämlich die der Ironie.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §81, Werke 8, S. 174
+  Die Ironie des Sokrates enthält dies Große in sich, daß dadurch darauf geführt wird, die abstrakten Vorstellungen konkret zu machen, zu entwickeln.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 459
+    Tr: The irony of Socrates contains this great thing within it, that it leads to making abstract representations concrete, to developing them.
+  Die Ironie weiß ihre Meisterschaft über alles dieses; es ist ihr Ernst mit nichts, es ist Spiel mit allen Formen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 416
+    Tr: Irony knows its mastery over all of this; it is serious about nothing; it is play with all forms.
+  Die Ironie ist das Spiel mit allem; dieser Subjektivität ist es mit nichts mehr Ernst, sie macht Ernst, vernichtet ihn aber wieder und kann alles in Schein verwandeln.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 460
+    Tr: Irony is play with everything; this subjectivity is no longer serious about anything; it makes something serious, but annihilates it again, and can turn everything into shine.
+  But if irony is taken as the keynote of the representation, then the most in artistic of all principles is taken to be the principle of the work of art.
+    — Aesthetics (tr. Knox)
+    DE: Wird nun aber die Ironie zum Grundton der Darstellung genommen, so ist dadurch das Allerunkünstlerischste für das wahre Prinzip des Kunstwerks genommen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 98
+  This irony is a product of Fichte's philosophy and forms an important point in the understanding of the most recent concepts.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Diese Ironie ist eine Wendung der Fichteschen Philosophie, aus ihr hervorgegangen, und ist ein wesentlicher Punkt in dem Verständnis der Begriffe der neuesten Zeit.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 460 (Parallelstelle)
+  This irony was invented by Friedrich von Schlegel, and many others have babbled about it or are now babbling about it again.
+    — Aesthetics (tr. Knox)
+    DE: Diese Ironie hat Herr Friedrich von Schlegel erfunden, und viele andere haben sie nachgeschwatzt oder schwatzen sie von neuem wieder nach.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 95
+  Diese Form, die Ironie, hat zum Anführer Friedrich von Schlegel.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 415
+    Tr: This form, irony, has Friedrich von Schlegel as its leader.
+
+# ---- Secondary ----
+Secondary:
+  (Irony verges on comedy, but comedy trivializes the intrinsically trivial, which assumes an air of importance, while irony trivializes everything.) The ironist’s characters betray the values they espouse. Thus the ironist can portray only weak, fickle characters, not strong ones, such as Antigone or Cato, whose whole being consists in the purpose and values they represent.
+    — Michael Inwood, A Hegel Dictionary (1992), p. 149

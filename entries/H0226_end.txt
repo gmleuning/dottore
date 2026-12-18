@@ -1,0 +1,71 @@
+# 226 End
+# Logic › 3. Doctrine of the Concept (In and For Itself) › III. Idea › γ. The Absolute Idea
+G: Ende
+Gloss: The last step of method: the return to the start, now fully developed.
+HGloss: The end, in which the difference is sublated and the method returns to itself as the absolute idea, nature's beginning.
+
+N:
+  end; conclusion, completion, consummation, culmination, close, termination, finale, finish &c H0209, ending, outcome, result; return, homecoming, circle, closure, full circle; omega, last word, final word; the end in the beginning; the speculative result &c H1375
+  finis, period, term, terminus
+  denouement, goal, destination
+  accomplishment, achievement, fulfillment
+  upshot
+  sequel, suffix, successor, tail, queue, train, wake, trail, rear, retinue, suite, appendix, postscript, epilogue, peroration, codicil, continuation, sequela, appendage, tag, more last words, colophon, paracme†
+  aftercome†, aftergrowth†, afterpart†, afterpiece, aftercourse, afterthought, aftergame†, second thoughts, outgrowth
+  shutting, shutdown
+
+V:
+  end, conclude, complete, finish, close, terminate, culminate, consummate, round off, wind up, come full circle, return, close the circle
+  bring to a close &c H0009, crown
+  accomplish, achieve, perfect
+
+Adj:
+  final, last, ultimate, terminal, concluding, closing, culminating, consummate, completed, circular
+  definitive, crowning &c H0209
+  completing, conclusive, exhaustive
+
+Adv:
+  finally, at last, in the end, ultimately, at length, in conclusion, to conclude, full circle
+  at the end
+  lastly
+
+F:
+  Latin: finis, terminus ad quem
+  Greek: telos, nostos
+  French: tail piece, arriere pensee
+
+Phr:
+  in my end is my beginning [T. S. Eliot]
+  I am Alpha and Omega, the beginning and the end [Bible]
+  finis coronat opus [Lat.]
+  the end is where we start from [T. S. Eliot]
+  the end is in the beginning
+  to come full circle
+
+# ---- Hegel ----
+Def: The end is the result in which the method returns to its beginning, restoring the first immediacy through sublated determinateness, as a system of totality. Each result is a new beginning, so that cognition rolls on from content to content, growing richer and more concrete. By the nature of the method science is a circle of circles, whose links are the single sciences; and logic has returned in the absolute idea to the simple unity of being with which it began.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › The absolute idea
+  The Phenomenology of Spirit
+    ¶43
+  Aphorisms from the Wastebook
+    Werke 2, S. 550
+Citations:
+  By virtue of the nature of the method just indicated, the science presents itself as a circle that winds around itself, where the mediation winds the end back to the beginning which is the simple ground; the circle is thus a circle of circles
+    — The Science of Logic, The absolute idea (tr. di Giovanni)
+    DE: Vermöge der aufgezeigten Natur der Methode stellt sich die Wissenschaft als ein in sich geschlungener Kreis dar, in dessen Anfang, den einfachen Grund, die Vermittlung das Ende zurückschlingt; dabei ist dieser Kreis ein Kreis von Kreisen; denn jedes einzelne Glied …
+    — Wissenschaft der Logik II, Werke 6, S. 572
+  So the logic also has returned in the absolute idea to this simple unity which is its beginning; the pure immediacy of being, in which all determination appears at first as extinguished or removed by abstraction, is the idea that through mediation, that is, the sublation of mediation, has come to the likeness corresponding to it.
+    — The Science of Logic, The absolute idea (tr. di Giovanni)
+    DE: So ist denn auch die Logik in der absoluten Idee zu dieser einfachen Einheit zurückgegangen, welche Ihr Anfang ist; die reine Unmittelbarkeit des Seins, in dem zuerst alle Bestimmung als ausgelöscht oder durch die Abstraktion weggelassen erscheint, ist die durch die Vermittlung, nämlich die Aufhebung der Vermittlung zu ihrer entsprechenden Gleichheit mit sich gekommene Idee.
+    — Wissenschaft der Logik II, Werke 6, S. 572
+  The fundamental principle of a system of philosophy is its result. Just as we read the last scene of a play or the last page of a novel, or as Sancho considered it better to reveal beforehand the solution to a riddle, so the beginning of a philosophy is also its point of return, which is not the case with these other things. However, no one is satisfied with the end of a play or a novel or with the answer to a riddle; rather, the process by means of which this result is attained is considered the essential element.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Der Grundsatz eines Systems der Philosophie ist ihr Resultat. Wie wir die letzte Szene eines Schauspiels, das letzte Blatt eines Romans lesen oder Sancho die Auflösung des Rätsels vorher zu sagen für besser hielt, so ist der Anfang einer Philosophie allerdings auch ihr Ausgang, was bei jenen nicht der Fall ist. Aber niemand wird sich mit diesem Ende jener oder dem Worte des Rätsels begnügen, sondern die Bewegung, durch welche es zustande kommt, wird für das Wesentliche gehalten.
+    — Jenaer Schriften, Werke 2, S. 550
+
+# ---- Secondary ----
+Secondary:
+  It is sufficient for us that as Marx noted in the Critique of Political Economy, and Hegel always insisted, the end is contained in the beginning, but we can only see the beginning fully as we approach the end.
+    — C. L. R. James, Notes on Dialectics: Hegel, Marx, Lenin (1948), p. 191

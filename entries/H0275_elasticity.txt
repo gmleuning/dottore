@@ -1,0 +1,78 @@
+# 275 Elasticity
+# Nature › 2. Physics › II. Physics of Particular Individuality › β. Cohesion
+G: Elastizität
+Gloss: The yielding of a body under pressure and its springing back to its former shape; resilience.
+HGloss: Coherence as yielding and recovering, the body's self-negation and self-restoration, which gives way to sound.
+
+N:
+  elasticity; resilience, spring, springiness, bounce, rebound, recoil, give, stretch, flexibility, pliancy, suppleness, buoyancy, recovery, Hooke's law; tension and relaxation
+  reaction, retroaction, revulsion, ricochet, repercussion, recalcitration†, kick, springing back, reflection, reflexion, reflex, reflux, reverberation &c H0276, rebuff, repulse, return
+  softness, pliableness, pliability, sequacity†, malleability, ductility, tractility†, extendibility, extensibility, plasticity
+  tone, tension, tonicity
+  rubber, India rubber, Indian rubber, latex, caoutchouc†, whalebone, gum elastic†, baleen, natural rubber, neoprene, synthetic rubber, absence of elasticity, inelasticity &c H0272
+
+V:
+  spring back &c H0244, bounce back, rebound, recoil, stretch, flex, yield and recover, give
+  extend, distend, be elastic
+  react, fly back, bound back, reverberate, repercuss†, recalcitrate†, echo
+  yield
+
+Adj:
+  elastic, resilient, springy, bouncy, stretchy, flexible, pliant, supple, rubbery, buoyant
+  tensile, renitent, ductile, stretchable, extendable
+  soft, tender, pliable, flexile, lithe, lithesome, lissom, limber, plastic, tractile, tractable, malleable, extensile, sequacious, remollient†
+  unyielding, inelastic, inflexible &c H0272, irresilient†
+
+Adv:
+  elastically, resiliently
+
+F:
+  French: contrecoup
+
+Phr:
+  ut tensio, sic vis [Lat.] [Hooke]
+  bend but not break
+  to bounce back
+  the stress is proportional to the strain
+
+# ---- Hegel ----
+Def: Elasticity is cohesion displaying itself in motion, the totality of cohesion. A body gives way to another's violence while keeping its own character: its parts, mutually external, do violence and give way to one another, and being no less self-subsistent they sublate the negation suffered and reinstate themselves. Yielding and self-preservation outwardly are bound up with this inner activity.
+Texts:
+  The Philosophy of Nature
+    §§297–299
+    §300 Zusatz
+    §354
+  The Science of Logic
+    Werke 6, S. 417
+Citations:
+  But as cohesive, body is in its own self a materiality of mutually external parts; and when the whole suffers violence, the parts do violence to, and give way to, each other. However, as they are no less self-subsistent, they sublate the negation they have suffered and reinstate themselves.
+    — Encyclopedia §297 (tr. Miller)
+    DE: Aber als kohärent ist der Körper auch an ihm selbst außereinanderseiende Materialität, deren Teile, indem das Ganze Gewalt leidet, gegeneinander Gewalt ausüben und nachgeben, aber als ebenso selbständig die erlittene Negation aufheben und sich herstellen.
+    — Enzyklopädie II: Die Naturphilosophie, §297, Werke 9, S. 167
+  Elasticity is cohesion displaying itself in motion, the totality of cohesion.
+    — Encyclopedia §297, Addition (tr. Miller)
+    DE: Die Elastizität ist die Kohäsion, die sich in der Bewegung darstellt, das Ganze der Kohäsion.
+    — Enzyklopädie II: Die Naturphilosophie, §297 Zusatz, Werke 9, S. 167
+  But, third, reaction is a wholly negative action in so far as each object, because of the elasticity of its self-subsistence, repels within it the positedness of an other and retains its self-reference.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber drittens ist die Reaktion insofern ganz negative Aktion, als jedes durch die Elastizität seiner Selbständigkeit das Gesetztsein eines Anderen in ihm ausstößt und seine Beziehung auf sich erhält.
+    — Wissenschaft der Logik II, Werke 6, S. 417
+  Elasticity is the retreat of body into itself so as immediately to reinstate itself.
+    — Encyclopedia §298, Addition (tr. Miller)
+    DE: Die Elastizität ist das Zurückgehen in sich selbst, um sich dann unmittelbar wiederherzustellen.
+    — Enzyklopädie II: Die Naturphilosophie, §298 Zusatz, Werke 9, S. 170
+  Elasticity, therefore, is only a change in specific gravity which reinstates itself.
+    — Encyclopedia §298 (tr. Miller)
+    DE: Die Elastizität ist daher nur Veränderung der spezifischen Schwere, die sich wiederherstellt.
+    — Enzyklopädie II: Die Naturphilosophie, §298, Werke 9, S. 168
+  In general elasticity, the body acts merely as a mass; but here the motion persists within itself, not as a reaction outwards, but as a reaction inwards till form has reinstated itself.
+    — Encyclopedia §298, Addition (tr. Miller)
+    DE: In der allgemeinen Elastizität macht sich der Körper nur als Masse geltend; hier aber dauert die Bewegung in sich selbst fort, nicht als Reaktion nach außen, sondern als Reaktion nach innen, bis die Form sich wiederhergestellt hat.
+    — Enzyklopädie II: Die Naturphilosophie, §298 Zusatz, Werke 9, S. 170
+  Diese Elastizität ist es eben, die sich durch den Klang kundgibt.
+    — Enzyklopädie II: Die Naturphilosophie, §300 Zusatz, Werke 9, S. 174
+    Tr: It is just this elasticity that makes itself known through sound.
+  This reinstatement is no longer the former general elasticity in which matter was merely reinstated as mass; this elasticity is rather an inward reaction-it is the immanent form of matter which makes itself felt therein in accordance with its qualitative nature.
+    — Encyclopedia §298, Addition (tr. Miller)
+    DE: Dieses ist nicht mehr jene allgemeine Elastizität, so daß die Materie sich nur als Masse wiederherstellt; diese Elastizität ist vielmehr eine Reaktion nach dem Innern, - die immanente Form der Materie ist es, die darin ihrer qualitativen Natur nach sich geltend macht.
+    — Enzyklopädie II: Die Naturphilosophie, §298 Zusatz, Werke 9, S. 170

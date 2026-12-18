@@ -1,0 +1,82 @@
+# 622 Religion as Spirit's Self-Consciousness
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason
+G: Religion als Selbstbewusstsein des Geistes
+Gloss: The mind's awareness of the highest truth as God; a community's way of knowing itself in its god.
+HGloss: Spirit's consciousness of itself as absolute being, in natural religion, art-religion and manifest religion.
+
+N:
+  religion as spirit's self-consciousness; religion &c H1192, religious consciousness, the absolute represented, faith, worship, the divine, God-consciousness
+  the self-consciousness of spirit, spirit knowing itself as spirit, the absolute being, the consciousness of absolute being, the community's self-knowledge, picture-thinking
+  religiosity
+
+V:
+  worship, revere &c H0537, believe, adore, represent the divine
+  lift up the heart, aspire, pay homage
+  have faith, sanctify, consecrate
+  know itself, represent
+
+Adj:
+  religious, devotional, spiritual, sacred, divine
+  pious, devout, reverent, godly
+  almighty, holy, all-knowing, omniscient
+  self-conscious, representational
+
+Adv:
+  religiously, devoutly
+  in representation, as spirit
+
+F:
+  Arabic: dīn [religion]
+  Sanskrit: dharma
+
+Phr:
+  in religion spirit knows itself as spirit [Hegel]
+  to get religion
+  in good faith
+
+# ---- Hegel ----
+Def: Religion is the self-consciousness of spirit, spirit's consciousness of itself as absolute being. Earlier shapes held religion only from the side of a consciousness aware of the absolute essence. Religion presupposes the whole course of consciousness, self-consciousness, reason and spirit, and is their simple totality, their absolute self; their course is not to be represented as a sequence in time. Here spirit knows itself as spirit, but at first in representation, so that its actual world still falls outside it, and its consummation lies in each becoming the same as the other. Religions differ by the shape in which spirit knows itself: natural, as art, and revealed. In spirit that knows itself according to its truth, the distinction between actual spirit and spirit knowing itself as spirit, its consciousness and its self-consciousness, is sublated and the two are counterbalanced; but in religion as it first is, this holds only in its concept.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶672–787
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 294
+  The Encyclopaedia Logic
+  Aesthetics
+    Werke 13, S. 50
+Citations:
+  However, the absolute essence in and for itself, the self-consciousness of spirit, has not appeared in those forms.
+    — The Phenomenology of Spirit ¶672 (tr. Pinkard)
+    DE: … nicht aber ist das absolute Wesen an und für sich selbst, nicht das Selbstbewußtsein des Geistes in jenen Formen erschienen.
+    — Phänomenologie des Geistes, Werke 3, S. 495
+  It is according to the determinateness of this shape in which spirit knows itself that one religion differentiates itself from another
+    — The Phenomenology of Spirit ¶684 (tr. Pinkard)
+    DE: Nach der Bestimmtheit dieser Gestalt, in welcher der Geist sich weiß, unterscheidet sich eine Religion von einer anderen; allein es ist zugleich zu bemerken …
+    — Phänomenologie des Geistes, Werke 3, S. 503
+  The determination that spirit is present in humanity, and that human self consciousness is essentially the presence of spirit-this is a conjunction we shall trace through various religions; it belongs necessarily to the first and oldest determinate religions, and we shall see that it is also present in the Christian religion, but in a more exalted fashion and transfigured.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Die Bestimmung, daß das Geistige Gegenwart hat im Menschen und das menschliche Selbstbewußtsein wesentlich Gegenwart des Geistes ist, werden wir durch verschiedene Religionen sehen; sie gehört notwendig zu den ältesten Bestimmungen. In der christlichen Religion ist sie auch vorhanden, aber auf höhere Weise und verklärt.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 296–297 (Parallelstelle)
+  It is thinking that first makes the soul-with which the lower animals are endowed too-into spirit; and philosophy is only a consciousness concerning that content, the spirit and its truth; i. e., concerning spirit in the shape and mode of the essentiality that is its own, which distinguishes it from the lower animals, and makes it capable of religion.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    DE: Das Denken macht die Seele, womit auch das Tier begabt ist, erst zum Geiste, und die Philosophie ist nur ein Bewußtsein über jenen Inhalt, den Geist und seine Wahrheit, auch in der Gestalt und Weise jener seiner, ihn vom Tier unterscheidenden und der Religion fähig machenden Wesenheit.
+    — Enzyklopädie I: Die Wissenschaft der Logik, Werke 8, S. 25
+  God is spirit, and in man alone does the medium, through which the Divine passes, have the form of conscious and actively self-productive spirit; but in nature this medium is the unconscious, the sensuous, and the external, which stands far below consciousness in worth.
+    — Aesthetics (tr. Knox)
+    DE: Gott ist Geist, und im Menschen allein hat das Medium, durch welches das Göttliche hindurchgeht, die Form des bewußten, sich tätig hervorbringenden Geistes; in der Natur aber ist dies Medium das Bewußtlose, Sinnliche und Äußerliche, das an Wert dem Bewußtsein bei weitem nachsteht.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 50
+
+# ---- Secondary ----
+Secondary:
+  La religion est la conscience de soi de l’esprit, elle n’est pas encore cependant le savoir absolu, car cette connaissance de l’esprit par l’esprit est une connaissance dans l’élément de la représentation, et c’est pourquoi sans doute l’art est un moment de toute religion, et plus particulièrement caractéristique d’une certaine forme de religion.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 514
+    Tr: Religion is the self-consciousness of spirit, yet it is not yet absolute knowing, for this knowledge of spirit by spirit is a knowledge in the element of representation, and that is doubtless why art is a moment of every religion, and more particularly characteristic of a certain form of religion.
+  Pour Hegel, l’objet réel de la pensée religieuse est l’Homme lui-même : toute théologie est nécessairement une anthropologie. L’entité suprasensible ou transcendante par rapport à la Nature, c’est-à-dire l’Esprit, n’est en réalité rien d’autre que l’Action négatrice (c’est-à-dire créatrice) réalisée par l’Homme dans le Monde donné.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), pp. 264–265
+    Tr: For Hegel, the real object of religious thought is man himself: every theology is necessarily an anthropology. The entity that is supersensible or transcendent with respect to Nature, that is, Spirit, is in reality nothing other than the negating (that is, creative) Action carried out by man in the given World.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Que la religion donc ne soit qu’une partie de l’existence humaine, dont l’autre partie est la vie de l’homme dans le monde, fait qu’elle est imparfaite.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 521
+    Tr: That religion is only one part of human existence, whose other part is man’s life in the world, is what makes it imperfect.

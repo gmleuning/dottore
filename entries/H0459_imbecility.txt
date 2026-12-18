@@ -1,0 +1,81 @@
+# 459 Imbecility (Cretinism, Epilepsy, Catalepsy)
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 1. Mental Closure
+G: Blödsinn
+Gloss: Defect of mind from birth or disease.
+HGloss: The dullness of mind from birth or from disease, a natural deficiency of the soul's life.
+
+N:
+  imbecility &c H0457; idiocy, cretinism, mental deficiency, feeble-mindedness, simple-mindedness, stupidity &c H0457, dullness, fatuity, hebetude; epilepsy, falling sickness†, fit, seizure, convulsion, paroxysm; catalepsy &c H0438
+  want of intelligence &c H0648, want of intellect &c H0648, silliness, foolishness, incapacity, vacancy of mind, poverty of intellect, weakness of intellect, clouded perception, poor head, stolidity, dull understanding, meanest capacity, shortsightedness, incompetence &c H0476
+  simplicity, puerility, babyhood, dotage, anility†, second childishness, idiotism†
+  spasm, throe
+  absence of intellect
+  heaviness
+  insensibility, inertness, apathy
+  attack, stroke
+  fool, idiot, tomfool, wiseacre, simpleton, witling†, dizzard†, donkey, ninny, ninnyhammer†, chowderhead†, chucklehead, dolt, booby, Tom Noddy, looby†, hoddy-doddy, noddy, nonny, noodle, nizy†, owl, goose, goosecap†, gaby, radoteur†, nincompoop, badaud†, zany†, trifler, babbler, pretty fellow, natural, niais†
+  child, baby, infant, innocent, milksop, sop
+  oaf, lout, loon, lown, dullard, doodle, calf, colt, buzzard, block, put, stick, stock, numps†, tony, plowboy, groundling, Tony Lumpkin, pot- wallopper†, slubberdegullion†
+  bull head, dunderhead, addlehead†, blockhead, dullhead†, loggerhead, jolthead†, jolterhead†, beetlehead†, beetlebrain, grosshead†, noodlehead, giddyhead†, numbskull, thickskull†, lackbrain†, shallowbrain†, dimwit, halfwit, lackwit†, dunderpate†, lunkhead sawney, gowk, clod, clod-hopper, clod-poll, clot-poll, clot-pate, bull calf, gawk, Gothamite, lummox, rube, men of Boeotia, wise men of Gotham
+  sot, jobbernowl†, changeling, mooncalf, gobemouche†
+  dotard†, driveler, old fogey, old woman, crock, crone, grandmother
+  incompetent &c H0457
+  greenhorn &c H0712, dunce &c H0648, lubber &c H0476, madman &c H0457
+  one who will not set the Thames on fire, one who did not invent gunpowder, no conjuror
+  moron
+  dummy, airhead, nitwit, twit, numpty, loser
+
+V:
+  seize, convulse, fall into a fit
+  be wanting, be deficient
+
+Adj:
+  imbecilic, idiotic, cretinous, feeble-minded, simple, dull-witted, epileptic, convulsive, cataleptic
+  unendowed with reason, void of reason, thoughtless, vegetative, moronic [Sarc.], brainless [Sarc.], reasoningless†
+  weak-minded, dull minded, shallow minded, lack- brained, rattle-brained, rattle headed, half witted, lean witted, short witted, dull witted, blunt-witted, shallow-pated†, clod-pated†, addle- pated†, addle-brained, dim-sighted, short-sighted, thick-skulled, weak in the upper story
+  fatuous, imbecile, driveling, blatant, babbling, vacant, sottish, bewildered &c H0669
+  dumb, stupid, clueless, dim, thick, dense, slow, dopey, gormless
+
+Adv:
+  fitfully
+  imbecilely
+
+Slang:
+  muttonhead
+  dumbass
+  bimbo, dork, doofus, plonker, pillock, prat, wally, muppet, div, knobhead, dickhead, tosser, wanker, twat, git
+  apartments to let
+  ass
+  dope, jerk
+
+F:
+  Latin: morbus sacer [sacred disease]
+  French: grand mal, petit mal, un sot a triple etage, qui n'a pas invente' la poudre
+
+Phr:
+  the falling sickness [Julius Caesar]
+  soft in the head
+  not all there
+  fortuna favet fatuis [Lat.]
+  les fous font les festinas et les sages les mangent [Fr.]
+  nomina stultorum parietibus harrent [Lat.]
+  stultorum plena sunt omnia [Lat.] [Cicero]
+
+# ---- Hegel ----
+Def: Imbecility is the first appearance of the soul's indeterminate submergence in itself. It takes various forms: a natural and incurable imbecility, to which cretinism belongs, and an imbecility into which someone sinks through undeserved misfortune or their own fault, often as the sequel of frenzy, of epilepsy or of excess. It may show itself as catalepsy, a complete paralysis of bodily and mental activity, and it can be a passing as well as a permanent state.
+Texts:
+  The Philosophy of Mind
+    §408
+Citations:
+  There is natural imbecility. This is incurable. Particularly what is called cretinism belongs here
+    — Encyclopedia §408, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Es gibt natürlichen Blödsinn. Dieser ist unheilbar. Vornehmlich gehört hierher dasjenige, was man Kretinismus nennt …
+    — Enzyklopädie III: Die Philosophie des Geistes, §408 Zusatz, Werke 10, S. 172
+  With regard to the appearance of imbecility we can also mention that it occasionally reveals itself as catalepsy, as a complete paralysis of both corporeal and mental activity.
+    — Encyclopedia §408, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: In betreff der Erscheinung des Blödsinns kann noch erwähnt werden, daß derselbe zuweilen als Starrsucht, als eine vollkommene Lähmung der körperlichen wie der geistigen Tätigkeit sich offenbart.
+    — Enzyklopädie III: Die Philosophie des Geistes, §408 Zusatz, Werke 10, S. 173
+  Cretins are misshapen, deformed people, often afflicted with goitre; conspicuous by a completely stupid facial expression; their undeveloped soul often cannot go beyond entirely inarticulate sounds. - But besides this natural imbecility we also find an imbecility into which someone descends by undeserved misfortune or by his own fault.
+    — Encyclopedia §408, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Kretins sind mißgestaltete, verkrüppelte, häufig mit Kröpfen behaftete, durch völlig stupiden Gesichtsausdruck auffallende Menschen, deren unaufgeschlossene Seele es oft nur zu ganz unartikulierten Tönen bringt. - Außer diesem natürlichen Blödsinn findet sich aber auch solcher Blödsinn, in welchen der Mensch durch unverschuldetes Unglück oder durch eigene Schuld versinkt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §408 Zusatz, Werke 10, S. 172

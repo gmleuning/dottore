@@ -1,0 +1,66 @@
+# 502 Laws
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such › c. Force and the Understanding
+G: Gesetze
+Gloss: The stable regularities the understanding finds behind appearances.
+HGloss: The calm realm of laws which the understanding sets beyond the flux of appearance.
+
+N:
+  laws; laws of nature, natural laws, regularities, uniformities, equations, formulae, principles, constants, the realm of laws
+  the stable image of appearance
+  nomology, regularity
+
+V:
+  formulate, derive, discover, explain by law
+  govern, regulate, hold
+
+Adj:
+  lawful, law-governed, regular, nomological
+  lawlike, constant, nomic
+
+Adv:
+  according to law, lawfully
+  by law, regularly
+
+Phr:
+  nature is the realm of laws
+  the laws of nature
+  by the book
+
+# ---- Hegel ----
+Def: Law is the simple difference which appearance comes to be when related to the inner: the stable picture of unstable appearance. The supersensible world is thus a motionless realm of laws, beyond the perceived world and yet present in it. It is the understanding's first truth but not appearance brought to fulfilment, for each law has its determinateness, so that laws are indefinitely many. Gathered into one, as universal attraction, they say no more than the mere concept of law, namely that all actuality is in itself lawful. Explanation then distinguishes the law from force as its ground and declares that the two are the same: a tautology which explains nothing, a movement that takes place only in the understanding and not in the object.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶148–156
+    ¶250
+    ¶268
+  The Philosophy of Mind
+    §529
+  The Science of Logic
+    Werke 6, S. 160
+Citations:
+  It is expressed in law as the stable picture of unstable appearance. The supersensible world is thus a motionless realm of laws.
+    — The Phenomenology of Spirit ¶149 (tr. Pinkard)
+    DE: Er ist im Gesetze ausgedrückt als dem beständigen Bilde der unsteten Erscheinung. Die übersinnliche Welt ist hiermit ein ruhiges Reich von Gesetzen …
+    — Phänomenologie des Geistes, Werke 3, S. 120
+  This realm of laws is, to be sure, the truth of the understanding, which has its content in the difference that lies within the law. However, it is at the same time only the understanding’s first truth and does not completely bring appearance to its fulfillment.
+    — The Phenomenology of Spirit ¶150 (tr. Pinkard)
+    DE: Dies Reich der Gesetze ist zwar die Wahrheit des Verstandes, welche an dem Unterschiede, der in dem Gesetze ist, den Inhalt hat; es ist aber zugleich nur seine erste Wahrheit und füllt die Erscheinung nicht aus.
+    — Phänomenologie des Geistes, Werke 3, S. 120–121
+  The unification of all laws into universal attraction expresses no further content than that of the mere concept of law itself, which is posited as existing therein.
+    — The Phenomenology of Spirit ¶150 (tr. Pinkard)
+    DE: Die Vereinigung aller Gesetze in der allgemeinen Attraktion drückt keinen Inhalt weiter aus als eben den bloßen Begriff des Gesetzes selbst, der darin als seiend gesetzt ist.
+    — Phänomenologie des Geistes, Werke 3, S. 121
+  Laws which are characteristic of the organic accordingly concern a relationship between organic moments in their twofold meaning, at one time as a part of an organic shaping, and at another time as a universal fluid determinateness that runs through all those systems.
+    — The Phenomenology of Spirit ¶268 (tr. Pinkard)
+    DE: Eigentümliche Gesetze des Organischen betreffen demnach ein Verhältnis der organischen Momente in ihrer gedoppelten Bedeutung, einmal ein Teil der organischen Gestaltung, das andere Mal allgemeine flüssige Bestimmtheit zu sein, welche durch alle jene Systeme hindurchgeht.
+    — Phänomenologie des Geistes, Werke 3, S. 204–205
+  Already as the kingdom of laws it is a manifold of content, indeed the essential content of the world of appearance, and, as ground with content, it is the determinate ground of that other world.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Schon als das Reich der Gesetze ist sie mannigfaltiger Inhalt, und zwar der wesentliche der erscheinenden Welt, und als inhaltsvoller Grund der bestimmte Grund der anderen, aber nur diesem Inhalt nach; denn die erscheinende Welt hatte noch mannigfaltigen anderen Inhalt als jenes Reich, weil ihr noch das negative Moment eigentümlich zukam.
+    — Wissenschaft der Logik II, Werke 6, S. 160
+
+# ---- Secondary ----
+Secondary:
+  Dieses Eine, jeder Kraft wechselweise ständig Zukommende, d. h. dieses allgemeine Einfache, in das das Spiel der Kräfte seinem Wesen nach zurückgeht, ist das Gesetz: die Weise oder das Wie des Wirkens als das Was des Wirkenden.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 174
+    Tr: This One that keeps coming to each force in turn, this universal simple into which the play of forces by its essence goes back, is the law: the manner, the how of effecting, as the what of what effects.

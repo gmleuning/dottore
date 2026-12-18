@@ -1,0 +1,46 @@
+# 166 Singular Judgment
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment › b. Judgment of Reflection
+G: Singuläres Urteil
+Gloss: A judgment of this kind about one thing: "this plant is healing."
+HGloss: This singular is essentially universal: this plant is curative.
+
+N:
+  singular judgment; singular proposition, judgment about an individual, individual statement; this-statement; case, instance
+  the this-judgment, the individual judgment, the judgment about a single thing, this, the singular subject
+
+V:
+  single out, point to, name, designate, instance
+  individuate, indicate
+
+Adj:
+  singular, individual, particular, one-off, demonstrative
+  indicative
+  single
+
+Adv:
+  in this case, in this instance, singly
+
+Phr:
+  this plant is medicinal
+  this one and no other
+
+# ---- Hegel ----
+Def: The singular judgement is the immediate judgement of reflection, in which the singular is universal, or this is an essential universal. But a this is not an essential universal, so the judgement must be taken negatively. Since the predicate is the implicit being of the subject, the negation falls not on the predicate but on the subject, which needs further determination: not merely a this. So the singular judgement has its truth in the particular judgement.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of reflection › The singular judgment
+  The Encyclopaedia Logic
+    §168
+Citations:
+  But a “this” is not an essential universal.
+    — The Science of Logic, The judgment of reflection › The singular judgment (tr. di Giovanni)
+    DE: Dieses ist nicht ein wesentlich Allgemeines.
+    — Wissenschaft der Logik II, Werke 6, S. 328
+  On the contrary, it is the subject that is alterable and needs determination. The negative judgment is therefore to be understood as saying: “‘not a this’ is a universal of reflection”; such an in-itself has a more universal concrete existence than it would have in a “this.” Accordingly, the singular judgment has its proximate truth in the particular judgment.
+    — The Science of Logic, The judgment of reflection › The singular judgment (tr. di Giovanni)
+    DE: Das Prädikat inhäriert in diesem Urteile nicht mehr dem Subjekte; es ist vielmehr das Ansich seiende y unter welches jenes Einzelne als ein Akzidenteiles subsumiert ist. Wenn die Urteile des Daseins auch als Urteile der Inhärenz bestimmt werden können, so sind die Urteile der Reflexion vielmehr Urteile der Subsumtion.
+    — Wissenschaft der Logik II, Werke 6, S. 328
+  What happens in the further development of the judgment is that the subject does not remain just the immediate singular, nor does the predicate continue to be just the abstract universal; next subject and predicate also acquire the significance of the particular and the universal (in the case of the subject), and of the particular and the singular (in the case of the predicate).
+    — Encyclopedia §168 (tr. Geraets, Suchting and Harris)
+    DE: In der weiteren Entwicklung des Urteils geschieht es dann, daß das Subjekt nicht bloß das unmittelbar Einzelne und das Prädikat nicht bloß das abstrakt Allgemeine bleibt; Subjekt und Prädikat erhalten demnächst auch die Bedeutung jenes, des Besonderen und des Allgemeinen, und dieses, des Besonderen und des Einzelnen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §168, Werke 8, S. 320

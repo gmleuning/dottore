@@ -1,0 +1,77 @@
+# 505 The Inverted World
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such › c. Force and the Understanding › ii. Laws
+G: Die verkehrte Welt
+Gloss: The topsy-turvy world: the world behind appearance turns out to be the reverse of the apparent one, where what is sweet here is sour there and punishment is really honour. Each side is the other's opposite.
+HGloss: The inverted world, in which the supersensible is the inversion of appearance, and the inner proves to be the self.
+
+N:
+  the inverted world; topsy-turvy world, world turned upside down, the upside-down world, inversion &c H0230, reversal, mirror world, looking-glass world, antipodes, carnival, saturnalia, the world of opposites, Opposite Land, Bizarro world; the punishment that is honour, the sweet that is sour
+  opposition, polarity, counterpart
+  eversion, subversion, reversion, contrariety &c H0104
+  the world upside down, the second supersensible world
+
+V:
+  invert, reverse, turn upside down, turn inside out, flip, overturn, stand on its head
+  turn the tables, turn topsy-turvy
+  subvert, turn topsy turvy, transpose, put the cart before the horse, retrovert†, culbuter†
+
+Adj:
+  inverted, reversed, upside-down, topsy-turvy, inside-out, back-to-front, contrary, mirror-image, antipodal
+  wrong side out, wrong side up
+  opposite, inverse
+  converse, antithetical, antipodean
+  turned
+
+Adv:
+  upside down, topsy-turvy, inside out, the other way round, arsy-versy, back to front
+  inversely
+
+F:
+  Latin: mundus inversus, vice versa
+  French: sens dessus dessous, à rebours [against the grain]
+
+Phr:
+  the world turned upside down
+  fair is foul, and foul is fair [Macbeth]
+  the last shall be first, and the first last [Bible]
+  Through the Looking-Glass [Lewis Carroll]
+
+# ---- Hegel ----
+Def: The inverted world is the second supersensible world, in which the calm realm of laws, the immediate likeness of the perceived world, turns into its opposite. What is like itself repels itself and what is unlike posits itself as like, so that what is sweet in the first law is sour here, and the north pole is the south. This is not a second place set beside the first. It must be thought as inner difference: the supersensible world contains the other within itself and is the inversion of itself, its own opposite in one unity, which is infinity.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶157–160
+  The Science of Logic
+    Werke 6, S. 161
+    Werke 6, S. 165
+Citations:
+  This second supersensible world is in this way the inverted world, namely, while one aspect is already present in the first supersensible world, this is the inverted version of this first supersensible world.
+    — The Phenomenology of Spirit ¶157 (tr. Pinkard)
+    DE: Diese zweite übersinnliche Welt ist auf diese Weise die verkehrte Welt, und zwar, indem eine Seite schon an der ersten übersinnlichen Welt vorhanden ist, die verkehrte dieser ersten.
+    — Phänomenologie des Geistes, Werke 3, S. 128
+  According to the laws, therefore, of this inverted world, like poles in the first world are each the unlike of itself, and the unlike in the first is just as unlike to itself, or it comes to be equal to itself. In determinate moments this will turn out to be such that what in the law of the first is sweet is, in this inverted in-itself, sour; what is black in the former is white in the latter.
+    — The Phenomenology of Spirit ¶158 (tr. Pinkard)
+    DE: Nach dem Gesetze dieser verkehrten Welt ist also das Gleichnamige der ersten das Ungleiche seiner selbst, und das Ungleiche derselben ist ebenso ihm selbst ungleich, oder es wird sich gleich. An bestimmten Momenten wird dies sich so ergeben, daß, was im Gesetze der ersten süß, in diesem verkehrten Ansich sauer, was in jenem schwarz, in diesem weiß ist.
+    — Phänomenologie des Geistes, Werke 3, S. 128
+  It is for itself the inverted world, which is to say, it is the inversion of itself, and it is itself and its opposed world within one unity.
+    — The Phenomenology of Spirit ¶160 (tr. Pinkard)
+    DE: Eben darum aber, indem ich hier das Gegenteil an und für sich habe, ist es das Gegenteil seiner selbst, oder es hat in der Tat das Andere unmittelbar an ihm selbst.
+    — Phänomenologie des Geistes, Werke 3, S. 131
+  Die Beziehung ist also bestimmt diese, daß die an und für sich seiende Welt die verkehrte der erscheinenden ist.
+    — Wissenschaft der Logik II, Werke 6, S. 161
+    Tr: The relation is thus determined as this: the world that is in and for itself is the inverted world of the appearing one.
+  It is the same opposition as that of positive and negative, but it is such as an inverted world. The side of the essential relation is a totality which, however, essentially has an opposite or a beyond; it is only appearance; its concrete existence, rather than being its own, is that of its other.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Es ist dieselbe Entgegensetzung als die des Positiven und Negativen, aber zugleich als eine verkehrte Welt. Die Seite des wesentlichen Verhältnisses ist eine Totalität, die aber als wesentlich ein Entgegengesetztes, ein Jenseits seiner hat; es ist nur Erscheinung; seine Existenz ist vielmehr nicht die seinige, sondern die seines Anderen.
+    — Wissenschaft der Logik II, Werke 6, S. 165
+
+# ---- Secondary ----
+Secondary:
+  The "inverted world" is the intellectual replacement for the perceptual world.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 293
+  Le monde renversé n’est donc pas à chercher dans un autre monde, mais il est présent dans ce monde-ci, qui est à la fois lui-même et son autre, qui est saisi dans son intégralité phénoménale comme « concept absolu » ou infinité.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 134
+    Tr: The inverted world is therefore not to be sought in another world; it is present in this one, which is at once itself and its other, grasped in its phenomenal entirety as “absolute concept” or infinity.
+  Aber diese Verkehrung darf nun nicht so gefaßt werden, daß das Verkehrte … als verfestigtes Unterschiedenes auch vorhanden wäre. Die Verkehrung ist nicht eine Abkehrung, sondern die Verkehrung greift als Verkehrung des ersten Übersinnlichen auf dieses über und nimmt es an sich.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 179
+    Tr: But this inversion must not be taken as if what is inverted … were also present as a fixed distinct thing. Inversion is not a turning-away; as inversion of the first supersensible it reaches over onto it and takes it into itself.

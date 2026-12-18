@@ -1,0 +1,101 @@
+# 19 Something
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such
+G: Etwas
+Gloss: An existing thing taken as a self-contained unit with a character of its own; the first notion of a definite individual.
+HGloss: The first negation of the negation: determinate being turned back into itself, the beginning of the subject.
+
+N:
+  something; a thing, object, entity, being, existent, individual, particular, unit, item, article, body, piece, bit; this, this one, haecceity, thisness; self, selfhood; being-within-self; negation of the negation; something or other
+  existent subject, bearer, substrate
+  substantiality, hypostasis, person, a being, an existence, substance, flesh and blood, stuff, substratum, matter &c H0241, corporeity, element, essential nature, groundwork, materiality, substantialness, vital part
+  thing, still life, stocks and stones, materials &c H0763
+  aught
+  creature, somebody, some one
+  anything, anything at all, whatever
+  quiddity
+
+V:
+  be something, be somebody, amount to something, count for something; stand out, take shape, crystallize, materialize; individuate, individualize, particularize
+  specify
+  exist
+
+Adj:
+  particular, individual, single, singular, unitary, discrete, distinct, separate, self-contained, self-identical; concrete, definite, determinate, specific; real, actual, palpable
+  isolated
+
+Adv:
+  somehow, in some sort, after a fashion; in particular, particularly, specifically
+  somewhat
+  slightly
+  at all, in any way, anyhow
+
+F:
+  German: Insichsein, Negation der Negation
+  Latin: aliquid, haecceitas, subiectum, id quod est [that which is] [Boethius]
+  Greek: ti, tode ti [a this-something], hypokeimenon
+  French: je ne sais quoi
+
+Phr:
+  aliquid stat pro aliquo [Lat.]
+  something is rotten in the state of Denmark [Hamlet]
+  a thing in itself
+
+# ---- Hegel ----
+Def: Something is existence that has sublated the distinction of reality and negation and so is again equal to itself, no longer immediately but through that sublating. It is the first negation of the negation, simple existent self-reference. It therefore mediates itself with itself, though only abstractly, and is the beginning of the subject, which determines itself further as being-for-itself and finally as concept. As becoming that has become concrete, something is a transition between somethings, and so it alters.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Existence › Existence as such › Something
+  The Encyclopaedia Logic
+    §92
+    §95
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 311
+  The Philosophy of Right
+    §30
+  The Philosophy of Mind
+    §401
+Citations:
+  Something is the first negation of negation, as simple existent self-reference.
+    — The Science of Logic, Existence as such › Something (tr. di Giovanni)
+    DE: Das Etwas ist die erste Negation der Negation, als einfache seiende Beziehung auf sich.
+    — Wissenschaft der Logik I, Werke 5, S. 123
+  As something, the negative of the negative is only the beginning of the subject – its in-itselfness is still quite indeterminate. It determines itself further on, at first as existent-for-itself and so on, until it finally obtains in the concept the intensity of the subject.
+    — The Science of Logic, Existence as such › Something (tr. di Giovanni)
+    DE: Das Negative des Negativen ist als Etwas nur der Anfang des Subjekts; – das Insichsein nur erst ganz unbestimmt. Es bestimmt sich fernerhin zunächst als Fürsichseiendes und so fort, bis es erst im Begriff die konkrete Intensität des Subjekts erhält.
+    — Wissenschaft der Logik I, Werke 5, S. 123
+  Whether something is like or unlike something else is not the concern of either the like of the unlike; each refers only to itself, each is in and for itself what it is; identity or non-identity, in the sense of …
+    — The Science of Logic (tr. di Giovanni)
+    DE: Ob etwas einem anderen Etwas gleich ist oder nicht, geht weder das eine noch das andere an; jedes derselben ist nur auf sich bezogen, ist an und für sich selbst, was es ist; die Identität oder Nichtidentität als Gleichheit und Ungleichheit ist die Rücksicht eines Dritten …
+    — Wissenschaft der Logik II, Werke 6, S. 50
+  In virtue of its quality, something is first finite and secondly alterable, so that the finitude and alterability belong to its being.
+    — Encyclopedia §92 (tr. Geraets, Suchting and Harris)
+    DE: Etwas ist durch seine Qualität erstlich endlich und zweitens veränderlich, so daß die Endlichkeit und Veränderlichkeit seinem Sein angehört.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §92, Werke 8, S. 197
+  Da Qualität so die Grenze des Etwas ausmacht, heißen wir so eines ein Endliches; es ist wesentlich in seiner Grenze, in seiner Negation, und die Besonderheit der Negation und des Etwas ist damit wesentlich in Beziehung auf sein Anderes.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 311
+    Tr: Since quality thus makes up the limit of the something, we call such a thing a finite thing; it is essentially in its limit, in its negation, and the particularity of the negation and of the something is thereby essentially in relation to its other.
+  Something is an existent as the negation of negation, for such a negation is the restoration of the simple reference to itself – but the something is thereby equally the mediation of itself with itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Etwas ist seiend als die Negation der Negation; denn diese ist das "Wiederherstellen der einfachen Beziehung auf sich; - aber ebenso ist damit Etwas die Vermittlung seiner mit sich selbst.
+    — Wissenschaft der Logik I, Werke 5, S. 124
+  Something is therefore immediate, self-referring existence and at first it has a limit with respect to an other; limit is the non-being of the other, not of the something itself; in limit, something marks the boundary of its other. – But other is itself a something in general.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Dieser ist sogleich darin vorhanden, daß die Grenze als in sich reflektierte Negation des Etwas die Momente des Etwas und des Anderen in ihr ideell enthält, und diese als unterschiedene Momente zugleich in der Sphäre des Daseins als reell, qualitativ unterschieden gesetzt sind. …
+    — Wissenschaft der Logik I, Werke 5, S. 136
+  Something, as an immediate existence, is therefore the limit with respect to another something; but it has this limit in it and is something through the mediation of that limit, which is just as much its non-being.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Etwas ist also als unmittelbares Dasein die Grenze gegen anderes Etwas, aber es hat sie an ihm selbst und ist Etwas durch die Vermittlung derselben, die ebensosehr sein Nichtsein ist.
+    — Wissenschaft der Logik I, Werke 5, S. 136
+  Something is sublated only in so far as it has entered into unity with its opposite; in this closer determination as something reflected, it may fittingly be called a moment.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Etwas ist nur insofern aufgehoben, als es in die Einheit mit seinem Entgegengesetzten getreten ist; in dieser näheren Bestimmung als ein Reflektiertes kann es passend Moment genannt werden.
+    — Wissenschaft der Logik I, Werke 5, S. 114
+  Something is alive, therefore, only to the extent that it contains contradiction within itself: indeed, force is this, to hold and endure contradiction within.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Etwas ist also lebendig, nur insofern es den Widerspruch in sich enthält, und zwar diese Kraft ist, den Widerspruch in sich zu fassen und auszuhalten.
+    — Wissenschaft der Logik II, Werke 6, S. 76
+
+# ---- Secondary ----
+Secondary:
+  In Hegel's view, therefore, there cannot just be being, nothing, becoming or determinate being, but there must at least be something.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 172

@@ -1,0 +1,81 @@
+# 235 Present
+# Nature › 1. Mechanics › I. Mathematical Mechanics (Space and Time) › β. Time
+G: Gegenwart
+Gloss: The now; the moment that is.
+HGloss: The now, which is only as the vanishing of its being into nothing; the present excludes past and future, yet contains them.
+
+N:
+  present; now; the present moment, the here and now, this moment, today, nowadays, the current time, the moment, the instant; presence, contemporaneity, actuality; the specious present; the eternal now
+  the present, the present time, the present day, the present juncture, the present occasion, the times, the existing time, the time being, our times, modern times, the twentieth century, nonce, crisis, day
+  moment, second, minute, twinkling, trice, flash, breath, crack, jiffy, coup, burst, flash of lightning, stroke of time
+  epoch, time, time of day, time of night, hour, very minute, very time, very hour, present time, right time, true time, exact correct time
+  nowness, presentness
+
+V:
+  be present, be current, exist now, live in the moment, seize the day
+  be now
+
+Adj:
+  present, current, existing, extant, contemporary, contemporaneous, modern, immediate, instant, topical, up-to-date, live
+  actual, that is, present-day, up-to-the-moment
+  instantaneous, momentary
+  synchronous, synchronal†, synchronic, synchronical, synchronistical†, simultaneous, coexisting, coincident, concomitant, concurrent, coeval, coevous†, coetaneous†, coeternal, isochronous
+  synchronized
+
+Adv:
+  now, at present, presently, currently, at the moment, at this time, today, nowadays, these days, as of now, for now, for the time being, here and now
+  at this time of day, already, even now, but now, just now, on the present occasion, for the nonce, pro hac vice
+  at this moment, at the present time, at hand
+  on the nail, on the spot, on the spur of the moment, until now, to this day, to the present day
+
+F:
+  German: Jetzt, Jetztzeit [now-time] [Benjamin], Kontinuität, Kontinuierlichkeit, kontinuierlich, Ewigkeit, der Moment, das Moment, Augenblick, Plötzlichkeit, desultorisch
+  Latin: praesens, nunc, hic et nunc, nunc stans, momentum
+  Greek: nyn, kairos, rhopē
+  Arabic: al-ān [the now]
+  Danish: Øieblikket [the moment, the instant] [Kierkegaard], Pludselighed [suddenness] [Kierkegaard], Evighed [eternity] [Kierkegaard], Continuitet [continuity] [Kierkegaard], øjeblik
+  French: continuité, continuellement, continûment, à présent, temps actuel, soudaineté, sans suite, décousu
+  Spanish: momento
+
+Phr:
+  carpe diem [Lat.] [Horace]
+  the present is the only thing that has no end [attrib. Schrödinger]
+  be here now
+  touch and go
+  no sooner said than done
+  the present hour alone is man's [Johnson]
+
+# ---- Hegel ----
+Def: The present is the now, the immediate vanishing of time's differences into singularity, which excludes the other moments yet is wholly continuous with them, being only this vanishing of its being into nothing and of nothing into being. Fixed as being, the finite present is set against past and future, though it is itself abstract and vanishes into nothing.
+Texts:
+  The Philosophy of Nature
+    §255 Zusatz
+    §259
+  The Phenomenology of Spirit
+    ¶484
+    ¶618
+Citations:
+  The immediate vanishing of these differences into singularity is the present as Now which, as singularity, is exclusive of the other moments, and at the same time completely continuous in them, and is only this vanishing of its being into nothing and of nothing into its being.
+    — Encyclopedia §259 (tr. Miller)
+    DE: Das unmittelbare Verschwinden dieser Unterschiede in die Einzelheit ist die Gegenwart als Jetzt, welches als die Einzelheit ausschließend und zugleich schlechthin kontinuierlich in die anderen Momente, selbst nur dies Verschwinden seines Seins in Nichts und des Nichts in sein Sein ist.
+    — Enzyklopädie II: Die Naturphilosophie, §259, Werke 9, S. 52
+  The finite present is the Now fixed as being and distinguished as the concrete unity, and hence as the affirmative, from what is negative, from the abstract moments of past and future
+    — Encyclopedia §259, Remark (tr. Miller)
+    DE: Die endliche Gegenwart ist das Jetzt als seiend fixiert, von dem Negativen, den abstrakten Momenten der Vergangenheit und Zukunft, als die konkrete Einheit, somit als das Affirmative unterschieden …
+    — Enzyklopädie II: Die Naturphilosophie, §259 Anmerkung, Werke 9, S. 52
+  The non-being of the being which is replaced by the Now, is the Past; the being of the non-being which is contained in the Present, is the Future.
+    — Encyclopedia §259, Addition (tr. Miller)
+    DE: Das Nichtsein des Seins, an dessen Stelle das Jetzt getreten ist, ist die Vergangenheit; das Sein des Nichtseins, was in der Gegenwart enthalten ist, ist die Zukunft.
+    — Enzyklopädie II: Die Naturphilosophie, §259 Zusatz, Werke 9, S. 55
+  The Present is, only because the Past is not; conversely, the being of the Now is determined as not-being, and the non being of its being is the Future; the Present is this negative unity)The non-being of the being which is replaced by the Now, is the Past; the being of the non-being which is contained in the Present, is the Future.
+    — Encyclopedia §259, Addition (tr. Miller)
+    DE: Die Gegenwart ist nur dadurch, daß die Vergangenheit nicht ist; umgekehrt hat das Sein des Jetzt die Bestimmung, nicht zu sein, und das Nichtsein seines Seins ist die Zukunft; die Gegenwart ist diese negative Einheit. Das Nichtsein des Seins, an dessen Stelle das Jetzt getreten ist, ist die Vergangenheit; das Sein des Nichtseins, was in der Gegenwart enthalten ist, ist die Zukunft.
+    — Enzyklopädie II: Die Naturphilosophie, §259 Zusatz, Werke 9, S. 54–55
+
+# ---- Secondary ----
+Secondary:
+  Metaphysics, in this view, was ruled by a certain determination of being, understood in the sense of presence (οὐσία, Anwesenheit), and that is tantamount to privileging the present tense (Gegenwart) with respect to the other dimensions of time.
+    — Catherine Malabou, The Future of Hegel (1996), tr. Lisabeth During (2005), p. 3
+  C’est la manière dont le Passé a été (négativement) formé en fonction de l’Avenir qui détermine la qualité du réel Présent.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 368
+    Tr: It is the way in which the Past has been (negatively) formed in view of the Future that determines the quality of the real Present.

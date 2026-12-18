@@ -1,0 +1,115 @@
+# 277 Heat
+# Nature › 2. Physics › II. Physics of Particular Individuality
+G: Wärme
+Gloss: The loosening of a body's cohesion and shape, by which it softens, melts and flows; matter's return toward formless fluidity, arising out of its inner trembling in sound.
+HGloss: The dissolution of cohesion, the body's self-restoration as the real negation of its specific determinateness, passing into shape.
+
+N:
+  heat; warmth, hotness, temperature, caloric, thermal energy, fusion, melting, liquefaction, softening, dissolution of cohesion; fever, ardour, glow, swelter
+  fervor, calidity†, incalescence†, incandescence, hectic†
+  increase of temperature, heating, calefaction†, tepefaction†, torrefaction†, burning, ambustion†, combustion, incension†, accension†, concremation†, cremation, scorification†, cautery, cauterization, ustulation†, calcination, cracking, refining, incineration, cineration†, carbonization, cupellation [Chem]
+  liquescence†, liquescency†, colliquation†, colliquefaction†, liquation†, deliquation†, deliquescence, lixiviation†, dissolution
+  flame, ebullition
+  refrigeration, infrigidation†, reduction of temperature, congelation†, conglaciation†, solidification &c H0269, ice box
+  fire annihilator, amianth†, amianthus†, earth- flax, mountain-flax, flexible asbestos, fireman, fire brigade
+  incombustibility, incombustibleness†
+  air conditioning, central air conditioning, air conditioner, attic fan, dehumidifier
+  refrigerator, refrigeratory†, frigidarium†, cold storage, cold room, cold laboratory, icehouse, icepail, icebag, icebox, cooler, damper, polyurethane cooler, wine cooler
+  freezer, deep freeze, dry ice freezer, liquid nitrogen freezer, refigerator-freezer
+  freezing mixture, ice, ice cubes, blocks of ice, chipped ice, liquid nitrogen, dry ice, dry ice-acetone, liquid helium
+  thermometer, thermometrograph†, mercury thermometer, alcohol thermometer, clinical thermometer, dry-bulb thermometer, wet-bulb thermometer, gas thermometer, telethermometer, color-changing temperature indicator, thermopile, thermoscope†, pyrometer, calorimeter, bomb calorimeter, thermistor, thermocouple, pyrology†, thermology†, thermotics†
+  thermostat, thermoregulator
+  (3) Taste
+  fervour
+  warming, chilling, grilling
+  alkahest
+
+V:
+  heat, warm, melt, fuse, liquefy, soften, thaw, smelt, fire, kindle, glow, burn
+  be hot, flush, sweat, bask, smoke, reek, stew, simmer, seethe, boil, blister, broil, blaze, smolder, fume, pant
+  inflame, roast, toast, fry, grill, singe, parch, bake, torrefy†, scorch, brand, cauterize, sear, burn in, corrode, char, calcine, incinerate, scorify†, reduce to ashes, burn to a cinder, commit to the flames, consign to the flames, exsiccate†
+  render liquid &c H0270, run, deliquesce, solve, dissolve, resolve, liquate†, hold in solution, condense, precipitate, rain
+  recalesce†
+  set fire to, set on fire, enkindle†, light, ignite, strike a light, apply the match to, apply the torch to, rekindle, relume†, fan the flame, add fuel to the flame, poke the fire, stir the fire, blow the fire, make a bonfire of
+  chafe, stive, foment, make hot, sun oneself, sunbathe, stupe
+  cool, fan, refrigerate, refresh, congeal, freeze, glaciate, benumb, starve, pinch, chill, petrify, chill to the marrow, regelate†, nip, cut, pierce, bite, make one's teeth chatter, damp, slack quench, put out, stamp out, extinguish, go out, burn out
+  expand
+
+Adj:
+  hot, warm, thermal, caloric, calorific, molten, fusible, melting, torrid, tepid, lukewarm, adust†
+  mild, genial, unfrozen, thermic, fervent, fervid, ardent, aglow
+  unwarmed†, unthawed†, isocheimal†, isocheimenal†, isocheimic†, unmelted, unliquefied†
+  cooled, frozen out, cooling, frigorific†
+  frozen, melted
+
+Adv:
+  hotly, warmly, at white heat, at red heat
+
+F:
+  German: Anschutz thermometer
+  Latin: calor
+  Greek: thermē
+  French: extincteur
+  Sanskrit: tapas [heat, ascetic ardour]
+
+Phr:
+  if you can't stand the heat, get out of the kitchen
+  strike while the iron is hot
+  in the heat of the moment
+  to melt down
+  not a breath of air
+  whirlwinds of tempestuous fire [Paradise Lost]
+  fight fire with fire
+
+# ---- Hegel ----
+Def: Heat is matter's self-restoration to formlessness and fluidity, the triumph of its abstract homogeneity over specific determinatenesses, an existing activity of dissolution which appears formally as expansion. Unlike passive breaking, it belongs to qualitative cohesion: while repelling force the body inwardly yields, and this inner melting is the birthplace of heat, in which sound perishes.
+Texts:
+  The Philosophy of Nature
+    §284
+    §302
+    §§303–307
+    §320
+    §354
+  The Science of Logic
+    Werke 5, S. 401–402
+Citations:
+  Heat is the self-restoration of matter to its formlessness, its fluidity, the triumph of its abstract homogeneity over specific determinatenesses; its abstract, merely implicit continuity, as negation of the negation, is here posited as an activity, as an existent dissolution.
+    — Encyclopedia §303 (tr. Miller)
+    DE: Die Wärme ist das Sichwiederherstellen der Materie in ihre Formlosigkeit, ihre Flüssigkeit, der Triumph ihrer abstrakten Homogeneität über die spezifischen Bestimmtheiten; ihre abstrakte, nur an sich seiende Kontinuität als Negation der Negation ist hier als Aktivität gesetzt.
+    — Enzyklopädie II: Die Naturphilosophie, §303, Werke 9, S. 185
+  This inner melting of the body is the birthplace of heat in which sound perishes
+    — Encyclopedia §303, Addition (tr. Miller)
+    DE: Dieses in sich Flüssigwerden des Körpers ist die Geburtsstätte der Wärme, worin der Ton sich tötet …
+    — Enzyklopädie II: Die Naturphilosophie, §303 Zusatz, Werke 9, S. 185
+  The ratio of the temperature, represented as external, to the temperature of a particular body which is at the same time dependent on that temperature, does not have a fixed ratio exponent; the increase or decrease of this heat does not proceed uniformly with the increase or decrease of the external heat. – A temperature is being assumed here which is absolutely external, of which the alteration would be merely external or purely quantitative.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Verhältnis der Temperatur, die als äußerliche vorgestellt wird, zur Temperatur eines bestimmten Körpers, die zugleich von jener abhängig ist, hat nicht einen festen Verhältnisexponenten; die Vermehrung oder Verminderung dieser Wärme geht nicht gleichförmig mit der Zu- und Abnahme der äußerlichen fort. - Es wird hierbei eine Temperatur als äußerlich überhaupt angenommen, deren Veränderung bloß äußerlich oder rein quantitativ sei.
+    — Wissenschaft der Logik I, Werke 5, S. 401–402
+  Heat, as temperature in general, is in the first place the as yet abstract dissolution of specified materiality, a dissolution conditioned in its determinateness and its existence.
+    — Encyclopedia §306 (tr. Miller)
+    DE: Die Wärme als Temperatur überhaupt ist zunächst die noch abstrakte und ihrer Existenz und Bestimmtheit nach bedingte Auflösung der spezifizierten Materialität.
+    — Enzyklopädie II: Die Naturphilosophie, §306, Werke 9, S. 195
+  Heat therefore appears formally, i.e. in relation to spatial determination as such, as an expansion of matter in which it sublates or overcomes the boundedness which is the specifying of the indifferent occupation of space.
+    — Encyclopedia §303 (tr. Miller)
+    DE: Formell, d. i. in Beziehung auf Raumbestimmung überhaupt, erscheint die Wärme daher als ausdehnend, als aufhebend die Beschränkung, welche das Spezifizieren des gleichgültigen Einnehmens des Raums ist.
+    — Enzyklopädie II: Die Naturphilosophie, §303, Werke 9, S. 185
+  Heat is not a disruption of bodies into masses, but one only in which the parts stay clinging together: it is this intimate, inner dissolution of body's repelling, of its holding apart of its parts.
+    — Encyclopedia §303, Addition (tr. Miller)
+    DE: Die Wärme ist nicht ein Zersprengen der Körper in Massen, sondern nur im bleibenden Zusammenhang; sie ist diese innige, innere Auflösung ihres Repellierens, ihres Sichaußereinander-Haltens der Teile.
+    — Enzyklopädie II: Die Naturphilosophie, §303 Zusatz, Werke 9, S. 185–186
+  Heat, on the other hand, as inwardly negative, has difference in the diversity of temperature as heat and cold; these, in the first instance, are themselves only quantitatively different, but acquire qualitative significance.
+    — Encyclopedia §320, Addition (tr. Miller)
+    DE: Die Wärme hingegen, als das in ihr Negative, hat ihn in der Verschiedenheit der Temperatur als Wärme und Kälte, die zunächst selbst nur der Größe angehören, aber eine qualitative Bedeutung erhalten.
+    — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 259
+  Heat, then, is essentially diffusible, and, in diffusing itself, posits exact likeness of a body with other bodies.
+    — Encyclopedia §304, Addition (tr. Miller)
+    DE: Indem die Wärme auf diese Weise wesentlich sich verbreitend und damit Gleichheit mit den anderen setzend ist …
+    — Enzyklopädie II: Die Naturphilosophie, §304 Zusatz, Werke 9, S. 189
+  Heat is Shape in process of liberating itself from Shape, a light which gives itself substance, and which contains the moment of passive shape as sublated within itself.
+    — Encyclopedia §307, Addition (tr. Miller)
+    DE: Die Wärme ist die von der Gestalt sich selbst befreiende Gestalt, ein sich substantiierendes Licht, die das Moment der passiven Gestalt als ein aufgehobenes an ihr hat.
+    — Enzyklopädie II: Die Naturphilosophie, §307 Zusatz, Werke 9, S. 197
+  In heat is posited the moment of the real dissolution of the immediacy of specified material things with their initial mutual indifference.
+    — Encyclopedia §307 (tr. Miller)
+    DE: In der Wärme ist gesetzt das Moment der realen Auflösung der Unmittelbarkeit und der zunächst vorhandenen Gleichgültigkeit des spezifizierten Materiellen gegeneinander.
+    — Enzyklopädie II: Die Naturphilosophie, §307, Werke 9, S. 195–196
