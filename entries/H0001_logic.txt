@@ -116,6 +116,28 @@ Secondary:
     — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 95
   Aphorism: It is impossible completely to understand Marx’s Capital, and especially its first chapter, without having thoroughly studied and understood the whole of Hegel’s Logic. Consequently, half a century later none of the Marxists understood Marx!!
     — V. I. Lenin, Conspectus of Hegel’s Book The Science of Logic (1914), Collected Works vol. 38, tr. Clemence Dutt (1976), p. 180
+  Its object is pure thought, that is, a thought that is no longer dependent on any object external to it, or even, as in Kant, on sensible intuition. A thought that, in thinking its object, thinks only itself, that is, the categories in which it thinks any object. A thought whose movement cannot be broken down into its elements, nor stopped.
+    — Béatrice Longuenesse, Hegel’s Critique of Metaphysics (2007), p. 11
+  Die Sache und die Form ihrer Präsenz in der Logik sind offenbar nicht schlechterdings ein und dasselbe. Die Sache, um die es der Logik geht, ist die Wahrheit des Absoluten. Durch alle entwickelten Gedankenbestimmungen der Logik hindurch bleibt diese eine Sache identisch. Daß es so vieler Gedankenbestimmungen und eines Ganges durch drei Bücher bedarf, um sie voll zum Ausdruck zu bringen, ist nicht der Eigenart des Absoluten zuzuschreiben, sondern den Schwierigkeiten, die dessen adäquate Darstellung bereitet. Erst die Differenz zwischen Darstellung und Sache erklärt die Prozessualität der Logik.
+    — Rüdiger Bubner, „Strukturprobleme dialektischer Logik“, in Der Idealismus und seine Gegenwart. Festschrift für Werner Marx, hg. Ute Guzzoni, Bernhard Rang und Ludwig Siep (1976), S. 45
+    Tr: The matter and the form of its presence in the Logic are evidently not simply one and the same. The matter with which the Logic is concerned is the truth of the Absolute. Through all the developed determinations of thought in the Logic this one matter remains identical. That so many determinations of thought and a course through three books are needed to express it fully is to be ascribed not to the peculiarity of the Absolute but to the difficulties its adequate presentation poses. Only the difference between presentation and matter explains the processual character of the Logic.
+  Gerade dies, daß er den Aufbau einer Philosophie der Freiheit mit den Mitteln einer konstruktiven logischen Theorie versuchte, gibt Hegels Theorie Gewicht.
+    — Dieter Henrich, „Hegels Grundoperation“, in Der Idealismus und seine Gegenwart. Festschrift für Werner Marx, hg. Ute Guzzoni, Bernhard Rang und Ludwig Siep (1976), S. 230
+    Tr: Precisely this, that he attempted to build a philosophy of freedom with the means of a constructive logical theory, gives Hegel’s theory its weight.
+  Hegel's project for a philosophical logic rested, from the first, on the insight that Logic, in itself, was absolutely neutral, that the true theory of categorical development could only be stated from the standpoint of this "absolute Identity."
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 305
+  Die Mystifikation, welche die Dialektik in Hegel's Händen untergeht, verhindert in keiner Weise, daß er ihre allgemeinen Bewegungsformen zuerst in umfassender und bewußter Weise dargestellt hat. Sie steht bei ihm auf dem Kopf. Man muß sie umstülpen, um den rationellen Kern in der mystischen Hülle zu entdecken.
+    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), Nachwort, MEGA II/6, S. 709
+    Tr: The mystification that dialectic undergoes in Hegel's hands in no way prevents him from having been the first to present its general forms of movement in a comprehensive and conscious way. With him it stands on its head. It must be turned right side up, to discover the rational kernel within the mystical shell.
+  Die Logik — das Geld des Geistes, der spekulative, der Gedankenwerth des Menschen und der Natur — ihr gegen alle wirkliche Bestimmtheit vollständig gleichgültig gewordnes und darum unwirkliches Wesen — das entäusserte, daher von der Natur und d[em] wirklichen Menschen abstrahirende Denken; das abstrakte Denken.
+    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 402
+    Tr: Logic, the money of spirit, the speculative thought-value of man and of nature, their essence grown wholly indifferent to all actual determinateness and therefore non-actual; thinking that has externalized itself and therefore abstracts from nature and from actual human beings: abstract thinking.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  In der Methode des Bearbeitens hat es mir grossen Dienst geleistet, daß ich by mere accident – Freiligrath fand einige ursprünglich dem Bakunin gehörige Bände Hegels u. schickte sie mir als Präsent – Hegels Logik wieder durchgeblättert hatte. Wenn je wieder Zeit für solche Arbeiten kommt, hätte ich grosse Lust in 2 od. 3 Druckbogen das Rationelle an der Methode, die H. entdeckt, aber zugleich mystificirt hat, dem gemeinen Menschenverstand zugänglich zu machen.
+    — Karl Marx, Brief an Engels, 14. Januar 1858, MEGA III/9, S. 24 f.
+    Tr: In the method of working it through, it was a great service to me that by mere accident (Freiligrath found some volumes of Hegel that had belonged to Bakunin and sent them to me as a present) I had leafed through Hegel's Logic again. If there is ever time for such work again, I should very much like to make accessible to ordinary human understanding, in two or three printer's sheets, what is rational in the method that H. discovered but at the same time mystified.
   Hegel ne revient pas au dogmatisme antérieur, il prolonge la logique transcendentale en logique spéculative. Les catégories deviennent les catégories mêmes de l'Absolu.
     — Jean Hyppolite, Logique et existence (1953), p. 70
     Tr: Hegel does not go back to the earlier dogmatism; he extends transcendental logic into speculative logic. The categories become the categories of the absolute itself.
@@ -126,18 +148,6 @@ Secondary:
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 195
   Thus Hegel's point is not only that in his Logic he did not complete the enormous task before him, but beyond that, in an absolute sense, that it cannot be completed.
     — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 82
-  In der Methode des Bearbeitens hat es mir grossen Dienst geleistet, daß ich by mere accident – Freiligrath fand einige ursprünglich dem Bakunin gehörige Bände Hegels u. schickte sie mir als Präsent – Hegels Logik wieder durchgeblättert hatte. Wenn je wieder Zeit für solche Arbeiten kommt, hätte ich grosse Lust in 2 od. 3 Druckbogen das Rationelle an der Methode, die H. entdeckt, aber zugleich mystificirt hat, dem gemeinen Menschenverstand zugänglich zu machen.
-    — Karl Marx, Brief an Engels, 14. Januar 1858, MEGA III/9, S. 24 f.
-    Tr: In the method of working it through, it was a great service to me that by mere accident (Freiligrath found some volumes of Hegel that had belonged to Bakunin and sent them to me as a present) I had leafed through Hegel's Logic again. If there is ever time for such work again, I should very much like to make accessible to ordinary human understanding, in two or three printer's sheets, what is rational in the method that H. discovered but at the same time mystified.
-  Die Mystifikation, welche die Dialektik in Hegel's Händen untergeht, verhindert in keiner Weise, daß er ihre allgemeinen Bewegungsformen zuerst in umfassender und bewußter Weise dargestellt hat. Sie steht bei ihm auf dem Kopf. Man muß sie umstülpen, um den rationellen Kern in der mystischen Hülle zu entdecken.
-    — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), Nachwort, MEGA II/6, S. 709
-    Tr: The mystification that dialectic undergoes in Hegel's hands in no way prevents him from having been the first to present its general forms of movement in a comprehensive and conscious way. With him it stands on its head. It must be turned right side up, to discover the rational kernel within the mystical shell.
-  Die Logik — das Geld des Geistes, der spekulative, der Gedankenwerth des Menschen und der Natur — ihr gegen alle wirkliche Bestimmtheit vollständig gleichgültig gewordnes und darum unwirkliches Wesen — das entäusserte, daher von der Natur und d[em] wirklichen Menschen abstrahirende Denken; das abstrakte Denken.
-    — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 402
-    Tr: Logic, the money of spirit, the speculative thought-value of man and of nature, their essence grown wholly indifferent to all actual determinateness and therefore non-actual; thinking that has externalized itself and therefore abstracts from nature and from actual human beings: abstract thinking.
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Nicht die Logik der Sache, sondern die Sache der Logik ist das philosophische Moment. Die Logik dient nicht zum Beweis des Staats, sondern der Staat dient zum Beweis der Logik.
     — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 18
     Tr: Not the logic of the matter but the matter of logic is the philosophical moment. The logic does not serve to prove the state; the state serves to prove the logic.

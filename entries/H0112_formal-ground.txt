@@ -64,3 +64,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Der formelle Grund geht in den realen über, wie sich gezeigt hat; die Momente der Form reflektieren sich in sich selbst; sie sind ein selbständiger Inhalt, und die Grundbeziehung enthält auch einen eigentümlichen Inhalt als Grund und einen als Begründetes. Der Inhalt macht zuerst die unmittelbare Identität der beiden Seiten des formellen Grundes aus, so haben sie einen und denselben Inhalt.
     — Wissenschaft der Logik II, Werke 6, S. 111
+
+# ---- Secondary ----
+Secondary:
+  Psychoanalytical theory itself offers one of the clearest examples of what Hegel has in mind with “formal ground,” namely the way it sometimes uses the notion of death-drive: explaining the so-called “negative therapeutic reaction” (more generally, of the phenomena of aggressivity, destructive rage, war, etc.) by invoking Todestrieb is a tautological gesture which only confers upon the same empirical content the universal form of law—e.g., people kill each other because they are driven to it by the death-drive.
+    — Slavoj Žižek, Tarrying with the Negative: Kant, Hegel, and the Critique of Ideology (1993), p. 137

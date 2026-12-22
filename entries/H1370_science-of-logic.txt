@@ -67,9 +67,14 @@ Secondary:
   La Logique hégélienne est la genèse absolue du sens, un sens qui est à lui-même son propre sens, qui ne s’oppose pas à l’être dont il est le sens, mais qui est sens et être à la fois.
     — Jean Hyppolite, Logique et existence (1953), p. 209
     Tr: Hegelian Logic is the absolute genesis of sense, a sense that is to itself its own sense, which is not opposed to the being of which it is the sense, but is sense and being at once.
-  Hegels »Wissenschaft der Logik« ist um diese Zeit die absolute Theiologie und nicht die Ontologie. Diese hat sich vielmehr als die »Wissenschaft der Erfahrung des Bewußtseins« entfaltet. Die Phänomenologie ist die »erste Wissenschaft«, die Logik ist die eigentliche Wissenschaft innerhalb der ersten Philosophie als der Wahrheit des Seienden als solchen.
-    — Martin Heidegger, Holzwege, GA 5 (1977), S. 200
-    Tr: At this time Hegel’s Science of Logic is absolute theiology and not ontology. Ontology has rather unfolded as the ‘Science of the Experience of Consciousness’. The Phenomenology is the ‘first science’; the Logic is the proper science within first philosophy as the truth of beings as such.
+  Anyone who studies the last chapter of the Science of Logic can see that "Absolute Knowing" has nothing to do with the metaphysical fantasies of Bradley or McTaggart.
+    — H. S. Harris, Hegel’s Ladder, vol. 2: The Odyssey of Spirit (1997), p. 781
+  The Science of Logic, as the first part of Hegel’s system of philosophy, is supposed to expound and justify precisely this point: it expounds the movement of thinking within which any object at all (whether it belongs to nature or to “spirit”) is thought.
+    — Béatrice Longuenesse, Hegel’s Critique of Metaphysics (2007), p. 13
+  For those who know Hegel, it is easy to locate this excessive element: at the very end of his Science of Logic, Hegel addresses the naive question of how many moments we should count in a dialectical process, three or four? His reply is that they can be counted as either three or four: the middle moment, negativity, is redoubled into direct negation and the self-relating absolute negativity which directly passes into the return to positive synthesis.
+    — Slavoj Žižek, The Parallax View (2006)
+  Both were false, this Marx and this Hegel, the first reduced to the second, and the second separated from the very part which had precisely led the way for the first: The Science of Logic.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 13
   Die Sprache durfte sich der im Kampf mit dem Gedanken erworbenen Narben nicht schämen; es kam fürs Erste darauf an, alles Vorstellungsmäßige, Phantastische, Gefühlige entschieden abzuweisen und den reinen Gedanken in seiner Selbstschöpfung zu erfassen.
     — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 271
     Tr: The language did not need to be ashamed of the scars earned in the struggle with thought; the first task was to reject decisively everything representational, fantastical and sentimental, and to grasp pure thought in its self-creation.
@@ -78,6 +83,12 @@ Secondary:
   Auch die »Logik« ist noch, ja will sein: Metaphysik.
     — Martin Heidegger, Hegel, GA 68 (1993), S. 21
     Tr: The ‘Logic’ too is still, indeed wants to be, metaphysics.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Hegels »Wissenschaft der Logik« ist um diese Zeit die absolute Theiologie und nicht die Ontologie. Diese hat sich vielmehr als die »Wissenschaft der Erfahrung des Bewußtseins« entfaltet. Die Phänomenologie ist die »erste Wissenschaft«, die Logik ist die eigentliche Wissenschaft innerhalb der ersten Philosophie als der Wahrheit des Seienden als solchen.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 200
+    Tr: At this time Hegel’s Science of Logic is absolute theiology and not ontology. Ontology has rather unfolded as the ‘Science of the Experience of Consciousness’. The Phenomenology is the ‘first science’; the Logic is the proper science within first philosophy as the truth of beings as such.
   Die frühere metaphysica generalis wird jetzt die »eigentliche Metaphysik« […], weil in der Wissenschaft der Logik der absolute Geist, »Gott«, schlechthin bei sich selbst ist. Vormals war die Theologie die höchste Stufe der eigentlichen Metaphysik und die metaphysica generalis nur ein leerer Vorhof.
     — Martin Heidegger, Hegel, GA 68 (1993), S. 53
     Tr: The former metaphysica generalis now becomes ‘metaphysics proper’ […], because in the Science of Logic absolute spirit, ‘God’, is simply at home with itself. Formerly theology was the highest level of metaphysics proper and the metaphysica generalis only an empty forecourt.
@@ -90,9 +101,6 @@ Secondary:
   »Logik« – »das Ganze des Werkes« –? die Sache selbst. Wie kein anderes Werk des gesamten abendländischen Denkens nur aus seiner konkreten Einheit, die zugleich die höchste Einfachheit.
     — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 498
     Tr: ‘Logic’ – ‘the whole of the work’ –? the matter itself. Like no other work in the whole of Western thought, [to be grasped] only from its concrete unity, which is at the same time the highest simplicity.
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Hegels Aussage betrifft die ontologische Differenz nicht: sie ist ein ontologischer Satz, was auch schon der Titel des Hegelschen Werks anzeigt. Als solcher wird sie von der ontologischen Differenz getragen. Tatsächlich ist die ganze »Logik« eine Einheit ontologischer Sätze, die in dialektisch-spekulativer Form ausgesagt sind.
     — Martin Heidegger, Vier Seminare (1977), S. 98, Protokoll
     Tr: Hegel’s statement does not concern the ontological difference: it is an ontological proposition, as the very title of Hegel’s work indicates. As such it is borne by the ontological difference. In fact the whole ‘Logic’ is a unity of ontological propositions stated in dialectical-speculative form.

@@ -71,16 +71,10 @@ Citations:
 
 # ---- Secondary ----
 Secondary:
-  L'essence serait comme le secret de l'apparence, mais ce secret n'est lui-même qu'une apparence.
-    — Jean Hyppolite, Logique et existence (1953), p. 113
-    Tr: Essence would be like the secret of shine, but this secret is itself only a shine.
   Note, however, that essence is not what being is from the start, but what being eventually, finally, proves to be.
     — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 366
   Nothing, in other words, is absolutely immediate (unmittelbar) in the sense that it is in no way mediated; and nothing is mediated (vermittelt) in the absolute sense that it is in no sense immediate.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 201
-  Wesen ist, was nach dem Gesetz des Unwesens selber verdeckt wird; bestreiten, daß ein Wesen sei, heißt sich auf die Seite des Scheins, der totalen Ideologie schlagen, zu der mittlerweile das Dasein wurde.
-    — Theodor W. Adorno, Negative Dialektik (1966), S. 169
-    Tr: Essence is what is concealed by the very law of the inessential; to deny that there is an essence is to side with appearance, with the total ideology that existence has meanwhile become.
   Das eigentlich Unmittelbare ist für Hegel nie das nur Vorhandene, sondern jenes, was sich zu seiner – (welcher?) – Unmittelbarkeit selbst vermittelt hat.
     — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 439
     Tr: For Hegel the genuinely immediate is never the merely present-at-hand, but that which has mediated itself to its – (which?) – immediacy.
@@ -95,12 +89,22 @@ Secondary:
   Die Kategorie der Vermittlung als methodischer Hebel zur Überwindung der bloßen Unmittelbarkeit der Empirie ist also nichts von außen (subjektiv) in die Gegenstände Hineingetragenes, ist kein Werturteil oder Sollen, das ihrem Sein gegenüberstände, sondern ist das Offenbarwerden ihrer eigentlichen, objektiven, gegenständlichen Struktur selbst.
     — Georg Lukács, Geschichte und Klassenbewußtsein (1923), „Die Verdinglichung und das Bewußtsein des Proletariats“, III
     Tr: The category of mediation, as a methodological lever for overcoming the mere immediacy of the empirical, is therefore nothing carried into the objects from outside (subjectively), no value judgment or ought standing over against their being; it is the coming to manifestation of their own proper, objective, objectual structure itself.
+  In the sphere of Essence, the dynamics is already located within each determination: the self-identical Essence expresses-reflects itself in the plurality of its appearances.
+    — Slavoj Žižek, The Indivisible Remainder: An Essay on Schelling and Related Matters (1996), p. 129
+  The movement of essence is the act of bringing the determinate multiplicity that resulted from the exposition of being back to the unity of the “I think.” This is not the “I think” of Kant’s transcendental apperception, but that of the concept, which means that the unity, in Hegel, does not remain merely regulative, but is actually realized in the object.
+    — Béatrice Longuenesse, Hegel’s Critique of Metaphysics (2007), p. 114
   Schelling hat bei Hegel wohl die Tiefe der durch die Negation und den Gegensatz hindurchgegangenen Vermittlung geahnt, aber nachmachen kann er’s nicht.
     — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 288
     Tr: Schelling has perhaps sensed in Hegel the depth of a mediation that has passed through negation and opposition, but he cannot imitate it.
 
 # ---- Reserve (not shown on the page) ----
 Reserve:
+  L'essence serait comme le secret de l'apparence, mais ce secret n'est lui-même qu'une apparence.
+    — Jean Hyppolite, Logique et existence (1953), p. 113
+    Tr: Essence would be like the secret of shine, but this secret is itself only a shine.
+  Wesen ist, was nach dem Gesetz des Unwesens selber verdeckt wird; bestreiten, daß ein Wesen sei, heißt sich auf die Seite des Scheins, der totalen Ideologie schlagen, zu der mittlerweile das Dasein wurde.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 169
+    Tr: Essence is what is concealed by the very law of the inessential; to deny that there is an essence is to side with appearance, with the total ideology that existence has meanwhile become.
   Was übrigens bisher von deutschen Theoretikern über Wesen & Unwesen gesagt worden ist, findet sich Alles schon viel besser bei Hegel in der Logik.
     — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 289
     Tr: Whatever German theorists have said so far about essence and the inessential is all found already, and much better, in Hegel’s Logic.
