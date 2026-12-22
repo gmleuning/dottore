@@ -11,7 +11,8 @@ from sitepath import SITE, PAGES
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 FILES = ['dottore.html', 'ten_times_doctor.html', 'dottore_watercolour.png', 'dottore_lines_white.png',
-         'dottore_logo.svg', 'dottore_logo_white.svg']
+         'dottore_logo.svg', 'dottore_logo_white.svg', 'dottore_title.png', 'dottore_title_white.png',
+         'dialectica_title.png', 'dialectica_title_white.png']
 PATHS = ['pages/' + f for f in FILES]
 
 
