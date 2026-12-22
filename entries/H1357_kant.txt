@@ -99,9 +99,6 @@ Citations:
 
 # ---- Secondary ----
 Secondary:
-  Der Kantische Block, die Theorie von den Grenzen möglicher positiver Erkenntnis, leitet, auch nach Hegels Kritik, vom Form-Inhalt-Dualismus sich her. Das menschliche Bewußtsein sei, wird anthropologisch argumentiert, gleichsam zu ewiger Haft in den ihm nun einmal gegebenen Formen der Erkenntnis verurteilt.
-    — Theodor W. Adorno, Negative Dialektik (1966), S. 376
-    Tr: The Kantian block, the theory of the limits of possible positive knowledge, derives, even after Hegel's critique, from the dualism of form and content. Human consciousness, so the anthropological argument runs, is condemned as it were to lifelong imprisonment in the forms of knowledge that happen to be given to it.
   Hegel associates the point with Kant. He sees the axis around which Kant’s thought revolves as being the idea that what distinguishes the judgments and actions of sapient creatures from those of less capable animals is that they are acts that subjects are in a distinctive sense responsible for.
     — Robert Brandom, „Georg Hegel’s Phenomenology of Spirit“, Topoi 27 (2008), p. 161
   Am klarsten tritt diese Problematik in der merkwürdigen, vieldeutig schillernden Bedeutung, die der für das System dennoch unentbehrliche Begriff des Dinges an sich bei Kant hat, zu Tage. Es ist vielfach versucht worden, nachzuweisen, daß das Ding an sich voneinander durchaus verschiedene Funktionen im System Kants ausfüllt. Das Gemeinsame dieser verschiedenen Funktionen ist darin auffindbar, daß jede je eine Grenze oder Schranke des abstrakten, formal-rationalistischen »menschlichen« Erkenntnisvermögens darstellt.
@@ -116,6 +113,23 @@ Secondary:
   Der Kantische Block projiziert auf Wahrheit die Selbstverstümmelung der Vernunft, die sie sich als Initiationsritus ihrer Wissenschaftlichkeit zufügte.
     — Theodor W. Adorno, Negative Dialektik (1966), S. 379
     Tr: The Kantian block projects onto truth the self-mutilation of reason, which reason inflicted on itself as the initiation rite of its scientific standing.
+  I shall argue that we should take Hegel at his word when he claims to have used Kant against Kant, and to have built upon those aspects in Kant’s philosophy which pointed the way towards restoring “knowledge of God” over the mere “point of view of man.”
+    — Béatrice Longuenesse, Hegel’s Critique of Metaphysics (2007), p. 167
+  It is not simply that Hegel knows what Kant "really wanted to say", in contrast to Kant's self-deception; rather, it is that Hegel also knows how this Kantian self-deception is necessary: the "true" position could have been articulated only through (in the guise of) the illusory one.
+    — Slavoj Žižek, For They Know Not What They Do: Enjoyment as a Political Factor (1991; 2nd ed. 2008), p. 21 f.
+  Nonetheless, it seems clear that Hegel does not do justice to Kant’s antinomies in a way that Kant himself would have recognized, and that the Kant whose antinomies Hegel finds so fruitful is, in the words of Martial Gueroult, an “hegelianised Kant”.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 312
+  In dem Augenblick als Hegel auf die kantische Moraltheologie verzichtete, ohne die kantischen Grundlagen seines Denkens zu verändern, war er im strengen Sinne zu einem bloßen Kritiker jedes möglichen Sinnes von Religion geworden.
+    — Dieter Henrich, Hegel im Kontext (1971), S. 21
+    Tr: The moment Hegel gave up Kant’s moral theology without changing the Kantian foundations of his own thinking, he had become, in the strict sense, a mere critic of every possible meaning of religion.
+  At once setting himself for and against Kant, Hegel in Faith and Knowledge identifies the transcendental imagination with the intuitive understanding, in other words, with the divine understanding, an identification that Kant rejects but which he makes possible.
+    — Catherine Malabou, The Future of Hegel (1996), tr. Lisabeth During (2005), p. 125
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Der Kantische Block, die Theorie von den Grenzen möglicher positiver Erkenntnis, leitet, auch nach Hegels Kritik, vom Form-Inhalt-Dualismus sich her. Das menschliche Bewußtsein sei, wird anthropologisch argumentiert, gleichsam zu ewiger Haft in den ihm nun einmal gegebenen Formen der Erkenntnis verurteilt.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 376
+    Tr: The Kantian block, the theory of the limits of possible positive knowledge, derives, even after Hegel's critique, from the dualism of form and content. Human consciousness, so the anthropological argument runs, is condemned as it were to lifelong imprisonment in the forms of knowledge that happen to be given to it.
   Die starr dualistische Grundstruktur von Kants vernunftkritischem Modell verdoppelt die eines Produktionsverhältnisses, in dem die Waren aus den Maschinen herausfallen wie seine Phänomene aus dem cognitiven Mechanismus; wo das Material und seine eigene Bestimmtheit, gegenüber dem Profit, so gleichgültig ist wie bei Kant, der es stanzen läßt.
     — Theodor W. Adorno, Negative Dialektik (1966), S. 377 f.
     Tr: The rigidly dualistic basic structure of Kant's model of the critique of reason duplicates that of a relation of production in which the commodities drop out of the machines as his phenomena drop out of the cognitive mechanism; where the material and its own determinacy are as indifferent to profit as they are to Kant, who has it stamped out.
@@ -128,8 +142,5 @@ Secondary:
   Man kann sagen, daß Fichte und Hegel dort einen Grund suchen, wo es für Kant nur Abgrund geben konnte.
     — Martin Heidegger, Vier Seminare (1977), S. 38, Protokoll
     Tr: One can say that Fichte and Hegel seek a ground where for Kant there could only be abyss.
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Marx was always quoting and denouncing and praising Hegel, and Hegel was always quoting and denouncing and praising Kant. The line is continuous.
     — C. L. R. James, Notes on Dialectics: Hegel, Marx, Lenin (1948), p. 163

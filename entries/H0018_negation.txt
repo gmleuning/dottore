@@ -155,6 +155,11 @@ Secondary:
     Tr: Equating the negation of the negation with positivity is the quintessence of identifying, the formal principle brought to its purest form.
   Understanding progresses when we recognize that sweet, sour, and so on, belong to the same universal range, and that “not-sweet” is a determinate negation that refers to that range.
     — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 294
+  the whole point is that the subject does NOT survive the ordeal of negativity: he effectively loses his very essence, and passes over into his Other.
+    — Slavoj Žižek, The Indivisible Remainder: An Essay on Schelling and Related Matters (1996), p. 126
+  Soll es also im Sinne einer Theorie, die Korrelationen in der Dimension letzter Begründung nicht zulassen will, überhaupt Selbstbeziehung geben, so kann sie nur die Selbstbeziehung des Negativen sein. Nur in diesem Gedanken ist Selbstbeziehung der negativen Beziehung nicht opponiert, sondern bildet mit ihr eine einzige, wenngleich komplexe, Struktur.
+    — Dieter Henrich, „Hegels Grundoperation“, in Der Idealismus und seine Gegenwart. Festschrift für Werner Marx, hg. Ute Guzzoni, Bernhard Rang und Ludwig Siep (1976), S. 222
+    Tr: If, then, in the sense of a theory that will not admit correlations in the dimension of ultimate grounding, there is to be self-relation at all, it can only be the self-relation of the negative. Only in this thought is self-relation not opposed to negative relation, but forms with it a single, if complex, structure.
   Der Vulgärökonom hat nie die einfache Reflexion angestellt, daß jede menschliche Handlung als „Enthaltung“ von ihrem Gegentheil aufgefaßt werden kann. Essen ist Enthaltung von Fasten, Gehn Enthaltung von Stehn, Arbeiten Enthaltung von Faullenzen, Faullenzen Enthaltung von Arbeiten etc. Die Herren thäten wohl einmal nachzudenken über Spinoza’s: Determinatio est negatio.
     — Karl Marx, Das Kapital, Bd. 1, 2. Aufl. (1872), MEGA II/6, S. 547
     Tr: The vulgar economist has never made the simple reflection that every human action can be conceived as “abstinence” from its opposite. Eating is abstinence from fasting, walking abstinence from standing, working abstinence from idling, idling abstinence from working, etc. These gentlemen would do well to ponder Spinoza's: Determinatio est negatio.
@@ -222,3 +227,9 @@ Reserve:
     Tr: The negation of A has a positive or specifically determined content because it is a negation of A, and not of M or of N, for example, or of some indeterminate X.
   And yet negation hides the fact that it contains reality, because it is quality with a clear accent on the negative.
     — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 167
+  La philosophie est ainsi le savoir de soi de la négativité, autant que le savoir de la négativité du soi.
+    — Jean-Luc Nancy, Hegel. L’inquiétude du négatif (1997), p. 53
+    Tr: Philosophy is thus the self-knowing of negativity, as much as the knowing of the negativity of the self.
+  Die negierte Negation kann aus zwei Gründen kein Schlüssel zur Rekonstruktion der ganzen Logik sein: Nimmt man sie rein nur als formale Operation, so hat sie überhaupt kein Ergebnis. Fügt man das Postulat hinzu, ihr Ergebnis solle nicht gleich Null sein, so erlaubt sie nur dann, etwas zu setzen, wenn man schon weiß, was das Gegenteil dessen ist, das negiert wurde. Man kann es nicht durch Anwendung der Negation ermitteln. Es muß sich im Prozeß der Bedeutungsentwicklung ergeben.
+    — Dieter Henrich, Hegel im Kontext (1971), S. 149
+    Tr: The negated negation cannot be the key to reconstructing the whole Logic, for two reasons. Taken purely as a formal operation, it has no result at all. If one adds the postulate that its result should not equal zero, it allows something to be posited only if one already knows what the opposite of what was negated is. That cannot be found by applying negation. It must emerge in the process of the development of meaning.
