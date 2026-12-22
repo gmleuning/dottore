@@ -1,0 +1,87 @@
+# 406 Temperament
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul › a. Natural Qualities › iii. The Individual Subject
+G: Temperament
+Gloss: The manner in which a person is disposed to act and feel: sanguine, choleric, phlegmatic or melancholic.
+HGloss: The individual's natural manner of activity, the way they go about their aims: sanguine, choleric, phlegmatic, melancholic.
+
+N:
+  temperament; disposition, humour, humours, complexion, constitution, nature, makeup, mettle, character, mood, temper, frame of mind; the four temperaments: sanguine, choleric, phlegmatic, melancholic; the four humours: blood, yellow bile, phlegm, black bile
+  affections, affect, qualities, tone, idiosyncrasy, cast of mind, cast of soul, habit of mind, habit of soul, frame of soul, predilection, turn, natural turn of mind, proneness, propenseness†, propension†, propendency†, sympathy &c H0539
+  humor, vein
+  proclivity, bent, bias, predisposition, propensity
+  habit, spirit, grain
+  principle, type, quality, crasis, diathesis
+  sadness, melancholia, dismals†, blues, lachrymals†, mumps, dumps, blue devils [Slang], doldrums, vapors, megrims, spleen, horrors, hypochondriasis [Med.], pessimism, despondency, slough of Despond, disconsolateness, hope deferred, blank despondency, voiceless woe, morosity†
+  the four temperaments
+  personality type, type A, type B, introvert, extrovert, introversion, extroversion, hothead, cold fish, wet blanket, sunny disposition, short fuse
+  indiligence†, dawdling
+  ergophobia†, otiosity†
+
+V:
+  temper, dispose, incline
+
+Adj:
+  temperamental, constitutional, dispositional; sanguine, choleric, phlegmatic, melancholic, melancholy, bilious, splenetic, mercurial, saturnine, jovial, equable, even-tempered
+  sad, pensive, hypochondriacal, atrabilious, tristful†, dolesome†, hypped†
+  hasty, overhasty, quick, warm, hot, testy, touchy, techy, tetchy, like touchwood, like tinder, huffy, pettish, petulant, waspish, snappish, peppery, fiery, passionate, shrewish, sudden and quick in quarrel, subitaneous
+  moody, spleenish†, spleenly†, cankered
+  joyful, joyous, jocund, blithesome, gleeful, merry as a grig, jolly as a sandboy†, gleesome†
+  dismal, somber, gloomy, lugubrious, mournful
+  humoral
+  hot-headed, hot-tempered, short-fused, laid-back, chill [Slang], easygoing, uptight, high-strung, highly strung, chilled out, prickly, grumpy, crabby, cranky, stroppy [Slang]
+  hurried, fussy
+  overofficious†, intrigant†, acariâtre†
+
+Adv:
+  temperamentally, by disposition, by temper
+  by temperament
+
+F:
+  Latin: temperamentum
+  Greek: krasis
+  French: la maladie sans maladie
+  Italian: il penseroso
+  Arabic: mizāj [temperament, mixture], akhlāṭ [humours]
+  Sanskrit: doṣa [constitutional humours: vāta, pitta, kapha]
+  Chinese: qizhi [temperament]
+  Korean: gijil [temperament]
+
+Phr:
+  every man in his humour [Ben Jonson]
+  cool as a cucumber
+  a merry heart goes all the day [A winter's Tale]
+  as merry as the day is long [Much Ado]
+  ride si sapis [Lat.] [Martial]
+  the countenance falling
+  the heart failing, the heart sinking within one
+  a plague of sighing and grief [Henry IV]
+  thick-ey'd musing and curs'd melancholy [Henry IV]
+  the sickening pang of hope deferred [Scott]
+  a vieux comptes nouvelles disputes [Fr.]
+  quamvis tegatur proditur vultu furor [Lat.] [Seneca]
+  vino tortus et ira [Lat.] [Horace]
+
+# ---- Hegel ----
+Def: Temperament is the entirely universal mode and manner in which the individual is active, makes itself objective and maintains itself in actuality. It does not concern the ethical character of an action, the talent shown in it, or any passion with a definite content. Its four traditional kinds differ chiefly by whether one gives oneself to the matter at hand, as the sanguine and phlegmatic do, or is more concerned with one's own individuality, as the choleric and melancholic are. In a cultivated age these differences lose their importance.
+Texts:
+  The Philosophy of Mind
+    §395
+    §395 Zusatz
+  The Philosophy of History
+    Werke 12, S. 293
+Citations:
+  It is therefore best to define temperament as the entirely universal mode and manner in which the individual is active, objectifies himself, maintains himself in actuality.
+    — Encyclopedia §395, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Am besten wird man daher das Temperament als die ganz allgemeine Art und Weise bestimmen, wie das Individuum tätig ist, sich objektiviert, sich in der Wirklichkeit erhält.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395 Zusatz, Werke 10, S. 72
+  The main difference between these temperaments is based on whether someone devotes himself to the matter in hand or whether he is more concerned with his own individuality. The former case occurs with the sanguine and phlegmatic, the latter with the choleric and melancholic.
+    — Encyclopedia §395, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Hauptunterschied dieser Temperamente beruht darauf, daß entweder der Mensch sich in die Sache hineinbegibt oder es ihm mehr um seine Einzelheit zu tun isti Der erstere Fall findet bei den Sanguinischen und Phlegmatischen, der letztere bei den Cholerischen und Melancholischen statt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395 Zusatz, Werke 10, S. 72
+  Am Menschen ist die natürliche Seite das Herz, die Neigung, die Leidenschaft, die Temperamente; diese wird nun ausgebildet zur freien Individualität, so daß der Charakter nicht im Verhältnis zu den allgemeinen sittlichen Mächten, als Pflichten, steht, sondern daß das Sittliche als eigentümliches Sein und Wollen des Sinnes und der besonderen Subjektivität ist.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12, S. 293
+    Tr: In the human being the natural side is the heart, inclination, passion, the temperaments; this is now cultivated into free individuality, so that character does not stand in relation to the universal ethical powers as duties, but the ethical is as the peculiar being and willing of the disposition and of particular subjectivity.
+  Difference of temperaments, by contrast, has no such relation outwards.
+    — Encyclopedia §395, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Unterschied der Temperamente dagegen hat keine solche Beziehung nach außen.
+    — Enzyklopädie III: Die Philosophie des Geistes, §395 Zusatz, Werke 10, S. 72

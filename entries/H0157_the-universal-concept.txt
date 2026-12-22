@@ -1,0 +1,75 @@
+# 157 The Universal Concept
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › α. The Concept as Such
+G: Der allgemeine Begriff
+Gloss: A general idea taken not as a mere common feature but as one nature that runs through and shapes all its kinds and instances, as "animal" in every animal.
+HGloss: Universality as the self-identical that contains particularity within itself and is the substance of its kinds, the creative power.
+
+N:
+  the universal concept; universal, the universal, universality, generality; genus, kind, class, category, type, sort, family, order, form, idea, ideal type; common nature, what is common; general term, common noun, general idea, abstract idea; universals, problem of universals, realism and nominalism, universalia ante rem, in re; concrete universal
+  generalization, catholicity, catholicism, common run, worldwideness†, miscellaneousness†
+  division, categorema†, head, section, department, subdepartment, province, domain
+  pattern, archetype, exemplar, paradigm
+
+V:
+  universalize, generalize, abstract, extend, embrace, encompass, subsume, apply to all, hold of all
+  comprehend
+
+Adj:
+  universal, general, generic, common, collective, catholic, ecumenical, all-embracing, comprehensive, abstract, ideal, typical, archetypal
+  broad, sweeping, encyclopedical†, widespread &c H0044
+  catholical†, worldwide, oecumenical, transcendental, prevalent, prevailing
+
+Adv:
+  universally, generally, in general, in the abstract, as a rule, across the board, without exception
+  always, for better for worse, generally speaking, speaking generally, in the long run &c H0056
+  for the most part, usually, typically, most often, most frequently
+  mostly, largely
+
+F:
+  German: Allgemeinheit, das konkrete Allgemeine
+  Latin: universale, natura communis, post rem, semper et ubique, participatio [Boethius]
+  Greek: katholou [on the whole, universal], to katholou, eidos, koinon
+  Arabic: kullī [universal]
+  Sanskrit: sāmānya [generality]
+
+Phr:
+  universalia sunt realia [Lat.]
+  quod semper, quod ubique, quod ab omnibus [Lat.] [Vincent of Lérins]
+  the general rule
+
+# ---- Hegel ----
+Def: The universal concept is the pure concept, absolutely infinite, unconditioned and free: absolute self-identity by being first the negation of negation, the infinite unity of negativity with itself. It is not the abstract universal that leaves determinateness outside it. It is a simple that contains the richest difference and determinateness within itself, so that in determining itself it remains with itself and pervades its other without violence, as free power.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › The concept › The universal concept
+  The Encyclopaedia Logic
+    §214
+Citations:
+  The pure concept is the absolutely infinite, unconditioned and free.
+    — The Science of Logic, The concept › The universal concept (tr. di Giovanni)
+    DE: Der reine Begriff ist das absolut Unendliche, Unbedingte und Freie.
+    — Wissenschaft der Logik II, Werke 6, S. 274
+  The universal is, on the contrary, a simple that is at the same time all the richer in itself, for it is the concept.
+    — The Science of Logic, The concept › The universal concept (tr. di Giovanni)
+    DE: Das Allgemeine dagegen ist das Einfache, welches ebensosehr das Reichste in sich selbst ist, weil es der Begriff ist.
+    — Wissenschaft der Logik II, Werke 6, S. 275
+  Only the Concept itself is free, and what is truly universal; in the Idea, therefore, its determinacy is at the same time only itself: an objectivity in which the Concept, as the universal, sets itself forth, and in which it has only the determinacy that is its own, [i. e., ] the total determinacy.
+    — Encyclopedia §214 (tr. Geraets, Suchting and Harris)
+    DE: Nur der Begriff selbst ist frei und das wahrhaft Allgemeine; in der Idee ist daher seine Bestimmtheit ebenso nur er selbst, - eine Objektivität, in welche er als das Allgemeine sich fortsetzt und in der er nur seine eigene, die totale Bestimmtheit hat. Die Idee ist das unendliche Urteil, dessen Seiten jede die selbständige Totalität und eben dadurch …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §214, Werke 8, S. 372
+  But the pure or universal concept is also only a determinate or particular concept that takes its place alongside the other concepts.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der reine oder allgemeine Begriff ist aber auch nur ein bestimmter oder besonderer Begriff, der sich auf die Seite neben die anderen stellt.
+    — Wissenschaft der Logik II, Werke 6, S. 273
+
+# ---- Secondary ----
+Secondary:
+  Soviel wäre Hegel einzuräumen, daß nicht bloß Besonderheit sondern Besonderes selbst zu denken ohne das Moment des Allgemeinen unmöglich sei, welches das Besondere unterscheidet, prägt, in gewissem Sinn zum Besonderen erst macht.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 320
+    Tr: This much must be granted to Hegel: that not only particularity but the particular itself cannot be thought without the moment of the universal, which distinguishes the particular, shapes it and in a sense first makes it particular.
+  Man muß also nicht mehr sagen, wie auf dem Standpunkt der Substanz: die Birne ist „die Frucht“, der Apfel ist „die Frucht“, die Mandel ist „die Frucht“, sondern vielmehr: „die Frucht“ setzt sich als Birne, „die Frucht“ setzt sich als Apfel, „die Frucht“ setzt sich als Mandel, und die Unterschiede, welche Apfel, Birne, Mandel voneinander trennen, sind eben die Selbstunterscheidungen „der Frucht“.
+    — Karl Marx, Die heilige Familie (1845), Kap. V.2, „Das Geheimnis der spekulativen Konstruktion“
+    Tr: So one must no longer say, as from the standpoint of substance: the pear is "the fruit", the apple is "the fruit", the almond is "the fruit"; but rather: "the fruit" posits itself as pear, "the fruit" posits itself as apple, "the fruit" posits itself as almond, and the differences that separate apple, pear and almond from one another are precisely the self-differentiations of "the fruit".
+  Chez Hegel comme chez Kant, c’est donc le Temps qui permet l’application du Concept à l’Être.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 374
+    Tr: For Hegel as for Kant, then, it is Time that allows the application of the Concept to Being.

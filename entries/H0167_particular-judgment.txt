@@ -1,0 +1,48 @@
+# 167 Particular Judgment
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment › b. Judgment of Reflection
+G: Partikuläres Urteil
+Gloss: A judgment of this kind about some things: "some plants are healing."
+HGloss: Some singulars are universal; positive and negative at once, pointing toward totality.
+
+N:
+  particular judgment; particular proposition, partial statement, some-statement, existential statement, qualified generalization, hedge; some, several, certain, a few; partial quantification
+  plurality, a number, a certain number
+  the some-judgment, partial judgment, particular quantification
+
+V:
+  qualify, hedge, limit, restrict
+  modify
+  particularize
+
+Adj:
+  particular, partial, qualified, hedged, restricted, limited, some
+  qualifying, conditional
+  any
+
+Adv:
+  sometimes, in some cases, partly, in part, to some extent
+  partially, to a certain extent
+
+Phr:
+  some swans are white
+  some but not all
+
+# ---- Hegel ----
+Def: The particular judgement takes as subject not this one but some: the singular extended by external reflection. Its form is that some singulars are a universal of reflection. It looks positive but is just as much negative, since some is both comprehensive and short of universality, so that "some humans are happy" at once implies that some are not. Positive and negative here no longer fall apart, but the judgement remains indeterminate.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of reflection › The particular judgment
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 146
+Citations:
+  The non-singularity of the subject that must be posited in the first judgment of reflection instead of the subject’s singularity is particularity.
+    — The Science of Logic, The judgment of reflection › The particular judgment (tr. di Giovanni)
+    DE: Die Nicht-Einzelheit des Subjekts, welche statt seiner Singularität im ersten Reflexionsurteile gesetzt werden muß, ist die Besonderheit.
+    — Wissenschaft der Logik II, Werke 6, S. 329
+  The positive and the negative judgment no longer fall outside one another, but the particular immediately contains both at the same time, precisely because it is a judgment of reflection.
+    — The Science of Logic, The judgment of reflection › The particular judgment (tr. di Giovanni)
+    DE: Das positive und negative Urteil fallen nicht mehr außereinander, sondern das partikuläre enthält unmittelbar beide zugleich, eben weil es ein Reflexionsurteil ist.
+    — Wissenschaft der Logik II, Werke 6, S. 329
+  Das Reflexionsprädikat, da es ein Zusammenfassen ist, drückt nicht nur die allgemeine Bestimmung aus von einem Diesen, sondern auch von anderen Diesen; oder das singuläre Urteil geht in das partikuläre über.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 146
+    Tr: The predicate of reflection, since it is a gathering together, expresses the universal determination not only of one this but also of other thises; or, the singular judgment passes over into the particular.

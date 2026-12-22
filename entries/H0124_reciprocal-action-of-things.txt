@@ -1,0 +1,54 @@
+# 124 Reciprocal Action of Things
+# Logic › 2. Doctrine of Essence (Mediation) › II. Appearance › α. Existence › a. The Thing and Its Properties
+G: Wechselwirkung der Dinge
+Gloss: The mutual influence of things on one another through their properties.
+HGloss: Things related through their properties, so that their distinction lies in the properties, and the properties become self-subsistent.
+
+N:
+  reciprocal action of things; interaction, mutual influence, reciprocal action, interplay, interchange, intercourse, commerce, give and take, crosstalk, feedback, causal nexus, network, web, mesh, interdependence &c H0153; contact, impact, communication, influx; indra's net
+  reciprocalness†, reciprocity, mutuality, correlation, interrelation, connection, link, association, barter
+  reciprocation, alternation
+  interaction of things, reciprocal influence
+
+V:
+  interact, interplay, act upon one another, affect each other, influence one another, react, reciprocate &c H0153, interrelate, communicate
+  counterchange†, commute
+  alternate, interchange &c H0153, exchange
+  return the compliment
+  act and react
+
+Adj:
+  interactive, interacting, reciprocal, mutual, interdependent, interrelated, correlative, networked
+  commutual†, reciprocative†, closely related, international, complemental, complementary
+  interchanged, commutative, interchangeable, intercurrent, endosmosmic†
+
+Adv:
+  mutually, reciprocally, each upon the other, back and forth
+  vice versa, each other, one another, by turns &c H0153
+  through their properties
+
+F:
+  Latin: nexus, influxus physicus, mutatis mutandis
+  Sanskrit: indrajāla
+  Chinese: ganying [mutual resonance]
+
+Phr:
+  all things are connected
+  the butterfly effect
+  each to each
+  rub off on
+
+# ---- Hegel ----
+Def: The reciprocal action of things follows because things that have properties are many, distinct through themselves, and stand in essential relation by means of those properties. The property is the very relation between them, apart from which the thing is nothing. A thing differs from others only through its property; without it nothing remains but an external gathering of abstract being. So the things vanish as self-subsisting extremes into the continuity that is the property, and thinghood passes over into property.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Concrete existence › The thing and its properties › The reciprocal action of things
+Citations:
+  These many diverse things stand in essential reciprocal action by virtue of their properties; the property is this reciprocal connecting reference itself, apart from which the thing is nothing
+    — The Science of Logic, The thing and its properties › The reciprocal action of things (tr. di Giovanni)
+    DE: Diese mehreren verschiedenen Dinge stehen in wesentlicher Wechselwirkung durch ihre Eigenschaften; die Eigenschaft ist diese Wechselbeziehung selbst, und das Ding ist nichts außer derselben; die gegenseitige Bestimmung …
+    — Wissenschaft der Logik II, Werke 6, S. 137
+  The determinateness, in virtue of which a thing is this thing only, lies solely in its properties.
+    — The Science of Logic, The thing and its properties › The reciprocal action of things (tr. di Giovanni)
+    DE: Die Bestimmtheit, wodurch ein Ding nur dieses Ding ist, liegt allein in seinen Eigenschaften.
+    — Wissenschaft der Logik II, Werke 6, S. 137

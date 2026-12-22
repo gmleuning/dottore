@@ -1,0 +1,116 @@
+# 399 Soul (Anthropology)
+# Spirit › 1. Subjective Spirit
+G: Seele
+Gloss: The mind as still bound up with the body and with nature; the life of feeling below conscious thought.
+HGloss: Spirit still immersed in nature, the soul, the sleep of spirit, which is the immaterial substance of the body and its sentient self.
+
+N:
+  soul; anthropology, philosophical anthropology; psyche, inner being, inner self, heart, breast, bosom, spirit, sentient being, feeling life, the unconscious, the subconscious, natural mind, embodied mind
+  ghost, inner man, the Absolute, subliminal consciousness, supreme principle
+  heart's core, heart's strings, heart's blood, heart of hearts, bottom of one's heart, secret and inmost recesses of the heart, cockles of one's heart, inmost heart, inmost soul, backbone
+  human being, living soul
+  anthropogeny†, anthropography†, anthroposophy, ethnology, ethnography
+  animation, vital spark, vital flame
+  inbeing, inherence, ego, essence, quintessence, core
+  the sleep of spirit, the passive nous
+  soulhood
+
+V:
+  ensoul, animate, inspirit, quicken, feel, sense
+
+Adj:
+  soulful, psychic, psychical, animate, sentient, anthropological, natural, embodied, unconscious
+  mental, spiritual, psychological
+
+Adv:
+  in the soul, deep down, in one's heart of hearts, at heart
+  psychically
+
+F:
+  German: Anthropologie, Geist, Gemüt, Witz
+  Latin: anima, penetralia mentis, divina particula aurae, spiritus, mens, animus, ingenium
+  Greek: psychē, dianoia, thymos, phrenes
+  Arabic: nafs [soul], rūḥ
+  Sanskrit: jīva [living soul]
+  Chinese: hun and po [the two souls]
+  Japanese: tamashii
+  Korean: yeonghon [soul]
+  French: puissance de l’âme, esprit
+  Basque: gogo
+  Hebrew: ruach, neshamah
+  Italian: mente, ingenio
+  Spanish: alma
+
+Phr:
+  anima forma corporis [Lat.] [Aristotle, Aquinas]
+  the soul is in a certain way all things [Aristotle]
+  body and soul
+  bare one's soul
+  am I not a man and a brother? [Wedgwood]
+
+# ---- Hegel ----
+Def: The soul, the object of Anthropology, is mind as it first comes out of nature as nature's truth: not an individual thing set against the body, but the universal immateriality of nature, its simple ideal life. It is the substance and absolute foundation in which mind finds all the stuff of its determination, though in this abstract form it is only the sleep of mind. It is first the natural soul that merely is, then the feeling soul that enters into relationship with its immediate being, and finally the actual soul that has moulded its bodiliness into itself.
+Texts:
+  The Philosophy of Mind
+    §387
+    §§388–412
+    §439
+  Lectures on the History of Philosophy
+    Werke 19, S. 47
+  The Science of Logic
+    Werke 6, S. 495
+  The Phenomenology of Spirit
+    ¶715
+  The Encyclopaedia Logic
+    §216
+  The Philosophy of Nature
+    §355
+    §363
+  Aesthetics
+    Werke 13, S. 204
+Citations:
+  Soul is the substance, the absolute foundation of all the particularizing and individualizing of mind, so that it is in the soul that mind finds all the stuff of its determination
+    — Encyclopedia §389 (tr. Wallace and Miller, rev. Inwood)
+    DE: Sie ist die Substanz, die absolute Grundlage aller Besonderung und Vereinzelung des Geistes, so daß er in ihr allen Stoff seiner Bestimmung hat und sie die durchdringende, identische Idealität derselben bleibt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §389, Werke 10, S. 43
+  But in this still abstract determination, the soul is only the sleep of mind—the passive νοῦς of Aristotle, which is potentially all things.
+    — Encyclopedia §389 (tr. Wallace and Miller, rev. Inwood)
+    DE: Aber in dieser noch abstrakten Bestimmung ist sie nur der Schlaf des Geistes; - der passive νοῦς des Aristoteles, welcher der Möglichkeit nach Alles ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §389, Werke 10, S. 43
+  But for Plato the immortality of the soul directly depends on the fact that the soul is what thinks, though not in such a way that thinking is the soul's property. We suppose that the soul is able to be or to subsist, to have imaginative fancies and the like, without thinking, and to that extent the soul's imperishability is considered to be the imperishability of something portrayed as an immediate thing, as subsisting being.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Bei Platon hängt die Unsterblichkeit der Seele unmittelbar zusammen damit, daß die Seele das Denkende ist; so daß das Denken nicht eine Eigenschaft der Seele ist. Wir meinen, die Seele könne sein, könne bestehen, ohne Phantasie, Denken usf. zu haben; und das Unvergängliche der Seele wird insofern betrachtet als das Unvergängliche eines Dinges, als eines, das so vorgestellt wird, als eines Seienden.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 47–48 (Parallelstelle)
+  But even anthropology would find alien a metaphysics in which this form of immediacy is made into a soul-thing, into an atom like the atoms of matter.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber auch ihr muß jene Metaphysik fremd bleiben, worin diese Form der Unmittelbarkeit zu einem Seelending, zu einem Atom, den Atomen der Materie gleich wird.
+    — Wissenschaft der Logik II, Werke 6, S. 495
+  The soul is the immediate self-relating universality of the body's externality; it is equally the particularising of the body, so that the body expresses no distinctions in itself other than the determinations of the Concept; and finally it is singularity as infinite negativity: the dialectic of the body's scattered objectivity, which is led back into subjectivity from the semblance of independent subsistence.
+    — Encyclopedia §216 (tr. Geraets, Suchting and Harris)
+    DE: Der Begriff ist als Seele in einem Leibe realisiert, von dessen Äußerlichkeit jene die unmittelbare sich auf sich beziehende Allgemeinheit, ebenso dessen Besonderung, so daß der Leib keine anderen Unterschiede als die Begriffsbestimmung an rhm ausdrückt, endlich die Einzelheit als unendliche Negativität ist, - die Dialektik seiner auseinanderseienden Objektivität, welche aus dem Schein des selbständigen Bestehens in die Subjektivität zurückgeführt wird, so daß alle Glieder sich gegenseitig momentane Mittel wie momentane Zwecke sind und das Leben, so wie es die anfängliche Besonderung ist, sich als die negative für sich seiende Einheit resultiert und sich in der Leiblichkeit als dialektischer nur mit sich selbst zusammenschließt. - So ist das Leben wesentlich Lebendiges und nach seiner Unmittelbarkeit Dieses Einzelne Lebendige. Die Endlichkeit hat in dieser Sphäre die Bestimmung, daß um der Unmittelbarkeit der Idee willen Seele und Leib trennbar sind; dies macht die Sterblichkeit des Lebendigen aus.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §216, Werke 8, S. 373–374
+  The soul (See le), as self-determining, is as such present in the body: it does not merely conform to the specific pattern of physical relationships in the body.
+    — Encyclopedia §355, Addition (tr. Miller)
+    DE: Überhaupt ist die Seele als für sich bestimmend im Leibe gegenwärtig, ohne dem spezifischen Zusammenhang des Körperlichen bloß nachzugehen.
+    — Enzyklopädie II: Die Naturphilosophie, §355 Zusatz, Werke 9, S. 456
+  The soul, however, is omnipresent in the body and its ideality is such that the outer separated existence of bones, nerves, and veins has no significance for it.
+    — Encyclopedia §363, Addition (tr. Miller)
+    DE: Die Seele ist aber allenthalben im Körper, und für ihren Idealismus hat das Außereinander der Gebeine, Nerven, Adern keine Bedeutung.
+    — Enzyklopädie II: Die Naturphilosophie, §363 Zusatz, Werke 9, S. 479
+  The soul is, as it were, diffused into its bodily nature, and so it is still only sentient, not yet free being-for-itself.
+    — Encyclopedia §216, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Seele ist gleichsam ergossen in ihre Leiblichkeit, und so ist dieselbe nur erst empfindend, aber noch nicht freies Fürsichsein.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §216 Zusatz, Werke 8, S. 374
+  The soul, which has set its being in opposition to itself, sublated it and determined it as its own, has lost the meaning of souL, of the immediacy of mind.
+    — Encyclopedia §412 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Seele, die ihr Sein sich entgegengesetzt, es aufgehoben und als das ihrige bestimmt hat, hat die Bedeutung der Seele, der Unmittelbarkeit des Geistes, verloren.
+    — Enzyklopädie III: Die Philosophie des Geistes, §412, Werke 10, S. 197
+  The soul of merely natural things is explicitly finite and transitory, and should be called 'specific nature' rather than 'soul'.
+    — Aesthetics (tr. Knox)
+    DE: Die Seele der bloß natürlichen Dinge ist für sich selbst endlich, vorübergehend und mehr eine spezifizierte Natur als eine Seele zu nennen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 204
+
+# ---- Secondary ----
+Secondary:
+  To say thus that matter is the cause of soul is to say simply that it is the very nature of matter to become soul, that the soul is the real meaning, the real truth of matter, and this is precisely what is meant by idealism.
+    — John Dewey, Lecture on Hegel (1897), in John Dewey’s Philosophy of Spirit, ed. John R. Shook and James A. Good (2010), p. 123

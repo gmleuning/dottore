@@ -1,0 +1,102 @@
+# 533 Stoicism
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › b. Recognitive Self-Consciousness › iii. Freedom of Self-Consciousness
+G: Stoizismus
+Gloss: The freedom of thought that holds itself indifferent to circumstance, free on the throne or in chains.
+HGloss: Freedom of thought which is indifferent to existence, on the throne or in chains; free only abstractly.
+
+N:
+  stoicism; Stoic philosophy &c H1274, equanimity, impassivity, imperturbability, self-control &c H0407, self-possession, fortitude, endurance, resignation, indifference to fortune, inner citadel, the inner fortress; Epictetus on the throne and in chains
+  philosophy, command of temper, self-command, self-restraint, presence of mind
+  sufferance, forbearance, longanimity†, supportance†, longsufferance†
+  self-denial, self-abnegation
+  inexcitability†, inirritability†, even temper, tranquil mind, dispassion, tolerance, patience
+  abstinence
+  the Stoa, Stoic indifference, inner freedom, freedom in thought, apathy, Epictetus and Marcus Aurelius
+
+V:
+  endure, bear, forbear, accept, resign oneself, keep calm, keep a stiff upper lip
+  suffer, abide &c H0679, bear the brunt of, aby
+  bear the brunt, bear well, go through, support, brave, disregard
+  abstain, refrain, deny oneself
+  withdraw into thought, hold oneself indifferent
+  desist
+  fortify the mind, steel oneself
+
+Adj:
+  stoic, stoical, impassive, imperturbable, unflappable, equanimous, self-possessed, long-suffering, resigned, philosophical
+  unexcitable, dispassionate, philosophic, staid, sober, inexcitable†
+  patient, patient as Job, submissive &c H0794, content, lamblike†
+  impassible, passionless
+  indifferent, unmoved
+  fortified, steeled, unshaken, unweakened†, unwithered†, unexhausted†
+
+Adv:
+  stoically, impassively, with equanimity, philosophically
+  indifferently, on the throne or in chains
+
+F:
+  Greek: apatheia, ataraxia
+  Arabic: ṣabr [patience, endurance]
+  Sanskrit: vairāgya [detachment], titikṣā [forbearance]
+  German: Sitzfleisch [staying power]
+
+Phr:
+  whether on the throne or in chains [Hegel on Stoicism]
+  aequam memento rebus in arduis servare mentem [Lat.] [Horace]
+  some things are within our power, some are not [Epictetus]
+  to keep a stiff upper lip
+  grin and bear it
+
+# ---- Hegel ----
+Def: Stoicism is the freedom of self-consciousness as it first appeared in the history of spirit. Its principle is that consciousness is the thinking essence, and that something is essential, true or good for it only in so far as it behaves in it as a thinking being. It stands neither as master nor as servant, but is free within all the dependences of individual existence, on the throne or in fetters, withdrawing from movement into the simple essentiality of thought. Such abstract freedom is only an incomplete negation of otherness.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶197–201
+    ¶478
+  Lectures on the History of Philosophy
+    Werke 19, S. 411
+Citations:
+  Its principle is this: Consciousness is the thinking essence and something only has essentiality for consciousness, or is true and good for it, insofar as consciousness conducts itself therein as a thinking being.
+    — The Phenomenology of Spirit ¶198 (tr. Pinkard)
+    DE: Sein Prinzip ist, daß das Bewußtsein denkendes Wesen ist und etwas nur Wesenheit für dasselbe hat oder wahr und gut für es ist, als das Bewußtsein sich darin als denkendes Wesen verhält.
+    — Phänomenologie des Geistes, Werke 3, S. 157
+  Rather, it consists in being free within all the dependencies of his singular existence, whether on the throne or in fetters
+    — The Phenomenology of Spirit ¶199 (tr. Pinkard)
+    DE: … sondern wie auf dem Throne so in den Fesseln, in aller Abhängigkeit seines einzelnen Daseins frei zu sein und die Leblosigkeit sich zu erhalten …
+    — Phänomenologie des Geistes, Werke 3, S. 157
+  In the way it has determined itself as abstract freedom, this thinking consciousness is therefore only the incomplete negation of otherness.
+    — The Phenomenology of Spirit ¶201 (tr. Pinkard)
+    DE: Dieses denkende Bewußtsein so, wie es sich bestimmt hat, als die abstrakte Freiheit, ist also nur die unvollendete Negation des Andersseins …
+    — Phänomenologie des Geistes, Werke 3, S. 159
+  In the case of Stoicism too we saw this return of self-consciousness into itself, in the fact that spirit, as thinking and by thinking and by the purity of thinking, is inwardly free, is inwardly self-reliant and independent.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Bei den Stoikern haben wir besonders diese Rückkehr des Selbstbewußtseins in sich gesehen, daß der Geist durch das Denken und durch die Reinheit des Denkens frei, selbständig, unabhängig in sich ist.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 411 (Parallelstelle)
+  Stoicism is nothing but the consciousness that brings the state of legality, the self-sufficiency devoid of spirit, to its abstract form.
+    — The Phenomenology of Spirit ¶478 (tr. Pinkard)
+    DE: Er ist nichts anderes als das Bewußtsein, welches das Prinzip des Rechtszustandes, die geistlose Selbständigkeit, auf seine abstrakte Form bringt …
+    — Phänomenologie des Geistes, Werke 3, S. 356
+  For that reason, stoicism found itself in an embarrassing situation when it was asked, as the expression had it, for the criterion of truth per se, i.e., when it was in fact asked for a content of thought itself.
+    — The Phenomenology of Spirit ¶200 (tr. Pinkard)
+    DE: Der Stoizismus ist darum in Verlegenheit gekommen, als er, wie der Ausdruck war, nach dem Kriterium der Wahrheit überhaupt gefragt wurde, d. h. eigentlich nach einem Inhalte des Gedankens selbst.
+    — Phänomenologie des Geistes, Werke 3, S. 158
+
+# ---- Secondary ----
+Secondary:
+  Stoicism is where the concept of the free self as rational is born.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 380
+  Die absolute Kritik jedoch hat von der Hegelschen Phänomenologie wenigstens die Kunst erlernt, reale, objektive, außer mir existierende Ketten in bloß ideelle, bloß subjektive, bloß in mir existierende Ketten und daher alle äußerlichen, sinnlichen Kämpfe in reine Gedankenkämpfe zu verwandeln.
+    — Karl Marx, Die heilige Familie (1845), Kap. VI, „Die absolute kritische Kritik“
+    Tr: Absolute criticism, however, has learned from Hegel’s Phenomenology at least the art of transforming real, objective chains existing outside me into merely ideal, merely subjective chains existing merely in me, and therefore all external, sensuous struggles into pure struggles of thought.
+  La liberté du stoïcien ne sera une liberté qu’en idée, elle ne sera pas la liberté effective et vivante.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 171
+    Tr: The Stoic’s freedom will be a freedom only in idea; it will not be actual, living freedom.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Es ist erst jezt die Zeit gekommen, in der man die Systeme der Epikuräer, Stoiker und Skeptiker verstehn wird. Es sind die Philosophien des Selbstbewußtseins.
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Vorrede, MEGA I/1, S. 92
+    Tr: Only now has the time come when the systems of the Epicureans, Stoics and Sceptics will be understood. They are the philosophies of self-consciousness.
+  Être libre ce n’est pas être maître ou esclave, se trouver placé dans telle ou telle situation au sein de la vie, c’est se comporter en être pensant quelles que soient les circonstances.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 174
+    Tr: To be free is not to be master or slave, to be placed in this or that situation within life; it is to behave as a thinking being whatever the circumstances.

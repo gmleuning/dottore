@@ -1,0 +1,120 @@
+# 100 Identity
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › β. Determinations of Reflection
+G: Identität
+Gloss: Sameness with oneself; not the empty formula A = A, but a self-sameness that already contains difference, since to be the same as oneself is to be distinguished from what is other.
+HGloss: Essence's simple self-relation, which is not abstract A = A but an identity that contains difference within itself.
+
+N:
+  identity; sameness, selfsameness, self-identity, oneness, equality with self, self-equality, coincidence, congruence, equivalence, indistinguishability, indiscernibility; A = A, law of identity; tautology, redundancy, pleonasm, truism, repetition, identical proposition; abstract identity, formal identity, identity of the understanding; concrete identity; identity of indiscernibles, indiscrimination†, indistinction
+  coalescence, convertibility, equality &c H0056, selfness†, oneself, identification
+  facsimile &c H0103, homoousia: alter ego &c H0103, very, very thing, actual thing, real McCoy, no other, one and only, in the flesh
+  peer, compeer†, mate, fellow, brother
+  equipollence†, equipoise, equilibrium, par, equiponderance†
+  iteration, reiteration
+  haecceity
+
+V:
+  be identical, be the same, coincide, correspond, equal, match, equate, identify, identify with; repeat, iterate, reiterate, tautologize
+  treat as the same, render the same, recognize the identity of
+  coalesce, merge
+  equal itself
+
+Adj:
+  identical, same, selfsame, one and the same, very same, equal, equivalent &c H0056, indistinguishable, indiscernible, interchangeable, coincident, congruent, consistent, tantamount; tautological, tautologous, redundant, pleonastic, undiscernible†, undistinguishable, largiloquent†
+  self, ilk, the same
+  homoousian†
+  coalescent, coalescing, one, much the same, of a muchness†, unaltered
+  quits, homologous, synonymous &c H0664, resolvable into, convertible, much at one, as broad as long, neither more nor less, much the same as, the same thing as, as good as, all one, all the same, equipollent, equiponderant†, equiponderous†, equibalanced†, equalized, drawn, half and half, isochronal, isochronous isoperimetric†, isoperimetrical†, metaphrastic†, consignificative†
+
+Adv:
+  identically, equally, likewise, alike, in the same way, ditto, ibid, bis
+
+F:
+  Latin: identitas, principium identitatis indiscernibilium, idem, ibidem, ipso facto, ipsissima verba &c H0216
+  Greek: tautotēs, tautologia
+  Arabic: huwiyya [identity, ipseity]
+  Sanskrit: tādātmya [identity, sameness of nature]
+
+Phr:
+  A is A
+  a rose is a rose is a rose [Gertrude Stein]
+  I am that I am [Bible]
+  tat tvam asi [Skt.] [thou art that] [Chandogya Upanishad]
+  c'est la même chose [Fr.]
+
+# ---- Hegel ----
+Def: Identity is essence as simple immediacy that has sublated immediacy: in its absolute negativity it is equal to itself, and otherness has vanished into pure self-equality. It is not the equality of being, nor what is left by an abstraction that sets difference aside outside it, but a pure production of unity from and in itself. Identity held apart from difference is the product of external reflection; in truth everything that is self-identical is in that identity also different and contradictory.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › The determinations of reflection › Identity
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 96
+  The Philosophy of Mind
+    §379
+    §439
+  The Encyclopaedia Logic
+    §115
+  Lectures on the History of Philosophy
+    Werke 19, S. 201
+Citations:
+  Essence is simple immediacy as sublated immediacy. Its negativity is its being; it is equal to itself in its absolute negativity by virtue of which otherness and reference to other have as such simply disappeared into pure self-equality. Essence is therefore simple self-identity.
+    — The Science of Logic, The determinations of reflection › Identity (tr. di Giovanni)
+    DE: Seine Negativität ist sein Sein; es ist sich selbst gleich in seiner absoluten Negativität, durch die das Anderssein und die Beziehung auf Anderes schlechthin an sich selbst in die reine Sichselbstgleichheit verschwunden ist. Das Wesen ist also einfache Identität mit sich.
+    — Wissenschaft der Logik II, Werke 6, S. 38–39
+  It is not that self-equality which being is, or also nothing, but a self-equality which, in producing itself as unity, does not produce itself over again, as from another, but is a pure production, from itself and in itself, essential identity.
+    — The Science of Logic, The determinations of reflection › Identity (tr. di Giovanni)
+    DE: Sie ist nicht diejenige Gleichheit mit sich, welche das Sein oder auch das Nichts ist, sondern die Gleichheit mit sich, welche als sich zur Einheit herstellende ist, nicht ein Wiederherstellen aus einem Anderen, sondern dies reine Herstellen aus und in sich selbst …
+    — Wissenschaft der Logik II, Werke 6, S. 39
+  Contrary to this, the identity that stays distant from difference, and the difference that stays distant from identity, are the products of external reflection and of an abstraction that arbitrarily clings to this point of indifferent difference.
+    — The Science of Logic, The determinations of reflection › Identity, Remark (tr. di Giovanni)
+    DE: … die außer dem Unterschied, und der Unterschied, der außer der Identität sei, Produkte der äußeren Reflexion und der Abstraktion sind, die sich willkürlicherweise auf diesem Punkte der gleichgültigen Verschiedenheit festhält.
+    — Wissenschaft der Logik II, Werke 6, S. 40
+  Hence, the Absolute itself is the identity of identity and non-identity; being opposed and being one are both together in it.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Das Absolute selbst aber ist darum die Identität der Identität und der Nichtidentität; Entgegensetzen und Einssein ist zugleich in ihm.
+    — Jenaer Schriften, Werke 2, S. 96
+  Identity is a whole only inasmuch as it is differentiated in itself, so differentiated indeed that the manifold determinations are reflected into themselves and have immediate self-subsistence.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Ganze, das gleichgültig ist gegen die Teile, ist die abstrakte, in sich nicht unterschiedene Identität; diese ist Ganzes nur als in sich selbst unterschieden, und zwar so in sich unterschieden, daß diese mannigfaltigen Bestimmungen in sich reflektiert sind und unmittelbare Selbständigkeit haben.
+    — Wissenschaft der Logik II, Werke 6, S. 169–170
+  But this identity equally has the determination of negativity; it is a negation or determinateness that refers to itself and as such the concept is the singular. Each, the universal and the singular, is a totality; each contains the determination of the other within it and therefore the two are just as absolutely one totality as their oneness is the diremption of its self into the free reflective shine of this duality.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber diese Identität hat so sehr die Bestimmung der Negativität; sie ist die Negation oder Bestimmtheit, welche sich auf sich bezieht; so ist der Begriff Einzelnes. Jedes von ihnen ist die Totalität, jedes enthält die Bestimmung des Anderen in sich, und darum sind diese Totalitäten ebenso schlechthin nur eine, als diese Einheit die Diremtion ihrer selbst in den freien Schein dieser Zweiheit ist - einer Zweiheit, welche in dem Unterschied des Einzelnen und Allgemeinen als vollkommener Gegensatz erscheint, der aber so sehr Schein ist, daß, indem das eine begriffen und ausgesprochen wird, darin das andere unmittelbar begriffen und ausgesprochen ist.
+    — Wissenschaft der Logik II, Werke 6, S. 252
+  Thus the principle of identity reads: "Everything is identical with itself, A = PI.'; and negatively: "A cannot be both A and non-A at the same time."-Instead of being a true law of thinking, this principle is nothing but the law of the abstract understanding.
+    — Encyclopedia §115, Remark (tr. Geraets, Suchting and Harris)
+    DE: Der Satz der Identität lautet demnach: »Alles ist mit sich identisch-, A = A«; und negativ: »A kann nicht zugleich A und nicht A sein«. - Dieser Satz, statt ein wahres Denkgesetz zu sein, ist nichts als das Gesetz des abstrakten Verstandes.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §115 Anmerkung, Werke 8, S. 237
+  Identität ist eine ganz abstrakte, daher oberflächliche und leere Bestimmung; »das wesentliche Sein aber ist die Wirksamkeit (Entelechie)«.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 201
+    Tr: Identity is a wholly abstract, and therefore superficial and empty, determination; "but essential being is efficacy (entelechy)."
+  Thus identity is such only as a moment of itself, as determination of simple self-equality over against absolute difference.
+    — The Science of Logic (tr. di Giovanni)
+    DE: So als ihr Moment ist sie erst die Identität als solche als Bestimmung der einfachen Gleichheit mit sich selbst, gegen den absoluten Unterschied.
+    — Wissenschaft der Logik II, Werke 6, S. 41
+  Thus identity, as an essential determination, is enunciated in the proposition, “Everything is equal to itself; A = A,” or, negatively, “A cannot be A and not-A at the same time.”
+    — The Science of Logic (tr. di Giovanni)
+    DE: So wird die wesentliche Bestimmung der Identität in dem Satze ausgesprochen: Alles ist sich selbst gleich; A = A. Oder negativ: A kann nicht zugleich A und nicht A sein.
+    — Wissenschaft der Logik II, Werke 6, S. 36
+
+# ---- Secondary ----
+Secondary:
+  La forme est bien l'identité de l'être ou du soi, cette identité que les rationalistes classiques plaçaient au faîte de l'ontologie, mais cette identité est aussi contradiction, scission; elle est synthétique et pas seulement analytique.
+    — Jean Hyppolite, Logique et existence (1953), p. 115–116
+    Tr: Form is indeed the identity of being or of the self, the identity that the classical rationalists placed at the summit of ontology; but this identity is also contradiction, division: it is synthetic and not only analytic.
+  Dialektik ist das konsequente Bewußtsein von Nichtidentität.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 15
+    Tr: Dialectic is the consistent consciousness of nonidentity.
+  This is the point behind Hegel’s famous insistence that the absolute is not only subject-object identity but the identity of subject-object identity and subject-object non-identity.
+    — Frederick C. Beiser, „Introduction: Hegel and the Problem of Metaphysics“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 15
+  Ainsi, l’Être qui se ré-affirme en tant qu’Être identique à lui-même après s’être nié en tant que tel, n’est ni Identité, ni Négativité, mais Totalité.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 476
+    Tr: Thus Being that reaffirms itself as Being identical with itself after having negated itself as such is neither Identity nor Negativity, but Totality.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Indem Hegel, folgerecht, das Nichtidentische in die reine Identität auflöst, wird der Begriff Garant des nicht Begrifflichen, Transzendenz von der Immanenz des Geistes eingefangen und zu seiner Totalität sowohl wie abgeschafft.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 392
+    Tr: When Hegel, consistently, dissolves the nonidentical into pure identity, the concept becomes the guarantor of the nonconceptual, and transcendence is captured by the immanence of spirit, made into its totality and abolished at once.
+  Everyone knows that identity would have no meaning by itself if self-sameness and differentness were not implied in it. Identity without difference would be absolutely nothing.
+    — Hans-Georg Gadamer, Hegel's Dialectic: Five Hermeneutical Studies (1971), tr. P. Christopher Smith (1976), p. 80

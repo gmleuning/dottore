@@ -1,0 +1,51 @@
+# 552 Unity
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › a. The Certainty and Truth of Reason › i. Reason's Certainty of Being All Reality › 3. Spirit and Truth (Conceptual Reason)
+G: Einheit
+Gloss: The oneness of mind and world as reason grasps it.
+HGloss: The unity of thought and being as reason grasps it.
+
+N:
+  unity &c H0040; oneness of mind and world, identity of thought and being, harmony, accord, wholeness, union, integration, communion
+  concord &c H0537, agreement &c H0099
+  totality, integrity, entirety, completeness &c H0132, indivisibility
+  accordance, unison, concordance
+  oneness, identity, the unity of thought and being, the unity of subject and object, at-oneness
+
+V:
+  unite, unify, integrate, harmonize, reconcile
+  adjust &c H0056
+  agree, correspond, tally
+  identify, be one
+
+Adj:
+  unified, united, integrated, harmonious, whole, at one
+  concordant
+  one, identical
+
+Adv:
+  as one, in unity, at one with
+
+Phr:
+  to gar auto noein estin te kai einai [Gr.] [Parmenides]
+  all of a piece
+
+# ---- Hegel ----
+Def: Unity is what spirit is absolutely: the certainty of the unity of what is its own with itself. Consciousness already lies within this unity, but spirit rises above its standpoint, holding it as an ideal moment. In consciousness there is a unity of the nature and life of things with the essence of consciousness; this is reason, and spirit is the certainty of this rationality. What holds fast to the barrier of the sensory and the understanding lacks spirit.
+Texts:
+  The Berlin Phenomenology
+    §439
+  The Phenomenology of Spirit
+    ¶168
+    ¶603
+  The Encyclopaedia Logic
+    §88
+  The Philosophy of Right
+    Werke 7, S. 30
+Citations:
+  Spirit is the absolute unity however, and the certainty of the unity of its own with itself.
+    — The Berlin Phenomenology §439 (tr. Petry)
+  Within consciousness it is self-unity, i.e. the unity of that which the nature and life of things constitutes with the essence of consciousness. This is reason, and spirit is the certainty of this rationality.
+    — The Berlin Phenomenology §439 (tr. Petry)
+  Die Einheit des Daseins und des Begriffs, des Körpers und der Seele ist die Idee.
+    — Grundlinien der Philosophie des Rechts, Werke 7, S. 30
+    Tr: The unity of determinate being and the concept, of the body and the soul, is the idea.

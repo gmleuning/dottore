@@ -1,0 +1,77 @@
+# 109 Form and Matter
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground
+G: Form und Materie
+Gloss: The relation between raw material, which can take any shape, and the form that gives it one.
+HGloss: Matter as the formless substrate presupposed by form, and form as what determines it.
+
+N:
+  form and matter, hylomorphism; matter &c H0241, stuff, material, raw material, substrate, substratum, prime matter, plasm, clay, wax, timber, ore; formlessness, the formless, the amorphous, potentiality, receptacle; form, shape; formation, in-formation, informing
+  stock, staple
+  figure, conformation, configuration, make, construction, cut, set, build, trim, cut of one's jib, type, contour &c H0232, structure &c H0270, plasmature†
+  body, brute matter, principle, parenchyma [Biol.], hyle, corpus, compages†
+  substance, element
+
+V:
+  form, shape, mould, cast, fashion, model, sculpt, carve, hew, forge, inform, impress, stamp, imprint; materialize, embody
+  lick into shape, put into shape, knead
+  construct, frame
+  sculpture, mold
+
+Adj:
+  formal, material, hylomorphic, hylic, formless, shapeless, amorphous, plastic, malleable, ductile, formable, mouldable, raw, crude, unformed, unshaped, potential, receptive; formed, shaped, informed
+  rough cast, rough hewn
+  pliant, pliable, flexible
+  fictile†, formative, fluid
+
+Adv:
+  materially, formally, in the raw, in the rough
+
+F:
+  German: Materie
+  Latin: forma et materia, materia, materia prima
+  Greek: hylē kai morphē, hylē, dynamis, chōra [Plato's receptacle], eidos, morphē
+  Arabic: hayūlā [primal matter, from hylē], ṣūra [form]
+  Sanskrit: prakṛti [matter, nature]
+  Chinese: qi [vital stuff] and li [pattern, principle]
+
+Phr:
+  the potter and the clay
+  tabula rasa [Lat.]
+  li and qi [Chin.] [Zhu Xi]
+  matter in motion
+  the stuff of
+
+# ---- Hegel ----
+Def: Form and matter arise when the reflection of essence relates itself to essence as to something formless and indeterminate. Matter is simple identity without distinction, the other of form and its substrate, what is left when every form of a thing is abstracted away, and so is never seen or felt except as determinate matter. Neither exists of itself or is eternal: form presupposes matter and is presupposed by it. Matter is indifferent and passive, form active, self-referring negativity and therefore contradiction.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Ground › Absolute ground › Form and matter
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 99
+  The Philosophy of Nature
+    §307
+Citations:
+  If abstraction is made from every determination, from every form of a something, matter is what is left over. Matter is the absolutely abstract.
+    — The Science of Logic, Absolute ground › Form and matter (tr. di Giovanni)
+    DE: Wenn von allen Bestimmungen, aller Form eines Etwas abstrahiert wird, so bleibt die unbestimmte Materie übrig. Die Materie ist ein schlechthin Abstraktes.
+    — Wissenschaft der Logik II, Werke 6, S. 88
+  Further, form presupposes a matter to which it refers. But for this reason the two do not find themselves confronting each other externally and accidentally; neither matter nor form derives from itself, is a se, or, in other words, is eternal.
+    — The Science of Logic, Absolute ground › Form and matter (tr. di Giovanni)
+    DE: Ferner setzt die Form eine Materie voraus, auf welche sie sich bezieht. Aber darum finden sich beide nicht äußerlich und zufällig einander gegenüber; weder die Materie noch die Form ist aus sich selbst oder, in anderer Sprache, ewig.
+    — Wissenschaft der Logik II, Werke 6, S. 88–89
+  Matter, determined as indifferent, is the passive as contrasted to form, which is determined as the active.
+    — The Science of Logic, Absolute ground › Form and matter (tr. di Giovanni)
+    DE: Die Materie, das als gleichgültig Bestimmte, ist das Passive gegen die Form als Tätiges.
+    — Wissenschaft der Logik II, Werke 6, S. 89
+  But, on the other hand, if the matter, the object, is itself a Subject-Object, then the separation of form and matter can drop out, and the system, like its principle, is no longer merely formal, but formal and material at the same time: everything is posited through absolute Reason.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: Wenn hingegen die Materie, das Objekt, selbst ein Subjekt-Objekt ist, so kann die Trennung der Form und Materie wegfallen, und das System sowie sein Prinzip ist nicht mehr ein bloß formales, sondern formales und materiales zugleich; es ist durch die absolute Vernunft alles gesetzt.
+    — Jenaer Schriften, Werke 2, S. 99
+  The form as a totality is consequently now immanent in matter which does not resist it. Selfhood as the infinite self-relating form has, as such, entered existence; it maintains itself in the externality subjected to it and is, as totality which freely determines these material things, free individuality.
+    — Encyclopedia §307 (tr. Miller)
+    DE: Die Selbstischkeit als die unendliche sich auf sich beziehende Form ist als solche in die Existenz getreten; sie erhält sich in der ihr unterworfenen Äußerlichkeit und ist als die frei dies Materielle bestimmende Totalität, - die freie Individualität.
+    — Enzyklopädie II: Die Naturphilosophie, §307, Werke 9, S. 196
+  Form and matter are consequently alike determined as not to be posited each by the other, each not to be the ground of the other.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Form und Materie sind somit bestimmt, die eine wie die andere, nicht gesetzt durch einander, nicht Grund voneinander zu sein.
+    — Wissenschaft der Logik II, Werke 6, S. 89

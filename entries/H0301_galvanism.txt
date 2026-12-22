@@ -1,0 +1,40 @@
+# 301 Galvanism
+# Nature › 2. Physics › III. Physics of Total Individuality › γ. Chemical Process › b. Real Process (Combination)
+G: Galvanismus
+Gloss: The first stage of chemical process: two different metals joined through water act on each other and break the water down; the voltaic cell, understood as chemical action rather than as mere electric current.
+HGloss: The process of metals: different metals in contact through a neutral medium, which is the first form of chemical process.
+
+N:
+  galvanism; galvanic circuit, voltaic pile, voltaic cell, battery, electric current, electrolysis, electrochemistry, animal electricity; galvanization; Galvani's frog; Volta
+  voltaism†, the galvanic process, the galvanic chain, current, Galvani
+
+V:
+  galvanize, electrify, electrolyse, shock, stimulate, rouse
+  electrolyze, conduct, activate
+
+Adj:
+  galvanic, voltaic, electrochemical, electrolytic
+
+Adv:
+  galvanically, as if galvanized
+  by contact of metals
+
+Phr:
+  galvanized into action
+  to galvanize into action
+  a current runs
+
+# ---- Hegel ----
+Def: Galvanism begins the chemical process with metals, immediate and indifferent bodies distinguished only by specific gravity, which impart to one another their difference and enter into a still electrical tension. In the neutral medium of water, combined with air, their difference is actualized: a real activity arises between metal and water, passing from electrical to chemical process.
+Texts:
+  The Philosophy of Nature
+    §330
+Citations:
+  The beginning of the process, and consequently of the first particular process, is made by metal
+    — Encyclopedia §330 (tr. Miller)
+    DE: Den Anfang des Prozesses und damit den ersten besonderen Prozeß macht die der Form nach unmittelbare …
+    — Enzyklopädie II: Die Naturphilosophie, §330, Werke 9, S. 302
+  Through the neutrality of water, and hence of its real capacity for differentiation—the water may be pure, or salt, etc., may be added to make it capable of a more concrete action—a real (not merely electrical) activity develops between the metal in its state of tension and the water; with this, there is a transition from the electrical to the chemical process.
+    — Encyclopedia §330 (tr. Miller)
+    DE: Durch die Neutralität, somit aufgeschlossene Differenzierbarkeit des (reinen oder durch Salz usf. zur konkreteren Wirkungsfähigkeit erhobenen) Wassers tritt eine reelle (nicht bloß elektrische) Tätigkeit des Metalles und seiner gespannten Differenz zum Wasser ein; damit geht der elektrische Prozeß in den chemischen über.
+    — Enzyklopädie II: Die Naturphilosophie, §330, Werke 9, S. 302

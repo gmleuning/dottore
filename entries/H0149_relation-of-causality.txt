@@ -1,0 +1,87 @@
+# 149 Relation of Causality
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality › γ. Absolute Relation
+G: Kausalitätsverhältnis
+Gloss: The relation of cause to effect.
+HGloss: Substance as originative, a cause that passes over into its effect, in which it has its actuality.
+
+N:
+  relation of causality; causality, causation, cause and effect; cause, origin, source, root, agent, author, prime mover, mainspring, determinant, factor, antecedent; effect, result, consequence, outcome, upshot, issue, product, fruit, sequel; the four causes: material, formal, efficient, final; causal chain, causal nexus
+  aftergrowth†, aftercome†, derivation, resultance†, denouement, end &c H0009, development, outgrowth, crop, harvest, bud
+  principle, element, occasioner†, leaven, groundwork, foundation &c H0232
+  producer, originator, inventor, founder, generator, mover, architect, creator, maker &c H0772
+  origination, production
+  aetiology
+  biogeny†, dissogeny†, xenogeny†, tocogony†
+
+V:
+  cause, effect, produce, bring about, give rise to, occasion, generate, engender, originate, create, induce, lead to, result in; result, follow, ensue, flow from, stem from, arise from, spring from, derive from, proceed from
+  be the cause of, give origin to, give rise, to, give occasion to, sow the seeds of, kindle, suscitate†, bring on, bring to bring pass, set up, set afloat, set on foot, found, broach, institute, lay the foundation of, lie at the root of, agoing†, set abroach†
+  be the effect of, be due to, be owing to, originate in, originate from, rise from, arise, take its rise spring from, emanate from, come from, grow from, bud from, sprout from, germinate from, issue from, result from, follow from, derive its origin from, accrue from, come to, come of, come out of, depend upon, hang upon, hinge upon, turn upon
+  bring into being, call into being, bring into existence
+
+Adj:
+  causal, causative, causal-efficient, efficient, effective, productive, generative, originative, aetiological, etiological; resultant, consequent, consequential, derivative
+  resulting from, derivable from, caused by, dependent upon, derived from, evolved from, hereditary, telegonous†, referrible to†, ecbatic†
+  effectual, efficacious
+
+Adv:
+  because, owing to, due to, on account of, by reason of, through, thanks to, as a result, consequently, therefore, hence
+  thence, for, since, on that account, from this cause, from that cause, forasmuch as†
+  whence†, for that reason, for this reason, inasmuch as
+  causally
+
+F:
+  German: Ursache, Wirkung
+  Latin: causa et effectus, causa, effectus, causa efficiens, propter hoc, primum mobile, vera causa
+  Greek: aitia, aition
+  Arabic: ʿilla wa-maʿlūl
+  Sanskrit: kāraṇa and kārya [cause and effect], karma [action and its fruit]
+  Chinese: yinguo [cause and effect]
+  Japanese: inga
+
+Phr:
+  nihil fit sine causa [Lat.]
+  cessante causa cessat effectus [Lat.]
+  whatsoever a man soweth, that shall he also reap [Bible]
+  post hoc, ergo propter hoc [Lat.]
+  no smoke without fire
+  causa latet vis est notissima [Lat.] [Ovid]
+  felix qui potuit rerum cognoscere causas [Lat.] [Virgil]
+  cela va sans dire [Fr.], thereby hangs a tale [Taming of the Shrew]
+  that is why
+  hinc illae lachrymae [Lat.] [Horace]
+  I myself must mix with action lest I wither by despair [Tennyson]
+
+# ---- Hegel ----
+Def: The relation of causality is substance as power reflected into itself, power that posits determinations and distinguishes them from itself. What it posits as negative is sublated substantiality, the effect, while the substance that exists for itself is cause. It is first formal causality; then the determinate relation of causality, with a finite content that makes the causal statement a tautology; and then action and reaction, from which reciprocity arises.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › The absolute relation › The relation of causality
+  The Encyclopaedia Logic
+    §157
+  The Difference Between Fichte's and Schelling's System of Philosophy
+Citations:
+  This positedness is, as such, sublated substantiality, the merely posited, the effect; the substance that exists for itself is, however, cause.
+    — The Science of Logic, The absolute relation › The relation of causality (tr. di Giovanni)
+    DE: Dieses ist somit überhaupt die aufgehobene Substantialität, das nur Gesetzte, die Wirkung; die für sich seiende Substanz aber ist die Ursache.
+    — Wissenschaft der Logik II, Werke 6, S. 222
+  Substance is power – power reflected into itself, not transitive power but power that posits determinations and distinguishes them from itself.
+    — The Science of Logic, The absolute relation › The relation of causality (tr. di Giovanni)
+    DE: Die Substanz ist Macht und in sich reflektierte, nicht bloß übergehende, sondern die Bestimmungen setzende und von sich unterscheidende Macht.
+    — Wissenschaft der Logik II, Werke 6, S. 222
+  Hence, the course of substance through causality and reciprocal action is just the positing [of the fact] that independence is the infinite negative rela tion to self-negative indeed [because] distinction and mediation become in it the originality of actualities that are independent vis-a-vis each other-infinite relation to itself because the independence of these [terms] is just nothing but their identity.
+    — Encyclopedia §157 (tr. Geraets, Suchting and Harris)
+    DE: Der Verlauf der Substanz durch die Kausalität und Wechselwirkung ist daher nur das Setzen, daß die Selbständigkeit die unendliche negative Beziehung auf sich ist, - negative überhaupt, in der das Unterscheiden und Vermitteln zu einer Ursprünglichkeit gegeneinander selbständiger Wirklieben wird, - unendliche Beziehung auf sich selbst, indem die Selbständigkeit derselben eben nur als ihre Identität ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §157, Werke 8, S. 302–303
+  The basic governing principle in it is the relation of causality in its more complete form as reciprocal interaction: the intelligible realm has effects upon the sensible realm …
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: … das Verhältnis der Kausalität, in seiner vollständigeren Form als Wechselwirkung, die Einwirkung des Intellektuellen auf das Sinnliche … ist in ihm als Grundprinzip herrschend.
+    — Jenaer Schriften, Werke 2, S. 48
+  This relation of causality is in the first place only this relation of cause and effect; as such, it is the formal relation of causality.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Dies Kausalitätsverhältnis ist zunächst nur dies Verhältnis von Ursache und Wirkung; so ist es das formelle Kausalitätsverhältnis.
+    — Wissenschaft der Logik II, Werke 6, S. 222
+  In connection with the relation of substantiality, we showed that it passes over into the relation of causality. But now the existent no longer has the determination of a substance but that of an object; the causal relation has come to an end in the concept; the originariness of one substance vis-à-vis another has shown itself to be a reflective shine, the substance’s action a transition into the opposite substance.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber das Seiende hat hier nicht mehr die Bestimmung einer Substanz, sondern eines Objekts; das Kausalitätsverhältnis ist im Begriffe untergegangen; die Ursprünglichkeit einer Substanz gegen die andere hat sich als ein Schein, ihr Wirken als ein Übergehen in das Entgegengesetzte gezeigt.
+    — Wissenschaft der Logik II, Werke 6, S. 414

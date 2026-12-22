@@ -1,0 +1,53 @@
+# 322 Land
+# Nature › 3. Organics › I. Terrestrial Organism › γ. Earth's Life
+G: Land
+Gloss: The dry ground of the earth.
+HGloss: The land as productive, covered with vegetation, the terrestrial ground of life.
+
+N:
+  land; dry land, ground, earth, soil, continent, mainland, landmass, island, shore, coast, interior, hinterland, countryside, terrain, territory, landscape
+  peninsula, delta, tongue of land, neck of land, isthmus, oasis, promontory &c H0279, highland &c H0232
+  scar, strand, beach, playa, bank, lea, seaboard, seaside, seabank†, seacoast, seabeach†, ironbound coast, loom of the land, derelict, innings, alluvium, alluvion, ancon
+  region, area, district
+  isle, islet, eyot†, ait, holf†, reef, atoll, breaker, archipelago, islander
+  glebe, clay, loam, marl, cledge†, chalk, gravel, mold, subsoil, clod, clot, rock, crag
+  landed property, realty, lands, acres
+  the solid earth
+  haven
+
+V:
+  land, disembark, come ashore, settle, inhabit, cultivate
+  come to land, set foot on the soil, set foot on dry land
+  go ashore, debark, make the land
+
+Adj:
+  terrestrial, territorial, continental, inland, landlocked, overland, agrarian, rural
+  earthy, midland, coastal, littoral, riparian, alluvial, terrene &c H0246, landed, predial†, geophilous†, ripicolous
+  deserted, dilapidated
+
+Adv:
+  ashore, on land, overland, inland, by land
+
+F:
+  Latin: terra, terra firma
+  Greek: gē
+  French: chersonese
+
+Phr:
+  land ho!
+  let the dry land appear [Bible]
+
+# ---- Hegel ----
+Def: The land is the giant corpse of the life once immanent in it, a solid concretion that has freed itself from the sea's neutrality. It shows an infinite fecundity like water's, but whereas the sea brings forth mainly animal life, the earth tends to vegetable life, covering itself everywhere with indeterminate green growth such as lichen and moss.
+Texts:
+  The Philosophy of Nature
+    §341
+Citations:
+  The land, as the giant corpse of the life which was formerly immanent in it but which has now fled, is this individual concretion (Konsistenz) which has wrested itself free from neutrality, the solid crystal of the lunar Element, while the sea is the cometary Element.
+    — Encyclopedia §341, Addition (tr. Miller)
+    DE: Das Land ist, als der Riesenleichnam des vorher immanenten, nun entflohenen Lebens, diese individuelle, der Neutralität sich entwindende Konsistenz, der feste Kristall des lunarischen Elements, während das Meer das Kometarische ist.
+    — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 365
+  Everywhere the earth covers itself with green vegetation—indeterminate formations which can equally be classed with animal life.
+    — Encyclopedia §341, Addition (tr. Miller)
+    DE: Überall bedeckt sich die Erde mit grüner Vegetation, - unbestimmten Gebilden, die man ebenso der animalischen Seite zuschreiben kann.
+    — Enzyklopädie II: Die Naturphilosophie, §341 Zusatz, Werke 9, S. 365–366

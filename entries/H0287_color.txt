@@ -1,0 +1,133 @@
+# 287 Color
+# Nature › 2. Physics › III. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light
+G: Farbe
+Gloss: Light dimmed by darkness; light and shade mixed through a cloudy or opaque medium; hue.
+HGloss: The union of light and darkness, the darkening of light by a turbid medium, as Goethe taught against Newton.
+
+N:
+  colour, color; hue, tint, tinge, shade, tone, cast, coloration, colouring, complexion, pigment, dye, stain, wash, saturation, chroma, brightness, value, spectrum, rainbow, iris; light and darkness, the turbid medium; Goethe's theory of colours
+  tincture, livery, glow, flush, key
+  coloring matter, distemper, medium, mordant, oil paint &c H1034
+  tulip, peacock, chameleon, butterfly, tortoise shell, mackerel, mackerel sky, zebra, leopard, cheetah, nacre, ocelot, ophite†, mother-of-pearl, opal, marble
+  blackness, darkness, swartliness†, lividity, dark color, chiaroscuro, nigrification†, infuscation†
+  local color, coloring, keeping, aerial perspective
+  brown, bister ocher, sepia, Vandyke brown
+  purple, blue and red, bishop's purple, aniline dyes, gridelin†, amethyst, purpure [Heral.], heliotrope
+  lividness
+  blue, garter-blue, watchet†
+  ultramarine, smalt, cobalt, cyanogen [Chem], Prussian blue, syenite blue†, bice, indigo, zaffer†
+  lapis lazuli, sapphire, turquoise, indicolite†
+  blueness, bluishness, bloom
+  orange, red and yellow, gold, or, flame color, ocher, Mars'orange†, cadmium
+  cardinal bird, cardinal flower, cardinal grosbeak, cardinal lobelia (a flowering plant)
+  the dimming of light
+  yellow, blonde, amber, coral, scarlet, crimson
+  complementary, aqua, beige, teal, drab, whiteness, carmine, vermilion, sanguine, cyan
+  burgundy
+  chromatism†, chromatography, chromatology†, albification†, lactescence†, verditer†, verdine, orpiment, aureolin†, xanthin†, zaofulvin†
+
+V:
+  colour, tint, tinge, dye, stain, paint &c H1034, wash, shade, tone, hue, pigment, saturate, bleach, fade
+  tinct, ingrain, grain, illuminate, emblazon, bedizen, imbue
+  lose color, fly, go, become colorless, turn pale
+  deprive of color, decolorize, tarnish, achromatize, blanch, wash out, tone down, smutch†
+  stipple, hatch
+  render brown, tan, embrown†, bronze
+  empurple†
+  gild, warm
+  dim
+  atramentous†
+
+Adj:
+  coloured, chromatic, polychromatic, multicoloured, colourful, vivid, bright, rich, deep, pale, pastel, muted, faded, achromatic, bicolor, versicolor†
+  intense, fresh, unfaded†, gorgeous, gay
+  colored, colorific, tingent, tinctorial†, prismatic, full-colored, high-colored, deep-colored, doubly-dyed, chromatogenous†, tingible†
+  uncolored, colorless, etiolate, etiolated, hueless†, pallid, palefaced†, tallow-faced, faint, dull, cold, muddy, leaden, dun, wan, sallow, dead, dingy, ashy, ashen, ghastly, cadaverous, glassy, lackluster, discolored, obnubilated†, favillous†, cinereous, cineritious†
+  light-colored, fair, blond, white
+  bay, dapple, auburn, castaneous†, chestnut, nut-brown, cinnamon, russet, tawny, fuscous, chocolate, maroon, foxy, brunette, whitey brown†, fawn-colored, snuff-colored, liver-colored, brown as a berry, brown as mahogany, brown as the oak leaves, khaki, erubescent†, fulvous, fulvid†, luteous†, xanthic†, xanthous†, auricomous†
+  sun-burnt, tanned
+  Primitive Colors
+  violet, ultraviolet, plum-colored, lavender, lilac, puce, mauve, livid
+  azure, cerulean, sky-blue, sky-colored, sky-dyed, cerulescent†, powder blue, bluish, atmospheric, retiring
+  ochreous, orange-colored, gold-colored, flame-colored, copper-colored, brass-colored, apricot-colored, hot, glowing, xanthocarpous†, xanthochroid†, xanthopous†
+  tinted
+  reddish, bleached
+  virent†, virescent†
+
+Adv:
+  in colour, colourfully, in technicolour
+
+Inst:
+  spectral colour, spectral color, chromatic colour, chromatic color, complementary color, old gold, blue green, sea green, deep red, dark red, dark blue, light brown, deep brown, royal blue, iron blue, steel blue, yellow green, orange yellow, orange red, navy blue, bottle green, coal black, steel grey, silver grey, iron-grey, steel gray, silver gray, iron-gray, pitch black, oxford grey, oxford gray, royal purple, jet black, cherry red, ash grey, ash gray, lemon yellow, olive-green, olive green, olive brown, pale yellow, salmon pink, chrome red, chrome green, sage green, jade green, charcoal grey, charcoal gray, pea green, caramel brown, peacock blue, canary yellow, reddish purple, reddish orange, reddish brown, reddish blue, cobalt blue, yellowish pink
+
+F:
+  German: das Trübe, Farbenlehre
+  Latin: color
+  Greek: chrōma
+  Sanskrit: varṇa [colour, class], rāga [colour, passion]
+  Chinese: se [colour, form]
+
+Phr:
+  colours are the deeds and sufferings of light [Goethe]
+  all theory is grey [Goethe]
+  to show one's true colours
+  with flying colours
+  green with envy
+  the green grass of Ireland
+  the wearing of the green
+
+# ---- Hegel ----
+Def: Colour is the manifestation in which the bright element and the dark element, each separately existent, are at once united through transparency in a concrete, individualized unity: brittleness begins darkening, which becomes compact metallic solidity. With Goethe, Hegel rejects Newton's theory that white light is composed of five or seven colours as a barbarism applying composition to light.
+Texts:
+  The Philosophy of Nature
+    §317
+    §320
+    §361
+  The Science of Logic
+    Werke 6, S. 343
+  Aesthetics
+    Werke 15, S. 33
+  Aphorisms from the Wastebook
+    Werke 2, S. 541
+Citations:
+  Thus the dark element and the bright element, each separately existent, are at the same time posited through the intermediation of transparency in a concrete and individualized unity—the manifestation of colour.
+    — Encyclopedia §320 (tr. Miller)
+    DE: So gibt dann ein auch für sich existierendes Finsteres und für sich vorhandenes Helles, vermittels der Durchsichtigkeit zugleich in konkrete und individualisierte Einheit gesetzt, die Erscheinung der Farbe.
+    — Enzyklopädie II: Die Naturphilosophie, §320, Werke 9, S. 242
+  One cannot express oneself too strongly, first, regarding the conceptual barbarism which applies the category of composition, the worst form of reflection, even to light
+    — Encyclopedia §320, Remark (tr. Miller)
+    DE: … denn genau weiß dies die Theorie selbst nicht. - Über die Barbarei fürs erste der Vorstellung, daß auch beim Lichte nach der schlechtesten Reflexionsform, der Zusammensetzung …
+    — Enzyklopädie II: Die Naturphilosophie, §320 Anmerkung, Werke 9, S. 246
+  If color is conceived as the concrete unity of light and darkness, then this genus has within it the determinateness that constitutes the principle of its particularization into species.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Wenn die Farbe als die konkrete Einheit von Hell und Dunkel begriffen worden, so hat diese Gattung die Bestimmtheit an ihr, welche das Prinzip ihrer Besonderung in Arten ausmacht.
+    — Wissenschaft der Logik II, Werke 6, S. 343
+  We must start our consideration of colour at the point where transparency is conditioned by an obscuring medium (and we must assert the prism as such to be also such a medium), at the point, therefore, where there occurs a relation of light to darkness.
+    — Encyclopedia §320, Addition (tr. Miller)
+    DE: Die Betrachtung der Farben ist da anzufangen und aufzunehmen, wo die Durchsichtigkeit durch trübende Mittel, wie auch das Prisma als solches behauptet werden muß, bedingt ist, also eine Beziehung des Lichts aufs Dunkle eintritt.
+    — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 250
+  Before light can determine itself to colour, an external determination or condition must always be present, like the infinite resistance-principle in Fichte's idealism, a condition moreover which is specific.
+    — Encyclopedia §320, Addition (tr. Miller)
+    DE: Daß das Licht sich zur Farbe determiniert, dazu ist immer eine äußere Bestimmung oder Bedingung vorhanden, wie der unendliche Anstoß im Fichteschen Idealismus, und zwar eine spezifische.
+    — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 249
+  Colour is the suspense of this indifference and identity to which form has brought itself; the obscuration of the form is, therefore, the positing of a single form-determination, as a suspension of the totality of differences.
+    — Encyclopedia §320, Addition (tr. Miller)
+    DE: Die Farbe ist das Aufheben dieser Gleichgültigkeit und Identität, zu der sich die Form gebracht hat; das Verdunkeln der Form ist hiermit Setzen einer einzelnen Formbestimmung, als Aufheben der Totalität der Unterschiede.
+    — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 265
+  When one colour is seen, the eye demands the other: yellow demands violet, orange blue, purple green, and vice versa.
+    — Encyclopedia §320, Addition (tr. Miller)
+    DE: Sieht man eine Farbe, so wird die andere vom Auge gefordert: Gelb fordert das Violett, Orange das Blau, Purpur das Grün, und umgekehrt.
+    — Enzyklopädie II: Die Naturphilosophie, §320 Zusatz, Werke 9, S. 261
+  Colour, which in contrast to light is something relatively dark, entails something different from light, a murkiness with which the principle of light is united, and it is therefore a bad and false idea to suppose that light is compounded out of different colours, i.e. out of different darkenings.
+    — Aesthetics (tr. Knox)
+    DE: Das Licht als solches bleibt farblos, die reine Unbestimmtheit der Identität mit sich; zur Farbe, die gegen das Licht schon etwas relativ Dunkles ist, gehört das vom Licht Unterschiedene, eine Trübung, mit der sich das Prinzip des Lichts in eins setzt, und es ist deshalb eine schlechte und falsche Vorstellung, sich das Licht als aus den verschiedenen Farben, d. h. aus verschiedenen Verdunklungen zusammengesetzt zu denken.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 33
+  The shadow which candlelight projects, when illuminated by the early morning light, becomes blue; the shadow which daylight casts (which is weaker, and in order for it to become visible one must move away from the light), when lit up by candlelight, becomes red. The shadow cast by candlelight, when held quite near to the light, shimmers almost green.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Der Schatten, den das Kerzenlicht projiziert, von dem Tageslicht des Morgens erleuchtet, wird blau; der Schatten, den Tageslicht wirft (der schwächer ist, und um welchen aufkommen zu lassen man sich vom Licht entfernen muß), vom Kerzenlicht erhellt, wird rot. - Der Schatten, vom Kerzenlicht geworfen, ganz nahe an das Licht gehalten, schimmert gegen das Grünliche hin.
+    — Jenaer Schriften, Werke 2, S. 541
+
+# ---- Secondary ----
+Secondary:
+  Hegel is unjust to the conceptual achievements that we owe to the mathematical schematization of Nature. His antipathy to Newton's metaphysics certainly led him to adopt mistaken views in optics and color theory himself. But we can hardly deny that his metaphysical objections were sound, and that his insistence on the dynamic concept of force as a “unity of opposites” was right.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 478

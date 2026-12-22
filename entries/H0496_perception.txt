@@ -1,0 +1,110 @@
+# 496 Perception (the Thing and Deception)
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such
+G: Wahrnehmung
+Gloss: Awareness that takes its object as a thing with many properties, and struggles to hold its unity and its many features together, at the risk of error.
+HGloss: Consciousness that takes the object as a thing with many properties, and, failing to hold them together, deceives itself.
+
+N:
+  perception; the thing and deception; perceiving, apprehension, discernment, observation, noticing, the thing with many properties, the one and the also; illusion, deception, error, misperception, misapprehension
+  impression
+  fallacy, misconception, misunderstanding, misstanding†, mumpsimus†
+  misinterpretation, misconstruction, misacceptation†, eisegesis†
+  attention, heed
+  taking-as-true, the thing with properties
+  mistaking
+  affordance [Gibson]
+
+V:
+  perceive, apprehend, discern, notice, observe, take as true, take for; mistake, misperceive, be deceived &c H0712
+  make out, recognize
+  err, be mistaken, deceive oneself, misapprehend, misconceive, misthink†, misconjecture†
+  descry, distinguish
+  remark, take notice
+  misunderstand
+
+Adj:
+  perceptual, perceptive, perceptible, observant, discerning; deceptive, illusory, mistaken
+  delusive, delusory
+  illusive, specious
+  perceived
+
+Adv:
+  perceptibly, to all appearances, apparently
+  perceptually, in perception
+
+F:
+  German: das Ding und die Täuschung, affordanz, Empfindung, Apperzeption
+  Latin: perceptio, comprehensio, aperceptio
+  Sanskrit: savikalpa [conceptual perception]
+  Korean: jigak [perception]
+  French: disponibilité [of a resource], exploitabilité [of a situation], aperception
+  Greek: katalēpsis
+
+Phr:
+  salt is white, and also tart, and also cubical [Hegel]
+  things are not always what they seem
+  to see things as they are
+  an optical illusion
+  errare est humanum [Lat.]
+  mentis gratissimus error [Lat.] [Horace]
+  on the dubious waves of error tost [Cowper]
+  you lie — under a mistake [Shelley]
+
+# ---- Hegel ----
+Def: Perception (Wahrnehmung, a taking-to-be-true) takes what exists for it as a universal, and its object is the thing with many properties. The thing is at once an Also, a passive medium in which indifferent properties permeate one another, and a One that excludes. Taking the object to be true and self-equal, consciousness knows that it can be deceived and puts every contradiction down to its own apprehending, taking the unity now on itself and now on the thing. Its sophistry of the Also and the Insofar cannot keep the moments apart: the thing is for itself only in being for another, in one and the same respect. Perception thus reaches the unconditioned universal, the object of the understanding, and healthy common sense, which takes itself to be the richest consciousness, proves to be only the play of these empty abstractions.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶111–131
+    ¶116
+  The Encyclopaedia Logic
+    §38
+  The Philosophical Propaedeutic
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 209
+Citations:
+  On the other hand, perception takes what, to perception, is the existent as universal.
+    — The Phenomenology of Spirit ¶111 (tr. Pinkard)
+    DE: Die Wahrnehmung nimmt hingegen das, was ihr das Seiende ist, als Allgemeines.
+    — Phänomenologie des Geistes, Werke 3, S. 93
+  This simple medium is not only an Also, an indifferent unity; it is also a One, an excluding unity.
+    — The Phenomenology of Spirit ¶114 (tr. Pinkard)
+    DE: … fällt also außer diesem einfachen Medium; und dieses ist daher nicht nur ein Auch, gleichgültige Einheit, sondern auch Eins …
+    — Phänomenologie des Geistes, Werke 3, S. 95
+  It has learned from experience about perceiving, namely, that its result and its truth are its dissolution, or that perceiving is the reflective turn into itself from out of the true.
+    — The Phenomenology of Spirit ¶118 (tr. Pinkard)
+    DE: Es hat nämlich die Erfahrung über das Wahrnehmen gemacht, daß das Resultat und das Wahre desselben seine Auflösung oder die Reflexion in sich selbst aus dem Wahren ist.
+    — Phänomenologie des Geistes, Werke 3, S. 98
+  But on the other side, this or that single perception is distinct from experience, and Empiricism elevates the content that belongs to perception, feeling, and intuition into the form of universal notions, principles, and laws, etc. This only happens, however, in the sense that these universal determinations (for instance, "force") are not supposed to have any more significance and validity on their own account than that which is taken from perception, and no justification save the connection that can be demonstrated in experience.
+    — Encyclopedia §38 (tr. Geraets, Suchting and Harris)
+    DE: Andernteils ist die einzelne Wahrnehmung von der Erfahrung unterschieden, und der Empirismus erhebt den der Wahrnehmung, dem Gefühl und der Anschauung angehörigen Inhalt in die Form allgemeiner Vorstellungen, Sätze und Gesetze usf. Dies geschieht jedoch nur in dem Sinne, daß diese allgemeinen Bestimmungen (z. B. Kraft) keine weitere Bedeutung und Gültigkeit für sich haben sollen als die aus der Wahrnehmung genommene, und kein als in der Erscheinung nachzuweisender Zusammenhang Berechtigung haben soll.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38, Werke 8, S. 107–108
+  Perception has for its object only a single something which is determined in one way this moment and in another way the next moment.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Die Wahrnehmung enthält zunächst nur einen einzigen Gegenstand, der jetzt zufällig so, ein anderes Mal anders beschaffen sein kann.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 209
+  Perception as such is always something singular that passes away, but cognition does not stop at this stage.
+    — Encyclopedia §38, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Wahrnehmung als solche ist immer ein Einzelnes und Vorübergehendes; dabei bleibt jedoch das Erkennen nicht stehen …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §38 Zusatz, Werke 8, S. 109
+  Now, this is the way that the thing of perception is constituted, and consciousness is determined as perceiving consciousness insofar as this thing is its object.
+    — The Phenomenology of Spirit ¶116 (tr. Pinkard)
+    DE: So ist nun das Ding der Wahrnehmung beschaffen; und das Bewußtsein ist als Wahrnehmendes bestimmt, insofern dies Ding sein Gegenstand ist; es hat ihn nur zu nehmen und sich als reines Auffassen zu verhalten; was sich ihm dadurch ergibt, ist das Wahre.
+    — Phänomenologie des Geistes, Werke 3, S. 96
+
+# ---- Secondary ----
+Secondary:
+  Sie ist im Ganzen »allgemeine Unmittelbarkeit«. Aber gerade so etwas wie »allgemeine Unmittelbarkeit«, Unmittelbarkeit des Allgemeinen, ist in sich schon vom Widerspruch angefressen, sofern ja das Allgemeine, wie wir sahen, wesenhaft nur in und als Negation des Einzelnen ist, mithin als Vermittelung.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 119
+    Tr: As a whole it is "universal immediacy". But precisely something like "universal immediacy", immediacy of the universal, is already eaten into by contradiction, since the universal, as we saw, is essentially only in and as negation of the singular, hence as mediation.
+  Une fois encore la pensée qui se dit concrète est au fond une pensée abstraite qui ne domine pas ses déterminations et les saisit dans leur isolement, une pensée non dialectique qui par conséquent est la proie d’une dialectique qui la dépasse.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 102
+    Tr: Once again the thinking that calls itself concrete is at bottom an abstract thinking that does not master its determinations and grasps them in isolation, a non-dialectical thinking that is therefore the prey of a dialectic that goes beyond it.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Wahrnehmung ist gerade dadurch, was sie ist, daß sie aus diesem Widerspruch lebt, ohne mit ihm Ernst zu machen, ohne ihn als solchen zu wissen und aufzuheben.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 127
+    Tr: Perception is what it is precisely by living from this contradiction without taking it seriously, without knowing it as such and sublating it.
+  Sie gibt sich als das reichste und das konkrete Denken aus und ist im Grunde das ärmste. Sie ist nur der Schein des Verstandes, d. h. sie ist der Verstand, der sich selbst als den »gesunden Menschenverstand« ständig anzupreisen pflegt.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 137f.
+    Tr: It passes itself off as the richest and the concrete thinking, and is at bottom the poorest. It is only the semblance of the understanding, that is, it is the understanding that habitually keeps recommending itself as "sound common sense".

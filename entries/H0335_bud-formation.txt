@@ -1,0 +1,43 @@
+# 335 Bud Formation
+# Nature › 3. Organics › II. Plant Nature › α. The Plant's Process of Formation
+G: Knospenbildung
+Gloss: The forming of a bud, which is a new plant in germ.
+HGloss: The plant putting forth a new individual, the bud, the plant's self-multiplication.
+
+N:
+  bud formation; bud, gemmation, budding, shoot, sprout, sprig, burgeon†, bourgeon†, germ &c H0149, eye, node, scion, offshoot, sucker, runner, stolon; bulbil
+  germination
+  embryo, gemmule†
+  acrospire†, plumule, off-shoot
+
+V:
+  bud, burgeon, sprout, shoot, germinate, gemmate
+
+Adj:
+  budding, gemmate, gemmiferous, burgeoning, sprouting, nascent
+
+Adv:
+  in bud, in the bud
+
+F:
+  Latin: gemma
+
+Phr:
+  nip it in the bud
+  the bud disappears in the bursting-forth of the blossom [Hegel]
+  nip in the bud
+
+# ---- Hegel ----
+Def: With growth is bound up the individuality's return into itself, the production of the bud: a fresh plant upon the old one, or the old plant's simple return into the tendency to become a new one. Here the process closes, the plant preserving itself by reproducing itself, which is at once the production of another plant.
+Texts:
+  The Philosophy of Nature
+    §346
+Citations:
+  With this production is also bound up the taking back of the individuality into itself; and this is the production of the bud.
+    — Encyclopedia §346a, Addition (tr. Miller)
+    DE: Mit diesem Produzieren ist zugleich die Resumtion der Individualität in sich verbunden, und das ist die Erzeugung der Knospe.
+    — Enzyklopädie II: Die Naturphilosophie, §346 Zusatz 2, Werke 9, S. 411
+  With this, the process of the plant is closed; the plant preserves itself by the reproduction of itself, which is at the same time the production of another plant.
+    — Encyclopedia §346a, Addition (tr. Miller)
+    DE: Die Blüte ist so eine einjährige Pflanze. Damit ist der Prozeß der Pflanze geschlossen; sie erhält sich durch die Reproduktion ihrer selbst, welche sogleich Produktion einer anderen ist.
+    — Enzyklopädie II: Die Naturphilosophie, §346 Zusatz 2, Werke 9, S. 411

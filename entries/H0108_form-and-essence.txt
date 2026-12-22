@@ -1,0 +1,63 @@
+# 108 Form and Essence
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › γ. Ground › a. Absolute Ground
+G: Form und Wesen
+Gloss: The relation between what a thing fundamentally is and the definite shape it takes.
+HGloss: Essence as the substrate of form, and form as the movement of essence's own determinations.
+
+N:
+  form and essence; form, shape &c H0279, figure, configuration, structure &c H0270, frame, pattern, mould, cast, contour, outline, design; essence &c H0090, inner nature, substance, stuff; form of essence, essential form, substantial form; formal and material, formal cause
+  conformation, formation
+  matter, material, substratum
+  constitution, habitude, fabric &c H0270, stamp, mold
+  organism
+  guise
+  the form-determination, the substrate of form, what a thing is
+
+V:
+  form, shape, mould, fashion, inform, configure, structure, determine
+
+Adj:
+  formal, structural, configurational, morphological, eidetic; essential, substantial
+  formed
+
+Adv:
+  formally, in form, in shape, essentially, in substance
+
+F:
+  German: Form, Gestalt
+  Latin: forma, forma substantialis, causa formalis
+  Greek: morphē, eidos
+  Arabic: ṣūra [form] and dhāt
+  Sanskrit: rūpa [form] and svabhāva
+  Chinese: xing [form, shape] and zhi [substance]
+
+Phr:
+  form follows function
+  forma dat esse rei [Lat.]
+  in form and in fact
+
+# ---- Hegel ----
+Def: Form and essence is the first distinction within ground. The determinations that return into ground have their subsistence in it as sublated reflection, and because this subsistence is posited and determinate, they are distinguished from the simple identity of essence and make up form over against it. Essence has a form and determinations of this form. The distinction is not one between two separate things, since form is the reflection by which essence is mediated with itself.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Ground › Absolute ground › Form and essence
+  Lectures on the History of Philosophy
+    Werke 20, S. 448
+  The Phenomenology of Spirit
+    ¶19
+Citations:
+  Since this subsistence of the determinations is itself posited or has determinateness, the determinations are consequently distinguished from their simple identity, and they constitute the form as against essence.
+    — The Science of Logic, Absolute ground › Form and essence (tr. di Giovanni)
+    DE: Weil dies ihr Bestehen selbst ein Gesetztes ist oder Bestimmtheit hat, so sind sie somit von ihrer einfachen Identität unterschieden und machen die Form aus gegen das Wesen.
+    — Wissenschaft der Logik II, Werke 6, S. 85
+  Essence has a form and determinations of this form.
+    — The Science of Logic, Absolute ground › Form and essence (tr. di Giovanni)
+    DE: Das Wesen hat eine Form und Bestimmungen derselben.
+    — Wissenschaft der Logik II, Werke 6, S. 85
+  Die Form, die in das Wesen eingebildet wird, stellt sich im Gegensatze gegen das Wesen, das in die Form, und welches nur als Grund erscheint, als absolute Tätigkeit und positive Ursache von Realität dar. - Die Ein-Bildung der absoluten Form in das Wesen ist, was wir als Gott denken, und von dieser Ein-Bildung sind die Abbilder in der ideellen Welt, welche daher in ihrem Ansich die andere Einheit ist.«
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 448
+    Tr: The form that is built into essence presents itself, in opposition to the essence that is built into form and appears only as ground, as absolute activity and positive cause of reality. The in-forming of the absolute form into essence is what we think as God, and of this in-forming the images are in the ideal world, which is therefore, in its in-itself, the other unity.
+  Precisely because the form is as essential to the essence as the essence is to itself, the essence must not be grasped and expressed as mere essence, which is to say, as immediate substance or as the pure self-intuition of the divine.
+    — The Phenomenology of Spirit ¶19 (tr. Pinkard)
+    DE: Gerade weil die Form dem Wesen so wesentlich ist als es sich selbst, ist es nicht bloß als Wesen, d. h. als unmittelbare Substanz oder als reine Selbstanschauung des Göttlichen zu fassen und auszudrücken, sondern ebensosehr als Form und im ganzen Reichtum der entwickelten Form; dadurch wird es erst als Wirkliches gefaßt und ausgedrückt.
+    — Phänomenologie des Geistes, Werke 3, S. 24

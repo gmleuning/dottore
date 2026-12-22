@@ -1,0 +1,95 @@
+# 92 Shine
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself
+G: Schein
+Gloss: Mere seeming; what appears but has no standing of its own apart from the nature that shows through it; semblance.
+HGloss: Being reduced to a semblance, which has no being of its own apart from essence and is essence's own shining.
+
+N:
+  shine, illusory being, semblance, seeming, show, appearance &c H0119, look, aspect, guise, mien, façade, front, veneer, gloss, surface, outside, exterior, shell, husk; illusion, delusion, chimera, phantasm, phantom, image, shadow, reflection, shade, ghost, spectre, mirage, will-o'-the-wisp; nonentity, nullity &c H0006; tinsel, gilding, paste, sham, pretence, pretext, window dressing, Potemkin village, mythogenesis†
+  air
+  false light, virtual image, phasma†
+  luster, sheen, brightness
+
+V:
+  seem, appear, look, show &c H0664, look like, have the air of, pass for, masquerade as; glitter, glisten, shimmer, gleam; delude, beguile, deceive, dazzle, mislead
+  glimmer
+  present the appearance of, wear the appearance of
+  give a false impression
+
+Adj:
+  seeming, apparent, ostensible, outward, superficial, surface, skin-deep, specious, illusory, illusive, delusive, chimerical, phantasmal, spectral &c H1203, shadowy, unreal, insubstantial, hollow, empty, sham, spurious &c H0712, factitious, meretricious; nugatory, nonessential
+  visionary &c H0658, immaterial &c H0234, dreamy, ethereal, airy, cloud built, cloud formed, gossamery
+  make-believe, counterfeit, pseudo, so-called, pretended, feigned
+  deceptive, plausible
+
+Adv:
+  seemingly, apparently, ostensibly, outwardly, superficially, on the surface, to all appearances, at first blush, in appearance
+  to all seeming, to all appearance, as it seems, on the face of it, at the first blush, at first sight, in the eyes of, to the eye, meseems†
+
+F:
+  Latin: simulacrum, prima facie
+  Greek: eidōlon, dokein, doxa [opinion, seeming], phainomenon
+  Italian: fata morgana
+  Arabic: sarāb [mirage], wahm [illusion]
+  Sanskrit: māyā [illusion], līlā [play], avidyā
+  Japanese: ukiyo [floating world]
+  Korean: gasang [shine, semblance]
+
+Phr:
+  all that glisters is not gold [Merchant of Venice]
+  appearances are deceptive
+  fronti nulla fides [Lat.] [Juvenal]
+  the world is maya
+  life is a dream, la vida es sueño [Sp.] [Calderón]
+  all that glitters is not gold
+  appearances can be deceiving
+
+# ---- Hegel ----
+Def: Shine is what remains of being as it confronts essence, from which it issues. This immediate being is first the unessential; second, it is more than that, being void of essence, shine; and third, shine is nothing external or other than essence but essence's own shining within itself, which is reflection. So the apparent independence of what is immediate against essence dissolves into a movement of essence itself. The German Schein means both the shining of a light and illusory semblance, and Hegel uses both senses at once.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Shine
+  The Encyclopaedia Logic
+    §131
+  The Philosophy of Right
+    §82
+  The Phenomenology of Spirit
+    ¶401
+  The Philosophy of Mind
+    §379
+Citations:
+  As it issues from being, essence seems to stand over against it; this immediate being is, first, the unessential. But, second, it is more than just the unessential; it is being void of essence; it is shine.
+    — The Science of Logic, Shine (tr. di Giovanni)
+    DE: Das Wesen aus dem Sein herkommend scheint demselben gegenüberzustehen; dies unmittelbare Sein ist zunächst das Unwesentliche. Allein es ist zweitens mehr als nur unwesentliches, es ist wesenloses Sein, es ist Schein.
+    — Wissenschaft der Logik II, Werke 6, S. 17
+  Third, this shine is not something external, something other than essence, but is essence’s own shining. This shining of essence within it is reflection.
+    — The Science of Logic, Shine (tr. di Giovanni)
+    DE: Drittens: dieser Schein ist nicht ein Äußerliches, dem Wesen Anderes, sondern er ist sein eigener Schein. Das Scheinen des Wesens in ihm selbst ist die Reflexion.
+    — Wissenschaft der Logik II, Werke 6, S. 17
+  Shining is the determination, in virtue of which essence is not being, but essence, and the developed shining is [shining-forth or] appearance.
+    — Encyclopedia §131 (tr. Geraets, Suchting and Harris)
+    DE: Das Scheinen ist die Bestimmung, wodurch das Wesen nicht Sein, sondern Wesen ist, und das entwickelte Scheinen ist die Erscheinung.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §131, Werke 8, S. 261
+  Semblance is therefore the untruth which disappears because it seeks to exist for itself, and in this disappearance, essence has shown itself as essence, that is, as the power over semblance.
+    — The Philosophy of Right §82, Addition (tr. Nisbet)
+    DE: Der Schein ist daher das Unwahre, welches verschwindet, indem es für sich sein will, und an diesem Verschwinden hat das Wesen sich als Wesen, das heißt als Macht des Scheins gezeigt.
+    — Grundlinien der Philosophie des Rechts, §82 Zusatz, Werke 7, S. 173
+  Shine is, therefore, essence itself, but essence in a determinateness, in such a way, however, that the determinateness is only a moment, and the essence is the shining of itself within itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Schein ist also das Wesen selbst, aber das Wesen in einer Bestimmtheit, aber so, daß sie nur sein Moment ist, und das Wesen ist das Scheinen seiner in sich selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 23
+  Shine is the negative which has a being, but in another, in its negation; it is a non-self-subsisting-being which is sublated within and null.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Schein ist das Negative, das ein Sein hat, aber in einem Anderen, in seiner Negation; er ist die Unselbständigkeit, die an ihr selbst aufgehoben und nichtig ist.
+    — Wissenschaft der Logik II, Werke 6, S. 22–23
+  Der Schein ist dasselbe, was die Reflexion ist; aber er ist die Reflexion als unmittelbare; für den in sich gegangenen, hiermit seiner Unmittelbarkeit entfremdeten Schein haben wir das Wort der fremden Sprache, die Reflexion.
+    — Wissenschaft der Logik II, Werke 6, S. 24
+    Tr: Shine is the same as reflection; but it is reflection as immediate; for shine that has gone into itself, and is thereby alienated from its immediacy, we have the foreign word, reflection.
+
+# ---- Secondary ----
+Secondary:
+  Il faut donc prendre l'apparence en elle-même, et non pas comme l'apparence d'un être caché
+    — Jean Hyppolite, Logique et existence (1953), p. 113
+    Tr: Shine must therefore be taken in itself, and not as the shine of a hidden being
+  For Hegel, Schein is not “mere appearance” in the sense of error and illusion.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 164

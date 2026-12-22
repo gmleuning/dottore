@@ -1,0 +1,106 @@
+# 497 Experiences
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such › b. Perception (the Thing and Deception)
+G: Erfahrungen
+Gloss: The particular observations of perception.
+HGloss: The particular observations of perception, its many findings.
+
+N:
+  experiences; observations, perceptions, impressions, findings, data, empirical evidence, cases, instances
+  empirical findings, particular cases
+  empiria
+
+V:
+  experience, observe, find, undergo, encounter
+  meet with, pass through, go through
+  perceive, note
+
+Adj:
+  experiential, empirical, observational
+  observed, perceived, particular
+  discovered
+
+Adv:
+  empirically, by experience
+  in particular cases
+
+F:
+  Sanskrit: anubhava [experience]
+  Chinese: mozhe shitou guohe [crossing the river by feeling for the stones]
+  German: Erlebnis [lived experience] [Dilthey]
+  French: vivre, faire l’experience, faire l’épreuve, le vécu
+  Greek: biōnai, zōē, bios
+  Spanish: vivir, experimentar, vivencia
+
+Phr:
+  experience is the teacher of all things, experientia docet [Lat.]
+  in my experience
+  to learn the hard way
+
+# ---- Hegel ----
+Def: Experiences are what the single sensory observations from which perception starts become when they are considered in their connection, reflected upon, and turned into something necessary and universal according to definite categories. Perception does not stop at seeing and hearing but relates what is sensed to a universal that is not immediately observable. Yet its demonstrations rest on presuppositions that themselves need demonstrating, so that experience runs on to infinity; philosophy must rise to proof of the necessity of things.
+Texts:
+  The Philosophy of Mind
+    §420
+  The Phenomenology of Spirit
+    ¶240
+  Aesthetics
+    Werke 13, S. 41
+Citations:
+  The sensory certainties of individual apperceptions or observations form the starting-point; these are supposed to be elevated to truth, by being considered in their relation, reflected upon, generally by becoming, in accordance with determinate categories, at the same time something necessary and universal, experiences.
+    — Encyclopedia §420, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Es wird von sinnlichen Gewißheiten einzelner Apperzeptionen oder Beobachtungen ausgegangen, die dadurch zur Wahrheit erhoben werden sollen, daß sie in ihrer Beziehung betrachtet, über sie reflektiert [wird], überhaupt daß sie nach bestimmten Kategorien zugleich zu etwas Notwendigem und Allgemeinem, zu Erfahrungen werden.
+    — Enzyklopädie III: Die Philosophie des Geistes, §420 Anmerkung, Werke 10, S. 209
+  Everything must be experienced. But if we are supposed to be talking about philosophy, then we must rise above the demonstration that remains tied to presuppositions, above empiricism's demonstration, to the proof of the absolute necessity of things.
+    — Encyclopedia §420, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Alles muß erfahren werden. Wenn aber von Philosophie die Rede sein soll, so muß man sich von jenem an Voraussetzungen gebunden bleibenden Erweisen des Empirismus zum Beweisen der absoluten Notwendigkeit der Dinge erheben.
+    — Enzyklopädie III: Die Philosophie des Geistes, §420 Zusatz, Werke 10, S. 209
+  Formerly, it just happened to consciousness that it perceived and experienced quite a bit in the thing; however, here it itself makes the observations and engages the experience.
+    — The Phenomenology of Spirit ¶240 (tr. Pinkard)
+    DE: Früher ist es ihm nur geschehen, manches an dem Dinge wahrzunehmen und zu erfahren; hier stellt es die Beobachtungen und die Erfahrung selbst an.
+    — Phänomenologie des Geistes, Werke 3, S. 185
+  In these sciences which have to do with what is present to sensation, the objects are taken from experience of the external world, and instead of proving them, it is thought sufficient to point to them.
+    — Aesthetics (tr. Knox)
+    DE: In diesen Wissenschaften, die es mit sinnlich Vorhandenem zu tun haben, werden die Gegenstände aus der äußeren Erfahrung genommen, und statt sie zu beweisen) wird es für hinreichend gehalten, sie zu weisen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 41
+
+# ---- Secondary ----
+Secondary:
+  Was nennt Hegel mit dem Wort Erfahrung? Er nennt das Sein des Seienden. […] Erfahrung ist jetzt nicht mehr der Name für eine Art des Erkennens. Erfahrung ist jetzt das Wort des Seins, insofern dieses vom Seienden her als einem solchen vernommen ist.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 180
+    Tr: What does Hegel name with the word experience? He names the being of beings. […] Experience is now no longer the name for a kind of knowing. Experience is now the word of being, insofar as being is apprehended from beings as such.
+  L’expérience que fait ici la conscience n’est pas seulement l’expérience théorétique, le savoir de l’objet, mais toute l’expérience.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 15
+    Tr: The experience that consciousness undergoes here is not only theoretical experience, the knowledge of the object, but all experience.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Erfahrung des Bewußtseins heißt nicht zuerst, daß die Erfahrungen über das Bewußtsein und an ihm gemacht werden, sondern daß das Bewußtsein selbst es ist, das die Erfahrungen macht.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 30
+    Tr: Experience of consciousness does not first mean that experiences are had about consciousness and on it, but that consciousness itself is what has the experiences.
+  Die Erfahrung ist der transzendentale Schmerz des Bewußtseins. […] Die Erfahrung ist die transzendentale Arbeit des Bewußtseins.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 103
+    Tr: Experience is the transcendental pain of consciousness. […] Experience is the transcendental labour of consciousness.
+  Die Erfahrung ist nicht ontisch, sondern ontologisch, oder Kantisch gesprochen: transzendentale Erfahrung. […] Die Erfahrung des Bewußtseins ist nicht nur und nicht zuerst eine Art von Erkenntnis, sondern ist ein Sein, und zwar das Sein des erscheinenden Absoluten.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 102f.
+    Tr: Experience is not ontic but ontological, or in Kant’s terms: transcendental experience. […] The experience of consciousness is not only, and not first, a kind of cognition; it is a being, namely the being of the appearing absolute.
+  Der Weg ist das Bewußtsein selbst als Entstehung seiner Wahrheit.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 125
+    Tr: The way is consciousness itself as the arising of its truth.
+  Der Schmerz ist vielmehr das innerste Wesen der Erfahrung, in dem alle vorgenannten Momente ihre Einheit und Bestimmtheit haben. […] Jede Erfahrung ist, wesenhaft verstanden, eine Ent-täuschung.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 134
+    Tr: Pain is rather the innermost essence of experience, in which all the moments named above have their unity and determinacy. […] Every experience, understood in its essence, is a dis-illusion.
+  Diesem erfüllten Begriff der Erfahrung gegenüber ist der Erfahrungsbegriff der Empirie und der Empiriker nur der schale und vertrocknete Bodensatz eines vormals lebendigen Trankes.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 135
+    Tr: Against this fulfilled concept of experience, the concept of experience held by empirical science and the empiricists is only the stale and dried-up dregs of a once living draught.
+  Aus dem Blickpunkt der Wissenschaft des erscheinenden Wissens ist der Weg der Darstellung für das natürliche Bewußtsein ohne dessen Wissen der Weg der Verzweiflung. Aber das natürliche Bewußtsein selbst verzweifelt nie.
+    — Martin Heidegger, Holzwege, GA 5 (1977), S. 151
+    Tr: From the standpoint of the science of appearing knowledge, the way of the presentation is, for natural consciousness and without its knowing it, the way of despair. But natural consciousness itself never despairs.
+  »Erfahrung« ist nicht eine Art des Erfahrens – sondern ist die »Organisierung« des Absoluten in seinem bewußtseinshaften Wesen – und ist selbst »absolut« – »der Strahl«.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 358
+    Tr: ‘Experience’ is not a kind of experiencing – but is the ‘organizing’ of the Absolute in its conscious essence – and is itself ‘absolute’ – ‘the ray’.
+  Die ἐμπειρία und Kants »Erfahrung« sind bei allem Unterschied beide physisch (ontisch); Hegels Erfahrung ist metaphysisch – ontologisch – Wesenserfahrung – und zwar auf das ens certum bezogen – das Bewußtsein.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 412
+    Tr: Aristotle’s empeiria and Kant’s ‘experience’ are, for all their difference, both physical (ontic); Hegel’s experience is metaphysical – ontological – experience of essence, and related to the ens certum, consciousness.
+  Doch vielleicht war das Wort und der Begriff schon zu stark in der Richtung der Empirie gedacht und gebraucht (Kant), als daß dieser Titel hätte festgehalten werden können für das Sichdarstellen des Absoluten.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 409
+    Tr: But perhaps the word and the concept had already been thought and used too strongly in the direction of the empirical (Kant) for this title to be kept for the self-presentation of the Absolute.

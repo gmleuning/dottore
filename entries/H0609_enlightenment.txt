@@ -1,0 +1,102 @@
+# 609 Enlightenment
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › ii. Self-Alienated Spirit: Culture
+G: Aufklärung
+Gloss: The campaign of critical reason against faith and superstition.
+HGloss: Pure insight become a movement, the Enlightenment, which attacks faith as superstition and is itself what it attacks.
+
+N:
+  enlightenment, the Age of Reason, the Enlightenment, rationalism, secularism, deism, materialism, utilitarianism, critique of superstition, free thought, sectarism†, noncomformity†
+  infidelity, antichristianity†
+  atheist, skeptic, unbeliever, infidel, freethinker
+  atheism
+  illumination, pure insight, the spreading of insight like a perfume
+  illuminism
+
+V:
+  enlighten, illuminate, demystify, secularize, disenchant, criticize, rationalize, debunk
+  cast light upon, throw light upon
+  dispel, free
+
+Adj:
+  enlightened, rational, rationalist, secular, deist, utilitarian, freethinking, progressive
+  critical, free-thinking
+
+Adv:
+  rationally, in the light of reason
+  enlightenedly, critically
+
+F:
+  Latin: sapere aude
+  French: les Lumières, the Encyclopédie, philosophes
+  Italian: illuminismo
+  Arabic: Nahḍa [Arab renaissance]
+  Korean: gyemong [enlightenment]
+  Hebrew: haskalah [the Jewish Enlightenment]
+
+Phr:
+  sapere aude [Lat.] [dare to know] [Horace, Kant]
+  écrasez l'infâme [Fr.] [Voltaire]
+  enlightenment is man's emergence from his self-incurred immaturity [Kant]
+  a multitude of little Zeitgeists [Hegel, Wastebook]
+
+# ---- Hegel ----
+Def: Enlightenment is the diffusion of pure insight, which, born of substance, knows the pure self of consciousness as absolute and takes it up into the consciousness of all actuality. At first without content, it gives itself one by its negative movement against faith. It strips faith of its content and leaves it an empty longing, and divides itself between pure thought and pure matter, finding its positive truth in utility, out of which absolute freedom arises.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶538–581
+    ¶554
+    ¶562
+    ¶571
+  Aesthetics
+    Werke 14, S. 113–114
+  Lectures on the History of Philosophy
+    Werke 20, S. 289
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 333
+  Aphorisms from the Wastebook
+    Werke 2, S. 567
+Citations:
+  This is so because pure insight is born from the substance, and it both knows the pure self of consciousness as absolute, and it incorporates that self into the pure consciousness of the absolute essence of all actuality.
+    — The Phenomenology of Spirit ¶541 (tr. Pinkard)
+    DE: … denn sie ist aus der Substanz geboren, weiß das reine Selbst des Bewußtseins als absolut und nimmt es mit dem reinen Bewußtsein des absoluten Wesens aller Wirklichkeit auf.
+    — Phänomenologie des Geistes, Werke 3, S. 400
+  However, pure insight is at first without content; instead, it is the pure disappearance of content, but by its negative movement towards what is negative to it, it will realize itself and give itself a content.
+    — The Phenomenology of Spirit ¶541 (tr. Pinkard)
+    DE: … so organisiert sich ihr weiter das Bewußtsein dieses Inhalts in ein Reich des Irrtums, worin die falsche Einsicht einmal als die allgemeine Masse des Bewußtseins unmittelbar, unbefangen und ohne Reflexion in sich selbst ist …
+    — Phänomenologie des Geistes, Werke 3, S. 401
+  Now since the intellect made God into a mere ens rationis, believed no longer in the appearance of his spirit in concrete reality, and so exiled the God of thought from all actual existence, the result was that this sort of religious enlightenment necessarily arrived at ideas and demands incompatible with art.
+    — Aesthetics (tr. Knox)
+    DE: Indem nun der Verstand Gott zu einem bloßen Gedankendinge gemacht, die Erscheinung seines Geistes in konkreter Wirklichkeit nicht mehr geglaubt und so den Gott des Gedankens von allem wirklichen Dasein abgedrängt hat, so ist diese Art religiöser Aufklärung notwendig zu Vorstellungen und Forderungen gekommen, welche mit der Kunst unverträglich sind.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 113–114
+  Eine andere Form der Aufklärung ist dagegen, wenn das absolute Wesen so als ein Jenseits des Selbstbewußtseins gesetzt wird, daß von ihm selbst, von seinem Ansich gar nichts erkannt werde.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 289
+    Tr: Another form of the Enlightenment, by contrast, is when the absolute essence is posited as a beyond of self-consciousness in such a way that nothing at all is known of it itself, of its in-itself.
+  This, the Enlightenment’s own wisdom, necessarily appears to faith at the same time as shallowness itself and as the very confession of shallowness because it consists in knowing nothing of absolute essence, or, what amounts to the same thing, in knowing only this entirely banal truth about it, that it is only the absolute essence.
+    — The Phenomenology of Spirit ¶562 (tr. Pinkard)
+    DE: Diese Einsicht in das absolute Wesen, die nichts in ihm sieht als eben das absolute Wesen, das etre supreme, oder das Leere, - diese Absicht, daß alles in seinem unmittelbaren Dasein an sich oder gut ist, daß endlich die Beziehung des einzelnen bewußten Seins auf das absolute Wesen, die Religion, der Begriff der Nützlichkeit erschöpfend ausdrückt, ist dem Glauben schlechthin abscheulich. Diese eigene Weisheit der Aufklärung erscheint ihm notwendig zugleich als die Plattheit selbst und als das Geständnis der Plattheit; weil sie darin besteht, vom absoluten Wesen nichts oder, was dasselbe ist, von ihm diese ganz ebene Wahrheit zu wissen, daß es eben nur das absolute Wesen ist, dagegen nur von der Endlichkeit, und zwar sie als das Wahre [zu wissen] und dies Wissen von derselben als dem Wahren als das Höchste zu wissen.
+    — Phänomenologie des Geistes, Werke 3, S. 416–417
+  The Enlightenment therefore has an irresistible authority over faith for the reason that faith itself finds within its own consciousness the moments which the Enlightenment itself has validated.
+    — The Phenomenology of Spirit ¶572 (tr. Pinkard)
+    DE: Die Aufklärung hat also über den Glauben darum eine unwiderstehliche Gewalt, daß sich in seinem Bewußtsein selbst die Momente finden, welche sie geltend macht.
+    — Phänomenologie des Geistes, Werke 3, S. 422
+  For the Enlightenment, this ground just as much becomes a contingent knowing of contingent occurrences.
+    — The Phenomenology of Spirit ¶554 (tr. Pinkard)
+    DE: Dieser Grund wird für die Aufklärung ebenso zu einem zufälligen Wissen von zufälligen Begebenheiten.
+    — Phänomenologie des Geistes, Werke 3, S. 410
+  This is the negative and formal mode of acting which, in its concrete shape, has been called the Enlightenment. This thinking first emerges as abstract universality as such, and is directed not merely against the external but also against the concrete in general.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Es ist dies das negative und formelle Tun, das in seiner konkreten Gestalt die Aufklärung genannt worden, daß das Denken sich gegen die Äußerlichkeit wendet und die Freiheit des Geistes behauptet wird, die in der Versöhnung liegt. Dies Denken, insofern es zuerst auftritt, tritt als dies abstrakt Allgemeine auf, ist gegen das Konkrete überhaupt gerichtet …
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 333 (Parallelstelle)
+  One enlightens the age, others exalt it into sonnets, educate it up, reflect on it and look up to it, pray up to it. … Hence, a multitude of little Zeitgeists now run around, which each represents differently: as a little salt man, as a little wooden man, as a smallpoxed little Zeitgeist.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Der eine klärt das Zeitalter auf, der andere empfindet es in Sonetten hinauf, erzieht es auf, reflektiert, schaut es hinauf, betet es hinauf. … so daß nun eine Menge von Zeitalterchen herumlaufen, die alle anders schildern: Salzmännisches, Campesches, Kuhpockenzeitälterchen
+    — Jenaer Schriften, Werke 2, S. 567
+
+# ---- Secondary ----
+Secondary:
+  L’Homme « éclairé » qui commence à agir, c’est le Révolutionnaire de 1789.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 141
+    Tr: The “enlightened” Man who begins to act is the Revolutionary of 1789.
+  Ce qui en effet constitue le fondement de cette philosophie, c’est la négation de tout ce qui dépasse l’essence humaine et la représentation humaine.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 430
+    Tr: What in fact constitutes the foundation of this philosophy is the negation of everything that goes beyond the human essence and human representation.

@@ -1,0 +1,109 @@
+# 418 Sensation
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul
+G: Empfindung
+Gloss: The soul's awareness of what affects it.
+HGloss: The soul's feeling of the determinacy it finds in itself, the dull stirring of spirit in its unconscious individuality.
+
+N:
+  sensation; feeling, sense, sense impression, sense datum, sentiency, perception, awareness, impression, stimulus, sensibility, susceptibility, affect
+  response
+  sensitiveness, physical sensibility, perceptivity, aesthetics, moral sensibility &c H0674
+  impressibility, susceptibleness
+  tactility
+  sensing, sense-impression, affection, sentience
+  detection
+  aesthesis
+
+V:
+  sense, feel, perceive, experience, register, be aware of
+  cause sensation, impress, excite an impression, produce an impression
+  touch
+  find in oneself
+
+Adj:
+  sensory, sensational, sensitive, sentient, perceptible, palpable, aesthetic
+  sensible, sensuous, perceptive, conscious &c H0648
+  sensorial
+  tactual, tactile, tangible, lambent
+
+Adv:
+  sensibly, by feel, by the senses
+  by sensation
+
+F:
+  Latin: sensatio, sensus, sententia, vis, intellectus, significatio
+  Greek: aisthēsis, nous, dianoia, sēma
+  Sanskrit: vedanā [feeling, sensation]
+  French: sens
+  German: Sinn, Bedeutung, Gefühl
+  Italian: senso
+  Spanish: sentido
+
+Phr:
+  nihil est in intellectu quod non prius fuerit in sensu [Lat.]
+  to come to one's senses
+  to feel one's way
+  the touch'd needle trembles to the pole [Pope]
+  ride si sapis [Lat.] [Martial]
+  voluptales commendat rarior usus [Lat.] [Juvenal]
+
+# ---- Hegel ----
+Def: Sensation is the form in which mind stirs dully in its unconscious and unintellectual individuality. The waking soul finds within itself, as its own, the determinacies of the content of its sleeping nature; each is simply found, not produced, and yet is taken up into the soul's universality and made ideal. Everything in sensation is immediate, undeveloped in content and not yet set over against a subject as an object, and so it is limited and transient. Everything that emerges in consciousness and reason first appears in it.
+Texts:
+  The Philosophy of Mind
+    §§399–402
+    §406
+    §448
+  Berlin Writings
+    Werke 11, S. 540
+  The Philosophy of Nature
+    §337
+  Lectures on the History of Philosophy
+    Werke 19, S. 212
+    Werke 19, S. 303
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 110
+Citations:
+  Sensation is the form in which the mind weaves its sombre web in its unconscious and unintellectual individuality, where every determinacy is still immediate, posited in an undeveloped way both in its content and as an objective counterpart to the subject, belonging as it does to the subject's own most particular, natural peculiarity.
+    — Encyclopedia §400 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Empfindung ist die Form des dumpfen Wesens des Geistes in seiner bewußt- und verstandlosen Individualität, in der alle Bestimmtheit noch unmittelbar ist, nach ihrem Inhalte wie nach dem Gegensatze eines Objektiven gegen das Subjekt unentwickelt gesetzt, als seiner besondersten, natürlichen Eigenheit angehörig.
+    — Enzyklopädie III: Die Philosophie des Geistes, §400, Werke 10, S. 97
+  Everything is in sensation, and, if you like, everything that emerges in the conscious mind and in reason has its source and origin in sensation; for source and origin just mean the first, most immediate manner in which something appears.
+    — Encyclopedia §400, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Alles ist in der Empfindung und, wenn man will, alles, was im geistigen Bewußtsein und in der Vernunft hervortritt, hat seine Quelle und Ursprung in derselben; denn Quelle und Ursprung heißt nichts anderes als die erste, unmittelbarste Weise, in der etwas erscheint.
+    — Enzyklopädie III: Die Philosophie des Geistes, §400 Anmerkung, Werke 10, S. 97–98
+  Der Inhalt der Empfindung ist ein Gegebenes, und die Empfindung selbst ist der Widerspruch der Reflexion der Seele in sich selbst und der Äußerlichkeit derselben; - ein Widerspruch, der in der Empfindung noch nicht aufgelöst [ist], sondern seine Auflösung in einer höheren Weise der Seele hat.
+    — Berliner Schriften, Werke 11, S. 540
+    Tr: The content of sensation is something given, and sensation itself is the contradiction of the soul's reflection into itself and its externality: a contradiction not yet resolved in sensation but which has its resolution in a higher mode of the soul.
+  Feeling, the finding of self in self, is the highest achievement and occurs here for the first time; it is to remain one with self indeterminateness, indeterminateness to be freely at home with oneself.
+    — Encyclopedia §337, Addition (tr. Miller)
+    DE: Die Empfindung, das Sich-selbst-in-sich-Finden ist das Höchste, was erst hier vorhanden ist; das ist das Einsbleiben mit sich in der Bestimmtheit, in der Bestimmtheit frei bei sich selbst zu sein.
+    — Enzyklopädie II: Die Naturphilosophie, §337 Zusatz, Werke 9, S. 342
+  Die Empfindung ist eine bestimmte, indem das Empfindende in einer Einheit auch die unterschiedene Empfindung vor sich hat, - trennt und nicht getrennt ist.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 212
+    Tr: Sensation is a determinate one, in that what senses also has the distinct sensation before it in a unity: it separates and is not separated.
+  The content of sensation is either a content stemming from the external world or one belonging to the interior of the soul; a sensation is thus either an external or an internal sensation.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Inhalt der Empfindung ist entweder ein aus der Außenwelt stammender oder ein dem Innern der Seele angehöriger, die Empfindung also entweder eine äußerliche oder eine innerliche.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 102
+  Inner sensations then are, as just indicated, more or less separable from us according to the degree of intensity of reflective and rational thinking.
+    — Encyclopedia §448, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die inneren Empfindungen sind also, wie eben angedeutet, je nach dem Grade der Stärke des reflektierenden und des vernünftigen Denkens mehr oder weniger abtrennlich von uns.
+    — Enzyklopädie III: Die Philosophie des Geistes, §448 Zusatz, Werke 10, S. 251
+  Because they are immediate and just found, sensations are individual and transient determinations, alterations in the substantiality of the soul, posited in the soul's being-for-self, which is identical to its substantiality.
+    — Encyclopedia §402 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Empfindungen sind, um ihrer Unmittelbarkeit und des Gefundenseins willen, einzelne und vorübergehende Bestimmungen, Veränderungen in der Substantialität der Seele, gesetzt in ihrem mit derselben identischen Fürsichsein.
+    — Enzyklopädie III: Die Philosophie des Geistes, §402, Werke 10, S. 117
+  Sensation, which is the culminating point and end of nature, already contains a being-for-self, so that the determinacy that a thing has is at the same time ideal and is taken back into the subject.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: In der Empfindung, der höchsten Spitze und dem Ende der Natur, ist schon ein Fürsichsein enthalten, so daß die Bestimmtheit, die etwas hat, zugleich ideell und in das Subjekt zurückgenommen ist.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 110 (Parallelstelle)
+  Every sensation is on its own account, each is a fixed persistent, and it is true in itself so far as it shows itself to be fixed.
+    — Lectures on the History of Philosophy 1825–6 (tr. Brown)
+    DE: Jede Empfindung ist für sich, jede ist etwas Festes; und sie ist wahr, insofern sie sich als fest zeigt.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 303 (Parallelstelle)
+
+# ---- Secondary ----
+Secondary:
+  Now sensation is seen to be the primary realization of the unity of subject and object. Were subject and object really independent of each other no sensation would be possible.
+    — John Dewey, Lecture on Hegel (1897), in John Dewey’s Philosophy of Spirit, ed. John R. Shook and James A. Good (2010), p. 139

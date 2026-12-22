@@ -1,0 +1,49 @@
+# 488 Sensuousness
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such › a. Sense-Certainty (Sensuous Consciousness)
+G: Sinnlichkeit
+Gloss: The object as given through the senses.
+HGloss: The object as given through the senses, in its here and now.
+
+N:
+  sensuousness; sensibility, the sensuous, the sensible, sense experience, sensory manifold, sensory given, the aesthetic in the Kantian sense; materiality of experience
+  sensuality, sensibleness, sensory givenness, sense-content, sensible presence
+
+V:
+  sense, perceive, apprehend through the senses
+  be given, appear to sense
+
+Adj:
+  sensuous, sensible, sensory, perceptible, aesthetic, empirical
+  sensitive, perceptive
+  sentient, sensorial
+  given
+
+Adv:
+  sensuously, through the senses
+
+Phr:
+  nihil est in intellectu quod non prius fuerit in sensu [Lat.]
+  before one's very eyes
+  to the touch
+
+# ---- Hegel ----
+Def: Sensuousness is the object as it first offers itself to immediate certainty, in its seemingly infinite wealth in space and time, taken just as it is and with nothing left out. For this certainty the thing is, and only because it is; its simple immediacy constitutes its truth, and consciousness is for its part only a pure this that knows the singular. On a closer look much more is in play: what was taken to be immediate is only an example of pure being, split into a this as I and a this as object, each mediated through the other.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶90–94
+    ¶622
+  The Philosophy of Mind
+    §419
+Citations:
+  Rather, the item is, and it is only because it is. For sensuous-certainty this is what is essential, and this pure being, or this simple immediacy constitutes its truth.
+    — The Phenomenology of Spirit ¶91 (tr. Pinkard)
+    DE: … sondern die Sache ist; und sie ist, nur weil sie ist; sie ist, dies ist dem sinnlichen Wissen das Wesentliche, und dieses reine Sein oder diese einfache Unmittelbarkeit macht ihre Wahrheit aus.
+    — Phänomenologie des Geistes, Werke 3, S. 83
+  However, if we take a look at it there is a good deal more in play in this pure being which constitutes the essence of this certainty and which declares it to be its truth. An actual sensuous-certainty is not only this pure immediacy but also an example of it.
+    — The Phenomenology of Spirit ¶92 (tr. Pinkard)
+    DE: An dem reinen Sein aber, welches das Wesen dieser Gewißheit ausmacht und welches sie als ihre Wahrheit aussagt, spielt, wenn wir zusehen, noch vieles andere beider. Eine wirkliche sinnliche Gewißheit ist nicht nur diese reine Unmittelbarkeit, sondern ein Beispiel derselben.
+    — Phänomenologie des Geistes, Werke 3, S. 83
+  I have certainty through an other, namely, the item, and this likewise is within certainty through an other, namely, through the I.
+    — The Phenomenology of Spirit ¶92 (tr. Pinkard)
+    DE: … sondern zugleich als vermittelt; Ich habe die Gewißheit durch ein Anderes, nämlich die Sache; und diese ist ebenso in der Gewißheit durch ein Anderes …
+    — Phänomenologie des Geistes, Werke 3, S. 83

@@ -1,0 +1,61 @@
+# 594 Guilt
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › i. True Spirit: The Ethical Order › 2. Ethical Action
+G: Die Schuld
+Gloss: The guilt of the deed, which acts on one law and so violates the other.
+HGloss: Die Schuld: the deed is itself guilt, for in acting on one side of the ethical substance it injures the other; only non-action is innocent.
+
+N:
+  guilt
+  tragic guilt, culpability, responsibility, the deed, the crime
+  guiltiness, criminality, sinfulness &c H0734
+  the ethical deed, transgression
+
+V:
+  act, transgress, offend, incur guilt
+  sin, err, fall, lapse
+
+Adj:
+  guilty, culpable, one-sided
+  at fault, reprehensible, blameworthy
+
+Adv:
+  guiltily, by the deed
+
+Phr:
+  weil wir leiden, anerkennen wir, daß wir gefehlt [Ger.] [Hegel, Phenomenology ¶470, rendering Antigone 926]
+  unschuldig ist daher nur das Nichttun [Ger.] [Hegel, Phenomenology]
+
+# ---- Hegel ----
+Def: Guilt arises because the ethical essence is the unity of both laws while the deed carries out only one. In fulfilling one law, action calls up the other as a violated and hostile essence demanding revenge. Only one side of the decision lies in the light; actuality keeps hidden the other, which comes forth after the deed has been done. The agent can deny neither the crime nor the guilt, for the deed joins the conscious to the unconscious and one's own to what is alien.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶468–471
+  Aesthetics
+    Werke 13, S. 247
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 264
+Citations:
+  The essence is the unity of both, but the deed has only carried out the terms of one law in opposition to the other.
+    — The Phenomenology of Spirit ¶468 (tr. Pinkard)
+    DE: Das ihm offenbare Gesetz ist im Wesen mit dem entgegengesetzten verknüpft; das Wesen ist die Einheit beider; die Tat aber hat nur das eine gegen das andere ausgeführt.
+    — Phänomenologie des Geistes, Werke 3, S. 347
+  The agent can neither deny the crime nor deny his guilt.
+    — The Phenomenology of Spirit ¶468 (tr. Pinkard)
+    DE: Das Handelnde kann das Verbrechen und seine Schuld nicht verleugnen …
+    — Phänomenologie des Geistes, Werke 3, S. 347
+  The independent solidity and totality of the heroic character repudiates any division of guilt and knows nothing of this opposition between subjective intentions and the objective deed and its consequences, while nowadays, owing to the complexity and ramification of action, everyone has recourse to everyone else and shuffles guilt off himself so far as possible.
+    — Aesthetics (tr. Knox)
+    DE: Die selbständige Gediegenheit und Totalität des heroischen Charakters will die Schuld nicht teilen und weiß von diesem Gegensatze der subjektiven Absichten und der objektiven Tat und ihrer Folgen nichts, während bei der Verwicklung und Verzweigung des heutigen Handelns jeder auf alle anderen rekurriert und die Schuld soweit als möglich von sich zurückschiebt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 247
+  Schuld heißt im allgemeinen Zurechnung, Unter Schuld versteht man gewöhnlich, daß der Mensch Böses getan, man nimmt es von der bösen Seite.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 264
+    Tr: Guilt in general means imputation. By guilt one usually understands that a person has done evil; one takes it from the bad side.
+
+# ---- Secondary ----
+Secondary:
+  Le Païen est donc toujours criminel, soit selon la Loi humaine de l’État, soit selon la Loi divine de la Famille.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 115
+    Tr: The Pagan is therefore always criminal, either by the human Law of the State or by the divine Law of the Family.
+  Cette culpabilité, liée en général à l’opération, est en même temps un crime (Verbrechen), puisque l’action va contre l’autre loi également essentielle; elle la viole en s’attachant exclusivement à l’une des lois de la substance, ce qui est nier l’autre.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 349
+    Tr: This guilt, bound up with action in general, is at the same time a crime (Verbrechen), since the action goes against the other, equally essential law; it violates it by attaching itself exclusively to one of the laws of the substance, which is to deny the other.

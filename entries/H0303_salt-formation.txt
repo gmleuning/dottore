@@ -1,0 +1,47 @@
+# 303 Salt Formation (Neutralization)
+# Nature › 2. Physics › III. Physics of Total Individuality › γ. Chemical Process › b. Real Process (Combination)
+G: Salzbildung
+Gloss: The union of acid and base into a neutral salt.
+HGloss: The neutralization of acid and base, opposed chemical substances, into a salt.
+
+N:
+  salt formation; neutralization, neutral salt, salt, acid and base, alkali, neutrality, equilibrium; reconciliation of opposites
+  mean
+  salification, the neutral product
+
+V:
+  neutralize, salt, balance, counteract, temper, overpoise†
+  compensate, countervail, counterpoise, counterbalance
+  salify, combine, saturate
+
+Adj:
+  neutral, saline, salty, balanced, neutralized
+  brackish, briny
+  salified
+
+Adv:
+  neutrally, in balance
+  by neutralization
+
+F:
+  Latin: sal
+
+Phr:
+  the salt of the earth [Bible]
+  to cancel out
+  worth one's salt
+
+# ---- Hegel ----
+Def: Neutralization is the process in which a differentiated body, in sheer opposition to its other and essentially itself only in connection with it, posits itself as identical with its negative: acid and base have a restless urge to sublate themselves by uniting with their opposite. The product is the concrete neutral body, a salt, the fourth kind of body.
+Texts:
+  The Philosophy of Nature
+    §332
+Citations:
+  The product is the concrete neutral body, a salt, which is the fourth kind of body
+    — Encyclopedia §332 (tr. Miller)
+    DE: Das Produkt ist das konkrete Neutrale, Salz, - der vierte, und zwar als realer Körper.
+    — Enzyklopädie II: Die Naturphilosophie, §332, Werke 9, S. 321
+  Each has in its own self the restless urge to sublate itself, to integrate itself with its opposite and neutralize itself
+    — Encyclopedia §332, Addition (tr. Miller)
+    DE: … jedes hat an sich selbst die Unruhe, sich aufzuheben, sich mit seinem Gegenteil zu integrieren und sich zu neutralisieren; sie sind aber unfähig …
+    — Enzyklopädie II: Die Naturphilosophie, §332 Zusatz, Werke 9, S. 321

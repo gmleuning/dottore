@@ -1,0 +1,90 @@
+# 225 Advance
+# Logic › 3. Doctrine of the Concept (In and For Itself) › III. Idea › γ. The Absolute Idea
+G: Fortgang
+Gloss: The middle step of method: the unfolding of what was contained in the start.
+HGloss: The progress in which the immediate shows itself as the determinate, the negative, its own other.
+
+N:
+  advance, progress, progression, procession, development, unfolding, explication, evolution, movement, course, march, onward movement, forward movement, headway, step, stage, phase; determinate negation; differentiation, diremption, judgment; immanent development; the dialectical moment &c H1374
+  progressiveness, advancement
+  evolvement, unfoldment, eversion
+
+V:
+  advance, progress, proceed, develop, unfold, evolve, move forward, move on, go ahead, make headway, make progress, forge ahead, press on, push on
+  gain ground, go on
+  unroll
+
+Adj:
+  progressive, advancing, developing, developmental, evolving, unfolding, onward, forward, immanent
+  profluent†, advanced, diffluent†
+
+Adv:
+  forward, onward, ahead, step by step, stage by stage, by degrees, progressively
+  in progress
+  gradually
+
+Phr:
+  eppur si muove [It.] [attrib. Galileo]
+  festina lente [Lat.]
+  one step at a time
+  to move forward
+  advancing in the Way can look like retreat, jin dao ruo quan [Chin.] [Laozi]
+
+# ---- Hegel ----
+Def: The advance is the universal determining itself and becoming for itself, a singular and a subject, since only in its consummation is it the absolute. The concrete totality that begins already holds the beginning of development in it: as concrete it differentiates itself, and the method finds the determination of the universal within it. Through the negative of the negative it returns to immediacy, so that the form of the method may be counted as threefold or fourfold. This moment, as much synthetic as analytic, by which the initial universal determines itself from within as the other of itself, Hegel calls the dialectical.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › The absolute idea
+  Aesthetics
+    Werke 13, S. 390
+  Lectures on the History of Philosophy
+    Werke 20, S. 478
+  The Encyclopaedia Logic
+    §239
+  The Philosophy of Right
+    §140
+  The Philosophy of Mind
+    §402
+  The Philosophy of Nature
+    §249
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 68
+    Werke 17, S. 18
+Citations:
+  The advance is not, therefore, a kind of superfluity; this is what it would be if that which is at the beginning were already the absolute; the advance consists rather in this, that the universal determines itself and is the universal for itself, that is, equally a singular and a subject.
+    — The Science of Logic, The absolute idea (tr. di Giovanni)
+    DE: Der Fortgang ist daher nicht eine Art von Überfluß; er wäre dies, wenn das Anfangende in Wahrheit schon das Absolute wäre; das Fortgehen besteht vielmehr darin, daß das Allgemeine sich selbst bestimmt und für sich das Allgemeine, d. i. ebensosehr Einzelnes und Subjekt ist.
+    — Wissenschaft der Logik II, Werke 6, S. 555–556
+  This negativity is as self-sublating contradiction the restoration of the first immediacy, of simple universality; for the other of the other, the negative of the negative, is immediately the positive, the identical, the universal.
+    — The Science of Logic, The absolute idea (tr. di Giovanni)
+    DE: Diese Negativität ist als der sich aufhebende Widerspruch die Herstellung der ersten Unmittelbarkeit, der einfachen Allgemeinheit; denn unmittelbar ist das Andere des Anderen, das Negative des Negativen das Positive, Identische, Allgemeine.
+    — Wissenschaft der Logik II, Werke 6, S. 564
+  It is therefore all one whether we regard the advance in this development as an inner advance of the Idea in itself or of the shape in which it gives itself existence.
+    — Aesthetics (tr. Knox)
+    DE: Es gilt daher gleich, ob wir den Fortgang in dieser Entwicklung als einen inneren Fortgang der Idee in sich oder der Gestalt, in welcher sie sich Dasein gibt, ansehen.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 390
+  Umgekehrt, den logischen Fortgang für sich genommen, so hat man darin nach seinen Hauptmomenten den Fortgang der geschichtlichen Erscheinungen; aber man muß freilich diese reinen Begriffe in dem zu erkennen wissen, was die geschichtliche Gestalt enthält.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 478
+    Tr: Conversely, if one takes the logical progression by itself, one has in it, according to its main moments, the progression of the historical appearances; but one must of course know how to recognize these pure concepts in what the historical shape contains.
+  Dieser Fortgang ist ebensowohl analytisch, indem durch die immanente Dialektik nur das gesetzt wird, was im unmittelbaren Begriffe enthalten ist, - als synthetisch, weil in diesem Begriffe dieser Unterschied noch nicht gesetzt war.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §239, Werke 8, S. 391
+    Tr: This progression is just as much analytic, since through the immanent dialectic only what is contained in the immediate concept is posited, as it is synthetic, since in this concept this difference was not yet posited.
+  The advance, where being is the same as nothing, thus appears as a second, absolute beginning – a transition which is for itself, and that would be added to being externally.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Fortgang, daß das Sein dasselbe ist als das Nichts, erscheint somit als ein zweiter, absoluter Anfang, - ein Übergehen, das für sich ist und äußerlich zu dem Sein hinzutrete.
+    — Wissenschaft der Logik I, Werke 5, S. 98
+  Der Fortgang besteht nun darin, daß dies Allgemeine sich für sich bestimmt, und dieses Sichbestimmen macht dann die Entwicklung der Idee Gottes aus.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 68
+    Tr: The progression now consists in this universal determining itself for itself, and this self-determining then makes up the development of the idea of God.
+  Früher war der Fortgang nur an der äußeren Gestalt; hier ist es ein Fortgang am Begriff selbst.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 18
+    Tr: Earlier the progression was only in the external shape; here it is a progression in the concept itself.
+
+# ---- Secondary ----
+Secondary:
+  Ce deuxième terme est la plaque tournante du mouvement dialectique, il est doublement négatif. Il est d'abord l'autre, la négation du premier; mais pris à part, il réinstaure le premier.
+    — Jean Hyppolite, Logique et existence (1953), p. 219
+    Tr: This second term is the turning point of the dialectical movement; it is doubly negative. It is first the other, the negation of the first; but taken on its own, it re-establishes the first.
+  Das Konkrete ist konkret, weil es die Zusammenfassung vieler Bestimmungen ist, also Einheit des Mannigfaltigen. Im Denken erscheint es daher als Prozeß der Zusammenfassung, als Resultat, nicht als Ausgangspunkt, obgleich es der wirkliche Ausgangspunkt und daher auch der Ausgangspunkt der Anschauung und der Vorstellung ist.
+    — Karl Marx, Grundrisse, Einleitung (1857), MEW 42, S. 35
+    Tr: The concrete is concrete because it is the gathering together of many determinations, hence unity of the manifold. In thinking it therefore appears as a process of gathering together, as result, not as starting point, although it is the actual starting point and therefore also the starting point of intuition and representation.

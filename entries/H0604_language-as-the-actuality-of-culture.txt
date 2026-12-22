@@ -1,0 +1,59 @@
+# 604 Language as the Actuality of Culture
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › ii. Self-Alienated Spirit: Culture › 1. The World of Self-Alienated Spirit › a. Culture and Its Realm of Actuality
+G: Die Sprache als die Wirklichkeit der Entfremdung oder der Bildung
+Gloss: Language as the medium in which culture lives and in which individuals come to count for something.
+HGloss: Language as the existence of the pure self, the medium in which culture is actual.
+
+N:
+  language as the actuality of culture; language, discourse, speech &c H0664, eloquence, rhetoric, conversation, wit, the art of conversation, polite discourse, the salon
+  phraseology &c H0664, tongue, vernacular, mother tongue, native tongue
+  interlocution, colloquy, dialogue
+  oratory, elocution, declamation, flow of words, command of words, teratology
+  the spoken word, utterance, the existence of the I, the word that counts, the language of culture
+
+V:
+  speak, converse, express, declare, articulate, utter
+  mean, signify, import, convey, imply, indicate
+  vocalize, enunciate, pronounce
+  externalize
+
+Adj:
+  verbal, eloquent, rhetorical, conversational, witty, articulate
+  speaking, spoken, oral, oratorical
+  linguistic, expressive, cultural
+
+Adv:
+  verbally, eloquently, in words
+  in speech, by the word
+
+F:
+  French: esprit, salonnière, causerie, discours [discourse] [Foucault], formation discursive [Foucault]
+  Arabic: balāgha [eloquence]
+  Sanskrit: vāc [speech]
+  Chinese: huayuquan [the right to speak, discursive power]
+  Spanish: tertulia [salon, conversational circle]
+
+Phr:
+  language is the existence of the self as self [Hegel]
+  the power of speech
+
+# ---- Hegel ----
+Def: Language is the actuality of culture, the mediating middle in which the two extremes, state power and the noble consciousness, each existing for itself, pass into one another. Obedience subverts state power into the abstract universal called the common good and turns the noble consciousness into honour with a will still lying in wait. Only in language does spirit enter existence, knowing the pure self to be an actuality immediately in force, and so come to exist as spirituality.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶508–510
+Citations:
+  The unity of the concept in which state-power still stands and into which consciousness has distilled itself becomes actual in this mediating movement, whose simple existence as the mediating middle is language.
+    — The Phenomenology of Spirit ¶509 (tr. Pinkard)
+    DE: Die Einheit des Begriffs, in welchem die Staatsmacht noch steht und zu dem das Bewußtsein sich geläutert hat, wird in dieser vermittelnden Bewegung wirklich, deren einfaches Dasein, als Mitte, die Sprache ist.
+    — Phänomenologie des Geistes, Werke 3, S. 378
+  Through the latter, spirit comes into existence as spirituality.
+    — The Phenomenology of Spirit ¶508 (tr. Pinkard)
+    DE: … durch dieses tritt er als Geistigkeit in das Dasein.
+    — Phänomenologie des Geistes, Werke 3, S. 377
+
+# ---- Secondary ----
+Secondary:
+  Le langage est donc un moment de l’esprit; il est le moyen terme des intelligences, le Logos; il doit faire apparaître l’esprit comme unité consciente de soi des individus.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 390
+    Tr: Language is thus a moment of spirit; it is the middle term between minds, the Logos; it must make spirit appear as the self-conscious unity of individuals.

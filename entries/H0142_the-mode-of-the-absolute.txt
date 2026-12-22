@@ -1,0 +1,58 @@
+# 142 The Mode of the Absolute
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality › α. The Absolute
+G: Der Modus des Absoluten
+Gloss: A particular, outward manner in which the all-inclusive whole shows itself; a passing form or mode.
+HGloss: The absolute's own externality, its loss of itself in mutability, yet the mode is the absolute's own self-showing.
+
+N:
+  the mode of the absolute; mode, modification, affection, manner, way, form &c H0279, guise, shape &c H0279, fashion, state, phase, aspect, instance, manifestation, expression; finite thing as mode
+  modality, schesis†
+  tone, turn, style, character
+  wise, modus operandi
+  look
+  the externality of the absolute
+
+V:
+  modify, manifest, express, instantiate, take the form of
+  show itself, pass
+
+Adj:
+  modal, modified, manifest, finite, particular, dependent, derivative, transient, paronymous†
+  formal
+
+Adv:
+  modally, by way of, in the manner of, after the fashion of
+  in a mode, outwardly
+
+F:
+  Latin: modus, affectio, natura naturata
+  Arabic: shaʾn [mode, state]
+  Sanskrit: vivarta [apparent transformation], pariṇāma [modification]
+
+Phr:
+  natura naturans et natura naturata [Lat.] [Spinoza]
+  after a fashion
+
+# ---- Hegel ----
+Def: The mode of the absolute is the externality of the absolute, its going out of itself into the changeability and contingency of being. Yet it is not merely this: it is externality posited as externality, a mere way and manner, shine as shine, and so the reflection of form into itself. Only in the mode, therefore, is the absolute posited as absolute identity, as self-referring negativity, and the exposition, which passed from identity to attribute and mode, proves to be the absolute's own movement.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › The absolute › The mode of the absolute
+  Lectures on the History of Philosophy
+    Werke 20, S. 186
+Citations:
+  But the mode, the externality of the absolute, is not just this. It is rather externality posited as externality, a mere way and manner, hence the reflective shine as reflective shine, or the reflection of form into itself
+    — The Science of Logic, The absolute › The mode of the absolute (tr. di Giovanni)
+    DE: Der Modus, die Äußerlichkeit des Absoluten, ist aber nicht nur dies, sondern die als Äußerlichkeit gesetzte Äußerlichkeit, eine bloße Art und Weise, somit der Schein als Schein oder die Reflexion der Form in sich, — somit die Identität mit sich …
+    — Wissenschaft der Logik II, Werke 6, S. 193
+  In actual fact, therefore, the absolute is first posited as absolute identity only in the mode
+    — The Science of Logic, The absolute › The mode of the absolute (tr. di Giovanni)
+    DE: In der Tat ist also erst im Modus das Absolute als absolute Identität gesetzt; es ist nur, was es ist …
+    — Wissenschaft der Logik II, Werke 6, S. 193
+  Absolute Substanz, Attribut und Modus, dies läßt Spinoza als Definitionen aufeinander folgen, nimmt sie als vorhandene auf, ohne daß die Attribute aus der Substanz, die Modi aus den Attributen hervorgingen.
+    — Vorlesungen über die Geschichte der Philosophie III, Werke 20, S. 186
+    Tr: Absolute substance, attribute and mode: Spinoza has these follow one another as definitions and takes them up as given, without the attributes issuing from substance or the modes from the attributes.
+  The attribute is first the absolute in simple self-identity.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Attribut ist erstlich das Absolute als in der einfachen Identität mit sich.
+    — Wissenschaft der Logik II, Werke 6, S. 193

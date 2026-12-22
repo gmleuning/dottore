@@ -1,0 +1,53 @@
+# 150 Formal Causality
+# Logic › 2. Doctrine of Essence (Mediation) › III. Actuality › γ. Absolute Relation › b. Relation of Causality
+G: Formelle Kausalität
+Gloss: Cause and effect taken in their bare form: the cause is a cause only in producing its effect and is spent in it, so that neither has meaning without the other.
+HGloss: Cause and effect as the same content in different form: the cause is a cause only in its effect.
+
+N:
+  formal causality; identity of cause and effect, tautological causation, sameness of content in cause and effect; rain and wetness; transfer of content
+  causality, causation, origination, production &c H0149
+  formal cause-effect identity, the tautology of causation, the same content
+
+V:
+  pass over, transfer, carry over, communicate, impart
+  cause, effect, repeat
+
+Adj:
+  formal, tautological, identical in content, equivalent
+  identical
+
+Adv:
+  formally, in form only
+  identically
+
+F:
+  Latin: causa aequat effectum [the cause equals the effect]
+  Sanskrit: satkāryavāda [doctrine that the effect pre-exists in the cause]
+
+Phr:
+  causa aequat effectum [Lat.]
+  the effect is contained in the cause
+  what goes up must come down
+  as cause, so effect
+
+# ---- Hegel ----
+Def: Formal causality is the relation of cause and effect taken first by itself. Cause is originative as against effect: substance, determining itself, posits what is determined and returns into itself, and this absolute activity is cause, the power of substance manifested, its effect being what is posited. The effect is substantial only by vanishing, and the cause is actual only in its effect, so that there is nothing in the one that is not in the other.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Actuality › The absolute relation › The relation of causality › Formal causality
+  The Difference Between Fichte's and Schelling's System of Philosophy
+    Werke 2, S. 49
+Citations:
+  Cause is originative as against the effect.
+    — The Science of Logic, The relation of causality › Formal causality (tr. di Giovanni)
+    DE: Die Ursache ist das Ursprüngliche gegen die Wirkung.
+    — Wissenschaft der Logik II, Werke 6, S. 223
+  Absolute actuosity is thus cause – the power of substance in its truth as the manifestation by which that which is in itself, the accident or the positedness, is immediately expounded in its becoming, is posited as positedness, as effect.
+    — The Science of Logic, The relation of causality › Formal causality (tr. di Giovanni)
+    DE: Sie ist die wirkliche Substanz, weil die Substanz als Macht sich selbst bestimmt, aber ist zugleich Ursache, weil sie diese Bestimmtheit auslegt oder als Gesetztsein setzt; so setzt sie ihre Wirklichkeit als das Gesetztsein oder als die Wirkung.
+    — Wissenschaft der Logik II, Werke 6, S. 224
+  But the causal relation is essentially suspended, for the producing is an absolute producing, the product an absolute product; that is to say, the product has no standing apart from the producing; it is not posited as something self-sustaining, as something that has standing prior to and independent of the producing, as is the case with the pure causality relation, the formal principle of dogmatism.
+    — The Difference Between Fichte's and Schelling's System of Philosophy (tr. Harris and Cerf)
+    DE: … in diesem das Objekt als Produkt des Subjekts gesetzt wird; das Kausalitätsverhältnis ist aber dem Wesen nach aufgehoben, indem das Produzieren ein absolutes Produzieren, das Produkt ein absolutes Produkt ist, d. h. indem das Produkt keinen Bestand hat als nur im Produzieren, nicht gesetzt ist als ein Selbständiges, vor und unabhängig von dem Produzieren Bestehendes, wie im reinen Kausalitätsverhältnis, dem formellen Prinzip des Dogmatismus der Fall ist.
+    — Jenaer Schriften, Werke 2, S. 49

@@ -16,7 +16,7 @@ It is one web page, `dottore.html` (with its logos beside it), online at **<http
 
 - Search whole words first. If nothing comes back, tick **partial words**, which matches inside words (*laugh* then finds *laughingstock*). Partial searches are slower, so they run when you press Enter.
 - Accents don't matter: *naive* finds *naïve*, *Komodie* finds *Komödie*.
-- Type a number to open that entry (*1186* is Comedy), then step through its neighbours with the arrows at the top and bottom. The neighbours are the next concepts in Hegel's order, which is often the most useful way to read.
+- Type a number to open that entry (*1188* is Comedy), then step through its neighbours with the arrows at the top and bottom. The neighbours are the next concepts in Hegel's order, which is often the most useful way to read.
 - By default only the matching lines of each entry show. Click **show full entry** under an entry, or tick **show full entries**, to see everything.
 - **Alt**+click any word or phrase in an entry to search for it.
 - Underlined numbers (*&c 816*) are cross-references to other entries, and can be clicked.

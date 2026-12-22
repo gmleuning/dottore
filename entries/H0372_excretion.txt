@@ -1,0 +1,104 @@
+# 372 Excretion
+# Nature › 3. Organics › III. Animal Nature › β. The Animal's Process of Assimilation › b. Practical Process › iii. Digestive Process
+G: Exkretion
+Gloss: The expulsion of what the animal cannot assimilate.
+HGloss: The organism's repulsion of what it does not need, its separation from itself of the inorganic.
+
+N:
+  excretion; elimination, evacuation, expulsion, discharge, egestion, defecation, urination, sweat, waste, faeces, excrement, dung, ordure, urine; secretion
+  exhalation, extrusion, extravasation [Med.], ecchymosis [Med.], dejection, stools, bloody flux†, cacation†, coeliac-flux†, coeliac- passion, dysentery, subation†, diaphoresis, eccrinology [Med.]
+  offal, excreta, slough, pus, suppuration, feces, sewage, ptyalism†, lientery†, lienteria†
+  ructation†, eructation, bloodletting, venesection [Med.], phlebotomy, paracentesis, expuition†, exspuition†, tapping, drainage, clearance, clearage†, exsiccation†, arefaction†, dephlegmation†, detersion†, abstersion†, epuration†, mundation†, lavation†, colature†
+  ejection, emission, effusion, rejection, exportation, eviction, trajection†, transumption†, propelment†
+  egress, emanation, exudation, transudation, perspiration, sweating, proruption†, effluxion†
+  segregation
+  extraction, removal
+  poo, number two, doo-doo, bowel movement, BM, motion, stool, droppings, scat, spoor, pellets, cowpat, cow pie, meadow muffin, manure, muck, guano, night soil
+  pee, wee, wee-wee, weewee, number one, tinkle, widdle, water, micturition
+  flatulence, flatus, wind, gas, trump, breaking wind, borborygmus
+  vomit, sick, upchuck, emesis, retching, dry heaves, sick-up
+  snot, bogey, booger, mucus, phlegm, spit, earwax, sleep
+  menstruation, menses, period, the curse, time of the month, monthlies, catamenia, flow
+  diarrhoea, the runs, the trots, Delhi belly, Montezuma's revenge, constipation, costiveness, incontinence, bedwetting, enuresis, obstipation†
+  toilet, loo, throne, potty, privy, jakes, outhouse, latrine, head, WC, lavatory, restroom, bathroom, washroom, powder room, little boys' room, little girls' room, chamber pot, po, commode, bedpan, garderobe, necessary house†, close stool, jordan†, colluvies†, mixen†, laystall, cess
+  vomiting, peeing, vomition†
+  dejecta
+
+V:
+  excrete, eliminate, evacuate, expel, discharge, void, egest
+  give exit, give vent to, let out, give out, pour out, squeeze out, send out, dispatch, despatch, exhale, excern†, embogue†, secrete, secern†, extravasate [Med.], shed, emit, open the sluices, open the floodgates, turn on the tap, extrude, detrude†, spend, expend, pour forth, squirt, spirt†, spurt, spill, slop, perspire &c H0240, breathe, blow &c H0264
+  eject, reject, throw up, throw off
+  exude, transude, leak, run through, out through, percolate, transcolate†, egurgitate†, strain, distill, drain, ooze, filter, filtrate, dribble, gush, spout, flow out, well, well out, pour, trickle, effuse, disembogue†, discharge itself, debouch, come forth, break forth, burst out, burst through, find vent, escape &c H0678
+  emerge, emanate, issue
+  poop, do one's business, go number two, relieve oneself, ease oneself, answer the call of nature, defecate, evacuate the bowels, open the bowels, depurate†, despumate†
+  piddle, urinate, micturate, make water, pass water, wet oneself, wet the bed
+  break wind, pass gas, retch, heave, gag, be sick, hawk, pick one's nose, keck
+
+Adj:
+  excretory, excretive, eliminative, fecal, urinary
+  faecal, scatological, stercoraceous, stercoral, excrementitious, excremental, diuretic, laxative, cathartic, purgative, incontinent, potty-trained, toilet-trained, constipated, costive, bunged up, menstrual, catamenial, flatulent, gassy, windy, pukey, snotty, phlegmy, abstergent†, aperient†, deobstruent†, depurative†
+
+Adv:
+  by excretion
+
+Slang:
+  crap
+  shit, turd, dump, dookie
+  piss, slash, whiz, pissing
+  fart
+  puke, barf, spew, chunder, hurl
+  gob, loogie
+  on the rag
+  the squits, the shits
+  john, can, bog, khazi, crapper, shitter
+  shitting, shite
+  take a dump, take a shit, drop a deuce
+  take a leak, have a slash, take a whiz
+  cut the cheese, let one rip, chuck up, toss one's cookies, ralph, blow chunks, hock a loogie
+  shitty, pissy
+  jobbie
+  toot, guff
+  dunny
+
+F:
+  Latin: excretio
+  Sanskrit: mala [waste, impurity]
+
+Phr:
+  inter faeces et urinam nascimur [Lat.]
+  the call of nature
+  caught short
+  piss like a racehorse [Vulg.]
+  scared shitless [Vulg.]
+  everybody poops
+  to pass water
+  to get rid of
+  they that touch pitch will be defiled [Much Ado About Nothing]
+
+# ---- Hegel ----
+Def: Excretion is the animal's abstract repulsion of itself, by which it makes itself external, the conclusion of assimilation. What it thus puts out is something non-organic in which it is not identical with itself; excrement means only that the organism, recognizing its error, rids itself of its entanglement with outer things.
+Texts:
+  The Philosophy of Nature
+    §365
+    §372
+Citations:
+  The animal's abstract repulsion of itself by which it makes itself external to itself is excretion, the conclusion of the process of assimilation.
+    — Encyclopedia §365, Addition (tr. Miller)
+    DE: Das abstrakte Abstoßen seiner von sich selbst, wodurch sich das Tier sich selbst äußerlich macht, ist die Exkretion, der Beschluß des Assimilationsprozesses.
+    — Enzyklopädie II: Die Naturphilosophie, §365 Zusatz, Werke 9, S. 492
+  Excrement has, therefore, no other significance than this, that the organism recognizing its error, gets rid of its entanglement with outside things
+    — Encyclopedia §365, Addition (tr. Miller)
+    DE: Die Exkremente sind also nichts anderes als dies, daß der Organismus, seinen Irrtum erkennend, seine Verwicklung mit den Außendingen wegwirft …
+    — Enzyklopädie II: Die Naturphilosophie, §365 Zusatz, Werke 9, S. 492
+  The animal's abstract repulsion of itself by which it makes itself external to itself is excretion, the conclusion of the process of assimilation.
+    — Encyclopedia §365, Addition (tr. Miller)
+    DE: Das abstrakte Abstoßen seiner von sich selbst, wodurch sich das Tier sich selbst äußerlich macht, ist die Exkretion, der Beschluß des Assimilationsprozesses.
+    — Enzyklopädie II: Die Naturphilosophie, §365 Zusatz, Werke 9, S. 492
+  Sweat is the critical secretion; in it, the organism attains to an excretion of itself, through which it eliminates its abnormality and rids itself of its morbid activity.
+    — Encyclopedia §372, Addition (tr. Miller)
+    DE: Der Schweiß ist die kritische Ausscheidung; der Organismus kommt darin zu einer Exkretion seiner selbst, wodurch er seine Abnormität aus sich herausbringt, seine krankhafte Tätigkeit exzerniert.
+    — Enzyklopädie II: Die Naturphilosophie, §372 Zusatz, Werke 9, S. 528
+  Thus the constructive instinct, too, like excretion, is a self-externalization, but as a building of the form of the organism into the outside world.
+    — Encyclopedia §365, Addition (tr. Miller)
+    DE: Der Bildungstrieb ist so auch, wie die Exkretion, ein Sich-selbst-sich-äußerlich-Machen, aber als Einbildung der Form des Organismus in die Außenwelt.
+    — Enzyklopädie II: Die Naturphilosophie, §365 Zusatz, Werke 9, S. 494

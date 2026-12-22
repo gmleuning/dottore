@@ -6,8 +6,8 @@ HGloss: Entstehen, the direction of becoming in which nothing goes over into bei
 
 N:
   coming-to-be
-  origin &c H0147, origination, arising, rise, birth, nativity, inception, emergence, advent, nascency, generation
-  source, bud, germ &c H0147, egg, rudiment, genesis, primogenesis†, cradle, infancy, start, starting point &c H0238, dawn &c H0263, evolution
+  origin &c H0149, origination, arising, rise, birth, nativity, inception, emergence, advent, nascency, generation
+  source, bud, germ &c H0149, egg, rudiment, genesis, primogenesis†, cradle, infancy, start, starting point &c H0240, dawn &c H0265, evolution
 
 V:
   come to be, come into being, come into existence, arise, originate, emerge, spring up, be born, take rise, generate, beget

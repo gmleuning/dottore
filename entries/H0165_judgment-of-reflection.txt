@@ -1,0 +1,60 @@
+# 165 Judgment of Reflection
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › β. Judgment
+G: Urteil der Reflexion
+Gloss: A judgment that ascribes a relational or practical property, such as "useful" or "dangerous."
+HGloss: The predicate is an essential universality of relation, by which the subject is related to other things.
+
+N:
+  judgment of reflection; relational judgment, judgment of quantity, practical judgment, judgment of use, judgment of value-for, evaluation, appraisal, assessment; predicate of relation, relational predicate, dispositional predicate; useful, harmful, dangerous, healing, edible
+  valuation
+  appraisement, estimation
+  the reflective judgment, the judgment of relation, the quantitative judgment, the judgment of subsumption
+
+V:
+  assess, evaluate, appraise, estimate, rate, gauge, weigh
+  value
+  appreciate
+  relate, subsume, ascribe
+
+Adj:
+  relational, reflective, evaluative, practical, dispositional, functional
+  subsumptive
+  grievous
+
+Adv:
+  in relation, relatively, for practical purposes
+  reflectively
+
+Phr:
+  one man's meat is another man's poison
+  good for what ails you
+  for what it's worth
+
+# ---- Hegel ----
+Def: The judgement of reflection is that in which the subject is a singular as such and the predicate no longer an abstract quality but a universality gathered through the relation of different terms, as in saying that humans are mortal or that something is useful. Such predicates express an essentiality which is relational. The movement falls on the side of the subject, which is extended from this one through some to all.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Judgment › The judgment of reflection
+  The Encyclopaedia Logic
+    §174
+Citations:
+  [T]he universal is no longer an abstract universality, or a singular property, but is posited as a universal that has collected itself together into a unity through the connection of different terms
+    — The Science of Logic, Judgment › The judgment of reflection (tr. di Giovanni)
+    DE: … ingleichen das Allgemeine nicht mehr abstrakte Allgemeinheit oder einzelne Eigenschaft, sondern gesetzt als Allgemeines, das sich durch die Beziehung Unterschiedener als in eins zusammengefaßt hat …
+    — Wissenschaft der Logik II, Werke 6, S. 326
+  They express an essentiality which is however a relational determination, or a comprehensive universality.
+    — The Science of Logic, Judgment › The judgment of reflection (tr. di Giovanni)
+    DE: Sie drücken eine Wesentlichkeit aus, welche aber eine Bestimmung im Verhältnisse oder eine zusammenfassende Allgemeinheit ist.
+    — Wissenschaft der Logik II, Werke 6, S. 326
+  The predicates of these judgments are all of them determinations of reflection, by which the immediate singularity of the subject is, of course, transcended, but where the concept of the subject is still not specified.This is the manner of judgment that we predominantly practice in our ordinary argumentation.
+    — Encyclopedia §174 (tr. Geraets, Suchting and Harris)
+    DE: Je konkreter der Gegenstand ist, um den es sich handelt, um so mehr Gesichtspunkte bietet derselbe der Reflexion dar, durch welche indes die eigentümliche Natur, d. h. der Begriff derselben nicht erschöpft wird.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §174, Werke 8, S. 326
+  The judgment of reflection is basically distinguished from the qualitative judgment by virtue of its predicate's being no longer an immediate, abstract quality but something through which the subject proves itself to be related to something else.
+    — Encyclopedia §174 (tr. Geraets, Suchting and Harris)
+    DE: Das Urteil der Reflexion unterscheidet sich überhaupt dadurch vom qualitativen Urteil, daß das Prädikat desselben nicht mehr eine unmittelbare, abstrakte Qualität, sondern von der Art ist, daß das Subjekt durch dasselbe sich als auf anderes bezogen erweist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §174, Werke 8, S. 326
+  But inasmuch as the judgment of reflection is not merely something positive, the negation does not directly affect the predicate – a predicate which does not in here in the subject but is rather its implicit being.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber indem das Urteil der Reflexion nicht bloß ein Positives ist, so geht die Negation nicht direkt das Prädikat an, das nicht inhäriert, sondern das Ansich seiende ist.
+    — Wissenschaft der Logik II, Werke 6, S. 328
