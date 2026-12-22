@@ -108,12 +108,6 @@ Citations:
 
 # ---- Secondary ----
 Secondary:
-  It would not go too far to call his vision of history tragic.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 258
-  In these lectures “God” comes to his lips easily and frequently, and philosophy is invoked frankly to offer more than comfort, to reconcile us to the horrors of life and history, and to transfigure the actual—by what looks like a verbal trick.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 261
-  By no stretch of the imagination is it, however often this has been asserted, “the culmination of the Hegelian system.” It is more nearly a stepchild
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 251
   That history is the story of the development of human freedom, is the central idea of Hegel’s philosophy of history.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 255
   Sein Weltgeist ist die Ideologie der Naturgeschichte. Weltgeist heißt sie ihm kraft ihrer Gewalt.
@@ -125,15 +119,20 @@ Secondary:
   Par conséquent, l’Histoire s’arrête au moment où disparaît la différence, l’opposition entre Maître et Esclave, au moment où le Maître cessera d’être Maître, parce qu’il n’aura plus d’Esclave, et l’Esclave cessera d’être Esclave, parce qu’il n’aura plus de Maître, sans d’ailleurs redevenir Maître, puisqu’il n’aura pas d’Esclave.
     — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 172
     Tr: Consequently, History stops at the moment when the difference, the opposition between Master and Slave, disappears: when the Master ceases to be Master because he no longer has a Slave, and the Slave ceases to be Slave because he no longer has a Master, without, moreover, becoming Master again, since he will have no Slave.
-  Der Weltgeist ist, aber ist keiner, ist nicht Geist, sondern eben das Negative, welches Hegel von ihm abwälzte auf diejenigen, die ihm parieren müssen und deren Niederlage das Verdikt, ihre Differenz von der Objektivität sei das Unwahre und Schlechte, verdoppelt.
-    — Theodor W. Adorno, Negative Dialektik (1966), S. 296
-    Tr: The world spirit is, but is none; it is not spirit, but precisely the negative that Hegel shifted off it onto those who must obey it, and whose defeat doubles the verdict that their difference from objectivity is the untrue and the bad.
-  Den Weltgeist als Ganzes erfahren jedoch heißt, seine Negativität erfahren.
-    — Theodor W. Adorno, Negative Dialektik (1966), S. 298
-    Tr: To experience the world spirit as a whole, however, means to experience its negativity.
-  Was irrational ist am Begriff des Weltgeistes, entlehnte er der Irrationalität des Weltlaufs.
-    — Theodor W. Adorno, Negative Dialektik (1966), S. 297
-    Tr: What is irrational in the concept of the world spirit it borrowed from the irrationality of the course of the world.
+  The “cunning of reason” only occurs after the fact; we can only grasp it retroactively, when the subject recognizes that the true results of his act were different from his goal.
+    — Slavoj Žižek, The Most Sublime Hysteric: Hegel with Lacan (1988; tr. 2014), p. 86
+  Il s'est trouvé, depuis Hegel, des hommes pour penser que leur mission était de supporter la mort de millions d'hommes afin d'assurer la vie pure de l'esprit - et de même il se trouve une partie de l'humanité pour penser (en actes, non en discours) que dans l'appauvrissement et l'exclusion de toute l'autre partie s'effectue la seule vie qui soit à hauteur d'histoire et de savoir - et, en tout cas, de concentration du capital. Tout se passe, en un sens, comme si l'esprit du monde s'exécutait selon Hegel - et comme si, de fait, il n'y trouvait que la vie de sa mort.
+    — Jean-Luc Nancy, Hegel. L’inquiétude du négatif (1997), p. 43
+    Tr: There have been, since Hegel, men who thought their mission was to bear the death of millions of men in order to secure the pure life of spirit; and likewise there is a part of humanity that thinks (in deeds, not in speech) that the impoverishment and exclusion of the whole other part accomplishes the only life equal to history and knowledge, and in any case to the concentration of capital. Everything happens, in one sense, as if the world spirit were carrying itself out according to Hegel, and as if, in fact, it found there only the life of its death.
+  Hegel argued at Berlin that the Weltgeist is not an appropriate "hero" for an epic or a drama, but it seems to me that his own (aesthetically very imperfect) achievement shows that—in principle—he was mistaken.
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 18
+  Rather, it was the brutal thoroughness with which he dismissed all of sub-saharan Africa, this "land of children," of "barbarity and wildness," from any significance for world history, due to what he deemed were deficiencies of the African "spirit."
+    — Susan Buck-Morss, „Hegel and Haiti“, Critical Inquiry 26.4 (2000), p. 859
+  C'est ainsi que Hegel, qui d'abord tentait de représenter la cité humaine organisée comme une œuvre d'art idéale planant au-dessus de l'histoire, est peu à peu conduit à l'histoire de l'esprit du monde, à la succession des peuples particuliers qui représentent chacun un moment de l'esprit universel.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 263
+    Tr: So it is that Hegel, who at first tried to represent the organized human city as an ideal work of art hovering above history, is gradually led to the history of the world spirit, to the succession of particular peoples each of which represents a moment of universal spirit.
+  Hegel believed and said that he thought weltgeschichtlich – at the level of world history.
+    — Henri Lefebvre, Hegel, Marx, Nietzsche, or The Realm of Shadows (1975), tr. David Fernbach (2020)
   Hegels Geschichtsauffassung setzt einen abstrakten oder absoluten Geist voraus, der sich so entwickelt, daß die Menschheit nur eine Masse ist, die ihn unbewußter oder bewußter trägt. Innerhalb der empirischen, exoterischen Geschichte läßt er daher eine spekulative, esoterische Geschichte vorgehn. Die Geschichte der Menschheit verwandelt sich in die Geschichte des abstrakten, daher dem wirklichen Menschen jenseitigen Geistes der Menschheit.
     — Karl Marx, Die heilige Familie (1845), Kap. VI, „Die absolute kritische Kritik“
     Tr: Hegel’s conception of history presupposes an abstract or absolute spirit that develops in such a way that humanity is only a mass that bears it more or less consciously. Within empirical, exoteric history he therefore has a speculative, esoteric history take place. The history of humanity is transformed into the history of the abstract spirit of humanity, a spirit therefore beyond actual human beings.
@@ -143,6 +142,21 @@ Secondary:
 
 # ---- Reserve (not shown on the page) ----
 Reserve:
+  It would not go too far to call his vision of history tragic.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 258
+  In these lectures “God” comes to his lips easily and frequently, and philosophy is invoked frankly to offer more than comfort, to reconcile us to the horrors of life and history, and to transfigure the actual—by what looks like a verbal trick.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 261
+  By no stretch of the imagination is it, however often this has been asserted, “the culmination of the Hegelian system.” It is more nearly a stepchild
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 251
+  Der Weltgeist ist, aber ist keiner, ist nicht Geist, sondern eben das Negative, welches Hegel von ihm abwälzte auf diejenigen, die ihm parieren müssen und deren Niederlage das Verdikt, ihre Differenz von der Objektivität sei das Unwahre und Schlechte, verdoppelt.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 296
+    Tr: The world spirit is, but is none; it is not spirit, but precisely the negative that Hegel shifted off it onto those who must obey it, and whose defeat doubles the verdict that their difference from objectivity is the untrue and the bad.
+  Den Weltgeist als Ganzes erfahren jedoch heißt, seine Negativität erfahren.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 298
+    Tr: To experience the world spirit as a whole, however, means to experience its negativity.
+  Was irrational ist am Begriff des Weltgeistes, entlehnte er der Irrationalität des Weltlaufs.
+    — Theodor W. Adorno, Negative Dialektik (1966), S. 297
+    Tr: What is irrational in the concept of the world spirit it borrowed from the irrationality of the course of the world.
   World historical individuals are heroes and benefactors of humanity, but they are typically bad men from a moral standpoint.
     — Allen W. Wood, „Hegel and Marxism“, in The Cambridge Companion to Hegel, ed. Frederick C. Beiser (1993), p. 431
   Secondly, Hegel does not present Prussia as the culmination of the historical process, and his construction of world history does not depend on any such implicit assumption.

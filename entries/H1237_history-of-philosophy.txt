@@ -98,11 +98,18 @@ Citations:
 Secondary:
   Hegel takes more seriously than any major philosopher before him the problem posed by the disagreement among the great philosophers.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 284
-  Instead of concentrating on the follies of his predecessors and then saying, as it were, “But I say unto you . . . ,” Hegel makes no point of his own originality but tries to show how the labors of the great philosophers of the past add up.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 280
   Der einzige Denker des Abendlandes, der die Geschichte des Denkens denkend erfahren hat, ist Hegel. Doch gerade er sagt über den Spruch des Anaximander nichts.
     — Martin Heidegger, Holzwege, GA 5 (1977), S. 323
     Tr: The only thinker of the West who has experienced the history of thinking in thinking is Hegel. Yet he of all people says nothing about the saying of Anaximander.
+  Obwohl ihm das Absolute als »ewig ein und dasselbe« gilt, deutet Hegel die Vielfalt philosophischer Systeme gleichwohl nicht als völlig zufällige Begebenheit; sie gilt ihm vielmehr als Ausdruck einer Art Verfallsgeschichte des Absoluten, welche zur Entzweiung der Realität geführt hat und überhaupt erst das Bedürfnis nach einer sie vereinigenden Philosophie hat aufkommen lassen.
+    — Brendan Theunissen, Hegels Phänomenologie als metaphilosophische Theorie (Hegel-Studien Beiheft 61, 2014), S. 146
+    Tr: Although the Absolute counts for him as “eternally one and the same”, Hegel nonetheless does not read the plurality of philosophical systems as a wholly contingent occurrence; it counts for him rather as the expression of a kind of history of the Absolute’s decline, which led to the diremption of reality and first gave rise to the need for a philosophy that would unite it.
+  From the basis of this principle, Hegel had roughly established parallel and corresponding relations between the order of logical concepts in logic and the order of the appearance of the philosophical systems in the history of philosophy.
+    — Alain Badiou, Joël Bellassen and Louis Mossot, The Rational Kernel of the Hegelian Dialectic (1978), tr. Tzuchien Tho (2011), p. 40
+  Hegel thus enjoins us to invert the entire history of philosophy, which constitutes a series of efforts to clearly differentiate doxa from true knowledge: for Hegel, doxa is a constitutive part of knowledge, and this is what makes truth temporal and evental.
+    — Slavoj Žižek, Absolute Recoil: Towards a New Foundation of Dialectical Materialism (2014)
+  Indeed, when one examines Hegel’s remarks about early modern philosophy as a whole in his lectures on the history of philosophy, it appears that he takes only Christian Wolff (among the rationalists) to be a purely metaphysical philosopher.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 13
   Hegel ist der Mann, der eine neue Aera des Bewußtseins erschloß, indem er die alte vollendete. […] daß das Bewußtsein über das Alte gerade schon das Neue ist, daß ein Altes eben dadurch der Geschichte anheimfällt, daß es vollkommen zum Bewußtsein gebracht wird. So ist Hegel allerdings das Neue als Altes, das Alte als Neues.
     — Friedrich Engels, Schelling und die Offenbarung (1842), MEGA I/3, S. 311 f.
     Tr: Hegel is the man who opened a new era of consciousness by completing the old one. […] that consciousness of the old is already the new, that something old falls to history precisely by being brought fully to consciousness. So Hegel is indeed the new as old, the old as new.
@@ -112,6 +119,18 @@ Secondary:
   [É]chapper réellement à Hegel suppose d’apprécier exactement ce qu’il en coûte de se détacher de lui; cela suppose de savoir jusqu’où Hegel, insidieusement peut-être, s’est approché de nous; cela suppose de savoir, dans ce qui nous permet de penser contre Hegel, ce qui est encore hégélien; et de mesurer en quoi notre recours contre lui est encore peut-être une ruse qu’il nous oppose et au terme de laquelle il nous attend, immobile et ailleurs.
     — Michel Foucault, L’ordre du discours (1971)
     Tr: Truly to escape Hegel presupposes an exact appreciation of what it costs to detach ourselves from him; it presupposes knowing how far Hegel, insidiously perhaps, has come close to us; it presupposes knowing what is still Hegelian in that which allows us to think against Hegel; and measuring how far our recourse against him is still perhaps a ruse that he sets against us, at the end of which he awaits us, motionless and elsewhere.
+  Die sog. historische Entwicklung beruht überhaupt darauf, daß die letzte Form die vergangnen als Stufen zu sich selbst betrachtet und, da sie selten und nur unter ganz bestimmten Bedingungen fähig ist, sich selbst zu kritisieren – es ist hier natürlich nicht von solchen historischen Perioden die Rede, die sich selbst als Verfallzeit vorkommen –, sie immer einseitig auffaßt. Die christliche Religion war erst fähig, zum objektiven Verständnis der frühern Mythologien zu verhelfen, sobald ihre Selbstkritik zu einem gewissen Grad, sozusagen δυνάμει, fertig war.
+    — Karl Marx, Grundrisse, Einleitung (1857), MEW 42, S. 40
+    Tr: So-called historical development rests in general on this: the latest form regards the past ones as stages toward itself and, since it is seldom able to criticize itself, and only under quite definite conditions (there is of course no question here of historical periods that appear to themselves as times of decline), always conceives them one-sidedly. The Christian religion was able to help toward an objective understanding of the earlier mythologies only once its self-criticism was to a certain degree complete, so to speak δυνάμει.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Hegel remarks somewhere that all facts and personages of great importance in world history occur, as it were, twice. He forgot to add: the first time as tragedy, the second as farce.
+    — Karl Marx, The Eighteenth Brumaire of Louis Bonaparte (1852), ch. I (tr. Padover, The Karl Marx Library, vol. 1, 1972), p. 245
+    DE: Hegel bemerkt irgendwo, daß alle großen weltgeschichtlichen Tatsachen und Personen sich sozusagen zweimal ereignen. Er hat vergessen hinzuzufügen: das eine Mal als Tragödie, das andere Mal als Farce.
+    — Karl Marx, Der achtzehnte Brumaire des Louis Bonaparte, 2. Aufl. (1869), MEW 8, S. 115
+  Instead of concentrating on the follies of his predecessors and then saying, as it were, “But I say unto you . . . ,” Hegel makes no point of his own originality but tries to show how the labors of the great philosophers of the past add up.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 280
   Es gilt weder den Bund mit dem Wissenschaftlichen in der Philosophie noch den mit dem Unwissenschaftlichen, sondern allein den Bund mit der Sache selbst, die eine und dieselbe ist von Parmenides bis zu Hegel.
     — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 19
     Tr: What counts is neither the alliance with the scientific in philosophy nor with the unscientific, but solely the alliance with the matter itself, which is one and the same from Parmenides to Hegel.
@@ -121,16 +140,6 @@ Secondary:
   Seine Philosophie steht endgültig in der Geschichte des Denkens – oder wollen wir sagen: des Seyns – als die einzigartige und noch nicht begriffene Forderung einer Auseinandersetzung mit ihr – für jegliches Denken, das nach ihr kommt.
     — Martin Heidegger, Hegel, GA 68 (1993), S. 3
     Tr: His philosophy stands definitively in the history of thinking – or shall we say: of beyng – as the unique and not yet comprehended demand for a confrontation with it, for every thinking that comes after it.
-  Die sog. historische Entwicklung beruht überhaupt darauf, daß die letzte Form die vergangnen als Stufen zu sich selbst betrachtet und, da sie selten und nur unter ganz bestimmten Bedingungen fähig ist, sich selbst zu kritisieren – es ist hier natürlich nicht von solchen historischen Perioden die Rede, die sich selbst als Verfallzeit vorkommen –, sie immer einseitig auffaßt. Die christliche Religion war erst fähig, zum objektiven Verständnis der frühern Mythologien zu verhelfen, sobald ihre Selbstkritik zu einem gewissen Grad, sozusagen δυνάμει, fertig war.
-    — Karl Marx, Grundrisse, Einleitung (1857), MEW 42, S. 40
-    Tr: So-called historical development rests in general on this: the latest form regards the past ones as stages toward itself and, since it is seldom able to criticize itself, and only under quite definite conditions (there is of course no question here of historical periods that appear to themselves as times of decline), always conceives them one-sidedly. The Christian religion was able to help toward an objective understanding of the earlier mythologies only once its self-criticism was to a certain degree complete, so to speak δυνάμει.
-  Hegel remarks somewhere that all facts and personages of great importance in world history occur, as it were, twice. He forgot to add: the first time as tragedy, the second as farce.
-    — Karl Marx, The Eighteenth Brumaire of Louis Bonaparte (1852), ch. I (tr. Padover, The Karl Marx Library, vol. 1, 1972), p. 245
-    DE: Hegel bemerkt irgendwo, daß alle großen weltgeschichtlichen Tatsachen und Personen sich sozusagen zweimal ereignen. Er hat vergessen hinzuzufügen: das eine Mal als Tragödie, das andere Mal als Farce.
-    — Karl Marx, Der achtzehnte Brumaire des Louis Bonaparte, 2. Aufl. (1869), MEW 8, S. 115
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Die spekulative Idee, die abstrakte Vorstellung wird zur treibenden Kraft der Geschichte und dadurch die Geschichte zur bloßen Geschichte der Philosophie gemacht.
     — Karl Marx, Die deutsche Ideologie (mit Engels, 1845–46), MEGA I/5, S. 179
     Tr: The speculative Idea, the abstract representation, becomes the driving force of history, and history is thereby made into the mere history of philosophy.

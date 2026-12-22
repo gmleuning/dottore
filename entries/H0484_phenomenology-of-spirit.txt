@@ -72,6 +72,11 @@ Citations:
 
 # ---- Secondary ----
 Secondary:
+  "Lordship and Bondage", "Unhappy Consciousness", "Law of the Heart", "Absolute Freedom", and so on, are not just abstract theoretical positions; what they name is always also a kind of "existential dramatization" of a theoretical position whereby a certain surplus is produced: the "dramatization" gives the lie to the theoretical position by bringing out its implicit presuppositions.
+    — Slavoj Žižek, For They Know Not What They Do: Enjoyment as a Political Factor (1991; 2nd ed. 2008), p. 142
+  Die phänomenologische Wissenschaft soll sich also gegen den isosthenen Zustand der Philosophie als solchen richten und dadurch bewirken, dass die Philosophie nicht mehr isosthen, sondern konkurrenzlos auftritt, d. h. nicht mehr »erscheinende«, sondern »wahre Wissenschaft« ist.
+    — Brendan Theunissen, Hegels Phänomenologie als metaphilosophische Theorie (Hegel-Studien Beiheft 61, 2014), S. 180
+    Tr: Phenomenological science is thus to turn against the state of equal standing in which philosophy as such finds itself, and so to bring it about that philosophy no longer appears as one rival among equals but without competitor, that is, no longer as “appearing” but as “true science”.
   Das Grosse an der Hegelschen Phänomenologie und ihrem Endresultate – der Dialektik, der Negativität als dem bewegenden und erzeugenden Princip – ist also, einmal daß Hegel die Selbsterzeugung des Menschen als einen Proceß faßt, die Vergegenständlichung als Entgegenständlichung, als Entäusserung, und als Aufhebung dieser Entäusserung; daß er also das Wesen der Arbeit faßt und den gegenständlichen Menschen, wahren, weil wirklichen Menschen, als Resultat seiner eignen Arbeit begreift.
     — Karl Marx, Ökonomisch-philosophische Manuskripte (1844), „Kritik der Hegelschen Dialektik“, MEGA I/2, S. 404 f.
     Tr: What is great in Hegel’s Phenomenology and its final result, the dialectic of negativity as the moving and generating principle, is therefore first that Hegel grasps the self-generation of the human being as a process, objectification as de-objectification, as externalization, and as the sublation of this externalization; that he therefore grasps the essence of labour and comprehends objective man, true because actual man, as the result of his own labour.
@@ -128,3 +133,9 @@ Reserve:
   Ainsi, la philosophie « dialectique » ou anthropologique de Hegel est, en dernière analyse, une philosophie de la mort (ou ce qui est la même chose : de l’athéisme).
     — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 539
     Tr: Thus Hegel’s ‘dialectical’ or anthropological philosophy is, in the last analysis, a philosophy of death (or, what is the same thing, of atheism).
+  das Bewusstseinskapitel auf antike, das Selbstbewusstseinskapitel auf hellenistische (»Stoizismus« und »Skeptizismus«) bis frühneuzeitliche und das Vernunftkapitel auf frühneuzeitliche bis zeitgenössische Positionen zu beziehen.
+    — Brendan Theunissen, Hegels Phänomenologie als metaphilosophische Theorie (Hegel-Studien Beiheft 61, 2014), S. 270
+    Tr: to relate the chapter on consciousness to ancient positions, the chapter on self-consciousness to Hellenistic (“Stoicism” and “Scepticism”) through early modern positions, and the chapter on reason to early modern through contemporary positions.
+  In Abschnitt III war behauptet worden, daß die Bestimmung ‚Das Bewußtsein unterscheidet etwas von sich, worauf es sich zugleich bezieht‘ als der formale Operator des in der Phänomenologie des Geistes eingeschlagenen Verfahrens fungiert.
+    — Konrad Cramer, „Bemerkungen zu Hegels Begriff vom Bewußtsein in der Einleitung zur Phänomenologie des Geistes“, in Der Idealismus und seine Gegenwart. Festschrift für Werner Marx, hg. Ute Guzzoni, Bernhard Rang und Ludwig Siep (1976), S. 96
+    Tr: In section III it was claimed that the determination ‘Consciousness distinguishes something from itself, to which at the same time it relates itself’ functions as the formal operator of the procedure taken up in the Phenomenology of Spirit.

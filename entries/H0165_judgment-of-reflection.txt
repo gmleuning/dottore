@@ -58,3 +58,8 @@ Citations:
     — The Science of Logic (tr. di Giovanni)
     DE: Aber indem das Urteil der Reflexion nicht bloß ein Positives ist, so geht die Negation nicht direkt das Prädikat an, das nicht inhäriert, sondern das Ansich seiende ist.
     — Wissenschaft der Logik II, Werke 6, S. 328
+
+# ---- Secondary ----
+Secondary:
+  The crucial feature of the judgement of reflection is therefore that within it, some contingent individuality is posited in relation to some determination which is no longer its indifferent, abstract-universal property, but its essential determination.
+    — Slavoj Žižek, For They Know Not What They Do: Enjoyment as a Political Factor (1991; 2nd ed. 2008), p. 120

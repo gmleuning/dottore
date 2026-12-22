@@ -52,3 +52,8 @@ Citations:
     — Encyclopedia §173, Addition (tr. Geraets, Suchting and Harris)
     DE: In der Tat ist jedoch dieses unendliche Urteil nicht bloß als eine zufällige Form des subjektiven Denkens zu betrachten, sondern es ergibt sich dasselbe als das nächste dialektische Resultat der vorangehenden unmittelbaren Urteile (des positiven und des einfach negativen), deren Endlichkeit und Unwahrheit darin ausdrücklich zutage kommt.
     — Enzyklopädie I: Die Wissenschaft der Logik, §173 Zusatz, Werke 8, S. 325
+
+# ---- Secondary ----
+Secondary:
+  The “speculative proposition” is thus a proposition whose terms are not comparable.
+    — Slavoj Žižek, The Most Sublime Hysteric: Hegel with Lacan (1988; tr. 2014), p. 92

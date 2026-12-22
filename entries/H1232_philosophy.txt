@@ -130,21 +130,32 @@ Citations:
 
 # ---- Secondary ----
 Secondary:
-  For Hegel, too, philosophy was a kind of therapy—but in the tradition of Spinoza and the Stoics.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 107
   there are, strictly speaking, no branches; philosophy is a totality nourished as much by man’s thinking about ethics and his study of art and literature as it is by reading epistemology and metaphysics.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 89
   Philosophie, die einmal überholt schien, erhält sich am Leben, weil der Augenblick ihrer Verwirklichung versäumt ward. Das summarische Urteil, sie habe die Welt bloß interpretiert, sei durch Resignation vor der Realität verkrüppelt auch in sich, wird zum Defaitismus der Vernunft, nachdem die Veränderung der Welt mißlang.
     — Theodor W. Adorno, Negative Dialektik (1966), S. 13
     Tr: Philosophy, which once seemed outmoded, lives on because the moment of its realization was missed. The summary verdict that it merely interpreted the world, and is crippled in itself by resignation before reality, becomes a defeatism of reason after the attempt to change the world miscarried.
-  Philosophy has the same ‘content’ as, but differs in ‘form’ from, art and, more especially, religion.
-    — Michael Inwood, A Hegel Dictionary (1992), p. 221
-  Aber nicht Hegels Philosophie ist niedergebrochen, sondern seine Zeitgenossen und Nachkommen sind noch nicht einmal aufgestanden, um sich mit seiner Höhe zu messen.
-    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 57
-    Tr: But it is not Hegel’s philosophy that collapsed; rather his contemporaries and successors have not yet even stood up to measure themselves against its height.
   Das Einzigartige der Philosophie Hegels besteht zuerst darin, daß es über sie hinaus einen höheren Standpunkt des Selbstbewußtseins des Geistes nicht mehr gibt.
     — Martin Heidegger, Hegel, GA 68 (1993), S. 3f.
     Tr: What is unique in Hegel’s philosophy lies first in this: beyond it there is no longer any higher standpoint of the self-consciousness of spirit.
+  Il n'en est pas moins vrai qu'il y a au fond de sa philosophie un élément tragique, romantique, religieux, et que si en faire le tout de la philosophie de Hegel constituerait une erreur, cependant le tout de cette philosophie en est comme coloré.
+    — Jean Wahl, Le malheur de la conscience dans la philosophie de Hegel (1929), p. 1
+    Tr: It is no less true that at the bottom of his philosophy there is a tragic, romantic, religious element, and that while making it the whole of Hegel’s philosophy would be a mistake, the whole of that philosophy is nonetheless as if coloured by it.
+  Philosophy has exactly the same content as art and religion, excepting that which art took in the form of direct apprehension and religion took in the form of feeling and imagery, philosophy grasps as thought.
+    — John Dewey, Lecture on Hegel (1897), in John Dewey’s Philosophy of Spirit, ed. John R. Shook and James A. Good (2010), p. 174
+  His whole argument that 'philosophy stops short of religion' is directed against Kant's practical philosophy, and is founded on Kant's own conception of theoretical philosophy as Hegel understands it.
+    — H. S. Harris, Hegel’s Development: Toward the Sunlight 1770–1801 (1972), p. 379
+  Die Philosophie verheimlicht es nicht. Das Bekenntniß des Prometheus „ἁπλῷ λόγῳ, τοὺς πάντας ἐχθαίρω θεούς“ ist ihr eigenes Bekenntniß, ihr eigener Spruch gegen alle himmlischen und irdischen Götter, die das menschliche Selbstbewußtsein nicht als die oberste Gottheit anerkennen.
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Vorrede, MEGA I/1, S. 14
+    Tr: Philosophy makes no secret of it. The confession of Prometheus, "in a word, I hate all the gods", is its own confession, its own verdict against all gods in heaven and on earth who do not recognize human self-consciousness as the highest divinity.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  For Hegel, too, philosophy was a kind of therapy—but in the tradition of Spinoza and the Stoics.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 107
+  Aber nicht Hegels Philosophie ist niedergebrochen, sondern seine Zeitgenossen und Nachkommen sind noch nicht einmal aufgestanden, um sich mit seiner Höhe zu messen.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 57
+    Tr: But it is not Hegel’s philosophy that collapsed; rather his contemporaries and successors have not yet even stood up to measure themselves against its height.
   Bis zur Vollendung des deutschen Idealismus bleibt die Philosophie noch gestützt und geschützt durch die Fraglosigkeit ihrer Grundstellung (Gewißheit) und durch die allgemeine Zielsetzung und Deutung des Seienden im Ganzen (Christlichkeit).
     — Martin Heidegger, Hegel, GA 68 (1993), S. 53
     Tr: Up to the completion of German Idealism, philosophy remains supported and sheltered by the unquestioned character of its basic position (certainty) and by the general setting of goals for, and interpretation of, beings as a whole (Christianity).
@@ -157,12 +168,6 @@ Secondary:
   Hegels Deutung des Wortes »Philosophie« als »Liebe zum Wissen«; hierin steckt bereits sein eigener Begriff des »Wissens« – im Sinne der Selbstgewißheit des transzendentalen Bewußtseins – das ist die neuzeitliche Bestimmung des Wesens der »Metaphysik«.
     — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 286
     Tr: Hegel’s interpretation of the word ‘philosophy’ as ‘love of knowing’: in this already lies his own concept of ‘knowing’ – in the sense of the self-certainty of transcendental consciousness – that is the modern determination of the essence of ‘metaphysics’.
-  Die Philosophie verheimlicht es nicht. Das Bekenntniß des Prometheus „ἁπλῷ λόγῳ, τοὺς πάντας ἐχθαίρω θεούς“ ist ihr eigenes Bekenntniß, ihr eigener Spruch gegen alle himmlischen und irdischen Götter, die das menschliche Selbstbewußtsein nicht als die oberste Gottheit anerkennen.
-    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Vorrede, MEGA I/1, S. 14
-    Tr: Philosophy makes no secret of it. The confession of Prometheus, "in a word, I hate all the gods", is its own confession, its own verdict against all gods in heaven and on earth who do not recognize human self-consciousness as the highest divinity.
-
-# ---- Reserve (not shown on the page) ----
-Reserve:
   Die Philosophie nicht mehr Weg zum Wissen – dieses außerhalb als zu erstrebendes Ziel – sondern das Wissen selbst ist der Weg.
     — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 286
     Tr: Philosophy no longer the way to knowing – knowing lying outside as a goal to be striven for – but knowing itself is the way.
