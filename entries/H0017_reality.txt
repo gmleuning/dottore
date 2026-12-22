@@ -5,38 +5,60 @@ Gloss: What a thing positively is, taken as plain fact, with what it excludes le
 HGloss: Quality with the accent on its being: determinateness counted as purely positive, the negation it contains concealed.
 
 N:
-  reality, positivity, affirmation, affirmativeness, positiveness
-  actuality
-  realitas
+  reality, realness, positivity, affirmation, affirmativeness, positiveness, the positive
+  actuality &c H0138, factuality, facticity, factualness; matter of fact, brute fact, hard fact, plain fact, the facts of the case
+  realitas [Lat.], thinghood, thingness, whatness, quiddity; positive content, substance, substantiveness
+  existence &c (determinate being) H0013, presence, objectivity, concreteness, tangibility, solidity
+  perfection, positive predicate; the real, the most real being, ens realissimum [Lat.]; omnitudo realitatis [Lat.], the sum total of all realities
+  realization, embodiment, materialization, fulfilment; genuineness, authenticity, the real thing, the genuine article
+  empirical reality, objective reality, formal reality; realism, realist
   reality and negation
 
 V:
-  affirm, posit, assert
+  affirm, posit, assert, lay down
+  be real, be so, be the case, hold, hold good, obtain
+  realize, make real, bring about, bring into being, carry out, put into effect, embody, give body to; materialize, take shape, come true
 
 Adj:
-  real, positive, affirmative
+  real, positive, affirmative; actual, factual, objective, substantive, substantial
+  concrete, tangible, palpable, solid; genuine, authentic, bona fide, veritable
+  realized, embodied; realistic, realist
 
 Adv:
-  positively; in reality, in point of fact
+  positively, affirmatively; in reality, in point of fact, in fact, in effect, in deed, in truth
+  really, actually, factually, substantially; genuinely, truly
 
 F:
-  German: Realität, Wirklichkeit, Sachheit
-  Latin: via affirmativa, actualitas
-  Greek: kataphasis
-  French: réalité
+  German: Realität, Wirklichkeit, Sachheit, Sachhaltigkeit, das Reale, das Positive
+  Latin: via affirmativa, realitas, realitas obiectiva, actualitas, res
+  Greek: kataphasis, hyparxis
+  French: réalité, le réel
   Italian: realtà, realtà effettiva, effettualità
   Spanish: realidad, efectividad
+  Sanskrit: satya [the real, truth], tattva [thatness]
 
 Phr:
   for real
+  the hard facts, the cold facts
+  human kind cannot bear very much reality [T. S. Eliot]
+  hundert wirkliche Taler enthalten nicht das mindeste mehr, als hundert mögliche [Ger.] [Kant]
 
 # ---- Hegel ----
-Def: Reality is quality with the accent on its being an existent. Because quality is determinateness, reality also contains negation, but in reality this is concealed, so that it counts only as something positive from which negating, restriction and lack are excluded. The word can seem ambiguous: mere empirical reality can mean worthless existence, while to say that thoughts or theories have no reality is to deny them actuality. The old metaphysics defined God as the sum-total of all realities, each a perfection containing no negation; but reality thought without negation loses all determinateness and becomes abstract being, the same empty absolute in which all is one. Taken in its determinateness, the sum-total of all realities is just as much the sum-total of all negations.
+Def: Reality is quality with the accent on its being an existent. Because quality is determinateness, reality also contains negation, but in reality this is concealed, so that it counts only as something positive from which negating, restriction and lack are excluded. The word can seem ambiguous: mere empirical reality can mean worthless existence, while to say that thoughts or theories have no reality is to deny them actuality. The old metaphysics defined God as the sum-total of all realities, each a perfection containing no negation; but reality thought without negation loses all determinateness and becomes abstract being, the same empty absolute in which all is one. Taken in its determinateness, the sum-total of all realities is just as much the sum-total of all negations, and in the end absolute contradiction in itself. In ordinary speech reality means that something inner, a plan or an intention, has come out into existence, or else that a thing agrees with its concept, and in this second sense reality is no longer distinct from ideality. So the true infinite, not the finite, is reality in the higher sense: the finite is a reality that is not adequate to its concept.
 Texts:
   The Science of Logic
     The Doctrine of Being › Existence › Existence as such › Quality
+    The Doctrine of Being › Existence › Existence as such › Something
+    The Doctrine of Being › Existence › Infinity › Affirmative infinity
+    The Doctrine of Essence › The determinations of reflection › Contradiction
+    The Doctrine of the Concept › The idea
   The Encyclopaedia Logic
+    §86
     §91
+  The Philosophy of Nature
+    §261
+  The Philosophy of Mind
+    §386
 Citations:
   Quality, in the distinct value of existent, is reality; … Both are an existence, but in reality, as quality with the accent on being an existent, that it is determinateness and hence also negation is concealed; reality only has, therefore, the value of something positive from which negating, restriction, lack, are excluded.
     — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
@@ -58,16 +80,65 @@ Citations:
     — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
     DE: Die Realität, wie sie in jener Definition Gottes als bestimmte Qualität genommen wird, über ihre Bestimmtheit hinausgeführt, hört auf, Realität zu sein; sie wird zum abstrakten Sein; Gott als das rein Reale in allem Realen oder als Inbegriff aller Realitäten ist dasselbe Bestimmungs- und Gehaltlose, was das leere Absolute, in dem alles eins ist.
     — Wissenschaft der Logik I, Werke 5, S. 120
+  If, on the contrary, reality is taken in its determinateness, then, since it essentially contains the moment of the negative, the sum-total of all realities becomes just as much a sum-total of all negations, the sum-total of all contradictions …
+    — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
+    DE: Wird dagegen die Realität in ihrer Bestimmtheit genommen, so wird, da sie wesentlich das Moment des Negativen enthält, der Inbegriff aller Realitäten ebensosehr zu einem Inbegriff aller Negationen, dem Inbegriff aller Widersprüche …
+    — Wissenschaft der Logik I, Werke 5, S. 120
+  Reality itself contains negation; it is existence, not indeterminate or abstract being.
+    — The Science of Logic, Existence as such › Something (tr. di Giovanni)
+    DE: Die Realität enthält selbst die Negation, ist Dasein, nicht unbestimmtes, abstraktes Sein.
+    — Wissenschaft der Logik I, Werke 5, S. 122
+  True infinity, thus taken in general as existence posited as affirmative in contrast to abstract negation, is reality in a higher sense than it was earlier as simply determined; it has now obtained a concrete content. It is not the finite which is the real, but rather the infinite.
+    — The Science of Logic, Infinity › Affirmative infinity (tr. di Giovanni)
+    DE: Die wahrhafte Unendlichkeit so überhaupt als Dasein, das als affirmativ gegen die abstrakte Negation gesetzt ist, ist die Realität in höherem Sinn als die früher einfach bestimmte; sie hat hier einen konkreten Inhalt erhalten. Das Endliche ist nicht das Reale, sondern das Unendliche.
+    — Wissenschaft der Logik I, Werke 5, S. 164
+  And if the distinction differentiating them is then taken with greater precision, the difference turns into opposition and consequently into contradiction, and the sum-total of all realities in general into absolute internal contradiction.
+    — The Science of Logic, The determinations of reflection › Contradiction, Remark 3 (tr. di Giovanni)
+    DE: Näher den Unterschied der Realität genommen, so wird er aus der Verschiedenheit zum Gegensatze und damit zum Widerspruch und der Inbegriff aller Realitäten überhaupt zum absoluten Widerspruch in sich selbst.
+    — Wissenschaft der Logik II, Werke 6, S. 78
+  For the concept is as such itself already the identity of itself and reality; for the indeterminate expression “reality” means nothing but determinate being, and this the concept possesses in its particularity and singularity.
+    — The Science of Logic, The idea (tr. di Giovanni)
+    DE: Der Begriff als solcher ist nämlich selbst schon die Identität seiner und der Realität; denn der unbestimmte Ausdruck Realität heißt überhaupt nichts anderes als das bestimmte Sein; dies aber hat der Begriff an seiner Besonderheit und Einzelheit.
+    — Wissenschaft der Logik II, Werke 6, S. 466
+  That is to say, one has to abstract from the restrictedness which is [there] in every reality, so that God is only what is real in all reality, the Supremely Real.
+    — Encyclopedia §86, Remark (tr. Geraets, Suchting and Harris)
+    DE: Es soll nämlich von der Beschränktheit, die in jeder Realität ist, abstrahiert werden, so daß Gott nur das Reale in aller Realität, das Allerrealste sei.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §86, Werke 8, S. 183
+  We speak, for instance, of the reality of a plan or of an intention, and we understand by this that such things are no longer merely something inner and subjective, but have moved out into being-there.
+    — Encyclopedia §91, Addition (tr. Geraets, Suchting and Harris)
+    DE: Man spricht so z. B. von der Realität eines Plans oder einer Absicht und versteht dann darunter, daß dergleichen nicht mehr ein nur Inneres, Subjektives, sondern ins Dasein herausgetreten sei.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §91 Zusatz, Werke 8, S. 196
+  Here it is not a question of what is immediately and externally there, but rather of the correspondence between what is there and its concept. Interpreted in this way, however, reality is not distinct from ideality, which we shall first become acquainted with as being-for-itself.
+    — Encyclopedia §91, Addition (tr. Geraets, Suchting and Harris)
+    DE: Hier ist es nicht das unmittelbare, äußere Dasein, um welches es sich handelt, sondern vielmehr die Übereinstimmung eines Daseienden mit seinem Begriff. So aufgefaßt ist dann aber die Realität auch nicht weiter von der Idealität, die wir zunächst als Fürsichsein kennenlernen werden, unterschieden.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §91 Zusatz, Werke 8, S. 196f.
+  Matter is the first reality, existent being-for-self; it is not merely the abstract being, but the positive existence of Space, which, however, excludes other spaces.
+    — Encyclopedia §261, Addition (tr. Miller)
+    DE: Die Materie ist die erste Realität, das daseiende Fürsichsein; sie ist nicht nur abstraktes Sein, sondern positives Bestehen des Raums, aber als ausschließend anderen Raum.
+    — Enzyklopädie II: Die Naturphilosophie, §261 Zusatz, Werke 9, S. 60
+  … the finite is a reality that is not adequate to its concept.
+    — Encyclopedia §386, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: … das Endliche eine ihrem Begriffe nicht gemäße Realität ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §386 Zusatz, Werke 10, S. 36
 
 # ---- Secondary ----
 Secondary:
   Quality itself takes two forms – affirmative quality, or reality, and negative quality, or negation. Neither quality stands alone, but each is merely one side of quality and, as such, is inseparable from the other.
     — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 192
+  To remove negation from reality, however, is ultimately to deprive it of determinacy, and so to reduce it to pure indeterminate being, which vanishes in turn into nothing.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 167
   In Kant’s table “reality” is paired directly with “negation”; and the triad of “reality, negation, limitation” is an evident guiding thread for Fichte’s theory of the Ego.
     — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 463
   On devrait distinguer entre la réalité dialectique (anthropologique), c’est-à-dire impliquant la Négativité, et la réalité du monde naturel, qui n’est pas dialectique et reste identique à elle-même.
     — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 64
     Tr: One ought to distinguish between dialectical (anthropological) reality, that is, reality that involves Negativity, and the reality of the natural world, which is not dialectical and remains identical with itself.
+  It is also essential to translate Wirklichkeit and wirklich as actuality and actual, not as reality and real. The baby is real enough, but if we think in terms of the contrast of potentiality and actuality we can say that “the newborn child” lacks “perfect actuality.”
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 381
+  The truth which lay below it was that all thinking involved, like the process of reality itself, a union of affirmative and negative, or of universal and particular factors.
+    — John Dewey, Lecture on Hegel (1897), in John Dewey’s Philosophy of Spirit, ed. John R. Shook and James A. Good (2010), p. 106
+  C’est sa négativité qui fait de l’esprit le véritable absolu. Il faut en effet une réalité absolue, écrivait Hegel dans le Glauben und Wissen, une réalité non dualistique; mais il faut aussi une négativité non dualistique, une infinité, un néant.
+    — Jean Wahl, Le malheur de la conscience dans la philosophie de Hegel (1929; 2nd ed. 1951), p. 97
+    Tr: It is its negativity that makes spirit the true absolute. For there must be, Hegel wrote in Faith and Knowledge, an absolute reality, a non-dualistic reality; but there must also be a non-dualistic negativity, an infinity, a nothingness.
 
 # ---- Reserve (not shown on the page) ----
 Reserve:
@@ -79,3 +150,12 @@ Reserve:
     — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 202
   In his account of determinate being (Dasein), Hegel argues that reality and negation are both forms of quality. Reality, however, is quality with an affirmative, rather than a negative, “accent”.
     — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 4
+  Reality is “quality with the accent on being”, whereas negation is quality with the accent on non-being.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 163
+  Reality as quality, as determinate, must contain negation, but reality as reality conceals that fact from view.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 167
+  Hegel is not describing a process in time, but he sets out the logic that requires being to be reality and negation.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 169
+  L’Identité et la Négativité n’existent pas réellement à l’état isolé; tout comme la Totalité elle-même, elles ne sont que des aspects complémentaires d’un seul et même être réel.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 480
+    Tr: Identity and Negativity do not really exist in isolation; just like Totality itself, they are only complementary aspects of one and the same real being.
