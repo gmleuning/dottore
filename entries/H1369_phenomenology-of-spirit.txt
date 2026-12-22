@@ -59,10 +59,6 @@ Citations:
 Secondary:
   The basic idea of the Phenomenology of the Spirit is that a philosopher should not confine himself to views that have been held but penetrate behind these to the human reality they reflect.
     — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 133
-  To remain faithful to his conception, Hegel must never condemn any view from his own point of view, externally: his criticism must always be internal and consist in taking each view more seriously than its professed opponents take it.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 148
-  The idea of arranging all significant points of view in such a single sequence, on a ladder that reaches from the crudest to the most mature, is as dazzling to contemplate as it is mad to try seriously to implement it.
-    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 149
   Sie wäre nichts anderes als die volle, unreduzierte Erfahrung im Medium begrifflicher Reflexion; sogar die »Wissenschaft von der Erfahrung des Bewußtseins« degradierte die Inhalte solcher Erfahrung zu Exempeln der Kategorien.
     — Theodor W. Adorno, Negative Dialektik (1966), S. 23
     Tr: It would be nothing other than full, unreduced experience in the medium of conceptual reflection; even the "Science of the Experience of Consciousness" degraded the contents of such experience to examples of the categories.
@@ -71,20 +67,33 @@ Secondary:
   Indépendamment de ce qu’en pense Hegel, la Phénoménologie est une anthropologie philosophique. Son thème, c’est l’homme en tant qu’humain, l’être réel dans l’histoire.
     — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 39
     Tr: Independently of what Hegel thinks of it, the Phenomenology is a philosophical anthropology. Its theme is man as human, real being in history.
-  Nur Hegel hat die Phänomenologie denken können; niemand vor ihm und niemand nach ihm vermag dieses Denken zu sein.
-    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 320
-    Tr: Only Hegel could think the Phenomenology; no one before him and no one after him is able to be this thinking.
   Die Phänomenologie des Geistes hat deshalb im Enzyklopädie-System eine Doppelstellung: Sie ist in gewisser Weise grundlegender Teil für das System und ist doch wieder selbst nur zugehöriger Bestandteil innerhalb des Systems.
     — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 12
     Tr: The Phenomenology of Spirit therefore has a double position in the Encyclopaedia system: in a certain way it is the foundational part for the system, and yet it is again itself only a constituent belonging within the system.
-  Phänomenologie des Geistes heißt das eigentliche und ganze Auftreten des Geistes. Vor wem? Vor ihm selbst!
-    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 34
-    Tr: Phenomenology of spirit means the proper and whole appearing of spirit. Before whom? Before itself!
   The Phenomenology is nothing but a phenomenological Logic.
     — Ludwig Feuerbach, Towards a Critique of Hegel’s Philosophy (1839), in The Fiery Brook, tr. Zawar Hanfi (1972), p. 79
+  Aristotle formulated the great truth that man is a 'political animal', it was left to Hegel to concretize it in the Phenomenology by adding that he was also 'an historical animal'.
+    — Georg Lukács, The Young Hegel (1948), tr. Rodney Livingstone (1975), p. 469
+  In the Phenomenology, it is the "historical proof" that matters most; that is what is signalized by Hegel's decision (reached quite late in the process of composition) to change the subtitle of his "first part" from "Science of the Experience of Consciousness" to "The Phenomenology of Spirit."
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 11
+  Que le point de vue de la Phénoménologie corresponde au point de vue d'une philosophie de la conscience, antérieur au savoir de l'identité, Hegel lui-même en témoigne quand, dans l'Encyclopédie des sciences philosophiques, il remarque que la Phénoménologie représente exactement la position de Kant et même de Fichte.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 13
+    Tr: That the standpoint of the Phenomenology corresponds to that of a philosophy of consciousness, prior to the knowledge of identity, Hegel himself attests when, in the Encyclopaedia of the Philosophical Sciences, he remarks that the Phenomenology represents exactly the position of Kant and even of Fichte.
+  To my mind – though Hegel does not make this point himself – it is also necessary at (or before) the start of logic to sever the connection with phenomenology in another sense: for the logician must abstract from some of the concepts that are said at the end of phenomenology to form a unity in pure or absolute knowing.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 126
 
 # ---- Reserve (not shown on the page) ----
 Reserve:
+  To remain faithful to his conception, Hegel must never condemn any view from his own point of view, externally: his criticism must always be internal and consist in taking each view more seriously than its professed opponents take it.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 148
+  The idea of arranging all significant points of view in such a single sequence, on a ladder that reaches from the crudest to the most mature, is as dazzling to contemplate as it is mad to try seriously to implement it.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 149
+  Nur Hegel hat die Phänomenologie denken können; niemand vor ihm und niemand nach ihm vermag dieses Denken zu sein.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 320
+    Tr: Only Hegel could think the Phenomenology; no one before him and no one after him is able to be this thinking.
+  Phänomenologie des Geistes heißt das eigentliche und ganze Auftreten des Geistes. Vor wem? Vor ihm selbst!
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 34
+    Tr: Phenomenology of spirit means the proper and whole appearing of spirit. Before whom? Before itself!
   Daß es sofort absolut beginnt, ist in der Ordnung. Denn absolut kann nur sofort – oder gar nie –, nicht aber allmählich begonnen werden. Das Werk kommt uns mit dem Anspruch entgegen, daß wir selbst ständig absolut uns verhalten; und was möchte schwieriger bleiben für das Endlichste, als unendlich zu sein?
     — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 112
     Tr: That it begins absolutely at once is in order. For one can begin absolutely only at once, or never, but not gradually. The work comes to us with the claim that we ourselves comport ourselves absolutely at all times; and what could remain more difficult for the most finite than to be infinite?
