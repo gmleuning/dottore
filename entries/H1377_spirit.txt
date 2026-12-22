@@ -82,3 +82,8 @@ Citations:
     — The Philosophy of Right §4, Addition (tr. Nisbet)
     DE: Der Geist ist das Denken überhaupt, und der Mensch unterscheidet sich vom Tier durch das Denken. Aber man muß sich nicht vorstellen, daß der Mensch einerseits denkend, andererseits wollend sei und daß er in der einen Tasche das Denken, in der anderen das Wollen habe, denn dies wäre eine leere Vorstellung.
     — Grundlinien der Philosophie des Rechts, §4 Zusatz, Werke 7, S. 46
+
+# ---- Secondary ----
+Secondary:
+  This is Hegel's ontogenetic principle and his answer to the question whether he is concerned with the spirit of the individual or with the Weltgeist: even as the embryo has to recapitulate in abbreviated form the stages of organic evolution, the individual spirit must recapitulate in condensed form the Bildung of the human spirit.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 403
