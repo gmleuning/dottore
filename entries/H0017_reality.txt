@@ -1,0 +1,76 @@
+# 17 Reality
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such › ii. Quality
+G: Realität
+Gloss: What a thing positively is, taken as plain fact, with what it excludes left out of view.
+HGloss: Quality with the accent on its being: determinateness counted as purely positive, the negation it contains concealed.
+
+N:
+  reality, positivity, affirmation, affirmativeness, positiveness
+  actuality
+  realitas
+  reality and negation
+
+V:
+  affirm, posit, assert
+
+Adj:
+  real, positive, affirmative
+
+Adv:
+  positively; in reality, in point of fact
+
+F:
+  German: Realität, Wirklichkeit, Sachheit
+  Latin: via affirmativa, actualitas
+  Greek: kataphasis
+  French: réalité
+  Italian: realtà, realtà effettiva, effettualità
+  Spanish: realidad, efectividad
+
+Phr:
+  for real
+
+# ---- Hegel ----
+Def: Reality is quality with the accent on its being an existent. Because quality is determinateness, reality also contains negation, but in reality this is concealed, so that it counts only as something positive from which negating, restriction and lack are excluded. The word can seem ambiguous: mere empirical reality can mean worthless existence, while to say that thoughts or theories have no reality is to deny them actuality. The old metaphysics defined God as the sum-total of all realities, each a perfection containing no negation; but reality thought without negation loses all determinateness and becomes abstract being, the same empty absolute in which all is one. Taken in its determinateness, the sum-total of all realities is just as much the sum-total of all negations.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Existence › Existence as such › Quality
+  The Encyclopaedia Logic
+    §91
+Citations:
+  Quality, in the distinct value of existent, is reality; … Both are an existence, but in reality, as quality with the accent on being an existent, that it is determinateness and hence also negation is concealed; reality only has, therefore, the value of something positive from which negating, restriction, lack, are excluded.
+    — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
+    DE: Die Qualität, so daß sie unterschieden als seiende gelte, ist die Realität; … Beide sind ein Dasein; aber in der Realität als Qualität mit dem Akzente, eine seiende zu sein, ist es versteckt, daß sie die Bestimmtheit, also auch die Negation enthält; die Realität gilt daher nur als etwas Positives, aus welchem Verneinung, Beschränktheit, Mangel ausgeschlossen sei.
+    — Wissenschaft der Logik I, Werke 5, S. 118
+  As determinacy that [simply] is vis-à-vis the negation which it contains but which is distinct from it, quality is reality.
+    — Encyclopedia §91 (tr. Geraets, Suchting and Harris)
+    DE: Die Qualität als seiende Bestimmtheit gegenüber der in ihr enthaltenen, aber von ihr unterschiedenen Negation ist Realität.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §91, Werke 8, S. 196
+  Reality is quality, existence; it therefore contains the moment of the negative and is the determinate being that it is only through it.
+    — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
+    DE: Die Realität ist Qualität, Dasein; damit enthält sie das Moment des Negativen und ist allein dadurch das Bestimmte, das sie ist.
+    — Wissenschaft der Logik I, Werke 5, S. 119
+  But when it is said of thoughts, concepts, theories, that they have no reality, this means that there is no actuality to them.
+    — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
+    DE: Wenn aber von Gedanken, Begriffen, Theorien gesagt wird, sie haben keine Realität, so heißt dies, daß ihnen keine Wirklichkeit zukomme …
+    — Wissenschaft der Logik I, Werke 5, S. 119
+  When reality, taken in the sense of a determinate quality as in the said definition of God, is made to transgress its determinateness, it ceases to be reality; it becomes abstract being; God as the pure reality in all realities, or as the sum-total of all realities, is the same empty absolute, void of determination and content, in which all is one.
+    — The Science of Logic, Existence as such › Quality, Remark (tr. di Giovanni)
+    DE: Die Realität, wie sie in jener Definition Gottes als bestimmte Qualität genommen wird, über ihre Bestimmtheit hinausgeführt, hört auf, Realität zu sein; sie wird zum abstrakten Sein; Gott als das rein Reale in allem Realen oder als Inbegriff aller Realitäten ist dasselbe Bestimmungs- und Gehaltlose, was das leere Absolute, in dem alles eins ist.
+    — Wissenschaft der Logik I, Werke 5, S. 120
+
+# ---- Secondary ----
+Secondary:
+  Quality itself takes two forms – affirmative quality, or reality, and negative quality, or negation. Neither quality stands alone, but each is merely one side of quality and, as such, is inseparable from the other.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 192
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Thus, although reality conceals negation in itself, being real is clearly distinct from being negative.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 193
+  Reality thus appears to be independent of negation, and vice versa, although each is in fact just as much a moment as the other is.
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 286
+  Whereas the category of something is a further development of reality (and ultimately of being), the thought of limit is a further development of negation (and ultimately of nothing).
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 202
+  In his account of determinate being (Dasein), Hegel argues that reality and negation are both forms of quality. Reality, however, is quality with an affirmative, rather than a negative, “accent”.
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 4

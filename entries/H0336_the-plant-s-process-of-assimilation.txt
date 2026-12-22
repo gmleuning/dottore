@@ -1,0 +1,41 @@
+# 336 The Plant's Process of Assimilation
+# Nature › 3. Organics › II. Plant Nature
+G: Assimilationsprozess der Pflanze
+Gloss: The plant's taking in of what it needs from its surroundings.
+HGloss: The plant's process with the elements, its turning outward toward light, air and water.
+
+N:
+  the plant's process of assimilation; assimilation, nutrition, absorption, uptake, photosynthesis, transpiration, respiration
+  plant assimilation, intake, nourishment from light air and water
+
+V:
+  assimilate, absorb, take up, draw up, photosynthesize, transpire, feed
+  take in
+
+Adj:
+  assimilative, absorptive, nutritive, photosynthetic
+  absorbent
+
+Adv:
+  by assimilation
+  from its surroundings
+
+Phr:
+  the plant drinks the sun
+  to draw nourishment
+  to drink in
+
+# ---- Hegel ----
+Def: The plant's assimilation is its self-specifying process outward, directly bound up with formation: the seed germinates only when stimulated from outside, and root and leaf are turned toward earth and water, light and air. Its outer nature is not individualized things but the elements, and its return into itself yields no self-feeling.
+Texts:
+  The Philosophy of Nature
+    §347
+Citations:
+  The seed germinates only when stimulated from outside; and, in the process of formation, the diremption into root and leaf is itself a diremption into the direction of earth and water and that of light and air
+    — Encyclopedia §347 (tr. Miller)
+    DE: … und die Diremtion des Gestaltens in Wurzel und Blatt ist selbst Diremtion in die Richtung nach Erde und Wasser und in die nach Licht und Luft, in die Einsaugung des Wassers und in die durch Blatt und Rinde wie durch Licht und Luft vermittelte Assi- ,f Link …
+    — Enzyklopädie II: Die Naturphilosophie, §347, Werke 9, S. 411
+  External Nature with which the plant stands in relationship is not Nature as individualized, but the Elements.
+    — Encyclopedia §347, Addition (tr. Miller)
+    DE: … wozu sich die Pflanze verhält, sind die Elemente, nicht das Individualisierte.
+    — Enzyklopädie II: Die Naturphilosophie, §347 Zusatz, Werke 9, S. 413

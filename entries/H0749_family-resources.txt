@@ -1,0 +1,38 @@
+# 749 Family Resources
+# Spirit › 2. Objective Spirit › III. Ethical Life › α. Family
+G: Vermögen der Familie
+Gloss: The property held by a family.
+HGloss: The family's external existence, its property, a common possession.
+
+N:
+  family resources; family property, family fortune, patrimony, estate, household goods, family capital, heritage, endowment
+  dower, dowry, jointure, appanage, inheritance, legacy &c H0695, paternal estate
+  family estate, means, substance, livelihood, the family's permanent possession
+
+V:
+  provide, maintain, husband, manage
+  earn, administer, support
+
+Adj:
+  patrimonial, domestic, familial, hereditary
+  household
+
+Adv:
+  in common, for the family
+  as family property
+
+Phr:
+  the family fortune
+  the family silver
+  to keep it in the family
+
+# ---- Hegel ----
+Def: Family resources are the family's external existence as a universal and enduring person: possessions determined as permanent and secure, not mere property. In them the arbitrariness of an individual's needs and the selfishness of desire are transformed into care and gain for a common purpose, something ethical.
+Texts:
+  The Philosophy of Right
+    §§170–172
+Citations:
+  It is not merely property which a family possesses; as a universal and enduring person, the family requires possessions specifically determined as permanent and secure, i.e. it requires resources.
+    — The Philosophy of Right §170 (tr. Knox, rev. Houlgate)
+    DE: Die Familie hat nicht nur Eigentum, sondern für sie als allgemeine und fortdauernde Person tritt das Bedürfnis und die Bestimmung eines bleibenden und sicheren Besitzes, eines Vermögens ein.
+    — Grundlinien der Philosophie des Rechts, §170, Werke 7, S. 323

@@ -1,0 +1,72 @@
+# 97 External Reflection
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › α. Shine › c. Reflection
+G: Äußere Reflexion
+Gloss: Reflection that starts from something given from outside and thinks about it; ordinary reflection on a datum.
+HGloss: Reflection that finds the immediate given and goes from it to its essence, external reflection.
+
+N:
+  external reflection; outside view, outsider's view, spectator's view, third-person standpoint, detached observation, observation; reflection upon a datum, consideration of the given; comparison &c H0671, collation, juxtaposition; abstraction, generalization, subsumption under rules; reflective judgment; ratiocination; armchair reasoning, mere reflection; external standpoint, view from nowhere; outside perspective, etic perspective
+  contrast, identification, comparative estimate, relative estimate, relativity
+  outer reflection, reflection upon a given, the reflection of the understanding, presupposing reflection
+  externality
+
+V:
+  reflect upon, consider, observe, survey, examine, inspect, compare, collate, juxtapose &c H0230, abstract, generalize, subsume; look at from outside, take a detached view, stand back, stand apart
+  scrutinize, review
+  compare to, compare with, confront, place side by side, set against one another, pit against one another, balance
+  look, view, look on
+  study, analyze
+  compare notes, institute a comparison
+  reflect on, presuppose
+
+Adj:
+  external, extrinsic, outward, outside, detached, impartial, disinterested, objective, observational, spectatorial, comparative, etic, abstract; ratiocinative
+  exterior
+  derived from without, extraneous &c H0093, adventitious, incidental
+  presupposing
+
+Adv:
+  from outside, from without, from the outside looking in, at arm's length, at one remove; objectively, impartially
+  externally
+
+F:
+  German: reflektierende Urteilskraft [Kant], Räsonnement
+  Latin: ab extra, parva componere magnis
+
+Phr:
+  the onlooker sees most of the game
+  the view from nowhere [Nagel]
+
+# ---- Hegel ----
+Def: External reflection is reflection that presupposes itself as sublated, and is therefore doubled: on one side an immediate that is presupposed, on the other a reflection referring negatively to it. It finds its presupposition already there, starts from it and returns into itself by negating it, and the determinations it posits in the immediate remain external to it. On closer view, however, in negating this immediate it also posits it, so that the immediate is not only in itself but posited as the same as reflection.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › Shine › Reflection › External reflection
+  Aphorisms from the Wastebook
+    Werke 2, S. 554
+Citations:
+  But external or real reflection presupposes itself as sublated, as the negative of itself. In this determination, it is doubled.
+    — The Science of Logic, Reflection › External reflection (tr. di Giovanni)
+    DE: Aber die äußerliche oder reale Reflexion setzt sich als aufgehoben, als das Negative ihrer voraus. Sie ist in dieser Bestimmung verdoppelt …
+    — Wissenschaft der Logik II, Werke 6, S. 28
+  What external reflection determines and posits in the immediate are determinations which to that extent are external to it.
+    — The Science of Logic, Reflection › External reflection (tr. di Giovanni)
+    DE: Was die äußerliche Reflexion an dem Unmittelbaren bestimmt und setzt, sind insofern demselben äußerliche Bestimmungen.
+    — Wissenschaft der Logik II, Werke 6, S. 29
+  In this way, the immediate is not only implicitly in itself (that is, for us or in external reflection) the same as what reflection is, but is posited as being the same.
+    — The Science of Logic, Reflection › External reflection (tr. di Giovanni)
+    DE: Das Unmittelbare ist auf diese Weise nicht nur an sich, das hieße für uns oder in der äußeren Reflexion, dasselbe, was die Reflexion ist, sondern es ist gesetzt, daß es dasselbe ist.
+    — Wissenschaft der Logik II, Werke 6, S. 29
+  Es ist dies ein Fortgehen der äußeren Reflexion, welches ebensowohl das, womit es als einem Absoluten anfängt, wieder verneint - das Entgegensetzen ist die Negation der ersten Identität -, als es sein zweites Unbedingtes sogleich ausdrücklich zugleich zu einem Bedingten macht.
+    — Wissenschaft der Logik I, Werke 5, S. 99
+    Tr: This is a procedure of external reflection, which just as much negates again that with which it begins as an absolute (opposing is the negation of the first identity) as it immediately and expressly makes its second unconditioned at the same time into a conditioned.
+  Faulty reflection is the fear of a deep immersion in a subject; it always wants to go beyond the subject and return to itself. … The essential thing is not only an insight into the dependence of the particular on the whole, but just as much that every moment itself, independent of the whole, is the whole - and this is the deep immersion in a subject.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Die schlechte Reflexion ist die Furcht, sich in die Sache zu vertiefen, [sie will] immer über sie hinaus und in sich zurückkehren. … Nicht nur die Einsicht in die Abhängigkeit des Einzelnen vom Ganzen ist allein das Wesentliche, [sondern] ebenso, daß jedes Moment selbst, unabhängig vom Ganzen, das Ganze ist, und dies ist das Vertiefen in die Sache.
+    — Jenaer Schriften, Werke 2, S. 554
+
+# ---- Secondary ----
+Secondary:
+  La réflexion interne explique donc la réflexion externe, la réflexion subjective, mais non l'inverse. En partant de la réflexion externe qui compare, abstrait, subsume, on ne peut vraiment rejoindre la réflexion de l'être, comme réflexion absolue.
+    — Jean Hyppolite, Logique et existence (1953), p. 112
+    Tr: Internal reflection therefore explains external, subjective reflection, but not the reverse. Starting from external reflection, which compares, abstracts and subsumes, one cannot really reach the reflection of being as absolute reflection.

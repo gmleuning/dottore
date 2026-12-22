@@ -1,0 +1,51 @@
+# 398 Subjective Spirit
+# Spirit
+G: Subjektiver Geist
+Gloss: The mind of the individual person, from its bodily life to its thinking and willing.
+HGloss: Spirit in relation to itself, ideal within itself: the soul, consciousness and mind of the individual, whose development is liberation from nature.
+
+N:
+  subjective spirit; individual mind, the individual psyche, the inner life, inwardness, subjectivity, personal consciousness, the self, selfhood, personhood, the human being as knower and willer; psychology, philosophy of mind; anthropology, phenomenology and psychology
+  the subjective mind, the finite mind, anthropology phenomenology and psychology, soul consciousness and mind
+
+V:
+  think, feel, perceive, will, know oneself
+  be conscious
+
+Adj:
+  subjective, individual, personal, inner, psychological, mental, private
+  psychical
+  human
+  finite
+
+Adv:
+  subjectively, inwardly, personally, in one's own mind
+  individually
+
+F:
+  Sanskrit: jīvātman [individual self]
+
+Phr:
+  know thyself, gnōthi seauton [Gr.]
+  in one's own head
+  mind and body
+
+# ---- Hegel ----
+Def: Subjective spirit is mind in the form of relation to itself, having the ideal totality of the idea arise within it, still in its undeveloped concept. It is mind as cognitive, developing in three forms: immediate, as the soul or natural mind treated by anthropology; for itself or mediated, as consciousness, treated by phenomenology; and determining itself within itself, as a subject for itself, treated by psychology.
+Texts:
+  The Philosophy of Mind
+    §§387–482
+  Lectures on the Philosophy of Religion
+Citations:
+  Mind, developing in its ideality, is mind as cognitive.
+    — Encyclopedia §387 (tr. Wallace and Miller, rev. Inwood)
+    DE: … in seiner Idealität sich entwickelnd, ist der Geist als erkennend.
+    — Enzyklopädie III: Die Philosophie des Geistes, §387, Werke 10, S. 38
+  Subjective mind is: (A) In itself or immediate: a soul or natural mind—the theme of Anthropology.
+    — Encyclopedia §387 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der subjektive Geist ist: A. An sich oder unmittelbar; so ist er Seele oder Naturgeist', - Gegenstand der Anthropologie.
+    — Enzyklopädie III: Die Philosophie des Geistes, §387, Werke 10, S. 38
+  We called the first form of mind we have to consider subjective mind, because here mind is still in its undeveloped concept, has not as yet made its concept an object for itself.
+    — Encyclopedia §387, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Wir haben diejenige Form des Geistes, welche wir zuerst betrachten müssen, den subjektiven Geist genannt, weil der Geist hier noch in seinem unentwickelten Begriffe ist, sich seinen Begriff noch nicht gegenständlich gemacht hat.
+    — Enzyklopädie III: Die Philosophie des Geistes, §387 Zusatz, Werke 10, S. 39

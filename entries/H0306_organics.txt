@@ -1,0 +1,67 @@
+# 306 Organics
+# Nature
+G: Organische Physik
+Gloss: The study of nature as living and self-organizing.
+HGloss: Nature as living: the idea in its existence as organism, the individual that produces itself from within.
+
+N:
+  organics, organic physics, organic nature, the organic, living nature, biology, life science, natural history; organism, organization, self-organization, autopoiesis; the living, the animate
+  organic chemistry, anatomy, zoology &c H0375, botany, microbiology, virology, bacteriology, mycology &c H0323, naturalist
+  protoplasm, cytoplasm, protein, albumen, structure &c H0270
+  organized world, organized nature, animated nature, living beings, organic remains, fossils
+  physiology, animal ecology
+  vivification, vital force, vitalization, revivification &c H0374, Prometheus, life to come &c H0236, reviction†
+  life, vitality, viability, animation, vital spark, vital flame, soul, spirit
+  genetics, heredity, inheritance, evolution, natural selection
+  organicity
+
+V:
+  live, grow, organize, self-organize, develop, evolve
+  be alive, breathe, respire, subsist &c H0004, walk the earth, strut and fret one's hour upon the stage [Macbeth], be spared
+
+Adj:
+  organic, living, animate, biological, vital, organized, self-organizing
+  karyoplasmic†, unsegmentic†, vacuolar, zoogloeic†, zoogloeoid†
+  alive, in life, in the flesh, in the land of the living, on this side of the grave, above ground, breathing, quick, animated, animative†, lively &c H0406, all alive and kicking, tenacious of life, full of life, yeasty
+  vitalic†, vivifying, vivified, viable, zoetic†, Promethean
+
+Adv:
+  organically, biologically
+
+F:
+  Latin: historia naturalis
+
+Phr:
+  omne vivum ex vivo [Lat.]
+  life finds a way
+  the living world
+  organic growth
+  atqui vivere militare est [Lat.] [Seneca]
+  non est vivere sed valere vita [Lat.] [Marial]
+
+# ---- Hegel ----
+Def: The organic sphere begins when the idea enters into existence as life, immediate at first: body as an infinite process that particularizes itself and returns into itself, subjective in nature. It comprises the geological organism, the plant, still falling apart into members that are themselves individuals, and the animal, concrete subjectivity.
+Texts:
+  The Philosophy of Nature
+    §§337–376
+  Lectures on the Philosophy of Religion
+    Werke 17, S. 34
+Citations:
+  This accomplished, the Idea has entered into existence, at first an immediate existence, Life.
+    — Encyclopedia §337 (tr. Miller)
+    DE: Die Idee ist hiermit zur Existenz gekommen, zunächst zur unmittelbaren, zum Leben.
+    — Enzyklopädie II: Die Naturphilosophie, §337, Werke 9, S. 337
+  Distinguished from this stage is the beginning of subjective vitality, the living organism in the vegetable kingdom: the individual, but, as external to itself, still falling apart into its members which are themselves individuals.
+    — Encyclopedia §337 (tr. Miller)
+    DE: Unterschieden davon beginnt die subjektive Lebendigkeit, das Lebendige in der vegetabilischen Natur; das Individuum, aber noch als außersichseiend in seine Glieder, die selbst Individuen sind, zerfallend.
+    — Enzyklopädie II: Die Naturphilosophie, §337, Werke 9, S. 337
+  Organic life is also related to inorganic nature, it finds therein the means whereby it maintains its existence, and these means exist independently over against it.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Das organische Leben verhält sich zur unorganischen Natur, findet darin seine Mittel, wodurch es sich erhält, und diese Mittel existieren selbständig gegen dasselbe.
+    — Vorlesungen über die Philosophie der Religion II, Werke 17, S. 34 (Parallelstelle)
+
+# ---- Secondary ----
+Secondary:
+  La nature organique n’a donc pas d’histoire ; elle tombe directement de l’universel dans le particulier : de la Vie en général à cette plante, cet animal.
+    — Alexandre Kojève, Introduction à la lecture de Hegel (1947), p. 84
+    Tr: Organic nature therefore has no history; it falls directly from the universal into the particular: from Life in general to this plant, this animal.

@@ -1,0 +1,52 @@
+# 657 Recollection Proper
+# Spirit › 1. Subjective Spirit › III. Mind (Psychology) › α. Theoretical Mind › b. Representation › i. Recollection
+G: Eigentliche Erinnerung
+Gloss: The calling up of a stored image in the presence of a new experience; recognition.
+HGloss: The image called up by a present intuition, recognized as one's own.
+
+N:
+  recollection proper; recognition, re-cognition, matching image to intuition, memory confirmed, familiarity, recall on cue
+  identification, diagnosis, apperception, assimilation, classification, memory &c H0665, interpretation &c H0664, cognizance &c H0648
+  acquaintance, apprehension
+  reminiscence, recollection, rememoration†, recurrence, flashback, retrospect, retrospection
+  anamnesis, subsumption under an image
+
+V:
+  recognize, recall, match, identify, remember &c H0665
+  match up, find similarity &c H0103, place in order &c H0220
+  recollect, bethink oneself, call up, retrace, look back, trace back, trace backwards, think back, look back upon, review, call upon, recall upon, bring to mind, bring to remembrance, carry one's thoughts back, rake up the past
+  realize, verify, make certain of
+  mind, retain the memory of, retain the remembrance of, keep in view
+  know again
+
+Adj:
+  recognized, familiar, recalled, recognizable, autoptical†
+  known, well-known
+  recognitive, recollective, reminiscent
+
+Adv:
+  on recognition, familiarly
+  at sight, again
+
+F:
+  French: déjà vu
+
+Phr:
+  I know that face
+  that rings a bell
+  it comes back to me
+
+# ---- Hegel ----
+Def: Recollection proper is the relation of an abstractly stored image to a present intuition with the same content: the intuition is subsumed under the representation, and intelligence recognizes both as already its own. By repeated summoning the image gains such vitality that no external intuition is needed, so that intelligence can externalize its own property. The more cultivated a person is, the more their intuitions are also recollections.
+Texts:
+  The Philosophy of Mind
+    §454
+Citations:
+  Such an abstractly stored image needs, for its reality, a real intuition; authentic recollection, as it is called, is the relation of the image to an intuition, in fact the subsumption of the immediate individual intuition under what is universal in form, under the representation which is the same content.
+    — Encyclopedia §454 (tr. Wallace and Miller, rev. Inwood)
+    DE: … die eigentliche sogenannte Erinnerung ist die Beziehung des Bildes auf eine Anschauung, und zwar als Subsumtion der unmittelbaren einzelnen Anschauung unter das der Form nach Allgemeine, unter die Vorstellung, die derselbe Inhalt ist; so daß die Intelligenz in der bestimmten Empfindung und deren Anschauung sich innerlich ist und sie als das bereits Ihrige erkennt …
+    — Enzyklopädie III: Die Philosophie des Geistes, §454, Werke 10, S. 261
+  The more cultivated a man is, the more he lives not in immediate intuition, but, in all his intuitions, at the same time in recollections; so that he sees little that is altogether new
+    — Encyclopedia §454, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Je gebildeter ein Mensch ist, desto mehr lebt er nicht in der unmittelbaren Anschauung, sondern - bei allen seinen Anschauungen - zugleich in Erinnerungen, so daß er wenig durchaus Neues sieht …
+    — Enzyklopädie III: Die Philosophie des Geistes, §454 Zusatz, Werke 10, S. 262

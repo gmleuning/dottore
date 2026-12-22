@@ -1,108 +1,108 @@
 # nid	first word of the noun line that moves to Instances	words (when chosen)
-H0662	phone	64
-H0662	handwriting	72
-H0662	written language	56
-H0662	aside	19
-H0662	email	26
-H0232	March	50
-H0232	bedtime	19
-H0232	time unit	52
-H0232	week	21
-H0803	officer	19
-H0803	kylie	27
-H0803	military group	67
-H0802	GI	16
-H0802	allies	26
-H0760	cheese	32
-H0760	coloring	101
-H0760	baked goods	42
-H0760	coffee	18
-H0760	cooking	28
-H0428	cigar	20
-H0428	street drug	55
-H0393	chemotherapy	48
-H0393	medical care	59
-H0393	healthcare	31
-H0761	services	42
-H0761	librarian	76
-H0761	professional person	54
-H0761	cook	23
-H0206	cup	39
-H0206	scissors	82
-H0206	hand tool	60
-H0206	umbrella	54
-H1002	felt	43
-H1002	waterproof	176
-H1002	hand-me-down	55
-H1002	jersey	17
-H1002	shoes	68
-H0713	gangster	32
-H0713	law-breaking	57
-H0713	murder	38
-H0966	room	37
-H0966	dorm	82
-H0966	dwelling house	57
-H0966	booth	19
-H0966	apartment	53
-H0309	sea	29
-H0309	seaside	62
-H0309	geological formation	49
-H0451	wish	28
-H0451	fetish	46
-H0451	emotional state	29
-H0285	spectral colour	58
-H0319	weather ship	52
-H0782	trolley	28
-H0782	passenger vehicle	37
-H0782	street	44
-H0367	produce	20
-H0367	citrus	30
-H0367	solid food	16
-H0367	rice	17
-H0389	nausea	34
-H0389	eye disease	17
-H0321	cole	17
-H0321	pineapple	73
-H0321	herbaceous plant	58
-H0632	meet	52
-H0632	winger	76
-H0632	football player	45
-H0632	win	48
-H0799	video	39
-H0752	educational institution	33
-H0752	university	45
-H0387	porn	20
-H0373	bulldog	31
-H0373	animate being	56
-H0262	dew	17
-H0262	weather condition	58
-H0344	shoulder bone	49
-H0357	face	16
-H0357	external body part	32
-H0765	sent	19
-H0765	appropriation	21
-H0757	income	54
-H0740	mother	31
-H0740	mummy	31
-H0740	better half	46
-H1068	vibes	26
-H1068	musical instrument	55
-H0699	business line	55
+H0664	phone	64
+H0664	handwriting	72
+H0664	written language	56
+H0664	aside	19
+H0664	email	26
+H0234	March	50
+H0234	bedtime	19
+H0234	time unit	52
+H0234	week	21
+H0805	officer	19
+H0805	kylie	27
+H0805	military group	67
+H0804	GI	16
+H0804	allies	26
+H0762	cheese	32
+H0762	coloring	101
+H0762	baked goods	42
+H0762	coffee	18
+H0762	cooking	28
+H0430	cigar	20
+H0430	street drug	55
+H0395	chemotherapy	48
+H0395	medical care	59
+H0395	healthcare	31
+H0763	services	42
+H0763	librarian	76
+H0763	professional person	54
+H0763	cook	23
+H0208	cup	39
+H0208	scissors	82
+H0208	hand tool	60
+H0208	umbrella	54
+H1004	felt	43
+H1004	waterproof	176
+H1004	hand-me-down	55
+H1004	jersey	17
+H1004	shoes	68
+H0715	gangster	32
+H0715	law-breaking	57
+H0715	murder	38
+H0968	room	37
+H0968	dorm	82
+H0968	dwelling house	57
+H0968	booth	19
+H0968	apartment	53
+H0311	sea	29
+H0311	seaside	62
+H0311	geological formation	49
+H0453	wish	28
+H0453	fetish	46
+H0453	emotional state	29
+H0287	spectral colour	58
+H0321	weather ship	52
+H0784	trolley	28
+H0784	passenger vehicle	37
+H0784	street	44
+H0369	produce	20
+H0369	citrus	30
+H0369	solid food	16
+H0369	rice	17
+H0391	nausea	34
+H0391	eye disease	17
+H0323	cole	17
+H0323	pineapple	73
+H0323	herbaceous plant	58
+H0634	meet	52
+H0634	winger	76
+H0634	football player	45
+H0634	win	48
+H0801	video	39
+H0754	educational institution	33
+H0754	university	45
+H0389	porn	20
+H0375	bulldog	31
+H0375	animate being	56
+H0264	dew	17
+H0264	weather condition	58
+H0346	shoulder bone	49
+H0359	face	16
+H0359	external body part	32
+H0767	sent	19
+H0767	appropriation	21
+H0759	income	54
+H0742	mother	31
+H0742	mummy	31
+H0742	better half	46
+H1070	vibes	26
+H1070	musical instrument	55
+H0701	business line	55
 # Second pass (December 2026): assortments in entries of any length, lines of five words or more
-H0201	oxygen	23
-H0206	bath	9
-H0251	laser	12
-H0295	electron	22
-H0309	rapid	12
-H0321	woods	9
-H0367	shrimp	8
-H0393	doc	6
-H0408	toys	25
-H0632	swimming	11
-H0740	bride	6
-H0770	city	59
-H0782	rails	5
-H0793	politics	50
-H0803	captain	12
-H0803	cavalry	13
-H0386	horse	41
+H0203	oxygen	23
+H0208	bath	9
+H0253	laser	12
+H0297	electron	22
+H0311	rapid	12
+H0323	woods	9
+H0369	shrimp	8
+H0395	doc	6
+H0410	toys	25
+H0634	swimming	11
+H0742	bride	6
+H0772	city	59
+H0784	rails	5
+H0795	politics	50
+H0805	captain	12
+H0805	cavalry	13
+H0388	horse	41

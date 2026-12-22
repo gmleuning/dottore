@@ -1,0 +1,61 @@
+# 188 Categorical Syllogism
+# Logic › 3. Doctrine of the Concept (In and For Itself) › I. Subjectivity › γ. Syllogism › c. Syllogism of Necessity
+G: Kategorischer Schluss
+Gloss: Inference whose connecting term is a kind or genus.
+HGloss: The middle is the genus, the substantial nature of the extremes.
+
+N:
+  categorical syllogism; inference through the genus, generic inference, classificatory reasoning, taxonomy-based inference
+  the categorical inference, the syllogism of the kind, the substantial middle
+
+V:
+  classify, subsume under a genus, infer by kind
+  subsume, infer categorically, conclude
+
+Adj:
+  categorical, generic, taxonomic
+  substantial
+
+Adv:
+  categorically, by kind
+  through the genus
+
+Phr:
+  all metals conduct
+  gold is a metal
+  gold conducts
+  as a matter of kind
+  true to type
+
+# ---- Hegel ----
+Def: The categorical syllogism has one or both premises categorical and takes objective universality as its middle term. In its full import it is the first syllogism of necessity, in which a subject is joined with a predicate through its substance, the essential nature of the singular and not just any property. The contingency of connecting a subject with just any quality through just any middle falls away, and with it the endless demand for proof.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › The syllogism › The syllogism of necessity › The categorical syllogism
+  Nuremberg and Heidelberg Writings
+    Werke 4, S. 153
+  The Philosophical Propaedeutic
+Citations:
+  Taken in its full import, the categorical syllogism is the first syllogism of necessity, one in which a subject is conjoined with a predicate through its substance.
+    — The Science of Logic, The syllogism of necessity › The categorical syllogism (tr. di Giovanni)
+    DE: Der kategorische Schluß ist nach seiner gehaltvollen Bedeutung der erste Schluß der Notwendigkeit, worin ein Subjekt mit einem Prädikat durch seine Substanz zusammengeschlossen ist.
+    — Wissenschaft der Logik II, Werke 6, S. 392
+  But since the middle term is the essential nature of the singular and not just one or other of its determinacies or properties, and likewise the extreme of universality is not any abstract universal, nor just any singular quality either, but is rather the universal determinateness of the genus, its specific difference, we no longer have the contingency of a subject being conjoined with just any quality through just any middle term.
+    — The Science of Logic, The syllogism of necessity › The categorical syllogism (tr. di Giovanni)
+    DE: Da aber die Mitte die wesentliche Natur des Einzelnen, nicht irgendeine der Bestimmtheiten oder Eigenschaften desselben ist und ebenso das Extrem der Allgemeinheit nicht irgendein abstraktes Allgemeines, auch wieder nur eine einzelne Qualität, sondern die allgemeine Bestimmtheit, das Spezifische des Unterschiedes der Gattung ist, so fällt die Zufälligkeit weg, daß das Subjekt nur durch irgendeinen Medius Terminus mit irgendeiner Qualität zusammengeschlossen wäre.
+    — Wissenschaft der Logik II, Werke 6, S. 393
+  Der kategorische Schluß hat zur Mitte die an und für sich seiende Allgemeinheit oder die Natur des einzelnen Subjektes, von der als solcher eine wesentliche Eigenschaft ausgesagt und mit diesem Subjekt zusammengeschlossen wird.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 153
+    Tr: The categorical syllogism has for its middle the universality that is in and for itself, or the nature of the singular subject, of which as such an essential property is asserted and concluded together with this subject.
+  In the categorical syllogism this moment is at first a determination of the extremes; but as against the objective universality of the middle term, it determines itself as contingency, hence as something which is only posited and also sublated, something that has returned into the concept or into the middle terms as unity, a unity which is now in its objectivity also being.
+    — The Science of Logic (tr. di Giovanni)
+    DE: … im kategorischen Schlusse ist dies Moment zunächst Bestimmung der Extreme, aber gegen die objektive Allgemeinheit der Mitte bestimmt es sich als Zufälligkeit, damit als ein nur Gesetztes, auch Aufgehobenes, d. i. in den Begriff oder in die Mitte als Einheit Zurückgegangenes, welche selbst nun in ihrer Objektivität auch Sein ist.
+    — Wissenschaft der Logik II, Werke 6, S. 396–397
+  The Categorical Syllogism has for middle term the Universality or the nature of the Individual subject, of which as such an essential property is expressed and is linked with this subject.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Der kategorische Schluß hat zur Mitte die an und für sich seiende Allgemeinheit oder die Natur des einzelnen Subjektes, von der als solcher eine wesentliche Eigenschaft ausgesagt und mit diesem Subjekt zusammengeschlossen wird.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 153
+  The categorical syllogism has the categorical judgment for one or for both of its premises. – Associated with this syllogism, just as with that judgment, is the more specific signification that its middle term is the objective universality.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der kategorische Schluß hat das kategorische Urteil zu einer oder zu seinen beiden Prämissen. - Es wird hier mit diesem Schlusse wie mit dem Urteil die bestimmtere Bedeutung verbunden, daß die Mitte desselben die objektive Allgemeinheit ist.
+    — Wissenschaft der Logik II, Werke 6, S. 392

@@ -1,0 +1,82 @@
+# 500 Force and the Understanding
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such
+G: Kraft und Verstand
+Gloss: Awareness that explains things by forces and laws lying behind their appearance; scientific understanding.
+HGloss: The understanding, which takes the thing as appearance and finds its truth in force and law behind it.
+
+N:
+  force and the understanding; understanding, intellect &c H0648, explanatory reason, scientific understanding, theoretical explanation, hidden forces, the inner of things, the supersensible
+  mind, reason, rationality
+  intelligence, comprehension
+  scientific explanation, explanation by forces and laws, the explaining consciousness
+
+V:
+  understand, explain, account for, theorize, infer, posit forces, look behind
+  attribute to, ascribe to, refer to, trace to
+  infer the inner
+
+Adj:
+  explanatory, theoretical, scientific, intellectual, rational, analytical
+  mental
+  nomological
+
+Adv:
+  theoretically, in explanation, behind the scenes
+  by explanation, scientifically
+
+F:
+  German: Verstand
+  Latin: intellectus
+  Greek: dianoia
+  Arabic: ʿaql [intellect]
+  Sanskrit: buddhi [intellect]
+
+Phr:
+  to understand is to see the hidden force
+  the powers that be
+
+# ---- Hegel ----
+Def: The understanding takes as its object the unconditioned universal, which has returned into itself from the one-sided concepts of perception. Behind the appearance that is the play of forces it looks into the inner of things, a supersensible world that it fills with the calm realm of law, and then with the inversion of that world. In explaining, it posits differences that are no differences and sublates them again. What it experiences in the inner is in truth only itself, and so it passes over into self-consciousness.
+Texts:
+  The Phenomenology of Spirit
+    ¶131
+    ¶¶132–165
+  The Encyclopaedia Logic
+    §136
+  The Science of Logic
+    Werke 5, S. 454
+Citations:
+  This unconditioned universal, which is henceforth the true object of consciousness, is still an object of consciousness; consciousness has not yet grasped its concept as concept.
+    — The Phenomenology of Spirit ¶132 (tr. Pinkard)
+    DE: Dies unbedingte Allgemeine, das nunmehr der wahre Gegenstand des Bewußtseins ist, ist noch als Gegenstand desselben; es hat seinen Begriff als Begriff noch nicht erfaßt.
+    — Phänomenologie des Geistes, Werke 3, S. 107–108
+  We see that the understanding in truth experiences in the inner of appearance nothing but appearance itself, but not appearance in the way it is as the play of forces; rather, it experiences the play of forces within their absolutely universal moments and their movement; in fact, the understanding experiences only itself.
+    — The Phenomenology of Spirit ¶165 (tr. Pinkard)
+    DE: Wir sehen, daß im Innern der Erscheinung der Verstand in Wahrheit nicht etwas anderes als die Erscheinung selbst, aber nicht wie sie als Spiel der Kräfte ist, sondern dasselbe in seinen absolut-allgemeinen Momenten und deren Bewegung, und in der Tat nur sich selbst erfährt.
+    — Phänomenologie des Geistes, Werke 3, S. 135
+  Nevertheless, this explanation by reference to forces has the consequence that the argumentative understanding proceeds to fixate the singular forces, each one on its own account, and cleaves to them in this finitude as something ultimate; so that, over and against this finitised world of independent forces and stuffs, nothing remains for the determination of God but the abstract infinity of a highest essence in a beyond that is un accessible to our cognition.
+    — Encyclopedia §136, Addition 2 (tr. Geraets, Suchting and Harris)
+    DE: … es liegt indes in der Konsequenz dieses Erklärens aus Kräften, daß der räsonierende Verstand dazu fortschreitet, die einzelnen Kräfte eine jede für sich zu fixieren und dieselben in dieser Endlichkeit als ein Letztes festzuhalten, welcher verendlichten Welt selbständiger Kräfte und Stoffe gegenüber zur Bestimmung Gottes nur die abstrakte Unendlichkeit eines nicht erkennbaren, höchsten jenseitigen Wesens übrigbleibt. Dies ist dann der Standpunkt des Materialismus und der modernen Aufklärung, deren Wissen von Gott …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §136 Zusatz 2, Werke 8, S. 272–273
+  The same relation has been applied to the forces of attraction and repulsion for the purpose of understanding the different densities of bodies; also the inverse relation of sensibility and irritability has been enlisted in order to understand, from the inequality of these factors of life, the different determinations of the whole, health, as well as the differentiation of living things into species.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Dasselbe Verhältnis ist auf die Attraktiv- und Repulsivkraft angewendet worden, um die verschiedene Dichtigkeit der Körper zu begreifen; auch das umgekehrte Verhältnis der Sensibilität und Irritabilität hat dazu dienen sollen, um aus dem Ungleichwerden dieser Faktoren des Lebens die verschiedenen Bestimmungen des Ganzen, der Gesundheit, wie auch die Verschiedenheit der Gattungen der Lebendigen zu begreifen.
+    — Wissenschaft der Logik I, Werke 5, S. 454
+
+# ---- Secondary ----
+Secondary:
+  Pour l’entendement tout est d’abord une force, mais la force n’est pas autre chose que le concept, la pensée du monde sensible, ou la réflexion de ce monde en lui-même.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 116
+    Tr: For the understanding everything is at first a force, but force is nothing other than the concept, the thought of the sensible world, or the reflection of this world into itself.
+  Das Verhältnis ist nicht mehr die gleichgültige Beziehung, die sich zufällig gleichsam über den Beziehungsgliedern herzieht, sondern es ist das Haltende, das sie als solche »verhält«, so hält, daß sie sein können, was sie sind.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 150
+    Tr: The relation is no longer the indifferent connection that draws itself, as it were by chance, over the terms related; it is what holds, what "comports" them as such, holds them so that they can be what they are.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Dieser Abschnitt ist die systematische Darstellung und Begründung des Überganges der Metaphysik aus der Basis und Fragestellung Kants in die des Deutschen Idealismus, des Übergangs von der Endlichkeit des Bewußtseins zur Unendlichkeit des Geistes.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 161
+    Tr: This section is the systematic presentation and grounding of metaphysics’ transition from Kant’s basis and question into that of German Idealism, the transition from the finitude of consciousness to the infinity of spirit.
+  Diese in sich ruhende Bewegung des Sichaufhebens als »die Seele der Welt« – »die absolute Un-ruhe« – des Wissens ist in sich zugleich das Prinzip der absoluten Vernichtung – ist schon der Nihilismus selbst.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 274
+    Tr: This movement of self-sublating that rests in itself, as ‘the soul of the world’ – ‘the absolute unrest’ – of knowing, is in itself at once the principle of absolute annihilation – is already nihilism itself.

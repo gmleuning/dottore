@@ -2,47 +2,35 @@
 # Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › a. Determinate Being as Such
 G: Qualität
 Gloss: The definite character of an existing thing. It marks out what the thing is, and by the same token what it is not.
-HGloss: Determinateness as immediately existing, one with being; as reality and as negation, since every determination is a negation.
+HGloss: Determinateness as immediately existing, still one with being: the simple character by which something is what it is.
 
 N:
-  quality; character, feature, trait, attribute, property, mark, note, characteristic; reality, positivity, affirmation, affirmativeness, positiveness; negation, negativity, privation, exclusion, absence, lack, defect, want, shortfall, deficiency, limitation &c H0026
-  accident; affirmation and negation
+  quality; character, feature, trait, attribute, property, mark, note, characteristic
+  accident
   lineament
   particularity, peculiarity
-  actuality
-  determinacy, reality and negation, suchness
-  deficit, shortage
-  realitas
+  determinacy, suchness
   firstness [Peirce]
 
 V:
-  qualify, characterize, mark; affirm, posit, assert; negate, deny, exclude, rule out, lack, want, fall short of
+  qualify, characterize, mark
   determine
 
 Adj:
-  qualitative, characteristic, attributive; real, positive, affirmative; negative, privative, exclusive, apophatic; partial, one-sided
+  qualitative, characteristic, attributive
   qualified, determinate
 
 Adv:
-  positively, negatively; in reality, in point of fact; in part, partly
   qualitatively
 
 F:
-  German: Realität, Negation, Wirklichkeit, Wesenheit, Sachheit
-  Latin: accidens, via affirmativa and via negativa, actualitas, forma, formalitas, entitas, entitas quidditativa
-  Greek: symbebēkos, kataphasis and apophasis
+  German: Wesenheit
+  Latin: accidens, forma, formalitas, entitas, entitas quidditativa
+  Greek: symbebēkos
   Sanskrit: dharma [property, characteristic]
-  French: réalité
-  Italian: realtà, realtà effettiva, effettualità
-  Spanish: realidad, efectividad
-
-Phr:
-  every quality is a limitation
-  the defect of a quality, le défaut de ses qualités [Fr.]
-  for real
 
 # ---- Hegel ----
-Def: Quality is determinateness taken by itself as existing immediately: totally simple, not yet detached from being, so that nothing further can be said of it as such. Since existence contains nothing as well as being, quality is posited in both determinations. As existent it is reality; affected by a negating it is negation, still a quality but one that counts as a lack and is further determined as limit or restriction. Both are existence, so reality conceals its negation, and negation is not mere nothing but a quality determined with non-being. Determinateness is negation posited as affirmative, which is Spinoza's proposition, omnis determinatio est negatio: a proposition of infinite importance, though negation taken merely as such is a formless abstraction. Reality taken without negation becomes abstract being: God as the sum-total of all realities is the same empty absolute in which all is one.
+Def: Quality is determinateness taken by itself as existing immediately: totally simple, not yet detached from being, so that nothing further can be said of it as such. Since existence contains nothing as well as being, quality is posited in both determinations, as reality and as negation. Something is what it is by virtue of its quality, and if it loses its quality it ceases to be what it is; quantity, by contrast, is a determinateness indifferent and external to being. Quality is chiefly property when, in an external relation, it shows itself as an immanent determination.
 Texts:
   The Science of Logic
     The Doctrine of Being › Existence › Existence as such › Quality
@@ -58,16 +46,10 @@ Texts:
   The Philosophy of Nature
     §280
     §315
-  Lectures on the Philosophy of Religion
-    Werke 16, S. 311
 Citations:
   Determinateness thus isolated by itself, as existent determinateness, is quality – something totally simple, immediate.
     — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
     DE: Die Bestimmtheit so für sich isoliert, als seiende Bestimmtheit, ist die Qualität, — ein ganz Einfaches, Unmittelbares.
-    — Wissenschaft der Logik I, Werke 5, S. 118
-  Quality, in the distinct value of existent, is reality; when affected by a negating, it is negation in general, still a quality but one that counts as a lack and is further determined as limit, restriction. Both are an existence, but in reality, as quality with the accent on being an existent, that it is determinateness and hence also negation is concealed; reality only has, therefore, the value of something positive from which negating, restriction, lack, are excluded. Negation, for its part, taken as mere lack, would be what nothing is; but it is an existence, a quality, only determined with a non-being.
-    — The Science of Logic, Existence as such › Quality (tr. di Giovanni)
-    DE: Die Qualität, so daß sie unterschieden als seiende gelte, ist die Realität; sie als mit einer Verneinung behaftet, Negation überhaupt, [ist] gleichfalls eine Qualität, aber die für einen Mangel gilt, sich weiterhin als Grenze, Schranke bestimmt. Beide sind ein Dasein; aber in der Realität als Qualität mit dem Akzente, eine seiende zu sein, ist es versteckt, daß sie die Bestimmtheit, also auch die Negation enthält; die Realität gilt daher nur als etwas Positives, aus welchem Verneinung, Beschränktheit, Mangel ausgeschlossen sei. Die Negation als bloßer Mangel genommen wäre, was Nichts ist; aber sie ist ein Dasein, eine Qualität, nur mit einem Nichtsein bestimmt.
     — Wissenschaft der Logik I, Werke 5, S. 118
   Of course, quantity is likewise [a] determinacy of being, though it is a determinacy that is not immediately identical with being, but rather one that is indifferent with respect to being and external to it.-Something is what it is by virtue of its quality, and if it loses its quality it ceases to be what it is.
     — Encyclopedia §90, Addition (tr. Geraets, Suchting and Harris)
@@ -77,17 +59,10 @@ Citations:
     — Aesthetics (tr. Knox)
     DE: Denn die als äußerlich gesetzte, nicht schlechthin immanente Bestimmtheit ist überhaupt die quantitative, wogegen die Qualität eine bestimmte Sache zu dem macht, was sie ist, so daß sie mit der Änderung ihrer qualitativen Bestimmtheit eine ganz andere Sache wird.
     — Vorlesungen über die Ästhetik I, Werke 13, S. 181
-  Quality is equally to be posited in the determination of nothing, and the result is that the immediate or existent determinateness is posited as distinct, reflected, and the nothing, as thus the determinate element of determinateness, will equally be something reflected, a negation.
-    — The Science of Logic (tr. di Giovanni)
-    DE: Sie ist ebensosehr in der Bestimmung des Nichts zu setzen, womit dann die unmittelbare oder die seiende Bestimmtheit als eine unterschiedene, reflektierte gesetzt wird; das Nichts so als das Bestimmte einer Bestimmtheit ist ebenso ein Reflektiertes, eine Verneinung.
-    — Wissenschaft der Logik I, Werke 5, S. 118
   Quality is, in general, the determinacy that is immediate, identical with being, as distinct from quantity (which will be considered next).
     — Encyclopedia §90, Addition (tr. Geraets, Suchting and Harris)
     DE: Die Qualität ist überhaupt die mit dem Sein identische, unmittelbare Bestimmtheit, im Unterschied von der demnächst zu betrachtenden Quantität …
     — Enzyklopädie I: Die Wissenschaft der Logik, §90 Zusatz, Werke 8, S. 195
-  Diese Qualität ist endlich, ist wesentlich eine Grenze, eine Negation.
-    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 311
-    Tr: This quality is finite; it is essentially a limit, a negation.
   Quality, in its totality, is individuality, as the infinite form which is one with itself.
     — Encyclopedia §280, Addition (tr. Miller)
     DE: Die totale Qualität ist die Individualität als die unendliche Form, die eins mit sich selbst ist.
@@ -100,11 +75,3 @@ Citations:
     — Encyclopedia §109, Addition (tr. Geraets, Suchting and Harris)
     DE: Nun aber ist die Qualität an sich Quantität, und ebenso ist umgekehrt die Quantität an sich Qualität.
     — Enzyklopädie I: Die Wissenschaft der Logik, §109 Zusatz, Werke 8, S. 229
-
-# ---- Secondary ----
-Secondary:
-  d'une part elle approfondit le thème de Spinoza « qui est d'une importance infinie » : la détermination est négation, elle appréhende dans ce qui s'offre comme positif le manque ou l'insuffisance
-    — Jean Hyppolite, Logique et existence (1953), p. 135
-    Tr: on the one hand it deepens Spinoza's theme, "which is of infinite importance": determination is negation; it grasps in what offers itself as positive the lack or the insufficiency
-  All quality is negation, therefore, either overtly or covertly: it consists in being this, not that.
-    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 174

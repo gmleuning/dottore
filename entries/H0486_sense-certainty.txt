@@ -1,0 +1,99 @@
+# 486 Sense-Certainty (Sensuous Consciousness)
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such
+G: Sinnliche Gewissheit
+Gloss: Awareness that takes its object as a bare "this, here, now," known directly through the senses; it claims the richest knowledge but can say the least.
+HGloss: The immediate certainty of a this, here and now, the richest knowledge in appearance and in truth the poorest.
+
+N:
+  sense-certainty; sensuous consciousness; immediate knowledge, raw experience, bare acquaintance, knowledge by acquaintance, the given, the myth of the given, sense data, the this, the here, the now, this-here-now, deixis, ostension, pointing, the indexical, the ineffable particular; haecceity
+  sensuous certainty, immediate knowing, the here and now, the meant
+
+V:
+  point, indicate, mean, intend, gesture at, sense, behold
+
+Adj:
+  immediate, sensuous, raw, unmediated, indexical, deictic, ostensive, ineffable, particular
+  obvious, palpable, plain to see, staring one in the face, as plain as the nose on one's face
+
+Adv:
+  here, now, this, immediately, at first hand
+  here and now
+  firsthand
+
+F:
+  German: sinnliches Bewusstsein, die sinnliche Gewißheit, das Diese, Meinen
+  Sanskrit: pratyakṣa [direct perception], nirvikalpa [non-conceptual perception]
+  Korean: gamgakjeok hwaksilseong [sense-certainty]
+
+Phr:
+  now is night [Hegel]
+  the richest kind of knowledge, but in truth the most abstract and poorest [Hegel]
+  this, here, now
+  seeing is believing
+
+# ---- Hegel ----
+Def: Sensuous certainty is the immediate knowing of what immediately is, in which consciousness receives the object without altering it or conceptualizing it. It appears as the richest and truest knowledge, but in fact yields the most abstract and poorest truth: it says of its object only that it is, as a pure this, to a pure I. Its experience runs through three moments: the object, whose now and here prove to be universals that stay while night gives way to day and the tree to a house; the I, which is just as much a universal, any I at all; and the whole relation, held fast in pointing out this now and this here, which turns out to be a movement whose result is a now of many nows. What is true of the this is the universal, and language, which says only the universal, refutes what is merely meant: the this that I mean cannot be said. Taking the universal as its truth, consciousness becomes perception.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶90–110
+  Lectures on the History of Philosophy
+    Werke 18, S. 536
+Citations:
+  The concrete content of sensuous-certainty permits itself to appear immediately as the richest cognition, indeed, as a knowing of an infinite wealth for which no limit is to be found, whether we venture out into the reaches of space and time as the place where that wealth extends itself, or when we take a piece out of this plenitude, divide it, and thereby delve into it. In addition, it appears as the most veritable, for it has not omitted anything from its object, but rather, has its object in its complete entirety before itself. However, this certainty in fact yields the most abstract and the very poorest truth.
+    — The Phenomenology of Spirit ¶91 (tr. Pinkard)
+    DE: Der konkrete Inhalt der sinnlichen Gewißheit läßt sie unmittelbar als die reichste Erkenntnis, ja als eine Erkenntnis von unendlichem Reichtum erscheinen, für welchen ebensowohl, wenn wir im Räume und in der Zeit, als worin er sich ausbreitet, hinaus-, als wenn wir uns ein Stück aus dieser Fülle nehmen und durch Teilung in dasselbe hineingehen, keine Grenze zu finden ist. Sie erscheint außerdem als die wahrhafteste; denn sie hat von dem Gegenstande noch nichts weggelassen, sondern ihn in seiner ganzen Vollständigkeit vor sich. Diese Gewißheit aber gibt in der Tat sich selbst für die abstrakteste und ärmste Wahrheit aus.
+    — Phänomenologie des Geistes, Werke 3, S. 82
+  The universal is thus in fact the truth of sensuous-certainty.
+    — The Phenomenology of Spirit ¶96 (tr. Pinkard)
+    DE: … das Allgemeine ist also in der Tat das Wahre der sinnlichen Gewißheit.
+    — Phänomenologie des Geistes, Werke 3, S. 85
+  However, as we see, language is the more truthful. In language, we immediately refute what we mean to say
+    — The Phenomenology of Spirit ¶97 (tr. Pinkard)
+    DE: Die Sprache aber ist, wie wir sehen, das Wahrhaftere; in ihr widerlegen wir selbst unmittelbar unsere Meinung …
+    — Phänomenologie des Geistes, Werke 3, S. 85
+  Der gemeine Menschenverstand oder auch der Skeptizismus neuerer Zeit oder Philosophie überhaupt, die behauptet, daß die sinnliche Gewißheit Wahrheit 'habe oder daß dies wahr sei, daß es außer uns sinnliche Dinge gebe, und was er sehe, höre als solcher usf., jeder für wahr halte, - mit diesen braucht sich eigentlich gar nicht eingelassen zu werden in Ansehung einer Widerlegung aus Gründen; sie behaupten unmittelbar, das Unmittelbare sei das Wahre.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 536
+    Tr: Common sense, or even the skepticism of recent times, or any philosophy that asserts that sense-certainty has truth, or that this is true, that there are sensuous things outside us, and that what each sees and hears as such and so on, he takes as true: with these one need not really engage at all by way of a refutation from reasons; they assert immediately that the immediate is the true.
+
+# ---- Secondary ----
+Secondary:
+  En considérant l’expérience de cette inconsistance nous verrons la certitude sensible découvrir elle-même que cet être, qui est sa vérité essentielle, n’est tel que par l’artifice de la négation. Loin d’être l’être immédiat, il est l’abstraction, l’Universel, comme la négation de tout ceci particulier, première manifestation négative de l’Universel dans la conscience.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 90
+    Tr: In considering the experience of this inconsistency we shall see sense-certainty itself discover that this being, which is its essential truth, is such only through the device of negation. Far from being immediate being, it is abstraction, the Universal, as the negation of every particular this, the first negative manifestation of the Universal in consciousness.
+  Hegel gibt eine kurze Abhandlung über die sinnliche Gewißheit, ohne das Geringste von den Sinnen und gar den Sinnesorganen anzuführen. … Das Unerhörte der Hegelschen Interpretation der Sinnlichkeit besteht darin, daß er sie – das liegt im ganzen Ansatz des Problems – ganz aus dem Geiste und im Geiste versteht.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 76
+    Tr: Hegel gives a short treatise on sense-certainty without mentioning the least thing about the senses, let alone the sense organs. … What is unheard-of in Hegel’s interpretation of sensibility is that, as the whole approach to the problem implies, he understands it wholly from out of spirit and within spirit.
+  Le Dieses en effet n’est pas seulement le ceci évanouissant qui est décrit dans la Phénoménologie; Hegel, s’il a écrit une phénoménologie, a pensé une nouménologie.
+    — Jean Wahl, Le malheur de la conscience dans la philosophie de Hegel (1929; 2nd ed. 1951), p. 93
+    Tr: The Dieses is in fact not only the vanishing this described in the Phenomenology; if Hegel wrote a phenomenology, he thought a noumenology.
+  My brother is called John, or, if you like, Adolph, but there are innumerable people besides him who are called by the same name. Does it follow from this that my brother John is not real? Or that Johnness is the truth?
+    — Ludwig Feuerbach, Towards a Critique of Hegel’s Philosophy (1839), in The Fiery Brook, tr. Zawar Hanfi (1972), p. 77
+  This can, of course, happen in the Phenomenology where turning around costs nothing but a little word. But, in reality, where I must turn my ponderous body around, the “here” proves to be a very real thing even behind my back.
+    — Ludwig Feuerbach, Towards a Critique of Hegel’s Philosophy (1839), in The Fiery Brook, tr. Zawar Hanfi (1972), p. 78
+  Jede wirkliche sinnliche Gewißheit ist als solche beispielend, ein Bei-spiel. Das Meinen, das das Dieses meint, läßt in dem Dieses und durch es je dessen Diesiges beiherspielen.
+    — Martin Heidegger, Hegels Phänomenologie des Geistes, GA 32 (1980), S. 83
+    Tr: Every actual sense-certainty is as such exemplifying, an ex-ample. The meaning that means the This lets its particular this-thing play alongside in the This and through it.
+  Vielmehr beginnt die »Phänomenologie des Geistes« mit dem Erscheinen des Wesens der sinnlichen Gewißheit deshalb, weil diese Gestalt des Wissens die äußerste Entäußerung ist, in die das Absolute sich loslassen kann.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 87
+    Tr: Rather, the ‘Phenomenology of Spirit’ begins with the appearing of the essence of sense-certainty because this shape of knowing is the most extreme externalization into which the absolute can let itself go.
+  Die erste Gestalt des Bewußtseins in der »Phänomenologie des Geistes«, die sinnliche Gewißheit, ist ja, was unser Verstehenkönnen angeht, in Wahrheit am schwersten zu verstehen, weil in ihr schon das Absolute, aber es in seiner Armut und Unwahrheit (noch nicht vollendeten Wahrheit) gedacht werden muß.
+    — Martin Heidegger, Hegel, GA 68 (1993), S. 122f.
+    Tr: The first shape of consciousness in the ‘Phenomenology of Spirit’, sense-certainty, is in truth, as far as our capacity to understand goes, the hardest to understand, because in it the absolute must already be thought, but in its poverty and untruth (its not yet completed truth).
+  Das »Ist« sagt nicht – »hat die Funktion und Art von . . . «, sondern sagt: das Beispiel ist das, was eine sinnliche Gewißheit ist – das Beispielen macht das Wesen der sinnlichen Gewißheit aus.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 341
+    Tr: The ‘is’ does not say ‘has the function and character of ...’, but says: the example is what a sense-certainty is – the playing-alongside of examples makes up the essence of sense-certainty.
+  Die Zweideutigkeit des Meinens ist nur der Widerschein des unentfalteten Unterschieds des ontischen und ontologischen Bewußtseins.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 346
+    Tr: The ambiguity of meaning [Meinen] is only the reflection of the undeveloped difference between ontic and ontological consciousness.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Die Vergeßlichkeit des natürlichen Bewußtseins – als transzendentale; es vergißt – weil es nicht daran denkt, nämlich an das Wesen; weil es nicht absolut andenkt.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 365
+    Tr: The forgetfulness of natural consciousness – as transcendental; it forgets because it does not think of it, namely of the essence; because it does not think absolutely toward it.
+  Aber ist der »Geist« »sinnlich«? Nein, aber die Sinnlichkeit, die hier gemeint ist, ist geistig. Das Wesen der Sinnlichkeit – nicht von Ohren und Augen her – Trommelfell und Netzhaut und Nervenbahnen und dergleichen.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 372
+    Tr: But is ‘spirit’ ‘sensuous’? No, but the sensuousness meant here is spiritual. The essence of sensuousness – not from ears and eyes – eardrum and retina and nerve paths and the like.
+  Retenons de notre analyse ce point essentiel, le singulier visé par la certitude sensible elle-même singulière est en fait son propre contraire, il est l’universel le plus abstrait.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 87
+    Tr: Let us keep this essential point from our analysis: the singular that sense-certainty, itself singular, means is in fact its own contrary; it is the most abstract universal.

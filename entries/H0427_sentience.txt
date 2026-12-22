@@ -1,0 +1,64 @@
+# 427 Sentience
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › α. Natural Soul › c. Sensation
+G: Empfindsamkeit
+Gloss: The soul's capacity to be affected; sensitivity.
+HGloss: The inner sensation, the soul's being determined in itself, which embodies itself in the corporeal.
+
+N:
+  sentience, inner sensation, inwardly directed sensation; sensitivity, sensitiveness, susceptibility, impressionability, responsiveness, receptivity, feeling, feelings; empathy, sympathy
+  sensibility, physical sensibility, perceptivity, aesthetics, moral sensibility &c H0674
+  sensibleness, impressibility, affectibility†, susceptibleness, susceptivity†
+  impression, affection, sensation
+  pain, suffering, sufferance, suffrance†, bodily pain, physical pain, bodily suffering, physical suffering, body pain, mental suffering &c H0674, dolour, shooting, headache, stomach ache, heartburn, angina, cut, soreness, discomfort, malaise, cephalalgia [Med.], earache, gout, ischiagra†, lumbago, neuralgia, odontalgia†, otalgia†, podagra†, rheumatism, sciatica, toothache, tormina†, torticollis
+  spasm, cramp, nightmare, ephialtes†, crick, stitch, thrill, convulsion, throe, throb &c H0240, pang, colic, kink
+  sharp pain, piercing pain, throbbing pain, shooting pain, sting, gnawing pain, burning pain, excruciating pain
+  anguish, agony, torment, torture, rack, cruciation†, crucifixion, martyrdom, toad under a harrow, vivisection
+  torturing
+
+V:
+  feel, be sensitive to, be moved, be touched, be affected
+  be sensible of, perceive
+  feel pain, experience pain, suffer pain, undergo pain, suffer, ache, smart, bleed, tingle, shoot, twinge, twitch, lancinate†, writhe, wince, make a wry face, sit on thorns, sit on pins and needles, cark
+  give pain, inflict pain, lacerate, hurt, chafe, bite, gnaw, gripe, pinch, tweak, grate, gall, fret, prick, pierce, wring, convulse, agonize, crucify, cruciate†, excruciate†, break on the wheel, put to the rack, flog &c H0719, grate on the ear &c H0276, empale†
+  sense, respond
+
+Adj:
+  sentient, sensitive, susceptible, impressionable, responsive, receptive, feeling, tender, thin-skinned
+  sensible, aesthetic, perceptive, conscious &c H0648
+  impressible, susceptive, alive to
+  sensuous, sensorial, sensory
+  in pain, in a state of pain, pained, gouty, podagric†, torminous†
+  painful, aching, sore, raw
+  injured, offended
+
+Adv:
+  sensitively, feelingly
+  sentiently
+
+F:
+  Latin: angina pectoris
+  French: tic douloureux, petites perceptions [minute perceptions] [Leibniz]
+
+Phr:
+  the heart of sensibility
+  to be touched
+
+# ---- Hegel ----
+Def: Sensations, being immediate and merely found, are single and passing determinations, alterations in the soul's substance posited in its being-for-self. That being-for-self is not just a formal moment: the soul is implicitly a reflected totality of sensation, sensing within itself the whole substantiality that it is in itself, and so it is the feeling soul. Sensation stresses the passive side, the finding of a determinacy, and has to do only with what is individual and contingent, which appears to the sentient soul as its own concrete actuality.
+Texts:
+  The Philosophy of Mind
+    §401
+    §402
+Citations:
+  Because they are immediate and just found, sensations are individual and transient determinations, alterations in the substantiality of the soul, posited in the soul's being-for-self, which is identical to its substantiality.
+    — Encyclopedia §402 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Empfindungen sind, um ihrer Unmittelbarkeit und des Gefundenseins willen, einzelne und vorübergehende Bestimmungen, Veränderungen in der Substantialität der Seele, gesetzt in ihrem mit derselben identischen Fürsichsein.
+    — Enzyklopädie III: Die Philosophie des Geistes, §402, Werke 10, S. 117
+  Mere sensation, as we have just remarked, has to do only with what is individual and contingent, with what is immediately given and present; and this content appears to the sentient soul as its own concrete actuality.
+    — Encyclopedia §402, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Die bloße Empfindung hat es, wie eben bemerkt, nur mit Einzelnem und Zufälligem, mit unmittelbar Gegebenem und Gegenwärtigem zu tun, und dieser Inhalt erscheint der empfindenden Seele als ihre eigene konkrete Wirklichkeit.
+    — Enzyklopädie III: Die Philosophie des Geistes, §402 Zusatz, Werke 10, S. 118
+  But it is more b y its relation to the mental interior than by this peculiar measure of sensitivity that outer sensation becomes something peculiarly anthropological.
+    — Encyclopedia §401, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Mehr aber als durch jenes eigentümliche Maß der Empfindsamkeit wird die äußere Empfindung durch ihre Beziehung auf das geistige Innere zu etwas eigentümlich Anthropologischem.
+    — Enzyklopädie III: Die Philosophie des Geistes, §401 Zusatz, Werke 10, S. 107

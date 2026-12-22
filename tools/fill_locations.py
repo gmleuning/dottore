@@ -1,6 +1,6 @@
 """Give a location to every work that an entry's Texts list names without one.
 
-A work listed in Texts with no location under it (H0099: 'Nuremberg and Heidelberg Writings') tells the reader
+A work listed in Texts with no location under it (H0101: 'Nuremberg and Heidelberg Writings') tells the reader
 nothing they can look up. Where the entry quotes that work, the quotation supplies the location: the English source's
 own location if it has one (a § or ¶, or a section path such as 'Unconscious Symbolism › Symbolism Proper'),
 otherwise the page of the German in the Suhrkamp Werke, the standard reference ('Werke 4, S. 117'). A work the entry

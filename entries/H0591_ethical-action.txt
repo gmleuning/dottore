@@ -1,0 +1,41 @@
+# 591 Ethical Action
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › b. Spirit as a World › i. True Spirit: The Ethical Order
+G: Sittliche Handlung
+Gloss: Action within the ethical world, which breaks its balance and brings guilt and fate, as in tragedy.
+HGloss: The deed that breaks the balance, the guilt of acting on one law against the other, and the destiny that follows.
+
+N:
+  ethical action; human and divine knowledge, guilt and destiny; tragic action, destiny; guilt; Oedipus
+  Antigone and Creon
+
+F:
+  German: Schuld und Schicksal, Tat, Verbrechen
+  Greek: hamartia [fatal error], hubris, atē [ruin, blindness], nemesis, moira [fate]
+  Arabic: qadar [destiny], maktūb [it is written]
+  Sanskrit: karma
+  Chinese: ming [fate]
+
+# ---- Hegel ----
+Def: Ethical action is the deed that sets the unmoved into motion. Ethical consciousness knows what it has to do and has decided for one law, divine or human, and is therefore character. Acting links the unconscious to the conscious and turns the harmony of the two laws into their opposition, bringing a violated power out against the agent. In the deed the agent meets guilt, and at last destiny, in which the shape of ethical substance perishes.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶464–476
+Citations:
+  However, ethical consciousness knows what it has to do, and it has decided whether it is to belong to divine or to human law.
+    — The Phenomenology of Spirit ¶464 (tr. Pinkard)
+    DE: Das sittliche Bewußtsein aber weiß, was es zu tun hat, und ist entschieden, es sei dem göttlichen oder dem menschlichen Gesetze anzugehören.
+    — Phänomenologie des Geistes, Werke 3, S. 343
+  Because it has decided in favor of one of them, ethical consciousness is essentially character.
+    — The Phenomenology of Spirit ¶465 (tr. Pinkard)
+    DE: Das sittliche Bewußtsein, weil es für eins derselben entschieden ist, ist wesentlich Charakter …
+    — Phänomenologie des Geistes, Werke 3, S. 343
+  The deed consists in setting the unmoved into motion, which thereby brings forth what had been sealed off as mere possibility, and it links the unconscious to the conscious and the non-existent to being.
+    — The Phenomenology of Spirit ¶468 (tr. Pinkard)
+    DE: … - die Tat ist dieses, das Unbewegte zu bewegen und das nur erst in der Möglichkeit Verschlossene hervorzubringen und hiermit das Unbewußte dem Bewußten, das Nichtseiende dem Sein zu verknüpfen.
+    — Phänomenologie des Geistes, Werke 3, S. 347
+
+# ---- Secondary ----
+Secondary:
+  L’existence d’un élément inconscient dans la substance, correspondant au non-savoir dans la conscience, est illustrée par l’histoire d’Œdipe; l’effectivité ne se montre pas à la conscience telle qu’elle est en soi et pour soi, au fils elle ne montre pas son père dans son offenseur, ni sa mère dans la reine qu’il épouse.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 349
+    Tr: The existence of an unconscious element in the substance, corresponding to not-knowing in consciousness, is illustrated by the story of Oedipus; actuality does not show itself to consciousness as it is in and for itself: to the son it does not show his father in the man who offends him, nor his mother in the queen he marries.

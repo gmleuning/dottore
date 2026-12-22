@@ -1,0 +1,68 @@
+# 213 The Life Process
+# Logic › 3. Doctrine of the Concept (In and For Itself) › III. Idea › α. Life
+G: Der Lebensprozess
+Gloss: The activity by which a living being maintains itself through exchange with its surroundings.
+HGloss: The living individual against an inorganic nature that it assimilates, so that it sets itself up as itself.
+
+N:
+  the life process; metabolism, metabolic process, assimilation, nutrition, nourishment, ingestion, digestion, absorption, respiration, excretion, homeostasis, self-maintenance, self-preservation, conservation, survival, struggle for existence; exchange with environment, interaction, adaptation; need, want, lack, drive, appetite, hunger
+  thirst
+  reception, imbibation†
+  sustentation, alimentation
+  food, aliment, nutriment, sustenance
+  the vital process
+
+V:
+  metabolize, assimilate, nourish, feed, eat, digest, absorb, breathe, respire, excrete, sustain, maintain, preserve, survive, adapt
+  keep alive
+  perpetuate
+  ingest, imbibe
+  exhale, secrete
+  live, maintain itself
+
+Adj:
+  metabolic, assimilative, nutritive, nutritional, digestive, respiratory, homeostatic, self-maintaining, adaptive
+  vital
+
+Adv:
+  by assimilation, by nourishment
+  vitally
+
+F:
+  German: Stoffwechsel
+
+Phr:
+  you are what you eat, der Mensch ist, was er isst [Ger.] [Feuerbach]
+  to keep body and soul together
+  to make one's living
+
+# ---- Hegel ----
+Def: In the life-process the living individual, a subject that is its own purpose, sets itself against the presupposed objective world, which counts for it only as negative and dependent, and is certain of the nullity of that otherness. The process begins with need: the living being posits itself as negated, refers to what is other, and strives to make the world its own. Feeling its own rupture and contradiction as pain is the prerogative of living natures.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Life › The life-process
+  Aesthetics
+    Werke 13, S. 165
+  The Philosophy of Nature
+    §342
+Citations:
+  This process begins with need, that is, the twofold moment of self-determination of the living being by which the latter posits itself as negated and thereby refers itself to an other than it, to the indifferent objectivity
+    — The Science of Logic, Life › The life-process (tr. di Giovanni)
+    DE: … dem Momente, daß das Lebendige erstlich sich bestimmt, sich somit als verneint setzt und hierdurch auf eine gegen sich andere, die gleichgültige Objektivität bezieht, - daß es aber zweitens ebensosehr in diesen Verlust seiner nicht verloren ist …
+    — Wissenschaft der Logik II, Werke 6, S. 481
+  Pain is therefore the prerogative of living natures
+    — The Science of Logic, Life › The life-process (tr. di Giovanni)
+    DE: Der Schmerz ist daher das Vorrecht lebendiger Naturen …
+    — Wissenschaft der Logik II, Werke 6, S. 481
+  If we ask further by what indications the Idea of life in actual living individuals can be known, the answer is as follows: Life must first be real as a totality of a bodily organism, but, secondly, as an organism which does not appear as something stubborn, but as an inherent continual process of idealizing, in which the living soul displays itself.
+    — Aesthetics (tr. Knox)
+    DE: Fragen wir weiter, woran sich die Idee des Lebens innerhalb der wirklichen lebendigen Individuen erkennen laßt, so ist die Antwort folgende. Die Lebendigkeit muß erstens als Totalität eines leiblichen Organismus real sein, der aber zweitens nicht als ein Beharrendes erscheint, sondern als in sich fortdauernder Prozeß des Idealisierens, in welchem sich eben die lebendige Seele kundtut.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 165
+  This life which is a reflectedness-into-self is now established as an independent existence passing through its own cyclic process, and it has its own existence which remains opposed to that other reality and holds fast to its negative nature, denies its origin, and displays its own becoming.
+    — Encyclopedia §342, Addition (tr. Miller)
+    DE: Das in sich Reflektierte steht nun für sich fixiert und seinen eigenen Kreis durchlaufend da und ist ein eigenes Dasein, das jenem gegenüberbleibt und an seinem negativen Wesen festhält, seinen Ursprung verleugnet und für sich sein Werden darstellt.
+    — Enzyklopädie II: Die Naturphilosophie, §342 Zusatz, Werke 9, S. 370
+  Through the external life-process, it has consequently posited itself as real universal life, as genus. […] The living individual, at first cut off from the universal concept of life, is a presupposition yet unproven through itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Durch den äußeren Lebensprozeß hat es sich somit als reelles, allgemeines Leben, als Gattung gesetzt. […] Das lebendige Individuum, zuerst aus dem allgemeinen Begriffe des Lebens abgeschieden, ist eine Voraussetzung, die noch nicht durch sich selbst bewährt ist.
+    — Wissenschaft der Logik II, Werke 6, S. 484

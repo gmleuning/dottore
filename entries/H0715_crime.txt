@@ -1,0 +1,152 @@
+# 715 Crime
+# Spirit › 2. Objective Spirit › I. Abstract Right › γ. Wrong › c. Coercion and Crime
+G: Verbrechen
+Gloss: A deliberate violation of right as such.
+HGloss: The negative infinite judgment, the deliberate negation of right as right, which annuls itself.
+
+N:
+  crime; offence, felony, misdemeanour, delict, malfeasance, transgression, violation, lawbreaking, wrongdoing, iniquity, outrage, atrocity, criminality, delinquency
+  offense, trespass, misdemeanor, misfeasance, misprision, malefaction, malversation
+  misconduct, misbehavior, misdoing, misdeed, malpractice, fault, error, dereliction, indiscretion, lapse, slip, trip, peccadillo, flaw, blot, omission, failing, failure, capital crime, procacity†
+  culprit, crook, hoodlum, thug, malefactor, offender, perpetrator, disorderly person, misdemeanant [Law], outlaw, scofflaw, vandal, felon, (convicted criminal), convict, prisoner, inmate, jail bird, ticket of leave man, multiple offender
+  infringement, infraction, piracy
+  enormity, deadly sin, mortal sin, deed without a name [Macbeth]
+  evil-doing, wickedness
+  thief, robber, pilferer, rifler, filcher†, plagiarist
+  spoiler, depredator, pillager, marauder, harpy, land shark, mosstrooper†, bushranger, Bedouin, brigand, freebooter, bandit, dacoit, corsair, viking, Paul Jones, buccaneer, buccanier†, piqueerer†, pickeerer†, rover, ranger, privateer, filibuster, rapparee†, wrecker, picaroon, smuggler, poacher, abductor, bunko man, cattle thief, chor, contrabandist†, holdup man, hold-up, jackleg, kidnaper, rustler, cattle rustler, sandbagger, sea king, sneak thief, strong-arm man
+  highwayman, Dick Turpin, Claude Duval, Macheath, footpad, sturdy beggar
+  cut purse, pick purse, pickpocket, light-fingered gentry, sharper, card sharper, skittle sharper, thimblerigger, Greek, blackleg, leg, defaulter, Autolycus, Jeremy Diddler, Robert Macaire, artful dodger, trickster, shoplifter
+  swindler, peculator, forger, coiner, fence, receiver of stolen goods, duffer, smasher
+  burglar, housebreaker, cracksman†, Bill Sikes, Jack Sheppard, Jonathan Wild
+  gang, gang of thieves, theft ring, organized crime, mafia, the Sicilian Mafia, the mob
+  Dillinger, Al Capone, Robin Hood
+  booty, spoil, plunder, prize, loot, pickings, prey, blackmail, stolen goods
+  the negatively infinite judgment
+  jailbird, mobster, mafioso, goon, heavy, lowlife, scum, villain, repeat offender, career criminal
+  heist, job, hit, mugging, holdup, stickup, smash-and-grab, carjacking, joyriding, shoplifting, rap, rap sheet
+  fraud, stealing, punk, theft, robbery, scam, treason, bravo, prostitution, hustle, traitor, latrociny†, direption†, autoplagiarism†, latrocinium†
+  predator, apache, havoc, looting, inquination†, delaceration†, scath†
+
+V:
+  commit, perpetrate, offend, transgress, break the law, violate
+  infringe, pirate, trample under foot, do violence to, drive a coach and six through
+  sin
+  break
+  knock off, hold up, stick up, mug, pinch, lift, boost, burgle, burglarize, pull a job, spoliate†
+  kill, assassinate, kidnap, abduct, rape, abuse, bully, harass, stalk, smuggle, traffic, vandalize, hack
+
+Adj:
+  criminal, felonious, culpable, guilty, delinquent, illegal, nefarious, heinous
+  infamous, villainous, flagitious, atrocious
+  to blame, peccable†, in fault, at fault, censurable, reprehensible, blameworthy, uncommendable, illaudable†, weighed in the balance and found wanting, exceptionable
+  manubial†
+  Interchange of Property
+  crooked, dodgy, hot, on the lam, on the run
+
+Adv:
+  criminally, feloniously
+
+Slang:
+  shark, badger, skin
+  rook, welsher, swell mob†
+  magsman†
+  swag
+  con, lag, gangsta, scumbag, dirtbag
+  five-finger discount
+  git
+  nick, jack
+  bent
+  hood, perp
+  spieler
+  wise guy
+  bust
+  torpedo, iceman, moll
+  knock over
+
+Inst:
+  gangster, mayhem, burglary, abduction, bribery, gunman, raider, perjury, ripper, collaborator, hijack, hijacking, yakuza, sedition, embezzlement, molestation, henchman, larceny, ghoul, racketeering, rustling, cutthroat, conspirator, thieving, swindle, infanticide, misappropriation, foeticide, uxoricide†, vaticide†, filibusterism†
+  law-breaking, criminal offense, criminal offence, war crime, vice crime, desperate criminal, capital offense, regulatory offense, drug dealer, regulatory offence, high treason, statutory offense, statutory offence, law offender, habitual criminal, gun moll, drug peddler, sex crime, road agent, sexual abuse, hired gun, positive fraud, mail fraud, legal fraud, election fraud, sex offense, bearing false witness, arms-runner, identity theft, lying under oath, literary pirate, serial murderer, mass murderer, constructive fraud, collateral fraud, fifth columnist, intrinsic fraud, public nudity, indecent exposure, disorderly conduct, disorderly behavior, hatchet man, false pretense, false pretence, extrinsic fraud, hit man, hit woman, confidence game, confidence trick, shell game, con game, grand theft, sea rover, spree killer, wharf rat, mutineering†, prodition†
+  murder, killer, murderer, homicide, manslaughter, assassination, assassin, serial killer, hitman, kidnapping, kidnapper, rapist, sexual assault, abuser, bullying, harassment, stalking, stalker, terrorism, terrorist, genocide, hate crime, cartel, dealer, trafficking, trafficker, smuggling, hacker, cybercrime, vandalism, graffiti, arson, arsonist, mugger, gambling, trucidation†
+
+F:
+  Latin: crimen, in flagrante delicto, delictum, homo triumliterarum, spolia opima
+  French: faux pas, chevalier d'industrie
+  Italian: la cosa nostra
+  Sanskrit: pāpa [sin]
+
+Phr:
+  crime is the negation of right [Hegel]
+  nullum crimen sine lege [Lat.]
+  crime doesn't pay
+  caught red-handed
+  assassination has never changed the history of the world [Disraeli]
+  seditiosissimus quisque ignavus [Lat.] [Tacitus]
+  unthread the rude eye of rebellion [King John]
+  sic vos non vobis [Lat.]
+  cui prodest scelus in fecit [Lat.] [Seneca]
+  culpam paena premit comes [Lat.] [Horace]
+  O would the deed were good! [Richard II]
+  responsibility prevents crimes se judice nemo nocens absolvitur [Lat.] [Juvenal]
+  so many laws argues so many sins [Paradise Lost]
+  sirrah!
+  Acherontis pabulum
+  gibier de potence [Fr.]
+
+# ---- Hegel ----
+Def: Crime is coercion by a free agent that infringes right as right: a negative infinite judgement, which negates not only the particular claim but the universal, the very capacity for rights. Its gravity varies with the extent of the injury to the will's existence, as in murder or slavery, compared with injuries to a single part.
+Texts:
+  The Philosophy of Right
+    §40
+    §§95–96
+    §97
+    §100
+    §102
+  Aesthetics
+    Werke 15, S. 543
+  The Phenomenology of Spirit
+    ¶467
+  The Science of Logic
+    Werke 6, S. 325
+  Lectures on the History of Philosophy
+    Werke 18, S. 424
+  Early Writings
+    Werke 1, S. 338
+    Werke 1, S. 343
+    Werke 1, S. 353
+Citations:
+  The initial act of coercion as an exercise of force by the free agent, an exercise of force which infringes the existence of freedom in its concrete sense, infringes right as right, is crime—a negatively infinite judgement in its full sense
+    — The Philosophy of Right §95 (tr. Knox, rev. Houlgate)
+    DE: Der erste Zwang als Gewalt von dem Freien ausgeübt, welche das Dasein der Freiheit in seinem konkreten Sinne, das Recht als Recht verletzt, ist Verbrechen, - ein negativ-unendliches Urteil in seinem vollständigen Sinne (siehe meine Logik, Bd. II …
+    — Grundlinien der Philosophie des Rechts, §95, Werke 7, S. 181–182
+  In Greek tragedy, as I have said more than once, the occasion for collisions is produced by the moral justification of a specific act, and not at all by an evil will, a crime, or infamy, or by mere misfortune, blindness, and the like.
+    — Aesthetics (tr. Knox)
+    DE: In der griechischen Tragödie nun ist es nicht etwa böser Wille, Verbrechen, Nichtswürdigkeit oder bloßes Unglück, Blindheit und dergleichen, was den Anlaß für die Kollisionen hervorbringt, sondern, wie ich schon mehrfach sagte, die sittliche Berechtigung zu einer bestimmten Tat.
+    — Vorlesungen über die Ästhetik III, Werke 15, S. 543
+  Guilt also takes on the meaning of crime, for as simple ethical consciousness, it has addressed itself to one of the laws but has rejected the other, and, by its deed it thus violates that other law. – Guilt is not the indifferent, ambiguous essence; it is not as if the deed, as it actually lies open to the light of day, might or might not be the guilty self’s own doing, as if something external and accidental could be attached to the doing which did not belong to it and according to which the doing would therefore be innocent.
+    — The Phenomenology of Spirit ¶467 (tr. Pinkard)
+    DE: Denn sie ist sein Tun und das Tun sein eigenstes Wesen; und die Schuld erhält auch die Bedeutung des Verbrechens: denn als einfaches sittliches Bewußtsein hat es sich dem einen Gesetze zugewandt, dem anderen aber abgesagt und verletzt dieses durch seine Tat. - Die Schuld ist nicht das gleichgültige doppelsinnige Wesen, daß die Tat, wie sie wirklich am Tage liegt, Tun ihres Selbsts sein könne oder auch nicht, als ob mit dem Tun sich etwas Äußerliches und Zufälliges verknüpfen könnte, das dem Tun nicht angehörte, von welcher Seite das Tun also unschuldig wäre.
+    — Phänomenologie des Geistes, Werke 3, S. 346
+  Thus, the crime which is more dangerous in itself [an sich], in its immediate character, is a more serious infringement in its extent or quality. - The subjective, moral quality [of a crime] relates to the higher distinction regarding the extent to which an event or deed is in any sense an action, and concerns the latter's subjective nature itself (which will be discussed later).
+    — The Philosophy of Right §96, Remark (tr. Nisbet)
+    DE: … wie eben das gefährlichere Verbrechen für sich, in seiner unmittelbaren Beschaffenheit, eine dem Umfange oder der Qualität nach schwerere Verletzung ist. - Die subjektive moralische Qualität bezieht sich auf den höheren Unterschied, inwiefern ein Ereignis und Tat überhaupt eine Handlung ist, und betrifft deren subjektive Natur selbst, wovon nachher.
+    — Grundlinien der Philosophie des Rechts, §96 Anmerkung, Werke 7, S. 184
+  But crime is the infinite judgment that negates, not only the particular right, but the universal sphere, the right as right.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das Verbrechen aber ist das unendliche Urteil, welches nicht nur das besondere Recht, sondern die allgemeine Sphäre zugleich negiert, das Recht als Recht negiert.
+    — Wissenschaft der Logik II, Werke 6, S. 325
+  Through a crime, something is altered, and the thing [Sache] exists in this alteration; but this existence is the opposite of the thing itself, and is to that extent within itself [in sich] null and void.
+    — The Philosophy of Right §97, Addition (tr. Nisbet)
+    DE: Durch ein Verbrechen wird irgend etwas verändert, und die Sache existiert in dieser Veränderung; aber diese Existenz ist das Gegenteil ihrer selbst und insofern in sich nichtig.
+    — Grundlinien der Philosophie des Rechts, §97 Zusatz, Werke 7, S. 186
+  So sind in neuerer Zeit die größten Verbrechen, Meuchelmord, Verrat usf., gerechtfertigt worden, weil in der Meinung, Absicht eine Bestimmung lag, die für sich wesentlich war, z. B. die, daß man sich dem Bösen widersetzen, das Gute fördern müsse.
+    — Vorlesungen über die Geschichte der Philosophie I, Werke 18, S. 424
+    Tr: So in recent times the greatest crimes, assassination, treason and so on, have been justified because the opinion, the intention, contained a determination that was essential for itself, for example that one must resist evil and promote the good.
+  Die Strafe liegt unmittelbar in dem beleidigten Gesetze; des gleichen Rechtes, das durch ein Verbrechen in einem andern verletzt worden ist, wird der Verbrecher verlustig.
+    — Frühe Schriften, Werke 1, S. 338
+    Tr: The punishment lies immediately in the injured law; the criminal forfeits the same right that has been injured in another by a crime.
+  Der Verbrecher meinte es mit fremdem Leben zu tun zu haben; aber er hat nur sein eigenes Leben zerstört; denn Leben ist vom Leben nicht verschieden, weil das Leben in der einigen Gottheit ist
+    — Frühe Schriften, Werke 1, S. 343
+    Tr: The criminal thought he was dealing with another's life; but he has destroyed only his own life; for life is not different from life, because life is in the one godhead.
+  Vor dem Gesetze ist der Verbrecher nichts als ein Verbrecher; aber so wie jenes ein Fragment der menschlichen Natur ist, also auch dieser
+    — Frühe Schriften, Werke 1, S. 353
+    Tr: Before the law the criminal is nothing but a criminal; but just as the law is a fragment of human nature, so is he.

@@ -1,0 +1,42 @@
+# 698 Contract of Exchange
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract
+G: Tauschvertrag
+Gloss: An agreement in which each party gives and receives.
+HGloss: The real contract, in which each party gives and receives.
+
+N:
+  contract of exchange; exchange contract, onerous contract, reciprocal contract, bilateral bargain, commutative justice
+  real contract, bilateral contract, mutual agreement, consideration
+  commutation
+
+V:
+  exchange, trade, swap, bargain
+  interchange &c H0153, reciprocate, commute, give and take
+  barter, truck, compound for
+  give and receive
+
+Adj:
+  commutative, reciprocal, bilateral, onerous
+  interchanged, mutual, interchangeable
+
+Adv:
+  in exchange, in return
+  reciprocally, mutually
+
+F:
+  Latin: quid pro quo
+
+Phr:
+  tit for tat
+  a fair exchange
+
+# ---- Hegel ----
+Def: The contract of exchange is the real contract, in which each party both alienates and acquires, and so remains an owner of the same value throughout. Its species are exchange as such (barter and sale), letting and hiring (of a thing or of money), and the contract for wages, the alienation of one's services for a limited time.
+Texts:
+  The Philosophy of Right
+    §80
+Citations:
+  B. Exchange. (1) Exchange as such: (α) exchange of a thing pure and simple, i.e. exchange of one specific thing for another of the same kind
+    — The Philosophy of Right §80 (tr. Knox, rev. Houlgate)
+    DE: … 1. Tausch als solcher: a) einer Sache überhaupt, d. i. einer spezifischen Sache gegen eine andere desgleichen, ß) Kauf oder Verkauf (emtio venditio) …
+    — Grundlinien der Philosophie des Rechts, §80, Werke 7, S. 166

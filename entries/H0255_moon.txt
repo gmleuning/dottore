@@ -1,0 +1,61 @@
+# 255 Moon
+# Nature › 2. Physics › I. Physics of Universal Individuality › α. Free Physical Bodies › b. Bodies of Opposition
+G: Mond
+Gloss: The rigid, solid satellite; the body of hardness and inertness.
+HGloss: The body of rigidity, crystal-like and without process, a waterless, airless satellite.
+
+N:
+  moon; satellite, moon of a planet, crescent, half-moon, full moon, new moon, gibbous moon, harvest moon, lunation, lunar month, phases of the moon; rigidity, hardness, crystallinity, dryness; Selene, Luna, Artemis, Diana, Phoebe, Cynthia
+  orb of night
+  inflexibility
+  the lunar body, the waterless crystal, the dead body
+
+V:
+  wax, wane, orbit, reflect, rise, set
+
+Adj:
+  lunar, lunate, selenic, crescent, gibbous, sublunary, satellite, rigid, crystalline, dry
+  arid, waterless
+
+Adv:
+  by moonlight, by the light of the moon, once in a blue moon
+
+F:
+  Latin: luna
+  Greek: selēnē
+  Sanskrit: soma
+
+Phr:
+  the inconstant moon [Romeo and Juliet]
+  tsuki ni murakumo, hana ni kaze [Jap.] [clouds over the moon, wind upon the flowers]
+
+# ---- Hegel ----
+Def: The moon is the body of rigidity, subservient to the planet whose satellite it is and in which it has its axis. It lacks atmosphere, water and meteorological process, showing only conical mountains and craters and the combustion of its own rigidity. Hegel calls it the waterless crystal, the earth's hard interior, which strives as it were to unite with our sea and so produces the tides.
+Texts:
+  The Philosophy of Nature
+    §269
+    §279
+    §317 Zusatz
+  The Philosophy of Right
+    §145
+Citations:
+  The moon has no atmosphere and therefore lacks the meteorological process.
+    — Encyclopedia §279, Remark (tr. Miller)
+    DE: Der Mond hat keine Atmosphäre und entbehrt damit des meteorologischen Prozesses.
+    — Enzyklopädie II: Die Naturphilosophie, §279 Anmerkung, Werke 9, S. 126
+  The moon is the waterless crystal, which strives, as it were, to unite itself with our sea and so to quench the thirst of its rigid, immobile nature, and which so produces the ebb and flow of the tides.
+    — Encyclopedia §279, Addition (tr. Miller)
+    DE: Der Mond ist der wasserlose Kristall, der sich an unserem Meere gleichsam zu integrieren, den Durst seiner Starrheit zu löschen sucht und daher Ebbe und Flut bewirkt.
+    — Enzyklopädie II: Die Naturphilosophie, §279 Zusatz, Werke 9, S. 128
+  The moon, as the rigid body, is more akin to the planet, for as independently representing the earth's nucleus, it contains in itself the principle of abstract individuality.
+    — Encyclopedia §279, Addition (tr. Miller)
+    DE: Die Kometen haben nun ihr Zentrum in der Sonne; der Mond, als das Starre, ist dem Planeten näher verwandt, indem er, als Darstellung des Kerns der Erde für sich, das Prinzip der abstrakten Individualität in sich hat.
+    — Enzyklopädie II: Die Naturphilosophie, §279 Zusatz, Werke 9, S. 129
+  Das Spröde, der Mond, ist darum undurchsichtig, der Komet aber durchsichtig.
+    — Enzyklopädie II: Die Naturphilosophie, §317 Zusatz, Werke 9, S. 228
+    Tr: The brittle, the moon, is therefore opaque, but the comet is transparent.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  But Hegel was not so stupid as not to realize how important the linking of the non-falling Moon with the falling apple was. To explain that “antithesis” involved achieving a true “concept”–and it was not the “explanation of nothing at all.”
+    — H. S. Harris, Hegel’s Ladder, vol. 1: The Pilgrimage of Reason (1997), p. 312

@@ -1,0 +1,62 @@
+# 102 Absolute Difference
+# Logic › 2. Doctrine of Essence (Mediation) › I. Essence as Reflection Within Itself › β. Determinations of Reflection › b. Difference
+G: Absoluter Unterschied
+Gloss: Difference as such, considered by itself rather than as a difference between particular things.
+HGloss: Difference in and for itself, the difference of essence, which is only as related to identity.
+
+N:
+  absolute difference; difference as such, pure difference, difference in itself, self-related difference, simple difference, otherness as such; the negative, negativity; radical difference, absolute otherness, wholly other; incommensurability
+  the difference of essence
+
+V:
+  differ absolutely, be wholly other, be radically different
+  differ, distinguish itself, differentiate
+
+Adj:
+  absolute, pure, radical, simple, sheer, unqualified, incommensurable, wholly other
+  mere, bare
+  self-related
+
+Adv:
+  absolutely, radically, utterly
+  in itself
+
+F:
+  German: das ganz Andere
+  Latin: toto caelo [by the whole heaven]
+
+Phr:
+  toto caelo [Lat.]
+  as different as chalk and cheese
+  worlds apart
+  night and day
+  poles apart
+
+# ---- Hegel ----
+Def: Absolute difference is difference in and for itself, the difference of essence. It is not made by something external but refers to itself and is therefore simple: in the difference of A and not-A it is the simple "not" that constitutes it. It is not the otherness of existence, where two things lie outside each other and each is something immediate for itself; the other of essence is the other in and for itself, simple determinateness in itself. As difference from itself, it contains identity.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › The determinations of reflection › Difference › Absolute difference
+  The Phenomenology of Spirit
+    ¶780
+Citations:
+  It is difference in and for itself, not difference through something external but self-referring, hence simple, difference.
+    — The Science of Logic, Difference › Absolute difference (tr. di Giovanni)
+    DE: Er ist der Unterschied an und für sich, nicht Unterschied durch eine Äußerliches, sondern sich auf sich beziehender, also einfacher Unterschied.
+    — Wissenschaft der Logik II, Werke 6, S. 46
+  In the absolute difference of A and not-A from each other, it is the simple “not” which, as such, constitutes the difference.
+    — The Science of Logic, Difference › Absolute difference (tr. di Giovanni)
+    DE: Im absoluten Unterschiede des A und Nicht-A voneinander ist es das einfache Nicht, was als solches denselben ausmacht.
+    — Wissenschaft der Logik II, Werke 6, S. 46
+  The other of essence, by contrast, is the other in and for itself, not the other of some other which is to be found outside it; it is simple determinateness in itself.
+    — The Science of Logic, Difference › Absolute difference (tr. di Giovanni)
+    DE: Das Andere des Wesens dagegen ist das Andere an und für sich, nicht das Andere als eines anderen außer ihm Befindlichen, die einfache Bestimmtheit an sich.
+    — Wissenschaft der Logik II, Werke 6, S. 46
+  In this movement, the simple “the same” is the abstraction and is thereby the absolute difference, while this latter, as the difference in itself, is distinguished from itself and is therefore self equality.
+    — The Phenomenology of Spirit ¶780 (tr. Pinkard)
+    DE: … sondern eben ihre Bewegung, daß das einfache Dasselbe die Abstraktion und damit der absolute Unterschied, dieser aber, als Unterschied an sich, von sich selbst unterschieden, also die Sichselbstgleichheit ist.
+    — Phänomenologie des Geistes, Werke 3, S. 568
+  Difference is the negativity that reflection possesses in itself, the nothing which is said in identity discourse, the essential moment of identity itself which, as the negativity of itself, at the same time determines itself and is differentiated from difference.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Unterschied ist die Negativität, welche die Reflexion in sich hat, das Nichts, das durch das identische Sprechen gesagt wird, das wesentliche Moment der Identität selbst, die zugleich als Negativität ihrer selbst sich bestimmt und unterschieden vom Unterschied ist.
+    — Wissenschaft der Logik II, Werke 6, S. 45–46

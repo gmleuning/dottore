@@ -1,0 +1,27 @@
+# 387 Animals with Fin-Limbs
+# Nature › 3. Organics › III. Animal Nature › γ. The Animal's Genus Process › a. Genus and Species (Zoology) › iii. Vertebrata › 4. Mammals
+G: Tiere mit Flossen
+Gloss: Marine mammals with flippers: whales, dolphins, seals.
+HGloss: Mammals with fin-like limbs, the Cetacea: without hind legs, living in water but rising to breathe air.
+
+N:
+  animals with fin-limbs
+  walrus, orca, manatee, sea cow, whale, dolphin, porpoise, seal
+  cetacean, pinniped, cetology
+
+Phr:
+  a whale of a time
+  like a beached whale
+
+# ---- Hegel ----
+Def: Animals with fin-like limbs, the Cetacea, are a class of mammals in which the land animal falls back again into the water. Following Lamarck, they have only two short, flat limbs, no pelvis or hind legs, swallow food unchewed, and usually live in water while surfacing to breathe air: the least highly organized mammals.
+Texts:
+  The Philosophy of Nature
+    §370
+Citations:
+  [I]nto animals with fin-like limbs, the Cetacea
+    — Encyclopedia §370, Addition (tr. Miller)
+  [I]n the cetacea, the land animal falls back again into the water
+    — Encyclopedia §370, Addition (tr. Miller)
+    DE: Daß nun aber auch das Landtier, in den Zetazeen, wieder ins Wasser fällt …
+    — Enzyklopädie II: Die Naturphilosophie, §370 Zusatz, Werke 9, S. 512

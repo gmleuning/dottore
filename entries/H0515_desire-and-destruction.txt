@@ -1,0 +1,44 @@
+# 515 Desire and Destruction
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › a. Immediate Self-Consciousness (Desire)
+G: Begierde und Vernichtung
+Gloss: Desire that destroys its object.
+HGloss: Desire that destroys its object, and so must always reproduce it as other.
+
+N:
+  desire and destruction; destruction
+
+F:
+  German: Begierde
+
+Phr:
+  to eat one's fill
+
+# ---- Hegel ----
+Def: Desire destroys the object it meets. Certain of the nullity of the other, self-consciousness sets down that nullity as its truth, annihilates the self-sufficient object and thereby gives itself a certainty of itself that has become objective. Yet the destroying cannot finish its work: for there to be a sublating there must be something other, so that through its negative relation to the object self-consciousness does not get rid of it but engenders it again, and the desire along with it.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶174–175
+  The Philosophy of Mind
+    §428
+Citations:
+  Certain of the nullity of this other, it posits for itself this nullity as its truth, it destroys the self-sufficient object, and it as a result gives itself the certainty of itself as true certainty, as the sort of certainty which, to itself, has come to be in an objective manner.
+    — The Phenomenology of Spirit ¶174 (tr. Pinkard)
+    DE: Der Nichtigkeit dieses Anderen gewiß, setzt es für sich dieselbe als seine Wahrheit, vernichtet den selbständigen Gegenstand und gibt sich dadurch die Gewißheit seiner selbst als wahre Gewißheit, als solche, welche ihm selbst auf gegenständliche Weise geworden ist.
+    — Phänomenologie des Geistes, Werke 3, S. 143
+  Self-consciousness is thus unable through its negative relation to the object to sublate it, and for that reason it again, instead re-engenders the object as well as the desire.
+    — The Phenomenology of Spirit ¶175 (tr. Pinkard)
+    DE: Das Selbstbewußtsein vermag also durch seine negative Beziehung ihn nicht aufzuheben; es erzeugt ihn darum vielmehr wieder, so wie die Begierde.
+    — Phänomenologie des Geistes, Werke 3, S. 143
+  So desire in its satisfaction is in general destructive, as it is in its content self centred, and since the satisfaction has only happened in the individual case, and this is transitory, the desire reproduces itself again in the satisfaction.
+    — Encyclopedia §428 (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Begierde ist so in ihrer Befriedigung überhaupt zerstörend wie ihrem Inhalte nach selbstsüchtig, und da die Befriedigung nur im Einzelnen geschehen, dieses aber vorübergehend ist, so erzeugt sich in der Befriedigung wieder die Begierde.
+    — Enzyklopädie III: Die Philosophie des Geistes, §428, Werke 10, S. 218
+
+# ---- Secondary ----
+Secondary:
+  Le désir est ce mouvement de la conscience qui ne respecte pas l’être mais le nie, c’est-à-dire ici s’en empare concrètement et le fait sien.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 153
+    Tr: Desire is that movement of consciousness which does not respect being but negates it, that is, here, seizes it concretely and makes it its own.
+  L’inhibition et la relève sont inséparables, l’effet d’idéalité qui s’ensuit toujours appartient aussi à la structure du désir animal en général.
+    — Jacques Derrida, Glas (1974)
+    Tr: Inhibition and sublation are inseparable; the effect of ideality that always follows also belongs to the structure of animal desire in general.

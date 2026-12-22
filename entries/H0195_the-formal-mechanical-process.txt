@@ -1,0 +1,47 @@
+# 195 The Formal Mechanical Process
+# Logic › 3. Doctrine of the Concept (In and For Itself) › II. Objectivity › α. Mechanism › b. The Mechanical Process
+G: Der formale mechanische Prozess
+Gloss: Mechanical interaction as the mere passing on of motion or condition.
+HGloss: The communication of determinations between objects, as motion passed on, a mere sharing.
+
+N:
+  the formal mechanical process; communication, transmission, propagation, imparting, passing on, contagion, infection, spread, diffusion, dissemination, osmosis; mere sharing
+  distribution
+  communication of motion, the passing-on, formal communication
+  transference
+
+V:
+  communicate, transmit, impart, pass on, propagate, spread, diffuse, disseminate, infect
+  distribute
+
+Adj:
+  communicative, transmissible, contagious, infectious, diffusive, communicatory†
+  formal, communicated, transmitted
+
+Adv:
+  by transmission, by contagion, by osmosis
+  by communication, formally
+
+Phr:
+  a rolling stone gathers no moss
+  pass it on
+  to set going
+
+# ---- Hegel ----
+Def: The formal mechanical process is the positing of the objects' identical connection by giving the determinateness it generates the form of universality: this is communication, which passes on without turning into the opposite. In spirit a determinateness spreads unaltered from one person to another, like a scent in unresisting air; laws, morals and rational conceptions pervade individuals unawares, as motion or heat spreads among bodies.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Mechanism › The mechanical process › The formal mechanical process
+Citations:
+  This positing consists simply in giving to the determinateness which is generated the form of universality – and this is communication, which occurs without transition into the opposite.
+    — The Science of Logic, The mechanical process › The formal mechanical process (tr. di Giovanni)
+    DE: Dies besteht nur darin, daß der Bestimmtheit, welche bewirkt wird, die Form der Allgemeinheit gegeben wird, - was die Mitteilung ist, welche ohne Übergehen ins Entgegengesetzte ist.
+    — Wissenschaft der Logik II, Werke 6, S. 415–416
+  Laws, morals, rational conceptions in general, are in the region of the spirit communicable entities of this kind; they pervade individuals unconsciously imposing themselves on them.
+    — The Science of Logic, The mechanical process › The formal mechanical process (tr. di Giovanni)
+    DE: Die Gesetze, Sitten, vernünftige Vorstellungen überhaupt sind im Geistigen solche Mitteilbare, welche die Individuen auf eine bewußtlose Weise durchdringen und sich in ihnen geltend machen.
+    — Wissenschaft der Logik II, Werke 6, S. 416
+  The mechanical process is the positing of that which is contained in the concept of mechanism, hence the positing in the first place of a contradiction.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der mechanische Prozeß ist das Setzen dessen, was im Begriffe des Mechanismus enthalten ist, zunächst also eines Widerspruchs.
+    — Wissenschaft der Logik II, Werke 6, S. 415

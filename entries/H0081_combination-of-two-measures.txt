@@ -1,0 +1,66 @@
+# 81 Combination of Two Measures
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › III. Measure › β. Real Measure › a. The Relation of Self-Subsistent Measures
+G: Verbindung zweier Maße
+Gloss: The combining of two things with their own measures into a third, whose measure is not the simple sum of theirs, as when two liquids are mixed.
+HGloss: Two self-subsistent measures combined into a third, whose measure is not the sum of theirs.
+
+N:
+  combination of two measures; combination &c H0300, mixture &c H0299, admixture, compound, alloy, amalgam, blend, fusion, union, synthesis, composite; emergence, emergent property, non-additivity, synergy &c H0792, the whole more than the sum of its parts; volume contraction, mixing
+  junction &c H0271, unification, incorporation, amalgamation, embodiment, coalescence, crasis, blending, absorption, centralization
+  commixture, commixtion, commixion†, intermixture, alloyage†, miscegenation
+  composition, resultant, impregnation
+  brass, chowchow, pewter, magma, melange, miscellany, ambigu, medley, mess, hotchpot†, pasticcio, patchwork, odds and ends, all sorts, jumble &c H0198, salad, sauce, mash, gallimaufry, olla-podrida†, olio, salmagundi, potpourri, Noah's ark, caldron texture†, mingled yarn, mosaic &c H0287
+  concurrence
+  the compounding of measures, the neutral combination
+
+V:
+  combine &c H0300, mix, blend, alloy, compound, amalgamate, fuse, merge, synthesize, unite, temper
+  incorporate, embody, absorb, reembody†, melt into one, consolidate, coalesce, centralize, impregnate, put together, lump together, cement a union, marry
+  imbue, infuse
+  join &c H0271, commix, immix†, intermix, mix up with, mingle, commingle, intermingle, bemingle†, shuffle &c H0198, pound together, hash up, stir up, knead, brew, impregnate with, interlard &c H0230, intertwine, interweave &c H0232, associate with, miscegenate†
+  enter into the composition of, merge in
+
+Adj:
+  combined, mixed, compound, composite, blended, alloyed, emergent, synergistic, synergetic, non-additive
+  implex†, half-and-half, linsey-woolsey, hybrid, mongrel, heterogeneous, motley &c H0287, miscellaneous, promiscuous, indiscriminate, miscible
+  cooperative
+  compounded
+
+Adv:
+  in combination, together, conjointly, jointly, in concert
+
+F:
+  Latin: tertium quid, omnium gatherum
+  Greek: krasis [blending], mixis
+  Arabic: mizāj [mixture, temperament]
+
+Phr:
+  the whole is something besides the parts [Aristotle, Metaphysics VIII.6, 1045a10, tr. Ross]
+  one and one make three
+  the whole is more than the sum of its parts
+  mix and match
+
+# ---- Hegel ----
+Def: The combination of two measures is the union of two things of different inner measure, as of two metals of different specific gravity, each determined by the ratio of its quantitative sides. Each preserves itself in the alteration, but this self-preservation specifies the other and alters its own measure. The weight of the compound is the mere sum of the weights, but the volume is not, so that alteration falls in the exponents. Measure and the quality that rests on it prove to be nothing fixed, having their determinateness in other relations of measure.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Measure › Real measure › The relation of independent measures › Combination of two measures
+  The Encyclopaedia Logic
+    §106
+Citations:
+  Now, on the one hand each of the two measures preserves itself in the alteration they will incur because of the externality of quantum, for each is a measure; but, on the other hand, this self-preservation is itself a negative relating to the quantum, a specification of it, and, since this quantum is the exponent of the ratio of measure, the self-preservation is an alteration of the measure itself and indeed a reciprocal specification.
+    — The Science of Logic, The relation of independent measures › Combination of two measures (tr. di Giovanni)
+    DE: Einerseits erhält sich nun jedes der beiden Maße in der Veränderung, die an dasselbe durch die Äußerlichkeit des Quantums kommen sollte, weil es Maß ist, andererseits aber ist dieses Sicherhalten selbst ein negatives Verhalten zu diesem Quantum, eine Spezifikation desselben und, da dasselbe Exponent des Maßverhältnisses ist, eine Veränderung des Maßes selbst und zwar eine gegenseitige Spezifikation.
+    — Wissenschaft der Logik I, Werke 5, S. 415
+  But then, not only is one of the qualitative sides posited as alterable but measure itself, and so also the qualitative determinateness of the something which is based on it, has shown itself not to be something stable within but, like quantum in general, to have its determinateness in other measure-relations.
+    — The Science of Logic, The relation of independent measures › Combination of two measures (tr. di Giovanni)
+    DE: Es ist aber hiermit nicht nur die eine der qualitativen Seiten als veränderlich gesetzt, sondern das Maß selbst und damit die darauf gegründete qualitative Bestimmtheit des Etwas hat sich so gezeigt, nicht an ihm selbst ein Festes zu sein, sondern, wie das Quantum überhaupt, seine Bestimmtheit in anderen Maß Verhältnissen zu haben.
+    — Wissenschaft der Logik I, Werke 5, S. 416
+  Likewise, in chemistry, we calculate the quantity of the substances that have been brought into combination, so as to be cognizant of the measure by which these combinations are conditioned-in other words, to discover the quantities that underlie determinate qualities.
+    — Encyclopedia §106, Addition (tr. Geraets, Suchting and Harris)
+    DE: Ebenso wird in der Chemie die Quantität miteinander in Verbindung gebrachter Stoffe ermittelt, um die solche Verbindungen bedingenden Maße, d. h. diejenigen Quantitäten, welche bestimmten Qualitäten zugrunde liegen, zu erkennen.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §106 Zusatz, Werke 8, S. 224
+  As a measure relation, something is in itself determined by quanta to which further qualities accrue; the something is the connection of such qualities.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Etwas ist in sich als Maßverhältnis von Quantis bestimmt, welchen ferner Qualitäten zukommen, und das Etwas ist die Beziehung von diesen Qualitäten.
+    — Wissenschaft der Logik I, Werke 5, S. 414

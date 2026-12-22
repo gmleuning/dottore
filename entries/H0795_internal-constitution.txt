@@ -1,0 +1,76 @@
+# 795 Internal Constitution
+# Spirit › 2. Objective Spirit › III. Ethical Life › γ. The State › a. Constitutional Law
+G: Innere Verfassung für sich
+Gloss: The organization of the state within itself.
+HGloss: The inner constitution, the state as an organism whose powers are distinguished.
+
+N:
+  internal constitution; organization of powers, internal structure, organic division of powers, the articulated state
+  the constitution, the inner constitution, the political constitution, the organism of the state, the division of powers, the articulation of the state, the powers of the state
+  party, democracy, ideology, socialism
+  fascism, liberalism, conservatism, extremism, anarchism, federalism, radicalism, neoliberalism, militarism, republicanism, elitism, libertarianism
+  political party, political theory, political orientation, war party, third party, labor party, labour party, social democracy, anti-democracy, social liberalism, neo-Marxism, domino theory, war advocacy, peace advocacy, scientific socialism, real socialism, national socialism, guild socialism, anarchist communism, utopian socialism, anarcho-communism
+
+V:
+  articulate, organize, divide powers
+  constitute, divide, differentiate
+  vote, elect, campaign, run for office, protest, lobby, petition
+
+Adj:
+  internal, organic, articulated
+  constitutional
+  political, electoral, presidential, partisan, bipartisan, ideological, left-wing, right-wing, woke [Slang], radical
+
+Adv:
+  internally, organically
+  constitutionally, within itself
+
+Inst:
+  politics, policy, policies, democrat, republican, conservative, liberal, progressive, leftist, right-winger, left-winger, centrist, socialist, communist, nationalist, populist, fascist, nazi, feminist, feminism, activist, activism, candidate, voter, election, electorate, ballot, poll, polls, referendum, mayor, governor, councillor, councilor, senator, congressman, MP, constituency, lobbyist, agenda, protester, demonstration, rally, march, census, bureaucracy, red tape, the establishment, identity politics, culture war
+
+F:
+  German: Ideologie
+
+Phr:
+  the state as organism
+  the body politic
+  checks and balances
+
+# ---- Hegel ----
+Def: The internal constitution is the state's articulation into distinct powers according to the nature of the concept, each of which is itself the totality. The state is divided into the legislative power, which determines the universal; the executive, which subsumes the particular under it; and the crown, the power of ultimate decision.
+Texts:
+  The Philosophy of Right
+    §§272–320
+  The Science of Logic
+    Werke 5, S. 441–442
+Citations:
+  The constitution is rational insofar as the state inwardly differentiates and determines its activity in accordance with the nature of the concept.
+    — The Philosophy of Right §272 (tr. Knox, rev. Houlgate)
+    DE: Die Verfassung ist vernünftig, insofern der Staat seine Wirksamkeit nach der Natur des Begriffs in sich unterscheidet und bestimmt, und zwar so …
+    — Grundlinien der Philosophie des Rechts, §272, Werke 7, S. 432
+  [T]he power to determine and establish the universal—the legislative power; (b) the subsumption of individual cases and the spheres of particularity under the universal—the executive power
+    — The Philosophy of Right §273 (tr. Knox, rev. Houlgate)
+    DE: … das Allgemeine zu bestimmen und festzusetzen, - die gesetzgebende Gewalt, b) die Subsumtion der besonderen Sphären und einzelnen Fälle unter das Allgemeine, - die Regierungsgewalt, c) die Subjektivität als die letzte Willensentscheidung …
+    — Grundlinien der Philosophie des Rechts, §273, Werke 7, S. 435
+  A state has its own measure of magnitude and, if this measure is trespassed, it irresistibly disintegrates internally under the same constitution which, when with just different proportions, was the source of its good fortune and strength.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Der Staat hat ein Maß seiner Größe, über welches hinausgetrieben er haltungslos in sich zerfällt unter derselben Verfassung, welche bei nur anderem Umfange sein Glück und seine Stärke ausmachte.
+    — Wissenschaft der Logik I, Werke 5, S. 441–442
+
+# ---- Secondary ----
+Secondary:
+  In der Monarchie haben wir das Volk der Verfassung; in der Demokratie die Verfassung des Volks. Die Demokratie ist das aufgelöste Räthsel aller Verfassungen.
+    — Karl Marx, Zur Kritik der Hegelschen Rechtsphilosophie (1843), MEGA I/2, S. 31
+    Tr: In monarchy we have the people of the constitution; in democracy the constitution of the people. Democracy is the solved riddle of all constitutions.
+  Teilung ist nicht Trennung, um gar zu beschränken. Teilung ist Unterscheidung und diese Aufhebende – entscheidend Rückkehr und so Entwicklung des Ganzen.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 71
+    Tr: Division is not separation, still less in order to limit. Division is distinction, and the sublating of it – decisively a return, and so the development of the whole.
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Gewaltenteilung im liberalistischen Sinne – ein System der wechselweisen Hemmung und des Ausgleichs der Gewalten – … Mißtrauen und Pfiffigkeit … Prinzip der »Dämme«, d. h. das Ganze steht ins Leere und wird nur je vom bürgerlichen Einzelnen her gesehen.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 72
+    Tr: Division of powers in the liberalist sense – a system of mutual restraint and balancing of the powers – … mistrust and cunning … the principle of “dams”, that is, the whole stands in the void and is only ever seen from the side of the bourgeois individual.
+  Etwas wird nicht Ganz – total durch hinzu kommende Er-gänzung (weil das Ganze schon sein muß). Wohl aber wird etwas Teil durch Teilung und zwar Sich-Teilen des Ganzen dergestalt, daß diese Teilung vom Ganzen gewollt ist als zu ihm gehörig und daher darein gebunden. »Totaler Staat«. Denkt von untotalem her – totaler Staat – wie biologische Zoologie.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 74
+    Tr: Something does not become whole – total – through a supplement added on (because the whole must already be). But something does become a part through division, namely through the whole dividing itself in such a way that this division is willed by the whole as belonging to it, and is therefore bound into it. “Total state”. Thinks from the untotal – total state – like biological zoology.

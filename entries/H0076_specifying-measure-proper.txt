@@ -1,0 +1,50 @@
+# 76 Specifying Measure Proper
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › III. Measure › α. Specific Quantity › b. Specifying Measure
+G: Eigentlich spezifizierendes Maß
+Gloss: Measure that modifies what it measures according to its own nature, as a body takes up heat according to its own capacity.
+HGloss: Measure that takes up an external quantum and alters it according to its own nature, as a body takes up heat by its specific capacity.
+
+N:
+  specifying measure proper; capacity, specific capacity, specific heat, heat capacity, absorption, uptake, receptivity, susceptibility, coefficient, modulus, factor, index; nonlinear response, specific response, refraction &c H0286; assimilation according to one's own nature
+  multiplier
+  the specifying measure in the strict sense, the modifying measure
+
+V:
+  absorb, take up, assimilate, modulate, refract, filter, transform according to its nature
+  specify, modify, take up according to its nature
+
+Adj:
+  specific, characteristic, idiosyncratic, receptive, absorptive, susceptible, modulating
+  specifying, modifying
+
+Adv:
+  after its own fashion, after its kind, in its own way
+  specifically, according to its own nature
+
+Phr:
+  quidquid recipitur, ad modum recipientis recipitur [Lat.] [Aquinas]
+  according to its capacity
+
+# ---- Hegel ----
+Def: Specifying measure proper is the determining of an external, indifferent magnitude by the qualitative side of the measuring something. A something with its own inner measure receives an alteration of magnitude from outside, but does not take it on as an arithmetical sum: it reacts against it as an intensive measure, assimilates it in its own manner and turns it into something else. The specified amount still varies with the external one, but in a constant way, so that measure exists as a ratio whose exponent expresses its specific character.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Measure › Specific quantity › Specifying measure › Specifying measure
+Citations:
+  Inasmuch as a something has an internal measure, an alteration of the magnitude of its quality comes to it from outside, and the something does not take on the arithmetical aggregate of the alteration.
+    — The Science of Logic, Specifying measure › Specifying measure (tr. di Giovanni)
+    DE: An Etwas, insofern es ein Maß in sich ist, kommt äußerlich eine Veränderung der Größe seiner Qualität; es nimmt davon nicht die arithmetische Menge an.
+    — Wissenschaft der Logik I, Werke 5, S. 399
+  The specified aggregate is therefore also alterable, but is not for that reason a quantum as such but the external quantum as specified in a constant manner.
+    — The Science of Logic, Specifying measure › Specifying measure (tr. di Giovanni)
+    DE: Die spezifizierte Menge ist daher auch veränderlich, aber darum nicht ein Quantum als solches, sondern das äußere Quantum als auf eine konstante Weise spezifiziert.
+    — Wissenschaft der Logik I, Werke 5, S. 400
+  Measure thus has its determinate existence as a ratio, and its specificity is in general the exponent of this ratio.
+    — The Science of Logic, Specifying measure › Specifying measure (tr. di Giovanni)
+    DE: Das Maß hat so sein Dasein als ein Verhältnis, und das Spezifische desselben ist überhaupt der Exponent dieses Verhältnisses.
+    — Wissenschaft der Logik I, Werke 5, S. 400
+
+# ---- Secondary ----
+Secondary:
+  When a quantum is added to such a “specifying” measure, therefore, what the latter takes up is not just the quantum that is added but one that has been qualified and altered by the measure itself
+    — Stephen Houlgate, Hegel on Being, vol. 2 (2022), p. 286

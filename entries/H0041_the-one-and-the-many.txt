@@ -1,0 +1,68 @@
+# 41 The One and the Many
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › γ. Being-for-Self
+G: Das Eins und die Vielen
+Gloss: A unit seen in relation to other units like itself; unity and plurality.
+HGloss: The one in its self-relation, which repels itself into many ones like itself.
+
+N:
+  the one and the many; unity and plurality, unity in multiplicity, unity in diversity, multiplicity, manifold, plurality, pluralism; the problem of the one and the many; monism and pluralism; aggregation, collection, collectivity; individuals, units, members, atoms
+  multitude &c H0057, numerous, numerosity, numerality, profusion &c H0761, legion, host, great number, large number, round number, enormous number, a quantity, numbers, array, sight, army, sea, galaxy, scores, peck, bushel, shoal, swarm, draught, bevy, cloud, flock, herd, drove, flight, covey, hive, brood, litter, farrow, fry, nest, crowd &c H0045, lots, all in the world and his wife, throng, black hole of Calcutta
+  a number, a certain number, one or two, two or three
+  assemblage, compilation, gathering, congregation, colligation†, contesseration†, omnium gatherum
+  accumulation &c H0766, congeries, heap, mass, agglomeration, conglomeration, cumulation, acervation†, glomeration†, conglobation†, coagmentation†, rouleau, bing
+  majority, multiplication
+  unit and units
+  tons, loads, dozens, stacks, heaps
+
+V:
+  unite, unify, aggregate, collect, gather; multiply, pluralize, proliferate, diversify; be one and many
+  assemble, bring together, acervate†, aggroup†, scrape together, collect in a dragnet, dredge, heap Ossa upon Pelion
+  join, cluster, congregate, throng, flock together, get together, pig together, forgather, rejoin, reassemble
+  relate
+
+Adj:
+  one and many, manifold, multiple, multifarious, plural, pluralistic; unified, collective, aggregate; monistic, assembled, cumulative
+  many, several, sundry, divers†, various, a myriad, numerose†, populous, swarming, closely packed, crowded to suffocation, as thick as hops
+  multiform, multifold, multiplex, diversified, many-sided
+  more than one, upwards of, some, a few, certain, not alone &c H0040
+  one
+
+Adv:
+  one by one, severally and jointly, individually and collectively, all and each, all and sundry
+  as one, as many
+
+F:
+  Latin: e pluribus unum
+  Greek: hen kai polla
+  Arabic: waḥdat al-wujūd [unity of being]
+  Sanskrit: ekāneka
+  Chinese: li yi fen shu [one principle, many manifestations]
+  French: multiplicité [Deleuze]
+
+Phr:
+  e pluribus unum [Lat.]
+  ex uno plures [Lat.]
+  ekam sat viprā bahudhā vadanti [Skt.] [Rigveda]
+  the One remains, the many change and pass [Shelley]
+  acervatim [Lat.]
+
+# ---- Hegel ----
+Def: The one and the many is the development in which the one, the simple reference of being-for-itself to itself, shows that its immediacy cannot hold. The moments that had fallen together in it are now there as existents. As self-reference of the negative the one is a determining, and what is distinct from it is its own self-determining, demoted to reference. As negative unity it is therefore negation of itself as other, excluding the one from itself, so that the one passes into the void and into many ones.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Being-for-itself › The one and the many
+  The Philosophy of Nature
+    §262
+Citations:
+  The one is the simple reference of being-for-itself to itself in which its moments have fallen together – in which, therefore, being-for-itself has the form of immediacy and its moments, therefore, are now there as existents.
+    — The Science of Logic, Being-for-itself › The one and the many (tr. di Giovanni)
+    DE: Das Eins ist die einfache Beziehung des Fürsichseins auf sich selbst, in der seine Momente in sich zusammengefallen sind, in der es daher die Form der Unmittelbarkeit hat und seine Momente daher nun daseiende werden.
+    — Wissenschaft der Logik I, Werke 5, S. 182
+  What shows itself to be present as distinct from the one is the one’s own self-determining; its unity with itself, as thus distinct from itself, is demoted to reference, and, as negative unity, it is negation of itself as other, the excluding of the one as an other from itself, from the one.
+    — The Science of Logic, Being-for-itself › The one and the many (tr. di Giovanni)
+    DE: Was sich als von ihm unterschieden vorhanden zeigt, ist sein eigenes Selbstbestimmen; dessen Einheit mit sich, so als unterschieden von sich, ist zur Beziehung herabgesetzt und als negative Einheit Negation seiner selbst als eines Anderen, Ausschließen des Eins als eines Anderen aus sich, dem Eins.
+    — Wissenschaft der Logik I, Werke 5, S. 183
+  The dull, obscure unity does not become free; but since, all the same, matter has as its specific character the positing of the Many in the One, it is not so foolish as those would-be philosophers who keep the One and the Many apart, and in this respect they are refuted by matter itself.
+    — Encyclopedia §262, Addition (tr. Miller)
+    DE: Die dumpfe, finstere Einheit wird nicht frei; indem die Materie aber dennoch das Ineinssetzen der Vielen zu ihrer Bestimmung hat, so ist sie nicht so dumm als die Philosophen-sein-Wollenden, welche Eins und Vieles auseinanderhalten und hierin von der Materie widerlegt werden.
+    — Enzyklopädie II: Die Naturphilosophie, §262 Zusatz, Werke 9, S. 63

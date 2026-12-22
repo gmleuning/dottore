@@ -1,0 +1,82 @@
+# 678 Drives and Choice
+# Spirit › 1. Subjective Spirit › III. Mind (Psychology) › β. Practical Mind
+G: Triebe und Willkür
+Gloss: The will's inner urges and its decision among them.
+HGloss: The will's drives, and its choosing among them, the reflective will which weighs and decides.
+
+N:
+  drives and choice; drives, impulses, urges, instincts, inclinations, appetites, propensities, desires; choice, free choice, decision &c H0671, option, election
+  discretion &c H0683, preoption†, alternative, dilemma, adoption, cooptation
+  impulse, inclination, propensity, appetite, arbitrary will
+  dehortation†, lickerish tooth†
+
+V:
+  impel &c H0244, urge, incline; choose, decide, select, elect, opt
+  use option, use discretion, exercise option, exercise discretion, one's option, adopt, take up, embrace, espouse, opt for, take one's choice, make one's choice, make choice of, fix upon
+  goad, spur
+  be willing, lean to, mind, propend, had as lief, lend a willing ear, give a willing ear, turn a willing ear, have a half a mind to, have a great mind to, hold to, cling to, desire
+  drive
+
+Adj:
+  impulsive, instinctive &c H0146, inclined; elective, optional, arbitrary, discretionary
+  extemporaneous, indeliberate†, snap, improvised, improvisate†, improvisatory, unpremeditated, unmeditated, improvise, unprompted, unguided, natural, unguarded, spontaneous &c H0683
+  voluntary, volitional, willful, free &c H0683, discretional, volitient†, volitive†
+  involuntary, automatic, blind, mechanical, unconscious, unwitting, unthinking, unintentional &c H0144
+  desirous, desiring, partial to, wishful, optative, anxious, wistful, curious, at a loss for, sedulous, solicitous
+  willing, minded, fain†, disposed, favorable, favorably- minded, favorably inclined, favorably disposed, nothing loth, in the vein, in the mood, in the humor, in the mind
+  appetitive
+  favourable
+  dehortatory†, expostulatory†, monitive†
+
+Adv:
+  by impulse; at will, by choice &c H0681
+  of one's own free will, purposely &c H0726, deliberately &c H0721
+  by inclination
+
+F:
+  German: Neigungen, Willkür [arbitrary will], Trieb
+  Latin: liberum arbitrium, ad libitum, pulsio
+  Greek: prohairesis
+  French: embarras de choix, pulsion
+  Sanskrit: vāsanā
+
+Phr:
+  video meliora proboque, deteriora sequor [Lat.] [I see the better and approve it, I follow the worse] [Ovid]
+  spur of the moment
+  to have a choice
+  the wish being father to the thought
+  sua cuique voluptas [Lat.]
+  hoc erat in votis [Lat.], the mouth watering, the fingers itching
+  aut Caesar aut nullus [Lat.]
+  Cassius has a lean and hungry look [Julius Caesar]
+  hungry as the grave [Thomson]
+  I was born to other things [Tennyson]
+  not what we wish but what we want [Merrick]
+  such joy ambition finds [Paradise Lost]
+  the sea hath bounds but deep desire hath none [Venus and Adonis]
+  ubi mel ibi apes [Lat.]
+
+# ---- Hegel ----
+Def: In urges and wilfulness the will goes beyond finding agreement between its inner determinacy and external reality, and posits that agreement itself. The urge, a form of volitional intelligence, differs from mere desire in involving a series of satisfactions, though still particular. The reflecting will places itself above the manifold urges and chooses between them, but, taking its content from them, remains contingent and contradictory.
+Texts:
+  The Philosophy of Mind
+    §§473–478
+  The Philosophy of Right
+    §15 Anmerkung
+Citations:
+  The urge must be distinguished from mere desire.
+    — Encyclopedia §473, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Trieb muß von der bloßen Begierde unterschieden werden.
+    — Enzyklopädie III: Die Philosophie des Geistes, §473 Zusatz, Werke 10, S. 295
+  The will, as thinking and implicitly free, distinguishes itself from the particularity of the urges, and places itself as simple subjectivity of thinking above their diversified content. It is thus reflecting will.
+    — Encyclopedia §476 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Wille als denkend und an sich frei unterscheidet sich selbst von der Besonderheit der Triebe und stellt sich als einfache Subjektivität des Denkens über deren mannigfaltigen Inhalt; so ist er reflektierender Wille.
+    — Enzyklopädie III: Die Philosophie des Geistes, §476, Werke 10, S. 299
+  That is why the man who is absorbed in urges appears as unfree.
+    — Encyclopedia §473, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Deshalb erscheint der Mensch, insofern er in die Triebe versunken ist, als unfrei.
+    — Enzyklopädie III: Die Philosophie des Geistes, §473 Zusatz, Werke 10, S. 296
+  The commonest idea [Vorstellung] we have of freedom is that of arbitrariness - the mean position of reflection between the will as determined solely by natural drives and the will which is free in and for itself.
+    — The Philosophy of Right §15, Remark (tr. Nisbet)
+    DE: Die gewöhnlichste Vorstellung, die man bei der Freiheit hat, ist die der Willkür - die Mitte der Reflexion zwischen dem Willen als bloß durch die natürlichen Triebe bestimmt und dem an und für sich freien Willen.
+    — Grundlinien der Philosophie des Rechts, §15 Anmerkung, Werke 7, S. 66

@@ -1,0 +1,77 @@
+# 532 Freedom of Self-Consciousness
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › β. Self-Consciousness › b. Recognitive Self-Consciousness
+G: Freiheit des Selbstbewusstseins
+Gloss: Self-awareness that finds freedom in thought, by withdrawing inward from the world.
+HGloss: Self-consciousness free in thought, withdrawn from the world into itself: stoicism, skepticism, the unhappy consciousness.
+
+N:
+  freedom of self-consciousness; inner freedom, freedom of thought, intellectual freedom, spiritual freedom, freedom in thought, liberty of mind, independence of mind, withdrawal into thought
+  free thinker
+  freedom, liberty, independence, license &c H0782, facility &c H0476
+  the thinking self-consciousness, Stoicism Scepticism and the Unhappy Consciousness
+
+V:
+  free oneself, withdraw into thought, think freely
+  liberate, set free, emancipate, release, enfranchise
+  think, withdraw inward, free oneself in thought, abstract
+
+Adj:
+  free &c H0683, free-thinking, inwardly free, independent
+  free as air, out of harness, at large, loose, scot-free, left alone, left to oneself
+  voluntary
+  thinking, inward, withdrawn
+
+Adv:
+  freely, in thought
+  inwardly
+
+F:
+  Sanskrit: mokṣa [liberation]
+  French: ligne de fuite [line of flight] [Deleuze and Guattari]
+  Chinese: xiaoyao [free and easy wandering] [Zhuangzi]
+
+Phr:
+  Gedanken sind frei [Ger.] [thoughts are free]
+  stone walls do not a prison make [Lovelace]
+  master of oneself
+  dragging one's tail in the mud, yao wei tu zhong [Chin.] [Zhuangzi]
+
+# ---- Hegel ----
+Def: The freedom of self-consciousness is that of consciousness which thinks: an I that is an object to itself in concepts, so that in moving among them it moves within itself and is not in an other. It arises from servitude, whose formative work has shown the servant that the form of the thing is its own. It is first free only as the universal essence, withdrawn from the manifold of objective being. Its history is stoicism, which withdraws into the simple essentiality of thought; skepticism, which realizes that freedom by annihilating the determinate world; and the unhappy consciousness, which holds the resulting contradiction within one doubled consciousness.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶197–230
+    ¶200
+  The Philosophy of Mind
+    §435
+Citations:
+  Within thinking, I am free because I am not in an other, but rather I remain utterly at one with myself, and the object, which to me is the essence, is in undivided unity my being-for-myself; and my moving about in concepts is a movement within myself.
+    — The Phenomenology of Spirit ¶197 (tr. Pinkard)
+    DE: Ich frei, weil ich nicht in einem Anderen bin, sondern schlechthin bei mir selbst bleibe und der Gegenstand, der mir das Wesen ist, in ungetrennter Einheit mein Fürmichsein ist; und meine Bewegung in Begriffen ist eine Bewegung in mir selbst.
+    — Phänomenologie des Geistes, Werke 3, S. 156
+  As it consciously appeared in the history of spirit, this freedom of self-consciousness has, as is well known, been called stoicism.
+    — The Phenomenology of Spirit ¶198 (tr. Pinkard)
+    DE: Diese Freiheit des Selbstbewußtseins hat bekanntlich, indem sie als ihrer bewußte Erscheinung in der Geschichte des Geistes aufgetreten ist, Stoizismus geheißen.
+    — Phänomenologie des Geistes, Werke 3, S. 157
+  As we have said, this servile obedience forms only the beginning of freedom, because that to which the natural individuality of self-consciousness submits is not the genuinely universal, rational will that is in and for itself, but the individual, contingent will of another subject.
+    — Encyclopedia §435, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Jener knechtische Gehorsam bildet, wie gesagt, nur den Anfang der Freiheit, weil dasjenige, welchem sich dabei die natürliche Einzelheit des Selbstbewußtseins unterwirft, nicht der an und für sieb seiende, wahrhaft allgemeine, vernünftige Wille, sondern der einzelne, zufällige Wille eines anderen Subjektes ist.
+    — Enzyklopädie III: Die Philosophie des Geistes, §435 Zusatz, Werke 10, S. 225
+  The freedom of self-consciousness is indifferent with respect to natural existence and for that reason has likewise let go of natural existence, has let it be free-standing, and the reflection is a doubled reflection.
+    — The Phenomenology of Spirit ¶200 (tr. Pinkard)
+    DE: Die Freiheit des Selbstbewußtseins ist gleichgültig gegen das natürliche Dasein, hat darum dieses ebenso frei entlassen, und die Reflexion ist eine gedoppelte.
+    — Phänomenologie des Geistes, Werke 3, S. 158
+
+# ---- Secondary ----
+Secondary:
+  These transitions are among the most plausible in the whole book, and few indeed of the many other transitions can brook comparison with them.
+    — Walter Kaufmann, Hegel: Reinterpretation, Texts, and Commentary (1965), p. 157
+  Ist es Zufall, daß in den Epikuräern, Stoikern und Skeptikern alle Momente des Selbstbewußtseins vollständig, nur jedes Moment als eine besondere Existenz, repräsentirt sind? daß diese Systeme zusammengenommen die vollständige Construction des Selbstbewußtseins bilden?
+    — Karl Marx, Differenz der demokritischen und epikureischen Naturphilosophie (1841), Erster Teil, MEGA I/1, S. 22
+    Tr: Is it chance that in the Epicureans, Stoics and Sceptics all the moments of self-consciousness are completely represented, only each moment as a particular existence? That these systems taken together form the complete construction of self-consciousness?
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  Hier steht Hegel und hier muß er angegriffen und aufgehoben werden – hier ist seine Kraft, mit der sich die Kritik messen muß.
+    — Martin Heidegger, Seminare: Hegel – Schelling, GA 86 (2011), S. 34
+    Tr: Here Hegel stands, and here he must be attacked and sublated – here is his strength, against which criticism must measure itself.

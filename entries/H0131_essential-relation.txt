@@ -1,0 +1,61 @@
+# 131 Essential Relation
+# Logic › 2. Doctrine of Essence (Mediation) › II. Appearance
+G: Wesentliches Verhältnis
+Gloss: A relation in which two sides exist only through each other.
+HGloss: Appearance as relation: two sides that are self-subsistent only in their reference to each other.
+
+N:
+  essential relation; relation, correlation &c H0153, correlativity, interrelation, interdependence, connection, connexion, nexus, bond, tie, link, linkage; correlatives, relata, terms of a relation; reciprocity, mutuality, complementarity
+  reciprocalness†, reciprocation, association
+  bearing, reference, concern, cognation, analogy, similarity &c H0103, affinity, homology, alliance, homogeneity, approximation &c H0230, filiation &c H0742, interest, relevancy &c H0099, dependency, relationship, relative position
+  vinculum, connective, bond of union, copula
+  reciprocal dependence, the essential relationship
+  connector
+
+V:
+  relate, correlate, connect, link &c H0271, tie, bind, interrelate; depend on each other, presuppose each other
+  bring into relation with, bring to bear upon, associate, draw a parallel
+
+Adj:
+  relational, relative, correlative &c H0153, correlated, interrelated, interdependent, connected, linked, mutual, reciprocal, complementary
+  commutual†, reciprocative†, closely related, alternate, interchangeable, complemental
+  cognate, relating to, relative to, in relation with, referable or referrible to†, belonging to, appurtenant to, in common with
+  related, implicated, associated, affiliated, allied to, en rapport, in touch with
+
+Adv:
+  relatively, in relation to, with respect to, in connection with, mutually
+  thereof, as to, as for, as respects, as regards, about, concerning, anent†, as relates to, with relation, with reference to, with regard to, in respect of, while speaking of, by the way, by the by, whereas, for as much as, in as much as, in point of, as far as, on the part of, on the score of, under the head of &c H0156, of, in the matter of, in re
+  correlatively
+
+F:
+  German: Verhältnis, das wesentliche Verhältnis
+  Latin: relatio, quoad hoc, pro re nata
+  Greek: pros ti [relative, toward something]
+  French: vis-à-vis, a propos of
+  Chinese: guanxi [relation, connection]
+  Sanskrit: upādāya prajñapti [dependent designation] [Nāgārjuna]
+
+Phr:
+  no master without servant, no servant without master
+  part and parcel
+  two sides of the same coin
+  thereby hangs a tale [Taming of the Shrew]
+
+# ---- Hegel ----
+Def: Essential relation is the truth of appearance. Its sides have an immediate self-subsistence and yet each is only as reflection into the other, so that its reflection into the other is reflection into itself. It is not yet the true third to essence and concrete existence but already contains their determinate union, with sides that are self-subsisting totalities, each having its opposite as a beyond. It passes from whole and parts through force and its expression to the relation of outer and inner.
+Texts:
+  The Science of Logic
+    The Doctrine of Essence › The essential relation
+Citations:
+  The truth of appearance is the essential relation.
+    — The Science of Logic, The essential relation (tr. di Giovanni)
+    DE: Die Wahrheit der Erscheinung ist das wesentliche Verhältnis.
+    — Wissenschaft der Logik II, Werke 6, S. 164
+  The essential relation is therefore not yet the true third to essence and to concrete existence but already contains the determinate union of the two.
+    — The Science of Logic, The essential relation (tr. di Giovanni)
+    DE: Das wesentliche Verhältnis ist daher zwar noch nicht das wahrhafte Dritte zum Wesen und zur Existenz, aber enthält bereits die bestimmte Vereinigung beider.
+    — Wissenschaft der Logik II, Werke 6, S. 164
+  The essential relation is therefore immediately the relation of the whole and the parts – the reference of reflected and immediate self-subsistence, so that both are at the same time mutually conditioning and presupposing.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Das wesentliche Verhältnis ist daher unmittelbar das Verhältnis des Ganzen und der Teile, - die Beziehung der reflektierten und der unmittelbaren Selbständigkeit, so daß beide zugleich nur sind als sich gegenseitig bedingend und voraussetzend.
+    — Wissenschaft der Logik II, Werke 6, S. 165

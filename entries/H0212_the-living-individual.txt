@@ -1,0 +1,62 @@
+# 212 The Living Individual
+# Logic › 3. Doctrine of the Concept (In and For Itself) › III. Idea › α. Life
+G: Das lebendige Individuum
+Gloss: A single living creature, whose parts are organs serving the whole.
+HGloss: The organism, a subject which is its own end and means, whose members are only moments of the whole.
+
+N:
+  the living individual; living being, organism, creature, individual, being, body, living body, animate body; members, organs, limbs; organic unity, wholeness, integrity
+  living soul
+  totality, unity &c H0040
+  the living thing, organic individual, members and organs
+
+V:
+  live, breathe, feel, grow, move, sustain oneself
+  be alive
+  organize, articulate
+
+Adj:
+  living, organic, organismic, individual, embodied, bodily, corporeal, animate, whole
+  alive, quick, animated
+  physical, somatic
+  organized
+
+Adv:
+  organically, bodily, in the flesh
+  as a living whole
+
+F:
+  German: Leib [lived body]
+  French: corps vécu
+  Sanskrit: prāṇin [breathing being]
+
+Phr:
+  a severed hand is no longer a hand [Aristotle]
+  a living thing
+
+# ---- Hegel ----
+Def: The living individual is the idea of life in its immediacy, a creative universal soul that determines itself, particularizes itself and splits into the extremes of a judgement that at once becomes a syllogism. It is a concept with an objectivity that corresponds to it only because the concept, as negative unity of that externality, posits it as corresponding. Objectivity is here no longer what the concept is lost in but is posited by it.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › Life › The living individual
+  Aesthetics
+    Werke 13, S. 165
+  The Philosophy of Nature
+    §374
+Citations:
+  The concept of life or universal life is the immediate idea, the concept that has an objectivity corresponding to it; but the objectivity corresponds to it only to the extent that the concept is the negative unity of this externality, that is to say, posits it as corresponding to it.
+    — The Science of Logic, Life › The living individual (tr. di Giovanni)
+    DE: Das lebendige Individuum i. Der Begriff des Lebens oder das allgemeine Leben ist die unmittelbare Idee, der Begriff, dem seine Objektivität angemessen ist; aber sie ist ihm nur angemessen, insofern er die negative Einheit dieser Äußerlichkeit ist, d. h. sie sich angemessen setzt.
+    — Wissenschaft der Logik II, Werke 6, S. 474
+  The idea of life in its immediacy is as yet only the creative universal soul.
+    — The Science of Logic, Life › The living individual (tr. di Giovanni)
+    DE: Die Idee des Lebens in ihrer Unmittelbarkeit ist nur erst die schöpferische allgemeine Seele.
+    — Wissenschaft der Logik II, Werke 6, S. 474
+  But since in objectivity the Concept as such is the self-related subjectivity that in its reality is still confronted by itself, life exists only as a living being, as an individual subject.
+    — Aesthetics (tr. Knox)
+    DE: Da nun aber in der Objektivität der Begriff als Begriff die sich auf sich beziehende, in ihrer Realität für sich seiende Subjektivität ist, existiert das Leben nur als Lebendiges, als einzelnes Subjekt.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 165
+  The ground is the necessity of the transition of the individuality into universality; for the living being, as alive, is the one-sidedness of existence as a self; but the genus is the movement of just sublating the individual, merely immediate (seiende) self, and then relapsing into this sublation-a process in which the merely immediate singular perishes.
+    — Encyclopedia §374, Addition (tr. Miller)
+    DE: Dieser ist die Notwendigkeit des Übergangs der Individualität in die Allgemeinheit; denn das Lebendige ist als lebendig die Einseitigkeit des Daseins als Selbsts, die Gattung aber die Bewegung, die sich aus dem Aufheben des einzelnen seienden Selbsts wird und in dasselbe zurückfällt, - ein Prozeß, worin das seiende Einzelne zugrunde geht.
+    — Enzyklopädie II: Die Naturphilosophie, §374 Zusatz, Werke 9, S. 535

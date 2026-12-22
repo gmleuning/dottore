@@ -1,0 +1,90 @@
+# 25 Limit
+# Logic › 1. Doctrine of Being (Immediacy, In Itself) › I. Determinateness (Quality) › β. Determinate Being › b. Finitude › ii. Determination, Constitution, and Limit
+G: Grenze
+Gloss: The point where something stops and something else begins, which both separates and joins them.
+HGloss: Grenze, the non-being of the other in something and of something in the other, through which something is what it is and also is not.
+
+N:
+  limit
+  boundary, border, bound, bourn, frontier, edge, margin, brink, verge, rim, periphery, confines, pale, march, marches, terminus, term, horizon, ceiling, threshold, line, demarcation, delimitation, circumscription, roomage†
+  bounds, enclave, curbstone, but, reservation, termination, stint, precinct, backwoods
+
+V:
+  limit, bound, delimit, demarcate, circumscribe, confine, restrict, hem in, fence in, wall in, draw the line, mark off, mark out
+  inclose†, surround &c H0230, compass about, hedge in, rail in, fence round, hedge round
+
+Adj:
+  limited, bounded, bordered, circumscribed, confined, restricted, terminal, marginal, peripheral, liminal, borderline, frontier, labiated†, marginated†
+  definite, conterminate†, conterminable†, bordering
+
+Adv:
+  within limits, within bounds, within the pale, at the limit, on the edge, on the verge, on the brink, up to a point, so far and no further
+
+Phr:
+  ne plus ultra [Lat.]
+  hitherto shalt thou come, but no further [Bible]
+  good fences make good neighbours [Frost]
+
+# ---- Hegel ----
+Def: Limit is the non-being of the other, through which something is what it is. It is not only the non-being of the other but equally that of the something, so that something through its limit both is and is not. Something has its existence outside its limit, yet only in its limit does it have existence; the limit separates the two and is their common distinguishedness. In the limit something is therefore restless, a contradiction that drives it beyond itself, as the point passes into the line.
+Texts:
+  The Science of Logic
+    The Doctrine of Being › Existence › Finitude › Determination, constitution, and limit
+  The Philosophical Propaedeutic
+    Werke 4, S. 221
+  The Encyclopaedia Logic
+    §92
+    §94
+  Lectures on the Philosophy of Religion
+    Werke 16, S. 108
+  The Philosophy of Nature
+    §319
+Citations:
+  In limiting, something is of course thereby reduced to being limited itself; but, as the ceasing of the other in it, its limit is at the same time itself only the being of the something; this something is what it is by virtue of it, has its quality in it.
+    — The Science of Logic, Finitude › Determination, constitution, and limit (tr. di Giovanni)
+    DE: Indem Etwas begrenzend ist, wird es zwar dazu herabgesetzt, selbst begrenzt zu sein; aber seine Grenze ist, als Aufhören des Anderen an ihm, zugleich selbst nur das Sein des Etwas; dieses ist durch sie das, was es ist, hat in ihr seine Qualität.
+    — Wissenschaft der Logik I, Werke 5, S. 136
+  The limit is the mediation in virtue of which something and other each both is and is not.
+    — The Science of Logic, Finitude › Determination, constitution, and limit (tr. di Giovanni)
+    DE: Sie ist die Vermittlung, wodurch Etwas und Anderes sowohl ist als nicht ist.
+    — Wissenschaft der Logik I, Werke 5, S. 136
+  The other determination is the unrest of the something in its limit in which it is immanent, the contradiction that propels it beyond itself.
+    — The Science of Logic, Finitude › Determination, constitution, and limit (tr. di Giovanni)
+    DE: Die andere Bestimmung ist die Unruhe des Etwas in seiner Grenze, in der es immanent ist, der Widerspruch zu sein, der es über sich selbst hinausschickt.
+    — Wissenschaft der Logik I, Werke 5, S. 138
+  Finitude consists, on the whole, in this: that something has a limit, i.e., that here its non-being is posited or that here it stops, that through this limit it is related to an 'other'.
+    — The Philosophical Propaedeutic (tr. Miller)
+    DE: Endlichkeit besteht überhaupt darin, daß etwas eine Grenze hat, d. h. daß hier sein Nichtsein gesetzt ist oder daß es hier aufhört, daß es sich hiermit also auf etwas anderes bezieht.
+    — Nürnberger und Heidelberger Schriften, Werke 4, S. 221
+  In being-there the determinacy is one with being and is at the same time posited as negation; this determinacy is limit, restriction. Thus, otherness is not something indifferent outside it, but its own moment.
+    — Encyclopedia §92, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Negation ist im Dasein mit dem Sein noch unmittelbar identisch, und diese Negation ist das, was wir Grenze heißen. Etwas ist nur in seiner Grenze und durch seine Grenze das, was es ist. Man darf somit die Grenze nicht als dem Dasein bloß äußerlich betrachten …
+    — Enzyklopädie I: Die Wissenschaft der Logik, §92 Zusatz, Werke 8, S. 197
+  It is from outside these limited worlds that they are limited and that their limitation disappears in the idea, which is their unity.
+    — Lectures on the Philosophy of Religion (tr. Brown, Hodgson and Stewart)
+    DE: Es fällt außer diese begrenzten Welten, daß sie begrenzte sind und daß ihre Grenze in der Idee, die ihre Einheit ist, verschwindet.
+    — Vorlesungen über die Philosophie der Religion I, Werke 16, S. 108 (Parallelstelle)
+  But the limit is equally, essentially, the non-being of the other; thus, through its limit, something at the same time is.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Aber sie ist wesentlich ebenso das Nichtsein des Anderen, so ist Etwas zugleich durch seine Grenze.
+    — Wissenschaft der Logik I, Werke 5, S. 136
+  The limit here is not at first distinct from the something of its existence, but, as one, is essentially this negative point itself.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Die Grenze unterscheidet sich hier nicht zuerst von dem Etwas ihres Daseins, sondern ist als Eins unmittelbar dieser negative Punkt selbst.
+    — Wissenschaft der Logik I, Werke 5, S. 230
+  A limit is set, it is exceeded, then there is another limit, and so on without end.
+    — Encyclopedia §94, Addition (tr. Geraets, Suchting and Harris)
+    DE: Eine Grenze wird gesetzt, darüber wird hinausgegangen, dann abermals eine Grenze, und so fort ins Endlose.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §94 Zusatz, Werke 8, S. 199
+  That is to say, limit constitutes the reality of being-there, and, on the other hand, it is the negation of it.
+    — Encyclopedia §92, Addition (tr. Geraets, Suchting and Harris)
+    DE: Die Grenze macht nämlich einerseits die Realität des Daseins aus, und andererseits ist sie dessen Negation.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §92 Zusatz, Werke 8, S. 197
+
+# ---- Secondary ----
+Secondary:
+  Toute position est négation, mais elle est une négation interne, une négation de soi par soi; tel est le sens de la catégorie spéculative de limitation.
+    — Jean Hyppolite, Logique et existence (1953), p. 125
+    Tr: Every position is negation, but an internal negation, a negation of self by self: such is the sense of the speculative category of limitation.
+  Only by setting a limit to the other is something definitely this thing, rather than another; or, as Hegel also puts it, only through the limit does something have its distinctive defining "quality".
+    — Stephen Houlgate, Hegel on Being, vol. 1 (2022), p. 207

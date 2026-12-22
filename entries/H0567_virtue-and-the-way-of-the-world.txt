@@ -1,0 +1,77 @@
+# 567 Virtue and the Way of the World
+# Spirit › 1. Subjective Spirit › II. Phenomenology of Spirit (Consciousness) › γ. Reason › a. The Certainty and Truth of Reason › iii. Self-Actualization of Reason
+G: Die Tugend und der Weltlauf
+Gloss: Virtue that sets itself against the way of the world and finds the world better than it supposed.
+HGloss: Virtue that would sacrifice individuality to the good and learns that the way of the world is the good's actuality.
+
+N:
+  virtue and the way of the world; virtue, moral crusade, knight of virtue, Don Quixote, sanctimonious virtue, quixotism, moralism, sermonizing; the way of the world, the world's course, worldliness, the ways of men, the real world, realpolitik, the market; ironies of virtue, foolhardihood†
+  virtuousness, morality, moral rectitude, integrity &c H0733, nobleness &c H0539
+  knight-errant
+  knight-errantry
+  the course of the world, abstract virtue, pompous talk, the sham fight
+
+V:
+  crusade, moralize, preach, sermonize, tilt at windmills; yield to the world
+  be virtuous, practice virtue, do one's duty, fight the good fight
+  combat, declaim, succumb
+
+Adj:
+  virtuous, moralistic, quixotic, sanctimonious, preachy; worldly, realistic, pragmatic
+  good, meritorious, worthy, moral, righteous, well-intentioned
+  venturesome, adventurous
+  upright, honest, honorable, just
+  high-flown
+
+Adv:
+  quixotically, moralistically
+  virtuously
+
+F:
+  German: Tugend, Weltlauf
+  French: vertu
+  Greek: aretē
+  Latin: virtus, virtutes
+
+Phr:
+  the way of the world is victorious over virtue [Hegel]
+  tilting at windmills [Cervantes]
+  he who is better only expresses his world better than others [Hegel, Wastebook]
+
+# ---- Hegel ----
+Def: Virtue and the way of the world is the shape in which consciousness takes the law to be essential and individuality to be what must be sacrificed, both in itself, by discipline, and in the way of the world, which makes individuality the essence and subordinates the good to itself. Virtue wants to bring the good into existence by giving up individuality, but individuality is the very activity that makes the in-itself actual. In the sham fight that follows the way of the world wins, for it defeats only an abstraction: the knight of virtue's pompous talk of what is best for humanity, words that edify but build nothing. Ancient virtue had a sure meaning because it had its ground in the substance of a people. The activity of individuality proves an end in itself.
+Texts:
+  The Phenomenology of Spirit
+    ¶¶381–393
+    ¶382
+  Aesthetics
+    Werke 14, S. 121–122
+  Aphorisms from the Wastebook
+    Werke 2, S. 556
+Citations:
+  For the consciousness of virtue, the law is the essential, and individuality is to be sublated, and therefore to be sublated in its consciousness as well as in the way of the world.
+    — The Phenomenology of Spirit ¶381 (tr. Pinkard)
+    DE: Dem Bewußtsein der Tugend ist das Gesetz das Wesentliche und die Individualität das Aufzuhebende, und also sowohl an ihrem Bewußtsein selbst als an dem Weltlaufe.
+    — Phänomenologie des Geistes, Werke 3, S. 283
+  Therefore, what is going-on with individuality is an end in itself, and the use of powers, along with the game of giving them outward expression is what gives life to what otherwise would be the dead in-itself.
+    — The Phenomenology of Spirit ¶393 (tr. Pinkard)
+    DE: Es ist also das Tun und Treiben der Individualität Zweck an sich selbst; der Gebrauch der Kräfte, das Spiel ihrer Äußerungen ist es, was ihnen, die sonst das tote Ansich wären, Leben gibt, das Ansich nicht ein unausgeführtes …
+    — Phänomenologie des Geistes, Werke 3, S. 291
+  A noble spirit, a virtuous heart always deprived of the actualization of its convictions in a world of vice and folly, turns with passionate indignation or keener wit and colder bitterness against the reality confronting it, and is enraged with or scoffs at the world which directly contradicts its abstract idea of virtue and truth.
+    — Aesthetics (tr. Knox)
+    DE: Ein edler Geist, ein tugendhaftes Gemüt, dem die Realisation seines Bewußtseins in einer Welt des Lasters und der Torheit versagt bleibt, wendet sich mit leidenschaftlicher Indignation oder feinerem Witze und frostigerer Bitterkeit gegen das vor ihm liegende Dasein und zürnt oder spottet der Welt, welche seiner abstrakten Idee der Tugend und Wahrheit direkt widerspricht.
+    — Vorlesungen über die Ästhetik II, Werke 14, S. 121–122
+  On the one hand, the way of the world is thus singular individuality which seeks its pleasure and gratification, therein finding only its downfall, and as a result satisfying the universal.
+    — The Phenomenology of Spirit ¶382 (tr. Pinkard)
+    DE: Der Weltlauf ist also einerseits die einzelne Individualität, welche ihre Lust und Genuß sucht, darin zwar ihren Untergang findet und hiermit das Allgemeine befriedigt.
+    — Phänomenologie des Geistes, Werke 3, S. 284
+  Everyone wishes and believes himself to be better than his world. He who is however in fact better, only expresses his world better than others.
+    — Aphorisms from the Wastebook (tr. Klein, Roochnik and Tucker)
+    DE: Jeder will und meint besser zu sein als diese seine Welt. Wer besser ist, drückt nur diese seine Welt besser aus als andere.
+    — Jenaer Schriften, Werke 2, S. 556
+
+# ---- Secondary ----
+Secondary:
+  Le « chevalier de la vertu » que nous présente maintenant Hegel sous un mode satirique fait penser tantôt au Don Quichotte de Cervantès, tantôt à ces réformateurs romantiques qui bouleversent toujours le monde en idée et se montrent en fait incapables d’autres choses que de discours. Ce sont les idéologues dénoncés par Napoléon, si nombreux à l’époque de Hegel.
+    — Jean Hyppolite, Genèse et structure de la Phénoménologie de l’esprit de Hegel (1946), p. 279
+    Tr: The “knight of virtue” whom Hegel now presents satirically recalls now Cervantes’s Don Quixote, now those romantic reformers who are forever overturning the world in idea and show themselves in fact capable of nothing but speeches. These are the ideologues denounced by Napoleon, so numerous in Hegel’s time.

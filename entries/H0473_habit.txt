@@ -1,0 +1,122 @@
+# 473 Habit
+# Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › β. The Feeling Soul
+G: Gewohnheit
+Gloss: The soul's making a feeling or activity its own through repetition, so that it is done without thought; custom, second nature.
+HGloss: The soul's making its feelings and activities its own, a mechanism of self-feeling, so that it is free of them; second nature.
+
+N:
+  habit; custom, wont, practice, routine, usage, second nature, way, rut, groove, pattern, convention, ritual, mannerism, tic; habituation, familiarization, inurement, conditioning, training &c H0754, drilling
+  prescription, use, immemorial usage, prevalence, observance, conventionalism, conventionality, mode, fashion, vogue, etiquette &c H0597, order of the day, cry, conformity &c H0075, consuetude, dustoor†
+  habitude, assuetude†, assuefaction†, run
+  rule, standing order, precedent, red-tape, red-tapism†, pipe clay
+  seasoning, acclimatization, knack
+  desuetude, disusage†, obsolescence, disuse &c H0688, want of habit, want of practice, inusitation†, newness to, new brooms
+  infraction of usage &c H0075, nonprevalence†, a custom more honored in the breach than the observance [Hamlet]
+  boring
+  addiction, compulsion, lifestyle
+
+V:
+  habituate, accustom, inure, condition, train &c H0754, drill; be wont, be in the habit of, make a habit of, get into the habit, fall into a rut
+  harden, season, caseharden, familiarize, naturalize, acclimatize, keep one's hand in, endenizen†
+  discipline, familiarize with, break in
+  fall into a custom &c H0075, tread the beaten track, follow the beaten track, tread the beaten path, follow the beaten, move in a rut, run on in a groove, go round like a horse in a mill, go on in the old jog trot way
+  be unaccustomed, leave off a habit, cast off a habit, break off a habit, wean oneself of a habit, violate a habit, break through a habit, infringe a habit, leave off a custom, cast off a custom, break off a custom, wean oneself of a custom, violate a custom, break through a custom, infringe a custom, leave off a usage, cast off a usage, break off a usage, wean oneself of a usage, violate a usage, break through a usage, infringe a usage, wear off
+  ensconce oneself, settle into, entrench oneself, become embedded
+
+Adj:
+  habitual, customary, wonted, accustomed, usual, routine, regular, ingrained &c H0093, inveterate, chronic, automatic, mechanical, second-nature
+  accustomary†, prescriptive, of daily occurrence, of everyday occurrence, consuetudinary†, general, ordinary, common, frequent, household, garden variety, jog, trot, well-trodden, well-known, familiar, vernacular, trite, commonplace, set, stock, established, stereotyped, prevailing, prevalent, current, received, acknowledged, recognized, accredited, of course, admitted, understood
+  hackneyed, fixed, rooted, deep-rooted, ingrafted†, permanent, besetting, naturalized
+  conventional, everyday, workaday
+  unaccustomed, unused, unwonted, unseasoned, uninured†, unhabituated†, untrained, new, green &c H0476, unhackneyed, unmellowed†
+  unusual &c H0075, nonobservant†, disused &c H0688
+  Causes of Volition
+  ensconced, settled, entrenched, embedded, deep-seated, set in one's ways, acquired
+
+Adv:
+  habitually, customarily, as usual, by habit, out of habit, as a matter of course
+  as is one's wont, as things go, as the world goes, as the sparks fly upwards, more suo, ex more
+
+F:
+  Latin: habitus, consuetudo, stare super antiquas vias, more solito
+  Greek: hexis
+  Arabic: malaka [disposition, habitus]
+  Sanskrit: saṃskāra [impression, latent habit], vāsanā [habitual tendency]
+
+Phr:
+  habit is second nature, consuetudo est altera natura [Lat.]
+  we are what we repeatedly do [Will Durant]
+  old habits die hard
+  a creature of habit
+  never was seen the like, never was heard the like, never was known the like
+  I could hardly believe it
+  I saw it, but I didn't believe it
+  cela s'entend [Fr.]
+  abeunt studia in mores [Lat.]
+  adeo in teneris consuescere multum est [Lat.]
+  consuetudo quasi altera natura [Lat.] [Cicero]
+  hoc erat in more majorum [Lat.]
+  How use doth breed a habit in a man! [Two Gentlemen]
+  magna est vis consuetudinis [Lat.]
+  morent fecerat usus [Lat.] [Ovid]
+
+# ---- Hegel ----
+Def: Habit is the soul's making itself into an abstract universal being and reducing the particular feelings to a determination in it that simply is. The soul possesses the content and moves in it without sensation or consciousness, neither distinguishing itself from it nor absorbed in it, and so is free of it and open to other activity. Produced by repetition or practice, it is the mechanism of self-feeling, a second nature, immediate yet posited by the soul. By it one becomes free, and yet habit also makes one its slave.
+Texts:
+  The Philosophy of Mind
+    §§409–410
+  Aesthetics
+    Werke 13, S. 259
+  The Phenomenology of Spirit
+    ¶58
+  The Philosophy of Right
+    §151
+Citations:
+  That the soul thus makes itself into abstract universal being, and reduces the particularity of feelings (of consciousness too) to a determination in it that just is, is habit.
+    — Encyclopedia §410 (tr. Wallace and Miller, rev. Inwood)
+    DE: Daß die Seele sich so zum abstrakten allgemeinen Sein macht und das Besondere der Gefühle (auch des Bewußtseins) zu einer nur seienden Bestimmung an ihr reduziert, ist die Gewohnheit.
+    — Enzyklopädie III: Die Philosophie des Geistes, §410, Werke 10, S. 183
+  Habit has rightly been called a second nature
+    — Encyclopedia §410, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Die Gewohnheit ist mit Recht eine zweite Natur genannt worden …
+    — Enzyklopädie III: Die Philosophie des Geistes, §410 Anmerkung, Werke 10, S. 184
+  But the universal related to mutually external individualities is the necessary. Therefore although, on the one hand, by habit a man becomes free, yet, on the other hand, habit makes him its slave.
+    — Encyclopedia §410, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: Das auf die einander äußerlichen Einzelheiten bezogene Allgemeine ist aber das Notwendige. Obgleich daher der Mensch durch die Gewohnheit einerseits frei wird, so macht ihn dieselbe doch andererseits zu ihrem Sklaven und ist eine zwar nicht unmittelbare …
+    — Enzyklopädie III: Die Philosophie des Geistes, §410 Zusatz, Werke 10, S. 189
+  Being in a 'state', I mean, has, for one thing, habit as its form, but habit does not correspond with the spiritual self conscious nature of these deepest interests; for another thing, it was the arbitrariness and caprice of individuals through whose independent activity we were to see these interests come to life; but once again neither are in essential accident and caprice correspondent to the substantial universality which constitutes the very nature of what is inherently genuine.
+    — Aesthetics (tr. Knox)
+    DE: Das Zuständliche nämlich hat teils die Gewohnheit zu seiner Form - die Gewohnheit aber entspricht nicht der geistigen selbstbewußten Natur jener tiefsten Interessen; teils war es die Zufälligkeit und Willkür der Individualität, durch deren Selbsttätigkeit wir eben diese Interessen sollten ins Leben treten sehen - die unwesentliche Zufälligkeit und Willkür aber ist wiederum der substantiellen Allgemeinheit, welche den Begriff des in sich Wahrhaftigen ausmacht …
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 259
+  That habit should be called materialized thinking, a contingent consciousness which is sunken into what is material and which at the same time finds it exceedingly difficult to lift its own self out of this matter and to be at one with itself.
+    — The Phenomenology of Spirit ¶58 (tr. Pinkard)
+    DE: Jene Gewohnheit ist ein materielles Denken zu nennen, ein zufälliges Bewußtsein, das in den Stoff nur versenkt ist, welchem es daher sauer ankömmt, aus der Materie zugleich sein Selbst rein herauszuheben und bei sich zu sein.
+    — Phänomenologie des Geistes, Werke 3, S. 56
+  In habit, the soul is no longer captivated by a merely subjective particular representation and evicted by it from the centre of its concrete actuality; it has so completely received into its ideality the immediate and individualized content presented to it, has made itself so at home in the content, that it moves about in it with freedom.
+    — Encyclopedia §410, Addition (tr. Wallace and Miller, rev. Inwood)
+    DE: In dieser hat die nidit mehr an eine nur subjektive besondere Vorstellung gebannte und durdi dieselbe aus dem Mittelpunkt ihrer konkreten Wirksamkeit herausgerückte Seele den an sie gekommenen unmittelbaren und vereinzelten Inhalt in ihre Idealität so vollständig aufgenommen und sich in ihn so völlig eingewohnt, daß sie sich in ihm mit Freiheit bewegt.
+    — Enzyklopädie III: Die Philosophie des Geistes, §410 Zusatz, Werke 10, S. 188
+  Habit is often spoken of disparagingly and taken to be a lifeless, contingent and particular thing.
+    — Encyclopedia §410, Remark (tr. Wallace and Miller, rev. Inwood)
+    DE: Von der Gewohnheit pflegt herabsetzend gesprochen und sie als ein Unlebendiges, Zufälliges und Partikuläres genommen zu werden.
+    — Enzyklopädie III: Die Philosophie des Geistes, §410 Anmerkung, Werke 10, S. 187
+  Habit, however, is itself a purely subjective necessity over again.
+    — Aesthetics (tr. Knox)
+    DE: Die Gewohnheit jedoch ist selbst nur wieder eine bloß subjektive Notwendigkeit.
+    — Vorlesungen über die Ästhetik I, Werke 13, S. 171
+  Human beings even die as a result of habit - that is, if they have become totally habituated to life and mentally [geistig] and physically blunted, and the opposition between subjective consciousness and mental activity has disappeared.
+    — The Philosophy of Right §151, Addition (tr. Nisbet)
+    DE: Der Mensch stirbt auch aus Gewohnheit, das heißt, wenn er sich ganz im Leben eingewohnt hat, geistig und physisch stumpf geworden und der Gegensatz von subjektivem Bewußtsein und geistiger Tätigkeit verschwunden ist, denn tätig ist der Mensch nur, insofern er etwas nicht erreicht hat und sich in Beziehung darauf produzieren und geltend machen will.
+    — Grundlinien der Philosophie des Rechts, §151 Zusatz, Werke 7, S. 302
+
+# ---- Secondary ----
+Secondary:
+  Habit, a process whereby the psychic and the somatic are translated into one another, is a genuine plasticity.
+    — Catherine Malabou, The Future of Hegel (1996), tr. Lisabeth During (2005), p. 26
+  Habit, then, is the freedom which the soul obtains over its particular experiences by reducing them into powers of its own. It is the mechanism of feeling by which the particular feelings are reduced to organs of the soul itself.
+    — John Dewey, Lecture on Hegel (1897), in John Dewey’s Philosophy of Spirit, ed. John R. Shook and James A. Good (2010), p. 130
+
+# ---- Reserve (not shown on the page) ----
+Reserve:
+  With habit, a new form of the soul’s relation to its body comes into view, and this delivers the spirit from the threat of madness.
+    — Catherine Malabou, The Future of Hegel (1996), tr. Lisabeth During (2005), p. 37

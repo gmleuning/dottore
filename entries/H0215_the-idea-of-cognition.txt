@@ -1,0 +1,81 @@
+# 215 The Idea of Cognition
+# Logic › 3. Doctrine of the Concept (In and For Itself) › III. Idea
+G: Die Idee des Erkennens
+Gloss: Mind seeking to bring the world and its own thinking into agreement, by knowing and by acting.
+HGloss: The idea that has itself as its object, divided into the theoretical idea of truth and the practical idea of the good.
+
+N:
+  the idea of cognition; cognition, knowing, knowledge, understanding, comprehension, apprehension, inquiry, investigation &c H0669, research, science; theory and practice; spirit as knowing and willing
+  cognizance, cognoscence†, acquaintance, insight, recognition, intuition
+  system of knowledge, body of knowledge, philosophy, theory, doctrine
+  request &c H0691, search, quest, pursuit &c H0678
+  intelligence, intellect &c H0648
+  learning, acquisition of knowledge &c H0648
+  study &c H0669, discussion &c H0672, exposition &c H0664
+  the knowing idea, the theoretical and the practical idea, finite cognition
+  epistēmē
+
+V:
+  know, cognize, understand, comprehend, apprehend, grasp, investigate, inquire, research, study; will, act
+  conceive, realize, fathom, recognize, discern, perceive
+  make inquiry, ask, seek
+  look into
+
+Adj:
+  cognitive, epistemic, noetic, intellectual, theoretical, practical, inquisitive &c H0648
+  analytic, in search of, in quest of, zetetic†, inquisitory†, requisitive†, requisitory†
+
+Adv:
+  cognitively, knowingly, theoretically, in theory and in practice
+
+F:
+  German: Erkennen, Erkenntnistheorie
+  Latin: cognitio
+  Greek: gnōsis, theōria and praxis
+  Arabic: maʿrifa [cognition]
+  Sanskrit: jñāna [knowledge]
+  French: épistémologie
+
+Phr:
+  all men by nature desire to know [Aristotle]
+  to come to know
+  to find out
+
+# ---- Hegel ----
+Def: The idea of cognition is the idea in its judgement: the concept exists for itself and has the concept as its object, its reality liberated into universality, whereas life was the concept still sunk in objectivity. Thought, spirit and self-consciousness are determinations of this idea. Hegel rejects the old metaphysics of the soul, with its substance, simplicity and immateriality drawn from an empirical subject, and Kant's critique of it.
+Texts:
+  The Science of Logic
+    The Doctrine of the Concept › The idea of cognition
+  The Encyclopaedia Logic
+    §232 Zusatz
+  The Philosophy of Mind
+    §445
+Citations:
+  Life is the immediate idea, or the idea as its still internally unrealized concept. In its judgment, the idea is cognition in general.
+    — The Science of Logic, The idea of cognition (tr. di Giovanni)
+    DE: Das Leben ist die unmittelbare Idee oder die Idee als ihr noch nicht an sich selbst realisierter Begriff.
+    — Wissenschaft der Logik II, Werke 6, S. 487
+  Thought, spirit, self-consciousness, are determinations of the idea inasmuch as the latter has itself as the subject matter, and its existence, that is, the determinateness of its being, is its own difference from itself.
+    — The Science of Logic, The idea of cognition (tr. di Giovanni)
+    DE: … dessen Realität er selbst, und in den objektiven, der als Leben ist. - Denken, Geist, Selbstbewußtsein sind Bestimmungen der Idee, insofern sie sich selbst zum Gegenstand hat und ihr Dasein, d. i. die Bestimmtheit ihres Seins ihr eigener Unterschied von sich selbst ist.
+    — Wissenschaft der Logik II, Werke 6, S. 487
+  The foundation of scientific cognition is the inner basic import, the Idea that dwells in it, and the vitality of that Idea which is stirring in the spirit; just as religion involves no less a thoroughly disciplined heart and mind,' a spirit awakened to awareness,b and a fully formed import.
+    — Encyclopedia (tr. Geraets, Suchting and Harris)
+    DE: Das Fundament der wissenschaftlichen Erkenntnis ist der innere Gehalt, die inwohnende Idee und deren im Geiste rege Lebendigkeit, wie nicht weniger die Religion ein durchgearbeitetes Gemüt, ein zur Besinnung erwachter Geist, ausgebildeter Gehalt ist.
+    — Enzyklopädie I: Die Wissenschaft der Logik, Werke 8, S. 24
+  The concept of cognition has turned out to be the intelligence itself, the cenainty of reason; the actuality of intelligence is now cognition itself.
+    — Encyclopedia §445 (tr. Wallace and Miller, rev. Inwood)
+    DE: Der Begriff des Erkennens hat sich als die Intelligenz selbst, als die Gewißheit der Vernunft ergeben; die Wirklichkeit der Intelligenz ist nun das Erkennen selbst.
+    — Enzyklopädie III: Die Philosophie des Geistes, §445, Werke 10, S. 242
+  Because the pure idea of cognition is to this extent shut up within subjectivity, it is the impulse to sublate it, and pure truth becomes as final result also the beginning of another sphere and science.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Weil die reine Idee des Erkennens insofern in die Subjektivität eingeschlossen ist, ist sie Trieb, diese aufzuheben, und die reine Wahrheit wird als letztes Resultat auch der Anfang einer anderen Sphäre und Wissenschaft.
+    — Wissenschaft der Logik II, Werke 6, S. 572
+  We have seen from the nature of the idea of cognition that the activity of the subjective concept must be regarded from one side only as the explication of what is already in the object, for the object itself is nothing but the totality of the concept.
+    — The Science of Logic (tr. di Giovanni)
+    DE: Es hat sieh aus der Natur der Idee des Erkennens ergeben, daß die Tätigkeit des subjektiven Begriffs von der einen Seite nur als Entwicklung dessen, was im Objekte schon ist, angesehen werden muß, weil das Objekt selbst nichts als die Totalität des Begriffs ist.
+    — Wissenschaft der Logik II, Werke 6, S. 503
+  But in this lies the passage from the Idea of cognition to the Idea of willing.
+    — Encyclopedia §232, Addition (tr. Geraets, Suchting and Harris)
+    DE: Hierin aber liegt der Übergang von der Idee des Erkennens zur Idee des Wollens.
+    — Enzyklopädie I: Die Wissenschaft der Logik, §232 Zusatz, Werke 8, S. 385
