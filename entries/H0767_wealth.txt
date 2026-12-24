@@ -68,7 +68,7 @@ Slang:
   skint, loaded, minted
 
 Inst:
-  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half- dime†, V nickel, disme†, mercury dime, Susan B. Anthony dollar†
+  sent, cent, fund, savings, anna, sterling, euro, penny, sen, dong, mil, dime, leone, pistareen†, half-dime†, V nickel, disme†, mercury dime, Susan B. Anthony dollar†
   appropriation, quid, cryptocurrency, lev, clams, franc, subunit, coinage, baht, hao, taka, sou, fen, schilling, agora, fiver, sixpence, naira, kobo, farthing
 
 F:

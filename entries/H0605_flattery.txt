@@ -7,8 +7,8 @@ HGloss: The language of flattery, which raises the monarch to absolute power whi
 N:
   flattery; adulation, sycophancy, toadyism, obsequiousness, servility, blandishment, cajolery, fawning, panegyric, encomium, eulogy, praise, compliments, honeyed words, soft soap, blarney, apple-polishing, bootlicking, brown-nosing; courtier, sycophant, toady, flatterer, lickspittle, yes-man, allectation†, allective†, submissness†, blandiment†, eulogium†
   gloze, blandiloquence†, wheedling, captation†, coquetry, toadeating†, snobbishness
-  parasite, toad, toad-eater, snob, flunky, flunkey, lapdog, spaniel, smell-feast†, hanger on, led captain, carpet knight, timeserver, fortune hunter, Vicar of Bray, Sir- Pertinax, Max Sycophant, pickthank†, tool, reptile, slave &c H0530, doughface, heeler, sponger, tagtail†, truckler, time pleaser†, timist†, ambidexter†
-  slavery &c H0529, subserviency, abasement, prostration, prosternation†, genuflection &c H1200, tuft- hunting, timeserving†, flunkeyism†, humility &c H0453
+  parasite, toad, toad-eater, snob, flunky, flunkey, lapdog, spaniel, smell-feast†, hanger on, led captain, carpet knight, timeserver, fortune hunter, Vicar of Bray, Sir Pertinax, Max Sycophant, pickthank†, tool, reptile, slave &c H0530, doughface, heeler, sponger, tagtail†, truckler, time pleaser†, timist†, ambidexter†
+  slavery &c H0529, subserviency, abasement, prostration, prosternation†, genuflection &c H1200, tuft-hunting, timeserving†, flunkeyism†, humility &c H0453
   incense, flummery, bunkum, buncombe†, placebo, butter, soft sawder†, rose water
   toadeater†, Sir Pertinax MacSycophant, puffer, touter†, clawback, earwig, doer of dirty work, hanger-on
   laudation, homage, hero worship
@@ -52,7 +52,7 @@ Phr:
   to butter up
   to curry favour
   optime!
-  enviva!
+  evviva!
   bis!
   probatum est [Lat.]
   tacent satis laudant [Lat.]
