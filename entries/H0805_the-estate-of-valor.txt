@@ -16,9 +16,9 @@ N:
   sword, saber, broadsword, cutlass, falchion, scimitar, cimeter†, brand, whinyard†, bilbo, glaive, glave, rapier, skean, Toledo, Ferrara, tuck, claymore, adaga†, baselard†, Lochaber ax, skean dhu, creese†, kris, dagger, dirk, poniard, stiletto, stylet, dudgeon, bayonet, sword-bayonet, sword-stick, side arms, foil, blade, steel, ax, bill, pole-ax, battle-ax, gisarme†, halberd, partisan, tomahawk, bowie knife, ataghan†, attaghan†, yataghan†, yatacban†, assagai, assegai, good sword, trusty sword, naked sword, cold steel
   club, mace, truncheon, staff, bludgeon, cudgel, life preserver, shillelah, sprig, hand staff, quarter staff, bat, cane, stick, knuckle duster, billy, blackjack, sandbag, waddy, bourdon, lathi, fasces
   gun, firearms, artillery, ordnance, siege train, battering train, park, battery, cannon, gun of position, heavy gun, mortar, howitzer, carronade, culverin, basilisk, falconet, jingal†, swivel, pederero†, petard, torpedo, infernal machine, smooth bore, rifled cannon, Armstrong gun, Lancaster gun, Paixhan gun, Whitworth gun, Parrott gun, Krupp gun, Gatling gun, Maxim gun, machine gun, pompom, ten pounder
-  small arms, musket, musketry, firelock†, rifle, fusil, caliver, carbine, blunderbuss, musketoon, Brown Bess, matchlock, harquebuss†, arquebus, haguebut†, pistol, postolet†, petronel†, small bore, breach-loader, muzzle-loader, revolver, repeater, Minis rifle, Enfield rifle, Flobert rifle, Westley Richards rifle, Snider rifle, Martini-Henry rifle, Lee-Metford rifle, Lee-Enfield rifle, Mauser rifle, magazine rifle, needle gun, chassepot, wind gun, air gun, automatic gun, automatic pistol, escopet†, escopette†, gunflint, gun- lock, hackbut†, shooting iron, six-shooter, shotgun, Uzzi, assault rifle, Kalashnikov
+  small arms, musket, musketry, firelock†, rifle, fusil, caliver, carbine, blunderbuss, musketoon, Brown Bess, matchlock, harquebuss†, arquebus, haguebut†, pistol, postolet†, petronel†, small bore, breach-loader, muzzle-loader, revolver, repeater, Minis rifle, Enfield rifle, Flobert rifle, Westley Richards rifle, Snider rifle, Martini-Henry rifle, Lee-Metford rifle, Lee-Enfield rifle, Mauser rifle, magazine rifle, needle gun, chassepot, wind gun, air gun, automatic gun, automatic pistol, escopet†, escopette†, gunflint, gun-lock, hackbut†, shooting iron, six-shooter, shotgun, Uzzi, assault rifle, Kalashnikov
   bow, crossbow, balister†, catapult, sling, battering ram &c H0244, gunnery, ballistics &c H0240
-  missile, bolt, projectile, shot, ball, grape, grape shot, canister shot, bar shot, cannon shot, langrel shot†, langrage shot†, round shot, chain shot, balista, ballista, slung shot, trebucbet†, trebucket†, bullet, slug, stone, brickbat, grenade, shell, bomb, carcass, rocket, congreve, congreve rocket, shrapnel, levin bolt†, levin brand†, thunderbolt, linstock†
+  missile, bolt, projectile, shot, ball, grape, grape shot, canister shot, bar shot, cannon shot, langrel shot†, langrage shot†, round shot, chain shot, balista, ballista, slung shot, trebuchet†, trebucket†, bullet, slug, stone, brickbat, grenade, shell, bomb, carcass, rocket, congreve, congreve rocket, shrapnel, levin bolt†, levin brand†, thunderbolt, linstock†
   pike, lance, spear, spontoon†, javelin, dart, jereed†, jerid†, arrow, reed, shaft, boomerang, harpoon, gaff, eelspear†, oxgoad†, weet-weet†, wommerah†, cattle prod, chemical mace
   cowardice, pusillanimity, cowardliness, timidity, effeminacy
   poltroonery, baseness, dastardness†, dastardy†, abject fear, Dutch courage, fear &c H0674, white feather, faint heart, cold feet
@@ -42,8 +42,8 @@ Adj:
   unpacific†, unpeaceful†, belligerent, combative, armigerous†, bellicose, warlike, militant, soldier-like
   enterprising, adventurous, venturous, venturesome, dashing, heroic
   strategical, internecine
-  cowardly, fearful, shy, timid, timorous, skittish, poor- spirited, spiritless, soft, effeminate
-  weak-minded, infirm of purpose &c H0407, weak-hearted, fainthearted, chickenhearted, henhearted†, lilyhearted, pigeon-hearted†, white- livered†, lily-livered, milk-livered†, smock-faced, unable to say 'boo' to a goose
+  cowardly, fearful, shy, timid, timorous, skittish, poor-spirited, spiritless, soft, effeminate
+  weak-minded, infirm of purpose &c H0407, weak-hearted, fainthearted, chickenhearted, henhearted†, lilyhearted, pigeon-hearted†, white-livered†, lily-livered, milk-livered†, smock-faced, unable to say 'boo' to a goose
   dastard, dastardly, base, craven, sneaking, dunghill, unwarlike, unsoldier-like, earthborn
   in face a lion but in heart a deer
   unmanned, frightened &c H0674
@@ -120,7 +120,7 @@ Citations:
   Diese Unabhängigkeit macht den Streit zwischen ihnen zu einem Verhältnisse der Gewalt, einem Zustand des Krieges, für welchen der allgemeine Stand sich zu dem besonderen Zwecke der Erhaltung der Selbständigkeit des Staats gegen andere, zum Stande der Tapferkeit, bestimmt.
     — Enzyklopädie III: Die Philosophie des Geistes, §545, Werke 10, S. 346
     Tr: This independence makes the dispute between them a relation of force, a state of war, for which the universal estate determines itself, for the particular purpose of preserving the state's independence against others, as the estate of valour.
-  The true valour of civilized nations [Volker] is their readiness for sacrifice in the service of the state, so that the individual merely counts as one among many.
+  The true valour of civilized nations [Völker] is their readiness for sacrifice in the service of the state, so that the individual merely counts as one among many.
     — The Philosophy of Right §327, Addition (tr. Nisbet)
     DE: Die wahre Tapferkeit gebildeter Völker ist das Bereitsein zur Aufopferung im Dienste des Staates, so daß das Individuum nur eines unter vielen ausmacht.
     — Grundlinien der Philosophie des Rechts, §327 Zusatz, Werke 7, S. 495

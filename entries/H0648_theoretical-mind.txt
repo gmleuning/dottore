@@ -7,7 +7,7 @@ HGloss: Mind as intelligence, which finds itself determined and makes what it fi
 N:
   theoretical mind; intelligence, cognition, the cognitive faculty, the knowing mind, theoretical reason, contemplation, speculative intellect
   intellect, mind, understanding, reason, thinking principle, rationality, cogitative faculties, cognitive faculties, discursive faculties, reasoning faculties, intellectual faculties, faculties, senses, consciousness, observation, percipience, intellection, association of ideas, instinct, conception, judgment, wits, intellectuality, brains, cognitive powers, intellectual powers, ability &c H0476, wisdom
-  capacity, comprehension, cuteness, sabe, savvy, parts, sagacity, mother wit, wit, esprit, gumption, quick parts, grasp of intellect, acuteness, acumen, subtlety, penetration, perspicacy†, perspicacity, discernment, due sense of, good judgment, discrimination &c H0671, cunning &c H0712, headpiece, upper story, long head, eagle eye, eagle- glance, eye of a lynx, eye of a hawk, atticism†
+  capacity, comprehension, cuteness, sabe, savvy, parts, sagacity, mother wit, wit, esprit, gumption, quick parts, grasp of intellect, acuteness, acumen, subtlety, penetration, perspicacy†, perspicacity, discernment, due sense of, good judgment, discrimination &c H0671, cunning &c H0712, headpiece, upper story, long head, eagle eye, eagle-glance, eye of a lynx, eye of a hawk, atticism†
   knowledge, cognizance, cognoscence†, acquaintance, experience, ken, privity, insight, familiarity, apprehension, recognition, appreciation &c H0671, intuition, conscience, perception, precognition, acroamatics†
   sage, wise man, genius, master mind, master spirit of the age, longhead†, thinker, longhair
   theoretical spirit
@@ -22,7 +22,7 @@ Adj:
   theoretical, cognitive, intellectual, contemplative, speculative, intelligent
   thoughtful, meditative, reflective, philosophical
   knowing, acroamatic†
-  quick of apprehension, keen, acute &c H0406, alive, brainy, awake, bright, quick, sharp, quick witted, keen witted, clear witted, sharp-eyed, sharp sighted, sharp witted, wide- awake, canny, shrewd, astute, clear-headed, farsighted, discerning, perspicacious, penetrating, piercing, argute†, quick-witted, nimble-witted, needle-witted, sharp as a needle, sharp as a tack, alive to, clever &c H0476, arch &c H0712, pawky†
+  quick of apprehension, keen, acute &c H0406, alive, brainy, awake, bright, quick, sharp, quick witted, keen witted, clear witted, sharp-eyed, sharp sighted, sharp witted, wide-awake, canny, shrewd, astute, clear-headed, farsighted, discerning, perspicacious, penetrating, piercing, argute†, quick-witted, nimble-witted, needle-witted, sharp as a needle, sharp as a tack, alive to, clever &c H0476, arch &c H0712, pawky†
   mental, rational, subjective, metaphysical, nooscopic†, spiritual, ghostly, psychical, psychological, cerebral, animastic†, hyperphysical†, superphysical†, subconscious, subliminal
   intellective
   calculating, scheming
@@ -53,7 +53,7 @@ Phr:
   curiosity killed the cat, satisfaction brought it back
   curiouser and curiouser [Alice in Wonderland]
   one's eyes being opened
-  ompredre tout c'est tout pardonner [Fr.], to know all is to pardon all
+  tout comprendre c'est tout pardonner [Fr.], to know all is to pardon all
   empta dolore docet experientia [Lat.]
   gnōthi seauton [Gr.]
   half our knowledge we must snatch not take [Pope]

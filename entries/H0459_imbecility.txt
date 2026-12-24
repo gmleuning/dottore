@@ -15,7 +15,7 @@ N:
   attack, stroke
   fool, idiot, tomfool, wiseacre, simpleton, witling†, dizzard†, donkey, ninny, ninnyhammer†, chowderhead†, chucklehead, dolt, booby, Tom Noddy, looby†, hoddy-doddy, noddy, nonny, noodle, nizy†, owl, goose, goosecap†, gaby, radoteur†, nincompoop, badaud†, zany†, trifler, babbler, pretty fellow, natural, niais†
   child, baby, infant, innocent, milksop, sop
-  oaf, lout, loon, lown, dullard, doodle, calf, colt, buzzard, block, put, stick, stock, numps†, tony, plowboy, groundling, Tony Lumpkin, pot- wallopper†, slubberdegullion†
+  oaf, lout, loon, lown, dullard, doodle, calf, colt, buzzard, block, put, stick, stock, numps†, tony, plowboy, groundling, Tony Lumpkin, pot-walloper†, slubberdegullion†
   bull head, dunderhead, addlehead†, blockhead, dullhead†, loggerhead, jolthead†, jolterhead†, beetlehead†, beetlebrain, grosshead†, noodlehead, giddyhead†, numbskull, thickskull†, lackbrain†, shallowbrain†, dimwit, halfwit, lackwit†, dunderpate†, lunkhead sawney, gowk, clod, clod-hopper, clod-poll, clot-poll, clot-pate, bull calf, gawk, Gothamite, lummox, rube, men of Boeotia, wise men of Gotham
   sot, jobbernowl†, changeling, mooncalf, gobemouche†
   dotard†, driveler, old fogey, old woman, crock, crone, grandmother
@@ -32,7 +32,7 @@ V:
 Adj:
   imbecilic, idiotic, cretinous, feeble-minded, simple, dull-witted, epileptic, convulsive, cataleptic
   unendowed with reason, void of reason, thoughtless, vegetative, moronic [Sarc.], brainless [Sarc.], reasoningless†
-  weak-minded, dull minded, shallow minded, lack- brained, rattle-brained, rattle headed, half witted, lean witted, short witted, dull witted, blunt-witted, shallow-pated†, clod-pated†, addle- pated†, addle-brained, dim-sighted, short-sighted, thick-skulled, weak in the upper story
+  weak-minded, dull minded, shallow minded, lack-brained, rattle-brained, rattle headed, half witted, lean witted, short witted, dull witted, blunt-witted, shallow-pated†, clod-pated†, addle-pated†, addle-brained, dim-sighted, short-sighted, thick-skulled, weak in the upper story
   fatuous, imbecile, driveling, blatant, babbling, vacant, sottish, bewildered &c H0669
   dumb, stupid, clueless, dim, thick, dense, slow, dopey, gormless
 
@@ -57,7 +57,7 @@ Phr:
   soft in the head
   not all there
   fortuna favet fatuis [Lat.]
-  les fous font les festinas et les sages les mangent [Fr.]
+  les fous font les festins et les sages les mangent [Fr.]
   nomina stultorum parietibus harrent [Lat.]
   stultorum plena sunt omnia [Lat.] [Cicero]
 
