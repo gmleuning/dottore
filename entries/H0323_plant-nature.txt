@@ -26,7 +26,7 @@ V:
 
 Adj:
   vegetable, vegetal, vegetative, botanical, herbaceous, verdant, green, leafy, floral, sylvan, arboreal
-  vegetive, vegitous†, herbal, botanic, silvan, arborary†, arboreous, arborescent, arborical†, woody, grassy, verdurous, mossy, lignous†, ligneous, wooden, leguminous, vosky†, cespitose†, turf-like, turfy, endogenous, exogenous
+  vegetive, vegetous†, herbal, botanic, silvan, arborary†, arboreous, arborescent, arborical†, woody, grassy, verdurous, mossy, lignous†, ligneous, wooden, leguminous, vosky†, cespitose†, turf-like, turfy, endogenous, exogenous
   rank, lush
 
 Adv:
