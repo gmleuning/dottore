@@ -221,7 +221,7 @@ python tools/build_dottore.py                 # entries/ -> table, page, play pa
 python tools/publish_site.py                  # commit it there and push: the live page updates
 ```
 
-`dottore.html` loads its logos from beside it. There are two characters,
+`dottore.html` and `dialectica.html` are built from one interface source and load their entries (`dottore_data.js`) and logos from beside them. There are two characters,
 each with a light and a dark image: il Dottore (`dottore_watercolour.png`, the watercolour cut out of its paper, and
 `dottore_lines_white.png`, its ink lines in white) and Dialectica (`dottore_logo.svg` in black, `dottore_logo_white.svg`
 in white). By default light mode shows il Dottore and dark mode Dialectica; settings let the reader choose either
