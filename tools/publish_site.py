@@ -1,4 +1,4 @@
-"""Publish the built page, at gmleuning.github.io/dottore.html.
+"""Publish the built pages, at gmleuning.github.io/dottore.html and /dialectica.html.
 
 The builds write straight into pages/ of the site-workbench repository. This commits Dottore's files there and pushes
 that repository's main branch, which rebuilds the public site (its .github/workflows/publish.yml). Build first.
@@ -10,7 +10,7 @@ import os, re, subprocess, sys
 from sitepath import SITE, PAGES
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-FILES = ['dottore.html', 'ten_times_doctor.html', 'dottore_watercolour.png', 'dottore_lines_white.png',
+FILES = ['dottore.html', 'dialectica.html', 'dottore_data.js', 'ten_times_doctor.html', 'dottore_watercolour.png', 'dottore_lines_white.png',
          'dottore_logo.svg', 'dottore_logo_white.svg', 'dottore_title.png', 'dottore_title_white.png',
          'dialectica_title.png', 'dialectica_title_white.png']
 PATHS = ['pages/' + f for f in FILES]
@@ -25,7 +25,7 @@ def git(*args, repo=SITE):
 def main():
     for f in FILES:
         if not os.path.isfile(os.path.join(PAGES, f)): sys.exit(f'missing: pages/{f}')
-    for page in ('dottore.html', 'ten_times_doctor.html'):   # a new image or page must be added to FILES
+    for page in ('dottore.html', 'dialectica.html', 'ten_times_doctor.html'):   # a new image or page must be added to FILES
         text = open(os.path.join(PAGES, page), encoding='utf-8').read()
         extra = set(re.findall(r'(?:src|href)="([\w-]+\.(?:png|jpg|svg|html|css|js|woff2?))"', text)) - set(FILES)
         if extra: sys.exit(f'{page} also uses {sorted(extra)}: add to FILES in {__file__}')

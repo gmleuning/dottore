@@ -2,8 +2,9 @@
 
   python tools/build_dottore.py
 
-In order: data/dottore.csv (build_thesaurus.py); the page, pages/dottore.html in the site repository
-(sitepath.py), from the interface source tools/dottore_page.html; a text copy, work/text/dottore.md (not
+In order: data/dottore.csv (build_thesaurus.py); the two pages, pages/dottore.html and
+pages/dialectica.html in the site repository (sitepath.py), from one interface source, tools/dottore_page.html, and the
+entries both load, pages/dottore_data.js; a text copy, work/text/dottore.md (not
 published); and the play's page (build_play.py). tools/publish_site.py then puts the pages online.
 
 Heads are shown without parentheticals, [Tetrad] tags and quotation marks (search still matches the full head), except where trimming would make two
@@ -12,7 +13,7 @@ heads identical (Logic, Nature, Spirit, Subjectivity, Phenomenology of Spirit); 
 Each entry is headed "6 Reines Nichts • Pure Nothing", with its place in the Hegelian system
 (the node's ancestors) as the path line below. Rows: N., V., Adj., Adv., Sl. (slang), Inst. (instances), T. (Tongues: one line per language), Phr.
 Cross-references "&c (becoming) H0007" become "&c (becoming) 7", which the page links to entry 7."""
-import csv, json, os, re, runpy, sys
+import csv, hashlib, json, os, re, runpy, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))  # run from the project root
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from convert import split_paragraphs
@@ -23,6 +24,10 @@ from sitepath import PAGES
 ROOT = os.getcwd()
 TEMPLATE = os.path.join(ROOT, 'tools', 'dottore_page.html')
 OUT = os.path.join(PAGES, 'dottore.html')
+OUT_DIA = os.path.join(PAGES, 'dialectica.html')
+DATA = os.path.join(PAGES, 'dottore_data.js')
+DIA_META = ('<meta name="description" content="The Hegelian system as a tree of definitions and quotations, '
+            'with a thesaurus beside it.">\n')
 MD = os.path.join(ROOT, 'work', 'text', 'dottore.md')
 TAGLINE = ("*A thesaurus of English and German ordered by Hegel's system: Roget's 1911, with contemporary, colloquial and vulgar "
            "vocabulary, Open English WordNet 2024 (CC BY 4.0) and a frequency audit of everyday English.*")
@@ -178,13 +183,20 @@ def main():
                 if dq and dq[0]: md += [f'> *{dq[0]}*' + (f' — {dq[1]}' if dq[1] else ''), '']
                 if len(dq) > 2: md += [f'> *{dq[2]}* — unsourced translation', '']
 
+    data = 'const D=' + json.dumps(entries, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    open(DATA, 'w', encoding='utf-8', newline='\n').write(data)
+    # the hash in the address keeps a browser from pairing a new page with the old entries it has cached
+    version = hashlib.sha1(data.encode('utf-8')).hexdigest()[:10]
     html = open(TEMPLATE, encoding='utf-8').read()
-    data = json.dumps(entries, ensure_ascii=False, separators=(',', ':'))
-    if 'const D=/*__DATA__*/[];' not in html: sys.exit('data placeholder not found in ' + TEMPLATE)
-    html = html.replace('const D=/*__DATA__*/[];', 'const D=' + data + ';')
-    open(OUT, 'w', encoding='utf-8', newline='\n').write(html)
+    for mark in ('<script src="dottore_data.js">', "/*__PAGE__*/'e'", '<title>Dottore</title>', '<!--__META__-->\n'):
+        if html.count(mark) != 1: sys.exit(f'{mark!r} not found once in ' + TEMPLATE)
+    html = html.replace('dottore_data.js"', f'dottore_data.js?v={version}"')
+    for out, page, title, meta in ((OUT, 'e', 'Dottore', ''), (OUT_DIA, 'd', 'Dialectica', DIA_META)):
+        open(out, 'w', encoding='utf-8', newline='\n').write(
+            html.replace("/*__PAGE__*/'e'", f"'{page}'").replace('<title>Dottore</title>', f'<title>{title}</title>')
+                .replace('<!--__META__-->\n', meta))
     open(MD, 'w', encoding='utf-8', newline='\n').write('\n'.join(md))
-    print(f'{len(entries)} entries -> {OUT} ({os.path.getsize(OUT) // 1024} KB), {MD}')
+    print(f'{len(entries)} entries -> {DATA} ({os.path.getsize(DATA) // 1024} KB), {OUT}, {OUT_DIA}, {MD}')
     runpy.run_path(os.path.join(ROOT, 'tools', 'build_play.py'))
 
 
