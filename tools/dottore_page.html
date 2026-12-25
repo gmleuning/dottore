@@ -685,13 +685,15 @@ function setChar(){
   $('#mapbtn').href=MODE==='d'?'#dmap':'#map';
   const r=document.documentElement, dark=S.theme==='dark'||(S.theme==='auto'&&DARKQ.matches);
   r.dataset.ink=dark?'d':'l'; r.dataset.char=MODE==='d'?'dialectica':(dark?S.char.dark:S.char.light)||(dark?'dialectica':'dottore');   // her own view always shows Dialectica
-  // il Dottore's figure opens his play (a page of its own); Dialectica's, and both names, go home
-  for(const a of document.querySelectorAll('a.fig')){ const play=r.dataset.char==='dottore';
-    a.href=play?'ten_times_doctor.html':'#'; a.title=play?'Il Dottore in Doctor Ten-Times':''; }
+  // il Dottore's figure opens his play, Dialectica's on her own page opens her book, Martianus Capella's Book IV
+  // (each a page of its own); both names go home
+  for(const a of document.querySelectorAll('a.fig')){ const play=r.dataset.char==='dottore', book=!play&&PAGE==='d';
+    a.href=play?'ten_times_doctor.html':book?'dialectic.html':'#';
+    a.title=play?'Il Dottore in Doctor Ten-Times':book?'Dialectica in Martianus Capella, Book IV':''; }
 }
 DARKQ.addEventListener('change',setChar);
-// with an entry or a search open, the figure first goes home; only from the home page does il Dottore open his play
-// Dialectica's figure and name always lead to her own main page (her counterpart of the play is still being written)
+// with an entry or a search open, the figure first goes home; only from the home page does it open the play or the book
+// on Dottore's page, Dialectica's figure and name lead to her own main page
 for(const a of document.querySelectorAll('a.fig,a.nmlink,#home')) a.addEventListener('click',ev=>{
   // the whole book stops first, so a scroll still settling cannot rewrite the address before the page changes
   if(PAGE==='e'&&document.documentElement.dataset.char==='dialectica'){ ev.preventDefault(); hop(); return; }
