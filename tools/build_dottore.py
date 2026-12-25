@@ -5,7 +5,8 @@
 In order: data/dottore.csv (build_thesaurus.py); the two pages, pages/dottore.html and
 pages/dialectica.html in the site repository (sitepath.py), from one interface source, tools/dottore_page.html, and the
 entries both load, pages/dottore_data.js; a text copy, work/text/dottore.md (not
-published); and the play's page (build_play.py). tools/publish_site.py then puts the pages online.
+published); the play's page (build_play.py); and
+Dialectica's book (build_dialectic.py). tools/publish_site.py then puts the pages online.
 
 Heads are shown without parentheticals, [Tetrad] tags and quotation marks (search still matches the full head), except where trimming would make two
 heads identical (Logic, Nature, Spirit, Subjectivity, Phenomenology of Spirit); the source files keep the full names.
@@ -198,6 +199,7 @@ def main():
     open(MD, 'w', encoding='utf-8', newline='\n').write('\n'.join(md))
     print(f'{len(entries)} entries -> {DATA} ({os.path.getsize(DATA) // 1024} KB), {OUT}, {OUT_DIA}, {MD}')
     runpy.run_path(os.path.join(ROOT, 'tools', 'build_play.py'))
+    runpy.run_path(os.path.join(ROOT, 'tools', 'build_dialectic.py'))
 
 
 if __name__ == '__main__':
