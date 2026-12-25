@@ -236,7 +236,7 @@ REST API, so any static host works).
 
 The play at the end of the README, *Doctor Ten-Times*, also has a page of its own, `ten_times_doctor.html`, opened by clicking il Dottore's figure. It is built from the README, so the two never differ: edit the play there, then run the build (template `tools/play_page.html`). The page reads the book's saved settings (theme, accent, typeface, size, spacing) from the same browser.
 
-Dialectica's counterpart is her own book: Martianus Capella's Book IV, *Dialectic*, in a new translation, on `dialectic.html`, opened by clicking her figure on her main page (`dialectica.html`; on Dottore's page her figure still leads to her main page). The text is `data/dialectic/martianus_capella_iv.md`; `tools/build_dialectic.py` (run by the build) makes the page from it with the template `tools/dialectic_page.html`, drawing the square of opposition (§ 401) as a figure.
+Dialectica's counterpart is her own book: Martianus Capella's Book IV, *De Arte Dialectica*, on `dialectic.html`, opened by clicking her figure on her main page (`dialectica.html`; on Dottore's page her figure still leads to her main page). The text is `data/dialectic/martianus_capella_iv.md`; `tools/build_dialectic.py` (run by the build) makes the page from it with the template `tools/dialectic_page.html`, drawing the square of opposition (§ 401) as a figure.
 
 Original scripts for foreign words: Sanskrit and Pali are converted from IAST by `tools/native_script.py`; the other
 languages come from `data/native_scripts/<Language>.tsv` (romanization, original, optional display romanization such
