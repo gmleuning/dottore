@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dottore</title>
 <!--__META__-->
-<link rel="icon" href="dottore_logo.svg" type="image/svg+xml">
+<link rel="icon" href="dialectica_icon.png" type="image/png">
 <style>
 /* Gowun Dodum (SIL OFL), Latin subset, for the titles of Hegel's works in the Hegel slide */
 @font-face{font-family:"Gowun Dodum";font-weight:400;font-display:swap;src:url(gowun_dodum_latin.woff2) format("woff2")}
@@ -205,6 +205,7 @@ body.wk #wk, body.set #set, body.hg #hg, body.th #th{display:flex}
 .hgc .tx div{padding-left:1em}
 /* in Dialectica the Hegel body is the entry itself and follows the text-size setting */
 article.dia .hgd{margin:2px 0 4px;max-width:46em}
+.qload{font-style:italic;margin:10px 0 4px}
 article.dia .qt,article.dia .qd{font-size:.93em}
 article.dia h3{margin:16px 0 8px}
 .thb{font:12px var(--ui);background:none;border:1px solid var(--rule);border-radius:10px;color:var(--muted);padding:0 8px;cursor:pointer;align-self:center}
@@ -233,9 +234,9 @@ article.dia h3{margin:16px 0 8px}
 <style id="dyn"></style>
 </head>
 <body>
-<div id="plate"><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt="Il Dottore"><img class="lg dot d" src="dottore_lines_white.png" alt="Il Dottore"><img class="lg dia l" src="dottore_logo.svg" alt="Dialectica"><img class="lg dia d" src="dottore_logo_white.svg" alt="Dialectica"></a><a href="#" class="nmlink"><b><img class="nmi l" src="dottore_title.png" alt="Dottore"><img class="nmi d" src="dottore_title_white.png" alt="Dottore"><img class="nmi dl" src="dialectica_title.png" alt="Dialectica"><img class="nmi dd" src="dialectica_title_white.png" alt="Dialectica"></b></a></div>
+<div id="plate"><a href="#" class="fig"><img loading="lazy" class="lg dot l" src="dottore_watercolour.webp" alt="Il Dottore"><img loading="lazy" class="lg dot d" src="dottore_lines_white.webp" alt="Il Dottore"><img loading="lazy" class="lg dia l" src="dialectica_figure_s.webp" alt="Dialectica"><img loading="lazy" class="lg dia d" src="dialectica_figure_s_white.webp" alt="Dialectica"></a><a href="#" class="nmlink"><b><img loading="lazy" class="nmi l" src="dottore_title.png" alt="Dottore"><img loading="lazy" class="nmi d" src="dottore_title_white.png" alt="Dottore"><img loading="lazy" class="nmi dl" src="dialectica_title.png" alt="Dialectica"><img loading="lazy" class="nmi dd" src="dialectica_title_white.png" alt="Dialectica"></b></a></div>
 <header><div class="bar">
-  <h1><a href="#" class="fig"><img class="lg dot l" src="dottore_watercolour.png" alt=""><img class="lg dot d" src="dottore_lines_white.png" alt=""><img class="lg dia l" src="dottore_logo.svg" alt=""><img class="lg dia d" src="dottore_logo_white.svg" alt=""></a><a href="#" id="home"><span class="nm dot"><img class="hni l" src="dottore_title.png" alt="Dottore"><img class="hni d" src="dottore_title_white.png" alt="Dottore"></span><span class="nm dia"><img class="hni l" src="dialectica_title.png" alt="Dialectica"><img class="hni d" src="dialectica_title_white.png" alt="Dialectica"></span></a></h1>
+  <h1><a href="#" class="fig"><img loading="lazy" class="lg dot l" src="dottore_watercolour.webp" alt=""><img loading="lazy" class="lg dot d" src="dottore_lines_white.webp" alt=""><img loading="lazy" class="lg dia l" src="dialectica_figure_s.webp" alt=""><img loading="lazy" class="lg dia d" src="dialectica_figure_s_white.webp" alt=""></a><a href="#" id="home"><span class="nm dot"><img loading="lazy" class="hni l" src="dottore_title.png" alt="Dottore"><img loading="lazy" class="hni d" src="dottore_title_white.png" alt="Dottore"></span><span class="nm dia"><img loading="lazy" class="hni l" src="dialectica_title.png" alt="Dialectica"><img loading="lazy" class="hni d" src="dialectica_title_white.png" alt="Dialectica"></span></a></h1>
   <input id="q" type="search" placeholder="Search a word, phrase, or entry number…" autocomplete="off" spellcheck="false" autofocus>
   <div class="opts">
     <label><input type="checkbox" id="partial"> partial words</label>
@@ -258,6 +259,10 @@ article.dia h3{margin:16px 0 8px}
 const PAGE=/*__PAGE__*/'e', FILE={e:'dottore.html',d:'dialectica.html'};
 function hop(hash=''){ location.href=FILE[PAGE==='e'?'d':'e']+hash; }   // cross to the other page
 const BYID=new Map(D.map((e,i)=>[e.id,i]));
+// The quotations (H.q, H.s) come later, in dottore_quotes.js (see quotesIn at the end); until then an entry has none,
+// and H.n says how many it will have
+let QREADY=false, QFAIL=false;
+for(const e of D) if(e.H&&!e.H.q) e.H.q=[];
 
 // ---------- settings ----------
 const DEF={theme:'auto',acc:'#a8261b',size:17,leading:1.55,width:980,font:'palatino',
@@ -854,6 +859,7 @@ function hegelBody(e,re,full=true){
   // commentators, below Hegel's own passages and set apart: they clarify his text, never replace it.
   // Their originals are in several languages (Hyppolite in French), so they carry no lang of their own.
   if(ss.length) h+='<div class="sec"><h3>Secondary</h3>'+ss.map(x=>bq(x,'')).join('')+'</div>';
+  if(!QREADY&&H.n&&!only) h+=`<p class="qload">${QFAIL?'The quotations could not be loaded: reload the page to try again.':'Loading the quotations…'}</p>`;
   return h;
 }
 // follow: called as the outlined entry changes; it never closes the panel, and an unchanged entry is left as it is
@@ -1041,6 +1047,26 @@ document.addEventListener('dblclick',ev=>{
 });
 applyS();
 route();
+// ---------- the quotations, fetched once the page is drawn ----------
+// dottore_quotes.js calls quotesIn({id:[quotes, secondary]}). Entries already drawn are drawn again with them, keeping the
+// entry at the top of the window where it is; a search is run again, since quotations are searched too.
+function quotesIn(Q){
+  for(const id in Q){ const e=D[BYID.get(id)]; if(!e||!e.H) continue; e.H.q=Q[id][0]; if(Q[id][1]) e.H.s=Q[id][1]; }
+  QREADY=true; redrawQuotes();
+}
+function redrawQuotes(){
+  HF=null; HTS.d.clear();   // the search index and Dialectica's measured heights were made without the quotations
+  if(W&&W.mode==='d'){
+    const a=topSlot(), t0=a&&a.getBoundingClientRect().top;
+    W.slots.forEach((sl,i)=>{ if(!sl) return;
+      if(sl.firstChild){ sl.innerHTML=dialHTML(D[i]); HT.set(i,sl.offsetHeight); } else sl.style.height=estH(D[i],'d')+'px'; });
+    if(a){ const d=a.getBoundingClientRect().top-t0; if(Math.abs(d)>.5) window.scrollBy(0,d); }
+  } else if(!W&&!(MAP&&MAP.isConnected)&&/^(d?q=)/.test(decodeURIComponent(location.hash.slice(1)))) route();
+  if(document.body.classList.contains('hg')&&hgId){ const e=D[BYID.get(hgId)], b=$('#hgb'), y=b.scrollTop;
+    b.innerHTML=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`+hegelBody(e); b.scrollTop=y; }
+}
+{ const s=document.createElement('script'); s.src='dottore_quotes.js';
+  s.onerror=()=>{ QFAIL=true; redrawQuotes(); }; document.body.appendChild(s); }
 </script>
 </body>
 </html>
