@@ -8,9 +8,8 @@ latin_text: "https://lacabalesta.it/biblioteca/MarzianoCapella/MarzianoCapella_0
 created: 2026-12-25
 ---
 
-# Book IV. Dialectic
+# De Arte Dialectica
 
-> The numbers in bold are the traditional section numbers. Angle brackets ⟨ ⟩ enclose words missing from the Latin and supplied by editors or, at § 387, by the translator; square brackets [ ] enclose a sentence of doubtful standing; daggers † † mark a corrupt passage. A few evident errors in the transmitted Latin have been corrected without comment.
 
 **327**
 

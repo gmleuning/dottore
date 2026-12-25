@@ -3,8 +3,7 @@ page, opened by clicking her figure on her main page (as il Dottore's figure ope
 
   python tools/build_dialectic.py
 
-The text is kept in one place, data/dialectic/martianus_capella_iv.md (Markdown with front matter): an opening
-editorial note as a block quote; sections as paragraphs that begin with the bold section number, '**328** text' (a
+The text is kept in one place, data/dialectic/martianus_capella_iv.md (Markdown with front matter): sections as paragraphs that begin with the bold section number, '**328** text' (a
 bold number alone on a line heads the verse that follows); verse as block quotes, one line per line ('&emsp;' at the
 start indents a line); footnotes '[^n]' with their text under '## Notes'; the square of opposition as the one fenced
 block, drawn here as a figure. Edit the text there and run this (build_dottore.py runs it too)."""
@@ -36,7 +35,7 @@ SQUARE = '''<svg class="square" viewBox="0 0 560 300" role="img" aria-label="The
 <text x="520" y="264" font-size="16" text-anchor="end">Some pleasure is not a good</text><text class="lb" x="520" y="286" font-size="15" text-anchor="end">particular negative</text>
 </svg>'''
 
-out, pending, first_quote = [], None, True     # pending: a section number standing alone, waiting for its verse
+out, pending = [], None     # pending: a section number standing alone, waiting for its verse
 for block in re.split(r'\n\s*\n', re.sub(r'```.*?```', '\n\n@@SQUARE@@\n\n', body, flags=re.S).strip()):
     block = block.strip()
     if block.startswith('# ') or block == '---': continue           # the file's own title; the rule before the notes
@@ -45,8 +44,6 @@ for block in re.split(r'\n\s*\n', re.sub(r'```.*?```', '\n\n@@SQUARE@@\n\n', bod
     if m: pending = m.group(1); out.append(f'<a class="sn alone" id="s{pending}" href="#s{pending}">{pending}</a>'); continue
     if block.startswith('>'):
         lines = [re.sub(r'^>\s?', '', l) for l in block.split('\n')]
-        if first_quote:                                               # the editorial note on signs and numbers
-            first_quote = False; out.append(f'<p class="note">{inline(" ".join(lines))}</p>'); continue
         out.append('<div class="verse">' + ''.join(
             f'<span class="ln{" in" if l.lstrip().startswith("&emsp;") else ""}">{inline(l)}</span>' for l in lines) + '</div>')
         pending = None; continue
@@ -63,8 +60,7 @@ for m in re.finditer(r'^\[\^(\d+)\]:\s*(.+?)(?=\n\[\^|\Z)', notes.strip(), re.S 
 refs = set(re.findall(r'\[\^(\d+)\]', body)); have = set(re.findall(r'id="n(\d+)"', ''.join(items)))
 if refs != have: sys.exit(f'footnotes without text: {sorted(refs - have)}; notes never cited: {sorted(have - refs)}')
 
-book = ('<h1>Dialectic</h1>\n<p class="sub">Martianus Capella, <em>The Marriage of Mercury and Philology</em>, Book IV<br>'
-        'A new translation from the Latin</p>\n' + '\n'.join(out) +
+book = ('<h1>De Arte Dialectica</h1>\n<p class="sub">Martianus Capella, <em>The Marriage of Mercury and Philology</em>, Book IV</p>\n' + '\n'.join(out) +
         '\n<hr>\n<h2>Notes</h2>\n<ol class="notes">\n' + '\n'.join(items) + '\n</ol>')
 page = open(os.path.join(ROOT, 'tools', 'dialectic_page.html'), encoding='utf-8').read()
 dest = os.path.join(PAGES, 'dialectic.html')
