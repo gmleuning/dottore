@@ -10,9 +10,14 @@ import os, re, subprocess, sys
 from sitepath import SITE, PAGES
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-FILES = ['dottore.html', 'dialectica.html', 'dottore_data.js', 'ten_times_doctor.html', 'dottore_watercolour.png', 'dottore_lines_white.png',
-         'dottore_logo.svg', 'dottore_logo_white.svg', 'dottore_title.png', 'dottore_title_white.png',
-         'dialectica_title.png', 'dialectica_title_white.png']
+# The figures are drawn in dottore_watercolour.png, dottore_lines_white.png and dottore_logo(_white).svg; the pages show
+# copies a fraction of their size: WebP (the watercolour losslessly) and, for Dialectica, the drawing at 900 and 528 px wide
+# (dialectica_figure*.webp) and a 96 px tab icon (dialectica_icon.png)
+FILES = ['dottore.html', 'dialectica.html', 'dottore_data.js', 'dottore_quotes.js', 'ten_times_doctor.html', 'dialectic.html',
+         'dottore_watercolour.png', 'dottore_lines_white.png', 'dottore_logo.svg', 'dottore_logo_white.svg',
+         'dottore_watercolour.webp', 'dottore_lines_white.webp', 'dialectica_figure.webp', 'dialectica_figure_white.webp',
+         'dialectica_figure_s.webp', 'dialectica_figure_s_white.webp', 'dialectica_icon.png',
+         'dottore_title.png', 'dottore_title_white.png', 'dialectica_title.png', 'dialectica_title_white.png']
 PATHS = ['pages/' + f for f in FILES]
 
 
@@ -25,9 +30,9 @@ def git(*args, repo=SITE):
 def main():
     for f in FILES:
         if not os.path.isfile(os.path.join(PAGES, f)): sys.exit(f'missing: pages/{f}')
-    for page in ('dottore.html', 'dialectica.html', 'ten_times_doctor.html'):   # a new image or page must be added to FILES
+    for page in ('dottore.html', 'dialectica.html', 'ten_times_doctor.html', 'dialectic.html'):   # a new image or page must be added to FILES
         text = open(os.path.join(PAGES, page), encoding='utf-8').read()
-        extra = set(re.findall(r'(?:src|href)="([\w-]+\.(?:png|jpg|svg|html|css|js|woff2?))"', text)) - set(FILES)
+        extra = set(re.findall(r'(?:src|href)="([\w-]+\.(?:png|jpg|webp|svg|html|css|js|woff2?))"', text)) - set(FILES)
         if extra: sys.exit(f'{page} also uses {sorted(extra)}: add to FILES in {__file__}')
     if git('branch', '--show-current') != 'main': sys.exit('site-workbench is not on main')
     git('fetch', '-q', 'origin', 'main')

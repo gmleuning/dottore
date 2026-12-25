@@ -4,8 +4,9 @@
 
 In order: data/dottore.csv (build_thesaurus.py); the two pages, pages/dottore.html and
 pages/dialectica.html in the site repository (sitepath.py), from one interface source, tools/dottore_page.html, and the
-entries both load, pages/dottore_data.js; a text copy, work/text/dottore.md (not
-published); and the play's page (build_play.py). tools/publish_site.py then puts the pages online.
+entries both load, pages/dottore_data.js, with their quotations in pages/dottore_quotes.js; a text copy, work/text/dottore.md (not
+published); the play's page (build_play.py); and
+Dialectica's book (build_dialectic.py). tools/publish_site.py then puts the pages online.
 
 Heads are shown without parentheticals, [Tetrad] tags and quotation marks (search still matches the full head), except where trimming would make two
 heads identical (Logic, Nature, Spirit, Subjectivity, Phenomenology of Spirit); the source files keep the full names.
@@ -26,6 +27,7 @@ TEMPLATE = os.path.join(ROOT, 'tools', 'dottore_page.html')
 OUT = os.path.join(PAGES, 'dottore.html')
 OUT_DIA = os.path.join(PAGES, 'dialectica.html')
 DATA = os.path.join(PAGES, 'dottore_data.js')
+QDATA = os.path.join(PAGES, 'dottore_quotes.js')
 DIA_META = ('<meta name="description" content="The Hegelian system as a tree of definitions and quotations, '
             'with a thesaurus beside it.">\n')
 MD = os.path.join(ROOT, 'work', 'text', 'dottore.md')
@@ -183,21 +185,35 @@ def main():
                 if dq and dq[0]: md += [f'> *{dq[0]}*' + (f' — {dq[1]}' if dq[1] else ''), '']
                 if len(dq) > 2: md += [f'> *{dq[2]}* — unsourced translation', '']
 
-    data = 'const D=' + json.dumps(entries, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    # The quotations (Hegel's and the secondary ones, more than half the data) go in a file of their own, which the page
+    # fetches once it has drawn the entries from the rest; n is how many an entry has, so the page can say they are coming.
+    quotes, slim = {}, []
+    for e in entries:
+        if 'H' in e:
+            H = {k: v for k, v in e['H'].items() if k not in ('q', 's')}
+            q, s = e['H']['q'], e['H'].get('s', [])
+            if q or s: quotes[e['id']] = [q, s] if s else [q]; H['n'] = len(q) + len(s)
+            e = {**e, 'H': H}
+        slim.append(e)
+    data = 'const D=' + json.dumps(slim, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    qdata = 'quotesIn(' + json.dumps(quotes, ensure_ascii=False, separators=(',', ':')) + ');\n'
     open(DATA, 'w', encoding='utf-8', newline='\n').write(data)
+    open(QDATA, 'w', encoding='utf-8', newline='\n').write(qdata)
     # the hash in the address keeps a browser from pairing a new page with the old entries it has cached
     version = hashlib.sha1(data.encode('utf-8')).hexdigest()[:10]
+    qversion = hashlib.sha1(qdata.encode('utf-8')).hexdigest()[:10]
     html = open(TEMPLATE, encoding='utf-8').read()
-    for mark in ('<script src="dottore_data.js">', "/*__PAGE__*/'e'", '<title>Dottore</title>', '<!--__META__-->\n'):
+    for mark in ('<script src="dottore_data.js">', "'dottore_quotes.js'", "/*__PAGE__*/'e'", '<title>Dottore</title>', '<!--__META__-->\n'):
         if html.count(mark) != 1: sys.exit(f'{mark!r} not found once in ' + TEMPLATE)
-    html = html.replace('dottore_data.js"', f'dottore_data.js?v={version}"')
+    html = html.replace('dottore_data.js"', f'dottore_data.js?v={version}"').replace("'dottore_quotes.js'", f"'dottore_quotes.js?v={qversion}'")
     for out, page, title, meta in ((OUT, 'e', 'Dottore', ''), (OUT_DIA, 'd', 'Dialectica', DIA_META)):
         open(out, 'w', encoding='utf-8', newline='\n').write(
             html.replace("/*__PAGE__*/'e'", f"'{page}'").replace('<title>Dottore</title>', f'<title>{title}</title>')
                 .replace('<!--__META__-->\n', meta))
     open(MD, 'w', encoding='utf-8', newline='\n').write('\n'.join(md))
-    print(f'{len(entries)} entries -> {DATA} ({os.path.getsize(DATA) // 1024} KB), {OUT}, {OUT_DIA}, {MD}')
+    print(f'{len(entries)} entries -> {DATA} ({os.path.getsize(DATA) // 1024} KB), {QDATA} ({os.path.getsize(QDATA) // 1024} KB), {OUT}, {OUT_DIA}, {MD}')
     runpy.run_path(os.path.join(ROOT, 'tools', 'build_play.py'))
+    runpy.run_path(os.path.join(ROOT, 'tools', 'build_dialectic.py'))
 
 
 if __name__ == '__main__':
