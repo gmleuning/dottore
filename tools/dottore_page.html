@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dottore</title>
+<!--__META__-->
 <link rel="icon" href="dottore_logo.svg" type="image/svg+xml">
 <style>
 /* Gowun Dodum (SIL OFL), Latin subset, for the titles of Hegel's works in the Hegel slide */
@@ -250,8 +251,12 @@ article.dia h3{margin:16px 0 8px}
 <aside id="hg" class="side" aria-label="Hegel"><div class="sh"><b><a id="hgt" class="st" href="#" title="Open in Dialectica, where Hegel's texts come first"></a></b><a id="hgv" class="btn sw" href="#" title="Open in Dialectica, where Hegel's texts come first">Dialectica ›</a><button id="hgx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb hgc" id="hgb"></div></aside>
 <aside id="th" class="side" aria-label="Thesaurus"><div class="sh"><b><a id="tht" class="st" href="#" title="Open in the thesaurus (Dottore)"></a></b><a id="thv" class="btn sw" href="#" title="Open in the thesaurus (Dottore)">Dottore ›</a><button id="thx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="thb"></div></aside>
 <aside id="set" class="side" aria-label="Settings"><div class="sh"><b>Settings</b><button id="setx" class="btn" type="button" title="Close (Esc)">close</button></div><div class="sb" id="setb"></div></aside>
+<script src="dottore_data.js"></script>
 <script>
-const D=/*__DATA__*/[];
+// One interface, two pages: dottore.html ('e', the thesaurus entries) and dialectica.html ('d', Hegel's texts as the
+// entries). The build sets PAGE; both load the same entries, D, from dottore_data.js.
+const PAGE=/*__PAGE__*/'e', FILE={e:'dottore.html',d:'dialectica.html'};
+function hop(hash=''){ location.href=FILE[PAGE==='e'?'d':'e']+hash; }   // cross to the other page
 const BYID=new Map(D.map((e,i)=>[e.id,i]));
 
 // ---------- settings ----------
@@ -444,7 +449,7 @@ function setHere(id){
 // Only the entries near the view are drawn (an observer fills slots as they come near and empties them when far);
 // the rest are blank slots of estimated height, which become measured heights once drawn. Whatever entry is at the top
 // of the view is the anchor: if slots above it change height, the page scrolls by the difference so the text stays put.
-let W=null, MODE='e';               // MODE: 'e' Dottore, 'd' Dialectica
+let W=null, MODE=PAGE;              // MODE: 'e' Dottore, 'd' Dialectica
 if('scrollRestoration' in history) history.scrollRestoration='manual';   // the page places itself from the #e= in the address
 const HTS={e:new Map(),d:new Map()}; // measured heights by entry index, one map per view (reset when the width or text size changes)
 let HT=HTS.e;
@@ -585,15 +590,16 @@ function helpHTML(){
   document.title="Dottore";
   return `<div class="help"><p>Dottore is an ontologically-organized thesaurus built around the Hegelian system. It follows the Rogettian model, where words are grouped into a tree of kinds and family resemblances. Fonts, colours, and scripts can be set under <em>settings</em>. <a class="x" href="#map">Map</a> opens the system as a tree to explore.</p>
 <p>Type a word or phrase to find all entries where that term is included, with matching lines highlighted. You can also type an entry number to go directly to that entry and scroll through its neighbours. Entries are arranged by Nouns, Verbs, Adjectives, Adverbs, Tongues for key entries from other languages, and Phrases that relate. Words marked † are obsolete and can be hidden. Underlined numbers are cross-references (<em>&amp;c</em>). <kbd>Alt</kbd>+click searches for that word. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Double-click a word to bring up a brief definition from Wiktionary. Clicking on a headword gives a short gloss of Hegel's definition. Clicking on the <em>Hegel</em> button opens a side panel which gives a fuller definition, a list of places where that entry exists within the system, a selection of quotes from Hegel on the topic, and a selection of secondary quotes on the topic from post-Hegelian authors.</p>
-<p>To navigate the system the other direction, click on <a class="x" href="#dq=">Dialectica</a>. This shows the Hegelian definition and quote corpus as the primary entries with the thesaurus as the side panel.</p>
+<p>To navigate the system the other direction, click on <a class="x" href="dialectica.html">Dialectica</a>. This shows the Hegelian definition and quote corpus as the primary entries with the thesaurus as the side panel.</p>
 <p>${D.length} entries loaded.</p></div>`;
 }
 
 function diaHelpHTML(){
   document.title="Dialectica";
   const n=D.filter(e=>e.H).length;
-  return `<div class="help"><p>Type a word or phrase to find it in Hegel's own words: every slide that holds it, in his definition, the texts where he treats the concept, the quotations in English and German, or the commentators who follow him, with the matching passages shown and highlighted. Slides whose headword matches come first; the rest follow in the order of the Hegelian system. Or cross back into <a class="x" href="#">Dottore</a>, the thesaurus, where the words are the entries.</p>
-<p>Type an entry number (e.g. <kbd>6</kbd>), or click one, to open that slide in its place in the whole system, and scroll on through its neighbours. <a class="x" href="#dmap">map</a> opens the whole system as a tree on a page of its own; click any entry to read its slide there in its place. Click a quotation to open its German, or the translation of a German one; long quotations open in full when clicked. <em>Thesaurus</em> opens an entry's words (nouns, verbs, phrases, the word in other tongues) beside the page; while it is open it follows the outlined slide as you scroll, and <em>Dottore ›</em> at its top crosses to that entry in the thesaurus. A name finds the author or work quoted (<em>Hyppolite</em>, <em>Werke 13</em>), never the translator; <em>Werke</em> alone finds the word. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Accents are ignored (<em>Ubergang</em> finds <em>Übergang</em>).</p>
+  return `<div class="help"><p>Dialectica is the Hegelian system built around an ontologically-organized thesaurus. It follows the Hegelian model, where concepts are grouped into a tree of parts and moments. Fonts, colours, and scripts can be set under <em>settings</em>. <a class="x" href="#dmap">Map</a> opens the system as a tree to explore.</p>
+<p>Type a word or phrase to find all entries where Hegel or his commentators use that term, with matching passages highlighted. You can also type an entry number to go directly to that entry and scroll through its neighbours. Entries are arranged by a definition, a list of places where that entry exists within the system, a selection of quotes from Hegel on the topic, and a selection of secondary quotes on the topic from post-Hegelian authors. Clicking on a quote opens its German, or the translation of a German one. The name of an author or work finds the quotes taken from it. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Double-click a word in a definition to bring up a brief definition from Wiktionary. Clicking on the <em>Thesaurus</em> button opens a side panel which gives the words for that entry, arranged by Nouns, Verbs, Adjectives, Adverbs, Tongues for key entries from other languages, and Phrases that relate.</p>
+<p>To navigate the system the other direction, click on <a class="x" href="dottore.html">Dottore</a>. This shows the thesaurus as the primary entries with the Hegelian definition and quote corpus as the side panel.</p>
 <p>${n} Hegel slides loaded.</p></div>`;
 }
 
@@ -602,17 +608,21 @@ function diaHelpHTML(){
 let typing=false;
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
+  // an address that belongs to the other page (a cross-link, or an old dottore.html#d=6) goes there
+  const at=/^(map$|[eq]=)/.test(h)?'e':/^(dmap$|dq?=)/.test(h)?'d':PAGE;
+  if(at!==PAGE){ location.replace(FILE[at]+(h==='dq='?'':location.hash)); return; }
   if(MAP&&MAP.isConnected) mapY=scrollY;
   if(h==='map'||h==='dmap'){ const from=W?W.cur:-1; if(!typing) $('#q').value=''; setMode(h==='map'?'e':'d'); closeWhole(); openMap(from); return; }
   if(/^[ed]=/.test(h)){ const id=h.slice(2), m=h[0]; if(BYID.has(id)){ if(!typing) $('#q').value=''; setMode(m,id); goWhole(id,m); return; } }
   if(h.startsWith('dq=')){ const q=h.slice(3); setMode('d'); closeWhole(); if(!typing) $('#q').value=q; search(q,'d'); return; }
   if(h.startsWith('a')&&BYID.has(h.slice(1))) return;   // in-page jump anchor
-  setMode('e'); closeWhole();
+  closeWhole();
   const q=h.startsWith('q=')?h.slice(2):'';
   if(!typing) $('#q').value=q;
-  search(q);
+  search(q,PAGE);
 }
 window.addEventListener('hashchange',route);
+window.addEventListener('pageshow',ev=>{ if(ev.persisted) route(); });   // back from the other page: redraw for the address
 
 let timer;
 // With partial words on, matching inside words is slow on every keystroke, so the search waits for Enter.
@@ -621,12 +631,12 @@ const QP=()=>MODE==='d'?'#dq=':'#q=';
 $('#q').addEventListener('input',()=>{
   clearTimeout(timer); if(S.partial) return;
   timer=setTimeout(()=>{ typing=true; const v=$('#q').value.trim();
-    history.replaceState(null,'',v?QP()+encodeURIComponent(v):MODE==='d'?'#dq=':location.pathname+location.search); route(); typing=false; },220);
+    history.replaceState(null,'',v?QP()+encodeURIComponent(v):location.pathname+location.search); route(); typing=false; },220);
 });
 $('#q').addEventListener('keydown',ev=>{
-  if(ev.key==='Enter'){ clearTimeout(timer); const v=$('#q').value.trim(); const h=v?QP()+encodeURIComponent(v):MODE==='d'?'#dq=':'';
+  if(ev.key==='Enter'){ clearTimeout(timer); const v=$('#q').value.trim(); const h=v?QP()+encodeURIComponent(v):'';
     if(location.hash===h) route(); else location.hash=h; }
-  if(ev.key==='Escape'){ $('#q').value=''; location.hash=MODE==='d'?'dq=':''; }
+  if(ev.key==='Escape'){ $('#q').value=''; location.hash=''; }
 });
 document.addEventListener('keydown',ev=>{
   if(ev.key==='/'&&document.activeElement!==$('#q')&&!ev.target.closest('.side')){ ev.preventDefault(); $('#q').focus(); $('#q').select(); }
@@ -684,8 +694,7 @@ DARKQ.addEventListener('change',setChar);
 // Dialectica's figure and name always lead to her own main page (her counterpart of the play is still being written)
 for(const a of document.querySelectorAll('a.fig,a.nmlink,#home')) a.addEventListener('click',ev=>{
   // the whole book stops first, so a scroll still settling cannot rewrite the address before the page changes
-  if(document.documentElement.dataset.char==='dialectica'){ ev.preventDefault(); $('#q').value=''; closeWhole();
-    if(location.hash!=='#dq=') location.hash='dq='; else window.scrollTo(0,0); return; }
+  if(PAGE==='e'&&document.documentElement.dataset.char==='dialectica'){ ev.preventDefault(); hop(); return; }
   if(location.hash.length>1){ ev.preventDefault(); $('#q').value=''; closeWhole(); location.hash=''; } });
 function applyS(){
   const r=document.documentElement;
@@ -733,8 +742,7 @@ for(const id of ['partial','full','hideobs'])
 // (light and dark now live only in settings, where the theme follows the system unless set)
 $('#theme').addEventListener('click',()=>{
   const m=location.hash.match(/^#([ed])=(\d+)/);
-  $('#q').value=''; closeWhole();
-  location.hash=m?(m[1]==='e'?'d=':'e=')+m[2]:location.hash==='#map'?'dmap':location.hash==='#dmap'?'map':(MODE==='d'?'':'dq=');
+  hop(m?(m[1]==='e'?'#d=':'#e=')+m[2]:location.hash==='#map'?'#dmap':location.hash==='#dmap'?'#map':'');
 });
 
 // ---------- settings panel ----------
@@ -851,7 +859,7 @@ function hegel(id,follow){
   const i=BYID.get(id), e=D[i], b=document.body; if(!e||(!e.H&&!follow)) return;
   if(b.classList.contains('hg')&&hgId===id){ if(!follow) closeSides(); return; }
   b.classList.remove('wk','set','th'); thOn(null); b.classList.add('hg'); hgOn(id);
-  $('#hgt').textContent=nameOf(e); $('#hgt').href=$('#hgv').href='#d='+e.id;
+  $('#hgt').textContent=nameOf(e); $('#hgt').href=$('#hgv').href=FILE.d+'#d='+e.id;
   $('#hgb').innerHTML=`<div class="hgn">${e.id} · ${esc(e.h)}</div>`+hegelBody(e); $('#hgb').scrollTop=0;
   if(!follow){ if(W&&W.mode==='e') setCur(i); else if(!W) setHere(id); }   // the entry whose button was pressed becomes the outlined one
 }
@@ -859,7 +867,7 @@ function thes(id,follow){
   const i=BYID.get(id), e=D[i], b=document.body; if(!e) return;
   if(b.classList.contains('th')&&thId===id){ if(!follow) closeSides(); return; }
   b.classList.remove('wk','set','hg'); hgOn(null); b.classList.add('th'); thOn(id);
-  $('#tht').textContent=nameOf(e); $('#tht').href=$('#thv').href='#e='+e.id;
+  $('#tht').textContent=nameOf(e); $('#tht').href=$('#thv').href=FILE.e+'#e='+e.id;
   $('#thb').innerHTML=entryHTML(e,null,true); $('#thb').scrollTop=0;
   if(!follow){ if(W&&W.mode==='d') setCur(i); else if(!W) setHere(id); }
 }
