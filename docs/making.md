@@ -226,7 +226,8 @@ each with a light and a dark image: il Dottore (`dottore_watercolour.png`, the w
 `dottore_lines_white.png`, its ink lines in white) and Dialectica (`dottore_logo.svg` in black, `dottore_logo_white.svg`
 in white). By default light mode shows il Dottore and dark mode Dialectica; settings let the reader choose either
 character for either mode, and the name beside the logo follows. The logo is a bookplate in the left margin when the
-window (less any open side pane) is wide enough, and sits in the search bar when it is not. `dottore_logo.svg` is also
+window (less any open side pane) is wide enough, and sits in the search bar when it is not. When the bookplate scrolls away, a small
+head stays in the margin. `dottore_logo.svg` is also
 the tab icon. The two PNGs are made by `work/design/make_logo_cutouts.py` from the original scan. The page is published
 on the personal site at <https://gmleuning.github.io/dottore.html>. The builds write into the folder named in
 `tools/sitepath.py` (set `DOTTORE_SITE` if it moves).

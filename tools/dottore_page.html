@@ -40,7 +40,8 @@ h1 a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:9px}
 /* Logo: two characters, il Dottore and Dialectica, each with an image for light and for dark mode. Settings choose
    which character each theme shows; setChar() puts the result on <html> as data-char (dottore|dialectica) and data-ink
    (l|d), and the name beside the logo follows the character. Wide windows: a bookplate in the left margin with the name
-   under it, scrolling away (#plate, shown by the .wide class from placePlate()). Narrow windows: the logo sits in the bar. */
+   under it (#plate, shown by the .wide class from placePlate()); once it has scrolled away, a small head follows down the
+   margin (#mini, shown by .past). Narrow windows: the logo sits in the bar. */
 .lg,.nm{display:none}
 :root[data-char="dottore"][data-ink="l"] .lg.dot.l, :root[data-char="dottore"][data-ink="d"] .lg.dot.d,
 :root[data-char="dialectica"][data-ink="l"] .lg.dia.l, :root[data-char="dialectica"][data-ink="d"] .lg.dia.d{display:block}
@@ -61,6 +62,13 @@ h1 .nm.dia .hni{width:104px}
 :root[data-char="dottore"][data-ink="l"] #plate .nmi.l, :root[data-char="dottore"][data-ink="d"] #plate .nmi.d{display:block;width:120px;height:auto;margin:10px auto 0}
 :root[data-char="dialectica"][data-ink="l"] #plate .nmi.dl, :root[data-char="dialectica"][data-ink="d"] #plate .nmi.dd{display:block;width:140px;height:auto;margin:6px auto 0}
 .wide #plate{display:block}
+#mini{display:none;position:fixed;z-index:6;top:16px;left:var(--plate-x,16px);width:150px;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+#mini a{display:block;width:64px;margin:0 auto}
+#mini .lg{width:64px;height:auto}
+#mini .lg.dia{width:76px;margin:0 -6px}
+.wide #mini{display:block}
+.wide.past #mini{visibility:visible;opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){ #mini{transition:none} }
 .wide header{border-bottom-color:transparent}   /* with the logo in the margin, the rule runs under the search column only */
 .wide .bar{border-bottom:1px solid var(--rule)}
 .wide header h1{display:none}
@@ -235,6 +243,7 @@ article.dia h3{margin:16px 0 8px}
 </head>
 <body>
 <div id="plate"><a href="#" class="fig"><img loading="lazy" class="lg dot l" src="dottore_watercolour.webp" alt="Il Dottore"><img loading="lazy" class="lg dot d" src="dottore_lines_white.webp" alt="Il Dottore"><img loading="lazy" class="lg dia l" src="dialectica_figure_s.webp" alt="Dialectica"><img loading="lazy" class="lg dia d" src="dialectica_figure_s_white.webp" alt="Dialectica"></a><a href="#" class="nmlink"><b><img loading="lazy" class="nmi l" src="dottore_title.png" alt="Dottore"><img loading="lazy" class="nmi d" src="dottore_title_white.png" alt="Dottore"><img loading="lazy" class="nmi dl" src="dialectica_title.png" alt="Dialectica"><img loading="lazy" class="nmi dd" src="dialectica_title_white.png" alt="Dialectica"></b></a></div>
+<div id="mini" aria-hidden="true"><a href="#" class="fig" tabindex="-1"><img loading="lazy" class="lg dot l" src="dottore_watercolour.webp" alt=""><img loading="lazy" class="lg dot d" src="dottore_lines_white.webp" alt=""><img loading="lazy" class="lg dia l" src="dialectica_figure_s.webp" alt=""><img loading="lazy" class="lg dia d" src="dialectica_figure_s_white.webp" alt=""></a></div>
 <header><div class="bar">
   <h1><a href="#" class="fig"><img loading="lazy" class="lg dot l" src="dottore_watercolour.webp" alt=""><img loading="lazy" class="lg dot d" src="dottore_lines_white.webp" alt=""><img loading="lazy" class="lg dia l" src="dialectica_figure_s.webp" alt=""><img loading="lazy" class="lg dia d" src="dialectica_figure_s_white.webp" alt=""></a><a href="#" id="home"><span class="nm dot"><img loading="lazy" class="hni l" src="dottore_title.png" alt="Dottore"><img loading="lazy" class="hni d" src="dottore_title_white.png" alt="Dottore"></span><span class="nm dia"><img loading="lazy" class="hni l" src="dialectica_title.png" alt="Dialectica"><img loading="lazy" class="hni d" src="dialectica_title_white.png" alt="Dialectica"></span></a></h1>
   <input id="q" type="search" placeholder="Search a word, phrase, or entry number…" autocomplete="off" spellcheck="false" autofocus>
@@ -682,6 +691,8 @@ function placePlate(){
   r.style.setProperty('--plate-x',Math.max(12,margin-174)+'px');
 }
 addEventListener('resize',placePlate);
+// once the bookplate has scrolled out of view, its small version takes over
+new IntersectionObserver(es=>document.documentElement.classList.toggle('past',!es[es.length-1].isIntersecting)).observe($('#plate'));
 new MutationObserver(placePlate).observe(document.body,{attributes:true,attributeFilter:['class']});
 // which character shows: the setting for the theme in effect (an explicit theme, or the system's)
 const DARKQ=matchMedia('(prefers-color-scheme: dark)');
