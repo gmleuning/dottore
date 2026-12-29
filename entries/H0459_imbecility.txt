@@ -5,8 +5,8 @@ Gloss: Defect of mind from birth or disease.
 HGloss: The dullness of mind from birth or from disease, a natural deficiency of the soul's life.
 
 N:
-  imbecility &c H0457; idiocy, cretinism, mental deficiency, feeble-mindedness, simple-mindedness, stupidity &c H0457, dullness, fatuity, hebetude; epilepsy, falling sickness†, fit, seizure, convulsion, paroxysm; catalepsy &c H0438
-  want of intelligence &c H0648, want of intellect &c H0648, silliness, foolishness, incapacity, vacancy of mind, poverty of intellect, weakness of intellect, clouded perception, poor head, stolidity, dull understanding, meanest capacity, shortsightedness, incompetence &c H0476
+  imbecility; idiocy, cretinism, mental deficiency, feeble-mindedness, simple-mindedness, stupidity, dullness, fatuity, hebetude; epilepsy, falling sickness†, fit, seizure, convulsion, paroxysm; catalepsy &c H0438
+  want of intelligence, want of intellect, silliness, foolishness, incapacity, vacancy of mind, poverty of intellect, weakness of intellect, clouded perception, poor head, stolidity, dull understanding, meanest capacity, shortsightedness, incompetence
   simplicity, puerility, babyhood, dotage, anility†, second childishness, idiotism†
   spasm, throe
   absence of intellect
@@ -19,8 +19,8 @@ N:
   bull head, dunderhead, addlehead†, blockhead, dullhead†, loggerhead, jolthead†, jolterhead†, beetlehead†, beetlebrain, grosshead†, noodlehead, giddyhead†, numbskull, thickskull†, lackbrain†, shallowbrain†, dimwit, halfwit, lackwit†, dunderpate†, lunkhead sawney, gowk, clod, clod-hopper, clod-poll, clot-poll, clot-pate, bull calf, gawk, Gothamite, lummox, rube, men of Boeotia, wise men of Gotham
   sot, jobbernowl†, changeling, mooncalf, gobemouche†
   dotard†, driveler, old fogey, old woman, crock, crone, grandmother
-  incompetent &c H0457
-  greenhorn &c H0712, dunce &c H0648, lubber &c H0476, madman &c H0457
+  incompetent
+  greenhorn, dunce, lubber, madman &c H0457
   one who will not set the Thames on fire, one who did not invent gunpowder, no conjuror
   moron
   dummy, airhead, nitwit, twit, numpty, loser
@@ -33,7 +33,7 @@ Adj:
   imbecilic, idiotic, cretinous, feeble-minded, simple, dull-witted, epileptic, convulsive, cataleptic
   unendowed with reason, void of reason, thoughtless, vegetative, moronic [Sarc.], brainless [Sarc.], reasoningless†
   weak-minded, dull minded, shallow minded, lack-brained, rattle-brained, rattle headed, half witted, lean witted, short witted, dull witted, blunt-witted, shallow-pated†, clod-pated†, addle-pated†, addle-brained, dim-sighted, short-sighted, thick-skulled, weak in the upper story
-  fatuous, imbecile, driveling, blatant, babbling, vacant, sottish, bewildered &c H0669
+  fatuous, imbecile, driveling, blatant, babbling, vacant, sottish, bewildered
   dumb, stupid, clueless, dim, thick, dense, slow, dopey, gormless
 
 Adv:

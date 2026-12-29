@@ -11,7 +11,7 @@ N:
   water-drinker, hydropot†, prohibitionist, teetotaler, teetotalist, abstainer, Good Templar, band of hope, Encratite†, fruitarian
   drunkenness, intemperance, drinking, inebriety, inebriation, ebriety, ebriosity†, insobriety, intoxication, temulency†, bibacity†, wine bibbing, compotation†, potation, deep potations, bacchanals, bacchanalia, libations, bender
   oinomania†, dipsomania, delirium tremens, alcohol, alcoholism
-  drink, alcoholic drinks, grog, port wine, punch, punch bowl, cup, rosy wine, flowing bowl, drop, drop too much, dram, beer &c H0369, aguardiente, apple brandy, applejack, brandy, brandy smash, champagne, cocktail, gin, ginsling†, highball, peg, rum, rye, schnapps, sherry, sling, uisquebaugh [Ire.], usquebaugh†, whisky, xeres†, negus
+  drink, alcoholic drinks, grog, port wine, punch, punch bowl, cup, rosy wine, flowing bowl, drop, drop too much, dram, beer, aguardiente, apple brandy, applejack, brandy, brandy smash, champagne, cocktail, gin, ginsling†, highball, peg, rum, rye, schnapps, sherry, sling, uisquebaugh [Ire.], usquebaugh†, whisky, xeres†, negus
   drunkard, sot, toper, tippler, bibber, wine-bibber, hard drinker, gin drinker, dram drinker, sponge, tun, love pot, toss pot, thirsty soul, reveler, carouser, Bacchanal, Bacchanalian, Bacchal†, Bacchante, devotee to Bacchus†, guzzler, tavern haunter
   immediate feeling life, the undivided soul, the sentient totality, the monadic individual, the passivity of feeling
   crapulence, crapulousness, tipsiness, the influence, the DTs, the shakes, hangover, the morning after, a sore head
@@ -32,7 +32,7 @@ V:
   feel vaguely, sense, intuit, divine, have a presentiment
   take the pledge
   get drunk, be drunk, see double, take a drop too much, take a glass too much, tipple, tope†, guzzle, bum, besot, have a jag on, have a buzz on, bib, swig, carouse, sacrifice at the shrine of Bacchus†, take to drinking, drink hard, drink deep, drink like a fish, drain the cup, splice the main brace, take a hair of the dog that bit you
-  liquor, liquor up, wet one's whistle, take a whet, crack a bottle, pass the bottle, toss off &c H0369, go to the alehouse, go to the public house
+  liquor, liquor up, wet one's whistle, take a whet, crack a bottle, pass the bottle, toss off, go to the alehouse, go to the public house
   make one drunk, inebriate, fuddle, befuddle, fuzzle†, get into one's head
   feel, be immersed, remain undivided
   get hammered, get blotto, tie one on, hit the bottle, drown one's sorrows, knock back, sink a few, black out, take the hair of the dog
@@ -40,7 +40,7 @@ V:
   intoxicate, stupefy, narcotize, stun, daze, knock out, spike, go to one's head
 
 Adj:
-  undifferentiated, preconscious, subconscious, unconscious, oceanic, inchoate, symbiotic, vague, dim &c H0253, obscure
+  undifferentiated, preconscious, subconscious, unconscious, oceanic, inchoate, symbiotic, vague, dim, obscure
   dark, nebulous
   confused, indistinct, shadowy, indefinite, undefined
   sober, sober as a judge

@@ -5,11 +5,11 @@ Gloss: The kinds of labour and their division.
 HGloss: The mediation that prepares and acquires means for the particularized needs: labour, which becomes divided and mechanical.
 
 N:
-  division of labour; labour, work &c H0721, toil, specialization, abstraction of labour, trade &c H0700, occupation, industry
-  office, place, post, chargeship†, incumbency, living, situation, berth, employ, service &c H0529, engagement, undertaking, vocation, calling, profession, cloth, faculty, art, industrial arts, mystery, advowson
+  division of labour; labour, work, toil, specialization, abstraction of labour, trade &c H0700, occupation, industry
+  office, place, post, chargeship†, incumbency, living, situation, berth, employ, service &c H0530, engagement, undertaking, vocation, calling, profession, cloth, faculty, art, industrial arts, mystery, advowson
   labor, travail, manual labor, sweat of one's brow, swink†, drudgery, slavery, fagging, hammering, industriousness, operoseness†, operosity†
-  business, employment, pursuit &c H0678, what one is doing, what one is about, affair, concern, matter, case
-  exercise, avocation, press of business &c H0406
+  business, employment, pursuit, what one is doing, what one is about, affair, concern, matter, case
+  exercise, avocation, press of business
   matter in hand, irons in the fire, thing to do, agendum, task, job, chore, errand, commission, mission, charge, care, duty &c H0732
   production
   construction, fabrication
@@ -27,7 +27,7 @@ N:
 
 V:
   work, labour, toil, specialize, manufacture, produce
-  moil, sweat, fag, drudge, slave, drag a lengthened chain, wade through, strive, stretch a long arm, pull, tug, ply, ply the oar, tug at the oar, do the work, take the laboring oar, bestir oneself &c H0406, take trouble, trouble oneself
+  moil, sweat, fag, drudge, slave, drag a lengthened chain, wade through, strive, stretch a long arm, pull, tug, ply, ply the oar, tug at the oar, do the work, take the laboring oar, bestir oneself, take trouble, trouble oneself
   make, construct, fabricate
   divide
   graft, slog, grind, hustle, work one's butt off, work one's arse off [Vulg.], bust one's ass [Vulg.], put in the hours, clock in, clock out, punch the clock, moonlight

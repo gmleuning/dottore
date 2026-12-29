@@ -7,7 +7,7 @@ HGloss: The immediate ethical relation, a free consent of persons to make themse
 N:
   marriage; matrimony, wedlock, conjugality, nuptials, union
   intermarriage, miscegenation, the bonds of marriage, nuptial tie
-  match, betrothment &c H0692, wedding, Hymen, bridal†, espousals, spousals, leading to the altar, nuptial benediction, epithalamium, sealing
+  match, betrothment &c H0745, wedding, Hymen, bridal†, espousals, spousals, leading to the altar, nuptial benediction, epithalamium, sealing
   marriage broker, matrimonial agency, matrimonial agent, matrimonial bureau, matchmaker
   lady, matron, matronage, matronhood†, man and wife, wedded pair, Darby and Joan, spiritual wife, frow, begum
   married man, married woman, married couple, neogamist†, Benedict, partner, spouse, mate, yokemate†, husband, man, consort, baron, old man, good man, wife of one's bosom, helpmate, rib, better half, gray mare, old woman, old lady, good wife, goodwife†
@@ -20,7 +20,7 @@ N:
 V:
   marry, wed, espouse, unite, wive, take to wife, take to husband, tie the knot
   take to oneself a wife, be married, be spliced, go off, pair off, get hitched, lead to the hymeneal altar, take 'for better for worse', give one's hand to, bestow one's hand upon
-  join, handfast†, couple &c H0271, tie the nuptial knot, give away, give away in marriage, seal, ally, affiance, betroth &c H0692, publish the banns, bid the banns, be asked in church
+  join, handfast†, couple, tie the nuptial knot, give away, give away in marriage, seal, ally, affiance, betroth &c H0745, publish the banns, bid the banns, be asked in church
   cement a union
   get spliced, walk down the aisle, take the plunge, pop the question, elope
 

@@ -6,7 +6,7 @@ HGloss: Dogmatism and skepticism, the schools that sought a criterion of truth.
 
 N:
   dogmatism and skepticism; Hellenistic philosophy, Skepticism, the criterion of truth
-  doubt &c H0669, scepticism, misgiving, distrust, mistrust, misdoubt†, suspicion, scruple, qualm
+  doubt &c H1281, scepticism, misgiving, distrust, mistrust, misdoubt†, suspicion, scruple, qualm
   pyrrhonism, agnosticism
   incredulity
   uncertainty
@@ -17,7 +17,7 @@ N:
 
 V:
   doubt
-  be doubtful &c H0669, doubt the truth of, be skeptical as to
+  be doubtful &c H1281, doubt the truth of, be skeptical as to
   deny, suspend judgment, withhold assent, call in question, seek a criterion, withdraw into oneself
 
 Adj:

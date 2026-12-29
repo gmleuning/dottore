@@ -9,7 +9,7 @@ N:
   ceremony, ordinance, observance, function, duty, form, formulary, solemnity, psalmody
   Eucharist, Lord's supper, the sacrament, the holy sacrament, high celebration, asperges, introit, consecration, consubstantiation, transubstantiation, real presence, elements, mass, high mass, low mass, dry mass
   adoration, aspiration, homage, service, humiliation, kneeling, genuflection, prostration
-  invocation, supplication, rogation, intercession, orison, holy breathing, petition &c H0691, collect, litany, Lord's prayer, beadroll, latria, dulia, hyperdulia†, vigils, revival, cult, camp meeting
+  invocation, supplication, rogation, intercession, orison, holy breathing, petition, collect, litany, Lord's prayer, beadroll, latria, dulia, hyperdulia†, vigils, revival, cult, camp meeting
   solemnization, jubilee, commemoration, paean, jubilation, holiday
   oblation, incense, libation, burnt offering, heave offering, votive offering, offertory
   place of worship, house of God, house of prayer
@@ -18,15 +18,15 @@ N:
 
 V:
   worship, pray, celebrate, sacrifice, commune, adore
-  lift up the heart, aspire, revere &c H0537, do service, pay homage, humble oneself, kneel, bow the knee, bend the knee, fall down, fall on one's knees, prostrate oneself, bow down and worship
-  invoke, supplicate, put up, offer up prayers, offer petitions, beseech &c H0691, say one's prayers, tell one's beads
+  lift up the heart, aspire, revere &c H1197, do service, pay homage, humble oneself, kneel, bow the knee, bend the knee, fall down, fall on one's knees, prostrate oneself, bow down and worship
+  invoke, supplicate, put up, offer up prayers, offer petitions, beseech, say one's prayers, tell one's beads
   attend services, attend mass, go to mass, hear mass, take the sacrament, receive the sacrament, receive communion, attend the sacrament, partake of the sacrament, partake of communion, communicate, receive extreme unction, confess, go to confession, receive penance, anele†
   serve God, perform rites, celebrate the rites, observe, solemnize, officiate, minister, offer, offer up, make offering, give thanks, bless, glorify, magnify, chant, sing praises, make pilgrimage, repent, surrender oneself, renounce oneself, unite with God, partake, enjoy, feast, hallow, sanctify
   nominate
 
 Adj:
   cultic, liturgical, ritual, sacramental, devotional
-  worshipping, devout, reverent, pure, solemn, fervid &c H0674
+  worshipping, devout, reverent, pure, solemn, fervid
   ritualistic, ceremonial, baptismal, eucharistical, paschal
   cultual, worshipful, liturgic, ritualist, sacrificial, eucharistic, festal, prayerful, adoring, reverential, pious, practical, participatory, unitive, hallowed, consecrated, sacred, votive, penitential, doxological
 

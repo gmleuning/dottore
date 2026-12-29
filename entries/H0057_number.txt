@@ -11,8 +11,8 @@ N:
   symbol, counter, round number, formula, function, series
   difference, complement, subtrahend, product, multiplicand, multiplier, multiplicator†, coefficient, multiple, dividend, divisor, factor, quotient, submultiple [Math.], fraction, rational number, surd, irrational number, transcendental number, mixed number, complex number, complex conjugate, numerator, denominator, circulating decimal, repetend, common measure, aliquot part, prime number, relative prime, prime factor, prime pair, totient†
   all, the whole, sum total
-  addition, annexation, adjection†, junction &c H0271, superposition, superaddition, superjunction†, superfetation, accession, reinforcement, increase &c H0062, increment, supplement, accompaniment &c H0132, interposition &c H0230, insertion &c H0240, additament†, appelidage†, annexe, obduction, reenforcement†
-  subtraction, subduction, deduction, retrenchment, removal, withdrawal, ablation, sublation, abstraction &c H0687, garbling, mutilation, detruncation†, amputation, abscission, excision, recision, curtailment &c H0232, minuend, decrease &c H0062, abrasion
+  addition, annexation, adjection†, junction &c H0271, superposition, superaddition, superjunction†, superfetation, accession, reinforcement, increase &c H0062, increment, supplement, accompaniment, interposition, insertion, additament†, appelidage†, annexe, obduction, reenforcement†
+  subtraction, subduction, deduction, retrenchment, removal, withdrawal, ablation, sublation, abstraction, garbling, mutilation, detruncation†, amputation, abscission, excision, recision, curtailment, minuend, decrease &c H0062, abrasion
   duplication, doubling, gemination, ingemination†, reduplication, iteration, renewal
   triplication, triplicity, trebleness†, trine
   trisection, tripartition†, trichotomy, third, third part
@@ -31,13 +31,13 @@ V:
   number, count, enumerate, numerate, reckon, tally, tell, compute, calculate, cipher, figure, total, sum, add up, tot up; amount to, come to, run to
   call over, run over, take an account of, muster, poll, recite, recapitulate, sum up, cast up, tell off, suppute†, add, subtract, multiply, divide, extract roots
   list, itemize, sort, collate, tabulate, catalog
-  annex, affix, superadd†, subjoin, superpose, clap on, saddle on, tack to, append, tag, ingraft†, saddle with, sprinkle, introduce &c H0230, insert &c H0240, inosculate†
+  annex, affix, superadd†, subjoin, superpose, clap on, saddle on, tack to, append, tag, ingraft†, saddle with, sprinkle, introduce, insert, inosculate†
   become added, accrue, advene†, supervene
   reinforce, reenforce, restrengthen†, swell the ranks of, augment, refect†
   subduct, deduct, deduce, bate, retrench, remove, withdraw, take from, take away, detract, disseize†
   garble, mutilate, amputate, detruncate†, cut off, cut away, cut out, abscind†, excise, pare, thin, prune, abrade, scrape, file, geld, castrate, eliminate
-  diminish &c H0062, curtail &c H0232, deprive of &c H0687, weaken
-  double, redouble, duplicate, reduplicate, geminate, repeat, renew &c H0395
+  diminish &c H0062, curtail, deprive of, weaken
+  double, redouble, duplicate, reduplicate, geminate, repeat, renew
   treble, triple, triplicate, cube
   trisect, divide into three parts
   multiply by four, quadruplicate, biquadrate†
@@ -69,7 +69,7 @@ Adj:
 Adv:
   numerically, by numbers, by the numbers, in figures, one by one, by tale†
   in addition, more, plus, extra, and, also, likewise, too, furthermore, further, item, and also, and eke, else, besides, to boot, et cetera, and so on, and so forth, into the bargain, over and above, moreover
-  with, withal†, including, inclusive, as well as, not to mention, let alone, together with, along with, coupled with, in conjunction with, conjointly, jointly &c H0271
+  with, withal†, including, inclusive, as well as, not to mention, let alone, together with, along with, coupled with, in conjunction with, conjointly, jointly
   in deduction, less, short of, minus, without, except, except for, excepting, with the exception of, barring, save, exclusive of, save and except, with a reservation, not counting, if one doesn't count
   twice, once more, over again, as much again, twofold
   secondly, in the second place, again

@@ -6,16 +6,16 @@ HGloss: Unterwerfung, the subjection of the self that, fearing death, gives up i
 
 N:
   subjection
-  subjugation, submission &c H0794, surrender, capitulation, yielding, defeat, conquest, yoke &c H0719
+  subjugation, submission, surrender, capitulation, yielding, defeat, conquest, yoke &c H0529
   nonresistance, cession, resignation, backdown
   dependence, subordination, thrall, thralldom, bondage, serfdom, vassalage
-  service, servitude, oppression &c H0794
+  service, servitude, oppression &c H0714
   subdual
 
 V:
   subjugate &c H0529, subdue, subject, submit, yield, surrender, capitulate, knuckle under, bow, give in
   cede, give way
-  master &c H0209, tread down, reduce to subjection, reduce to slavery
+  master &c H0528, tread down, reduce to subjection, reduce to slavery
 
 Adj:
   subjugated, subject, submissive, servile, defeated, vanquished, disquiparant†, subjected

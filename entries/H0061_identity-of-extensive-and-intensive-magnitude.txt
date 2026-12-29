@@ -6,7 +6,7 @@ HGloss: Each kind of magnitude passes into the other: degree is expressed in an 
 
 N:
   identity of extensive and intensive magnitude; equivalence, interchangeability, convertibility, correspondence, translation, transduction; scale, gauge, meter, dial, index, reading, register, thermometer, barometer; measurement of intensity by extent; calibration, graduation; expression, representation, index number, ombrometer†, pantometer†, pluviometer†, pneumatometer†, pneumometer†, spirometer, udometer†, vacuometer†, variometer, viameter†
-  graduated scale, nonius, vernier &c H0230
+  graduated scale, nonius, vernier &c H0071
   measure, standard, rule
   the unity of size and degree, the interchangeability of extensive and intensive, the identity of quantum
   commensurability

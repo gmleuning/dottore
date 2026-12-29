@@ -8,12 +8,12 @@ N:
   relation of whole and parts; whole, totality, entirety, ensemble, integrity, unity &c H0040, holism, system, organism; parts, components, constituents, pieces, portions, fractions, fragments, segments, sections, members, elements, units, modules; mereology; composition and decomposition; holon
   totalness†, collectiveness†, completeness, indivisibility, indiscerptibility†, integration, embodiment, integer
   part, portion, item, particular, division, subdivision, section, fraction
-  perfection &c H0209, solidity, solidarity, ideal, limit
+  perfection, solidity, solidarity, ideal, limit
   part-whole relation, composition, the sum of parts
   integrality
 
 V:
-  compose, comprise, constitute, make up, consist of, combine, integrate; divide, partition &c H0689, fragment, segment, break up, break down
+  compose, comprise, constitute, make up, consist of, combine, integrate; divide, partition &c H0220, fragment, segment, break up, break down
   fill up, build up, enter into the composition of
   break &c H0305
   form, make
@@ -22,7 +22,7 @@ V:
 Adj:
   whole, entire, total, complete, integral, holistic, unified; partial, fractional, fragmentary, segmental, modular, componential, constituent, mereological
   one, individual
-  perfect &c H0209, full, good, absolute, thorough, plenary, solid, undivided, with all its parts, all-sided
+  perfect, full, good, absolute, thorough, plenary, solid, undivided, with all its parts, all-sided
   sectional, aliquot, divided, in compartments, multifid†, disconnected
 
 Adv:

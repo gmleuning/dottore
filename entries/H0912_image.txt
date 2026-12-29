@@ -5,7 +5,7 @@ Gloss: A fuller picture drawn from another sphere and set out for itself to show
 HGloss: Das Bild: a developed metaphor, in which a whole situation from another sphere is portrayed to express a meaning that is not itself named.
 
 N:
-  image &c H0838
+  image
   imagery
   parallel, type
   picture, emblem, poetic image, word-picture, extended metaphor

@@ -5,7 +5,7 @@ Gloss: What is real and effective; the unity of a thing's underlying nature with
 HGloss: The unity, become immediate, of essence and existence, of inner and outer; what is actual is rational.
 
 N:
-  actuality; reality &c H0004, the real, the actual, what is, what is the case, fact, facts, effectiveness, efficacy, effectivity, operativeness, working; realization, actualization, accomplished fact; the rational actual
+  actuality; reality &c H0017, the real, the actual, what is, what is the case, fact, facts, effectiveness, efficacy, effectivity, operativeness, working; realization, actualization, accomplished fact; the rational actual
   positiveness, actual existence
   truth
   actualness
@@ -17,7 +17,7 @@ V:
   achieve
 
 Adj:
-  actual &c H0004, real, effective, efficacious, operative, operational, working, in force, in effect, factual, concrete, existent, realized, accomplished, present
+  actual, real, effective, efficacious, operative, operational, working, in force, in effect, factual, concrete, existent, realized, accomplished, present
   veritable
   positive
   efficient
@@ -25,7 +25,7 @@ Adj:
   functioning
 
 Adv:
-  actually &c H0004, really, in fact, in reality, in actuality, in effect &c H0093, indeed, in truth, in practice
+  actually, really, in fact, in reality, in actuality, in effect, indeed, in truth, in practice
   in point of fact, de facto, ipso facto
 
 F:

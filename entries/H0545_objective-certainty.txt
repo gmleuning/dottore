@@ -6,12 +6,12 @@ HGloss: Certainty that has found itself confirmed in the object.
 
 N:
   objective certainty; confirmed certainty, verified belief, corroboration, confirmation, validation, proof, evidence, warrant, objectivity
-  ratification &c H0669, authentication, compurgation†, doquet†
+  ratification, authentication, compurgation†, doquet†
   objective certitude, verification
   documentation
 
 V:
-  confirm, verify &c H0780, corroborate &c H0780, validate, bear out, prove
+  confirm, verify, corroborate, validate, bear out, prove
   demonstrate, establish, substantiate
   affirm, ratify
   uphold

@@ -13,7 +13,7 @@ N:
 V:
   satirize, lampoon, mock, ridicule, deride, pillory, skewer
   caricature
-  scoff at, twit, taunt &c H0537, sneer at &c H0232
+  scoff at, twit, taunt, sneer at
   scoff, sneer, gibe, jeer
   parody, travesty
   lash, scourge, castigate
@@ -21,7 +21,7 @@ V:
 Adj:
   satirical, satiric, mocking, sardonic, caustic, biting, Juvenalian, Horatian
   sarcastic, cynical, cutting, withering, censorious
-  derisory, derisive, ironic, ironical, Hudibrastic†, scurrilous &c H0537
+  derisory, derisive, ironic, ironical, Hudibrastic†, scurrilous
   trenchant, acrimonious
   mordant, scathing
 

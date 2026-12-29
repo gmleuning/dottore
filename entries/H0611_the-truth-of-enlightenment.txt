@@ -5,8 +5,8 @@ Gloss: What critical reason comes to hold as true: the useful, and a supreme bei
 HGloss: The truth of the Enlightenment, the useful and an empty supreme being.
 
 N:
-  the truth of enlightenment; utility, usefulness &c H0208, the useful, utilitarianism &c H0730, instrumental reason, deism, the supreme being, pure matter, materialism, the empty beyond
-  efficacy, efficiency, adequacy, service, stead, help &c H0792, applicability, subservience &c H0208, function &c H0763, value, worth &c H0730, money's worth, productiveness &c H0306, utilization &c H0688, step in the right direction, ableness†, enablement
+  the truth of enlightenment; utility, usefulness &c H0208, the useful, utilitarianism, instrumental reason, deism, the supreme being, pure matter, materialism, the empty beyond
+  efficacy, efficiency, adequacy, service, stead, help, applicability, subservience &c H0208, function, value, worth &c H0730, money's worth, productiveness, utilization &c H0688, step in the right direction, ableness†, enablement
   atheism, hylotheism†, positivism, nihilism
   atheist, skeptic, unbeliever, deist, infidel, freethinker, rationalist, giaour, somatist†, theophobist†
   natural philosophy, physical science
@@ -16,13 +16,13 @@ N:
 
 V:
   use, utilize, exploit, make useful, serve
-  be useful, avail, subserve &c H0208, conduce &c H0405, answer, serve one's turn, answer a purpose, serve a purpose
+  be useful, avail, subserve &c H0208, conduce, answer, serve one's turn, answer a purpose, serve a purpose
   turn to account, turn to use
   reduce to utility, profit
 
 Adj:
   useful &c H0208, utilitarian, instrumental, practical, deistic, materialist
-  of use, serviceable, proficuous†, good for, subservient &c H0208, conducive &c H0405, subsidiary &c H0792
+  of use, serviceable, proficuous†, good for, subservient &c H0208, conducive, subsidiary
   philanthropic, humanitarian
 
 Adv:
@@ -31,7 +31,7 @@ Adv:
 
 F:
   German: Nützlichkeit, Enttäuschung
-  Latin: cui bono &c H0726
+  Latin: cui bono
   French: être suprême, désillusion
   Arabic: maṣlaḥa [public interest, utility]
   Spanish: desengaño [disenchantment]

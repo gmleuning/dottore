@@ -5,11 +5,11 @@ Gloss: The central point or body around which a system is arranged.
 HGloss: The objective universality of the object, the centre, as the sun is to the planets.
 
 N:
-  the centre; centre, center &c H0230, middle, core, hub, nucleus, heart, focus, focal point, axis, pivot, fulcrum, navel, centre of gravity, capital, metropolis, seat, throne, rowlock†, thole pin
-  kernel, nucleolus, pole axis, bull's eye, nave, umbilicus, backbone, marrow, pith, concentration &c H0240, centralization, symmetry
-  midst, mediety†, mean &c H0056, medium, middle term, mid-course &c H0071, halfway house, omphalos
+  the centre; centre, center, middle, core, hub, nucleus, heart, focus, focal point, axis, pivot, fulcrum, navel, centre of gravity, capital, metropolis, seat, throne, rowlock†, thole pin
+  kernel, nucleolus, pole axis, bull's eye, nave, umbilicus, backbone, marrow, pith, concentration, centralization, symmetry
+  midst, mediety†, mean, medium, middle term, mid-course &c H0071, halfway house, omphalos
   centrality, centricalness†
-  point of convergence &c H0240, rallying point, headquarters
+  point of convergence, rallying point, headquarters
   axis of rotation, axle, columella
   hinge, crux, key, commissure
   central body, midpoint
@@ -20,9 +20,9 @@ V:
   render central, bring to a focus
 
 Adj:
-  central &c H0230, centric, centred, focal, nuclear, pivotal, axial, middle &c H0230, median, core, hub, metropolitan
+  central, centric, centred, focal, nuclear, pivotal, axial, middle, median, core, hub, metropolitan
   centrical†, azygous, umbilical, concentric, rachidian†, spinal, vertebral
-  medial, mesial [Med.], mean, mid, average, middlemost, midmost, mediate, intermediate &c H0230, equidistant, equatorial, homocentric
+  medial, mesial [Med.], mean, mid, average, middlemost, midmost, mediate, intermediate, equidistant, equatorial, homocentric
 
 Adv:
   centrally, in the centre, at the heart, in the middle

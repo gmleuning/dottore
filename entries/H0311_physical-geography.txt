@@ -8,18 +8,18 @@ N:
   physical geography; geography, topography, physiography, geomorphology, relief, landforms, continents, oceans, mountains, ranges, plains, plateaus, valleys, rivers, watersheds, coasts, islands, peninsulas, archipelagos, deserts, steppes, tundra, chorography
   gazetteer
   land covered with water, gulf, gulph†, bay, inlet, bight, estuary, arm of the sea, bayou, fiord, armlet, frith, firth, ostiary†, mouth, lagune, lagoon, indraught, cove, creek, natural harbor, roads, strait, narrows, Euripus, sound, belt, gut, kyles, continental slope, continental shelf, abra, barranca, barranco
-  lake, loch, lough, mere, tarn, plash, broad, pond, pool, lin, puddle, slab, well, artesian well, standing water, dead water, sheet of water, fish pond, mill pond, ditch, dike, dyke, dam, reservoir &c H0766, alberca†, barachois†, hog wallow, linn, ghyll, aljibar†
-  plain, table-land, face of the country, open country, champaign country†, basin, downs, waste, weary waste, desert, wild, steppe, pampas, savanna, prairie, heath, common, wold†, veldt, moor, moorland, bush, plateau &c H0233, campagna, alkali flat, llano, mesa, mesilla, playa, shaking prairie, trembling prairie
+  lake, loch, lough, mere, tarn, plash, broad, pond, pool, lin, puddle, slab, well, artesian well, standing water, dead water, sheet of water, fish pond, mill pond, ditch, dike, dyke, dam, reservoir, alberca†, barachois†, hog wallow, linn, ghyll, aljibar†
+  plain, table-land, face of the country, open country, champaign country†, basin, downs, waste, weary waste, desert, wild, steppe, pampas, savanna, prairie, heath, common, wold†, veldt, moor, moorland, bush, plateau, campagna, alkali flat, llano, mesa, mesilla, playa, shaking prairie, trembling prairie
   meadow, mead, haugh, pasturage, park, field, lawn, green, plat, plot, grassplat†, greensward, sward, turf, sod, heather, lea, ley, lay, grounds, maidan, agostadero†
-  stream &c H0264
-  conduit, channel, duct, watercourse, race, head race, tail race, abito†, aboideau†, bito, acequia, acequiador†, acequiamadre†, arroyo, adit, aqueduct, canal, trough, gutter, flume, ingate, runner, lock-weir, tedge†, vena, main, gully, moat, drain, sewer, culvert, cloaca, sough, kennel, siphon, piscina, pipe &c H0279, funnel, tunnel &c H0208, water pipe, waste pipe, gully hole, spout, scupper, adjutage†, ajutage†, hose, gargoyle, gurgoyle†, penstock, weir, flood gate, water gate, sluice, lock, valve, rose, waterworks, ostium, outgate†, trocha†, burrock†
+  stream &c H0262
+  conduit, channel, duct, watercourse, race, head race, tail race, abito†, aboideau†, bito, acequia, acequiador†, acequiamadre†, arroyo, adit, aqueduct, canal, trough, gutter, flume, ingate, runner, lock-weir, tedge†, vena, main, gully, moat, drain, sewer, culvert, cloaca, sough, kennel, siphon, piscina, pipe, funnel, tunnel, water pipe, waste pipe, gully hole, spout, scupper, adjutage†, ajutage†, hose, gargoyle, gurgoyle†, penstock, weir, flood gate, water gate, sluice, lock, valve, rose, waterworks, ostium, outgate†, trocha†, burrock†
   pipeline
   the face of the earth
   orography
 
 V:
   map, chart, survey, explore
-  flow &c H0264, blow &c H0264
+  flow &c H0262, blow &c H0264
   describe
 
 Adj:
@@ -27,7 +27,7 @@ Adj:
   midland, littoral, riparian, territorial
   lacustrine
   champaign, alluvial, campestral†, campestrial†, campestrian†, campestrine†
-  vascular &c H0279
+  vascular
 
 Adv:
   geographically, from sea to sea

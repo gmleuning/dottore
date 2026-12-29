@@ -9,13 +9,13 @@ N:
   premium, usance†, floating debt, floating capital
   obligation, liability, indebtment†, debit
   trust, tick, score, tally, account
-  lending, accommodation, feneration†, mortgage, second mortgage, home loan &c H0706, investment, note, bond, commercial paper
+  lending, accommodation, feneration†, mortgage, second mortgage, home loan &c H0708, investment, note, bond, commercial paper
   securities, stocks, common stock, preferred stock, bonds, puts, calls, options, option contract, warrants, bearer bond, tax-exempt bond, callable bond, convertable bond†
   share, stock certificate, coupon, bond coupon
   liquid assets
   Monetary Relations
   nonpayment, default, defalcation, repudiation, application of the sponge†, whitewashing
-  insolvency, bankruptcy, failure, insufficiency &c H0761, run upon a bank, overdrawn account
+  insolvency, bankruptcy, failure, insufficiency, run upon a bank, overdrawn account
   waste paper bonds, dishonored bills, protested bills, bogus check, bogus cheque, rubber check
   bankrupt, debtor, lame duck, man of straw, welsher, stag, defaulter, levanter†, debitor†
   money-lending, loan at interest
@@ -25,21 +25,21 @@ N:
 
 V:
   lend, loan, advance, borrow &c H0693, owe, repay, finance, extend credit
-  be in debt, incur a debt, contract a debt, run up a bill, run up a score, run up an account, go on tick, run into debt, get into debt, outrun the constable, run up bills &c H0759
+  be in debt, incur a debt, contract a debt, run up a bill, run up a score, run up an account, go on tick, run into debt, get into debt, outrun the constable, run up bills
   accommodate with, lend on security, pawn &c H0706
   disgorge, make repayment, refund, reimburse, retribute†, make compensation &c H0699
   keep an account with, run up an account with, intrust†, accredit
   not pay, fail, break, stop payment, become insolvent, become bankrupt, be gazetted
   protest, dishonor, repudiate, nullify, refuse payment
-  pay under protest, button up one's pockets, draw the purse strings, apply the sponge, pay over the left shoulder, get whitewashed, swindle &c H0715, fly kites
+  pay under protest, button up one's pockets, draw the purse strings, apply the sponge, pay over the left shoulder, get whitewashed, swindle &c H0712, fly kites
 
 Adj:
   lent, borrowed, owing, indebted, interest-bearing, usurious
   liable, chargeable, answerable for
   unpaid, unrequited, unrewarded, due, in arrear†, outstanding, past due
-  not paying, non-paying, non-performing, in debt, behindhand, behind in payments, in arrears, beggared &c H0782, unable to make both ends meet, minus, worse than nothing, worthless
+  not paying, non-paying, non-performing, in debt, behindhand, behind in payments, in arrears, beggared, unable to make both ends meet, minus, worse than nothing, worthless
   insolvent, in the gazette, gazetted
-  gratis &c H0701, unremunerated
+  gratis, unremunerated
 
 Adv:
   on loan, on credit, at interest

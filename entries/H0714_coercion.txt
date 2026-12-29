@@ -7,11 +7,11 @@ HGloss: Force applied to the existence of a will, which as the first coercion is
 N:
   coercion; compulsion, constraint, duress, force, violence, intimidation, pressure, threat, menace, extortion, blackmail, smart money, carcelage†, solatium†
   coaction, enforcement, conscription
-  defiance &c H0522, abuse, minacity†, denunciation, fulmination, commination† &c H0664, gathering clouds &c H0664
+  defiance &c H0522, abuse, minacity†, denunciation, fulmination, commination†, gathering clouds
   restraint, hindrance &c H0028, cohibition†, repression, suppression, discipline, control
 
 V:
-  coerce, compel, force, constrain, pressure, intimidate, threaten, extort, bully &c H0528, strong-arm, dragoon
+  coerce, compel, force, constrain, pressure, intimidate, threaten, extort, bully, strong-arm, dragoon
   make, drive, enforce, necessitate, oblige
   snarl, growl, gnarl, mutter, bark
   restrain, check, put under restraint, lay under restraint, enthral, enthrall, inthral†, inthrall†, bethral†, bethrall†, restrict, debar &c H0028, curb, hold back, hold from, hold in, hold in check, hold within bounds, keep back, keep from, keep in, keep in check, keep within bounds, hold in leash, hold in leading strings, withhold, cohibit†
@@ -23,7 +23,7 @@ V:
 
 Adj:
   coercive, compulsory, forcible, violent, constraining, forced, under duress
-  compelling, coactive, inexorable &c H0794, compulsatory†, obligatory, stringent, peremptory
+  compelling, coactive, inexorable &c H0146, compulsatory†, obligatory, stringent, peremptory
 
 Adv:
   under duress, by force, at gunpoint

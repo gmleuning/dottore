@@ -9,8 +9,8 @@ N:
   incipience, inchoation†, alpha, inauguration, first move, fresh start, new departure
   rudiment, cradle, infancy, nucleus, radix
   precursor, antecedent, precedent, predecessor, forerunner, vancourier†, pioneer, prodrome, prodromos†, prodromus†, outrider, leader, bellwether, herald, harbinger, foreboding, avant-courier, avant-garde, bellmare†, forelooper†, foreloper†, stalking-horse, voorlooper† [Afrik.], voortrekker [Afrik.]
-  prelude, preamble, preface, prologue, foreword, protasis, proemium†, prolusion†, proem, prolepsis [Gramm.], prolegomena, prefix, introduction, heading, frontispiece, groundwork, preparation &c H0208, overture, symphony, premises
-  prefigurement &c H1203, omen &c H1203
+  prelude, preamble, preface, prologue, foreword, protasis, proemium†, prolusion†, proem, prolepsis [Gramm.], prolegomena, prefix, introduction, heading, frontispiece, groundwork, preparation, overture, symphony, premises
+  prefigurement, omen &c H1203
   showtime
   incipit
 
@@ -22,7 +22,7 @@ V:
 Adj:
   initial, incipient, inaugural, introductory, opening, first, primary, primal, primordial, original, seminal, germinal, embryonic, inchoate, nascent, elementary, rudimentary, aperient†
   initiatory, inceptive, inchoative, primeval, radical, preliminary, primogenial†
-  precursory, prelusive, prelusory, preludious†, proemial†, prefatory, prodromous†, precedent &c H0234
+  precursory, prelusive, prelusory, preludious†, proemial†, prefatory, prodromous†, precedent
   exploratory
 
 Adv:

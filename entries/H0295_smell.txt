@@ -8,7 +8,7 @@ N:
   smell; scent, odour, aroma, fragrance, perfume, bouquet, nose, savour, redolence, whiff, waft, trace, tang, essence, attar, incense, musk; stench, stink, reek, fetor, malodour, miasma; specific air, combustion into air
   sweet smell, aromatic perfume
   bad
-  bad odor, foul odor, malodor, empyreuma†, mustiness, rancidity, foulness &c H0761
+  bad odor, foul odor, malodor, empyreuma†, mustiness, rancidity, foulness
   frankincense, pastil†, pastille, myrrh, perfumes of Arabia†, otto, ottar, bergamot, balm, civet, potpourri, pulvil†, nosegay, scentbag†, sachet, smelling bottle, vinaigrette, toilet water, lotion, after-shave lotion, thurification†
   sense of smell, act of smelling, olfaction, olfactories†
   odor, odorament†, effluvium, emanation, exhalation, fume, trail, nidor†
@@ -26,7 +26,7 @@ V:
 Adj:
   odorous, odoriferous, aromatic, fragrant, scented, perfumed, redolent, balmy, musky, pungent, olfactory; malodorous, fetid, rank, foul
   spicy, savory, sweet-smelling, sweet-scented, perfumatory†, thuriferous, fragrant as a rose, muscadine, ambrosial
-  smelling, reeking, foul-smelling, strong-scented, graveolent†, nidorous†, putrid &c H0761
+  smelling, reeking, foul-smelling, strong-scented, graveolent†, nidorous†, putrid
   strong-smelling, high, bad, strong, fulsome, offensive, noisome, rancid, reasty†, tainted, musty, fusty, frouzy†, olid, olidous†, stinking, suffocating, mephitic, empyreumatic†, stercoral†, saprogenous†
   inodorous†, inodorate, scentless, without smell, wanting smell, deodorized, deodorizing
 

@@ -6,7 +6,7 @@ HGloss: The right of intention, that the universal quality of the deed be known 
 
 N:
   the right of intention; right of the subject to be judged by intention, motive &c H0680, purpose, intentionality, the universal quality of the act
-  intent, intention, undertaking &c H0678, predetermination &c H0721, ambition
+  intent, intention, undertaking, predetermination &c H0721, ambition
   decision, determination, resolve, fixed set purpose, settled purpose, ultimatum, resolution &c H0407, wish &c H0678
   contemplation, mind, animus, view, purview, proposal, study, look out
   the universal quality of the deed, the right of the subject to know
@@ -15,8 +15,8 @@ V:
   intend, mean, aim at, have in view
   design, have to, propose to oneself, harbor a design, have in contemplation, have in one's eye, have in petto, have an eye to
   bid for, labor for, be after, aspire after, endeavor after, be at, drive at, point at, level at, aspire at, take aim, set before oneself, study to, allign one's march†, desiderate†
-  project &c H0207, have a mind to &c H0678, desire &c H0678, pursue &c H0678
-  take upon oneself &c H0678, take into one's head, meditate, contemplate of, think of, dream of, talk of, premeditate &c H0721, compass, calculate, destine, destinate†, propose
+  project &c H0207, have a mind to &c H0678, desire &c H0678, pursue
+  take upon oneself, take into one's head, meditate, contemplate of, think of, dream of, talk of, premeditate &c H0721, compass, calculate, destine, destinate†, propose
   impute
 
 Adj:

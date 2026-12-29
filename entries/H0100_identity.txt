@@ -6,8 +6,8 @@ HGloss: Essence's simple self-relation, which is not abstract A = A but an ident
 
 N:
   identity; sameness, selfsameness, self-identity, oneness, equality with self, self-equality, coincidence, congruence, equivalence, indistinguishability, indiscernibility; A = A, law of identity; tautology, redundancy, pleonasm, truism, repetition, identical proposition; abstract identity, formal identity, identity of the understanding; concrete identity; identity of indiscernibles, indiscrimination†, indistinction
-  coalescence, convertibility, equality &c H0056, selfness†, oneself, identification
-  facsimile &c H0103, homoousia: alter ego &c H0103, very, very thing, actual thing, real McCoy, no other, one and only, in the flesh
+  coalescence, convertibility, equality, selfness†, oneself, identification
+  facsimile, homoousia: alter ego, very, very thing, actual thing, real McCoy, no other, one and only, in the flesh
   peer, compeer†, mate, fellow, brother
   equipollence†, equipoise, equilibrium, par, equiponderance†
   iteration, reiteration
@@ -20,7 +20,7 @@ V:
   equal itself
 
 Adj:
-  identical, same, selfsame, one and the same, very same, equal, equivalent &c H0056, indistinguishable, indiscernible, interchangeable, coincident, congruent, consistent, tantamount; tautological, tautologous, redundant, pleonastic, undiscernible†, undistinguishable, largiloquent†
+  identical, same, selfsame, one and the same, very same, equal, equivalent, indistinguishable, indiscernible, interchangeable, coincident, congruent, consistent, tantamount; tautological, tautologous, redundant, pleonastic, undiscernible†, undistinguishable, largiloquent†
   self, ilk, the same
   homoousian†
   coalescent, coalescing, one, much the same, of a muchness†, unaltered
@@ -30,7 +30,7 @@ Adv:
   identically, equally, likewise, alike, in the same way, ditto, ibid, bis
 
 F:
-  Latin: identitas, principium identitatis indiscernibilium, idem, ibidem, ipso facto, ipsissima verba &c H0216
+  Latin: identitas, principium identitatis indiscernibilium, idem, ibidem, ipso facto, ipsissima verba
   Greek: tautotēs, tautologia
   Arabic: huwiyya [identity, ipseity]
   Sanskrit: tādātmya [identity, sameness of nature]

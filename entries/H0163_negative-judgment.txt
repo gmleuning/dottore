@@ -6,20 +6,20 @@ HGloss: The singular is not this abstract universal but a particular: the rose i
 
 N:
   negative judgment; negation, denial, negative statement, contradiction, gainsaying, disavowal, disclaimer, refusal, no, nay, declinature†
-  abnegation, abjuration, contravention, recusation [Law], protest, recusancy &c H0669, flat contradiction, emphatic contradiction, emphatic denial
+  abnegation, abjuration, contravention, recusation [Law], protest, recusancy, flat contradiction, emphatic contradiction, emphatic denial
   negative proposition
 
 V:
-  deny, negate, gainsay, contradict, refute, rebut &c H0672, disavow, disclaim, repudiate &c H0681, reject, say no &c H0664, demur
+  deny, negate, gainsay, contradict, refute, rebut, disavow, disclaim, repudiate, reject, say no, demur
   contravene, controvert, give denial to, shake the head
-  disown, disaffirm, recant &c H0681, revoke &c H0801
+  disown, disaffirm, recant, revoke
   dissent, disagree, refuse assent
   confute†, disprove
-  refuse &c H0691
+  refuse
 
 Adj:
   negative, negatory, denying, contradictory, apophatic, privative
-  denied, recusant &c H0669, at issue upon
+  denied, recusant, at issue upon
 
 Adv:
   negatively, no, nay†, not, not at all, by no means, nowise†

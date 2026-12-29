@@ -8,28 +8,28 @@ N:
   weariness with life; world-weariness; acedia, accidie, melancholy, melancholia, spleen, the blues, despair, despondency, anomie, malaise, nausea, disgust with life, death wish, suicidal ideation
   sadness, dismals†, blues, lachrymals†, mumps, dumps, doldrums, vapors, megrims, horrors, hypochondriasis [Med.], slough of Despond, disconsolateness, hope deferred, blank despondency, voiceless woe
   hopelessness, desperation, depression &c H0406, pessimism, Job's comforter, bird of bad omen, bird of ill omen
-  disgust, loathing, sickness, satiety &c H0682, taedium vitae &c H0406, boredom, ennui
+  disgust, loathing, sickness, satiety &c H0475, taedium vitae, boredom, ennui
   hypochondriac, seek sorrow, self-tormentor, heautontimorumenos†, croaker, pessimist, mopus†
-  misanthropy, egotism &c H0734, moroseness &c H0406, cynicism
+  misanthropy, egotism &c H0463, moroseness &c H0406, cynicism
   misanthrope, misanthropist, egotist, cynic, man hater, Timon, Diogenes
   weariness of life, life-weariness, tedium vitae
   the blahs, a funk, burnout, existential dread, the doldrums, the black dog [Churchill], low mood
 
 V:
   weary of, tire of, despair &c H0674, languish, mope, pine
-  brood over, fret, sulk, pine away, yearn, repine &c H0674, gloam†, glout†
+  brood over, fret, sulk, pine away, yearn, repine, gloam†, glout†
   droop
-  tire &c H0415, bore, bore to death, weary to death, tire to death, bore out of one's skull, bore out of one's life, weary out of one's life, tire out of one's life, bore out of all patience, weary out of all patience, wear out one's patience, tire out of all patience, set to sleep, send to sleep, buttonhole
+  tire, bore, bore to death, weary to death, tire to death, bore out of one's skull, bore out of one's life, weary out of one's life, tire out of one's life, bore out of all patience, weary out of all patience, wear out one's patience, tire out of all patience, set to sleep, send to sleep, buttonhole
   loathe life
 
 Adj:
   world-weary, weary, jaded, sated, blasé, splenetic, melancholy, melancholic, despondent, disenchanted, disillusioned, nihilistic
   woebegone, hypochondriacal, saturnine
-  tired, drowsy &c H0406, uninterested, flagging, used up, worn out, blase, life-weary, weary of life, sick of
+  tired, drowsy &c H0417, uninterested, flagging, used up, worn out, blase, life-weary, weary of life, sick of
   dreary, flat, dull, dull as a beetle, dull as ditchwater, depressing, hebetudinous†
-  melancholy as a gib cat, oppressed with melancholy, a prey to melancholy, downcast, downhearted, down in the mouth, down in one's luck, heavy-hearted, in the dumps, down in the dumps, in the suds, in the sulks, in the doldrums, in doleful dumps, in bad humor, sullen, mumpish†, dumpish, mopish†, moping, moody, glum, sulky &c H0682, out of sorts, out of humor, out of heart, out of spirits, ill at ease, low spirited, in low spirits, a cup too low, discouraged, disheartened, desponding, chapfallen†, chopfallen†, jaw fallen, crest fallen
+  melancholy as a gib cat, oppressed with melancholy, a prey to melancholy, downcast, downhearted, down in the mouth, down in one's luck, heavy-hearted, in the dumps, down in the dumps, in the suds, in the sulks, in the doldrums, in doleful dumps, in bad humor, sullen, mumpish†, dumpish, mopish†, moping, moody, glum, sulky, out of sorts, out of humor, out of heart, out of spirits, ill at ease, low spirited, in low spirits, a cup too low, discouraged, disheartened, desponding, chapfallen†, chopfallen†, jaw fallen, crest fallen
   cheerless, joyless, spiritless, dismal, gloomy, lugubrious, funereal, uncheery†, unlively†
-  misanthropic, antisocial, unpatriotic, egotistical &c H0734, morose &c H0406
+  misanthropic, antisocial, unpatriotic, egotistical &c H0463, morose &c H0406
   depressed, down, low, fed up, sick and tired, over it, burnt out, blue
   bored, disgusted, pessimistic
 

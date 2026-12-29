@@ -5,13 +5,13 @@ Gloss: That from which a thing comes and in which it has its reason; basis, foun
 HGloss: Contradiction resolved: essence posited as the totality, the unity of identity and difference, from which existence comes forth.
 
 N:
-  ground; reason, basis, foundation &c H0232, groundwork, footing, bedrock, base, root, source, wellspring, fount, origin, principle, cornerstone, keystone, mainstay; reason why, justification, warrant, rationale, explanation, account, wherefore, the why and wherefore; premise, ground of proof, evidence &c; sufficient reason; abyss, groundlessness; going to the ground, mopboard†
+  ground; reason, basis, foundation, groundwork, footing, bedrock, base, root, source, wellspring, fount, origin, principle, cornerstone, keystone, mainstay; reason why, justification, warrant, rationale, explanation, account, wherefore, the why and wherefore; premise, ground of proof, evidence; sufficient reason; abyss, groundlessness; going to the ground, mopboard†
   basement, substructure, substratum
-  terra firma, bearing, fulcrum, bait, purchase footing, hold, landing place, landing stage, stage, platform, block, rest, resting place, riprap, sustentation, subvention, floor &c H0232
+  terra firma, bearing, fulcrum, bait, purchase footing, hold, landing place, landing stage, stage, platform, block, rest, resting place, riprap, sustentation, subvention, floor
   cause, element, occasioner†, prime mover, author &c H0149, agent, leaven
   call, by end, by purpose, mainspring, the why and the wherefore, pro and con, secret motive, intention &c H0726
-  why and wherefore, occasion, derivation, final cause &c H0726, undercurrents
-  support &c H0232
+  why and wherefore, occasion, derivation, final cause &c H0206, undercurrents
+  support
 
 V:
   ground, base, found, establish, root, anchor, underpin, undergird, support, bear, sustain; justify, warrant, account for, explain; go to ground, perish

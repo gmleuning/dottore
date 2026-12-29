@@ -6,12 +6,12 @@ HGloss: The soul's making its feelings and activities its own, a mechanism of se
 
 N:
   habit; custom, wont, practice, routine, usage, second nature, way, rut, groove, pattern, convention, ritual, mannerism, tic; habituation, familiarization, inurement, conditioning, training &c H0754, drilling
-  prescription, use, immemorial usage, prevalence, observance, conventionalism, conventionality, mode, fashion, vogue, etiquette &c H0597, order of the day, cry, conformity &c H0075, consuetude, dustoor†
+  prescription, use, immemorial usage, prevalence, observance, conventionalism, conventionality, mode, fashion, vogue, etiquette &c H0480, order of the day, cry, conformity &c H0075, consuetude, dustoor†
   habitude, assuetude†, assuefaction†, run
   rule, standing order, precedent, red-tape, red-tapism†, pipe clay
   seasoning, acclimatization, knack
-  desuetude, disusage†, obsolescence, disuse &c H0688, want of habit, want of practice, inusitation†, newness to, new brooms
-  infraction of usage &c H0075, nonprevalence†, a custom more honored in the breach than the observance [Hamlet]
+  desuetude, disusage†, obsolescence, disuse, want of habit, want of practice, inusitation†, newness to, new brooms
+  infraction of usage, nonprevalence†, a custom more honored in the breach than the observance [Hamlet]
   boring
   addiction, compulsion, lifestyle
 
@@ -24,12 +24,12 @@ V:
   ensconce oneself, settle into, entrench oneself, become embedded
 
 Adj:
-  habitual, customary, wonted, accustomed, usual, routine, regular, ingrained &c H0093, inveterate, chronic, automatic, mechanical, second-nature
+  habitual, customary, wonted, accustomed, usual, routine, regular, ingrained, inveterate, chronic, automatic, mechanical, second-nature
   accustomary†, prescriptive, of daily occurrence, of everyday occurrence, consuetudinary†, general, ordinary, common, frequent, household, garden variety, jog, trot, well-trodden, well-known, familiar, vernacular, trite, commonplace, set, stock, established, stereotyped, prevailing, prevalent, current, received, acknowledged, recognized, accredited, of course, admitted, understood
   hackneyed, fixed, rooted, deep-rooted, ingrafted†, permanent, besetting, naturalized
   conventional, everyday, workaday
-  unaccustomed, unused, unwonted, unseasoned, uninured†, unhabituated†, untrained, new, green &c H0476, unhackneyed, unmellowed†
-  unusual &c H0075, nonobservant†, disused &c H0688
+  unaccustomed, unused, unwonted, unseasoned, uninured†, unhabituated†, untrained, new, green, unhackneyed, unmellowed†
+  unusual, nonobservant†, disused
   Causes of Volition
   ensconced, settled, entrenched, embedded, deep-seated, set in one's ways, acquired
 

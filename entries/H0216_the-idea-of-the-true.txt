@@ -6,9 +6,9 @@ HGloss: The drive of cognition to make the given world its own by finding itself
 
 N:
   the idea of the true; truth-seeking, inquiry &c H0669, theoretical inquiry, research, investigation &c H0669, science, theory, contemplation, speculation; the pursuit of truth, love of truth
-  request &c H0691, search, quest, pursuit &c H0678
-  system of knowledge, body of knowledge, philosophy, pansophy†, acroama†, aetiology, etiology, circle of the sciences, pandect†, doctrine, body of doctrine, cyclopedia, encyclopedia, school &c H0669
-  study &c H0669, discussion &c H0672, exposition &c H0664
+  request, search, quest, pursuit
+  system of knowledge, body of knowledge, philosophy, pansophy†, acroama†, aetiology, etiology, circle of the sciences, pandect†, doctrine, body of doctrine, cyclopedia, encyclopedia, school
+  study &c H0669, discussion &c H0672, exposition
   learning, scholarship, erudition, acquired knowledge
   thought, intellection, reflection, cogitation
   illusion, delusion, snare, false impression, false idea, bubble, self-deceit, self-deception, mists of error
@@ -23,7 +23,7 @@ V:
 
 Adj:
   theoretical, inquiring, investigative, scientific, scholarly, academic, truth-seeking, contemplative
-  exact, accurate, definite, precise, well-defined, just, just so, so, strict, severe, close &c H0103, literal, rigid, rigorous, scrupulous &c H0733, religiously exact, punctual, mathematical, faithful, constant, unerring, curious, particular, nice, delicate, fine, clean-cut, clear-cut
+  exact, accurate, definite, precise, well-defined, just, just so, so, strict, severe, close, literal, rigid, rigorous, scrupulous &c H0733, religiously exact, punctual, mathematical, faithful, constant, unerring, curious, particular, nice, delicate, fine, clean-cut, clear-cut
   speculative, conjectural, hypothetical
   cognitive
 

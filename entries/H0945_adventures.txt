@@ -5,8 +5,8 @@ Gloss: The chance events that befall the knight-errant.
 HGloss: Adventures, the contingency of the external world, which the knight-errant meets.
 
 N:
-  adventures; adventure &c H0678, venture, exploit, escapade, quest &c H0669, romance, knight-errantry, the picaresque, Don Quixote, Ariosto, Orlando Furioso, the contingent
-  pursuit, enterprise &c H0678
+  adventures; adventure, venture, exploit, escapade, quest, romance, knight-errantry, the picaresque, Don Quixote, Ariosto, Orlando Furioso, the contingent
+  pursuit, enterprise
   emprise†, pilgrimage
   essay, trial, attempt
   errantry, derring-do, accident, chance encounter, wandering, aventure†
@@ -16,7 +16,7 @@ N:
 V:
   adventure, venture, quest, wander, rove, roam
   tempt fortune, try one's fortune
-  hazard, run the gauntlet &c H0805
+  hazard, run the gauntlet
   range, traverse, scour the country
   fare forth
 

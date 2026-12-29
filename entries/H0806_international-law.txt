@@ -6,9 +6,9 @@ HGloss: External state law between independent states, binding only through thei
 
 N:
   international law; law of nations, public international law, treaties, comity of nations, diplomacy, recognition, alliances, the balance of power, the ought of treaties, perpetual peace
-  mediation, mediatorship†, mediatization, intervention, interposition, interference, intermeddling, intercession, arbitration, flag of truce, good offices, parley, negotiation &c H0700, diplomatics, compromise &c H0691
-  negotiator &c H0800
-  peace, amity &c H0539, harmony &c H0537, tranquility, calm &c H0240, truce, peace treaty, accord, peace pipe, pipe of peace, indisturbance†, imperturbation†
+  mediation, mediatorship†, mediatization, intervention, interposition, interference, intermeddling, intercession, arbitration, flag of truce, good offices, parley, negotiation, diplomatics, compromise &c H0691
+  negotiator
+  peace, amity &c H0539, harmony, tranquility, calm, truce, peace treaty, accord, peace pipe, pipe of peace, indisturbance†, imperturbation†
   peace offering, olive branch, calumet of peace, preliminaries of peace
   dove of peace, white dove
   the law of peoples, treaty, comity, mutual recognition
@@ -20,8 +20,8 @@ V:
   mediate, mediatize†, intercede, interpose, interfere, intervene, step in, meet halfway, arbitrate
   conclude
   raise a siege, lift a siege, put up the sword, sheathe the sword, bury the hatchet, lay down one's arms, turn swords into plowshares, smoke the calumet of peace, close the temple of Janus, be pacified, come round
-  pacify, tranquilize, compose, allay &c H0133, reconcile, propitiate, placate, conciliate, hold out the olive branch, heal the breach, make peace, restore harmony, bring to terms
-  be at peace, keep the peace &c H0537
+  pacify, tranquilize, compose, allay, reconcile, propitiate, placate, conciliate, hold out the olive branch, heal the breach, make peace, restore harmony, bring to terms
+  be at peace, keep the peace
 
 Adj:
   international, diplomatic, inter-state, treaty-bound

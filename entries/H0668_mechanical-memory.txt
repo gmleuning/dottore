@@ -5,7 +5,7 @@ Gloss: Memory that holds a series of words without regard to their meaning; lear
 HGloss: Memory that holds words in a series without their meaning, the mind making itself into a being, the passage to thought.
 
 N:
-  mechanical memory; rote memory, by-heart learning, rote, recitation, repetition &c H0057, parrotry, automatism, memorization, learning by rote, mechanical recall
+  mechanical memory; rote memory, by-heart learning, rote, recitation, repetition, parrotry, automatism, memorization, learning by rote, mechanical recall
   iteration, reiteration, harping, recurrence, battology, tautology, monotony
   echo, mocking bird, copyist
   imitation, copying
@@ -13,7 +13,7 @@ N:
   mnemonics
 
 V:
-  memorize, recite, repeat &c H0057, parrot, drill, rattle off
+  memorize, recite, repeat, parrot, drill, rattle off
   get at one's fingers' ends, know one's lesson, say one's lesson, repeat by heart, repeat by rote
   iterate, reiterate, reecho, drum, harp upon, battologize†, hammer, redouble
   recapitulate, rehearse, conjugate in all its moods tenses and inflexions†

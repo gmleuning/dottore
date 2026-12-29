@@ -6,7 +6,7 @@ HGloss: The giving of a service gratis, as the keeping of a deposit.
 
 N:
   gift of service; deposit, bailment, safekeeping, custody, trust, gratuitous service, mandate, arrestation†, restringency†
-  guardianship, wardship, tutelage, preservation &c H0395, protection, propugnation†
+  guardianship, wardship, tutelage, preservation, protection, propugnation†
   retention, detention
   care, ward
   depositary
@@ -15,7 +15,7 @@ N:
 V:
   deposit, entrust, consign, safeguard, keep, hold in trust
   assign, charge, intrust†, commit, commit to the hands of
-  lay in &c H0761, preserve &c H0395
+  lay in, preserve
   keep safe, bail
 
 Adj:

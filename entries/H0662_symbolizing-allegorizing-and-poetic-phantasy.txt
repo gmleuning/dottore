@@ -5,16 +5,16 @@ Gloss: Imagination that creates symbols, allegories and poetry.
 HGloss: Phantasy that symbolizes and allegorizes, and poetic phantasy, which is the source of art.
 
 N:
-  symbolizing, allegorizing, and poetic phantasy; symbolism, allegory &c H0910, metaphor, trope, figure, emblem, parable, simile, allusion &c H0664, imagery, poetic invention, myth-making, mythopoeia
+  symbolizing, allegorizing, and poetic phantasy; symbolism, allegory &c H0909, metaphor, trope, figure, emblem, parable, simile, allusion, imagery, poetic invention, myth-making, mythopoeia
   metonymy [Gramm.], synecdoche [Sem.], figurativeness, image, personification
-  type, cipher, device, representation &c H0838, epigraph, motto, posy
+  type, cipher, device, representation &c H0653, epigraph, motto, posy
   similitude
-  implication, suggestion &c H0664, figure of speech &c H0910
+  implication, suggestion, figure of speech &c H0910
   symbolization, semiology, semiotics, semeiology†, semeiotics†
   symbolizing imagination, allegorizing fancy, poetic fancy, symbol-making, figuration
 
 V:
-  symbolize, allegorize, figure, emblematize, typify &c H1203, personify, poeticize, mythologize
+  symbolize, allegorize, figure, emblematize, typify, personify, poeticize, mythologize
   represent, stand for
   employ a metaphor, adumbrate, shadow forth, apply, allude to
   impersonate

@@ -9,11 +9,11 @@ N:
   qualification, preparation, excitation
   instruction, edification, tuition, tutorage, tutelage, direction, guidance, opsimathy†
   inurement &c H0473, novitiate
-  misteaching†, misinformation, misintelligence, misguidance, misdirection, mispersuasion†, misinstruction†, misleading, perversion, false teaching, sophistry &c H0648, college of Laputa, the blind leading the blind
+  misteaching†, misinformation, misintelligence, misguidance, misdirection, mispersuasion†, misinstruction†, misleading, perversion, false teaching, sophistry, college of Laputa, the blind leading the blind
   propaganda, disinformation, agitprop, indoctrination, propagandism†
   teacher, trainer, instructor, institutor, master, director, Corypheus, dry nurse, grinder, crammer, don, governor, bear leader, governess, disciplinarian
-  professor, lecturer, reader, prelector†, prolocutor, preacher, chalk talker, khoja, pastor &c H1230, schoolmaster, usher, pedagogue, abecedarian, schoolmistress, dame, monitor, pupil teacher
-  expositor &c H0664, preceptor, guide, guru, mentor &c H0796, pioneer, missionary, munshi, example &c H0075
+  professor, lecturer, reader, prelector†, prolocutor, preacher, chalk talker, khoja, pastor, schoolmaster, usher, pedagogue, abecedarian, schoolmistress, dame, monitor, pupil teacher
+  expositor, preceptor, guide, guru, mentor, pioneer, missionary, munshi, example
   professorship
   learner, scholar, student, pupil, apprentice, prentice†, journeyman, articled clerk, beginner, tyro, amateur, rank amateur, alphabetarian†, alumnus
   recruit, raw recruit, novice, neophyte, inceptor, catechumen, probationer, seminarian, chela, fellow-commoner, debutant
@@ -30,15 +30,15 @@ N:
   propaedeutics†
 
 V:
-  raise, rear, bring up, educate, discipline, train, nurture &c H0792
+  raise, rear, bring up, educate, discipline, train, nurture
   bring up to, form, ground, prepare, qualify, drill, exercise, practice, habituate, familiarize with, drynurse†, take in hand, break, break in, tame, preinstruct†, initiate
-  teach, instruct, school, tutor, cram, prime, coach, enlighten &c H0664
+  teach, instruct, school, tutor, cram, prime, coach, enlighten
   edify
   bring to maturity
   inure &c H0473, breed
-  misinform, misteach†, misdescribe†, misinstruct†, miscorrect†, misdirect, misguide, pervert, put on a false scent, throw off the scent, throw off the trail, deceive &c H0712, mislead &c H0216, misrepresent, lie &c H0712
+  misinform, misteach†, misdescribe†, misinstruct†, miscorrect†, misdirect, misguide, pervert, put on a false scent, throw off the scent, throw off the trail, deceive &c H0712, mislead &c H0712, misrepresent, lie &c H0712
   propagandize, disinform
-  render unintelligible &c H0664, bewilder &c H0669, mystify &c H0664, unteach
+  render unintelligible, bewilder, mystify, unteach
   propagandist
   learn, practise
   study, revise, graduate, enroll, enrol, lecture, homeschool, flunk, fail, pass

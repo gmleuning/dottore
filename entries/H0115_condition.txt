@@ -7,7 +7,7 @@ HGloss: The immediate existence that is presupposed by ground and that the thing
 N:
   condition; precondition, prerequisite, requisite, requirement, necessary condition, sufficient condition, enabling condition, presupposition, premise, proviso, provision, stipulation, qualification, reservation, term, terms, clause, contingency, circumstance, factor; antecedent
   dependent origination
-  specification, exemption, exception, escape clause, salvo, saving clause, discount &c H0701, restriction
+  specification, exemption, exception, escape clause, salvo, saving clause, discount, restriction
 
 V:
   condition, make conditional, stipulate, require, presuppose, qualify, limit, depend on, hinge on, turn on, rest on, be contingent on &c H0149, be subject to
@@ -16,7 +16,7 @@ V:
 
 Adj:
   conditional, conditioned, provisional, provisory, contingent, dependent, subject to, qualified, limited, restricted, hypothetical, prerequisite, requisite, necessary, sufficient, enabling
-  qualifying, hedged, exceptional &c H0075
+  qualifying, hedged, exceptional
   circumstantial, given, critical, modal, incidental, adventitious &c H0093, limitative†
   contingent on, dependent on, dependent on circumstances, occasional, unexempt from†
   needful, indispensable

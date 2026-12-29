@@ -6,13 +6,13 @@ HGloss: The person's sphere of freedom in an external thing, which becomes mine 
 
 N:
   property; ownership, proprietorship, possession, holding, title, dominion, estate, belongings, goods, chattels, effects, assets, real property, realty, personalty, freehold, patrimony
-  personal property, personal estate, personal effects, movables, stock, stock in trade, things, traps, rattletraps, paraphernalia, equipage &c H0208
+  personal property, personal estate, personal effects, movables, stock, stock in trade, things, traps, rattletraps, paraphernalia, equipage
   seizin [Law], seisin [Law], occupancy, tenure, tenancy, dependency
   interest, stake, right, claim, demand, vested interest, contingent interest, beneficial interest, equitable interest, use, trust, benefit, legal estate, equitable estate
   means, resources, circumstances, wealth &c H0767, money &c H0767, what one is worth, what one will cut up for, estate and effects
   lordship, seignority†, empire &c H0796
   landed property, land, lands, tenements, hereditaments, corporeal hereditaments, incorporeal hereditaments, acres, ground &c H0322, acquest†, messuage, toft
-  dower, dowry, jointure, appanage, inheritance, heritage, alimony, legacy &c H0695, Falcidian law, paternal estate, thirds
+  dower, dowry, jointure, appanage, inheritance, heritage, alimony, legacy &c H0757, Falcidian law, paternal estate, thirds
   possessor, holder, occupant, occupier, tenant, person in possession, man in possession, renter, lodger, lessee, underlessee†, zemindar†, ryot, tenant on sufferance, tenant at will, tenant from year to year, tenant for years, tenant for life, indweller†, commorant†, oppidan, cottier, backsettler†
   owner, proprietor, proprietress, impropriator†, master, mistress, lord
   land holder, land owner, landlord, land lady, slumlord, heritor, planter, signior, ameer, scherif†

@@ -13,14 +13,14 @@ N:
   election, poll, ballot, referendum, recall, initiative, voice, suffrage, plumper, cumulative vote, plebiscite, vox populi, electioneering, voting, elective franchise, straight ticket, opinion poll, popularity poll
   house of representatives
   member, senator, member of parliament, M.P, councilor, representative of the people, assemblyman, congressman, councilman, councilwoman, alderman, freeholder
-  news, information &c H0664, budget of news, budget of information, intelligence, tidings
+  news, information, budget of news, budget of information, intelligence, tidings
   word, advice, message, dispatch, despatch, telegram, cable, marconigram†, wire, communication, errand, embassy
   report, rumor, hearsay, flying rumor, news stirring, cry, buzz, bruit, fame, talk, scandal, eavesdropping, town tattle, table talk, tittle tattle, canard, topic of the day, idea afloat, teatable talk†
   bulletin, fresh news, stirring news, glad tidings, flash, news just in, on-the-spot coverage, live coverage
   old story, old news, stale news, stale story, chestnut [Slang]
-  narrator &c H0664, newsmonger, scandalmonger, talebearer, telltale, gossip, tattler, babblement†, tripotage†, prittle-prattle†, conversationist†, dialogist†
+  narrator, newsmonger, scandalmonger, talebearer, telltale, gossip, tattler, babblement†, tripotage†, prittle-prattle†, conversationist†, dialogist†
   journalism
-  media, news media, the press, the information industry, newspaper, magazine, tract, journal, gazette, publication &c H0664, radio, television, ticker (electronic information transmission)
+  media, news media, the press, the information industry, newspaper, magazine, tract, journal, gazette, publication, radio, television, ticker (electronic information transmission)
   United Press International, UPI, Associated Press, AP, The Dow Jones News Service, DJ, The New York Times News Service, NYT, Reuters, TASS [Rus.]
   newscaster, newsman, newswoman, reporter, journalist, correspondent, foreign correspondent, special correspondent, war correspondent, news team, news department, anchorman, anchorwoman, sportscaster, weatherman
   press secretary, public relations department, public relations man
@@ -36,7 +36,7 @@ V:
   legislate, enact, deliberate, vote, pass, debate
   legalize, ordain, decree &c H0796, pass a law, enact a regulation, codify, formulate, regulate
   hold a council, convoke, convocate†, hold a meeting, whip in
-  transpire &c H0664, rumor &c H0664
+  transpire, rumor
   make law
   televise
 

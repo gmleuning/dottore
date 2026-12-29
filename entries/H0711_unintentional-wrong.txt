@@ -6,8 +6,8 @@ HGloss: Wrong without the intent to wrong, a collision of rights claims, as in c
 
 N:
   unintentional wrong; civil wrong, honest dispute, non-malicious wrong, good-faith claim, collision of rights, civil suit, litigation; mistake of right
-  lawsuit, suit, action, cause, suit in law, dispute &c H0522
-  lawlessness, disobedience &c H0794, bad faith &c H0734
+  lawsuit, suit, action, cause, suit in law, dispute
+  lawlessness, disobedience, bad faith &c H0712
   retraction, retractation†, repudiation, nullification, forfeiture
   infringement, infraction, violation, transgression, piracy
   tort
@@ -15,9 +15,9 @@ N:
 
 V:
   dispute, contest, claim in good faith, litigate
-  controvert &c H0664
+  controvert
   retract, go back from, be off, forfeit, go from one's word, palter, stretch a point, strain a point, estreat†
-  discard, protest, repudiate, fling to the winds, set at naught, nullify, declare null and void, cancel &c H0665
+  discard, protest, repudiate, fling to the winds, set at naught, nullify, declare null and void, cancel
   infringe, transgress, violate, pirate, break, trample under foot, do violence to, drive a coach and six through
   fail, neglect, omit, elude, evade, give the go-by to, set aside, ignore, shut one's eyes to, close one's eyes to
   claim

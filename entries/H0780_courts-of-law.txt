@@ -14,7 +14,7 @@ N:
   justice seat, judgment seat, mercy seat, woolsack, bar of justice, dock, hustings, bureau, drumhead, jury box, witness box, cutcherry†
   municipality, corporation, bailiwick, shrievalty, lord lieutenant, sheriff, shire reeve, shrieve†, constable, selectman, police, police force, the fuzz [Sarc.], constabulary, bumbledom†
   accusation, charge, imputation, inculpation, exprobration†, delation, crimination, incrimination, accrimination†, recrimination, invective, denunciation, denouncement, libel, citation, arraignment, impeachment, appeachment†, indictment, bill of indictment, true bill, lawsuit
-  gravamen of a charge, head and front of one's offending, scandal &c H0606
+  gravamen of a charge, head and front of one's offending, scandal
   accuser, prosecutor, plaintiff, relator, informer, appellant
   accused, defendant, prisoner, perpetrator, panel, respondent, litigant
   publicity of trials
@@ -30,11 +30,11 @@ N:
 
 V:
   try, hear, adjudicate &c H0671, judge, sentence, acquit, convict, rule, sue
-  settle, pass an opinion, give an opinion, decide, pronounce, pass judgment, pass sentence, find, give judgment, deliver judgment, adjudge, arbitrate, award, report, bring in a verdict, make absolute, set a question at rest, confirm &c H0669
+  settle, pass an opinion, give an opinion, decide, pronounce, pass judgment, pass sentence, find, give judgment, deliver judgment, adjudge, arbitrate, award, report, bring in a verdict, make absolute, set a question at rest, confirm
   hear a cause, sit in judgment
   condemn, cast, bring home to, find guilty, damn, doom, sign the death warrant, pass sentence on, attaint†, confiscate, proscribe, sequestrate, nonsuit
   accuse, tax, impute, twit, taunt with, reproach
-  brand with reproach, stigmatize, slur, cast a stone at, cast a slur on, incriminate, criminate, inculpate, implicate, call to account &c H0537, take to blame, take to task, put in the black book, betongue†
+  brand with reproach, stigmatize, slur, cast a stone at, cast a slur on, incriminate, criminate, inculpate, implicate, call to account, take to blame, take to task, put in the black book, betongue†
   inform against, indict, denounce, arraign, impeach, appeach†, have up, show up, pull up, challenge, cite, lodge a complaint, prosecute, bring an action against, blow upon
   charge with, saddle with, lay to one's door, lay charge, lay the blame on, cast in one's teeth, throw in one's teeth, cast the first stone at
   have a rod in pickle for, keep a rod in pickle for, have a crow to pluck with
@@ -48,7 +48,7 @@ Adj:
   learned in the law, at the bar, esquire, esquired
   accusing, accusatory, accusative, imputative, denunciatory, recriminatory, criminatory†
   suspected, under suspicion, under a cloud, under surveillance, in custody, in detention, in the lockup, in the watch house, in the house of detention
-  accusable, imputable, indefensible, inexcusable, unpardonable, unjustifiable, vicious &c H0840, irremissible†
+  accusable, imputable, indefensible, inexcusable, unpardonable, unjustifiable, vicious, irremissible†
   Int, look at home
   answering, appellate, incriminating, unforgivable
 
@@ -57,7 +57,7 @@ Adv:
   judicially
 
 F:
-  Latin: curia, sub judice, certiorari, res judicata, tu quoque argument, argumentum ad hominem, scandalum magnatum, tu quoque &c H0718
+  Latin: curia, sub judice, certiorari, res judicata, tu quoque argument, argumentum ad hominem, scandalum magnatum, tu quoque
   Greek: dikastērion
   French: gendarmerie, procès-verbal, mise en demeure [formal notice], fin de non-recevoir [plea of inadmissibility]
   Arabic: qāḍī [judge]

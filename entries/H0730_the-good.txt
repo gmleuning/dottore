@@ -12,8 +12,8 @@ N:
   beneficence
 
 V:
-  do good &c H0727, pursue the good, seek the good
-  treat well, give comfort, smooth the bed of death, do a good turn, render a service, be of use, aid &c H0792, bestead†
+  do good, pursue the good, seek the good
+  treat well, give comfort, smooth the bed of death, do a good turn, render a service, be of use, aid, bestead†
   be beneficial, produce good, profit &c H0208, benefit, confer a benefit &c H0727
   be virtuous, practice virtue, do one's duty, fulfill one's duty, perform one's duty, discharge one's duty, redeem one's pledge, keep one's promise &c H0732, act well, act one's part, fight the good fight, acquit oneself well, command one's passions, master one's passions, keep in the right path
   will the good
@@ -21,12 +21,12 @@ V:
 
 Adj:
   good, right, virtuous, beneficent, worthy, upright
-  innocent &c H0722, meritorious, deserving, desertful†, correct, dutiful, duteous†, moral, righteous, right-minded, well-intentioned, creditable, laudable, commendable, praiseworthy, above all praise, beyond all praise, admirable, sterling, pure, noble, whole-souled
-  honest, honest as daylight, veracious &c H0733, honorable, fair, equitable, impartial, square, fair and aboveboard, open and aboveboard, white
-  warm-hearted, kind-hearted, tender-hearted, large-hearted, broad-hearted, merciful &c H0674, charitable, humane, benignant†, bounteous, bountiful
-  just, reasonable, fit &c H0685, equal, equable, equatable†, evenhanded
-  best, choice, select, picked, elect, recherche, rare, priceless, unparagoned†, unparalleled &c H0056, superlatively &c H0056, superfine, superexcellent†, of the first water, first-rate, first-class, high-wrought, exquisite, very best, crack, prime, tiptop, capital, cardinal, standard &c H0209, inimitable, unapproached†
-  good as gold, excellent, better, superior &c H0056, above par, nice, fine, genuine &c H0216
+  innocent, meritorious, deserving, desertful†, correct, dutiful, duteous†, moral, righteous, right-minded, well-intentioned, creditable, laudable, commendable, praiseworthy, above all praise, beyond all praise, admirable, sterling, pure, noble, whole-souled
+  honest, honest as daylight, veracious, honorable, fair, equitable, impartial, square, fair and aboveboard, open and aboveboard, white
+  warm-hearted, kind-hearted, tender-hearted, large-hearted, broad-hearted, merciful, charitable, humane, benignant†, bounteous, bountiful
+  just, reasonable, fit, equal, equable, equatable†, evenhanded
+  best, choice, select, picked, elect, recherche, rare, priceless, unparagoned†, unparalleled, superlatively, superfine, superexcellent†, of the first water, first-rate, first-class, high-wrought, exquisite, very best, crack, prime, tiptop, capital, cardinal, standard, inimitable, unapproached†
+  good as gold, excellent, better, superior, above par, nice, fine, genuine &c H0216
   tops
 
 Adv:

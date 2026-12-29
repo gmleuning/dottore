@@ -5,12 +5,12 @@ Gloss: The basic concepts by which reflection fixes what a thing is: identity, d
 HGloss: The essentialities of reflection: identity, difference and contradiction, each existing only in relation to its other.
 
 N:
-  determinations of reflection; essentialities; laws of thought, principles of thought, first principles, axioms; identity, difference, contradiction &c H0100, H0101, H0105; principle of identity; law of noncontradiction; law of excluded middle; principle of sufficient reason; categories of comparison, relations of comparison
+  determinations of reflection; essentialities; laws of thought, principles of thought, first principles, axioms; identity, difference, contradiction &c H0105, H0101, H0105; principle of identity; law of noncontradiction; law of excluded middle; principle of sufficient reason; categories of comparison, relations of comparison
   equivalence, equipollence†, equipoise, distinction without a difference
   the reflection-determinations, identity difference and contradiction, the categories of reflection
 
 V:
-  identify, differentiate, distinguish, compare, contrast, oppose, contradict &c H0664, determine
+  identify, differentiate, distinguish, compare, contrast, oppose, contradict &c H0105, determine
   discriminate, separate, draw the line
   countervail
   fix, reflect

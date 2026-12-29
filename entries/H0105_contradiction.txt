@@ -5,24 +5,24 @@ Gloss: The condition in which a thing both includes and excludes its opposite; a
 HGloss: The positive and negative each containing and excluding the other; the root of all movement and life, not an error to be avoided.
 
 N:
-  contradiction; self-contradiction, inner contradiction, inconsistency, incoherence, incompatibility, contrariety, antinomy, paradox, dilemma, double bind, catch-22, impasse, deadlock; oxymoron, contradiction in terms; conflict &c H0522, tension, strife, discord, struggle; dialectic, dialectics, unity and struggle of opposites; the motor of change, driving force, spring of movement, inconcinnity†
+  contradiction; self-contradiction, inner contradiction, inconsistency, incoherence, incompatibility, contrariety, antinomy, paradox, dilemma, double bind, catch-22, impasse, deadlock; oxymoron, contradiction in terms; conflict &c H0104, tension, strife, discord, struggle; dialectic, dialectics, unity and struggle of opposites; the motor of change, driving force, spring of movement, inconcinnity†
   disagreement, discordance, dissonance, discrepancy, incongruity, jarring, incongruence, discongruity†
-  contrast, foil, antithesis, oppositeness, antagonism &c H0522, clashing, repugnance
+  contrast, foil, antithesis, oppositeness, antagonism &c H0104, clashing, repugnance
   disaccord†, dissidence, shock, jostling, screw loose [Slang]
   self-opposition
   antilogy
 
 V:
-  contradict &c H0664, gainsay, belie, negate, controvert, deny, refute, conflict, clash, be at odds, be at variance, cut both ways; contradict oneself, eat one's words, blow hot and cold; resolve, overcome, sublate &c H0012
+  contradict, gainsay, belie, negate, controvert, deny, refute, conflict, clash, be at odds, be at variance, cut both ways; contradict oneself, eat one's words, blow hot and cold; resolve, overcome, sublate &c H0012
   give denial to, negative, shake the head
   confute†, disprove, rebut, confound, explode, invalidate, redargue, give one a setdown†
   disagree, jar, pull different ways
   contravene, go against, run against, beat against, militate against, come in conflict with
-  subvert &c H0126
+  subvert
 
 Adj:
   contradictory, self-contradictory, inconsistent, incoherent, incompatible, irreconcilable, paradoxical, antinomic, aporetic, oxymoronic, conflicting, contrary, at odds, at variance, double-edged, two-sided, ambivalent; dialectical; dynamic, restless, double-shotted
-  disagreeing, discordant, discrepant, at war, hostile, antagonistic, repugnant, inconsistent with, unconformable, exceptional &c H0075, intrusive, incongruous, disproportionate, disproportionated†, inharmonious, unharmonious†, inconsonant, unconsonant†, divergent, repugnant to
+  disagreeing, discordant, discrepant, at war, hostile, antagonistic, repugnant, inconsistent with, unconformable, exceptional, intrusive, incongruous, disproportionate, disproportionated†, inharmonious, unharmonious†, inconsonant, unconsonant†, divergent, repugnant to
 
 Adv:
   contradictorily, paradoxically, inconsistently; at once, at the same time, in the same breath; on the one hand ... on the other

@@ -7,17 +7,17 @@ HGloss: Honour, the infinite worth of the person in their own eyes.
 N:
   honour; personal honour, point of honour, dignity, repute, reputation, good name, face, prestige, esteem, the code duello, vindication, affront, insult, vilipendency†
   distinction, name, good repute, high repute, fame
-  glory, honor, luster &c H0253, respectability &c H0733, good report, fair name
+  glory, honor, luster, respectability, good report, fair name
   deference
   estimation, good opinion, golden opinions, approvement†
   indignity
   stateliness, solemnity, grandeur, splendor, nobility, majesty, sublimity, optimacy†
   trophy, medal, prize, award, laurels, crown, chaplet, civic crown, insignia &c H0663, feather in one's cap &c H0539, decoration &c H0539, triumphal arch, Victoria Cross, Iron Cross
-  triumph &c H1200, flying colors &c H0480
+  triumph, flying colors
   monumentum aere perennius [Horace]
-  title, knighthood &c H0768
+  title, knighthood &c H0939
   highness, excellency, grace, lordship, worship, reverence, reverend, esquire, sir, master, Mr, signor, senor, your honor, his honor, serene highness, handle to one's name
-  laurel, palm, wreath, garland, bays, ribbon, riband, blue ribbon, cordon, cross, coronet, star, garter, feather, epaulet, epaulette, colors, cockade, livery, order, arms, shield, scutcheon, reward &c H0705, calisthenics
+  laurel, palm, wreath, garland, bays, ribbon, riband, blue ribbon, cordon, cross, coronet, star, garter, feather, epaulet, epaulette, colors, cockade, livery, order, arms, shield, scutcheon, reward, calisthenics
   self-respect, pride, personal worth, inviolability, satisfaction, the duel
   accolade
   punctilio, amour propre

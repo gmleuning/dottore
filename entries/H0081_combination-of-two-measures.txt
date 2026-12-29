@@ -5,11 +5,11 @@ Gloss: The combining of two things with their own measures into a third, whose m
 HGloss: Two self-subsistent measures combined into a third, whose measure is not the sum of theirs.
 
 N:
-  combination of two measures; combination &c H0300, mixture &c H0299, admixture, compound, alloy, amalgam, blend, fusion, union, synthesis, composite; emergence, emergent property, non-additivity, synergy &c H0792, the whole more than the sum of its parts; volume contraction, mixing
+  combination of two measures; combination &c H0300, mixture &c H0299, admixture, compound, alloy, amalgam, blend, fusion, union, synthesis, composite; emergence, emergent property, non-additivity, synergy, the whole more than the sum of its parts; volume contraction, mixing
   junction &c H0271, unification, incorporation, amalgamation, embodiment, coalescence, crasis, blending, absorption, centralization
   commixture, commixtion, commixion†, intermixture, alloyage†, miscegenation
   composition, resultant, impregnation
-  brass, chowchow, pewter, magma, melange, miscellany, ambigu, medley, mess, hotchpot†, pasticcio, patchwork, odds and ends, all sorts, jumble &c H0198, salad, sauce, mash, gallimaufry, olla-podrida†, olio, salmagundi, potpourri, Noah's ark, caldron texture†, mingled yarn, mosaic &c H0287
+  brass, chowchow, pewter, magma, melange, miscellany, ambigu, medley, mess, hotchpot†, pasticcio, patchwork, odds and ends, all sorts, jumble, salad, sauce, mash, gallimaufry, olla-podrida†, olio, salmagundi, potpourri, Noah's ark, caldron texture†, mingled yarn, mosaic
   concurrence
   the compounding of measures, the neutral combination
 
@@ -17,7 +17,7 @@ V:
   combine &c H0300, mix, blend, alloy, compound, amalgamate, fuse, merge, synthesize, unite, temper
   incorporate, embody, absorb, reembody†, melt into one, consolidate, coalesce, centralize, impregnate, put together, lump together, cement a union, marry
   imbue, infuse
-  join &c H0271, commix, immix†, intermix, mix up with, mingle, commingle, intermingle, bemingle†, shuffle &c H0198, pound together, hash up, stir up, knead, brew, impregnate with, interlard &c H0230, intertwine, interweave &c H0232, associate with, miscegenate†
+  join &c H0271, commix, immix†, intermix, mix up with, mingle, commingle, intermingle, bemingle†, shuffle, pound together, hash up, stir up, knead, brew, impregnate with, interlard, intertwine, interweave, associate with, miscegenate†
   enter into the composition of, merge in
 
 Adj:

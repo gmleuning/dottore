@@ -7,10 +7,10 @@ HGloss: Matter whose motion comes to it from outside: inertia, impact, and fall,
 N:
   finite mechanics; terrestrial mechanics, matter and motion, mechanics of bodies, Newtonian mechanics, classical mechanics, impressed force, external force, impulse
   lubrication, lubrification†, anointment, oiling
-  synovia [Anat.], glycerine, lubricating oil, grease &c H0302, saliva
-  smoothness &c H0279, unctuousness &c H0270
+  synovia [Anat.], glycerine, lubricating oil, grease, saliva
+  smoothness, unctuousness
   rolling friction, sliding friction, starting friction
-  friction, attrition, rubbing, abrasion, scraping, confrication†, detrition, contrition, affriction†, arrosion, limature†, frication†, elbow grease, rosin, massage, roughness &c H0279, comminution, subaction, levigation†, tripsis†
+  friction, attrition, rubbing, abrasion, scraping, confrication†, detrition, contrition, affriction†, arrosion, limature†, frication†, elbow grease, rosin, massage, roughness, comminution, subaction, levigation†, tripsis†
   impulsion, impetus, momentum, pulsion, jog, jolt, brunt, booming, boost, throw, explosion &c H0133, propulsion &c H0240
   the mechanics of finite bodies, common mechanics, externally moved bodies
   scratching

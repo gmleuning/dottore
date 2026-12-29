@@ -7,8 +7,8 @@ HGloss: Beschaffenheit, the determinateness something has through its being-for-
 N:
   constitution
   make-up, condition, state, circumstance, situation, disposition, external character, accidental nature
-  habitude, diathesis, fabric &c H0270, stamp, set, fit, mold, mould
-  category, estate, lot, mood, temper, aspect &c H0420, dilemma, pass, predicament
+  habitude, diathesis, fabric, stamp, set, fit, mold, mould
+  category, estate, lot, mood, temper, aspect &c H0119, dilemma, pass, predicament
   phase, position, posture, attitude, place, point, terms, regime, footing, standing, status
 
 V:

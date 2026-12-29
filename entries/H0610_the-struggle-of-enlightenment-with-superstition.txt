@@ -5,9 +5,9 @@ Gloss: The conflict of critical reason with belief.
 HGloss: The struggle of pure insight against faith, in which insight misunderstands faith and itself.
 
 N:
-  the struggle of enlightenment with superstition; superstition &c H0669, credulity, priestcraft, fanaticism, obscurantism, bigotry &c H0681, mumbo jumbo, the infection of insight, silent spread, the idol falls
-  credulousness, cullibility†, gullibility, gross credulity, self delusion, self deception, one's blind side, hyperorthodoxy† &c H1230, misjudgment &c H0671
-  iconoclasm, precisianism†, bibliolatry†, sabbatarianism†, puritanism, anthropomorphism, idolatry &c H1205, dissent &c H0669, Christianism
+  the struggle of enlightenment with superstition; superstition, credulity, priestcraft, fanaticism, obscurantism, bigotry, mumbo jumbo, the infection of insight, silent spread, the idol falls
+  credulousness, cullibility†, gullibility, gross credulity, self delusion, self deception, one's blind side, hyperorthodoxy†, misjudgment &c H0671
+  iconoclasm, precisianism†, bibliolatry†, sabbatarianism†, puritanism, anthropomorphism, idolatry &c H1205, dissent, Christianism
   intolerance, dogmatism, zealotry
   bias, partiality, infatuation
   the battle of Enlightenment, the war on superstition, the critique of faith, the unmasking of priests, misrepresentation of faith
@@ -18,10 +18,10 @@ V:
   struggle, criticize
 
 Adj:
-  superstitious &c H0669, credulous &c H0669, obscurantist, priest-ridden, fanatical, bigoted; critical, polemical, debunking
+  superstitious, credulous, obscurantist, priest-ridden, fanatical, bigoted; critical, polemical, debunking
   idolatrous &c H1205, visionary &c H0658
   narrow-minded, illiberal, intolerant, infatuated, narrow-souled, opiniative†
-  gullible, easily deceived &c H0712, simple, green, soft, childish, silly, stupid, easily convinced, over-credulous, over confident, over trustful, confiding &c H0669
+  gullible, easily deceived &c H0712, simple, green, soft, childish, silly, stupid, easily convinced, over-credulous, over confident, over trustful, confiding
   unsuspecting, suspectless
   dogmatic, prejudiced &c H0671, hidebound, barkbound†
   anticlerical, combative

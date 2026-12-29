@@ -5,8 +5,8 @@ Gloss: That which exceeds proper proportion; the change in amount that destroys 
 HGloss: The measureless, where quantitative alteration overthrows the measure, and in which the measure returns to itself.
 
 N:
-  the measureless; measurelessness, excess, excessiveness, immoderation, intemperance &c H0678, extravagance &c H0679, exorbitance, inordinateness, disproportion, enormity, monstrosity, hypertrophy, gigantism, overgrowth; hubris, insatiability, superfluity, surfeit, glut, overload, overdose, overkill, overflow, overshoot; lack of measure; formlessness, the monstrous, the shapeless; the sublime &c H0893; destruction, ruin, dissolution, heald, heddle, parbuckle†, sprag
-  redundancy, redundance†, superabundance, superfluence†, saturation, nimiety†, transcendency, exuberance, profuseness, profusion &c H0761, repletion, enough in all conscience, lion's share, more than enough &c H0761, plethora, engorgement, congestion, load, sickener†, turgescence† &c H0230, overmeasure†, oversupply, inundation &c H0264, avalanche
+  the measureless; measurelessness, excess, excessiveness, immoderation, intemperance &c H0678, extravagance, exorbitance, inordinateness, disproportion, enormity, monstrosity, hypertrophy, gigantism, overgrowth; hubris, insatiability, superfluity, surfeit, glut, overload, overdose, overkill, overflow, overshoot; lack of measure; formlessness, the monstrous, the shapeless; the sublime &c H0893; destruction, ruin, dissolution, heald, heddle, parbuckle†, sprag
+  redundancy, redundance†, superabundance, superfluence†, saturation, nimiety†, transcendency, exuberance, profuseness, profusion, repletion, enough in all conscience, lion's share, more than enough, plethora, engorgement, congestion, load, sickener†, turgescence†, overmeasure†, oversupply, inundation &c H0264, avalanche
   luxury, lavishment†
   overdistension†, tympany
   surplus, overplus†, superplus†, surplusage†, survivance
@@ -21,7 +21,7 @@ V:
 Adj:
   measureless, immoderate, intemperate, excessive, inordinate, exorbitant, extravagant, extreme, outrageous, monstrous, enormous, gargantuan, hypertrophic, disproportionate, out of proportion, hubristic, unbridled, unrestrained, boundless, limitless; formless, shapeless; insatiable, reinless†
   preposterous
-  redundant, too many, exuberant, superabundant, replete, profuse, lavish, prodigal &c H0679, overweening, overcharged, supersaturated, drenched, overflowing, running over, running to waste, running down, stintless†
+  redundant, too many, exuberant, superabundant, replete, profuse, lavish, prodigal, overweening, overcharged, supersaturated, drenched, overflowing, running over, running to waste, running down, stintless†
   immeasurable, illimitable
   immense
   amorphous, unformed

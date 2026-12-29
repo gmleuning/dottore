@@ -5,12 +5,12 @@ Gloss: The directing of the mind upon its content, singling it out.
 HGloss: The mind fixing its content and separating it from itself, the first act of intelligence.
 
 N:
-  attention; attentiveness, heed, notice, regard, concentration, focus, application, alertness &c H0406, vigilance, mindfulness, observation, absorption, intentness, advertence
-  presence of mind, intentiveness†, thought &c H0669, advertency†, observance, consideration, reflection, perpension†, particularity, circumspection &c H0407, diligence, study, scrutiny inspection, introspection, revision, revisal
-  prudence, anxiety, forethought &c H0648, precaution &c H0208, accuracy &c H0216, minuteness, attention to detail, cautel
+  attention; attentiveness, heed, notice, regard, concentration, focus, application, alertness, vigilance, mindfulness, observation, absorption, intentness, advertence
+  presence of mind, intentiveness†, thought &c H0669, advertency†, observance, consideration, reflection, perpension†, particularity, circumspection &c H0866, diligence, study, scrutiny inspection, introspection, revision, revisal
+  prudence, anxiety, forethought, precaution, accuracy, minuteness, attention to detail, cautel
   watchfulness, surveillance, eyes of Argus†, watch, vigil, look out, watch and ward
   care, solicitude, heedfulness, scruple &c H0733
-  neglect, carelessness, trifling, negligence, omission, oversight, laches [Law], default, supineness &c H0406, inattention, nonchalance &c H0475, imprudence, recklessness &c H0679, slovenliness &c H0198, improvidence &c H0208, noncompletion &c H0209, inexactness &c H0216, slovenry†, inculture†, inconcoction†, inexecution†
+  neglect, carelessness, trifling, negligence, omission, oversight, laches [Law], default, supineness, inattention, nonchalance &c H0475, imprudence, recklessness, slovenliness, improvidence, noncompletion, inexactness, slovenry†, inculture†, inconcoction†, inexecution†
   paralipsis, paralepsis, paraleipsis (in rhetoric)
   trifler, waiter on Providence, Micawber
   fixation
@@ -22,19 +22,19 @@ V:
   take notice of
   be negligent, take no care of, let slip, let go, lay aside, set aside, cst aside, put aside, keep out of sight, put out of sight, lose sight of
   overlook, disregard, pass over, pas by, let pass, blink, wink at, connive at, gloss over, take no note of, take no thought of, take no account of, take no notice of, pay no regard to
-  scamp, trifle, fribble†, do by halves, cut, slight &c H0537, play with, trifle with, slur, skim, skim the surface, take a cursory view of
-  slur over, skip over, jump over, slip over, pretermit†, miss, skip, jump, omit, give the go-by to, push aside, pigeonhole, shelve, sink, table [Parl.], ignore, shut one's eyes to, refuse to hear, turn a deaf ear to, leave out of one's calculation, not attend to, not mind, not trouble oneself about, not trouble one's head about, not trouble oneself with, forget &c H0665, be caught napping &c H0648, leave a loose thread, let the grass grow under one's feet
+  scamp, trifle, fribble†, do by halves, cut, slight, play with, trifle with, slur, skim, skim the surface, take a cursory view of
+  slur over, skip over, jump over, slip over, pretermit†, miss, skip, jump, omit, give the go-by to, push aside, pigeonhole, shelve, sink, table [Parl.], ignore, shut one's eyes to, refuse to hear, turn a deaf ear to, leave out of one's calculation, not attend to, not mind, not trouble oneself about, not trouble one's head about, not trouble oneself with, forget, be caught napping, leave a loose thread, let the grass grow under one's feet
   render neglectful, put off one's guard, throw off one's guard, distract, divert
   fix on
 
 Adj:
-  attentive, heedful, mindful, alert &c H0406, vigilant, observant, absorbed, intent, rapt, all ears
-  regardful, alive to, awake to, observing, open-eyed, intent on, taken up with, occupied with, engaged in, engrossed in, wrapped in, transfixed, riveted, mesmerized, hypnotized, glued to (the TV, the window, a book), breathless, preoccupied, undistracted, upon the stretch, on the watch &c H0648
-  careful regardful, taking care, particular, prudent &c H0407, considerate, thoughtful &c H0669, provident &c H0208, sure-footed, yare, cautelous†
-  guarded, on one's guard, on the alert, on watch, on the lookout, awake, broad awake, watchful, wakeful, wistful, Argus-eyed, wide awake &c H0648, on the watch for &c H0648
-  neglecting, unmindful, negligent, neglectful, heedless, careless, thoughtless, perfunctory, remiss, feebleness &c H0664
+  attentive, heedful, mindful, alert, vigilant, observant, absorbed, intent, rapt, all ears
+  regardful, alive to, awake to, observing, open-eyed, intent on, taken up with, occupied with, engaged in, engrossed in, wrapped in, transfixed, riveted, mesmerized, hypnotized, glued to (the TV, the window, a book), breathless, preoccupied, undistracted, upon the stretch, on the watch
+  careful regardful, taking care, particular, prudent, considerate, thoughtful &c H0669, provident, sure-footed, yare, cautelous†
+  guarded, on one's guard, on the alert, on watch, on the lookout, awake, broad awake, watchful, wakeful, wistful, Argus-eyed, wide awake, on the watch for
+  neglecting, unmindful, negligent, neglectful, heedless, careless, thoughtless, perfunctory, remiss, feebleness
   inconsiderate, uncircumspect†, incircumspect†, off one's guard, unwary, unwatchful†, unguarded, offhand
-  supine &c H0406, inattentive, insouciant &c H0475, imprudent, reckless &c H0679, slovenly &c H0198, inexact &c H0216, improvident &c H0208, unexact inaccurate†, uncalculating†
+  supine, inattentive, insouciant &c H0475, imprudent, reckless, slovenly, inexact, improvident, unexact inaccurate†, uncalculating†
   neglected, unheeded, uncared-for, unperceived, unseen, unobserved, unnoticed, unnoted, unmarked, unattended to, unthought of, unregarded, unremarked, unmissed†, shunted, shelved, unconspicuous†, unglorified†, unrespected†
   unexamined, unstudied, unsearched, unscanned†, unweighed†, unsifted, unexplored, uninvestigated, untraced
   abandoned, buried in a napkin, hid under a bushel
@@ -43,7 +43,7 @@ Adj:
 
 Adv:
   attentively, heedfully, intently, with bated breath, d la sourdine†
-  negligently, hand over head, anyhow, in an unguarded moment &c H0648, headforemost†
+  negligently, hand over head, anyhow, in an unguarded moment, headforemost†
   Int, never mind, no matter, let it pass
 
 F:

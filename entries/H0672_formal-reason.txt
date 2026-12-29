@@ -5,11 +5,11 @@ Gloss: Thinking that connects concepts through inference.
 HGloss: Thinking as inference, which knows its content as the concept's own determining.
 
 N:
-  formal reason; inference &c H0671, syllogistic reasoning, deduction, logical reason, conclusion, consequence, argument, ratiocination
+  formal reason; inference &c H0177, syllogistic reasoning, deduction, logical reason, conclusion, consequence, argument, ratiocination
   case, plaidoyer†, opening, lemma, proposition, terms, premises, postulate, data, starting point, principle
   result, upshot, ergotism [Med.], illation, corollary, porism†, moral
   process of reasoning, train of reasoning, chain of reasoning, abduction, synthesis, analysis
-  logic of facts &c H0780, rigorous establishment, absolute establishment
+  logic of facts, rigorous establishment, absolute establishment
   logical sequence, good case, correct just reasoning, sound reasoning, valid reasoning, cogent reasoning, logical reasoning, forcible reasoning, persuasive reasoning, persuasory reasoning†, consectary reasoning†, conclusive, subtle reasoning, force of argument, strong point, strong argument, persuasive argument
   dialectics, induction, generalization
   prosyllogism†, syllogism, enthymeme†, sorites, dilemma, perilepsis†, a priori reasoning, reductio ad absurdum, horns of a dilemma, comprehensive argument, empirema†, epagoge†
@@ -17,9 +17,9 @@ N:
 
 V:
   infer, deduce, conclude, reason, argue, derive
-  discuss, debate, dispute, wrangle, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert &c H0664, canvass, comment upon, moralize upon, spiritualize, consider &c H0669
+  discuss, debate, dispute, wrangle, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert, canvass, comment upon, moralize upon, spiritualize, consider &c H0669
   gather, collect, draw an inference, make a deduction, weet†, ween
-  make out, make out a case, prove one's point, have the best of the argument, draw a conclusion &c H0671
+  make out, make out a case, prove one's point, have the best of the argument, draw a conclusion &c H0177
   contend, take one's stand upon, insist, lay stress on, follow from
   syllogize
 
@@ -33,7 +33,7 @@ Adv:
   by inference, syllogistically
 
 F:
-  Latin: ergo, experimentum crucis &c H0669, argumentum ad hominem
+  Latin: ergo, experimentum crucis &c H0555, argumentum ad hominem
   Arabic: istidlāl [inference]
 
 Phr:

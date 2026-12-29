@@ -5,18 +5,18 @@ Gloss: A mechanical system organized around a centre, as a solar system.
 HGloss: Mechanism organized as a syllogism: a central body and dependent objects in relations that form a system.
 
 N:
-  absolute mechanism; system, solar system, planetary system, centred system, hierarchy, organization, ordered whole, regime, establishment; centre and periphery; state, government &c
+  absolute mechanism; system, solar system, planetary system, centred system, hierarchy, organization, ordered whole, regime, establishment; centre and periphery; state, government
   subordination, course, even tenor, routine, method, disposition, arrangement, array, discipline orderliness
-  rank, place &c H0058
+  rank, place
   regularity, uniformity, symmetry, music of the spheres
   construction, formation, architecture
   economy, government &c H0800
   the system of centres, free mechanism, central body and satellites
   orrery
-  disorder; irregularity; anomaly &c (unconformity) H0075; anarchy, anarchism; want of method; untidiness &c adj.; disunion; discord &c H0105
+  disorder; irregularity; anomaly; anarchy, anarchism; want of method; untidiness &c adj.; disunion; discord &c H0105
   confusion; confusedness &c adj.; mishmash, mix; disarray, jumble, huddle, litter, lumber; cahotage†; farrago; mess, mash, muddle, muss, hash, hodgepodge; hotch-potch, hotch-pot†; imbroglio, chaos, omnium gatherum [Lat.], medley; mere mixture &c H0299; fortuitous concourse of atoms, disjecta membra [Lat.], rudis indigestaque moles [Lat.] [Ovid]
-  complexity &c H0132
-  turmoil &c H0614
+  complexity
+  turmoil
   [legal terms] disorderly person; disorderly persons offence; misdemeanor
 
 V:
@@ -25,22 +25,22 @@ V:
   adjust
   orbit, gravitate
   be disorderly &c adj.; ferment, play at cross-purposes
-  put out of order; derange; ravel &c H0232; ruffle, rumple
+  put out of order; derange; ravel; ruffle, rumple
 
 Adj:
   systemic, systematic, centred, central, organized, hierarchical, ordered
   orderly, regular, in trim, in its proper place, well regulated, correct, methodical, uniform, symmetrical, unconfused, arranged &c H0220
   centralized
   troublous†
-  disorderly, orderless; out of order, out of place, out of gear; irregular, desultory; anomalous &c (unconformable) H0075; acephalous†, deranged; aimless; disorganized; straggling; unmethodical, immethodical†; unsymmetric†, unsystematic; untidy, slovenly; dislocated; out of sorts; promiscuous, indiscriminate; chaotic, anarchical; unarranged &c (arrange) H0220; confused; topsy-turvy &c (inverted) H0230; shapeless &c H0280; disjointed, out of joint
-  riotous &c (violent) H0133
-  complex &c H0132
+  disorderly, orderless; out of order, out of place, out of gear; irregular, desultory; anomalous; acephalous†, deranged; aimless; disorganized; straggling; unmethodical, immethodical†; unsymmetric†, unsystematic; untidy, slovenly; dislocated; out of sorts; promiscuous, indiscriminate; chaotic, anarchical; unarranged; confused; topsy-turvy &c H0505; shapeless &c H0280; disjointed, out of joint
+  riotous
+  complex
 
 Adv:
   systematically, centrally, in order
-  methodically, in turn, in its turn, by steps, step by step, by regular steps, by regular gradations, by regular stages, by regular intervals, seriatim, by clockwork, at stated periods &c H0234
+  methodically, in turn, in its turn, by steps, step by step, by regular steps, by regular gradations, by regular stages, by regular intervals, seriatim, by clockwork, at stated periods
   around a centre
-  irregularly &c adj.; by fits, by fits and snatches, by fits and starts; pellmell; higgledy-piggledy; helter-skelter, harum-scarum; in a ferment; at sixes and sevens, at cross-purposes; upside down &c H0230
+  irregularly &c adj.; by fits, by fits and snatches, by fits and starts; pellmell; higgledy-piggledy; helter-skelter, harum-scarum; in a ferment; at sixes and sevens, at cross-purposes; upside down &c H0505
 
 F:
   Latin: gradatim, lucidus ordo

@@ -7,11 +7,11 @@ HGloss: Punishment, the criminal's own right, honouring them as a rational being
 N:
   punishment; penalty, sanction, retribution, penance &c H0716, sentence, chastisement, correction, discipline, castigation, the punitive power, penal justice, the criminal honoured as rational, redargution†
   punition†, chastening
-  infliction, trial, thunderbolt, Nemesis, requital &c H0705, penology, retributive justice
+  infliction, trial, thunderbolt, Nemesis, requital &c H0718, penology, retributive justice
   pain, pains and penalties, weregild†, wergild, the devil to pay
   condemnation, conviction, judgment, proscription, damnation, death warrant
   reproof, rebuke, increpation†, jobation†
-  prison, prison house, jail, gaol, cage, coop, den, cell, stronghold, fortress, keep, donjon, dungeon, Bastille, oubliette, bridewell, house of correction, hulks, tollbooth, panopticon, penitentiary, guardroom, lockup, hold, round house, watch house, station house, sponging house, station, house of detention, black hole, fold, pound, inclosure &c H0230, isolation &c H0539, penal settlement, penal colony, bilboes, stocks, limbo, calaboose, chauki†, choky, thana, workhouse, hencoop†
+  prison, prison house, jail, gaol, cage, coop, den, cell, stronghold, fortress, keep, donjon, dungeon, Bastille, oubliette, bridewell, house of correction, hulks, tollbooth, panopticon, penitentiary, guardroom, lockup, hold, round house, watch house, station house, sponging house, station, house of detention, black hole, fold, pound, inclosure, isolation, penal settlement, penal colony, bilboes, stocks, limbo, calaboose, chauki†, choky, thana, workhouse, hencoop†
   prisoner, prisoner of war, POW, captive, inmate, detainee, hostage, close prisoner
   jail bird, ticket of leave man
   scourge, rod, cane, stick, ratan, rattan, birch, birch rod, azote, blacksnake, bullwhack, chicote†, kurbash†, quirt, rawhide, sjambok, rod in pickle†, switch, ferule, cudgel, truncheon
@@ -31,7 +31,7 @@ V:
   chasten, inflict punishment, administer correction, deal retributive justice, cowhide
   reprimand
   stand committed, be imprisoned &c H0714
-  take prisoner, take hostage &c H0687
+  take prisoner, take hostage
   do time, serve time, go down, put away, lock up, throw the book at, ground
   incarcerate
 

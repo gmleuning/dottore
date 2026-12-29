@@ -6,7 +6,7 @@ HGloss: Der Rhythmus proper, the animation of the time-measure by accent and cae
 
 N:
   accent; stress, emphasis, rhythmic animation
-  rhythm, accentuation &c H0664
+  rhythm, accentuation
 
 # ---- Hegel ----
 Def: Accent, with caesura, is what really animates rhythmic time measure, corresponding to the rhythmical beat in music. Each time relation has its own accent, certain positions emphasized by law and attracting the rest into a rounded whole, and this opens great variety in the value of syllables as accent falls on long or short ones.

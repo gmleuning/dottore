@@ -5,24 +5,24 @@ Gloss: The power that carries out the laws and decisions of the state; governmen
 HGloss: The executive, which subsumes the particular under the universal.
 
 N:
-  executive power; the executive, government, administration, ministry, cabinet, civil service, officialdom, magistracy &c H0796, bureaucracy, pashalic†, magistrature
+  executive power; the executive, government, administration, ministry, cabinet, civil service, officialdom, magistracy, bureaucracy, pashalic†, magistrature
   ministration, stewardship, proctorship†, agency, subministration†
   direction, management, managery, gubernation†, legislation, regulation, guidance, bossism, legislature, steerage, pilotage, reins, reins of government, helm, rudder, needle, compass, guiding star, load star, lode star, pole star, cynosure
   regime, directorship
   director, manager, governor, rector, comptroller
   superintendent, supervisor, straw boss, intendant, overseer, overlooker†, supercargo, husband, inspector, visitor, ranger, surveyor, aedile, moderator, monitor, taskmaster, master &c H0796, leader, ringleader, demagogue, corypheus, conductor, fugleman†, precentor, bellwether, agitator, caporal, choregus†, collector, file leader, flugelman†, linkboy†
-  adviser &c H0796, guide &c H0664, helmsman, steersman, steermate†, wire-puller
+  adviser &c H0603, guide, helmsman, steersman, steermate†, wire-puller
   driver, whip, Jehu, charioteer, coachman, carman†, cabman, postilion, vetturino†, muleteer, arriero†, teamster, whipper in
   head, head man, head center, principal, president, speaker, chair, chairman, chairwoman, chairperson, captain &c H0796, superior, mayor &c H0796, vice president, prime minister, grand vizier, eparch†
   officer, minister, red-tapist†, bureaucrat, man in office, Jack in office, office bearer, person in authority, statesman, strategist, legislator, lawgiver, politician, statist, statemonger†, Minos, Draco, arbiter &c H0780, political dictator, schemist, schematist, aga, sircar, sirkar†
   board &c H0801
   secretary, secretary of state, Reis Effendi, vicar, steward, foreman, clerk of works, landreeve†, factotum, major-domo, seneschal, housekeeper, shepherd, croupier, procurator
   consignee, trustee, nominee, committee
-  agent, delegate, commissary, commissioner, emissary, envoy, messenger &c H0664, woon†
+  agent, delegate, commissary, commissioner, emissary, envoy, messenger, woon†
   diplomatist, diplomat, diplomate, embassy, ambassador, embassador†, representative, resident, consul, legate, nuncio, internuncio†, attache
   vicegerent, plenipotentiary
   functionary, placeman†, curator, treasurer, factor, bailiff, clerk, attorney, advocate, solicitor, proctor, broker, underwriter, commission agent, auctioneer, one's man of business, caretaker, dalal, dubash†, garnishee, gomashta†
-  negotiator, go-between, middleman, under agent, employe, servant &c H0530, referee, arbitrator &c H0780, makepeace
+  negotiator, go-between, middleman, under agent, employe, servant, referee, arbitrator &c H0780, makepeace
   newspaper correspondent, own correspondent, special correspondent
   deputy, substitute, proxy, locum tenens, badli†, next friend, surrogate, secondary
   regent, viceregent†, vizier, premier, chancellor, prefect, provost, warden, lieutenant, archon, proconsul, viceroy &c H0796, Tsung-li Yamen, Wai Wu Pu, alter ego, exarch, hospodar, beglerbeg†, three-tailed bashaw†, bashaw, dey, scherif†, subahdar, burgrave, alcalde, alcaid†, corregidor, dewan
@@ -33,7 +33,7 @@ N:
 
 V:
   execute, administer, implement, carry out, govern
-  transact, despatch, dispatch, proceed with, discharge, carry on, carry through, carry into effect, put into effect, work out, go through, get through, enact, put into practice, do &c H0721, officiate &c H0763
+  transact, despatch, dispatch, proceed with, discharge, carry on, carry through, carry into effect, put into effect, work out, go through, get through, enact, put into practice, do, officiate
   superintend, supervise, overlook, control, keep in order, look after, see to, legislate for, ministrate†, matronize†, have the care of, have the charge of, be in charge of, have charge of, take the direction, boss, boss one around, pull the strings, pull the wires, rule &c H0796, have the direction, hold office, hold the portfolio, preside, preside at the board, take the chair, occupy the chair, be in the chair, pull the stroke oar
   direct, manage, conduct, order, prescribe, cut out work for, bead, lead, lead the way, show the way, take the lead, lead on, regulate, guide, steer, pilot, tackle, take the helm, be at the helm, have the reins, handle the reins, hold the reins, take the reins, drive, tool
   perform

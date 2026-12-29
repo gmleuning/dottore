@@ -5,16 +5,16 @@ Gloss: The giving up of a thing that is one's own; transfer, sale.
 HGloss: The giving up of my property, possible because the thing is mine only by my will.
 
 N:
-  alienation of property; alienation, conveyance, transfer, cession, disposal, sale, divestment, relinquishment, abandonment &c H0681, inalienable rights
-  assignment, abalienation†, demise, limitation, conveyancing, transmission &c H0240, enfeoffment, bargain and sale, lease and release, exchange &c H0153, barter &c H0700, substitution &c H0021
-  expropriation, dereliction, dispensation, quitclaim deed, resignation &c H0800, riddance
+  alienation of property; alienation, conveyance, transfer, cession, disposal, sale, divestment, relinquishment, abandonment, inalienable rights
+  assignment, abalienation†, demise, limitation, conveyancing, transmission, enfeoffment, bargain and sale, lease and release, exchange &c H0699, barter &c H0700, substitution
+  expropriation, dereliction, dispensation, quitclaim deed, resignation, riddance
   transference
   abdication, renunciation
   assigning, conveying
 
 V:
   alienate, convey, transfer, cede, dispose of, relinquish, abandon, sell, give away, sign over
-  give up, surrender, yield, let go, let slip, spare, drop, resign, renounce, expropriate, part with, lay aside, lay apart, lay down, lay on the shelf &c H0688, set aside, put aside, put away, make away with, cast behind, maroon
+  give up, surrender, yield, let go, let slip, spare, drop, resign, renounce, expropriate, part with, lay aside, lay apart, lay down, lay on the shelf, set aside, put aside, put away, make away with, cast behind, maroon
   alien, assign, grant &c H0695, consign, make over, hand over, pass, hand, negotiate, hand down
   transmit
   forsake, forego

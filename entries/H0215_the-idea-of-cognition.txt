@@ -8,10 +8,10 @@ N:
   the idea of cognition; cognition, knowing, knowledge, understanding, comprehension, apprehension, inquiry, investigation &c H0669, research, science; theory and practice; spirit as knowing and willing
   cognizance, cognoscence†, acquaintance, insight, recognition, intuition
   system of knowledge, body of knowledge, philosophy, theory, doctrine
-  request &c H0691, search, quest, pursuit &c H0678
+  request, search, quest, pursuit
   intelligence, intellect &c H0648
   learning, acquisition of knowledge &c H0648
-  study &c H0669, discussion &c H0672, exposition &c H0664
+  study &c H0669, discussion &c H0672, exposition
   the knowing idea, the theoretical and the practical idea, finite cognition
   epistēmē
 
@@ -22,7 +22,7 @@ V:
   look into
 
 Adj:
-  cognitive, epistemic, noetic, intellectual, theoretical, practical, inquisitive &c H0648
+  cognitive, epistemic, noetic, intellectual, theoretical, practical, inquisitive
   analytic, in search of, in quest of, zetetic†, inquisitory†, requisitive†, requisitory†
 
 Adv:

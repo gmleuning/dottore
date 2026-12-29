@@ -5,9 +5,9 @@ Gloss: The ways in which a will that is sure of itself turns against the good.
 HGloss: The forms in which subjectivity, certain of itself, sets its own particularity above the universal: evil.
 
 N:
-  evil and its forms; evil, wickedness, malice, iniquity, sin, malevolence, corruption &c H0807, perversity, depravity, villainy, the subjective self-elevation over the universal, pervicacy†, pervicacity†
+  evil and its forms; evil, wickedness, malice, iniquity, sin, malevolence, corruption, perversity, depravity, villainy, the subjective self-elevation over the universal, pervicacy†, pervicacity†
   vice, evil-doing, evil courses, wrongdoing, viciousness, peccability†, demerit, Adam, old Adam, offending Adam†
-  bad intent, bad intention, unkindness, diskindness†, ill nature, ill will, ill blood, bad blood, enmity &c H0539, hate &c H0539, malignity, malice prepense, maliciousness, spite, despite, resentment &c H0679, troublous times†
+  bad intent, bad intention, unkindness, diskindness†, ill nature, ill will, ill blood, bad blood, enmity, hate, malignity, malice prepense, maliciousness, spite, despite, resentment &c H0679, troublous times†
   immorality, impropriety, indecorum, scandal, laxity, looseness of morals, want of principle, want of ballast, obliquity, backsliding, infamy, demoralization, pravity†, pollution, hardness of heart, brutality, knavery, profligacy, flagrancy, atrocity, cannibalism, lesbianism, Sadism, courseness†, blackguardism†
   shabbiness, villany†, baseness, abjection, debasement, turpitude, moral turpitude, trimming, shuffling
   evil doer, evil worker, wrongdoer, mischief-maker, marplot, oppressor, tyrant, destroyer, Vandal, iconoclast, bashaw
@@ -15,16 +15,16 @@ N:
   brute, ruffian, barbarian, semibarbarian†, caitiff, desperado, hoodlum, hood, plug-ugly, Red Skin, tough, Mohawk, Mo-hock, Mo-hawk, bludgeon man, bully, rough, hooligan, dangerous classes, ugly customer, thief &c H0715
   cockatrice, scorpion, hornet
   snake, viper, adder, snake in the grass, serpent, cobra, asp, rattlesnake, anaconda, aspick†
-  canker-worm, wire-worm, locust, Colorado beetle, alacran†, alligator, caymon†, crocodile, mosquito, mugger, octopus, torpedo, bane &c H0391
-  cutthroat &c H0669
+  canker-worm, wire-worm, locust, Colorado beetle, alacran†, alligator, caymon†, crocodile, mosquito, mugger, octopus, torpedo, bane
+  cutthroat &c H0715
   cannibal, anthropophagus†, anthropophagist†, bloodsucker, vampire, ogre, ghoul, gorilla, vulture, mormo†, Hurlothrumbo†, afreet†, barghest, bogle
   wild beast, tiger, hyena, butcher, hangman, blood-hound, hell-hound, sleuth-hound, catamount, cougar, jaguar, puma, Tisiphone, Alecto
   hag, hellhag†, beldam, Jezebel
-  monster, fiend &c H1203, devil incarnate, demon in human shape, Frankenstein's monster, rakehell†, daeva, Asmodeus
+  monster, fiend, devil incarnate, demon in human shape, Frankenstein's monster, rakehell†, daeva, Asmodeus
   harpy, siren, Furies, Eumenides
   Hun, Attila, scourge of the human race
   knave, rogue, Scapin†, rascal, Lazarillo de Tormes, bad man, blackguard, barrater†, barrator, shyster, budmash†
-  traitor, betrayer, archtraitor†, conspirator, Judas, Catiline, reptile, wolf in sheep's clothing, sneak, tell-tale, trimmer, fence-sitter, renegade &c H0681, truant, recreant, sycophant &c H0605, turn tippet†, vaurien†
+  traitor, betrayer, archtraitor†, conspirator, Judas, Catiline, reptile, wolf in sheep's clothing, sneak, tell-tale, trimmer, fence-sitter, renegade, truant, recreant, sycophant &c H0605, turn tippet†, vaurien†
   moral evil, the evil will, subjectivity turned against the universal
   lowlife, creep, sleaze, villain, psycho
   maleficence
@@ -37,13 +37,13 @@ V:
 Adj:
   evil, wicked, malicious, malevolent, iniquitous, depraved, nefarious
   vicious, sinful, sinning, immoral, unrighteous, criminal, naughty, incorrect, unduteous†, undutiful
-  wrong, shocking, reprehensible &c H0537
+  wrong, shocking, reprehensible
   miscreated, misbegotten, demoralized
   evil-minded, evil-disposed, ill-conditioned, heartless, graceless, shameless, virtueless, abandoned, lost to virtue, unconscionable, sunk in iniquity, lost in iniquity, steeped in iniquity, devoutless†
   base, sinister, scurvy†, foul, gross, vile, black, grave, facinorous†, felonious, shameful, scandalous, infamous, villainous, of a deep dye, heinous, flagrant, flagitious, atrocious, incarnate, accursed, dedecorous†
   malign, malignant, rancorous, despiteful†, spiteful, mordacious, caustic, bitter, envenomed, acrimonious, virulent, unamiable, uncharitable, maleficent, venomous, grinding, galling, disserviceable†
   unbenevolent, unbenign, ill-disposed, ill-intentioned, ill-natured, ill-contrived, evil-disposed, black-browed†
-  dishonest, dishonorable, unconscientious, unscrupulous, fraudulent &c H0712, knavish, disgraceful &c H0719
+  dishonest, dishonorable, unconscientious, unscrupulous, fraudulent &c H0712, knavish, disgraceful
   perverse
   cruel, brutal, unworthy, wayward, pervicacious†, crossgrained†, ferine†, bloodyminded†, desertless†
   nasty, mean, sleazy, creepy, shady, toxic, toxiferous†

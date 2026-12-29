@@ -7,7 +7,7 @@ HGloss: Versification, the musical element of poetry, which raises language abov
 N:
   versification; prosody, metre, metrics, scansion, verse, measure, foot, line, stanza, strophe
   canto, couplet, antistrophe†
-  rhyme, assonance, meter, numbers, rhythm, accentuation &c H0664, dactyl, spondee, trochee, anapest, hexameter, pentameter
+  rhyme, assonance, meter, numbers, rhythm, accentuation &c H1088, dactyl, spondee, trochee, anapest, hexameter, pentameter
   rhyming, making verses, orthometry†, altimetry
   verse-making, versifying, verse-craft, poetic form, rhythmics, caesura, enjambment, tercet
 

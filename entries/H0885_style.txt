@@ -10,8 +10,8 @@ N:
   phraseology, wording, strain, composition, mode of expression, choice of words, mode of speech, literary power, ready pen, pen of a ready writer, command of language &c H0664
   turn of expression
   hand, touch, the grand manner
-  perspicuity, perspicuousness &c H0664, plain speaking &c H0664, definiteness, definition, exactness &c H0216, explicitness, lucidness
-  obscurity &c H0664, involution, hard words, ambiguity &c H0664, unintelligibleness, vagueness &c H0669, inexactness &c H0216, what d'ye call 'em† &c H0664, darkness of meaning
+  perspicuity, perspicuousness, plain speaking, definiteness, definition, exactness, explicitness, lucidness
+  obscurity, involution, hard words, ambiguity, unintelligibleness, vagueness, inexactness, what d'ye call 'em† &c H0664, darkness of meaning
   plainness, simplicity, severity, plain terms, plain English, Saxon English, household words
 
 V:
@@ -20,10 +20,10 @@ V:
 
 Adj:
   stylish, stylistic
-  lucid &c H0664, explicit &c H0664, exact
+  lucid, explicit, exact
   obscure, crabbed, involved, confused
   plain, simple, unornamented, unadorned, unvarnished, homely, homespun, neat, severe, chaste, pure, Saxon, commonplace, matter-of-fact, natural, prosaic, kempt
-  dry, unvaried, monotonous &c H0664
+  dry, unvaried, monotonous
 
 Adv:
   stylishly, with style

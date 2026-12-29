@@ -5,7 +5,7 @@ Gloss: A succession of tones forming a whole; tune.
 HGloss: Melody, the free soul of music, which moves within harmony.
 
 N:
-  melody &c H1057; tune, air, strain, aria, song &c H1071, theme, motif, line
+  melody; tune, air, strain, aria, song &c H1164, theme, motif, line
   arietta
   chant, canzonet†, lay, ballad, ditty
   intonation, tone
@@ -21,7 +21,7 @@ V:
 
 Adj:
   melodic, melodious, tuneful, lyrical, songful
-  musical, melic, tunable, sweet, dulcet, canorous†, mellow, mellifluous, soft, clear, clear as a bell, silvery, euphonious, euphonic, euphonical†, symphonious, enchanting &c H0674, fine-toned, full-toned, silver-toned
+  musical, melic, tunable, sweet, dulcet, canorous†, mellow, mellifluous, soft, clear, clear as a bell, silvery, euphonious, euphonic, euphonical†, symphonious, enchanting, fine-toned, full-toned, silver-toned
   lilting, flowing, singable, singing, arioso
 
 Adv:

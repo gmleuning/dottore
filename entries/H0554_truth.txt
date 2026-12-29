@@ -5,8 +5,8 @@ Gloss: The unity of thought and what is, in which the object answers to its conc
 HGloss: The concept that is in agreement with its reality.
 
 N:
-  truth &c H0216; the true, verity, fact, reality &c H0004, correctness, accuracy, rightness, validity, veracity &c H0733, truthfulness, correspondence, coherence, agreement with the object
-  plain fact, plain matter of fact, nature &c H0093, gospel, gospel truth, God's honest truth, orthodoxy &c H1199, authenticity, correctitude†
+  truth &c H0216; the true, verity, fact, reality &c H0017, correctness, accuracy, rightness, validity, veracity, truthfulness, correspondence, coherence, agreement with the object
+  plain fact, plain matter of fact, nature &c H0093, gospel, gospel truth, God's honest truth, orthodoxy, authenticity, correctitude†
   actuality, matter of fact
   sincerity, honesty, love of truth
   adequation
@@ -18,14 +18,14 @@ V:
   be the case, have the true ring, hold good, hold water
 
 Adj:
-  true &c H0216, veritable, veracious &c H0733, real, actual &c H0004, factual, correct, accurate, right, valid, sound, authentic, genuine
-  certain &c H0669, substantially true, categorically true, definitively true, true to the letter, true as gospel, unimpeachable, unreconfuted†, unconfuted†, unideal, unimagined, realistic, unrefuted†
+  true &c H0216, veritable, veracious, real, actual &c H0138, factual, correct, accurate, right, valid, sound, authentic, genuine
+  certain &c H0543, substantially true, categorically true, definitively true, true to the letter, true as gospel, unimpeachable, unreconfuted†, unconfuted†, unideal, unimagined, realistic, unrefuted†
   legitimate
   veridical, adequate
 
 Adv:
   truly, verily†, in truth, in very truth, in fact, indeed
-  really, with truth &c H0733, certainly &c H0669, actually &c H0004, in effect &c H0093
+  really, with truth, certainly &c H0543, actually &c H0138, in effect &c H0138
   in point of fact, in reality
 
 F:

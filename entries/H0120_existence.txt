@@ -12,15 +12,15 @@ N:
   secondness [Peirce]
 
 V:
-  exist, be, subsist &c H0004, obtain, live, stand forth, issue, emerge, come forth &c H0420
+  exist, be, subsist &c H0004, obtain, live, stand forth, issue, emerge, come forth &c H0118
   have being, breathe, stand, be the case, occur &c H0118, have place, prevail, find oneself, pass the time, vegetate
   come into existence, come to pass
   persist, endure, abide
   emanate, come out of
-  arise &c H0009
+  arise &c H0010
 
 Adj:
-  existent, existing, extant, actual &c H0004, real, concrete, worldly, factual, live, living
+  existent, existing, extant, actual &c H0138, real, concrete, worldly, factual, live, living
   under the sun, afloat, afoot, on foot, current, prevalent, undestroyed
   present
   positive, absolute, true &c H0216, substantial, substantive, self-existing, self-existent, essential

@@ -6,8 +6,8 @@ HGloss: The soul singularized into the individual subject, with its natural endo
 
 N:
   the individual subject; individual, person, personality, self, ego, character, idiosyncrasy, individuality, personal makeup, psychological profile
-  particularity, peculiarity, idiocrasy &c H0405, singularity &c H0075
-  affections, affect, qualities, disposition, nature, spirit, tone, temper, temperament, diathesis, cast of mind, cast of soul, habit of mind, habit of soul, frame of mind, frame of soul, predilection, turn, natural turn of mind, bent, bias, predisposition, proneness, proclivity, propensity, propenseness†, propension†, propendency†, vein, humor, mood, grain, mettle, sympathy &c H0539
+  particularity, peculiarity, idiocrasy &c H0405, singularity
+  affections, affect, qualities, disposition, nature, spirit, tone, temper, temperament, diathesis, cast of mind, cast of soul, habit of mind, habit of soul, frame of mind, frame of soul, predilection, turn, natural turn of mind, bent, bias, predisposition, proneness, proclivity, propensity, propenseness†, propension†, propendency†, vein, humor, mood, grain, mettle, sympathy &c H0445
   originality, mannerism
   personage, mortal, somebody, one
   myself
@@ -25,7 +25,7 @@ Adj:
 
 Adv:
   individually, personally, in one's own way
-  in one's heart, at heart, heart and soul &c H0674
+  in one's heart, at heart, heart and soul
 
 F:
   Sanskrit: pudgala [person]

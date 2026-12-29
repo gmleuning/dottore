@@ -5,31 +5,31 @@ Gloss: Drama in which characters rise above every failure and contradiction in c
 HGloss: Comedy, in which the self is master of all, secure and cheerful through every failure and contradiction.
 
 N:
-  comedy; the comic, the comical, comicality, comicalness, the funny, funniness, humour, wit, laughter, mirth, the laughable, the ludicrous, ludicrousness, the ridiculous, ridiculousness, drollery, the absurd, absurdity &c H0462, nonsense, folly, incongruity, eccentricity, anticlimax, bathos, alogy†
+  comedy; the comic, the comical, comicality, comicalness, the funny, funniness, humour, wit, laughter, mirth, the laughable, the ludicrous, ludicrousness, the ridiculous, ridiculousness, drollery, the absurd, absurdity, nonsense, folly, incongruity, eccentricity, anticlimax, bathos, alogy†
   the comic spirit, comic subjectivity, the laughing subject, the contrast of end and means, the contrast of essence and appearance, the self-dissolution of folly, self-destroying aims, the nullity of the finite, the victory of subjectivity, self-assurance, self-confidence, self-security, cheerfulness, serenity, good humour, infinite light-heartedness, blessed ease, imperturbable good cheer, the comic hero, the happy ending
   black comedy, dark comedy, gallows humour, blue comedy, cringe comedy, deadpan, dry humour, observational humour, surreal humour, absurdist humour, self-deprecating humour
   repartee, banter, badinage, persiflage, raillery, irony, sarcasm, satire, mockery, derision, ridicule
-  tomfoolery, horseplay, high jinks, monkey business, clowning, clownery, foolery, buffoonery &c H0674, slapstick, jocoseness†
+  tomfoolery, horseplay, high jinks, monkey business, clowning, clownery, foolery, buffoonery, slapstick, jocoseness†
   the comic muse, Thalia, the sock, comic drama, comic poetry, Old Comedy, Middle Comedy, New Comedy, Attic comedy, Aristophanic comedy, Atellan farce
   comedy of manners, comedy of intrigue, comedy of character, comedy of humours, comedy of errors, high comedy, low comedy, sentimental comedy, romantic comedy, screwball comedy, tragicomedy
-  farce &c H1176, burlesque &c H0946, parody, travesty, travestie†, caricature, mock epic, mock-heroic, lampoon, spoof, send-up, take-off, mockumentary
+  farce &c H1176, burlesque &c H0930, parody, travesty, travestie†, caricature, mock epic, mock-heroic, lampoon, spoof, send-up, take-off, mockumentary
   commedia dell'arte, harlequinade, pantomime, Punch and Judy, vaudeville, music hall, revue, extravaganza, burletta†, comedietta†, comic opera, operetta, opera buffa
   stand-up, sketch comedy, sketch, skit, sitcom, improv, roast, one-man show, comic strip, cartoon, fabliau, jestbook†, jokebook, quib†
   comic relief, comic timing, laugh track, sense of humour
   practical joke, prank, hoax, caper, escapade, lark, fredaine†
   comedian, comedienne, comic, stand-up comic, comic actor, comic performer, comic poet, humorist, wag, joker, jokester, joke-teller, punster, quipster, wisecracker, banterer, epigrammatist, reparteeist†, bel esprit, wit-snapper, wit-cracker†, witworm†, witling†, Joe Miller, drole de corps†, gaillard, spark, life of the party, practical joker, prankster
   satirist, parodist, lampooner, caricaturist, mimic, impersonator, impressionist, persifleur†, grimacier†, dawplucker†, Thersites
-  buffoon &c H0946, merry-andrew, jack-pudding, mountebank, charlatan, tumbler, acrobat, posturemaster†, mime, pantomimist &c H1176, zany†, madcap, scaramouch
-  fool &c H0457, jester, court jester, king's fool, licensed fool, natural fool, wise fool, motley fool, wearer of the cap and bells, wearer of the motley
+  buffoon, merry-andrew, jack-pudding, mountebank, charlatan, tumbler, acrobat, posturemaster†, mime, pantomimist &c H1183, zany†, madcap, scaramouch
+  fool, jester, court jester, king's fool, licensed fool, natural fool, wise fool, motley fool, wearer of the cap and bells, wearer of the motley
   trickster, rogue, picaro, scapegrace, wiseacre, wise guy, smartass [Vulg.], rashling†
   stock comic figure, stock character, miles gloriosus, braggart soldier, senex iratus, clever slave, parasite, flatterer, misanthrope, hypocrite, pedant, nutty professor, fop, dandy, coxcomb, jack a dandy, prude, virago, shrew, yokel [Slang], bumpkin, brabbler†
   schlemiel [Slang], schlimazel, nebbish, original, oddity, queer fish, odd fish, quiz, square toes, old fogey, old monkey, fogey monkey, fogy monkey
   clown, bozo [Slang], circus clown, whiteface, Auguste, hobo clown, tramp clown, rodeo clown
   harlequin, columbine, Pierrot, pantaloon, Scaramouche, Scapin, the Doctor, the Captain, Punch, Punchinello, pickle-herring†, jack in the green, pulcinello†
   sacred clown, ritual clown, ceremonial clown, contrary, Plains contrarian, Blackfoot Contrary, Heyoka, Koshare, Kuruna, Koyemshi, Newekwe, Paiakyamu, Tsuku, Chiffoneti, Pueblo clowns, kachina clowns
-  figure of fun, butt, butt of the joke, laughingstock, jestingstock†, gazingstock†, game, fair game, April fool &c H0712
+  figure of fun, butt, butt of the joke, laughingstock, jestingstock†, gazingstock†, game, fair game, April fool
   laugh, belly laugh, guffaw, roar, howl, hoot, whoop, crow, cackle, chortle, snort, chuckle, giggle, titter, snigger, snicker, grin, smile, cachinnation†
-  joke, jest &c H0946, gag, quip, crack, wisecrack, one-liner, witticism, bon mot, mot, sally, epigram, aphorism
+  joke, jest, gag, quip, crack, wisecrack, one-liner, witticism, bon mot, mot, sally, epigram, aphorism
   pun, double entendre, innuendo, malapropism, hyperbole, understatement, paragram†, calembour†, amphiboly†, amphibology†, ambilogy†, ambiloquy†, missaying†, antiphrasis†, turlupinade†
   punchline, laugh line, running gag, running joke, callback, inside joke, in-joke, private joke, shtick, comic bit, comic routine, pratfall, double take
   Aristophanes, the Clouds, the Birds, the Frogs, Menander, Plautus, Terence, Shakespeare's comedies, Falstaff, Cervantes, Don Quixote, Molière
@@ -44,10 +44,10 @@ V:
   mock, deride, laugh at, ridicule, turn into ridicule, make sport of, poke fun, lampoon, roast, jibe, satirize, expose, unmask
 
 Adj:
-  comic, comical, farcical, humorous, witty &c H0946, ludicrous, laughable
-  ridiculous, droll, funny, pour rire, grotesque, odd, whimsical, fanciful, fantastic, queer, quaint, bizarre, screaming, eccentric &c H0075, strange, outlandish, out of the way, weird
-  attic, quick-witted, nimble-witted, smart, jocular, jocose, facetious, waggish, kidding, joking, puckish, playful &c H0674, merry and wise, pleasant, sprightly, light, spirituel, sparkling, epigrammatic, full of point
-  derisory, derisive, mocking, sarcastic, ironic, ironical, quizzical, Hudibrastic†, scurrilous &c H0537
+  comic, comical, farcical, humorous, witty, ludicrous, laughable
+  ridiculous, droll, funny, pour rire, grotesque, odd, whimsical, fanciful, fantastic, queer, quaint, bizarre, screaming, eccentric, strange, outlandish, out of the way, weird
+  attic, quick-witted, nimble-witted, smart, jocular, jocose, facetious, waggish, kidding, joking, puckish, playful, merry and wise, pleasant, sprightly, light, spirituel, sparkling, epigrammatic, full of point
+  derisory, derisive, mocking, sarcastic, ironic, ironical, quizzical, Hudibrastic†, scurrilous
   extravagant, outre, monstrous, preposterous, mock heroic
   amusing, entertaining, diverting, jovial, jolly, lusory†, rompish†, ludibrious†
   deadpan, slapstick, screwball, absurdist, surreal, tragicomic

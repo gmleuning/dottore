@@ -6,7 +6,7 @@ HGloss: The ceremony by which the bond is made, the declaration of consent befor
 
 N:
   ceremony; wedding, marriage ceremony, solemnization, nuptials, rite, vows, exchange of vows, sacrament, espousals, betrothal, banns
-  match, betrothment &c H0692, Hymen, bridal†, spousals, leading to the altar, nuptial benediction, epithalamium, sealing
+  match, betrothment, Hymen, bridal†, spousals, leading to the altar, nuptial benediction, epithalamium, sealing
   observance, solemnity
   form, formality
   celebration, jubilee, commemoration
@@ -15,7 +15,7 @@ N:
 
 V:
   solemnize, wed, officiate, celebrate, exchange vows, publish the banns
-  marry, join, handfast†, couple &c H0271, tie the nuptial knot, give away, give away in marriage, seal, ally, betroth &c H0692, bid the banns, be asked in church
+  marry, join, handfast†, couple, tie the nuptial knot, give away, give away in marriage, seal, ally, betroth, bid the banns, be asked in church
   signalize, do honor to, commemorate, hallow
   wive, take to oneself a wife, be married, pair off, espouse, lead to the hymeneal altar, take 'for better for worse', give one's hand to, bestow one's hand upon
   declare

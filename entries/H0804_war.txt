@@ -12,10 +12,10 @@ N:
   tug of war &c H0522, service, campaigning, active service, tented field, fire cross, trumpet, clarion, bugle, pibroch, slogan, war-cry, war-whoop, battle cry, beat of drum, rappel, tom-tom, calumet of war, word of command, password, watchword
   combatant
   camouflage, mimicry, hiding place, secret place, secret drawer, recess, hold, holes and corners, closet, crypt, adytum, oubliette, retrocession
-  ambush, ambuscade, stalking horse, lurking hole, lurking place, secret path, back stairs, retreat &c H0782
+  ambush, ambuscade, stalking horse, lurking hole, lurking place, secret path, back stairs, retreat
   screen, cover, shade, blinker, veil, curtain, blind, cloak, cloud
-  pitfall &c H0144, trap &c H0712
-  opponent, antagonist, adversary, adverse party, opposition, enemy &c H0539, the other side
+  pitfall, trap &c H0712
+  opponent, antagonist, adversary, adverse party, opposition, enemy, the other side
   oppositionist, obstructive, brawler, wrangler, brangler†, disputant, filibuster, obstructionist
   malcontent, Jacobin, Fenian, demagogue, reactionist†
   competitor, corrival†, prizer†
@@ -39,7 +39,7 @@ V:
   serve, see service, be on service, be on active service, wield the sword, shoulder a musket, smell powder, be under fire, spill blood, imbrue the hands in blood, on the warpath
   carry on war, carry on hostilities, keep the field, fight the good fight, fight it out, fight like devils, fight one's way, fight hand to hand, sell one's life dearly, pay the ferryman's fee
   blend in, blend into the background
-  lie in ambush &c H0664, lie in wait for, lurk, set a trap for &c H0712
+  lie in ambush, lie in wait for, lurk, set a trap for &c H0712
   invade, set upon, fall upon, enter the lists
   assume the offensive, take the offensive, be the aggressor, become the aggressor, strike the first blow, draw first blood, throw the first stone at, lift a hand against, draw the sword against, advance against, march against, march upon, harry, come on, show fight
   strike at, poke at, thrust at, aim a blow at, deal a blow at, give one a blow, fetch one a blow, fetch one a kick, give one a kick, have a cut at, have a shot at, take a cut at, take a shot at, have a fling at, have a shy at, be down upon, pounce upon, fall foul of, launch out against, bait, slap on the face, make a thrust at, make a pass at, make a set at, make a dead set at, bear down upon, clapperclaw†
@@ -50,15 +50,15 @@ V:
   aim at, draw a bead on
   fire upon, fire at, fire a shot at, shoot at, pop at, level at, let off a gun at, open fire, pepper, bombard, shell, pour a broadside into, fire a volley, fire red-hot shot, spring a mine
   throw a stone, throw stones at, stone, lapidate†, pelt, hurl at, hurl against, hurl at the head of, besiege, beleaguer, lay siege to, invest, open the trenches, plant a battery, sap, mine, board, scale the walls
-  cut and thrust, bayonet, butt, kick, strike &c H0244, whip &c H0719
-  assail, impugn, malign &c H0606
+  cut and thrust, bayonet, butt, kick, strike &c H0244, whip
+  assail, impugn, malign
   bomb, rocket, blast
   nuke, carpet-bomb, take out, blow away
 
 Adj:
   warlike, martial, bellicose, belligerent, military, hostile
   unpacific†, unpeaceful†, combative, armigerous†, militant, soldier-like, soldierly
-  competitive, rival, contentious &c H0522, quarrelsome &c H0406, pugnacious, pugilistic, gladiatorial, palestric, palestrical†, exceptious†
+  competitive, rival, contentious &c H0522, quarrelsome, pugnacious, pugilistic, gladiatorial, palestric, palestrical†, exceptious†
   contending, armed, armed to the teeth, armed cap-a-pie, sword in hand, under arms, up in arms, at war with, bristling with arms, in battle array, in open arms, in the field, embattled, battled
   camouflaged, hidden, concealed
   attacking, aggressive, offensive, obsidional†

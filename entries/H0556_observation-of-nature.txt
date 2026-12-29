@@ -7,9 +7,9 @@ HGloss: Observing reason in nature: description, marks, laws, the organic and it
 N:
   observation of nature; natural history, natural science, naturalism, botany, zoology &c H0375, mineralogy, description of nature, Linnaean classification, marks, characteristics, distinguishing features, organic and inorganic
   biology, physiology, naturalist
-  experiment, essay &c H0678, analysis &c H0669, screen, trial, tentative method, tâtonnement
+  experiment, essay, analysis &c H0217, screen, trial, tentative method, tâtonnement
   verification, probation, proof, criterion, diagnostic, test, probe, crucial test, acid test, litmus test
-  crucible, reagent, check, touchstone, pix, ordeal, ring, litmus paper, curcuma paper†, turmeric paper, test tube, analytical instruments &c H0208
+  crucible, reagent, check, touchstone, pix, ordeal, ring, litmus paper, curcuma paper†, turmeric paper, test tube, analytical instruments
   empiricism, rule of thumb
   feeler, trial balloon, pilot balloon, messenger balloon, scout, straw to show the wind
   speculation, random shot, leap in the dark
@@ -20,7 +20,7 @@ N:
   epidemiological survey [Med.], retrospective analysis, retrospective survey, prospective survey, prospective analysis, statistical analysis
   literature search, library research
   tryout, audition
-  discovery &c H0671, measurement &c H0071, evidence &c H0780
+  discovery, measurement &c H0071, evidence
   deduction, induction, abduction
   description, classification, the search for laws, the distinguishing marks, the organic and the inorganic
   taxonomy, systematics
@@ -30,7 +30,7 @@ V:
   class, tabulate, index
   try, try out, assay, make an experiment, make a trial of, give a trial to, put on trial, subject to trial, experiment upon, rehearse, put to the test, bring to the test, submit to the test, submit to the proof, prove, verify, touch, practice upon, try one's strength, road-test, test drive, take for a spin, test fly
   grope, feel one's way, grope for one's way, fumble, tâtonner, put out a feeler, throw out a feeler, send up a trial balloon, send up a pilot balloon, see how the land lies, get the lay of the land, test the waters, feel out, sound out, take the pulse, see, check out, see how the wind blows, consult the barometer, feel the pulse, fish for, bob for, cast for, beat about for, angle, trawl, cast one's net, beat the bushes
-  try one's fortune &c H0678, explore &c H0669
+  try one's fortune, explore &c H0669
   look for laws
 
 Adj:

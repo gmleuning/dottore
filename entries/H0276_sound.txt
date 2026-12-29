@@ -11,7 +11,7 @@ N:
   noise, strain, accent, twang, intonation, cadence, sonorousness, audibility, voice &c H0664, aspirate, ideophone†, rough breathing
   libration, motion of a pendulum, nutation, undulation, pulsation, pulse
   faintness, faint sound, whisper, breath, undertone, underbreath†, murmur, susurration, still small voice
-  silence, stillness &c H0240, peace, lull, muteness &c H0664, solemn silence, awful silence, dead silence, deathlike silence
+  silence, stillness, peace, lull, muteness, solemn silence, awful silence, dead silence, deathlike silence
   thud, thump, dead sound, nonresonance†, muffled drums, cracked bell, damper, silencer
   sibilance, sibilation, zip, sternutation†
   goose, serpent, snake
@@ -30,8 +30,8 @@ V:
   be loud, swell, boom, thunder, fulminate, roar, detonize†
   hum, trill, shake, tick, beat
   produce sound, make a noise, give out sound, emit sound
-  be silent, hold one's tongue &c H0664
-  render silent, stifle, muffle, stop, muzzle, put to silence &c H0664
+  be silent, hold one's tongue
+  render silent, stifle, muffle, stop, muzzle, put to silence
   sound dead, stop the sound, damp the sound, deaden the sound, deaden the reverberations, dampen the reverberations
   hiss, whiz, rustle, fizz, fizzle, wheeze, whistle, snuffle, squash, sneeze, sizzle, swish
   grate, jar, burr, pipe, jangle, clank, scream, yelp, brangle†

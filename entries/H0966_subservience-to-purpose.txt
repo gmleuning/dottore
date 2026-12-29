@@ -5,19 +5,19 @@ Gloss: The dependence of a building on the use it serves.
 HGloss: The building's subordination to an end not its own, the image of the god it shelters.
 
 N:
-  subservience to purpose; serviceability, function &c H0763, utility &c H0208, instrumentality, fitness &c H0099
+  subservience to purpose; serviceability, function, utility &c H0208, instrumentality, fitness &c H0967
   usefulness, service, use, applicability, subservience &c H0208
   expedience, expediency, propriety
   functionality, dependence, subordination, means to an end, external purpose, purposiveness
 
 V:
   serve, subserve &c H0208, accommodate
-  avail, conduce &c H0405, answer a purpose, serve a purpose
+  avail, conduce, answer a purpose, serve a purpose
   minister to, depend on, answer, be of use
 
 Adj:
   subservient &c H0208, serviceable, functional, instrumental
-  useful &c H0208, conducive &c H0405, subsidiary &c H0792
+  useful &c H0208, conducive, subsidiary
   ministerial
   dependent, subordinate, purposive
   ancillary

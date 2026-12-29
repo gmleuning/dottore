@@ -5,9 +5,9 @@ Gloss: A person's inborn talents and inclinations.
 HGloss: The natural bent of the individual, talent and genius as an inborn gift, which needs cultivation to become actual.
 
 N:
-  natural disposition; aptitude &c H0476, talent, gift, genius, flair, bent &c H0404, knack, inclination, propensity &c H0404, proclivity, predisposition, penchant &c H0678, leaning, tendency, nature, natural bent, instinct, natural ability, faculty, endowment, forte
-  aptness, proneness, turn, tone, bias, set, leaning to, liability &c H0144, quality, idiocrasy†, cast, grain, drift &c H0240, conduciveness, conducement†, applicability &c H0208, subservience &c H0208
-  cleverness, ability, ingenuity, parts, talents, intelligence &c H0648, sharpness, readiness &c H0406, invention &c H0658, turn for, capacity for, genius for, felicity, habilitation
+  natural disposition; aptitude &c H0869, talent, gift, genius, flair, bent, knack, inclination, propensity, proclivity, predisposition, penchant &c H0678, leaning, tendency, nature, natural bent, instinct, natural ability, faculty, endowment, forte
+  aptness, proneness, turn, tone, bias, set, leaning to, liability, quality, idiocrasy†, cast, grain, drift, conduciveness, conducement†, applicability &c H0208, subservience &c H0208
+  cleverness, ability, ingenuity, parts, talents, intelligence &c H0648, sharpness, readiness &c H0871, invention &c H0658, turn for, capacity for, genius for, felicity, habilitation
   disposition, temper, temperament, diathesis, idiosyncrasy, cast of mind
   animus, frame of mind, humor, mood, vein
   partiality, predilection

@@ -7,9 +7,9 @@ HGloss: Space's first negation, the point, which is spatial yet not extended; it
 N:
   point; spot, dot, speck, pinpoint, pin prick, jot, tittle, iota, locus, position, location, coordinate, vertex, node; dimensionless point, geometrical point, mathematical point; negation of space, morceau, cantlet†, gobbet†, snick, scrag, doit
   inextension†, nonextension†
-  material point, atom &c H0056, particle
+  material point, atom &c H0040, particle
   place, locality &c H0239
-  fragment &c H0132, powder &c H0270, point of a pin, minutiae &c H0093
+  fragment &c H0132, powder, point of a pin, minutiae &c H0093
   apex
   station
   shred, whit, mite

@@ -5,7 +5,7 @@ Gloss: The relation between what something contains and the form in which that c
 HGloss: Content as the unity of form and matter, indifferent to form yet only in it.
 
 N:
-  form and content; content, substance, subject matter, matter, material, meaning, import, purport, sense, signification, tenor, gist, burden, drift, message, theme, topic, argument; form, form of presentation, expression, style, manner, mode, vehicle, medium, structure &c H0270, shape, packaging, wrapping, container, vessel; signifier and signified; letter and spirit; husk and kernel; the medium is the message
+  form and content; content, substance, subject matter, matter, material, meaning, import, purport, sense, signification, tenor, gist, burden, drift, message, theme, topic, argument; form, form of presentation, expression, style, manner, mode, vehicle, medium, structure, shape, packaging, wrapping, container, vessel; signifier and signified; letter and spirit; husk and kernel; the medium is the message
   significance
   subject, thesis
   figure, conformation, configuration, formation, cast, mold
@@ -13,7 +13,7 @@ N:
   text, sum and substance
   turn of expression
   method, fashion
-  contents, cargo, lading, freight, shipment, load, bale, jag, cartload, shipload, cup of, basket of, inside &c H0230, stuffing, ullage
+  contents, cargo, lading, freight, shipment, load, bale, jag, cartload, shipload, cup of, basket of, inside, stuffing, ullage
 
 V:
   express, convey, embody, carry, contain, mean, signify, import; formulate, frame, couch, phrase, word, put into words, shape, package

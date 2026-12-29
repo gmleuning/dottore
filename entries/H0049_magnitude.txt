@@ -5,7 +5,7 @@ Gloss: Definiteness that makes no difference to what a thing is; amount, size or
 HGloss: Quantity: determinateness become indifferent to being, a limit that is no limit, the truth of quality.
 
 N:
-  magnitude, quantity; amount, size &c H0230, extent, dimension, dimensions, bulk, mass, volume, measure, proportion, scale, sum, total, number &c H0057, degree &c H0058, quantum &c H0056; how much, how many; muchness, largeness, greatness &c H0056, smallness
+  magnitude, quantity; amount, size, extent, dimension, dimensions, bulk, mass, volume, measure, proportion, scale, sum, total, number &c H0057, degree &c H0058, quantum &c H0056; how much, how many; muchness, largeness, greatness &c H0056, smallness
   indifference to quality; quantification, mensuration, metrics, measurement, metrology; mathematics, arithmetic, geometry, fluxions, admeasurement, stereometry†, hypsometry†
   expanse &c H0230, proportions
   amplitude, substance, strength, force

@@ -13,7 +13,7 @@ N:
   lawyer, attorney, legal counsel &c H0780
   legal process, form, formula, formality, rite, arm of the law, habeas corpus
   court
-  constitutionalism, constitutionality, justice &c H0685
+  constitutionalism, constitutionality, justice &c H0717
   legality, legitimacy, legitimateness
   posited right, the legal code
 
@@ -23,7 +23,7 @@ V:
 
 Adj:
   positive, statutory, codified, legislated, legal
-  legitimate, vested, constitutional, chartered, legalized, lawful &c H0782, statutable†, legislatorial†, legislative, regulatory, regulated
+  legitimate, vested, constitutional, chartered, legalized, lawful, statutable†, legislatorial†, legislative, regulatory, regulated
   enacted
 
 Adv:

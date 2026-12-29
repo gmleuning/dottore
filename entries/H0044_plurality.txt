@@ -8,15 +8,15 @@ N:
   plurality; many ones; multiplication, proliferation, multiplicity, many, the many, manifold; dispersion, dispersal, diaspora, scattering, fragmentation, pulverization, atomization, splintering, fission; self-division, self-differentiation, diremption; fecundity, budding, gemmation
   multitude, numerosity, legion, host
   greater number, majority
-  disjunction &c H0305, divergence &c H0240, dissemination, diffusion, dissipation, distribution, apportionment &c H0689, circumfusion†, interspersion, interjacence†, intercurrence†, intervenience†, interlocation†
+  disjunction &c H0305, divergence &c H0101, dissemination, diffusion, dissipation, distribution, apportionment, circumfusion†, interspersion, interjacence†, intercurrence†, intervenience†, interlocation†
   separation, detachment, division, subdivision
   the many units
 
 V:
   repel; multiply, proliferate, pluralize, reproduce, replicate; scatter, disperse, fragment, atomize, split, splinter, divide, fission; self-divide
   disseminate, diffuse, spread, distribute
-  push from, drive from &c H0244, chase, dispel, retrude†, abduce, abduct, send away
-  diverge, divaricate, radiate, ramify, branch off, glance off, file off, fly off, fly off at a tangent, deviate &c H0240, part &c H0305
+  push from, drive from &c H0046, chase, dispel, retrude†, abduce, abduct, send away
+  diverge, divaricate, radiate, ramify, branch off, glance off, file off, fly off, fly off at a tangent, deviate, part &c H0305
 
 Adj:
   many, numerous, multiple, manifold, plural, multitudinous; dispersive, fissile, fissiparous; atomistic, fragmented, scattered

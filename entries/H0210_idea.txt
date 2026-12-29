@@ -5,7 +5,7 @@ Gloss: The full agreement of a concept with its reality; truth in the strongest 
 HGloss: The concept and its objectivity in absolute unity: the idea, which is the true, and its process.
 
 N:
-  idea; truth, the true, adequation, agreement of concept and reality, correspondence, fit, harmony; ideal, perfection &c H0209, paradigm, archetype, exemplar, model, pattern, form; what a thing ought to be, the thing as it should be; reason; unity of subject and object, subject-object
+  idea; truth, the true, adequation, agreement of concept and reality, correspondence, fit, harmony; ideal, perfection, paradigm, archetype, exemplar, model, pattern, form; what a thing ought to be, the thing as it should be; reason; unity of subject and object, subject-object
   notion, conception, thought, formative notion
   prototype, standard
   entirety, unity
@@ -20,7 +20,7 @@ V:
 
 Adj:
   ideal, true, perfect, adequate, fitting, corresponding, consummate, archetypal, exemplary, paradigmatic, rational, real
-  actual &c H0004, veritable
+  actual &c H0138, veritable
   faultless
 
 Adv:

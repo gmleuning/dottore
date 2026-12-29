@@ -29,14 +29,14 @@ V:
 Adj:
   linear, lineal, straight, rectilinear, curvilinear, one-dimensional, filiform, threadlike
   longitudinal, oblong
-  rectilineal†, direct, even, right, true, unbent, virgate, undeviating, unturned, undistorted, unswerving, straight as an arrow &c H0240, inflexible &c H0272
+  rectilineal†, direct, even, right, true, unbent, virgate, undeviating, unturned, undistorted, unswerving, straight as an arrow, inflexible &c H0272
   parallel, coextensive, equidistant
   orthogonal, perpendicular, rectangular, uncorrelated
 
 Adv:
-  linearly, in line, in a line &c H0052, lengthwise, end to end
+  linearly, in line, in a line, lengthwise, end to end
   at length, longitudinally, endlong†, along, tandem, in perspective
-  alongside &c H0230
+  alongside
 
 F:
   Latin: linea, facilis descensus averni

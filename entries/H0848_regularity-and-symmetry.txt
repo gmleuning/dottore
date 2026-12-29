@@ -6,9 +6,9 @@ HGloss: The repetition of an identical form, and symmetry, the like joined to th
 
 N:
   regularity and symmetry; regularity, uniformity &c H0100, evenness, repetition, symmetry, balance, bilateral symmetry, correspondence, equilibrium, proportion, parallelism
-  shapeliness, finish, beauty &c H0840, eurythmy, trilateral symmetry, multilateral symmetry, centrality &c H0230
+  shapeliness, finish, beauty &c H0840, eurythmy, trilateral symmetry, multilateral symmetry, centrality
   order, music of the spheres
-  conformity &c H0075
+  conformity &c H0849
   equality, parity
   constancy, clock-work precision, even tenor
   sameness
@@ -19,7 +19,7 @@ V:
   repeat, correspond
 
 Adj:
-  regular &c H0234, uniform, even, symmetrical, symmetric, balanced, proportionate, equal &c H0056
+  regular, uniform, even, symmetrical, symmetric, balanced, proportionate, equal
   parallel, coextensive
   orderly, methodical, systematic
   homogeneous, homologous, consistent, connatural, monotonous, invariable, unchanged, undeviating, unvaried, unvarying

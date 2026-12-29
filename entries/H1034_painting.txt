@@ -7,8 +7,8 @@ HGloss: Painting, the first romantic art, which shows inwardness as appearance o
 N:
   painting; pictorial art, the painter's art, depiction, canvas, panel, fresco, tempera, oil painting, watercolour, the picture
   tableau, cartoon, easel picture, cabinet picture, draught, draft, pencil drawing, water color drawing, etching, pen-and-ink, outline, study
-  pallet, palette, easel, brush, pencil, stump, black lead, charcoal, crayons, chalk, pastel, paint &c H0287, watercolor, body color, oil color, oils, oil paint, varnish &c H0302, priming, gouache, distemper, water glass, enamel, encaustic painting, mosaic, tapestry
-  depicting, drawing, perspective, sciagraphy, skiagraphy†, chiaroscuro &c H0253, composition, treatment
+  pallet, palette, easel, brush, pencil, stump, black lead, charcoal, crayons, chalk, pastel, paint &c H0287, watercolor, body color, oil color, oils, oil paint, varnish, priming, gouache, distemper, water glass, enamel, encaustic painting, mosaic, tapestry
+  depicting, drawing, perspective, sciagraphy, skiagraphy†, chiaroscuro &c H1041, composition, treatment
   historical painting, portrait painting, miniature painting, landscape painting, marine painting, still life, flower painting, scene painting, scenography
   picture gallery, exhibit, studio, atelier, pinacotheca†
   limning, brushwork, easel-picture
@@ -18,7 +18,7 @@ N:
 V:
   paint, depict &c H0838, portray &c H0838, picture, limn, delineate, render, colour
   design, limn draw, sketch, scratch, shade, stipple, hatch, dash off, chalk out, square up, color, dead color, wash, varnish, draw in pencil, paint in oils, stencil
-  represent, depicture†, take a likeness, catch a likeness, hit off, photograph, daguerreotype, snapshot, figure, shadow forth, shadow out, adumbrate, body forth, describe &c H0664, trace, copy, mold
+  represent, depicture†, take a likeness, catch a likeness, hit off, photograph, daguerreotype, snapshot, figure, shadow forth, shadow out, adumbrate, body forth, describe, trace, copy, mold
   draw a picture
   daub
   snap, take a picture, shoot, photoshop, filter, crop, edit

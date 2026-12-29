@@ -14,14 +14,14 @@ N:
   bookworm, bibliophile, bibliomaniac†, bluestocking, bigwig, learned Theban, don
   learned man, literary man, man of learning, man of letters, man of education, man of genius
   antiquarian, antiquary, archaeologist, memorialist
-  sage &c H0648
-  pedant &c H0648, doctrinaire, pedagogue, Dr. Pangloss, pantologist†
+  sage
+  pedant, doctrinaire, pedagogue, Dr. Pangloss, pantologist†
   schoolboy &c H0754
   ignoramus, dunce, wooden spoon, no scholar
-  imbecile, idiot, fool &c H0457, jerk [Slang], nincompoop
+  imbecile, idiot, fool, jerk [Slang], nincompoop
   dilettante, sciolist†, smatterer, dabbler, half scholar, charlatan, wiseacre, Aristarchus, stagirite†
-  greenhorn, amateur &c H0712, novice, tyro &c H0754, numskull
-  lubber &c H0476
+  greenhorn, amateur, novice, tyro &c H0754, numskull
+  lubber
   science, verified belief, warranted certainty
   info
   acquirements
@@ -35,12 +35,12 @@ V:
   acquire, acquire knowledge, pick up
 
 Adj:
-  knowing, knowledgeable, informed, learned &c H0648, erudite, cognizant, epistemic
+  knowing, knowledgeable, informed, learned, erudite, cognizant, epistemic
   instructed, lettered, educated, well informed, well read, enlightened
   cognitive, acroamatic†
   aware of, cognizant of, conscious of, acquainted with, au fait with, au courant
   brought up at the feet of Gamaliel
-  bookless, shallow, ignorant &c H0648
+  bookless, shallow, ignorant
   known, verified, confirmed
   well-versed, versed in, conversant with, well-read, steeped in, at home in
 

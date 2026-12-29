@@ -18,19 +18,19 @@ N:
 V:
   conjecture, surmise, guess, speculate, suppose, suspect, wonder, hazard, venture, hedge, presurmise†, wis†
   divine, presume
-  be probable, give color to, lend color to, point to, imply &c H0780, bid fair &c H1203, stand fair for, stand a good chance, run a good chance
-  think likely, dare say, flatter oneself, expect &c H0648, count upon &c H0669
+  be probable, give color to, lend color to, point to, imply, bid fair, stand fair for, stand a good chance, run a good chance
+  think likely, dare say, flatter oneself, expect, count upon
   be improbable, have a small chance
   question
 
 Adj:
   problematic, problematical, tentative, conjectural, speculative, uncertain, doubtful, dubious, open, moot, possible, hypothetical
   supposable, presumptive, putative
-  undecided, undetermined, open to discussion, in question &c H0669
+  undecided, undetermined, open to discussion, in question
   probable, likely, hopeful, to be expected, in a fair way
   plausible, specious, ostensible, colorable, well-founded, reasonable, credible, easy of belief, presumable, apparent
   improbable, unlikely, contrary to all reasonable expectation, wild, far out, out of sight, heavy
-  rare &c H0234, unheard of, inconceivable, unimaginable, inimaginable†, incredible &c H0534, more than doubtful, strange, bizarre &c H0075
+  rare, unheard of, inconceivable, unimaginable, inimaginable†, incredible &c H0534, more than doubtful, strange, bizarre
   debatable, baffling
 
 Adv:

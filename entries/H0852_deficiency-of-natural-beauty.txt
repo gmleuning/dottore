@@ -7,22 +7,22 @@ HGloss: The defect of natural beauty: the living thing does not show its inner s
 N:
   deficiency of natural beauty; limitation of nature, imperfection of the natural, contingency, the dependence of natural beauty, the need for art, nature's shortfall
   stain, blot, blur
-  blemish, disfigurement, deformity, flaw, defect &c H0020, injury &c H0807, spots on the sun†, eyesore, inconcinnity†
+  blemish, disfigurement, deformity, flaw, defect &c H0020, injury, spots on the sun†, eyesore, inconcinnity†
   imperfection, shortcoming, inadequacy, want, insufficiency, limitation, finitude, dependence
 
 V:
-  fall short &c H0028, lack, fail
-  disfigure &c H0807, speckle, bespeckle†
+  fall short, lack, fail
+  disfigure, speckle, bespeckle†
   be wanting
 
 Adj:
-  deficient &c H0132, imperfect &c H0020, contingent, limited, wanting
+  deficient, imperfect &c H0020, contingent, limited, wanting
   incomplete, defective
   insufficient, inadequate
-  faulty, crude &c H0208
-  pitted, freckled, discolored, blobber-lipped, bloodshot, injured &c H0807
-  foul &c H0761, dingy &c H0287, gaudy &c H0287, disfigured
-  frightful, hideous, odious, uncanny, forbidding, repellant, repulsive, repugnant, grotesque, bizarre, horrid, horrible, shocking &c H0674
+  faulty, crude
+  pitted, freckled, discolored, blobber-lipped, bloodshot, injured
+  foul, dingy &c H0287, gaudy &c H0287, disfigured
+  frightful, hideous, odious, uncanny, forbidding, repellant, repulsive, repugnant, grotesque, bizarre, horrid, horrible, shocking
   finite
   lacking, horrific, horrifying, depleted
 

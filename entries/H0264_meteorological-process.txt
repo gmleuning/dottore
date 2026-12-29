@@ -12,7 +12,7 @@ N:
   ice, snowflake, snow crystal, snow drift, hailstone, rime, frost, hoar frost, white frost, hard frost, sharp frost, barf, glaze, lolly, icicle, thick-ribbed ice, fall of snow, heavy fall, iceberg, icefloe, floe berg, glacier, nevée, serac, pruina†, snowdrift
   draught, flatus, afflatus, efflation†, eluvium†, air, breath, breath of air, puff, whiff, zephyr, breeze, drift, aura, stream, current, jet stream, undercurrent
   rise and fall of the barometer, isobar
-  turmoil &c H0198, ferment &c H0240, rough weather, earthquake, volcano, thunderstorm, ventosity†
+  turmoil, ferment, rough weather, earthquake, volcano, thunderstorm, ventosity†
   the atmospheric process, the tension of the elements
   elements, bolt
   icing, twister, westerly
@@ -26,7 +26,7 @@ V:
 
 Adj:
   meteorological, atmospheric, climatic, climatological, stormy, tempestuous, rainy, cloudy, clear, fair, foul, inclement, clement, meandry†, meandrous†, streamy, stillicidous†, stillatitious†
-  blowing, windy, flatulent, breezy, gusty, squally, blustering, boisterous &c H0133
+  blowing, windy, flatulent, breezy, gusty, squally, blustering, boisterous
   airy, aerial, aeriform, weatherwise
   wet, sunny, foggy, misty, snowy, icy, humid, muggy, sticky, chilly, nippy, freezing, baltic [Slang], boiling, roasting, scorching, sweltering, mild, balmy, grey, gray, algid†
 

@@ -7,7 +7,7 @@ HGloss: The parable, proverb and apologue, a common occurrence given a higher me
 N:
   parable, proverb, apologue
   trope, metaphor, simile, personification
-  reflection &c H0653, conclusion &c H0671, golden rule &c H0779, principle, profession of faith &c H0669, settled principle, accepted principle, formula
+  reflection, conclusion, golden rule, principle, profession of faith, settled principle, accepted principle, formula
   first principles, a priori fact, assumption &c H0669
   axiom, theorem, scholium, truism, postulate
 

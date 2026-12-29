@@ -6,20 +6,20 @@ HGloss: The posited identity of space and time, the here that is a now; place is
 
 N:
   place; location, position, situation, site, spot, point, station, seat, locale, locality, venue, whereabouts, address; here-now; placement, emplacement, positioning; place as boundary of the containing body [Aristotle]
-  ground, bearings &c H0240
+  ground, bearings
   status, latitude and longitude, footing, standing, standpoint, stage, aspect, attitude, posture, pose
-  lieu, dot, niche, nook &c H0279, hole, pigeonhole, compartment, premises, precinct, area, courtyard, square, abode &c H0742, coign†
+  lieu, dot, niche, nook, hole, pigeonhole, compartment, premises, precinct, area, courtyard, square, abode, coign†
   displacement, elocation†, transposition
-  ejectment &c H0240, exile &c H0539, removal &c H0240
-  misplacement, dislocation &c H0198, fish out of water
+  ejectment, exile, removal &c H0240
+  misplacement, dislocation, fish out of water
   locating
   ubiety, ubiquitariness†
 
 V:
-  place, put, set, lay, locate, situate, station, position, site, post, plant &c H0240, install, lodge, stand, post up afficher†
+  place, put, set, lay, locate, situate, station, position, site, post, plant, install, lodge, stand, post up afficher†
   localize, make a place for, quarter, house, stow, establish, fix, pin, root, graft, shelve, pitch, camp, lay down, deposit, reposit†, cradle, moor, tether, picket, pack, tuck in, embed, imbed, vest, invest in
   displace, misplace, displant†, dislodge, disestablish, ablegate†, set aside, remove, take away, cart away, take off, draft off, lade
-  unload, empty &c H0240, transfer &c H0240, dispel
+  unload, empty, transfer &c H0240, dispel
   vacate, depart &c H0240
   ensconce, ensconce oneself, nestle, settle in
 

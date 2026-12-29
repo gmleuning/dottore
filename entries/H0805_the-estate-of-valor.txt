@@ -7,9 +7,9 @@ HGloss: The military estate, the estate of valour, whose virtue is courage.
 N:
   the estate of valour; the military, the army, the soldiery, the warrior class, standing army, military estate, officers, knights, valour, bravery, courage
   armed force, troops, soldiery, military forces, sabaoth, regulars, the line, troops of the line, militia, yeomanry, volunteers, trainband, fencible, auxiliary, bersagliere†, garde-nationale, minuteman, auxiliary forces, reserve forces, reserves, national guard, gendarme, beefeater, guards, guardsman, yeomen of the guard, life guards, household troops, sbirro†, alguazil†, kavass†, lictor
-  valor, resoluteness, boldness, spirit, daring, gallantry, intrepidity, contempt of danger, defiance of danger, derring-do, audacity, rashness &c H0679, dash, defiance &c H0522, confidence, self-reliance
+  valor, resoluteness, boldness, spirit, daring, gallantry, intrepidity, contempt of danger, defiance of danger, derring-do, audacity, rashness, dash, defiance &c H0522, confidence, self-reliance
   prize fighter, pugilist, boxer, bruiser, the fancy, gladiator, athlete, wrestler, fighting-cock, game-cock, warrior, soldier, fighting man, Amazon, man at arms, armigerent†, campaigner, veteran, swordsman, sabreur†, redcoat, military man, Rajput
-  arms, weapon, deadly weapon, armament, armaments, armature, panoply, stand of arms, armor &c H0804, armory &c H0766
+  arms, weapon, deadly weapon, armament, armaments, armature, panoply, stand of arms, armor &c H0804, armory
   ammunition, powder, powder and shot, cartridge, ball cartridge, cartouche, fireball, villainous saltpeter, dumdum bullet
   explosive, gunpowder, guncotton, mercury fulminate, picrates, pentaerythritol tetranitrate, PETN
   high explosive, trinitrotoluene, TNT, dynamite, melinite†, cordite, lyddite, plastic explosive, plastique, pyroxyline†
@@ -17,22 +17,22 @@ N:
   club, mace, truncheon, staff, bludgeon, cudgel, life preserver, shillelah, sprig, hand staff, quarter staff, bat, cane, stick, knuckle duster, billy, blackjack, sandbag, waddy, bourdon, lathi, fasces
   gun, firearms, artillery, ordnance, siege train, battering train, park, battery, cannon, gun of position, heavy gun, mortar, howitzer, carronade, culverin, basilisk, falconet, jingal†, swivel, pederero†, petard, torpedo, infernal machine, smooth bore, rifled cannon, Armstrong gun, Lancaster gun, Paixhan gun, Whitworth gun, Parrott gun, Krupp gun, Gatling gun, Maxim gun, machine gun, pompom, ten pounder
   small arms, musket, musketry, firelock†, rifle, fusil, caliver, carbine, blunderbuss, musketoon, Brown Bess, matchlock, harquebuss†, arquebus, haguebut†, pistol, postolet†, petronel†, small bore, breach-loader, muzzle-loader, revolver, repeater, Minis rifle, Enfield rifle, Flobert rifle, Westley Richards rifle, Snider rifle, Martini-Henry rifle, Lee-Metford rifle, Lee-Enfield rifle, Mauser rifle, magazine rifle, needle gun, chassepot, wind gun, air gun, automatic gun, automatic pistol, escopet†, escopette†, gunflint, gun-lock, hackbut†, shooting iron, six-shooter, shotgun, Uzzi, assault rifle, Kalashnikov
-  bow, crossbow, balister†, catapult, sling, battering ram &c H0244, gunnery, ballistics &c H0240
+  bow, crossbow, balister†, catapult, sling, battering ram, gunnery, ballistics &c H0240
   missile, bolt, projectile, shot, ball, grape, grape shot, canister shot, bar shot, cannon shot, langrel shot†, langrage shot†, round shot, chain shot, balista, ballista, slung shot, trebuchet†, trebucket†, bullet, slug, stone, brickbat, grenade, shell, bomb, carcass, rocket, congreve, congreve rocket, shrapnel, levin bolt†, levin brand†, thunderbolt, linstock†
   pike, lance, spear, spontoon†, javelin, dart, jereed†, jerid†, arrow, reed, shaft, boomerang, harpoon, gaff, eelspear†, oxgoad†, weet-weet†, wommerah†, cattle prod, chemical mace
   cowardice, pusillanimity, cowardliness, timidity, effeminacy
   poltroonery, baseness, dastardness†, dastardy†, abject fear, Dutch courage, fear &c H0674, white feather, faint heart, cold feet
   coward, poltroon, sneak, recreant, shy cock, dunghill cock, coistril†, milksop, white liver, lily liver, nidget†, one that cannot say 'boo' to a goose, Bob Acres
-  alarmist, terrorist, pessimist, runagate &c H0678
+  alarmist, terrorist, pessimist, runagate
   recruiting-sergeant
 
 V:
   fight, defend, serve, dare, brave
   be courageous, venture, make bold, face danger, front danger, affront danger, confront danger, brave danger, defy danger, despise danger, mock danger, look in the face, look full in the face, look boldly in the face, look danger in the face, face, meet, meet in front, beard, defy &c H0522
-  guard &c H0782
+  guard
   arm, raise troops, mobilize troops, raise up in arms, take up the cudgels &c H0522, take up arms, fly to arms, appeal to arms, fly to the sword, draw the sword, unsheathe the sword, dig up the hatchet, dig up the tomahawk, go to war, wage war, let slip the dogs of war, cry havoc†, kindle the torch of war, light the torch of war, raise one's banner, raise the fire cross, hoist the black flag, throw away, fling away the scabbard, enroll, enlist, take the field, take the law into one's own hands, do battle, give battle, join battle, engage in battle, go to battle, flesh one's sword, set to, fall to, engage, measure swords with, draw the trigger, cross swords, come to blows, come to close quarters, combat, contend &c H0522, battle with, break a lance with
   see service, be on service, be on active service, campaign, wield the sword, shoulder a musket, smell powder, be under fire, spill blood, imbrue the hands in blood, on the warpath
-  quail &c H0674, be cowardly, be a coward, funk, cower, skulk, flinch, fight shy, slink, turn tail, run away &c H0678, show, the white feather, play at bopeep†
+  quail &c H0674, be cowardly, be a coward, funk, cower, skulk, flinch, fight shy, slink, turn tail, run away, show, the white feather, play at bopeep†
   sacrifice oneself
   fortify, entrench, dig in, garrison, man the walls, engarrison†, intrench†, propugn†
 
@@ -43,7 +43,7 @@ Adj:
   enterprising, adventurous, venturous, venturesome, dashing, heroic
   strategical, internecine
   cowardly, fearful, shy, timid, timorous, skittish, poor-spirited, spiritless, soft, effeminate
-  weak-minded, infirm of purpose &c H0407, weak-hearted, fainthearted, chickenhearted, henhearted†, lilyhearted, pigeon-hearted†, white-livered†, lily-livered, milk-livered†, smock-faced, unable to say 'boo' to a goose
+  weak-minded, infirm of purpose, weak-hearted, fainthearted, chickenhearted, henhearted†, lilyhearted, pigeon-hearted†, white-livered†, lily-livered, milk-livered†, smock-faced, unable to say 'boo' to a goose
   dastard, dastardly, base, craven, sneaking, dunghill, unwarlike, unsoldier-like, earthborn
   in face a lion but in heart a deer
   unmanned, frightened &c H0674

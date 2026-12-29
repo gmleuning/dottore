@@ -13,22 +13,22 @@ N:
   consideration
   idea, notion, conception
   noesis
-  inquiry; request &c H0691; search, research, quest, pursuit &c H0678
+  inquiry; request; search, research, quest, pursuit
   examination, review, scrutiny, investigation, indagation†; perquisition†, perscrutation†, pervestigation†; inquest, inquisition; exploration; ventilation
   sifting; calculation, analysis, dissection, resolution, induction; Baconian method
   strict inquiry, close inquiry, searching inquiry, exhaustive inquiry; narrow search, strict search
   ad referendum; trial
   questioning &c v.; interrogation, interrogatory; interpellation; challenge, cross-examination, catechism; feeler, Socratic method, zetetic philosophy†; leading question; discussion &c (reasoning) H0672
   reconnoitering, reconnaissance; prying &c v.; espionage, espionnage [Fr.]; domiciliary visit, peep behind the curtain; lantern of Diogenes
-  question, query, problem, desideratum, point to be solved, porism†; subject of inquiry, field of inquiry, subject of controversy; point in dispute, matter in dispute; moot point; issue, question at issue; bone of contention &c (discord) H0522; plain question, fair question, open question; enigma &c (secret) H0664; knotty point &c (difficulty) H0028; quodlibet; threshold of an inquiry
-  [person who questions] inquirer, investigator, inquisitor, inspector, querist†, examiner, catechist; scrutator, scrutineer, scrutinizer†; analyst; quidnunc &c (curiosity) H0648 [Lat.]
+  question, query, problem, desideratum, point to be solved, porism†; subject of inquiry, field of inquiry, subject of controversy; point in dispute, matter in dispute; moot point; issue, question at issue; bone of contention; plain question, fair question, open question; enigma &c H0908; knotty point; quodlibet; threshold of an inquiry
+  [person who questions] inquirer, investigator, inquisitor, inspector, querist†, examiner, catechist; scrutator, scrutineer, scrutinizer†; analyst; quidnunc [Lat.]
 
 V:
   think, cogitate, reason, ratiocinate, reflect, ponder, deliberate, consider, conceive
   excogitate†, bestow thought upon, bestow consideration upon, speculate, contemplate, meditate, muse, dream, ruminate, brood over, con over, animadvert, bend the mind, apply the mind &c H0651, digest, hammer at, weigh, perpend†, appreciate, fancy &c H0658
   hold, take, take it, opine, be of opinion, trow†, ween, apprehend, have it, hold a belief, possess, entertain a belief, adopt a belief, imbibe a belief, embrace a belief, get hold of a belief, hazard, foster, nurture a belief, cherish a belief, have an opinion, hold an opinion, entertain an opinion, adopt an opinion, imbibe an opinion, embrace an opinion, get hold of an opinion, hazard an opinion, foster an opinion, nurture an opinion, cherish an opinion
   view as, consider as, take as, hold as, conceive as, regard as, esteem as, deem as, look upon as, account as, set down as
-  argue, discuss, debate, dispute, wrangle, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert &c H0664, canvass, comment upon, moralize upon, spiritualize
+  argue, discuss, debate, dispute, wrangle, argufy†, bandy words, bandy arguments, chop logic, hold an argument, carry on an argument, controvert, canvass, comment upon, moralize upon, spiritualize
   believe, credit, give faith to, give credit to, credence to, see, realize, assume, receive, set down for, take for, esteem, presume
   examine, study, calculate, dip into, dive into, delve into, go deep into, make sure of, probe, sound, fathom, probe to the bottom, probe to the quick, scrutinize, analyze, anatomize, dissect, parse, resolve, sift, winnow, view in all its phases, try in all its phases, thresh out, perstringe†
   make inquiry &c n.; inquire, ask, seek
@@ -36,9 +36,9 @@ V:
   [object is a topic] ask about, inquire about
   scratch the head, slap the forehead
   look into every hole and corner, peer into every hole and corner, pry into every hole and corner; nose; trace up; search out, hunt down, hunt out, fish out, ferret out; unearth; leave no stone unturned
-  seek a clue, seek a clew; hunt, track, trail, mouse, dodge, trace; follow the trail, follow the scent; pursue &c H0678; fish for; feel for
+  seek a clue, seek a clew; hunt, track, trail, mouse, dodge, trace; follow the trail, follow the scent; pursue; fish for; feel for
   investigate; take up an inquiry, institute an inquiry, pursue an inquiry, follow up an inquiry, conduct an inquiry, carry on an inquiry, carry out an inquiry, prosecute an inquiry &c n.; look at, look into; preexamine; agitate
-  bring in question, bring into question, subject to examination; put to the proof; audit, tax, pass in review; take into consideration; take counsel &c H0796
+  bring in question, bring into question, subject to examination; put to the proof; audit, tax, pass in review; take into consideration; take counsel
   demand; put the question, pop the question, propose the question, propound the question, moot the question, start the question, raise the question, stir the question, suggest the question, put forth the question, ventilate the question, grapple with the question, go into a question
   [human object], put to the question, interrogate, pump; subject to interrogation; cross-question, cross-examine; press for an answer; give the third degree; put to the inquisition
   catechize
@@ -50,7 +50,7 @@ Adj:
   thinking, thoughtful, reflective, rational, cogitative, conceptual, noetic
   pensive, meditative, museful†, wistful, contemplative, speculative, deliberative, studious, sedate, introspective, Platonic, philosophical
   indubious†, questionless†
-  inquiry &c v.; inquisitive &c (curious) H0648; requisitive†, requisitory†; catechetical, inquisitorial, analytic; in search of, in quest of; on the lookout for, interrogative, zetetic†; all searching
+  inquiry &c v.; inquisitive; requisitive†, requisitory†; catechetical, inquisitorial, analytic; in search of, in quest of; on the lookout for, interrogative, zetetic†; all searching
   undetermined, untried, undecided; in question, in dispute, in issue, in course of inquiry; under discussion, under consideration, under investigation &c n.; sub judice [Lat.], moot, proposed; doubtful
 
 Adv:

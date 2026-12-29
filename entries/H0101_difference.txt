@@ -5,7 +5,7 @@ Gloss: Distinction; a thing's not being the same as another, or as itself in ano
 HGloss: The negativity of reflection, essence distinguishing itself from itself; absolute difference.
 
 N:
-  difference; distinction, distinctness, otherness, alterity, heterogeneity, dissimilarity &c H0103, unlikeness, disparity &c H0056, discrepancy, divergence, deviation, variance, variation, contrast, discrimination &c H0671, differentiation, diversity &c H0103; nuance, shade of difference, subtlety, fine distinction, hair-splitting, discrepance†
+  difference; distinction, distinctness, otherness, alterity, heterogeneity, dissimilarity &c H0103, unlikeness, disparity, discrepancy, divergence, deviation, variance, variation, contrast, discrimination &c H0671, differentiation, diversity &c H0103; nuance, shade of difference, subtlety, fine distinction, hair-splitting, discrepance†
   variety, disagreement &c H0105, contradistinction, alteration
   dissimilaritude†, dissemblance
   nice distinction, delicate distinction, subtle distinction, differentia
@@ -15,7 +15,7 @@ N:
   variant, variability
 
 V:
-  differ, vary &c H0007, diverge &c H0240, deviate &c H0240, contrast, depart from, be distinct from, be different; distinguish, discriminate, differentiate, tell apart, set apart, mark off, draw a distinction, split hairs
+  differ, vary &c H0007, diverge, deviate, contrast, depart from, be distinct from, be different; distinguish, discriminate, differentiate, tell apart, set apart, mark off, draw a distinction, split hairs
   ablude†, divaricate
   severalize†, draw the line
   alternate, swerve
@@ -25,7 +25,7 @@ Adj:
   diverse, multifarious, varied, modified, various, divers†, all manner of, all kinds of, variform &c H0103, daedal†
   of a different kind, unique
   polymorphous, multiform, diversified, manifold, many-sided
-  another, not the same, unequal &c H0056
+  another, not the same, unequal
 
 Adv:
   differently, otherwise, else, distinctly; on the other hand; with a difference

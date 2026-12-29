@@ -7,10 +7,10 @@ HGloss: The middle is a singular taken in its essential universality, so that li
 N:
   syllogism of analogy; analogy, argument from analogy, analogical reasoning, likeness, resemblance, similitude, parallel, comparison, correspondence, homology, isomorphism, model, metaphor
   similarity, semblance, approximation, parallelism, analogicalness†, homoiousia†, parity
-  simile, type &c H0910, image &c H0838, close resemblance
+  simile, type, image, close resemblance
   association, association of ideas
   correlation &c H0153, affinity
-  conformity &c H0075, agreement &c H0099
+  conformity, agreement
   figure, trope
   analogical inference, reasoning from likeness
   paralogism

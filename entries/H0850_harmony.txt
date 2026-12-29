@@ -5,17 +5,17 @@ Gloss: The agreement of different parts in a whole.
 HGloss: The unity of qualitatively different elements that belong together, as of colours and tones.
 
 N:
-  harmony &c H0537; concord &c H0537, accord &c H0806, consonance, euphony, attunement, agreement &c H0099, unity in variety, balance, coherence, proportion
+  harmony; concord, accord, consonance, euphony, attunement, agreement, unity in variety, balance, coherence, proportion
   emmeleia†, unison, unisonance†, homophony, euphonism†, tonality, consent, part
   concert, understanding, mutual understanding
   symphony, unity
-  consistency, accordance, conformity &c H0075, connaturality†, connaturalness†
+  consistency, accordance, conformity &c H0849, connaturality†, connaturalness†
   concordance
   congruity, concinnity, consentaneousness†
 
 V:
   harmonize, attune, accord, blend, reconcile, chime
-  adjust &c H0056
+  adjust
   symphonize†, tune
   agree, correspond, tally, chime in with
   consort

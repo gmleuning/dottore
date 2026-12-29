@@ -6,7 +6,7 @@ HGloss: Reason that tests laws only by their formal consistency, a measure that 
 
 N:
   reason as testing laws; universalizability test, categorical imperative test, consistency check, formalism, moral formalism, tautological test, the test of noncontradiction; Kantian ethics
-  test &c H0669
+  test
   law-testing reason, the test of consistency, the criterion of non-contradiction, the formal test, universalizability, tautology, examination of laws
 
 V:

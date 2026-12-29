@@ -8,26 +8,26 @@ N:
   abstraction of needs and means; needs, wants, necessities, requirements, demands, desires, luxuries, refinement of needs, multiplication of needs, consumption, satisfaction, fashion, luxury, comfort
   requirement, necessaries, necessaries of life, stress, pinch, sine qua non, matter of necessity, case of need, case of life or death
   scarcity, dearth, poverty, exigency, inanition, starvation, famine, drought
-  intemperance &c H0678, extravagance &c H0679, exorbitance, lavishment†
-  expenditure, exhaustion, dispersion &c H0044, ebb, leakage &c H0240, loss &c H0687, wear and tear, waste, prodigality &c H0679, misuse &c H0688, wasting
-  requisition &c H0691, run upon, call for
-  leisure, convenience, spare time, spare hours, spare moments, vacant hour, time, time to spare, time on one's hands, holiday, relaxation &c H0763, ease
+  intemperance &c H0678, extravagance, exorbitance, lavishment†
+  expenditure, exhaustion, dispersion, ebb, leakage, loss, wear and tear, waste, prodigality, misuse &c H0688, wasting
+  requisition, run upon, call for
+  leisure, convenience, spare time, spare hours, spare moments, vacant hour, time, time to spare, time on one's hands, holiday, relaxation, ease
   no hurry, no big rush, no deadline
   the nature of needs, refinement
   superfluity, sufficiency
 
 V:
   need, want, require, demand, satisfy, consume, refine, multiply
-  lack, caret, be in want &c H0782, desiderate†
+  lack, caret, be in want, desiderate†
   have occasion for, not be able to do without, not be able to dispense with, prerequire†
-  spend, expend, use, swallow up, exhaust, impoverish, spill, drain, empty, disperse &c H0044
-  have leisure, take one's time, take one's leisure, take one's ease, repose &c H0763, move slowly &c H0240, while away the time &c H0721, be master of one's time, be an idle man
+  spend, expend, use, swallow up, exhaust, impoverish, spill, drain, empty, disperse
+  have leisure, take one's time, take one's leisure, take one's ease, repose, move slowly, while away the time, be master of one's time, be an idle man
 
 Adj:
   needy, necessary, luxurious, refined, superfluous, comfortable
   required, requisite, needful, imperative, essential, indispensable, prerequisite, called for, in demand, in request
-  unnecessary, needless, supervacaneous†, uncalled for, to spare, in excess, over and above &c H0132, adscititious &c H0062, supernumerary &c H0766, on one's hands, spare, duplicate, supererogatory, expletive
-  leisurely, slow &c H0240, deliberate, quiet, calm, undisturbed, at leisure, at one's ease, at loose ends, at a loose end
+  unnecessary, needless, supervacaneous†, uncalled for, to spare, in excess, over and above, adscititious, supernumerary, on one's hands, spare, duplicate, supererogatory, expletive
+  leisurely, slow, deliberate, quiet, calm, undisturbed, at leisure, at one's ease, at loose ends, at a loose end
   needed, coveted
 
 Adv:

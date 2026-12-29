@@ -7,7 +7,7 @@ HGloss: Der Takt: the regular repetition of equal units of time, given a definit
 N:
   bar
   measure, metre, beat, pulse, the downbeat, the upbeat, accent, stress, arsis, thesis, duple time, triple time, common time
-  meter, foot, numbers, accentuation &c H0664, dactyl, spondee, trochee, anapest
+  meter, foot, numbers, accentuation &c H1088, dactyl, spondee, trochee, anapest
 
 V:
   beat

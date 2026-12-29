@@ -6,9 +6,9 @@ HGloss: The relation of the contracting wills, a common will which is not yet un
 
 N:
   contractual relation; parties, contracting parties, privity, obligation, mutual consent, common will, offer and acceptance, consideration, meeting of minds
-  acquiescence, approval &c H0537, compliance, agreement, concession, yieldance†, yieldingness†, accession, acknowledgment, acceptance, agnition†
+  acquiescence, approval, compliance, agreement, concession, yieldance†, yieldingness†, accession, acknowledgment, acceptance, agnition†
   clauses, provisions, proviso &c H0115, covenant, stipulation, ultimatum, sine qua non
-  promise, undertaking, word, troth†, plight, pledge, parole, word of honor, vow, oath &c H0664, profession, assurance, warranty, guarantee, insurance, contract &c H0690
+  promise, undertaking, word, troth†, plight, pledge, parole, word of honor, vow, oath, profession, assurance, warranty, guarantee, insurance, contract &c H0690
   presentation, overture, proposal, proposition, motion, invitation, candidature, offering &c H0695
   compromise, commutation, composition, middle term, compensation &c H0699, abatement of differences, adjustment, mutual concession, adaption
   mutual obligation, the bond between parties
@@ -16,8 +16,8 @@ N:
 
 V:
   offer, accept, consent, oblige, be party to
-  assent &c H0669, yield assent, admit, allow, concede, grant, yield, come round, come over, give into, acknowledge, agnize†, give consent, comply with, agree to, fall in with, embrace an offer, close with, take at one's word, have no objection
-  acquiesce, agree &c H0099, accede, concur
+  assent, yield assent, admit, allow, concede, grant, yield, come round, come over, give into, acknowledge, agnize†, give consent, comply with, agree to, fall in with, embrace an offer, close with, take at one's word, have no objection
+  acquiesce, agree &c H0709, accede, concur
   proffer, present, tender, bid, propose, move, make a motion, make advances, start, invite, hold out, place in one's way, put forward
   perform an obligation, fulfill an obligation, discharge an obligation, acquit oneself of an obligation, make good, make good one's word, make good one's promise, keep one's word, keep one's promise, redeem one's pledge, keep faith with, stand to one's engagement
   bind, obligate, engage

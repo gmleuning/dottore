@@ -18,7 +18,7 @@ N:
   embrasure, battlement, machicolation†, saw, tooth, crenelle†, scallop, scollop†, vandyke, depression, escalop†
   fold, plicature†, plait, pleat, ply, tuck, gather, flexion, flexure, joint, elbow, doubling, duplicature†, crumple, ruck, dog's ear, corrugation, flounce, lapel, crow's feet, plication
   furrow, groove, rut, sulcus [Anat.], scratch, streak, striae, crack, score, incision, slit, chamfer, fluting, corduroy road, cradle hole
-  channel, gutter, trench, ditch, dike, dyke, moat, fosse, trough, kennel, ravine &c H0230, tajo, thank-ye-ma'am
+  channel, gutter, trench, ditch, dike, dyke, moat, fosse, trough, kennel, ravine, tajo, thank-ye-ma'am
   two-dimensional extension
   finishing, upside, saucer
   facies
@@ -26,9 +26,9 @@ N:
 V:
   surface, face, coat, cover, veneer, plane, flatten, level
   slice, shave, pare, peel, delaminate
-  superpose, superimpose, overlay, overspread, wrap &c H0761, encase, incase, case, pave, paper, tip, cap, bind, bulkhead, bulkhead in, clapboard, inclasp†, embay, embosom†
+  superpose, superimpose, overlay, overspread, wrap, encase, incase, case, pave, paper, tip, cap, bind, bulkhead, bulkhead in, clapboard, inclasp†, embay, embosom†
   render horizontal, lay down, lay out, prostrate, knock down, floor, fell
-  smoothen, file, mow, roll, macadamize, polish, burnish, calender, glaze, iron, hot-press, mangle, lubricate &c H0242, discind†, scamble†
+  smoothen, file, mow, roll, macadamize, polish, burnish, calender, glaze, iron, hot-press, mangle, lubricate, discind†, scamble†
   line, stuff, incrust, wad, pad, fill
   nick, jag, scarify, scotch, crimp, crenulate
   double, plicate, crease, wrinkle, crinkle, crankle†, curl, cockle up, cocker, rimple†, rumple, frizzle, frounce†, rivel†, twill, corrugate, ruffle, crimple†, pucker, turn down, hem, imbrangle†, embrangle†, towzle†, raddle, inosculate†, intwine†, intort†
@@ -38,9 +38,9 @@ V:
 Adj:
   superficial, planar, plane &c H0279, flat &c H0279, level, even, two-dimensional, facial, external
   horizontal, flat as a billiard table, flat as a bowling green, alluvial, calm, calm as a mill pond, smooth as glass
-  outer most, outward, outlying, outdoor, round about &c H0230, extramural, extralimitary†, extramundane
+  outer most, outward, outlying, outdoor, round about, extramural, extralimitary†, extramundane
   flush, scutiform†, discoid, flat as a pancake, flat as a fluke, flat as a flounder, flat as a board, flat as my hand
-  smooth, polished, leiodermatous†, slick, velutinous†, sleek, glossy, silken, silky, lanate†, downy, velvety, glabrous, slippery, glassy, lubricous, oily, soft, unwrinkled, smooth as ice, smooth as monumental alabaster, smooth as velvet, smooth as oil, slippery as an eel, woolly &c H0279
+  smooth, polished, leiodermatous†, slick, velutinous†, sleek, glossy, silken, silky, lanate†, downy, velvety, glabrous, slippery, glassy, lubricous, oily, soft, unwrinkled, smooth as ice, smooth as monumental alabaster, smooth as velvet, smooth as oil, slippery as an eel, woolly
   lined
   notched, crenate, crenated†, dentate, dentated, denticulate, denticulated, toothed, palmated†, serrated, falciform, falcated†
   folded, fluted, pleated

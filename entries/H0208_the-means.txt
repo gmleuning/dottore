@@ -7,14 +7,14 @@ HGloss: The middle term of the end's syllogism, the object subdued to the end; t
 N:
   the means; means, instrument, tool, implement, utensil, device, apparatus, gadget, appliance, contrivance, mechanism, agency &c H0149, agent, medium, vehicle, channel, conduit, organ, expedient, resource, method, way, wherewithal, ways and means
   machine, engine, lathe, gin, mill, air engine, caloric engine, heat engine
-  resources, capital &c H0767, revenue, stock in trade &c H0766, provision &c H0761, a shot in the locker, means and appliances, conveniences, cards to play, expedients &c H0207, two strings to one's bow, sheet anchor &c H0782, killick
+  resources, capital &c H0767, revenue, stock in trade &c H0766, provision &c H0761, a shot in the locker, means and appliances, conveniences, cards to play, expedients, two strings to one's bow, sheet anchor, killick
   employment, exercise, exercitation†, application, adhibition†, disposal, consumption, usufruct, usefulness, benefit, recourse, resort, avail
-  instrumentality, aid &c H0792, subservience, subserviency, mediation, intervention, intermedium, hand
-  alternative, shift &c H0021
+  instrumentality, aid, subservience, subserviency, mediation, intervention, intermedium, hand
+  alternative, shift
   gear, tackle, tackling, rig, rigging, appliances, plant, materiel, trappings, fittings, accouterments, barde†, equipment, equipmentage†, appointments, furniture, upholstery, chattels, paraphernalia &c H0686, toggery†
   perforator, piercer, borer, auger, chisel, gimlet, stylet, drill, wimble, awl, bradawl, scoop, terrier, corkscrew, dibble, trocar [Med.], trepan, probe, bodkin, needle, stiletto, rimer, lancet, punch, puncheon, spikebit†, gouge, spear &c H0804, puncher, punching machine, punching press, punch pliers
   stopper, stopple, plug, cork, bung, spike, spill, stopcock, tap, rammer, ram, ramrod, piston, stop-gap, wadding, stuffing, padding, stopping, dossil†, pledget, tompion, tourniquet
-  cover &c H0233, valve, vent peg, spigot, slide valve
+  cover, valve, vent peg, spigot, slide valve
   janitor, doorkeeper, porter, warder, beadle, cerberus, ostiary†
 
 V:
@@ -22,15 +22,15 @@ V:
   put in action, put in operation, put in practice, set in motion, set to work
 
 Adj:
-  instrumental, useful, utile, serviceable, functional, practical, handy, expedient, effective, contributory, conducive &c H0405, mediating, intermediary
-  of use, proficuous†, good for, subsidiary &c H0792
+  instrumental, useful, utile, serviceable, functional, practical, handy, expedient, effective, contributory, conducive, mediating, intermediary
+  of use, proficuous†, good for, subsidiary
   ministerial, subservient, mediatorial, intermediate, intervening, intervenient†, embolismal†
   adequate, efficient, efficacious, effectual
   contributing
 
 Adv:
   by means of, through, via, by way of, with the help of
-  by, per, whereby, thereby, hereby, by the agency of &c H0149, by dint of, by virtue of, in virtue of, through the medium of, along with, on the shoulders of, by the aid of, with the aid of &c H0792
+  by, per, whereby, thereby, hereby, by the agency of &c H0149, by dint of, by virtue of, in virtue of, through the medium of, along with, on the shoulders of, by the aid of, with the aid of
   with, by what means, by all means, by any means, by some means, wherewith†, herewith, therewith
   instrumentally
 

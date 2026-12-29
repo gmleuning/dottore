@@ -9,7 +9,7 @@ N:
   exercise, exercitation†, application, appliance, adhibition†, disposal, agency &c H0149, usefulness &c H0208, benefit, recourse, resort
   service, wear
   utility, avail
-  expenditure, waste &c H0761
+  expenditure, waste
   forbearance, abstinence, disuse, relinquishment &c H0689, desuetude &c H0473, disusage†
   misuse, misusage, misemployment†, misapplication, misappropriation
   abuse, profanation, prostitution, desecration
@@ -22,11 +22,11 @@ V:
   ply, work, wield, handle, manipulate, play, play off, exert, practice, profit by, resort to, have recourse to, recur to, take betake oneself to, take up with, take advantage of, lay one's hands on, try
   spend, expend, exhaust
   not use, do without, dispense with, let alone, not touch, forbear, abstain, spare, waive, neglect, keep back, reserve
-  lay up, lay by, lay on the shelf, keep on the shelf, lay up in ordinary, lay up in a napkin, shelve, set aside, put aside, lay aside, leave off, have done with, supersede, discard &c H0240, dismiss, give warning
-  throw aside &c H0689, make away with &c H0126, cast overboard, heave overboard, throw overboard, cast to the dogs, cast to the winds, dismantle &c H0208
+  lay up, lay by, lay on the shelf, keep on the shelf, lay up in ordinary, lay up in a napkin, shelve, set aside, put aside, lay aside, leave off, have done with, supersede, discard, dismiss, give warning
+  throw aside &c H0689, make away with, cast overboard, heave overboard, throw overboard, cast to the dogs, cast to the winds, dismantle
   lie unemployed, remain unemployed
   misemploy, misapply, misappropriate
-  desecrate, profane, prostitute: waste &c H0761, overtask, overtax, overwork: squander &c H0679
+  desecrate, profane, prostitute: waste, overtask, overtax, overwork: squander
   cut blocks with a razor, employ a steam engine to crack a nut, catch at a straw, carry owls to Athens
 
 Adj:

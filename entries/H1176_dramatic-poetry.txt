@@ -11,14 +11,14 @@ N:
   actor, player, method actor, stage player, strolling player, stager, performer, mime, mimer, artists, comedian, tragedian, tragedienne, Roscius, star, movie star, star of stage and screen, superstar, idol, sex symbol, supporting actor, supporting cast, ham, hamfatter [Slang], masker
   scene, scenery, the boards, trap, mezzanine floor, flies, floats, footlights, offstage, orchestra
   tableau, induction, introduction, prologue, epilogue, libretto
-  performance, representation, stagery†, acting, gesture &c H0663, impersonation &c H0838, stage business, gag, buffoonery
+  performance, representation, stagery†, acting, gesture &c H0481, impersonation &c H1183, stage business, gag, buffoonery
   playwriting, the dramatic art, dialogue, action, dramatist, playwright, dramaturge, closet drama, verse drama, mimographer†
   backstage
   theatricality
 
 V:
   dramatize, stage, perform, enact, act
-  put on the stage, personate &c H0838, mimic &c H0103, play a part, act a part, go through a part, perform a part, rehearse, spout, rant, strut and fret one's hour upon a stage, tread the boards, tread the stage, come out, star it
+  put on the stage, personate &c H1183, mimic &c H1183, play a part, act a part, go through a part, perform a part, rehearse, spout, rant, strut and fret one's hour upon a stage, tread the boards, tread the stage, come out, star it
   personify, impersonate, assume a character
   represent, present, converse, show
 

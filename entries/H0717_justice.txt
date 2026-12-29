@@ -8,7 +8,7 @@ N:
   justice; retribution, desert, just deserts, right, equity, fairness, due process, Nemesis, Themis, Justitia, Astraea
   fair play, impartiality, even-handedness
   equitableness, propriety, measure for measure, give and take
-  penalty &c H0719, requital &c H0705, retributive justice
+  penalty &c H0719, requital &c H0718, retributive justice
   what ought to be, what should be, fitness
   restoration of right, righting of wrong, vindication
   rectification, redintegration, instauration
@@ -21,11 +21,11 @@ V:
 Adj:
   just, fair, equitable &c H0685, rightful, retributive, deserved, merited
   evenhanded
-  good, reasonable, fit &c H0685, equal, equable, equatable†
+  good, reasonable, fit, equal, equable, equatable†
   due to, condign†, richly deserved
   due
   unprejudiced, unbiased, impartial, unbigoted†, unprepossessed†, undazzled†, unperplexed†, unwarped judgment†
-  legitimate, justifiable, as it should be, as it ought to be, lawful &c H0782
+  legitimate, justifiable, as it should be, as it ought to be, lawful &c H0778
   compensatory
   vindicatory
 

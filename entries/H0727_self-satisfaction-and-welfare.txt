@@ -7,9 +7,9 @@ HGloss: The subject's right to find its satisfaction in its deed, its welfare.
 N:
   self-satisfaction and welfare; satisfaction, well-being, personal welfare, self-interest, fulfilment, the subject's particular satisfaction
   prosperity, welfare, affluence &c H0767, success &c H0209, thrift, roaring trade, good fortune, smiles of fortune, blessings, godsend
-  good, advantage, improvement &c H0807, greatest good, supreme good, interest, service, behoof, behalf, weal, main chance, common weal, consummation devoutly to be wished, gain, boot, profit, harvest
-  contentment, contentedness, complacency, entire satisfaction, heart's ease, peace of mind, serenity &c H0679, cheerfulness &c H0406, ray of comfort, comfort &c H0674
-  snugness, ease, cushion &c H0232, without worry, mind at ease
+  good, advantage, improvement, greatest good, supreme good, interest, service, behoof, behalf, weal, main chance, common weal, consummation devoutly to be wished, gain, boot, profit, harvest
+  contentment, contentedness, complacency, entire satisfaction, heart's ease, peace of mind, serenity, cheerfulness &c H0406, ray of comfort, comfort &c H0674
+  snugness, ease, cushion, without worry, mind at ease
   selfishness, self-love, self-indulgence, self-worship, egotism, egoism, nepotism
   worldliness, world wisdom
   illiberality, meanness
@@ -24,9 +24,9 @@ V:
 
 Adj:
   satisfied, self-interested, fulfilled
-  content, contented, at ease, at one's ease, at home, with the mind at ease, easygoing, not particular, conciliatory, unrepining†, of good comfort, resigned &c H0679, cheerful &c H0406
+  content, contented, at ease, at one's ease, at home, with the mind at ease, easygoing, not particular, conciliatory, unrepining†, of good comfort, resigned &c H0533, cheerful &c H0406
   selfish, self-seeking, self-indulgent, self-centered, wrapped up in self, wrapt up in self†, centered in self, egotistic, egotistical, egoistical
-  illiberal, mean, ungenerous, narrow-minded, mercenary, venal, covetous &c H0679
+  illiberal, mean, ungenerous, narrow-minded, mercenary, venal, covetous
   unspiritual, earthly, earthly-minded, mundane, worldly, worldly-minded, worldly-wise, timeserving†
   interested
   self-satisfied

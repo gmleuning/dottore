@@ -7,7 +7,7 @@ HGloss: Appearance as relation: two sides that are self-subsistent only in their
 N:
   essential relation; relation, correlation &c H0153, correlativity, interrelation, interdependence, connection, connexion, nexus, bond, tie, link, linkage; correlatives, relata, terms of a relation; reciprocity, mutuality, complementarity
   reciprocalness†, reciprocation, association
-  bearing, reference, concern, cognation, analogy, similarity &c H0103, affinity, homology, alliance, homogeneity, approximation &c H0230, filiation &c H0742, interest, relevancy &c H0099, dependency, relationship, relative position
+  bearing, reference, concern, cognation, analogy, similarity &c H0103, affinity, homology, alliance, homogeneity, approximation, filiation &c H0742, interest, relevancy, dependency, relationship, relative position
   vinculum, connective, bond of union, copula
   reciprocal dependence, the essential relationship
   connector
@@ -24,7 +24,7 @@ Adj:
 
 Adv:
   relatively, in relation to, with respect to, in connection with, mutually
-  thereof, as to, as for, as respects, as regards, about, concerning, anent†, as relates to, with relation, with reference to, with regard to, in respect of, while speaking of, by the way, by the by, whereas, for as much as, in as much as, in point of, as far as, on the part of, on the score of, under the head of &c H0156, of, in the matter of, in re
+  thereof, as to, as for, as respects, as regards, about, concerning, anent†, as relates to, with relation, with reference to, with regard to, in respect of, while speaking of, by the way, by the by, whereas, for as much as, in as much as, in point of, as far as, on the part of, on the score of, under the head of, of, in the matter of, in re
   correlatively
 
 F:

@@ -15,7 +15,7 @@ N:
   fox, Reynard, vixen, stag, deer, hart, buck, doe, roe, caribou, coyote, elk, moose, musk ox, sambar
   feline, puss, pussy, grimalkin, gib cat, tom cat
   dog, hound, pup, puppy, whelp, cur, mongrel, house dog, watch dog, sheep dog, shepherd's dog, sporting dog, fancy dog, lap dog, toy dog, bull dog, badger dog, mastiff, blood hound, grey hound, stag hound, deer hound, fox hound, otter hound, harrier, beagle, spaniel, pointer, setter, retriever, Newfoundland, water dog, water spaniel, pug, poodle, turnspit, terrier, fox terrier, Skye terrier, Dandie Dinmont, collie
-  horse &c H0240, cattle, kine, ox, bull, bullock, cow, milch cow, calf, heifer, shorthorn, sheep, lamb, lambkin, ewe, ram, tup, pig, swine, boar, hog, sow, steer, stot, tag, teg, bison, buffalo, yak, zebu, cat, gibcat†
+  horse, cattle, kine, ox, bull, bullock, cow, milch cow, calf, heifer, shorthorn, sheep, lamb, lambkin, ewe, ram, tup, pig, swine, boar, hog, sow, steer, stot, tag, teg, bison, buffalo, yak, zebu, cat, gibcat†
   the classes of animals, the animal kingdom, classification
   giant, beast, creature, chick, bot, kitten, fetus
   zoo, jellyfish
