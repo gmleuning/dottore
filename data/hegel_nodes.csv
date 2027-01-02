@@ -287,11 +287,11 @@ H0285,i.,Transparency,H0284,5,二. Nature › 2. Physics › iii. Physics of Tot
 H0286,ii.,Refraction,H0284,5,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › ii. Refraction
 H0287,iii.,Color,H0284,5,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color
 H0288,1.,Prismatic Color,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 1. Prismatic Color
-H0289,2.,Vision,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 2. Vision
-H0290,a.,Entoptic Color,H0289,7,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 2. Vision › a. Entoptic Color
-H0291,b.,Epoptic Color,H0289,7,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 2. Vision › b. Epoptic Color
-H0292,c.,Paroptic Color,H0289,7,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 2. Vision › c. Paroptic Color
-H0293,3.,Chemical Color,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 3. Chemical Color
+H0289,a.,Vision,H0288,7,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 1. Prismatic Color › a. Vision
+H0290,2.,Entoptic Color,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 2. Entoptic Color
+H0291,3.,Epoptic Color,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 3. Epoptic Color
+H0292,4.,Paroptic Color,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 4. Paroptic Color
+H0293,5.,Chemical Color,H0287,6,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › a. Relation to Light › iii. Color › 5. Chemical Color
 H0294,b.,Difference in Particularized Corporeality,H0283,4,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › b. Difference in Particularized Corporeality
 H0295,i.,Smell (Specific Air),H0294,5,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › b. Difference in Particularized Corporeality › i. Smell (Specific Air)
 H0296,ii.,Taste (Specific Water),H0294,5,二. Nature › 2. Physics › iii. Physics of Total Individuality › β. Properties of Bodies (Specification of the Individual Body) › b. Difference in Particularized Corporeality › ii. Taste (Specific Water)
@@ -310,13 +310,13 @@ H0308,α.,History of the Earth,H0307,3,二. Nature › 3. Organics › i. Terres
 H0309,a.,Power of the Terrestrial Process,H0308,4,二. Nature › 3. Organics › i. Terrestrial Organism › α. History of the Earth › a. Power of the Terrestrial Process
 H0310,b.,Geognosy,H0308,4,二. Nature › 3. Organics › i. Terrestrial Organism › α. History of the Earth › b. Geognosy
 H0311,c.,Physical Geography,H0308,4,二. Nature › 3. Organics › i. Terrestrial Organism › α. History of the Earth › c. Physical Geography
-H0312,β.,Geology (Oryctognosy),H0307,3,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy)
-H0313,a.,Primitive Rocks,H0312,4,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy) › a. Primitive Rocks
-H0314,i.,Siliceousness,H0313,5,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy) › a. Primitive Rocks › i. Siliceousness
-H0315,ii.,Argillaceousness,H0313,5,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy) › a. Primitive Rocks › ii. Argillaceousness
-H0316,iii.,Calcareousness,H0313,5,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy) › a. Primitive Rocks › iii. Calcareousness
-H0317,b.,Stratified (Flötz) Rocks,H0312,4,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy) › b. Stratified (Flötz) Rocks
-H0318,c.,Alluvial Terrain,H0312,4,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology (Oryctognosy) › c. Alluvial Terrain
+H0312,β.,Geology,H0307,3,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology
+H0313,a.,Primitive Rocks,H0312,4,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology › a. Primitive Rocks
+H0314,i.,Siliceousness,H0313,5,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology › a. Primitive Rocks › i. Siliceousness
+H0315,ii.,Argillaceousness,H0313,5,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology › a. Primitive Rocks › ii. Argillaceousness
+H0316,iii.,Calcareousness,H0313,5,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology › a. Primitive Rocks › iii. Calcareousness
+H0317,b.,Stratified (Flötz) Rocks,H0312,4,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology › b. Stratified (Flötz) Rocks
+H0318,c.,Alluvial Terrain,H0312,4,二. Nature › 3. Organics › i. Terrestrial Organism › β. Geology › c. Alluvial Terrain
 H0319,γ.,Earth's Life,H0307,3,二. Nature › 3. Organics › i. Terrestrial Organism › γ. Earth's Life
 H0320,a.,Atmosphere,H0319,4,二. Nature › 3. Organics › i. Terrestrial Organism › γ. Earth's Life › a. Atmosphere
 H0321,b.,Sea,H0319,4,二. Nature › 3. Organics › i. Terrestrial Organism › γ. Earth's Life › b. Sea
@@ -352,11 +352,11 @@ H0350,1.,Muscular System,H0349,6,二. Nature › 3. Organics › iii. Animal Nat
 H0351,2.,Pulmonary and Hepatic System,H0349,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 2. Pulmonary and Hepatic System
 H0352,a.,Pulmonary System,H0351,7,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 2. Pulmonary and Hepatic System › a. Pulmonary System
 H0353,b.,Hepatic System,H0351,7,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 2. Pulmonary and Hepatic System › b. Hepatic System
-H0354,3.,Cardiac System,H0349,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 3. Cardiac System
-H0355,iii.,Digestive System,H0344,5,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › iii. Digestive System
-H0356,1.,Spleen and Venous Blood,H0355,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › iii. Digestive System › 1. Spleen and Venous Blood
-H0357,2.,Portal System and Liver,H0355,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › iii. Digestive System › 2. Portal System and Liver
-H0358,3.,Duodenum and Bile,H0355,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › iii. Digestive System › 3. Duodenum and Bile
+H0354,3.,Spleen and Venous Blood,H0349,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 3. Spleen and Venous Blood
+H0355,4.,Portal System and Liver,H0349,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 4. Portal System and Liver
+H0356,5.,Duodenum and Bile,H0349,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 5. Duodenum and Bile
+H0357,6.,Cardiac System,H0349,6,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › ii. Blood System › 6. Cardiac System
+H0358,iii.,Digestive System,H0344,5,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › b. Systems of Shape › iii. Digestive System
 H0359,c.,Shape as a Whole,H0342,4,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › c. Shape as a Whole
 H0360,d.,The Animal's Process of Self-Formation,H0342,4,二. Nature › 3. Organics › iii. Animal Nature › α. The Animal's Formation (Shape) › d. The Animal's Process of Self-Formation
 H0361,β.,The Animal's Process of Assimilation,H0341,3,二. Nature › 3. Organics › iii. Animal Nature › β. The Animal's Process of Assimilation
@@ -388,13 +388,13 @@ H0386,ββ.,Animals with Claws,H0384,7,二. Nature › 3. Organics › iii. Anim
 H0387,ζζ.,Animals with Fin-Limbs,H0384,7,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › a. Genus and Species (Zoology) › iii. Vertebrata › 4. Mammals › ζζ. Animals with Fin-Limbs
 H0388,ηη.,Animals with Hoofs,H0384,7,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › a. Genus and Species (Zoology) › iii. Vertebrata › 4. Mammals › ηη. Animals with Hoofs
 H0389,b.,Sex-Relationship of Animals,H0374,4,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › b. Sex-Relationship of Animals
-H0390,c.,Genus and Individual (Disease and Death),H0374,4,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death)
-H0391,i.,Nosology,H0390,5,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death) › i. Nosology
-H0392,1.,Elemental and Climatic Disease,H0391,6,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death) › i. Nosology › 1. Elemental and Climatic Disease
-H0393,2.,Disease of a Particular System,H0391,6,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death) › i. Nosology › 2. Disease of a Particular System
-H0394,3.,Disease from the Universal Subject,H0391,6,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death) › i. Nosology › 3. Disease from the Universal Subject
-H0395,ii.,Therapy,H0390,5,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death) › ii. Therapy
-H0396,iii.,Death of the Individual,H0390,5,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Genus and Individual (Disease and Death) › iii. Death of the Individual
+H0390,c.,Disease of the Individual,H0374,4,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Disease of the Individual
+H0391,i.,Nosology,H0390,5,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Disease of the Individual › i. Nosology
+H0392,1.,Elemental and Climatic Disease,H0391,6,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Disease of the Individual › i. Nosology › 1. Elemental and Climatic Disease
+H0393,2.,Disease of a Particular System,H0391,6,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Disease of the Individual › i. Nosology › 2. Disease of a Particular System
+H0394,3.,Disease from the Universal Subject,H0391,6,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Disease of the Individual › i. Nosology › 3. Disease from the Universal Subject
+H0395,ii.,Therapy,H0390,5,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › c. Disease of the Individual › ii. Therapy
+H0396,d.,Death of the Individual,H0374,4,二. Nature › 3. Organics › iii. Animal Nature › γ. The Animal's Genus Process › d. Death of the Individual
 H0397,三.,Spirit,,0,三. Spirit
 H0398,1.,Subjective Spirit,H0397,1,三. Spirit › 1. Subjective Spirit
 H0399,i.,Soul (Anthropology),H0398,2,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology)
@@ -468,7 +468,7 @@ H0466,i.,Obsessions,H0465,8,三. Spirit › 1. Subjective Spirit › i. Soul (An
 H0467,ii.,Personalized Delusion,H0465,8,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 2. Madness Proper › c. Fixations › ii. Personalized Delusion
 H0468,iii.,Objectified Delusions,H0465,8,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 2. Madness Proper › c. Fixations › iii. Objectified Delusions
 H0469,3.,Mania or Insanity,H0457,6,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 3. Mania or Insanity
-H0470,a.,Frenzy,H0469,7,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 3. Mania or Insanity › a. Frenzy
+H0470,a.,Rage of Reason against Unreason,H0469,7,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 3. Mania or Insanity › a. Rage of Reason against Unreason
 H0471,b.,Fancifulness,H0469,7,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 3. Mania or Insanity › b. Fancifulness
 H0472,c.,Fury,H0469,7,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 3. Mania or Insanity › c. Fury
 H0473,c.,Habit,H0429,4,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › c. Habit
@@ -477,10 +477,10 @@ H0475,ii.,Indifference to Satisfaction,H0473,5,三. Spirit › 1. Subjective Spi
 H0476,iii.,Dexterity,H0473,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › β. The Feeling Soul › c. Habit › iii. Dexterity
 H0477,γ.,Actual Soul,H0399,3,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul
 H0478,a.,Involuntary Embodiment,H0477,4,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › a. Involuntary Embodiment
-H0479,b.,Voluntary Embodiment,H0477,4,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment
-H0480,i.,Deportment,H0479,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment › i. Deportment
-H0481,ii.,Gesture,H0479,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment › ii. Gesture
-H0482,iii.,Physiognomy,H0479,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment › iii. Physiognomy
+H0479,i.,Physiognomy,H0478,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › a. Involuntary Embodiment › i. Physiognomy
+H0480,b.,Voluntary Embodiment,H0477,4,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment
+H0481,i.,Deportment,H0480,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment › i. Deportment
+H0482,ii.,Gesture,H0480,5,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › b. Voluntary Embodiment › ii. Gesture
 H0483,c.,The I,H0477,4,三. Spirit › 1. Subjective Spirit › i. Soul (Anthropology) › γ. Actual Soul › c. The I
 H0484,ii.,Phenomenology of Spirit (Consciousness),H0398,2,三. Spirit › 1. Subjective Spirit › ii. Phenomenology of Spirit (Consciousness)
 H0485,α.,Consciousness as Such,H0484,3,三. Spirit › 1. Subjective Spirit › ii. Phenomenology of Spirit (Consciousness) › α. Consciousness as Such
@@ -690,24 +690,24 @@ H0688,b.,Use of the Thing,H0686,4,三. Spirit › 2. Objective Spirit › i. Abs
 H0689,c.,Alienation of Property,H0686,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › α. Property › c. Alienation of Property
 H0690,β.,Contract,H0685,3,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract
 H0691,a.,Contractual Relation,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › a. Contractual Relation
-H0692,b.,Form of the Contract,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › b. Form of the Contract
-H0693,c.,Kinds of Contract,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract
-H0694,i.,Contract of Gift,H0693,5,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › i. Contract of Gift
-H0695,1.,Gift Proper,H0694,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › i. Contract of Gift › 1. Gift Proper
-H0696,2.,Gratuitous Loan,H0694,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › i. Contract of Gift › 2. Gratuitous Loan
-H0697,3.,Gift of Service (Deposit),H0694,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › i. Contract of Gift › 3. Gift of Service (Deposit)
-H0698,ii.,Contract of Exchange,H0693,5,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange
-H0699,1.,Exchange as Such,H0698,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such
-H0700,a.,Barter,H0699,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such › a. Barter
-H0701,b.,Sale,H0699,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such › b. Sale
-H0702,2.,Letting and Hiring,H0698,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring
-H0703,a.,Letting of a Thing,H0702,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring › a. Letting of a Thing
-H0704,b.,Loan of Money,H0702,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring › b. Loan of Money
-H0705,c.,Wage Contract,H0702,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring › c. Wage Contract
-H0706,iii.,Contract Completed by Pledge,H0693,5,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › iii. Contract Completed by Pledge
-H0707,1.,Realized Value,H0706,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › iii. Contract Completed by Pledge › 1. Realized Value
-H0708,2.,Mortgage,H0706,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › iii. Contract Completed by Pledge › 2. Mortgage
-H0709,3.,Common Will,H0706,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Kinds of Contract › iii. Contract Completed by Pledge › 3. Common Will
+H0692,b.,Realized Value,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › b. Realized Value
+H0693,c.,Form of the Contract,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › c. Form of the Contract
+H0694,d.,Kinds of Contract,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract
+H0695,i.,Contract of Gift,H0694,5,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › i. Contract of Gift
+H0696,1.,Gift Proper,H0695,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › i. Contract of Gift › 1. Gift Proper
+H0697,2.,Gratuitous Loan,H0695,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › i. Contract of Gift › 2. Gratuitous Loan
+H0698,3.,Gift of Service (Deposit),H0695,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › i. Contract of Gift › 3. Gift of Service (Deposit)
+H0699,ii.,Contract of Exchange,H0694,5,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange
+H0700,1.,Exchange as Such,H0699,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such
+H0701,a.,Barter,H0700,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such › a. Barter
+H0702,b.,Sale,H0700,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such › b. Sale
+H0703,2.,Letting and Hiring,H0699,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring
+H0704,a.,Letting of a Thing,H0703,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring › a. Letting of a Thing
+H0705,b.,Loan of Money,H0703,7,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring › b. Loan of Money
+H0706,3.,Wage Contract,H0699,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 3. Wage Contract
+H0707,iii.,Contract Completed by Pledge,H0694,5,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › iii. Contract Completed by Pledge
+H0708,1.,Mortgage,H0707,6,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › d. Kinds of Contract › iii. Contract Completed by Pledge › 1. Mortgage
+H0709,e.,Common Will,H0690,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › β. Contract › e. Common Will
 H0710,γ.,Wrong,H0685,3,三. Spirit › 2. Objective Spirit › i. Abstract Right › γ. Wrong
 H0711,a.,Unintentional Wrong,H0710,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › γ. Wrong › a. Unintentional Wrong
 H0712,b.,Fraud,H0710,4,三. Spirit › 2. Objective Spirit › i. Abstract Right › γ. Wrong › b. Fraud
@@ -971,7 +971,7 @@ H0969,2.,Particular Formations of Classical Architecture,H0964,6,三. Spirit ›
 H0970,a.,Form: Wood and Stone Buildings,H0969,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › a. Form: Wood and Stone Buildings
 H0971,i.,Wood Building,H0970,8,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › a. Form: Wood and Stone Buildings › i. Wood Building
 H0972,ii.,Stone Building,H0970,8,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › a. Form: Wood and Stone Buildings › ii. Stone Building
-H0973,b.,Species of Temple,H0969,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › b. Species of Temple
+H0973,b.,The Particular Forms of the Temple-House,H0969,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › b. The Particular Forms of the Temple-House
 H0974,c.,Classical Temple as a Whole,H0969,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture › c. Classical Temple as a Whole
 H0975,3.,Styles of Classical Architecture,H0964,6,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 3. Styles of Classical Architecture
 H0976,a.,Greek,H0975,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 3. Styles of Classical Architecture › a. Greek
@@ -1066,7 +1066,7 @@ H1064,3.,Relation Between Expression and Content,H1052,6,三. Spirit › 3. Abso
 H1065,a.,Music as Accompaniment,H1064,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › a. Music as Accompaniment
 H1066,b.,Music Alone,H1064,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › b. Music Alone
 H1067,c.,The Execution of Musical Works of Art,H1064,7,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › c. The Execution of Musical Works of Art
-H1068,i.,Instrumental Performance,H1067,8,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › c. The Execution of Musical Works of Art › i. Instrumental Performance
+H1068,i.,Faithful Performance,H1067,8,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › c. The Execution of Musical Works of Art › i. Faithful Performance
 H1069,ii.,The Virtuosic,H1067,8,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › c. The Execution of Musical Works of Art › ii. The Virtuosic
 H1070,iii.,Master of Instruments,H1067,8,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › ii. Music › 3. Relation Between Expression and Content › c. The Execution of Musical Works of Art › iii. Master of Instruments
 H1071,iii.,Poetry,H1033,5,三. Spirit › 3. Absolute Spirit › i. Art › γ. The System of the Individual Arts › c. Romantic Arts › iii. Poetry

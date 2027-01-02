@@ -4,7 +4,7 @@
 
 # Dottore
 
-Dottore is a thesaurus of English, with German and some thirty other languages, built on an expanded model of Hegel's philosophical system. The idea comes from Roget, whose *Thesaurus* (1852) arranged words by the order of ideas rather than the alphabet. Roget's frame was a six-class map of everything that could be thought, inherited from Aristotle, Leibniz and Wilkins. Dottore keeps his method and his words and gives them a larger and stranger frame: the whole architecture of Hegel's Logic, Philosophy of Nature and Philosophy of Spirit. That frame is 1,327 entries deep, from Pure Being to the Hegelian System itself.
+Dottore is a thesaurus of English, with German and some thirty other languages, built on an expanded model of Hegel's philosophical system. The idea comes from Roget, whose *Thesaurus* (1852) arranged words by the order of ideas rather than the alphabet. Roget's frame was a six-class map of everything that could be thought, inherited from Aristotle, Leibniz and Wilkins. Dottore keeps his method and his words and gives them a larger and stranger frame: the whole architecture of Hegel's Logic, Philosophy of Nature and Philosophy of Spirit. That frame is 1,377 entries deep, from Pure Being to the Hegelian System itself.
 
 It is two web pages over one set of entries: `dottore.html`, the thesaurus, online at **<https://gmleuning.github.io/dottore.html>**, and its mirror `dialectica.html`, where Hegel's own texts are the entries and the words open beside them, at **<https://gmleuning.github.io/dialectica.html>**. Both read `dottore_data.js` and the logos from the same folder. They need no server and work offline, except for the dictionary panel.
 
@@ -77,12 +77,12 @@ The *Phenomenology* of 1807 is folded into Subjective Spirit, where the *Encyclo
 
 - **The History of Philosophy is cut down.** Hegel's lectures run from Thales to Schelling through hundreds of figures. To keep with the formal triadic and tetradic modeling of the system, they have been converted to four, Oriental, Greek, Medieval and Modern philosophy, with the Greeks in three stages and the moderns in scholastic triads of Rationalism (Descartes, Spinoza, Leibniz), Empiricism (Locke, Berkeley, Hume) and Critical Philosophy (Kant, Fichte, Schelling). 
 - **Philosophy opens with the three syllogisms** with which the *Encyclopaedia* ends, Logic–Nature–Spirit and its two rotations, so the concept of philosophy is the circle of the system.
-- **Hegel's working terms are placed where he places them.** Immediacy, mediation, the in-itself and the in-and-for-itself are not categories with chapters of their own, so they sit where the *Encyclopaedia* (§83) puts them: on the three doctrines of the Logic, thought in its immediacy (the concept in itself), in its reflection and mediation, and returned into itself (the concept in and for itself). The understanding, dialectic and the speculative, which Hegel calls the three sides of every logical content (§§79–82), are entries 1323–1325, under the *Encyclopaedia*'s Logic.
+- **Hegel's working terms are placed where he places them.** Immediacy, mediation, the in-itself and the in-and-for-itself are not categories with chapters of their own, so they sit where the *Encyclopaedia* (§83) puts them: on the three doctrines of the Logic, thought in its immediacy (the concept in itself), in its reflection and mediation, and returned into itself (the concept in and for itself). The understanding, dialectic and the speculative, which Hegel calls the three sides of every logical content (§§79–82), are entries 1373–1375, under the *Encyclopaedia*'s Logic.
 - **Hegel is the last entry.** Supposing the implicit terminus of his system, Hegel's own books are the telos of Philosophy, with his own triad of the *Phenomenology*, the *Logic*, and the *Encyclopaedia*, and the *Encyclopaedia* ending with its own recapitulation of Logic, Nature, and Spirit.
 
 ## Word sources
 
-This thesaurus has 1,327 entries, with around 100,000 English words, 5,200 phrases, and 6,600 words in other languages.
+This thesaurus has 1,377 entries, with around 100,000 English words, 5,200 phrases, and 6,600 words in other languages.
 - **Roget's *Thesaurus of English Words and Phrases*,** 1911 edition, in the Project Gutenberg digitization (eBook #10681, MICRA, 1991): the base vocabulary, its archaic and classical words, its Latin and French, its phrases, its cross-references and its register tags.
 - **Open English WordNet** (2024 edition, CC BY 4.0): the kinds and varieties of things Roget never named.
 - **`wordfreq`**: a check against the 30,000 commonest English words, so that ordinary words are not missing.

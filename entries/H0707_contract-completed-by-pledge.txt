@@ -1,5 +1,5 @@
-# 706 Contract Completed by Pledge
-# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract
+# 707 Contract Completed by Pledge
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › d. Kinds of Contract
 G: Vertrag mit Sicherheitsleistung
 Gloss: An agreement backed by a pledge.
 HGloss: The contract made complete by a pledge, which secures its performance.
@@ -10,7 +10,7 @@ N:
   sponsor, cosponsor, sponsion†, sponsorship, mainpernor†, hostage, cojuror†
   stake, deposit, handsel
   troth†, plight, word of honor
-  promissory note, bill, bill of exchange, I.O.U, personal security, covenant, specialty, parole &c H0692
+  promissory note, bill, bill of exchange, I.O.U, personal security, covenant, specialty, parole &c H0693
   suretyship
   caveat
 
@@ -18,7 +18,7 @@ V:
   pledge, pawn, guarantee, secure, stand surety, put up collateral
   give security, give bail, give substantial bail, go bail, impawn†, spout, mortgage, hypothecate, impignorate†
   warrant, warrantee, assure, accept, indorse†, underwrite, insure, cosign, countersign
-  lend on security &c H0693
+  lend on security &c H0694
   hold in pledge
   hold out an expectation, contract an obligation, become bound to, become sponsor for, answer for, be answerable for
   ensure

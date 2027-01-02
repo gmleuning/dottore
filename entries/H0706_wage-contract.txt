@@ -1,5 +1,5 @@
-# 705 Wage Contract
-# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 2. Letting and Hiring
+# 706 Wage Contract
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange
 G: Lohnvertrag
 Gloss: The hiring of labour for pay.
 HGloss: The alienation of my productive capacity for a limited time.
@@ -16,7 +16,7 @@ N:
   labour power, working day, necessary labour time, surplus labour time, surplus value, absolute surplus value, relative surplus value, rate of surplus value, rate of exploitation, formal subsumption, real subsumption
 
 V:
-  employ, hire, engage &c H0692, contract &c H0690, pay, remunerate; work for, be employed
+  employ, hire, engage &c H0693, contract &c H0690, pay, remunerate; work for, be employed
   repay, requite, munerate†, compensate, fee, pay one's footing, make amends, indemnify, atone, satisfy, acknowledge
   covenant, agree for
   undertake

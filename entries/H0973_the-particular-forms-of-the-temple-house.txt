@@ -1,8 +1,8 @@
-# 973 Species of Temple
+# 973 The Particular Forms of the Temple-House
 # Spirit › 3. Absolute Spirit › I. Art › γ. The System of the Individual Arts › a. Architecture › ii. Classical Architecture › 2. Particular Formations of Classical Architecture
-G: Tempelarten
+G: Die besonderen Formen des Tempelhauses
 Gloss: The kinds of temple, distinguished by the arrangement of their columns.
-HGloss: The kinds of temple, distinguished by how the columns surround the cella.
+HGloss: The parts of the temple-house: the bearing column, the borne entablature, and the enclosing wall and roof.
 
 N:
   species of temple; temple types, peripteral, dipteral, prostyle, amphiprostyle, in antis, peristyle

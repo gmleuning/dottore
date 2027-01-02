@@ -5,7 +5,7 @@ Gloss: An agreement in which two wills unite in relation to property.
 HGloss: The union of two wills in relation to property, the mediation through which I hold property by another's will.
 
 N:
-  contract; agreement, covenant, compact, pact, treaty, bargain, deal, engagement &c H0692, stipulation, indenture, bond, accord, convention
+  contract; agreement, covenant, compact, pact, treaty, bargain, deal, engagement &c H0693, stipulation, indenture, bond, accord, convention
   affidation†, paction†, bundobast†
   settlement, compromise, cartel
   Protocol, concordat, charter
@@ -16,9 +16,9 @@ N:
   agreement of wills
 
 V:
-  contract, agree &c H0709, covenant, engage, bind oneself, stipulate, bargain &c H0700, strike a deal, sign, shake on it
+  contract, agree &c H0709, covenant, engage, bind oneself, stipulate, bargain &c H0701, strike a deal, sign, shake on it
   treat, negotiate, make terms
-  make a bargain, strike a bargain, come to terms, come to an understanding, compromise &c H0691, set at rest, close, close with, conclude, complete, settle, confirm, ratify, clench, subscribe, underwrite, endorse, indorse†, put the seal to, seal &c H0692, indent
+  make a bargain, strike a bargain, come to terms, come to an understanding, compromise &c H0691, set at rest, close, close with, conclude, complete, settle, confirm, ratify, clench, subscribe, underwrite, endorse, indorse†, put the seal to, seal &c H0693, indent
   promise, undertake, pledge oneself, commit oneself
   accede, concur, consent
 

@@ -2,7 +2,7 @@
 # Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 1. Church Fathers
 G: Die kappadokischen Kirchenväter
 Gloss: Basil and the two Gregories, the Greek Fathers who settled the doctrine of the Trinity.
-HGloss: The Cappadocian Fathers, who fixed the trinitarian dogma of one essence in three hypostases against the Arians.
+HGloss: The Cappadocian Fathers, whom Hegel names through Gregory of Nazianzus's Constantinople, where tradesmen answer a request for change with the Son and the Father: the Idea of spirit treated unspiritually.
 
 N:
   the Cappadocian Fathers
@@ -16,11 +16,12 @@ F:
   Greek: homoousios, hypostasis, ousia
 
 # ---- Hegel ----
-Def: The Cappadocian Fathers, who fixed the trinitarian dogma of one essence in three hypostases against the Arians.
+Def: Hegel names the Cappadocians through Gregory of Nazianzus, whom he quotes in the Philosophy of History on the Byzantine Empire: Constantinople is full of tradesmen and slaves, all profound theologians, who answer a request for change with the difference between the Father and the Son, and a question about the price of bread with the Son's inferiority to the Father. The Idea of spirit contained in the dogma, Hegel concludes, was thus treated in an utterly unspiritual manner.
 Texts:
-  Lectures on the History of Philosophy
-    Medieval Philosophy › The Idea of Christianity › The Church Fathers
+  The Philosophy of History
+    The Roman World › The Byzantine Empire
 Citations:
-  Bei den christlichen Kirchenvätern und spater bei den Scholastikern hatte das Philosophieren denselben Charakter der Unselbständigkeit.
-    — Vorlesungen über die Geschichte der Philosophie II, Werke 19, S. 524
-    Tr: With the Christian Church Fathers, and later with the scholastics, philosophizing had the same character of dependence.
+  Gregory Nazianzen says somewhere: "This city (Constantinople) is full of handicraftsmen and slaves, who are all profound theologians, and preach in their workshops and in the streets. If you want a man to change a piece of silver, he instructs you in what consists the distinction between the Father and the Son: if you ask the price of a loaf of bread, you receive for answer, that the Son is inferior to the Father; and if you ask whether the bread is ready, the rejoinder is that the genesis of the Son was from Nothing." The Idea of Spirit contained in this doctrine was thus treated in an utterly unspiritual manner.
+    — The Philosophy of History, The Roman World › The Byzantine Empire (tr. Sibree)
+    DE: Bei Gregor von Nazianz heißt es irgendwo: »Diese Stadt (Konstantinopel) ist voll von Handwerkern und Sklaven, welche alle tiefe Theologen sind und in ihren Werkstätten und auf den Straßen predigen. Wenn ihr von einem Manne ein Silberstück gewechselt haben wollt, so belehrt er euch, wodurch der Vater vom Sohne unterschieden sei; wenn ihr nach dem Preis eines Laibs Brot fragt, so wird euch zur Antwort, daß der Sohn geringer sei als der Vater, und wenn ihr fragt, ob das Brot fertig, so erwidert man euch, daß der Sohn aus Nichts geworden.« Die Idee des Geistes, welche im Dogma enthalten ist, wurde so völlig geistlos behandelt.
+    — Vorlesungen über die Philosophie der Geschichte, Werke 12

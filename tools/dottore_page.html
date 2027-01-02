@@ -602,7 +602,7 @@ function openMap(from){
 
 function helpHTML(){
   document.title="Dottore";
-  return `<div class="help"><p>Dottore is an ontologically-organized thesaurus built around the Hegelian system. It follows the Rogettian model, where words are grouped into a tree of kinds and family resemblances. Fonts, colours, and scripts can be set under <em>settings</em>. <a class="x" href="#map">Map</a> opens the system as a tree to explore.</p>
+  return `<div class="help"><p>Dottore is an ontologically-organized thesaurus built around the Hegelian system. It follows the Rogetian model, where words are grouped into a tree of kinds and family resemblances. Fonts, colours, and scripts can be set under <em>settings</em>. <a class="x" href="#map">Map</a> opens the system as a tree to explore.</p>
 <p>Type a word or phrase to find all entries where that term is included, with matching lines highlighted. You can also type an entry number to go directly to that entry and scroll through its neighbours. Entries are arranged by Nouns, Verbs, Adjectives, Adverbs, Tongues for key entries from other languages, and Phrases that relate. Words marked † are obsolete and can be hidden. Underlined numbers are cross-references (<em>&amp;c</em>). <kbd>Alt</kbd>+click searches for that word. <kbd>/</kbd> jumps back to the search box; <kbd>Esc</kbd> clears it. Double-click a word to bring up a brief definition from Wiktionary. Clicking on a headword gives a short gloss of Hegel's definition. Clicking on the <em>Hegel</em> button opens a side panel which gives a fuller definition, a list of places where that entry exists within the system, a selection of quotes from Hegel on the topic, and a selection of secondary quotes on the topic from post-Hegelian authors.</p>
 <p>To navigate the system the other direction, click on <a class="x" href="dialectica.html">Dialectica</a>. This shows the Hegelian definition and quote corpus as the primary entries with the thesaurus as the side panel.</p>
 <p>${D.length} entries loaded.</p></div>`;
@@ -1019,7 +1019,7 @@ async function wiki(word){
   }catch(e){ if(seq===wkSeq) body.innerHTML='<div class="wkm">Wiktionary could not be reached.</div>'; return; }
   if(seq!==wkSeq) return;
   const page='https://en.wiktionary.org/wiki/'+t(used);
-  const foot=`<div class="wkf"><a href="${page}" target="_blank" rel="noopener">Open on Wiktionary ↗</a><a href="#q=${encodeURIComponent(used)}" data-q>Search the book for “${esc(used)}”</a></div>`;
+  const foot=`<div class="wkf"><a href="${page}" target="_blank" rel="noopener">Open on Wiktionary ↗</a><a href="${QP()}${encodeURIComponent(used)}" data-q>Search the book for “${esc(used)}”</a></div>`;
   if(!data){ body.innerHTML=`<div class="wkm">No Wiktionary entry for “${esc(word)}”.</div>`+foot; return; }
   $('#wkt').textContent=used;
   const FIRST=['en','de'];

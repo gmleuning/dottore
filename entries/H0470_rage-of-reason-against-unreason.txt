@@ -1,8 +1,8 @@
-# 470 Frenzy
+# 470 Rage of Reason against Unreason
 # Spirit › 1. Subjective Spirit › I. Soul (Anthropology) › β. The Feeling Soul › b. Self-Feeling › ii. Derangement › 3. Mania or Insanity
-G: Tollheit
+G: Wut der Vernunft gegen die Unvernunft
 Gloss: Raving madness; a rage of reason against unreason and of unreason against reason.
-HGloss: The raving of the deranged, a rage of reason against unreason and of unreason against reason, the self in open war with its own contradiction.
+HGloss: The tornness of the insane, felt either as quiet pain or as the rage of reason against unreason and of unreason against reason, which becomes fury.
 
 N:
   frenzy; the rage of reason against unreason, raving
@@ -15,7 +15,7 @@ Adj:
   frenzied, frantic, frenetic, raving, delirious, lightheaded, incoherent
 
 # ---- Hegel ----
-Def: Frenzy is what the insane person's feeling of inner disruption can become. It may remain a quiet pain, but it can also rise to a rage of reason against unreason and of unreason against reason. The unhappy feeling is easily joined by suspicion and malice and by fury at the obstacle offered by surrounding actuality and by those who limit the sufferer's will; and so too the wilfulness of a spoilt person turns to insanity when the rational will sets up a dam that it cannot overleap or break through.
+Def: Rage is what the insane person's feeling of inner disruption can become. It may remain a quiet pain, but it can also rise to a rage of reason against unreason and of unreason against reason. The unhappy feeling is easily joined by suspicion and malice and by fury at the obstacle offered by surrounding actuality and by those who limit the sufferer's will; and so too the wilfulness of a spoilt person turns to insanity when the rational will sets up a dam that it cannot overleap or break through.
 Texts:
   The Philosophy of Mind
     §408

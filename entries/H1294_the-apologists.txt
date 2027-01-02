@@ -2,7 +2,7 @@
 # Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › c. Medieval Philosophy › i. The Idea of Christianity › 1. Church Fathers
 G: Die Apologeten
 Gloss: The second-century writers who defended Christianity against pagans and heretics: Justin, Irenaeus and Tertullian.
-HGloss: The Apologists, who defended the faith before the pagan world and against the Gnostics, giving it its first doctrinal statement.
+HGloss: The Apologists, whose proofs for the faith rest on authority; in Tertullian Hegel faults the sneer at Socrates and the boast that any workman knows God.
 
 N:
   the Apologists
@@ -19,8 +19,25 @@ Phr:
   credo quia absurdum [Lat.] [attrib. Tertullian]
 
 # ---- Hegel ----
-Def: The Apologists, who defended the faith before the pagan world and against the Gnostics, giving it its first doctrinal statement.
+Def: Hegel takes up the Apologists at three points. In the Tübingen fragment on folk religion he holds up Tertullian's Apologeticum (ch. 46) as sectarian conceit: it sneers at Socrates' innocent last wish to offer a cock to the god of health, and its boast that any Christian workman knows God (deum quilibet opifex) is of a piece with Gellert's child, into whom the catechism has been beaten, and with paper printed with morality; all three lack a consciousness won through experience. In the History of Philosophy he cites Tertullian's saying that children now know of God what the greatest sages of antiquity knew, as a sign that the Christian idea was to become universal religion. In the Philosophy of Religion the apologists give religion's grounds the form of proofs, which bring in only argument and reflection and show only credibility and probability, not the truth in and for itself.
 Texts:
+  Early Writings
+    Folk Religion and Christianity (Tübingen fragment)
   Lectures on the History of Philosophy
-    Medieval Philosophy › The Idea of Christianity › The Church Fathers
+    Medieval Philosophy › The Idea of Christianity
+  Lectures on the Philosophy of Religion
+    Introduction
 Citations:
+  Nur der Eigendünkel des Sektengeists, der sich weiser dünkt als alle Menschen anderer Parteien, kann bei dem unschuldigen letzten Willen des Sokrates, dem Gott der Gesundheit einen Hahn darzubringen, die schöne Empfindung des Sokrates, daß er für seinen Tod, den er für Genesung ansehe, den Göttern danke, ungenossen vorbeilassen und die hämische Anmerkung machen, die Tertullian, Apologeticum Kap. 46, macht.
+    — Frühe Schriften, Werke 1
+    Tr: Only the conceit of the sectarian spirit, which thinks itself wiser than all people of other parties, can let Socrates' innocent last wish to offer a cock to the god of health, his fine feeling of thanking the gods for his death, which he took for a recovery, pass by unenjoyed, and make the spiteful remark that Tertullian makes in the Apologeticum, ch. 46.
+  Welch eine kahle und forcierte Anmerkung ist es, wenn der gute Gellert irgendwo sagt, ein kleines Kind wisse heutzutage mehr von Gott als der weiseste Heide, gerade wie Tertullian Apologeticum Kap. 46, deum quilibet opifex etc. … denn der Unterschied zwischen dem opifex des Tertullian, dem Kinde Gellerts, dem man den theologischen Sauerteig mit dem Katechismus eingeprügelt hat, und dem Papier, auf das man Moral gedruckt hat, ist im ganzen in dieser Hinsicht nicht sehr groß – eigentlich durch Erfahrung erworbenes Bewußtsein fehlt beiden fast in gleichem Grade.
+    — Frühe Schriften, Werke 1
+    Tr: What a bare and forced remark it is when the good Gellert says somewhere that a small child today knows more of God than the wisest heathen, just like Tertullian, Apologeticum ch. 46, deum quilibet opifex etc. … for the difference between Tertullian's workman, Gellert's child, into whom the theological leaven has been beaten with the catechism, and the paper on which morality has been printed is on the whole not very great in this respect: both lack, almost to the same degree, a consciousness actually won through experience.
+  Tertullian says: 'Now even the children have a knowledge of God that the greatest sages of antiquity did not have.'
+    — Lectures on the History of Philosophy 1825–6, Medieval Philosophy › The Idea of Christianity (tr. Brown)
+    DE: Die neue Religion hat die intelligible Welt der Philosophie zur Welt des gemeinen Bewußtseins gemacht; Tertullian sagt, jetzt wissen die Kinder von Gott, was die größten Weisen des Altertums nur gewußt haben.
+    — Vorlesungen über die Geschichte der Philosophie II, Werke 19 (Parallelstelle)
+  Alle diese Wendungen können in die Form von Beweisen für die Wahrheit der Religion gebracht werden, und sie haben von den Apologeten diese Form erhalten. Allein damit wird nur die Form des Räsonnements und der Reflexion hereingebracht, eine Form, welche nicht den Inhalt der Wahrheit an und für sich betrifft, nur Glaubwürdigkeiten, Wahrscheinlichkeiten usf. aufzeigt …
+    — Vorlesungen über die Philosophie der Religion I, Werke 16
+    Tr: All these turns can be brought into the form of proofs for the truth of religion, and they have received this form from the apologists. But this brings in only the form of argument and reflection, a form that does not touch the content of the truth in and for itself and shows only credibilities, probabilities and the like …

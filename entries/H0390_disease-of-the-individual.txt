@@ -1,8 +1,8 @@
-# 390 Genus and Individual (Disease and Death)
+# 390 Disease of the Individual
 # Nature › 3. Organics › III. Animal Nature › γ. The Animal's Genus Process
-G: Gattung und Individuum
+G: Die Krankheit des Individuums
 Gloss: The tension between the individual and its kind, shown in illness and death.
-HGloss: The individual's inadequacy to its genus: the disease in which a system isolates itself, and the death in which the genus prevails.
+HGloss: The individual's inadequacy to its genus: the disease in which a system isolates itself.
 
 N:
   genus and individual; disease and death; mortality, morbidity, sickness, illness, ailment, malady, disorder, infirmity, frailty, decline, senescence; disproportion of individual and genus

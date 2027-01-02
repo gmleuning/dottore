@@ -1,5 +1,5 @@
-# 699 Exchange as Such
-# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange
+# 700 Exchange as Such
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange
 G: Tausch als solcher
 Gloss: The exchange of one thing for another.
 HGloss: The exchange of one thing for another.
@@ -10,7 +10,7 @@ N:
   mercature†, buying and selling, bargain and sale, business, nundination†, custom, shopping, commercial enterprise, speculation, jobbing, stockjobbing†, agiotage†, brokery†
   commutation, permutation
   scorse†, truck system
-  transfer, barter &c H0700
+  transfer, barter &c H0701
   quid pro quo
   exchange-value, equivalent form of value, relative form of value
 

@@ -1,5 +1,5 @@
-# 696 Gratuitous Loan
-# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › i. Contract of Gift
+# 697 Gratuitous Loan
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › d. Kinds of Contract › i. Contract of Gift
 G: Leihe
 Gloss: The lending of a thing without charge.
 HGloss: The giving of a thing for use, without charge.
@@ -11,7 +11,7 @@ N:
 
 V:
   lend, loan, accommodate
-  advance, accommodate with, lend on security, pawn &c H0706
+  advance, accommodate with, lend on security, pawn &c H0707
   lend freely, borrow
 
 Adj:

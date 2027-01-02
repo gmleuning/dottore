@@ -1,5 +1,5 @@
-# 701 Sale
-# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such
+# 702 Sale
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › d. Kinds of Contract › ii. Contract of Exchange › 1. Exchange as Such
 G: Kauf und Verkauf
 Gloss: The exchange of goods for money.
 HGloss: The exchange of goods for money, the universal value.
@@ -24,8 +24,8 @@ N:
 
 V:
   sell, buy, purchase, vend, market, retail, deal, trade
-  dispose of, effect a sale, sell over the counter, sell by auction, dispense, deal in &c H0700, sell off, sell out, turn into money, realize, bring to the hammer, bring under the hammer, put up to auction, put up for auction, offer for sale, put up for sale, hawk, bring to market, offer &c H0692, undersell
-  invest in, procure, rent &c H0702, repurchase, buy in
+  dispose of, effect a sale, sell over the counter, sell by auction, dispense, deal in &c H0701, sell off, sell out, turn into money, realize, bring to the hammer, bring under the hammer, put up to auction, put up for auction, offer for sale, put up for sale, hawk, bring to market, offer &c H0693, undersell
+  invest in, procure, rent &c H0703, repurchase, buy in
   speculate, invest, trade stocks, play the market, buy long, sell short, take a position, straddle, take a plunge, plunge in, take a flier
   be dear, cost much, cost a pretty penny, rise in price, look up
   overcharge, bleed, fleece, extort

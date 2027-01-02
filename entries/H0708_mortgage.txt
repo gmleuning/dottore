@@ -1,5 +1,5 @@
 # 708 Mortgage
-# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › c. Kinds of Contract › iii. Contract Completed by Pledge
+# Spirit › 2. Objective Spirit › I. Abstract Right › β. Contract › d. Kinds of Contract › iii. Contract Completed by Pledge
 G: Hypothek
 Gloss: A pledge of land or property as security for a debt.
 HGloss: A pledge of land or property, a lien which secures the contract.
@@ -8,7 +8,7 @@ N:
   mortgage; hypothec, lien, charge, encumbrance, deed of trust, mortgage bond, mortgagor and mortgagee, foreclosure, equity of redemption, incumbrance†
   security, guaranty, guarantee, gage, bond, plight, collateral, hypothecation, bill of sale, pignoration†, real security
   debenture
-  second mortgage, home loan &c H0706
+  second mortgage, home loan &c H0707
   mortgage deed
 
 V:

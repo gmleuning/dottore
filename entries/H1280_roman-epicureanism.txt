@@ -2,7 +2,7 @@
 # Spirit › 3. Absolute Spirit › III. Philosophy › β. History of Philosophy › b. Greek Philosophy › ii. Dogmatism and Skepticism › 1. Dogmatism › b. Epicurean Philosophy
 G: Der römische Epikureismus
 Gloss: The Epicureanism of Rome and Campania, Lucretius's great poem and Philodemus's circle.
-HGloss: The Roman Epicureans, Lucretius above all, who set out the atomic physics and the freedom from fear of the gods in verse.
+HGloss: Roman Epicureanism as Hegel names it in Lucretius: Epicurus' natural philosophy set out as a didactic poem, which for all its skill cannot reach a free form of art.
 
 N:
   Roman Epicureanism
@@ -17,8 +17,12 @@ Phr:
   tantum religio potuit suadere malorum [Lat.] [Lucretius]
 
 # ---- Hegel ----
-Def: The Roman Epicureans, Lucretius above all, who set out the atomic physics and the freedom from fear of the gods in verse.
+Def: Hegel names Roman Epicureanism in Lucretius, whom he gives, beside Virgil's Georgics, as an example of didactic poetry: the natural philosophy of Epicurus set out in verse, a prosaic treatment that teaches with elegance but, for all its skill, cannot reach a genuine free form of art.
 Texts:
-  Lectures on the History of Philosophy
-    Greek Philosophy › Epicurean Philosophy › Epicurus and his Followers
+  Aesthetics
+    The Symbolic Form of Art › The Disappearance of the Symbolic Art-Form › Didactic Poetry
 Citations:
+  Lucretius in relation to the natural philosophy of Epicurus, Virgil with his agricultural instructions, afford examples of such a treatment which, despite all skilfulness, cannot attain a genuine free form of art.
+    — Aesthetics (tr. Knox)
+    DE: Lukrez in Rücksicht auf die Naturphilosophie Epikurs, Vergil mit seinen landwirtschaftlichen Unterweisungen liefern Beispiele solcher Auffassung, welche es aller Geschicklichkeit zum Trotz nicht zu echter freier Kunstgestalt zu bringen vermag.
+    — Vorlesungen über die Ästhetik I, Werke 13

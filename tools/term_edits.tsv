@@ -13,12 +13,12 @@ H0305	Adj	drop	palmiped | crossbarred | far between		web-footed; barred across; 
 H1239	N	drop	suicide		self-annihilation of the individual read as killing oneself
 H1239	Adj	drop	underwater		'submerged' read literally
 H0975	Adj	drop	ordinal		ordinal numbers, not the orders of columns
-H0692	N	replace	pi ce justificative	pièce justificative	lost accent
-H0692	N	drop	hand writing		duplicate of handwriting sense, split
-H0692	Adj	drop	writing		a noun in the adjectives
-H0692	F	replace	casus foederris	casus foederis	misspelt
-H0692	F	drop	sigil		English, not Latin
-H0692	Phr	drop	in for a penny in for a pound | gage d'amour		commitment in general; a love token
+H0693	N	replace	pi ce justificative	pièce justificative	lost accent
+H0693	N	drop	hand writing		duplicate of handwriting sense, split
+H0693	Adj	drop	writing		a noun in the adjectives
+H0693	F	replace	casus foederris	casus foederis	misspelt
+H0693	F	drop	sigil		English, not Latin
+H0693	Phr	drop	in for a penny in for a pound | gage d'amour		commitment in general; a love token
 H1004	N	replace	mantlet mantua	mantlet, mantua	two words run together
 # Frequency, WordNet and coverage rounds: words placed under a homonym or a wrong category
 H1004	N	drop	dreidel | seatbelt | safety net | tarp | towel | sail | jib | sheeting | upholstery material | furnishing | wire cloth | book cloth | swatch | flipper | slider | metallic | thurifer | tesserae | fardel | malkin | maukin | mokes | ironing | mending | laundry | makeup | make-up | lipstick | mascara | nail polish | perfume | tattoo | piercing | handbag | purse | backpack | sunglasses | shades | glasses | specs | watch | ring | bola | broach | bunting | netting | sacking | bagging | belting | solitaire | precious stone | ruby | diamond | jewel		not clothing: toys, rigging, furnishing, cosmetics, eyewear, gems; a censer-bearer, mosaic tiles, a bundle, a mop
@@ -34,8 +34,8 @@ H0453	Adj	drop	stressful | frustrating | annoying | embarrassing | scary | creep
 H0634	N	drop	lotto | raffle | sweepstakes | nim | meld | canfield | mahjong | dominos | cliffhanger | trolling | swinger | crit | kain | pompom girl | table game | card game | zero-sum game | gambling game | spelling contest | spelling bee | parlor game | parlour game | word game | board game | political campaign | double feature | arms race | high-low-jack | electronic sports | betting | odds | bookie | gambling | casino | poker | video game | gaming | gamer | esports | console | morra		games of chance, cards, boards and screens; campaigns and races of arms: not the athlete
 H0664	N	drop	return | option | cancel | pedal | macro | Encratism | timbrology | denization | ticket | coupon | franchise | ballot | prohibition | resolution | mandate | judgement | finale | cue | impeachment | paycheck | dissolve | concession | estimation | firmware | devise | slur | toggle | escrow | backdoor | escalator | postcode | capitulation | overdraft | overestimate | multiplex | trill | arraignment | telecom | circumduction | health code | fire code | building code | sanitary code | dress code | call waiting | call forwarding | asynchronous transfer mode | command prompt		placed by a homonym (return, slur, dissolve, toggle) or a legal or financial act, not speech or writing
 H0668	N	drop	collop		a slice of meat, OCR or generator noise
-H0701	N	drop	generic drug		a medicine, not a sale
-H0704	N	drop	marriage mart | marriage brokerage | public charity | philanthropic foundation | private foundation | insurance company | insurance firm | insurance underwriter		matchmaking, charity and insurance: no loan of money
+H0702	N	drop	generic drug		a medicine, not a sale
+H0705	N	drop	marriage mart | marriage brokerage | public charity | philanthropic foundation | private foundation | insurance company | insurance firm | insurance underwriter		matchmaking, charity and insurance: no loan of money
 H0742	N	drop	first lady | first gentleman | crown princess | honest woman | honest man | battle-axe | battle-ax | golf widow | golf widower | trophy wife | trophy husband | blue baby | army brat		titles, slang and a medical condition, not family relations
 H0754	N	drop	driving school | flying school | secretarial school | veterinary school | nursing school | graduate school | grad school | grad student | business college | film school | junior college | teaching fellow | university student | college student | college man | college boy | faculty member | art student | riding master | correspondence school | language school | training college		adult and vocational schooling, not the upbringing of children
 H0761	N	drop	oreo | chicken feed | battery-acid | window pane | back breaker		a brand; small change; drug slang
@@ -194,9 +194,9 @@ H0349	Adj	drop	blowed
 H0350	Adj	drop	chopped | sliced		'cut' as kitchen work
 H0352	N	drop	punkah | airhole | breathinghole | ventiduct | jhilmil | London fog		'bellows' as a fan or vent; a smog
 H0353	N	drop	xantho- cyanopia		colour blindness
-H0354	N	drop	dissepiment		a botanical partition
-H0354	V	drop	interpel		
-H0355	N	drop	keddah | bowels of compassion		an elephant trap
+H0357	N	drop	dissepiment		a botanical partition
+H0357	V	drop	interpel		
+H0358	N	drop	keddah | bowels of compassion		an elephant trap
 H0359	N	drop	foreland | laterality | conoid | ruff		a headland; a collar
 H0359	Inst	drop	sprit | handspike | gavelock		'jemmy' as a crowbar; spars
 H0361	V	drop	make two bites of a cherry		
@@ -275,10 +275,10 @@ H0475	N	drop	couch potato | slacker | shirker | layabout | anaphrodisiac | antap
 H0475	Adj	drop	unpretending | unboastful | lazy | idle | slack | workshy | bone idle		modesty; laziness
 H0476	N	drop	petticoat government | gynarchy | gynocracy | gynaeocracy | disencumbrance | deoppilation | mudlark		misrule by women; clearing
 H0476	Adj	drop	usucapient | suasible		
-H0480	N	drop	astrology		
-H0480	Adj	drop	gratulatory		
-H0481	N	drop	telegraphy | steganography | redition		
-H0481	V	drop	librate | wamble | wabble		oscillation
+H0481	N	drop	astrology		
+H0481	Adj	drop	gratulatory		
+H0482	N	drop	telegraphy | steganography | redition		
+H0482	V	drop	librate | wamble | wabble		oscillation
 H0483	N	drop	astral body | astral plane		
 H0483	Adj	drop	pneumatoscopic		
 H0511	N	drop	sapphism | Alsatia		
@@ -354,15 +354,15 @@ H0688	Adj	drop	unnurtured
 H0689	V	drop	redo | rework		
 H0691	V	drop	mendicate | mump		begging
 H0691	Adj	drop	precatory | obsecratory | unbesought		
-H0695	N	drop	immolation | saviour		
-H0700	V	drop	outvie		
-H0701	N	drop	beloved | dearest | deadhead		'dear' as loved
-H0701	Adj	drop	loved		
-H0701	Adv	drop	affectionately		
-H0704	Adj	drop	extraregarding | exomorphic | unthanked		
-H0705	N	drop	remigration		
-H0706	N	drop	godchild | godfather | godmother		'sponsor' at a baptism
-H0706	V	drop	let | sett | grant a lease | take a lease | hold a lease		leasing, not pledging
+H0696	N	drop	immolation | saviour		
+H0701	V	drop	outvie		
+H0702	N	drop	beloved | dearest | deadhead		'dear' as loved
+H0702	Adj	drop	loved		
+H0702	Adv	drop	affectionately		
+H0705	Adj	drop	extraregarding | exomorphic | unthanked		
+H0706	N	drop	remigration		
+H0707	N	drop	godchild | godfather | godmother		'sponsor' at a baptism
+H0707	V	drop	let | sett | grant a lease | take a lease | hold a lease		leasing, not pledging
 H0712	N	drop	saggittary | merfolk | sacrilegist | caricatura | daubing | bad likeness | sign painting | scratch | anamorphosis | lampoon | take-off | misproportion | clone		bad likenesses in art
 H0712	Adj	drop	catchy		
 H0714	N	drop	malison | maranatha		curses
